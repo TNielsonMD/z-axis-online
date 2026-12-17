@@ -1,0 +1,5 @@
+# The reader loads these chapters and lessons as study material.
+# Keep them out of GitHub's code statistics while counting the app's index.html.
+content/guide/*.html -linguist-detectable
+content/physics/*.html -linguist-detectable
+content/physics/master/*.html -linguist-detectable

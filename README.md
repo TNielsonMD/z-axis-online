@@ -1,6 +1,10 @@
 # Z-Axis
 
-A 182-day reading checklist for the ABR Core exam (Tue 8 Dec 2026 → Mon 7 Jun 2027; exam Tue 8 Jun 2027): 156 short, free PubMed Central articles in blueprint domain sections, with Sundays as catch-up days.
+Z-Axis is a study app for the ABR Core exam built with **React**, **TypeScript**, and **Vite**. Read articles, review physics lessons, and take practice quizzes without losing your place.
+
+The 182-day reading plan runs from December 8, 2026 through June 7, 2027, ahead of the June 8 exam. It covers 156 free PubMed Central articles organized by exam topic, with Sundays reserved for catching up.
+
+The [React app](src/App.tsx) and [reader](src/reader/Reader.tsx) load chapters from [`content/`](content/) on demand. The lessons stay in HTML so they can be edited independently of the interface.
 
 ## Run it
 
