@@ -1,4 +1,4 @@
-# ABR Core Reading Plan
+# Z-Axis
 
 A 182-day reading checklist for the ABR Core exam (Tue 8 Dec 2026 → Mon 7 Jun 2027; exam Tue 8 Jun 2027): 156 short, free PubMed Central articles in blueprint domain sections, with Sundays as catch-up days.
 

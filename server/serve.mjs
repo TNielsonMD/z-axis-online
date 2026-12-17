@@ -53,6 +53,6 @@ http
     }
   })
   .listen(port, host, () => {
-    console.log(`ABR Core reading plan: http://localhost:${port}`);
+    console.log(`Z-Axis: http://localhost:${port}`);
     console.log(process.env.DATABASE_URL ? "Sync: Neon connected" : "Sync: off (add DATABASE_URL to .env.local)");
   });

@@ -52,6 +52,7 @@ function useAfterFirstPaint() {
   return ready;
 }
 
+const APP_NAME = "Z-Axis";
 const COLLAPSE_KEY = "abr-collapsed";
 const MODE_KEY = "abr-mode";
 type Mode = "core" | "nis" | "phys";
@@ -399,11 +400,12 @@ export default function App() {
   const [quizOn, setQuizOn] = useState(false);
   useEffect(() => {
     const plan = MODES.find((x) => x.m === mode)!.label;
-    document.title = readingArticle
+    const pageTitle = readingArticle
       ? quizOn
-        ? `Quiz · ${readingArticle.title} · ABR Study`
-        : `${readingArticle.title} · Reader · ABR Study`
-      : `${view === "plan" ? "Plan" : "Today"} · ${plan}${book ? ` · Round ${round}` : ""} · ABR Study`;
+        ? `Quiz · ${readingArticle.title}`
+        : `${readingArticle.title} · Reader`
+      : `${view === "plan" ? "Plan" : "Today"} · ${plan}${book ? ` · Round ${round}` : ""}`;
+    document.title = `${pageTitle} · ${APP_NAME}`;
   }, [readingArticle, mode, view, book, round, quizOn]);
 
   useEffect(() => {
@@ -642,7 +644,7 @@ export default function App() {
       <header className="band" inert={!!reading}>
         <div className="wrap">
           <div className="bar-top">
-            <span className="brand"><span className="pulse" aria-hidden="true" />ABR Study · exam {examMonth}</span>
+            <span className="brand"><span className="pulse" aria-hidden="true" />{APP_NAME} · exam {examMonth}</span>
             <div className="bar-r">
               <Find key={mode} inputRef={searchRef} plans={findPlans} current={mode} todayIdx={inPlan ? todayIdx : -1} onOpen={openFound} onShow={showFound} />
               <Segmented
