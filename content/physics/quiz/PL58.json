@@ -1,0 +1,200 @@
+{
+ "slot": "PL58",
+ "questions": [
+  {
+   "id": "PHY26-006",
+   "kind": "calculation",
+   "topic": "Transmit focusing delays",
+   "stem": "A linear array focuses its transmit beam at 40 mm. Relative to the central element, when does an element 10 mm off center fire? (c = 1.54 mm/µs)",
+   "options": [
+    "About 0.8 µs before the central element",
+    "About 0.8 µs after the central element",
+    "About 8 µs before the central element",
+    "At the same time; focusing happens only on receive"
+   ],
+   "answer": 0,
+   "explain": "The off-center element is √(40² + 10²) − 40 ≈ 1.2 mm farther from the focus, which takes 1.2 ÷ 1.54 ≈ 0.8 µs. It must fire that much earlier so its wavelet reaches the focus with the central one; outer elements fire first. Transmit focusing uses delays too, not just receive.",
+   "ref": "s12-1-9-2"
+  },
+  {
+   "id": "PHY26-013",
+   "kind": "calculation",
+   "topic": "Near-field length",
+   "stem": "An unfocused disk transducer 10 mm in diameter operates at 3 MHz in soft tissue (c = 1540 m/s). About how long is its near field?",
+   "options": [
+    "About 16 mm",
+    "About 24 mm",
+    "About 49 mm",
+    "About 97 mm"
+   ],
+   "answer": 2,
+   "explain": "λ = 1.54 mm/µs ÷ 3 MHz ≈ 0.51 mm. N = D²/4λ = 100/(4 × 0.51) ≈ 49 mm (equivalently r²/λ = 25/0.51). Dividing by 2λ instead of 4λ gives about 97 mm, and using r² with 2λ gives about 24 mm.",
+   "ref": "s12-1-8-1"
+  },
+  {
+   "id": "PHY26-014",
+   "kind": "scenario",
+   "topic": "Near and far fields",
+   "stem": "With the aperture unchanged, a transducer's frequency is increased from 2.5 to 5 MHz. What happens to its beam?",
+   "options": [
+    "The near field halves and far-field divergence increases",
+    "The near field doubles and far-field divergence decreases",
+    "The near field quadruples and divergence is unchanged",
+    "Neither changes, because both depend only on aperture"
+   ],
+   "answer": 1,
+   "explain": "N = D²/4λ, and doubling frequency halves λ, so N doubles. Divergence follows sin θ = 1.22λ/D, so halving λ roughly halves the divergence angle. Quadrupling the near field would require doubling the aperture.",
+   "ref": "s12-1-8-1"
+  },
+  {
+   "id": "PHY26-015",
+   "kind": "calculation",
+   "topic": "Focused beam width",
+   "stem": "A 10-MHz linear array (λ = 0.15 mm) uses a 15-mm active aperture focused at 30 mm. Using beam width ≈ λ × F/D, about how wide is the beam at the focus?",
+   "options": [
+    "0.08 mm",
+    "0.15 mm",
+    "0.31 mm",
+    "0.62 mm"
+   ],
+   "answer": 2,
+   "explain": "F/D = 30/15 = 2, so the width is about 0.15 × 2 ≈ 0.31 mm. Forgetting the F-number gives 0.15 mm; multiplying by (F/D)² gives 0.62 mm.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-016",
+   "kind": "scenario",
+   "topic": "Focal depth and F-number",
+   "stem": "Keeping the same aperture, the sonographer moves the transmit focus from 4 cm to 8 cm. How does the focused beam change?",
+   "options": [
+    "Narrower waist and shorter focal zone",
+    "Wider waist and longer focal zone",
+    "Wider waist and shorter focal zone",
+    "Same waist width and longer focal zone"
+   ],
+   "answer": 1,
+   "explain": "Doubling the focal length doubles the F-number. Beam width at focus scales with F/D, so it widens; focal-zone length scales with (F/D)², so it lengthens about fourfold. Weak focusing trades sharpness for depth of field.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-017",
+   "kind": "pitfall",
+   "topic": "Focusing limits",
+   "stem": "Which statement about focusing an ultrasound transducer is correct?",
+   "options": [
+    "Focusing narrows the beam everywhere, including beyond the focus",
+    "A lens can focus a transducer at any depth, even beyond its near field",
+    "Focusing lengthens the focal zone and slows divergence",
+    "A transducer cannot be focused beyond the end of its natural near field"
+   ],
+   "answer": 3,
+   "explain": "Focusing pulls the narrowest point of the beam closer than the natural near-field length; it cannot place it beyond N. A focused beam is narrow only over its focal zone and diverges faster beyond it, so the other statements are wrong.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-018",
+   "kind": "scenario",
+   "topic": "Focus and shadowing",
+   "stem": "A 3-mm gallbladder stone shows no acoustic shadow. The transmit focal zone is set 4 cm shallower than the stone. What is the best first adjustment?",
+   "options": [
+    "Move the focal zone to the depth of the stone",
+    "Increase the overall gain",
+    "Switch to a lower frequency",
+    "Add spatial compounding"
+   ],
+   "answer": 0,
+   "explain": "Where the beam is wider than the stone, sound passes around it and fills in the shadow. Placing the focus at the stone narrows the beam there so the stone blocks most of it. Gain, a lower frequency (which widens the beam) and compounding do not narrow the beam at the stone.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-019",
+   "kind": "concept",
+   "topic": "Side lobes and apodization",
+   "stem": "Which design feature lowers side lobes but does not change grating lobes?",
+   "options": [
+    "Apodization of the outer elements",
+    "A finer element pitch",
+    "Heavier backing material",
+    "A thicker matching layer"
+   ],
+   "answer": 0,
+   "explain": "Apodization drives and weights the outer elements less, which suppresses side lobes at the cost of a slightly wider main lobe. Grating lobes depend on element pitch relative to wavelength, which apodization leaves unchanged; a finer pitch is what removes them.",
+   "ref": "s12-1-8-3"
+  },
+  {
+   "id": "PHY26-020",
+   "kind": "calculation",
+   "topic": "Grating lobes",
+   "stem": "A linear array has an element pitch of 0.4 mm and transmits at 5 MHz (λ ≈ 0.31 mm) with no steering. At about what angle does the first grating lobe appear?",
+   "options": [
+    "About 18°",
+    "About 30°",
+    "About 50°",
+    "No grating lobe forms at this pitch"
+   ],
+   "answer": 2,
+   "explain": "sin θg = λ/d = 0.31/0.4 ≈ 0.77, so θg ≈ 50°. A grating lobe exists because the pitch is larger than λ/2 (and here larger than λ). Pitch of λ/2 or less would prevent grating lobes at any steering angle.",
+   "ref": "s12-1-8-3"
+  },
+  {
+   "id": "PHY26-021",
+   "kind": "scenario",
+   "topic": "Grating lobes",
+   "stem": "A phased array that is free of grating lobes at its design frequency develops ghost echoes off to the side when run at a higher frequency with wide steering. Why?",
+   "options": [
+    "Higher frequency lengthens the pulse",
+    "The element pitch is now large compared with the shorter wavelength",
+    "Apodization is switched off at higher frequencies",
+    "Side lobes always grow with frequency"
+   ],
+   "answer": 1,
+   "explain": "Grating-lobe position follows sin θg = sin θs − λ/d. At a higher frequency λ shrinks, so λ/d falls and the grating lobe moves into the field, especially when steered. The pitch that was about λ/2 at the design frequency is no longer fine enough.",
+   "ref": "s12-1-8-3"
+  },
+  {
+   "id": "PHY26-022",
+   "kind": "calculation",
+   "topic": "Beam steering",
+   "stem": "A phased array with 0.3-mm element pitch steers its beam 30° from straight ahead. What time delay is needed between neighbouring elements? (c = 1.54 mm/µs)",
+   "options": [
+    "About 49 ns",
+    "About 195 ns",
+    "About 970 ns",
+    "About 97 ns"
+   ],
+   "answer": 3,
+   "explain": "Δt = d sin θ/c = (0.3 mm × 0.5)/1.54 mm/µs ≈ 0.097 µs = 97 ns. Forgetting the sin 30° factor gives about 195 ns; a decimal slip gives 970 ns.",
+   "ref": "s12-1-9-3"
+  },
+  {
+   "id": "PHY26-023",
+   "kind": "concept",
+   "topic": "Dynamic receive focusing",
+   "stem": "Which statement compares dynamic receive focusing with multiple transmit focal zones correctly?",
+   "options": [
+    "Both reduce frame rate in proportion to the number of focal depths",
+    "Neither affects lateral resolution, only axial resolution",
+    "Dynamic receive focusing reduces frame rate, while extra transmit zones do not",
+    "Extra transmit zones reduce frame rate, while dynamic receive focusing does not"
+   ],
+   "answer": 3,
+   "explain": "Each transmit pulse can be focused at only one depth, so extra transmit zones need extra pulses per line and lower the frame rate. On receive, the delays are updated continuously as echoes arrive from one pulse, so focusing follows depth at no time cost. Both improve lateral, not axial, resolution.",
+   "ref": "s12-1-9-2"
+  },
+  {
+   "id": "PHY26-024",
+   "kind": "scenario",
+   "topic": "Phase aberration",
+   "stem": "In a patient with a very thick subcutaneous fat layer, point-like echoes look smeared sideways despite correct focal-zone placement. Which adjustment addresses the cause?",
+   "options": [
+    "Raise the assumed speed of sound above 1540 m/s",
+    "Lower the assumed speed of sound toward that of fat",
+    "Increase the overall gain",
+    "Add more transmit focal zones"
+   ],
+   "answer": 1,
+   "explain": "Beamforming delays assume 1540 m/s; fat carries sound at about 1450 m/s, so the wavelets arrive out of step and the focus smears (phase aberration). Setting a lower assumed speed restores coherent focusing. Gain and extra focal zones do not fix the timing error.",
+   "ref": "s12-1-9-2"
+  }
+ ]
+}

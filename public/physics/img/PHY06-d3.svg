@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="60" width="260" height="200" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="150" y="88" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Subject (physical) contrast</text>
+<text x="36" y="122" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Difference in the physical</text>
+<text x="36" y="146" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">quantity leaving the patient:</text>
+<text x="36" y="170" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">μ, ρ, Z, T1/T2, echogenicity,</text>
+<text x="36" y="194" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">uptake. Set by anatomy and</text>
+<text x="36" y="218" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">by kV, TE/TR, contrast agent.</text>
+<rect x="310" y="60" width="260" height="200" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="440" y="88" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Image (detector) contrast</text>
+<text x="326" y="122" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Difference in recorded pixel</text>
+<text x="326" y="146" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">values. Set by detector</text>
+<text x="326" y="170" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">response (gain, slope),</text>
+<text x="326" y="194" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">blur (MTF) and scatter;</text>
+<text x="326" y="218" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">noise decides if it is seen.</text>
+<rect x="600" y="60" width="260" height="200" rx="10" fill="#fef3c7" stroke="#7c3aed" stroke-width="2"/>
+<text x="730" y="88" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Display contrast</text>
+<text x="616" y="122" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Difference in screen</text>
+<text x="616" y="146" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">luminance. Set by window</text>
+<text x="616" y="170" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">width/level (LUT), monitor</text>
+<text x="616" y="194" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">calibration (GSDF) and</text>
+<text x="616" y="218" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">room lighting.</text>
+<line x1="282" y1="160" x2="304" y2="160" stroke="#374151" stroke-width="2.5"/>
+<path d="M302 153 L310 160 L302 167 Z" fill="#374151"/>
+<line x1="572" y1="160" x2="594" y2="160" stroke="#374151" stroke-width="2.5"/>
+<path d="M592 153 L600 160 L592 167 Z" fill="#374151"/>
+<text x="440" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">The same lesion passes through three contrast stages</text>
+<text x="150" y="292" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">Example: iodine contrast is</text>
+<text x="150" y="310" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">higher at 80 kV than at 120 kV</text>
+<text x="440" y="292" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#059669" text-anchor="middle">Example: scatter adds a uniform</text>
+<text x="440" y="310" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#059669" text-anchor="middle">background and cuts contrast</text>
+<text x="730" y="292" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="middle">Example: narrowing the window</text>
+<text x="730" y="310" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="middle">raises display contrast and noise</text>
+<text x="440" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Digital systems decouple stage 2 from stage 3: display contrast can be changed after the exposure.</text>
+</svg>

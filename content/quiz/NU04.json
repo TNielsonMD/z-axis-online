@@ -1,0 +1,90 @@
+{
+  "slot": "NU04",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 72-year-old man with melena and a hemoglobin of 7.2 g/dL undergoes Tc-99m labeled RBC scintigraphy. Anterior dynamic images show a focus of activity low in the left groin (arrow) that waxes and wanes in intensity but never moves along a bowel course and is absent on later frames. What is the next best step?",
+      "image": { "src": "12854199/AOJNMB-14-1-98-g001.webp", "crop": [0, 0, 0.535, 1], "alt": "Anterior dynamic planar Tc-99m RBC images of the abdomen and pelvis" },
+      "options": ["SPECT/CT of the pelvis", "Emergent mesenteric angiography", "Report active sigmoid colon bleeding", "Repeat RBC labeling and reinjection", "Colonoscopy within 24 hours"],
+      "answer": 0,
+      "explain": "Activity that fluctuates in place without progressing along the bowel does not meet the criteria for active bleeding, and in the low pelvis of a man it is often genital blood pool (penis and crura) or bladder activity. SPECT/CT localizes the activity anatomically and here showed penile blood pool, avoiding a false-positive report and an unnecessary angiogram. Sending the patient to angiography on the basis of a non-moving focus is exactly the error hybrid imaging prevents.",
+      "ref": "s1"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 47-year-old man with melena and hematemesis undergoes Tc-99m RBC scintigraphy. The anterior dynamic images show paired, symmetric, curvilinear tracks of activity in the lower abdomen (arrow) that are present from the first frames and do not change in shape or intensity. What do these tracks most likely represent?",
+      "image": { "src": "12854199/AOJNMB-14-1-98-g002.webp", "crop": [0, 0, 0.495, 1], "alt": "Anterior dynamic planar Tc-99m RBC images of the lower abdomen and pelvis" },
+      "options": ["Inferior epigastric vessels", "Active bleeding in the sigmoid colon", "Urinary activity in the ureters", "Bleeding into the small bowel", "Free pertechnetate in the bowel"],
+      "answer": 0,
+      "explain": "Symmetric linear activity that is present from the start and stays fixed in shape behaves like blood pool, not extravasation; SPECT/CT localized it to the inferior epigastric veins in the anterior abdominal wall. True bleeding appears as new activity that increases over time and moves through the bowel in a pattern that follows its course. Ureteric activity is not expected on a well-labeled RBC study and would track from the kidneys to the bladder, not along the abdominal wall.",
+      "ref": "s1"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 17-year-old man presents with melena. Sequential anterior dynamic Tc-99m RBC images are shown: new activity appears in the right upper abdomen (arrow), then moves rapidly to the left and downward (arrowhead) on later frames. Where is the bleeding most likely arising?",
+      "image": { "src": "12854199/AOJNMB-14-1-98-g013.webp", "crop": [0, 0, 0.465, 1], "alt": "Anterior dynamic planar Tc-99m RBC images of the abdomen" },
+      "options": ["Duodenum", "Hepatic flexure of the colon", "Gallbladder", "Terminal ileum", "Right kidney"],
+      "answer": 0,
+      "explain": "Activity that appears in the right upper abdomen and then travels quickly to the left and downward follows the course of the duodenum into the proximal jejunum, and SPECT/CT confirmed a duodenal source. Rapid, serpiginous movement is typical of small bowel, whereas colonic blood moves more slowly along the periphery of the abdomen. Hepatic flexure bleeding would be expected to move to the right of midline and then across the upper abdomen along the transverse colon rather than diving down into the left mid abdomen.",
+      "ref": "s1"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 73-year-old man with cirrhosis and colon cancer is referred for melena. Anterior dynamic Tc-99m RBC images show foci of activity in the right lower abdomen (arrow) that are visible from the early frames and do not move or change shape over the hour. What is the most likely explanation?",
+      "image": { "src": "12854199/AOJNMB-14-1-98-g010.webp", "crop": [0, 0, 0.49, 1], "alt": "Anterior dynamic planar Tc-99m RBC images of the abdomen and pelvis" },
+      "options": ["Varices (portosystemic collaterals)", "Active cecal bleeding", "Bleeding Meckel diverticulum", "Urinary bladder diverticulum", "Bleeding colonic tumor"],
+      "answer": 0,
+      "explain": "Activity that is present early and stays fixed without moving through bowel is blood pool, and in a cirrhotic patient slow-filling varices and portal collaterals are a classic mimic of bleeding on planar images. SPECT/CT correlated the foci with varicose vessels, a situation in which collaterals have been misread as colonic hemorrhage. Active cecal bleeding would grow and progress along the ascending colon over time.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 78-year-old man with melena has persistent ovoid activity in the mid abdomen on planar Tc-99m RBC images that does not move over time. An axial fused SPECT/CT image at that level is shown. What is the most likely cause of the activity?",
+      "image": { "src": "12854199/AOJNMB-14-1-98-g005.webp", "crop": [0.67, 0.665, 1, 1], "alt": "Axial fused Tc-99m RBC SPECT/CT of the mid abdomen" },
+      "options": ["Abdominal aortic aneurysm blood pool", "Active jejunal bleeding", "Horseshoe kidney", "Bleeding small bowel tumor", "Hepatic hemangioma"],
+      "answer": 0,
+      "explain": "The activity corresponds to a large rounded structure anterior to the spine with a calcified wall, an abdominal aortic aneurysm; an aneurysm is a large blood pool and can mimic a bleeding site on planar images. Fixed position over time and anatomic correlation on SPECT/CT exclude intraluminal bleeding. Active jejunal bleeding would show activity within a bowel loop that moves and changes shape on serial images.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 65-year-old woman with hematochezia undergoes dynamic Tc-99m RBC scintigraphy. Which pattern on the dynamic images most reliably indicates active gastrointestinal bleeding?",
+      "options": ["New activity that increases and moves along the bowel", "Fixed activity present from the first frame", "Activity that fluctuates in place without moving", "Symmetric linear activity in the abdominal wall", "Diffuse activity in the bone marrow"],
+      "answer": 0,
+      "explain": "Active bleeding appears as activity that was not present on early frames, increases over time, and moves in a pattern that conforms to bowel (antegrade or retrograde). Fixed activity present from the start is usually a vascular structure such as an aneurysm, varix, or vessel, and activity that waxes and wanes without moving suggests genital blood pool or another non-bowel structure. These features on the dynamic study are what decide whether a focus is a bleed, and SPECT/CT then confirms its anatomic location.",
+      "ref": "s1"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 70-year-old man with obscure GI bleeding has a suspicious focus on planar Tc-99m RBC images. SPECT/CT is added. Compared with planar imaging alone, what is the main diagnostic gain from SPECT/CT?",
+      "options": ["Higher specificity by excluding non-bleeding mimics", "Detection of slower bleeding rates than planar", "Elimination of the need for dynamic imaging", "Lower radiation dose to the patient", "Shorter total examination time"],
+      "answer": 0,
+      "explain": "RBC scintigraphy and CT angiography have similar sensitivity for bleeding, but adding SPECT/CT significantly improves specificity by correlating activity with anatomy and excluding false positives such as vessels, aneurysms, varices, genital activity, and surgical material. SPECT/CT does not replace the dynamic acquisition: whether activity moves over time is still what identifies a bleed. The CT component adds, rather than reduces, radiation dose.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man has had intermittent melena for years with repeatedly negative upper endoscopy and colonoscopy. He is hemodynamically stable and is not bleeding briskly at present. Which feature of Tc-99m RBC scintigraphy makes it particularly useful in this situation?",
+      "options": ["Long imaging window that can capture intermittent bleeding", "Ability to treat the bleeding vessel during the study", "Higher spatial resolution than CT angiography", "No need for patient blood handling or labeling", "Direct visualization of the mucosal surface"],
+      "answer": 0,
+      "explain": "Labeled RBCs stay in the blood pool for hours, so dynamic and delayed imaging can catch low-volume or intermittent bleeding that a short CT angiographic acquisition may miss. This makes the scan valuable for obscure bleeding after inconclusive endoscopy, especially from the small bowel, where SPECT/CT can localize the source for targeted therapy. CT angiography has better spatial resolution but is a snapshot during contrast passage, and neither test treats the bleeding.",
+      "ref": "s1"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 70-year-old man undergoes Tc-99m RBC scintigraphy for hematochezia. The great vessels are poorly seen, background is high, and there is activity in the thyroid and in the stomach from the first frames that does not move. What is the most likely explanation?",
+      "options": ["Poor RBC labeling with free pertechnetate", "Active gastric bleeding", "Hyperthyroidism", "Ectopic gastric mucosa", "Gastroesophageal reflux of swallowed blood"],
+      "answer": 0,
+      "explain": "When red cells are poorly labeled, unbound Tc-99m pertechnetate is taken up by the thyroid, salivary glands, and gastric mucosa and excreted in urine, degrading vascular contrast and creating gastric or bowel activity that can mimic bleeding. Gastric activity accompanied by thyroid uptake and poor blood pool images points to a labeling problem, not a bleed; the study should be interpreted with caution or repeated. Active gastric bleeding would appear as new activity that grows and then moves into the small bowel.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 50-year-old man who recently had small-bowel resection has massive hematochezia. Tc-99m RBC images show a linear band of activity in the right subhepatic region along the course of a surgical drain, separate from a focus near the duodenum. How should the linear subhepatic activity be interpreted?",
+      "options": ["Blood within the surgical drain, not a bowel source", "Active bleeding from the transverse colon", "Normal gallbladder blood pool", "Biliary excretion of the tracer", "Bleeding at the enteric anastomosis"],
+      "answer": 0,
+      "explain": "Postoperative material such as drains, stomas, and vascular grafts can contain labeled blood and mimic intraluminal bleeding; SPECT/CT places the activity inside the drain lumen rather than within bowel. The true source in such a patient must be identified separately (here a focus at the duodenum). Tc-99m RBCs do not undergo biliary excretion, so linear right upper quadrant activity should not be attributed to bile.",
+      "ref": "s2"
+    }
+  ]
+}

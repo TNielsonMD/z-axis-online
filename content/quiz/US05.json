@@ -1,0 +1,108 @@
+{
+  "slot": "US05",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has recurrent right upper quadrant pain after fatty meals. Sagittal ultrasound of the right upper quadrant is shown. What is the most likely diagnosis?",
+      "image": { "src": "4760551/10.1177_1742271X14546181-fig3.webp", "crop": null, "alt": "Sagittal grayscale ultrasound of the gallbladder" },
+      "options": ["Cholelithiasis", "Multiple gallbladder polyps", "Biliary sludge", "Adenomyomatosis", "Emphysematous cholecystitis"],
+      "answer": 0,
+      "explain": "Multiple echogenic foci lie along the dependent gallbladder wall and cast clean posterior acoustic shadows, the defining features of gallstones. Polyps are fixed to the wall, do not shadow and do not move with position, and sludge is echogenic but layers without shadowing. Mobility should still be confirmed by rescanning in decubitus or upright position, because an impacted stone at the neck is the one that causes cholecystitis.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old woman has 2 days of constant right upper quadrant pain, fever and leukocytosis. Gallstones were seen elsewhere in the gallbladder. Sagittal ultrasound is shown. What is the most likely diagnosis?",
+      "image": { "src": "4760551/10.1177_1742271X14546181-fig5.webp", "crop": null, "alt": "Sagittal grayscale ultrasound of the gallbladder" },
+      "options": ["Acute cholecystitis", "Gallbladder wall edema from heart failure", "Gallbladder carcinoma", "Adenomyomatosis", "Physiologically contracted gallbladder"],
+      "answer": 0,
+      "explain": "The gallbladder is distended with a thickened wall and a sliver of pericholecystic fluid; in a febrile patient with gallstones this is acute cholecystitis. Wall thickening alone is nonspecific and also occurs with heart failure, hypoproteinemia, hepatitis and a contracted postprandial gallbladder, but those do not explain fever, a distended lumen and pericholecystic fluid in the setting of stones.",
+      "ref": "s13"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 70-year-old man with untreated right upper quadrant pain for 2 weeks now presents with sepsis. Color Doppler ultrasound of the liver adjacent to the gallbladder fossa is shown. Which complication does the lesion indicated by the arrow most likely represent?",
+      "image": { "src": "4760551/10.1177_1742271X14546181-fig6.webp", "crop": null, "alt": "Color Doppler ultrasound of the liver" },
+      "options": ["Gallbladder perforation with hepatic abscess", "Choledocholithiasis with cholangitis", "Portal vein thrombosis", "Hemorrhagic hepatic cyst", "Hepatic infarction"],
+      "answer": 0,
+      "explain": "A complex, ill-defined hypoechoic collection with internal debris and peripheral flow next to the gallbladder fossa in a septic patient is a hepatic abscess, a known end point when acute cholecystitis is left untreated and the gallbladder perforates. The color flow is in the portal vein and around the collection, not inside it, which argues against a vascular cause such as portal vein thrombosis.",
+      "ref": "s13"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 62-year-old woman has jaundice and right upper quadrant pain. Oblique ultrasound through the porta hepatis with color Doppler is shown; the caliper measurement across the tubular structure is 9 mm. What does the arrow indicate?",
+      "image": { "src": "4760551/10.1177_1742271X14546181-fig7.webp", "crop": [0, 0, 1, 0.93], "alt": "Oblique color Doppler ultrasound of the porta hepatis" },
+      "options": ["Dilated common bile duct", "Normal-caliber common bile duct", "Main portal vein", "Hepatic artery aneurysm", "Inferior vena cava"],
+      "answer": 0,
+      "explain": "The anechoic tube anterior to the portal vein has no color signal, because bile flows too slowly to produce Doppler shift, so it is the common bile duct. Measured inner wall to inner wall where the hepatic artery crosses, a caliber over 7 mm is dilated and implies an obstructing stone, stricture or mass downstream. The color-filled vessel beneath it is the portal vein, not the duct.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 66-year-old man has painless jaundice and weight loss. Color Doppler ultrasound of the liver is shown. What do the arrows indicate?",
+      "image": { "src": "4760551/10.1177_1742271X14546181-fig8.webp", "crop": null, "alt": "Color Doppler ultrasound of the liver" },
+      "options": ["Dilated intrahepatic bile ducts", "Portal vein branches", "Hepatic veins", "Pneumobilia", "Hepatic artery branches"],
+      "answer": 0,
+      "explain": "The arrows mark anechoic tubular channels running alongside the color-filled portal veins with no Doppler signal of their own, the parallel-channel appearance of dilated intrahepatic bile ducts. Ducts are dilated when they exceed 2 mm or 40% of the adjacent portal vein diameter. Color Doppler is the quickest way to separate ducts (no flow) from vessels, and pneumobilia would be echogenic with dirty shadowing rather than anechoic.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old woman with vague epigastric discomfort is scanned in the emergency department 1 hour after lunch. She has no focal tenderness over the gallbladder. Sagittal ultrasound is shown. What is the best interpretation of the gallbladder wall indicated by the arrow?",
+      "image": { "src": "4760551/10.1177_1742271X14546181-fig9.webp", "crop": null, "alt": "Sagittal grayscale ultrasound of the right upper quadrant" },
+      "options": ["Physiologically contracted gallbladder", "Acute cholecystitis", "Gallbladder carcinoma", "Porcelain gallbladder", "Adenomyomatosis"],
+      "answer": 0,
+      "explain": "A small, collapsed gallbladder with a thick-looking wall in a recently fed patient is normal postprandial contraction. Contraction makes the wall look thickened, so wall thickness should not be used alone to diagnose cholecystitis; without stones, a distended lumen or a sonographic Murphy sign, acute cholecystitis is unlikely. The pitfall is calling this inflammation, or mistaking the collapsed gallbladder for bowel.",
+      "ref": "s16"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 50-year-old man has right upper quadrant ultrasound for intermittent pain. A small nonshadowing echogenic focus is attached to the gallbladder wall (arrow). What is the most likely cause of the posterior shadows marked by the asterisks?",
+      "image": { "src": "4760551/10.1177_1742271X14546181-fig10.webp", "crop": null, "alt": "Transverse grayscale ultrasound of the gallbladder" },
+      "options": ["Edge (refraction) artifact", "Gallstones in the gallbladder neck", "Bowel gas in the duodenum", "Porcelain gallbladder calcification", "Reverberation artifact"],
+      "answer": 0,
+      "explain": "The shadows arise from the curved lateral margins of the gallbladder, where the beam is refracted, producing edge artifact rather than shadowing from a stone. Edge shadows are a common false positive, especially at the gallbladder neck, so a stone should be called only when a discrete echogenic focus sits at the origin of the shadow. Here the only intraluminal focus is a nondependent polyp, which does not shadow.",
+      "ref": "s22"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old woman has right upper quadrant pain and fever. Ultrasound shows a gallbladder wall measuring 4 mm. Which combination of findings is the primary sonographic basis for diagnosing acute calculous cholecystitis?",
+      "options": ["Gallstones and a sonographic Murphy sign", "Wall thickening and pericholecystic fluid", "Gallbladder distension and sludge", "Wall thickening and a dilated common bile duct", "Pericholecystic fluid and gallbladder distension"],
+      "answer": 0,
+      "explain": "Gallstones combined with a sonographic Murphy sign (maximal tenderness when the probe presses directly on the gallbladder) are the primary criteria; nearly all patients with acute cholecystitis have stones. Wall thickening over 3 mm, distension and pericholecystic fluid are secondary signs that support the diagnosis but are each nonspecific. Wall thickening in particular is seen with heart failure, hypoproteinemia, hepatitis, adenomyomatosis and carcinoma.",
+      "ref": "s13"
+    },
+    {
+      "kind": "physics",
+      "stem": "During right upper quadrant ultrasound, several tiny echogenic foci are seen in the dependent gallbladder but no shadowing is visible. Which adjustment would best help demonstrate acoustic shadowing from small stones?",
+      "options": ["Turn off spatial compounding and increase transducer frequency", "Turn on spatial compounding and lower transducer frequency", "Increase overall gain and widen the focal zone", "Lower the frame rate and switch off tissue harmonics", "Apply color Doppler with a high velocity scale"],
+      "answer": 0,
+      "explain": "Spatial compounding averages beams from several angles and fills in shadows, so switching it off sharpens the shadow behind a small stone; raising the frequency narrows the beam so a small stone blocks a larger part of it. Stones under about 5 mm may not shadow at all but remain echogenic. Increasing gain tends to fill in the shadow rather than reveal it.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 47-year-old woman has a 6-mm echogenic focus in the gallbladder that stays on the nondependent anterior wall when she is turned into left lateral decubitus position. It shows a comet-tail artifact and no acoustic shadow. What is the most likely diagnosis?",
+      "options": ["Cholesterol polyp", "Mobile gallstone", "Tumefactive sludge", "Emphysematous cholecystitis", "Porcelain gallbladder"],
+      "answer": 0,
+      "explain": "A focus that is fixed to the wall, does not fall to the dependent side with repositioning and does not shadow is a polyp; cholesterol polyps and adenomyomatosis characteristically produce comet-tail artifact. Gallstones roll to the dependent wall and shadow, and sludge layers dependently. Mobility testing is the key step whenever an echogenic focus is seen.",
+      "ref": "s17"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 68-year-old woman has biliary colic. Ultrasound of the gallbladder fossa shows a curved echogenic line with a thin hypoechoic band beneath it, a second bright curved echo, and a dense clean shadow that obscures everything behind it. No fluid-filled gallbladder lumen is identified. What is the most likely explanation?",
+      "options": ["Contracted gallbladder filled with stones", "Gas-filled duodenum", "Pneumobilia", "Porcelain gallbladder", "Prior cholecystectomy"],
+      "answer": 0,
+      "explain": "This is the wall-echo-shadow (WES) complex: the gallbladder wall, a thin rim of bile, the echogenic front of stones and a dense posterior shadow, seen when a contracted gallbladder is packed with stones. Its pitfall is mistaking it for gas-filled duodenum, which gives a dirty, reverberating shadow and changes with peristalsis, or missing the gallbladder entirely. Scanning in several planes and repositioning the patient helps separate the wall from the stones.",
+      "ref": "s18"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old man is in the intensive care unit on total parenteral nutrition after extensive burns. He develops fever and right upper quadrant tenderness. Ultrasound shows a distended gallbladder with wall thickening and pericholecystic fluid but no gallstones. What is the most likely diagnosis?",
+      "options": ["Acalculous cholecystitis", "Choledocholithiasis", "Gallbladder carcinoma", "Hepatic abscess", "Adenomyomatosis"],
+      "answer": 0,
+      "explain": "Acalculous cholecystitis occurs in critically ill patients, especially after burns or major multisystem trauma and with total parenteral nutrition or sepsis. Because the primary criterion (gallstones) is absent, the diagnosis needs a high index of suspicion and rests on secondary signs and the clinical setting. Choledocholithiasis would need a stone or a dilated duct, which are not described.",
+      "ref": "s19"
+    }
+  ]
+}

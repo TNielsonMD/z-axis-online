@@ -1,0 +1,140 @@
+{
+ "slot": "PL07",
+ "questions": [
+  {
+   "id": "PHY03-005",
+   "kind": "regulation",
+   "topic": "Tissue weighting factors",
+   "stem": "A radiation safety officer calculates a technologist's total effective dose equivalent (TEDE) to compare with the NRC annual limit of 5 rem. Which tissue weighting factors does the NRC rule specify?",
+   "options": [
+    "ICRP 103 (2007) factors, with breast 0.12 and gonads 0.08",
+    "ICRP 60 (1990) factors, with breast 0.05 and gonads 0.20",
+    "ICRP 26 (1977) factors, with breast 0.15 and gonads 0.25",
+    "Factors chosen by each licensee from any ICRP publication"
+   ],
+   "answer": 2,
+   "explain": "10 CFR 20.1003 lists the ICRP 26 weights and defines TEDE with them; the NRC abandoned its plan to adopt ICRP 103 values. Published effective doses of imaging examinations use ICRP 103, which is why the two can differ.",
+   "ref": "s3-7-1"
+  },
+  {
+   "id": "PHY03-017",
+   "kind": "calculation",
+   "topic": "Radiation weighting factors",
+   "stem": "During a spill cleanup, a worker's hand receives 2 mGy from gamma rays and 0.2 mGy from alpha particles. What is the equivalent dose to the hand?",
+   "options": [
+    "2.2 mSv",
+    "4.0 mSv",
+    "6.0 mSv",
+    "44 mSv"
+   ],
+   "answer": 2,
+   "explain": "H = Σ wR × D = (1 × 2) + (20 × 0.2) = 2 + 4 = 6 mSv. 2.2 mSv ignores weighting, 4.0 mSv drops the gamma component, and 44 mSv applies 20 to the total absorbed dose.",
+   "ref": "s3-6-1"
+  },
+  {
+   "id": "PHY03-018",
+   "kind": "numbers",
+   "topic": "Radiation weighting factors",
+   "stem": "In ICRP Publication 103, what is the radiation weighting factor for protons?",
+   "options": [
+    "2",
+    "1",
+    "5",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "ICRP 103 assigns wR = 2 to protons. ICRP 60 had used 5; 1 applies to photons and electrons, and 20 to alpha particles and heavy ions.",
+   "ref": "s3-6-1"
+  },
+  {
+   "id": "PHY03-019",
+   "kind": "scenario",
+   "topic": "Sievert",
+   "stem": "An F-18 FDG study delivers an estimated absorbed dose of 12 mGy to the bladder wall from positrons and annihilation photons. What is the equivalent dose to the bladder wall?",
+   "options": [
+    "1.2 mSv",
+    "24 mSv",
+    "240 mSv",
+    "12 mSv"
+   ],
+   "answer": 3,
+   "explain": "Photons, positrons and electrons all have wR = 1, so the equivalent dose in mSv equals the absorbed dose in mGy. Doubling for two particle types or using 20 confuses these radiations with alpha particles.",
+   "ref": "s3-6-1"
+  },
+  {
+   "id": "PHY03-020",
+   "kind": "numbers",
+   "topic": "Rem",
+   "stem": "The NRC annual occupational limit for the lens of the eye is written as 15 rem. What is this in SI units?",
+   "options": [
+    "15 mSv",
+    "1.5 Sv",
+    "15 Sv",
+    "150 mSv"
+   ],
+   "answer": 3,
+   "explain": "1 rem = 10 mSv, so 15 rem = 150 mSv (0.15 Sv). 15 mSv treats rem as mSv; 1.5 and 15 Sv overstate it by 10 and 100 times.",
+   "ref": "s3-6-3"
+  },
+  {
+   "id": "PHY03-021",
+   "kind": "calculation",
+   "topic": "Tissue weighting factors",
+   "stem": "A neck procedure gives equivalent doses of 20 mSv to the thyroid and 5 mSv to the esophagus, with negligible dose elsewhere. Using ICRP 103 weighting factors (0.04 for each organ), what is the effective dose?",
+   "options": [
+    "0.8 mSv",
+    "1.25 mSv",
+    "1.0 mSv",
+    "25 mSv"
+   ],
+   "answer": 2,
+   "explain": "E = Σ wT × HT = 0.04 × 20 + 0.04 × 5 = 0.8 + 0.2 = 1.0 mSv. 0.8 mSv omits the esophagus, 1.25 mSv uses the older ICRP 60 weight of 0.05, and 25 mSv simply adds the organ doses as if each weight were 1.",
+   "ref": "s3-7-1"
+  },
+  {
+   "id": "PHY03-022",
+   "kind": "concept",
+   "topic": "Tissue weighting factors",
+   "stem": "Which change in tissue weighting factors did ICRP 103 make compared with ICRP 60?",
+   "options": [
+    "Breast fell from 0.12 to 0.05 and gonads rose from 0.08 to 0.20",
+    "Breast rose from 0.05 to 0.12 and gonads fell from 0.20 to 0.08",
+    "Thyroid rose from 0.04 to 0.12 and lung fell to 0.05",
+    "All tissues were set to equal weights summing to 1"
+   ],
+   "answer": 1,
+   "explain": "ICRP 103 raised breast to 0.12 on newer cancer incidence data and lowered gonads to 0.08 because heritable risk was revised down. Thyroid went from 0.05 to 0.04 and lung stayed at 0.12.",
+   "ref": "s3-7-1"
+  },
+  {
+   "id": "PHY03-023",
+   "kind": "scenario",
+   "topic": "Effective dose",
+   "stem": "For which task is effective dose the appropriate quantity?",
+   "options": [
+    "Estimating the lifetime cancer risk of a specific 6-year-old girl after abdominal CT",
+    "Comparing the radiation burden of a CT pulmonary angiogram protocol with a V/Q scan protocol",
+    "Predicting whether skin erythema will follow a long embolization",
+    "Estimating the dose to a 10-week embryo from a pelvic CT"
+   ],
+   "answer": 1,
+   "explain": "Effective dose is designed to compare exposures of different body regions and modalities for a reference person. Individual risk needs organ doses with age- and sex-specific models, skin injury needs absorbed skin dose, and the embryo needs its own absorbed dose.",
+   "ref": "s3-7-uses"
+  },
+  {
+   "id": "PHY03-024",
+   "kind": "calculation",
+   "topic": "Effective dose",
+   "stem": "An adult chest CT reports a DLP of 500 mGy·cm. Using a k-factor of 0.014 mSv/(mGy·cm), what is the estimated effective dose?",
+   "options": [
+    "0.7 mSv",
+    "70 mSv",
+    "35 mSv",
+    "7.0 mSv"
+   ],
+   "answer": 3,
+   "explain": "E ≈ DLP × k = 500 × 0.014 = 7.0 mSv. 0.7 and 70 mSv are decimal-point slips, and 35 mSv uses a factor five times too large (0.07).",
+   "ref": "s3-7-estimating"
+  }
+ ]
+}

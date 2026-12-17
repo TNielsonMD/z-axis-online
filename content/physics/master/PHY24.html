@@ -1,0 +1,213 @@
+<section><h2 id="s11-3">11.3 Image Characteristics and Artifacts</h2>
+<p>This chapter closes the CT module: what limits image quality, where artifacts come from and how to remove them, how images are displayed, and how dose is described, benchmarked, monitored and regulated. Hardware and reconstruction are in Chapter 22; protocols, tube current modulation and centering are in Chapter 23. Dose descriptors and artifact recognition are among the most tested CT topics on the Core exam.</p>
+
+<section><h3 id="s11-3-1">11.3.1 Spatial, Contrast, and Temporal Resolution</h3>
+<h4 id="s11-3-1-spatial">Spatial resolution</h4>
+<p>In-plane resolution is set by the weakest of the focal spot, the detector element width at isocenter (about 0.5–0.625 mm), the number of views, the kernel and the pixel size. <strong>Pixel size = display field of view ÷ matrix</strong> (usually 512): a 50 cm field gives 0.98 mm pixels, a 25 cm field 0.49 mm. Small structures such as the inner ear are therefore reconstructed with a small field and a sharp kernel (<a class="xref" href="#ref-16">16</a>).</p>
+<p>Along z, resolution follows the row width and reconstructed thickness; 0.5–0.625 mm rows give nearly <strong>isotropic voxels</strong>, so reformats are as sharp as axial images. Body kernels resolve roughly 5–8 line pairs per centimeter (lp/cm) and bone kernels more; ultra-high-resolution and photon-counting scanners reach 0.2 mm sections. Digital radiography still resolves several times finer detail, about 2.5–3.5 lp/mm (<a class="xref" href="#ref-16">16</a>).</p>
+<h4 id="s11-3-1-contrast">Contrast resolution</h4>
+<p>CT wins on <strong>low-contrast resolution</strong>. A slice free of overlying anatomy, with little scatter, separates tissues differing by a few HU (a few tenths of a percent), such as gray and white matter; a radiograph needs several percent. Low-contrast detectability is noise-limited, so it depends on dose, slice thickness, kernel and patient size. The ACR phantom tests it with 0.6% (6 HU) rods 2–6 mm in diameter (<a class="xref" href="#ref-11">11</a>).</p>
+<h4 id="s11-3-1-temporal">Temporal resolution</h4>
+<p>Temporal resolution is the time span of data in one image. A single-source scanner needs a little over half a rotation (180° plus the fan angle), so roughly half the rotation time: about 140–160 ms at 0.28 s rotation. Dual-source scanners need about a quarter rotation, about 66 ms at 0.25 s (Chapter 22).</p>
+<p class="callout"><strong>Exam point.</strong> Halving the display FOV with a 512 matrix halves pixel size and can sharpen the image without changing dose. CT beats radiography on contrast resolution and loses on spatial resolution.</p>
+</section>
+
+<section><h3 id="s11-3-2">11.3.2 SNR and CNR</h3>
+<p>CT <strong>noise</strong> is the standard deviation (σ) of CT numbers in a uniform region. It is mostly quantum mottle, so σ ∝ 1/√(detected photons) (Chapter 6):</p>
+<ul>
+<li>Doubling mAs doubles dose and divides σ by √2; quadrupling mAs halves σ.</li>
+<li>Halving the slice thickness at the same dose multiplies σ by √2.</li>
+<li>Sharper kernels and smaller pixels raise noise steeply: halving both the pixel size and the kernel's resolution limit at constant dose raises σ about 2<sup>3/2</sup> ≈ 2.8-fold (<a class="xref" href="#ref-16">16</a>).</li>
+<li>About every extra 4 cm of soft tissue halves transmission, so mAs must roughly double to hold noise.</li>
+</ul>
+<p><strong>Contrast-to-noise ratio</strong> is CNR = (CT<sub>lesion</sub> − CT<sub>background</sub>) / σ. A liver lesion 20 HU below parenchyma with σ = 10 HU has CNR 2.0; halve the dose and σ ≈ 14 HU, CNR ≈ 1.4. SNR (mean/σ) is of little use in CT because water is 0 HU.</p>
+<p>Contrast can also be raised. Lower kV moves the spectrum toward iodine's K-edge (33.2 keV): Nagayama et al cite iodine attenuation about 25% higher at 100 kV and 70% higher at 80 kV than at 120 kV, often preserving CNR at lower dose in small patients (<a class="xref" href="#ref-4">4</a>). Fat and muscle change little with kV.</p>
+<p>Iterative and deep-learning reconstruction lower σ, but strong iterative settings alter <strong>noise texture</strong> (blotchy, "plastic"), and subtle low-contrast detection in liver, pancreas or brain can worsen even when CNR is maintained, so dose should be cut in small steps (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-4">4</a>).</p>
+</section>
+
+<section><h3 id="s11-3-3">11.3.3 Artifacts and Mitigation</h3>
+<p>An artifact is a systematic error in CT numbers. Filtered back-projection assumes a monoenergetic beam, complete and consistent projections, a still patient and a calibrated detector; most artifacts break one of these. Inconsistent projections make streaks; one channel wrong at every angle makes a ring (<a class="xref" href="#ref-2">2</a>). <a class="xref" href="#x-phy24-t1">Table 24.1</a> summarizes them.</p>
+<figure class="tbl" id="x-phy24-t1"><figcaption><b class="cap-label">Table 24.1.</b> <span class="cap-title">Common CT artifacts</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Artifact</th><th>Appearance</th><th>Cause</th><th>Remedies</th></tr></thead>
+<tbody>
+<tr><td>Beam hardening</td><td>Cupping; dark bands between bones; cyst pseudoenhancement</td><td>Soft photons removed along dense paths</td><td>Correction software, higher kV, high-keV images, gantry tilt</td></tr>
+<tr><td>Metal</td><td>Dark and bright radiating streaks</td><td>Photon starvation, hardening, scatter, edge effects</td><td>MAR, higher kV and mAs, thin channels, high-keV images</td></tr>
+<tr><td>Photon starvation</td><td>Noisy horizontal streaks, shoulders or pelvis</td><td>Too few photons on long paths</td><td>Angular modulation, arms up, iterative reconstruction</td></tr>
+<tr><td>Partial volume</td><td>Blurred edges, false filling defects</td><td>Tissues averaged in a voxel</td><td>Thinner slices</td></tr>
+<tr><td>Motion</td><td>Streaks, blur, double contours</td><td>Movement during the data window</td><td>Breath-hold, faster scan, gating</td></tr>
+<tr><td>Truncation</td><td>Bright edge crescent</td><td>Anatomy outside the 50 cm scan field</td><td>Arms up, centering, extended-FOV reconstruction</td></tr>
+<tr><td>Ring</td><td>Circles about isocenter</td><td>Miscalibrated detector element</td><td>Air calibration, service</td></tr>
+<tr><td>Aliasing</td><td>Fine streaks from sharp edges</td><td>Too few views or rays</td><td>More views, flying focal spot</td></tr>
+<tr><td>Windmill</td><td>Rotating spokes near dense objects</td><td>Helical z-undersampling</td><td>Lower pitch, z-flying focal spot</td></tr>
+<tr><td>Cone beam</td><td>Streaks at z edges of wide axial scans</td><td>Oblique rays to outer rows</td><td>Cone-beam reconstruction, helical mode</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Synthesized from <a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-3">3</a> and <a class="xref" href="#ref-16">16</a>.</p></div>
+</figure>
+
+<h4 id="s11-3-3-1">11.3.3.1 Patient-Related (Motion, Metal, etc.)</h4>
+<p><strong>Beam hardening.</strong> As the polyenergetic beam crosses the patient, soft photons are absorbed first, the mean energy rises and the effective attenuation coefficient falls (<a class="xref" href="#x-phy24-d1">Figure 24.1</a>a). Central rays harden most, so the center reads low: <strong>cupping</strong> (<a class="xref" href="#x-phy24-d1">Figure 24.1</a>b). Rays crossing two dense objects harden most, giving dark bands, classically between the petrous bones across the posterior fossa. Calibration and the bow-tie filter correct water hardening; bone is corrected iteratively; tilting the gantry or flexing the neck moves the bands out of the posterior fossa (<a class="xref" href="#ref-2">2</a>). Beam hardening also causes <strong>pseudoenhancement</strong> of small renal cysts in enhancing parenchyma, reduced on monoenergetic images of 80 keV or more (<a class="xref" href="#ref-3">3</a>).</p>
+<figure class="fig" id="x-phy24-d1"><img src="/physics/img/PHY24-d1.svg" width="880" height="410" alt="Left: relative photon spectra of a filtered 120 kV beam entering the patient and after 20 cm of water, the transmitted spectrum shifted to higher energy with tungsten K lines near 59 and 67 keV. Right: CT number profile across a 30 cm water phantom, dipping to about minus 28 HU at the center without correction and flat at 0 HU with correction"><figcaption><b class="cap-label">Figure 24.1.</b> <span class="cap-p"><strong>Beam hardening.</strong> (a) Simple model of a 120 kV spectrum, peaks normalized: water removes low-energy photons first, so the mean energy rises. (b) Central rays are hardened most, so an uncorrected water phantom shows a central "cup"; correction flattens it. Shapes are illustrative.</span></figcaption></figure>
+<p><strong>Metal.</strong> Implants combine photon starvation, severe hardening, scatter and nonlinear partial volume at edges that cover part of a channel (<a class="xref" href="#x-phy24-p1">Figure 24.2</a>). Remedies: higher kV and mAs, thin channels, a metal artifact reduction (MAR) algorithm that corrects the corrupted projections, and, with dual-energy data, high-energy virtual monoenergetic images (about 108–149 keV) (<a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-3">3</a>). High keV reduces hardening but not photon starvation, and helps titanium more than cobalt-chrome. MAR can invent or erase structures next to metal, so review the uncorrected images too.</p>
+<figure class="fig" id="x-phy24-p1"><img src="/api/img?k=phys/PHY24-p1.webp" width="486" height="500" alt="Axial CT image at the level of the mandible with bright and dark streaks radiating from dental fillings and from metal hardware in the left neck"><figcaption><b class="cap-label">Figure 24.2.</b> <span class="cap-p"><strong>Metal streaks.</strong> Dark and bright streaks spread from dental amalgam and metal in the left neck (arrow). <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 6.</span></span></figcaption></figure>
+<p><strong>Photon starvation</strong> without metal occurs across the shoulders and pelvis, where long lateral paths give noisy horizontal streaks; angular tube current modulation, a higher mA ceiling, arms up and iterative reconstruction help (<a class="xref" href="#ref-2">2</a>). <strong>Partial volume averaging</strong> can make a small pulmonary artery branch look occluded on 3 mm sections but normal on 1.5 mm (<a class="xref" href="#ref-2">2</a>). <strong>Motion</strong> gives streaks, blur and double contours; use breath-hold coaching, faster rotation, wider coverage, ECG gating, or another cardiac phase. Peristalsis streaks can mimic perforation or bleeding (<a class="xref" href="#ref-3">3</a>).</p>
+<p><strong>Truncation.</strong> Tissue outside the 50 cm scan field attenuates some projections but is not reconstructed, giving a bright crescent and wrong CT numbers at the edge. The outer 2 cm of a 50 cm field is about 15% of its area, enough to hide hernias or catheters (<a class="xref" href="#ref-3">3</a>). Arms up and centering prevent it; extended-FOV reconstruction estimates the missing data; changing the display FOV does nothing (<a class="xref" href="#ref-2">2</a>).</p>
+
+<h4 id="s11-3-3-2">11.3.3.2 Scanner-Related Artifacts</h4>
+<p><strong>Rings</strong> belong to third-generation geometry: each element always samples rays at one distance from isocenter, so a miscalibrated element writes its error onto a circle (<a class="xref" href="#x-phy24-p2">Figure 24.3</a>). Axial scans show full rings; helical scans show partial rings and a helix on 3D renderings. Causes are a drifting element, very low dose or contrast on the detector cover; the fix is an <strong>air calibration</strong> or service (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy24-p2"><img src="/api/img?k=phys/PHY24-p2.webp" width="1000" height="257" alt="Three axial CT images with concentric ring artifacts: rings over the heart and aorta, a faint ring in the pelvis, and a bright arc in the liver"><figcaption><b class="cap-label">Figure 24.3.</b> <span class="cap-p"><strong>Ring artifacts</strong> (arrows) from (a) a miscalibrated detector, (b) insufficient dose and (c) contrast on the detector cover. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 14.</span></span></figcaption></figure>
+<p><strong>Undersampling.</strong> Too few views per rotation (view aliasing) or too coarse ray spacing (ray aliasing) produce fine streaks from sharp dense edges. More views, a quarter-detector offset and the flying focal spot help. In helical multidetector scanning, several rows cross the image plane each rotation and dense objects changing rapidly along z are undersampled, giving a <strong>windmill</strong> of spokes that rotates from slice to slice (<a class="xref" href="#x-phy24-p3">Figure 24.4</a>); lower pitch, a z-flying focal spot or axial mode reduce it (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy24-p3"><img src="/api/img?k=phys/PHY24-p3.webp" width="658" height="603" alt="Axial CT image through the face and skull base with regular, evenly spaced streaks radiating from small dense foci"><figcaption><b class="cap-label">Figure 24.4.</b> <span class="cap-p"><strong>Windmill artifact.</strong> Spokes of alternating bright and dark streaks fan out from small dense foci (arrow); on neighboring sections the pattern turns. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 16.</span></span></figcaption></figure>
+<p><strong>Cone-beam artifacts</strong> affect the z edges of wide (8–16 cm) axial scans, where rays are oblique to the image plane. Dual-energy material maps add pitfalls such as false iodine from noise (<a class="xref" href="#ref-3">3</a>).</p>
+<p class="callout"><strong>Exam point.</strong> Ring = detector calibration; metal streaks = higher kV, MAR, high-keV images; cupping and dark bands between bones = beam hardening; bright edge crescent in a large patient = truncation outside the 50 cm scan field.</p>
+</section>
+
+<section><h3 id="s11-3-4">11.3.4 Image Processing and Image Display</h3>
+<p>CT numbers are stored as 12-bit integers (4096 values, typically −1024 to +3071 HU), far more than a display shows at once, so they pass through a look-up table and are often reformatted (Chapter 7).</p>
+<h4 id="s11-3-4-1">11.3.4.1 Window and Level Control</h4>
+<p><strong>Window width</strong> (W) is the range of CT numbers spread over the gray scale; <strong>level</strong> (L) is its center. Below L − W/2 is black, above L + W/2 white (<a class="xref" href="#x-phy24-d4">Figure 24.5</a>). W 400, L 40 shows −160 to +240 HU; a brain window of W 80, L 40 shows 0 to +80 HU, so a 10 HU gray–white difference spans an eighth of the gray scale. Narrowing W raises displayed contrast and apparent noise; raising L darkens the image.</p>
+<figure class="fig" id="x-phy24-d4"><img src="/physics/img/PHY24-d4.svg" width="820" height="430" alt="Graph of displayed gray level versus CT number for lung, soft tissue and brain windows; each is black below its window, rises linearly across it and is white above it"><figcaption><b class="cap-label">Figure 24.5.</b> <span class="cap-p"><strong>Window and level.</strong> Each window is a ramp from black to white centered on the level: steep for brain (W 80), shallow for lung (W 1500, L −600).</span></figcaption></figure>
+<p>Windowing changes no CT number and no dose, but it changes apparent size: bright objects saturated by a narrow window look too big (<strong>blooming</strong>), overstating calcified stenoses and stents. A wider, higher window, a sharper kernel and thin sections reduce it (<a class="xref" href="#x-phy24-p4">Figure 24.6</a>) (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy24-p4"><img src="/api/img?k=phys/PHY24-p4.webp" width="777" height="545" alt="Three pairs of coronary CT angiography images of a circumferentially calcified artery shown at window width and level 800 and 350, 1000 and 500, and 1650 and 750 HU, the calcified ring appearing smaller as the window widens"><figcaption><b class="cap-label">Figure 24.6.</b> <span class="cap-p"><strong>Blooming depends on the window.</strong> A calcified coronary segment (arrows) shrinks as W/L widens from 800/350 to 1650/750 HU. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 15.</span></span></figcaption></figure>
+<h4 id="s11-3-4-2">11.3.4.2 Multi-planar Reconstruction (MPR)</h4>
+<p>MPR resamples the volume into coronal, sagittal, oblique or curved planes. Build it from thin, overlapping axial images (interval about half the thickness); thick non-overlapping sources produce <strong>stair-step</strong> edges on sloping surfaces such as the diaphragm (<a class="xref" href="#ref-2">2</a>). Thick MPR slabs reduce noise.</p>
+<h4 id="s11-3-4-3">11.3.4.3 Maximum Intensity Projection (MIP)</h4>
+<p>A MIP shows the brightest voxel along each ray through a slab, making contrast-filled vessels and lung nodules stand out. Depth is lost, and wall calcium or a stent can hide a stenosis because the brightest voxel wins. A minimum intensity projection (MinIP) shows airways and air trapping.</p>
+<h4 id="s11-3-4-4">11.3.4.4 3D Volume and Surface Rendering</h4>
+<p>Surface rendering keeps voxels above a threshold and shades the surface; a poor threshold can create or erase a stenosis. Volume rendering assigns every voxel opacity and color by CT number and keeps more information. Both serve communication and planning; diagnosis uses axial images and MPRs.</p>
+<h4 id="s11-3-4-5">11.3.4.5 Overlays (Dual Energy and Perfusion)</h4>
+<p>Iodine, urate and perfusion maps (blood flow, blood volume, mean transit time) are often shown in color over gray-scale images. Color overlays are qualitative: a standard PACS cannot measure iodine on them (<a class="xref" href="#ref-3">3</a>). Noise and beam hardening create false color, so confirm on conventional images.</p>
+<h4 id="s11-3-4-6">11.3.4.6 Virtual Fly Through</h4>
+<p>Perspective rendering from inside a lumen gives an endoscopic view, mainly for CT colonography. Folds and stool can mimic polyps, so it is paired with 2D review.</p>
+</section>
+</section>
+
+<section><h2 id="s11-4">11.4 Safety, Quality Management, and Regulatory Issues</h2>
+<p>Dose quantities come first, then the programs that keep dose and quality under control.</p>
+<section><h3 id="s11-4-1">11.4.1 Dose Descriptors</h3>
+<p>CTDI<sub>vol</sub> and DLP are measured on standard phantoms; SSDE, organ dose and effective dose are patient estimates derived from them. CTDI<sub>vol</sub> and DLP describe <strong>scanner output</strong> in a plastic cylinder, not the dose to a particular patient (<a class="xref" href="#ref-1">1</a>).</p>
+<h4 id="s11-4-1-1">11.4.1.1 CT Dose Indices</h4>
+<p>Measurements use polymethyl methacrylate (PMMA) cylinders, 16 cm (<strong>head</strong>) and 32 cm (<strong>body</strong>), with holes at the center and 1 cm below the surface (<a class="xref" href="#x-phy24-d2">Figure 24.7</a>). A 100 mm pencil ion chamber integrates the dose profile of one axial rotation, including scatter tails; dividing by the nominal beam width (N × T) gives <strong>CTDI<sub>100</sub></strong> (<a class="xref" href="#ref-6">6</a>).</p>
+<p>Dose is higher at the periphery, so <strong>CTDI<sub>w</sub> = ⅓ CTDI<sub>100,center</sub> + ⅔ CTDI<sub>100,periphery</sub></strong>, and for helical scans <strong>CTDI<sub>vol</sub> = CTDI<sub>w</sub> / pitch</strong>. With center 9 and periphery 18 mGy, CTDI<sub>w</sub> = 15 mGy; at pitch 1.5, CTDI<sub>vol</sub> = 10 mGy. Scanners that hold "effective mAs" constant raise mA with pitch, so their CTDI<sub>vol</sub> does not fall (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy24-d2"><img src="/physics/img/PHY24-d2.svg" width="880" height="480" alt="Left: cross-sections of the 16 cm head and 32 cm body PMMA phantoms with a central hole and four peripheral holes. Right: flow chart from CTDI100 to CTDIw, CTDIvol, DLP, effective dose and SSDE with a worked example"><figcaption><b class="cap-label">Figure 24.7.</b> <span class="cap-p"><strong>From CTDI to DLP.</strong> (a) Phantoms with central (C) and peripheral (P) chamber positions. (b) Worked chain for a 40 cm abdomen–pelvis scan: CTDI<sub>vol</sub> 10 mGy, DLP 400 mGy·cm, effective dose about 6 mSv, SSDE 12.3 mGy for a 30 cm patient.</span></figcaption></figure>
+<ul>
+<li>CTDI<sub>vol</sub> is independent of scan length: scanning twice as far doubles DLP, not CTDI<sub>vol</sub>.</li>
+<li>The same technique gives about 2–2.5 times higher CTDI<sub>vol</sub> in the 16 cm phantom than in the 32 cm phantom. Heads are reported in 16 cm, adult bodies in 32 cm; for pediatric bodies it depends on the vendor, so check (<a class="xref" href="#ref-14">14</a>).</li>
+<li>The 100 mm chamber misses scatter from beams wider than about 40 mm; the IEC standard specifies a correction.</li>
+<li>For repeated scans of one slab (brain perfusion), displayed CTDI<sub>vol</sub> is cumulative over the repeats, typically a few hundred mGy.</li>
+</ul>
+<h4 id="s11-4-1-2">11.4.1.2 Dose-Length Product (DLP)</h4>
+<p><strong>DLP = CTDI<sub>vol</sub> × irradiated length</strong> (mGy·cm), summed over series for the exam. CTDI<sub>vol</sub> 10 mGy over 40 cm gives 400 mGy·cm; a 20 cm delayed phase at the same CTDI<sub>vol</sub> adds 200. Helical <strong>overranging</strong> irradiates extra tissue at each end, proportionally more for short scans; adaptive collimators block part of it (<a class="xref" href="#ref-1">1</a>). Limiting scan range is the simplest DLP reduction.</p>
+<h4 id="s11-4-1-3">11.4.1.3 Organ Dose</h4>
+<p>Organ doses (mGy) feed risk models. They are estimated by Monte Carlo simulation on size-matched computational phantoms, including tube current modulation, for pregnant patients and research. Single-phase abdomen–pelvis CT typically gives the conceptus 10–25 mGy (<a class="xref" href="#ref-18">18</a>).</p>
+<h4 id="s11-4-1-4">11.4.1.4 Size-Specific Dose Estimate (SSDE)</h4>
+<p>For the same output, a small patient absorbs more dose than the 32 cm phantom and a large patient less. AAPM Report 204 corrects for this: <strong>SSDE = f × CTDI<sub>vol</sub>(32 cm)</strong>, with f from the <strong>effective diameter</strong>, √(AP × lateral) (<a class="xref" href="#ref-7">7</a>). Report 220 prefers the <strong>water-equivalent diameter</strong>, computed from CT numbers and area on the images, because it accounts for low-density lung (<a class="xref" href="#ref-8">8</a>).</p>
+<p>The factor falls with size (<a class="xref" href="#x-phy24-d3">Figure 24.8</a>): 2.76 at 8 cm, 2.06 at 16 cm, 1.23 at 30 cm, 0.99 at 36 cm, 0.71 at 45 cm. A 16 cm child at CTDI<sub>vol</sub> 4 mGy has SSDE ≈ 8.2 mGy; a 45 cm adult at 20 mGy has SSDE ≈ 14 mGy. SSDE is a better patient estimate than CTDI<sub>vol</sub> but is not organ dose and is not used for effective dose (<a class="xref" href="#ref-1">1</a>). Head CT has its own factors (AAPM Report 293).</p>
+<figure class="fig" id="x-phy24-d3"><img src="/physics/img/PHY24-d3.svg" width="760" height="420" alt="Graph of SSDE conversion factor against patient effective diameter from 8 to 45 cm, falling exponentially from 2.76 to 0.71 and crossing 1.0 near 36 cm"><figcaption><b class="cap-label">Figure 24.8.</b> <span class="cap-p"><strong>SSDE conversion factors</strong> for CTDI<sub>vol</sub> referenced to the 32 cm phantom: above 1 for children and small adults, near 1 at about 36 cm. Points are AAPM Report 204 table values; the curve is its fit.</span></figcaption></figure>
+<h4 id="s11-4-1-5">11.4.1.5 Effective Dose and k-factors</h4>
+<p>Effective dose (E, mSv) weights organ doses by tissue weighting factors to give the whole-body dose with the same stochastic detriment for a reference person (Chapter 3). For CT, <strong>E ≈ k × DLP</strong>, with AAPM Report 96 factors (<a class="xref" href="#ref-6">6</a>): adult head 0.0021, neck 0.0059, chest 0.014 and abdomen–pelvis 0.015 mSv/(mGy·cm). Pediatric factors are larger (head 0.0067 at 1 year, abdomen–pelvis 0.020 at 5 years); Report 96 states that they assume DLP referenced to the 16 cm phantom, a convention later authors have questioned, so check which phantom the console used before converting.</p>
+<p>Head DLP 1000 mGy·cm gives about 2.1 mSv; abdomen–pelvis 600 mGy·cm gives 9 mSv; chest 400 mGy·cm gives 5.6 mSv. Effective dose compares exams and populations; it is not an individual's risk. It assumes a reference adult averaged over age and sex, its weights have changed (ICRP 60 to 103), and its uncertainty is about ±40% even for a standard patient (<a class="xref" href="#ref-5">5</a>). Quote it as an order of magnitude beside U.S. natural background, about 3.1 mSv a year.</p>
+<p class="callout"><strong>Exam point.</strong> CTDI<sub>vol</sub> (mGy) is output per unit length, independent of scan length; DLP (mGy·cm) = CTDI<sub>vol</sub> × length; E ≈ k × DLP; SSDE = f × CTDI<sub>vol</sub> with f &gt; 1 for small patients.</p>
+</section>
+
+<section><h3 id="s11-4-2">11.4.2 Typical Dose Values</h3>
+<p><a class="xref" href="#x-phy24-t2">Table 24.2</a> lists U.S. diagnostic reference levels (DRLs, 75th percentile of facility medians) and achievable doses (ADs, the median) for a standard-size adult, with typical effective doses (<a class="xref" href="#ref-12">12</a>, <a class="xref" href="#ref-6">6</a>). DRLs trigger protocol review; they are never limits for a patient. A 2026 update from 2025 data found adult CTDI<sub>vol</sub> DRLs about 22% lower on average, most for chest and almost unchanged for head (<a class="xref" href="#ref-13">13</a>).</p>
+<figure class="tbl" id="x-phy24-t2"><figcaption><b class="cap-label">Table 24.2.</b> <span class="cap-title">Typical adult CT doses (U.S. registry, 2014 data)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Exam</th><th>CTDI<sub>vol</sub> DRL / AD (mGy)</th><th>DLP DRL / AD (mGy·cm)</th><th>Effective dose (mSv)</th></tr></thead>
+<tbody>
+<tr><td>Head, noncontrast (16 cm phantom)</td><td>56 / 49</td><td>962 / 811</td><td>1–2</td></tr>
+<tr><td>Chest, noncontrast</td><td>12 / 9</td><td>443 / 334</td><td>5–7</td></tr>
+<tr><td>Abdomen–pelvis, contrast</td><td>15 / 12</td><td>755 / 608</td><td>8–14</td></tr>
+<tr><td>Coronary CT angiography</td><td>n/a</td><td>n/a</td><td>5–15</td></tr>
+<tr><td>Low-dose lung screening</td><td>n/a</td><td>n/a</td><td>about 1.5</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>DRL/AD from the ACR–AAPM–SPR practice parameter (<a class="xref" href="#ref-12">12</a>); effective doses from AAPM Report 96 (<a class="xref" href="#ref-6">6</a>) and RadiologyInfo (<a class="xref" href="#ref-21">21</a>). Body values use the 32 cm phantom.</p></div>
+</figure>
+<p>Also worth knowing: brain perfusion CTDI<sub>vol</sub> is a few hundred mGy, the highest routine CT value; pediatric head DRLs rise with age (27 mGy at 1–2 years, 55 mGy at 6–18 years) (<a class="xref" href="#ref-12">12</a>). Transient erythema needs about 2 Gy, so a correctly performed diagnostic CT never causes it; hair loss after brain perfusion studies in 2008–2009 came from protocol errors (<a class="xref" href="#ref-1">1</a>).</p>
+</section>
+
+<section><h3 id="s11-4-3">11.4.3 Protocol Review and Optimization: Adult, Pediatric, Bariatric</h3>
+<p>Optimization starts with <strong>justification</strong>: the lowest-dose CT is the one not performed (<a class="xref" href="#ref-1">1</a>). Each protocol is then tailored to indication, region and size by a radiologist, technologist and medical physicist, and reviewed regularly against DRLs and local dose data.</p>
+<ul>
+<li><strong>Match dose to the task.</strong> Nodule follow-up, stones and sinuses are high-contrast tasks that tolerate noise; liver and pancreas lesions are not (<a class="xref" href="#ref-1">1</a>).</li>
+<li><strong>Limit coverage and phases.</strong> Start a stone scan at the top of the kidneys, drop routine unenhanced phases, and confine extra liver phases to the liver (<a class="xref" href="#ref-1">1</a>).</li>
+<li><strong>Use automatic exposure control, kV selection and modern reconstruction</strong> (Chapter 23).</li>
+</ul>
+<p><strong>Pediatric.</strong> Children are more radiosensitive but small, so equal image quality needs far less output. Never use adult protocols. Use size-based technique charts, lower kV (70–100), fast rotation and high pitch to avoid sedation, single-phase scans, and ultrasound or MRI when they suffice (<a class="xref" href="#ref-4">4</a>). Compare children by SSDE, not CTDI<sub>vol</sub>.</p>
+<p><strong>Bariatric.</strong> Large patients may exceed tube output at low kV: raise kV (120–140), lengthen rotation or lower pitch to raise mAs, accept thicker reconstructions, check table weight and bore limits, and use extended-FOV reconstruction for truncation. Their CTDI<sub>vol</sub> appropriately exceeds the DRL (<a class="xref" href="#ref-4">4</a>).</p>
+</section>
+
+<section><h3 id="s11-4-4">11.4.4 Quality Control/Assurance</h3>
+<p>A CT quality program has three layers. A medical physicist performs <strong>acceptance testing</strong> on new or repaired scanners. <strong>Technologists</strong>, following the ACR CT Quality Control Manual, scan a water phantom daily for water CT number, standard deviation (noise) and artifacts, and complete a monthly visual checklist and display monitor check; detector air calibrations are run on the manufacturer's schedule. The <strong>annual physicist survey</strong> (no more than 14 months apart) covers participation in protocol review, localizer and alignment light accuracy, table travel, beam width, low-contrast performance, spatial resolution, CT number accuracy and uniformity, artifacts, dosimetry and display calibration (<a class="xref" href="#ref-20">20</a>).</p>
+<p>The ACR CT phantom has four 4 cm modules (<a class="xref" href="#ref-11">11</a>): CT number accuracy (bone, polyethylene, water, acrylic, air) with slice-width ramps; low-contrast rods of 2–6 mm at 6 HU; a uniform module for noise and uniformity; and bar patterns of 4–12 lp/cm. Criteria are in <a class="xref" href="#x-phy24-t3">Table 24.3</a>. FDA standards for manufacturers add, for example, laser alignment within 5 mm of the scan plane and table increment accuracy within 1 mm (<a class="xref" href="#ref-19">19</a>).</p>
+</section>
+
+<section><h3 id="s11-4-5">11.4.5 Dose Monitoring and Reporting</h3>
+<p>Scanners record CTDI<sub>vol</sub> and DLP per series on a dose page and in a DICOM radiation dose structured report. Dose-monitoring software collects them, flags exams outside each protocol's expected range and supports audits; the <strong>ACR Dose Index Registry</strong> compares a practice's protocols with national data (<a class="xref" href="#ref-1">1</a>).</p>
+<p><strong>Dose Check</strong> (NEMA XR 25) works before scanning. A <strong>notification value</strong> is a per-series CTDI<sub>vol</sub> or DLP that makes the operator confirm; AAPM suggests 80 mGy for adult head, 50 mGy for adult torso and 600 mGy for brain perfusion. An <strong>alert value</strong> applies to cumulative CTDI<sub>vol</sub> at any location; the FDA-suggested 1000 mGy is about half the dose for transient erythema, and proceeding requires the operator's name, which is logged (<a class="xref" href="#ref-14">14</a>). Since 2016 Medicare has cut payment for CT on scanners lacking NEMA XR 29 features (dose report, Dose Check, automatic exposure control, reference protocols). A CMS quality measure scoring CT exams for excessive dose or inadequate image quality remains voluntary in 2026 (<a class="xref" href="#ref-17">17</a>).</p>
+</section>
+
+<section><h3 id="s11-4-6">11.4.6 Accreditation and Regulatory Requirements</h3>
+<p>No federal rule limits CT patient dose. States register and inspect scanners, the FDA regulates manufacturers, Medicare requires accreditation for payment, and accrediting bodies set practical standards.</p>
+<h4 id="s11-4-6-1">11.4.6.1 American College of Radiology (ACR)</h4>
+<p>Since 2012, imaging centers and offices billing Medicare for CT under the physician fee schedule must be accredited by a CMS-approved body, most often the ACR (Chapter 12). ACR CT accreditation, renewed every three years, reviews personnel qualifications, clinical and phantom images and dose measurements, and requires technologist QC and an annual physicist survey (<a class="xref" href="#ref-9">9</a>, <a class="xref" href="#ref-10">10</a>, <a class="xref" href="#ref-20">20</a>). Measured CTDI<sub>vol</sub> must be below a pass/fail value; exceeding the lower reference value prompts physicist review but does not fail the unit (<a class="xref" href="#x-phy24-t3">Table 24.3</a>).</p>
+<figure class="tbl" id="x-phy24-t3"><figcaption><b class="cap-label">Table 24.3.</b> <span class="cap-title">ACR CT accreditation: dose and phantom criteria</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Item</th><th>Criterion</th></tr></thead>
+<tbody>
+<tr><td>Adult head CTDI<sub>vol</sub> (16 cm)</td><td>Reference 75 mGy; pass/fail 80 mGy</td></tr>
+<tr><td>Adult abdomen CTDI<sub>vol</sub> (32 cm)</td><td>Reference 25 mGy; pass/fail 30 mGy</td></tr>
+<tr><td>Pediatric head, 1 year (16 cm)</td><td>Reference 35 mGy; pass/fail 40 mGy</td></tr>
+<tr><td>Pediatric abdomen, 5 years</td><td>16 cm: 15 / 20 mGy; 32 cm: 7.5 / 10 mGy</td></tr>
+<tr><td>Water CT number</td><td>−7 to +7 HU</td></tr>
+<tr><td>Uniformity</td><td>Edges within ±5 HU of center</td></tr>
+<tr><td>Low-contrast CNR</td><td>Adult &gt; 1.0; pediatric head &gt; 0.7; pediatric abdomen &gt; 0.4</td></tr>
+<tr><td>Slice thickness</td><td>Within 1.5 mm of the stated value</td></tr>
+<tr><td>High-contrast (spatial) resolution, annual survey</td><td>≥ 6 lp/cm adult abdomen; ≥ 8 lp/cm high-resolution chest (sharp kernel)</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>ACR accreditation support pages (<a class="xref" href="#ref-9">9</a>, <a class="xref" href="#ref-10">10</a>); resolution criteria from the 2017 ACR CT Quality Control Manual (<a class="xref" href="#ref-20">20</a>). Older sources quote 5 and 6 lp/cm.</p></div>
+</figure>
+<h4 id="s11-4-6-2">11.4.6.2 The Joint Commission (TJC)</h4>
+<p>Since July 2015, TJC-accredited organizations must record CTDI<sub>vol</sub>, DLP or SSDE for every CT exam in a retrievable form, review protocols with input from an interpreting radiologist, a medical physicist and the lead technologist, review exams that exceed a protocol's expected dose range and compare them with external benchmarks, and have a physicist evaluate each scanner at least annually. That evaluation includes measuring CTDI<sub>vol</sub> for adult brain, adult abdomen, pediatric brain and pediatric abdomen protocols (or other common protocols if these are not used) and confirming each is within 20% of the displayed value (<a class="xref" href="#ref-15">15</a>). TJC reorganized and renumbered its hospital standards in 2026 (Accreditation 360); the imaging requirements carried over in substance, but check the current manual for exact wording.</p>
+<p class="callout"><strong>Exam point.</strong> ACR reference levels: adult head 75, adult abdomen 25 mGy (pass/fail 80 and 30). Daily water phantom by technologists; annual physicist survey. Dose Check notification 80 mGy head, 50 mGy torso; alert 1000 mGy cumulative.</p>
+</section>
+</section>
+
+<section><h2 id="phy24-key">Key Points</h2>
+<ul>
+<li>Pixel size = display FOV ÷ matrix (50 cm ÷ 512 ≈ 1 mm). CT has worse spatial but far better low-contrast resolution than radiography.</li>
+<li>Noise ∝ 1/√mAs: four times the mAs halves noise. Halving slice thickness raises noise by √2.</li>
+<li>CNR = (lesion − background) / noise. Lower kV raises iodine contrast; strong iterative reconstruction can change texture and hurt low-contrast detection.</li>
+<li>Beam hardening: cupping, dark bands between bones, renal cyst pseudoenhancement.</li>
+<li>Metal: higher kV, MAR, high-keV images; high keV does not cure photon starvation.</li>
+<li>Rings: miscalibrated detector, fixed by air calibration. Windmill: helical z-undersampling, lower the pitch. Truncation: anatomy beyond the 50 cm scan field.</li>
+<li>Window W, level L displays L − W/2 to L + W/2; narrow windows cause blooming.</li>
+<li>CTDI<sub>w</sub> = ⅓ center + ⅔ periphery; CTDI<sub>vol</sub> = CTDI<sub>w</sub>/pitch; DLP = CTDI<sub>vol</sub> × length. These describe phantom output, not patient dose; the 16 cm phantom reads about twice the 32 cm.</li>
+<li>SSDE = f × CTDI<sub>vol</sub>(32 cm); f ≈ 2 at 16 cm, ≈ 1 at 36 cm.</li>
+<li>E ≈ k × DLP: head 0.0021, chest 0.014, abdomen–pelvis 0.015; pediatric k larger. Typical E: head 1–2, chest 5–7, abdomen–pelvis 8–14 mSv.</li>
+<li>ACR CTDI<sub>vol</sub> reference/pass-fail: adult head 75/80, adult abdomen 25/30, pediatric head 35/40 mGy; water −7 to +7 HU.</li>
+<li>TJC: record a dose index for every CT; annual physicist evaluation; measured CTDI<sub>vol</sub> within 20% of displayed for four standard protocols.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy24-refs">References</h2><ol>
+<li id="ref-1">Kalra MK, Sodickson AD, Mayo-Smith WW. CT radiation: key concepts for gentle and wise use. RadioGraphics 2015;35(6):1706–1721. doi:10.1148/rg.2015150118</li>
+<li id="ref-2">Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39:1017–1018 (online presentation). doi:10.1148/rg.2019180022</li>
+<li id="ref-3">Parakh A, Lennartz S, An C, et al. Dual-energy CT images: pearls and pitfalls. RadioGraphics 2021;41(1):98–119. doi:10.1148/rg.2021200102</li>
+<li id="ref-4">Nagayama Y, Oda S, Nakaura T, et al. Radiation dose reduction at pediatric CT: use of low tube voltage and iterative reconstruction. RadioGraphics 2018;38(5):1421–1440. doi:10.1148/rg.2018180041</li>
+<li id="ref-5">Verdun FR, Bochud F, Gudinchet F, Aroua A, Schnyder P, Meuli R. Radiation risk: what you should know to tell your patient. RadioGraphics 2008;28(7):1807–1816. doi:10.1148/rg.287085042</li>
+<li id="ref-6">American Association of Physicists in Medicine. The measurement, reporting, and management of radiation dose in CT. AAPM Report No. 96. College Park, MD: AAPM; 2008. https://www.aapm.org/pubs/reports/RPT_96.pdf</li>
+<li id="ref-7">American Association of Physicists in Medicine. Size-specific dose estimates (SSDE) in pediatric and adult body CT examinations. AAPM Report No. 204. College Park, MD: AAPM; 2011. https://www.aapm.org/pubs/reports/RPT_204.pdf</li>
+<li id="ref-8">American Association of Physicists in Medicine. Use of water equivalent diameter for calculating patient size and size-specific dose estimates (SSDE) in CT. AAPM Report No. 220. College Park, MD: AAPM; 2014. https://www.aapm.org/pubs/reports/RPT_220.pdf</li>
+<li id="ref-9">American College of Radiology. Radiation dosimetry: CT (rev. 6-4-2025). ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056198-radiation-dosimetry-ct</li>
+<li id="ref-10">American College of Radiology. Phantom testing: CT (rev. 11-9-2022) and CT phantom scoring (rev. 8-26-2024). ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056197-phantom-testing-ct</li>
+<li id="ref-11">American College of Radiology. Overview of the CT phantom. ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000053945-overview-of-the-ct-phantom</li>
+<li id="ref-12">ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-Ray Imaging (revised 2023, Resolution 22). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li id="ref-13">Kanal KM, Frush DP, Gingold E, et al. A decade of change in adult CT radiation doses: 2025 U.S. diagnostic reference levels. Radiology 2026;320(1). doi:10.1148/radiol.260322</li>
+<li id="ref-14">American Association of Physicists in Medicine. AAPM recommendations regarding notification and alert values for CT scanners: guidelines for use of the NEMA XR 25 CT dose-check standard, version 1.0. 27 April 2011. https://www.aapm.org/pubs/CTProtocols/documents/NotificationLevelsStatement.pdf</li>
+<li id="ref-15">The Joint Commission. Diagnostic imaging requirements (report on revised standards effective 1 July 2015). https://mriquestions.com/uploads/3/4/5/7/34572113/safety_tjc_ahc_diagimagingrpt_mk_20150806__2_.pdf</li>
+<li id="ref-16">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapters 10 and 11 (Computed tomography).</li>
+<li id="ref-17">Centers for Medicare &amp; Medicaid Services. Excessive radiation dose or inadequate image quality for diagnostic computed tomography in adults (CMS1206, outpatient). eCQI Resource Center, 2026. https://ecqi.healthit.gov/ecqm/hosp-outpt/2026/cms1206v3</li>
+<li id="ref-18">ACR–SPR Practice Parameter for Imaging Pregnant or Potentially Pregnant Patients with Ionizing Radiation (revised 2023, Resolution 31). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=23</li>
+<li id="ref-19">U.S. Food and Drug Administration. 21 CFR 1020.33, Computed tomography (CT) equipment. https://www.ecfr.gov/current/title-21/section-1020.33</li>
+<li id="ref-20">American College of Radiology. 2017 Computed Tomography Quality Control Manual. Reston, VA: ACR; 2017. Summary of required tests: Quality control: CT (rev. 3-21-2025), ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056188-quality-control-ct</li>
+<li id="ref-21">RadiologyInfo.org (ACR and RSNA). Radiation dose from x-ray and CT exams (reviewed 15 April 2025). https://www.radiologyinfo.org/en/info/safety-xray</li>
+</ol></section>

@@ -1,0 +1,231 @@
+{
+  "slot": "PD08",
+  "questions": [
+    {
+      "kind": "hotspot",
+      "stem": "A 13-day-old girl had a left lung lesion detected on prenatal ultrasound and is now asymptomatic. Axial low-dose contrast-enhanced CT in lung window is shown. Click the abnormality.",
+      "image": {
+        "src": "5894012/PJR-82-900615-g001.webp",
+        "crop": [
+          0,
+          0,
+          0.335,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the lower chest of a neonate, lung window"
+      },
+      "spot": [
+        0.58,
+        0.56,
+        0.92,
+        0.83
+      ],
+      "explain": "The lesion is the cluster of thin-walled, air-filled cysts in the posterior left lower lobe; the rest of the lungs is normally aerated. Most infants with congenital lung lesions are now asymptomatic and referred after an abnormal prenatal ultrasound or MRI, and low-dose contrast-enhanced CT angiography is used to characterize the lesion and look for a systemic feeding artery before management is planned.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An asymptomatic 2-week-old girl had a lung lesion on prenatal imaging. Coronal contrast-enhanced CT shows the finding at the left base; no systemic arterial supply was identified and the diaphragm is intact. What is the most likely diagnosis?",
+      "image": {
+        "src": "5894012/PJR-82-900615-g001.webp",
+        "crop": [
+          0.338,
+          0,
+          0.665,
+          1
+        ],
+        "alt": "Coronal contrast-enhanced CT of the chest of a neonate, lung window"
+      },
+      "options": [
+        "Congenital pulmonary airway malformation",
+        "Congenital lobar emphysema",
+        "Congenital diaphragmatic hernia",
+        "Bronchogenic cyst",
+        "Extralobar sequestration"
+      ],
+      "answer": 0,
+      "explain": "Multiple air-filled cysts confined to one lobe in an infant with a prenatally detected lesion, with normal pulmonary arterial supply, are typical of CPAM. Contrast-enhanced CT angiography helps separate CPAM from sequestration, which is defined by a systemic artery usually arising from the thoracic aorta. Congenital diaphragmatic hernia can mimic cysts at the base, but it shows bowel loops above a defective diaphragm.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 7-month-old girl with congenital heart disease has tachypnea. Sagittal minimum intensity projection CT through the right lung is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5894012/PJR-82-900615-g002.webp",
+        "crop": [
+          0.5,
+          0,
+          1,
+          1
+        ],
+        "alt": "Sagittal minimum intensity projection CT of the right lung of an infant"
+      },
+      "options": [
+        "Congenital lobar emphysema",
+        "Congenital pulmonary airway malformation",
+        "Pneumothorax",
+        "Pulmonary sequestration",
+        "Pulmonary hypoplasia"
+      ],
+      "answer": 0,
+      "explain": "A single lobe (here the middle lobe) is markedly hyperlucent and overexpanded, with attenuated but present vessels running through it and compression of the adjacent lung: congenital lobar emphysema. Minimum intensity projection accentuates these subtle differences in aeration. A pneumothorax has no vessels within the lucency, and CPAM shows discrete cyst walls rather than uniformly overinflated lung.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 8-month-old girl is evaluated for a prenatally detected left lung lesion. Contrast-enhanced axial CT shows a consolidated region of left lung; the asterisk marks a vessel arising directly from the descending thoracic aorta and entering it. What is the most likely diagnosis?",
+      "image": {
+        "src": "5894012/PJR-82-900615-g003.webp",
+        "crop": [
+          0,
+          0,
+          0.5,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the chest of an infant, soft-tissue window, with an asterisk"
+      },
+      "options": [
+        "Intralobar pulmonary sequestration",
+        "Congenital pulmonary airway malformation",
+        "Round pneumonia",
+        "Bronchogenic cyst",
+        "Neuroblastoma"
+      ],
+      "answer": 0,
+      "explain": "A lung lesion supplied by a systemic artery from the thoracic aorta is the defining feature of pulmonary sequestration; when it lies within the visceral pleura of a normal lobe it is intralobar. Identifying the feeding vessel is the main reason for contrast-enhanced CT angiography and is essential before surgery. A CPAM is supplied by the pulmonary artery and lacks a systemic feeder (although hybrid lesions exist).",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 2-month-old girl had surgery in the neonatal period for a prenatally diagnosed condition. Axial contrast-enhanced CT now shows a small left hemithorax with mediastinal shift to the left; the left pulmonary artery was hypoplastic. Which condition was repaired?",
+      "image": {
+        "src": "5894012/PJR-82-900615-g008.webp",
+        "crop": [
+          0,
+          0,
+          0.5,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the chest of an infant, lung window"
+      },
+      "options": [
+        "Left congenital diaphragmatic hernia",
+        "Left lower lobe CPAM",
+        "Left extralobar sequestration",
+        "Left upper lobe congenital lobar emphysema",
+        "Left lung agenesis"
+      ],
+      "answer": 0,
+      "explain": "Herniated abdominal contents compress the developing lung in utero, so after repair of a congenital diaphragmatic hernia the ipsilateral lung remains hypoplastic, with fewer lobes and a small pulmonary artery, and the mediastinum shifts toward it. Agenesis would show no lung or bronchus at all on the left, and resected CPAM or sequestration would not produce a hypoplastic pulmonary artery.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 7-month-old girl has a large mass found on a chest radiograph obtained for cough. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5894012/PJR-82-900615-g009.webp",
+        "crop": [
+          0,
+          0,
+          0.502,
+          0.5
+        ],
+        "alt": "Axial contrast-enhanced CT of the chest of an infant, soft-tissue window"
+      },
+      "options": [
+        "Neuroblastoma",
+        "Normal thymus",
+        "Mature teratoma",
+        "Hodgkin lymphoma",
+        "Bronchogenic cyst"
+      ],
+      "answer": 0,
+      "explain": "A large solid paravertebral mass in the posterior mediastinum of an infant is neuroblastoma until proven otherwise. These patients need repeated CT for staging and follow-up and therefore benefit most from low-kV protocols with iterative reconstruction. Teratoma, thymus, and Hodgkin lymphoma are anterior mediastinal masses, and Hodgkin lymphoma is rare in infancy.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A pediatric chest CT angiography protocol is changed from 100 kV to 80 kV. Why does the vascular enhancement increase?",
+      "options": [
+        "Mean photon energy moves closer to the iodine K-edge",
+        "Tube current automatically doubles",
+        "Scatter radiation decreases",
+        "Iodine concentration in the blood increases",
+        "Beam hardening decreases"
+      ],
+      "answer": 0,
+      "explain": "Iodine's K-edge is about 33 keV; a lower-kV beam has a mean photon energy closer to this edge, so photoelectric absorption by iodine and the measured attenuation of enhanced vessels rise. This lets the radiologist lower dose (or contrast volume) while keeping vascular contrast. The trade-off is more image noise, which is offset by iterative reconstruction.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "Lowering tube voltage and current for an infant chest CT reduces dose but increases image noise. Which technique best offsets the noise while preserving diagnostic quality?",
+      "options": [
+        "Iterative reconstruction",
+        "Filtered back projection with a sharp kernel",
+        "Increasing pitch",
+        "Thinner section reconstruction",
+        "Multiphase acquisition"
+      ],
+      "answer": 0,
+      "explain": "Iterative reconstruction models the acquisition process and reduces noise compared with filtered back projection, allowing substantial dose reduction while maintaining image quality; hybrid implementations blend it with FBP. A sharp kernel and thinner sections increase noise, and multiphase scanning adds dose and should generally be avoided in children.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 4-month-old with a prenatally detected left lower lobe lesion is referred for CT to look for a systemic arterial supply. Which protocol is most appropriate?",
+      "options": [
+        "Single-phase contrast-enhanced CT angiography",
+        "Unenhanced CT followed by arterial and venous phases",
+        "Unenhanced high-resolution CT only",
+        "Arterial and delayed phases",
+        "Unenhanced CT with expiratory images"
+      ],
+      "answer": 0,
+      "explain": "A single contrast-enhanced angiographic phase shows systemic feeding vessels, pulmonary vessels, the airways, and the lung in one acquisition, and multiphase scanning should generally be avoided in children to limit dose. Unenhanced CT cannot reliably show a feeding artery; it is reserved for rare cases where only confirmation of a prenatal finding is needed.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A pediatric radiology department adopts an 80-kV, low-mAs chest CT angiography protocol with iterative reconstruction for infants. Which factor is most likely to make an examination nondiagnostic?",
+      "options": [
+        "Mistimed contrast bolus or patient motion",
+        "Slightly higher image noise",
+        "Use of 80 kV instead of 100 kV",
+        "Hybrid rather than model-based reconstruction",
+        "Free breathing rather than breath-hold"
+      ],
+      "answer": 0,
+      "explain": "In practice the main causes of failed infant CT angiography are suboptimal bolus timing (the short circulation time and the scanner's inherent delay after triggering matter) and motion, particularly in unsedated infants during contrast injection. The modest increase in noise from low-dose technique is well tolerated with iterative reconstruction and does not reduce observer performance. Free breathing under sedation is the usual approach in infants.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A CT scanner reports CTDIvol for a 10-kg infant's chest examination. Which dose metric best adjusts this value to reflect the dose to a patient of this size?",
+      "options": [
+        "Size-specific dose estimate (SSDE)",
+        "Dose-length product (DLP)",
+        "Effective dose from the 32-cm phantom",
+        "Entrance skin exposure",
+        "Milliampere-seconds"
+      ],
+      "answer": 0,
+      "explain": "CTDIvol is measured in a standard 16-cm or 32-cm phantom and describes scanner output, not the dose to a small patient. The SSDE applies a correction factor based on the patient's measured dimensions, so it better reflects absorbed dose in children (who are smaller than the phantom and receive more dose than CTDIvol suggests). DLP simply multiplies CTDIvol by scan length.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "An asymptomatic 3-month-old has a moderate-size CPAM detected prenatally. The parents ask how management choices affect outcome. Which statement is most accurate?",
+      "options": [
+        "Elective resection has better outcomes than emergency surgery",
+        "Emergency surgery has better outcomes than elective resection",
+        "Most asymptomatic lesions become symptomatic within the first year",
+        "Resection should be delayed until after age 5",
+        "Small asymptomatic lesions always require resection"
+      ],
+      "answer": 0,
+      "explain": "The risk that an asymptomatic lesion becomes symptomatic is small, so small lesions may be managed conservatively. When surgery is chosen, elective resection carries a better outcome than emergency surgery and is generally advised within the first year (before about 10 months). Delaying until school age forfeits the advantage of elective timing.",
+      "ref": "s1"
+    }
+  ]
+}

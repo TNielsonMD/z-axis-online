@@ -1,0 +1,215 @@
+{
+ "slot": "PL21",
+ "questions": [
+  {
+   "id": "PHY10-001",
+   "kind": "concept",
+   "topic": "Stochastic effects",
+   "stem": "Two adults develop the same type of radiation-induced solid cancer: one after a 10 mSv CT, the other after a 1 Sv accidental exposure. How do the two cancers compare?",
+   "options": [
+    "The cancer after 1 Sv is expected to be larger and more aggressive",
+    "Severity is the same; the higher dose only made the cancer more likely",
+    "The cancer after 10 mSv should appear sooner because the dose was smaller",
+    "Only the cancer after 1 Sv can be called radiation-induced, because 10 mSv is below threshold"
+   ],
+   "answer": 1,
+   "explain": "Cancer is a stochastic effect: dose changes the probability of occurrence, not the severity of the disease once it occurs. Larger dose meaning a worse effect describes tissue reactions, and no threshold is assumed for stochastic effects. Latency does not shorten at low dose.",
+   "ref": "s6-6"
+  },
+  {
+   "id": "PHY10-002",
+   "kind": "calculation",
+   "topic": "Nominal risk coefficient",
+   "stem": "A 50-year-old receives a CT with an effective dose of 10 mSv. Using the ICRP 103 nominal detriment of about 5% per Sv, what is the approximate lifetime risk attributable to the scan?",
+   "options": [
+    "1 in 200",
+    "1 in 2,000",
+    "1 in 20,000",
+    "1 in 200,000"
+   ],
+   "answer": 1,
+   "explain": "0.010 Sv × 0.05 per Sv = 0.0005, or 1 in 2,000. 1 in 200 results from using 50% per Sv, and 1 in 20,000 from slipping a decimal place. The figure is a population average for comparison, not a personal prediction.",
+   "ref": "s6-6-2-2"
+  },
+  {
+   "id": "PHY10-003",
+   "kind": "calculation",
+   "topic": "Age dependence of risk",
+   "stem": "An 8-year-old has an abdominal CT with an effective dose of 4 mSv. Assume a population risk of 5% per Sv and that children carry 3 times the population average. What is the estimated lifetime risk?",
+   "options": [
+    "About 1 in 170",
+    "About 1 in 5,000",
+    "About 1 in 1,700",
+    "About 1 in 17,000"
+   ],
+   "answer": 2,
+   "explain": "0.004 Sv × 0.05 = 0.0002 for an average person; × 3 = 0.0006, about 1 in 1,700. 1 in 5,000 omits the age factor. Children are more sensitive because of tissue susceptibility and their long remaining lifetime for a cancer to appear.",
+   "ref": "s6-6-2-1"
+  },
+  {
+   "id": "PHY10-004",
+   "kind": "numbers",
+   "topic": "Leukemia",
+   "stem": "Which type of leukemia did NOT increase in the atomic bomb survivors?",
+   "options": [
+    "Acute myeloid leukemia",
+    "Chronic myeloid leukemia",
+    "Acute lymphoblastic leukemia",
+    "Chronic lymphocytic leukemia"
+   ],
+   "answer": 3,
+   "explain": "AML, CML and ALL all rose after the bombings; CLL showed no significant radiation excess and is not considered radiogenic. Leukemia overall has the highest relative risk of any cancer after radiation.",
+   "ref": "s6-6-2-1-1"
+  },
+  {
+   "id": "PHY10-005",
+   "kind": "scenario",
+   "topic": "Latency of leukemia",
+   "stem": "A worker receives a large acute whole-body dose in an industrial accident and survives. If radiation-induced leukemia occurs, when is the excess incidence expected to peak?",
+   "options": [
+    "Within the first 6 months",
+    "About 6–8 years after exposure",
+    "About 20–25 years after exposure",
+    "Only after age 70, regardless of the age at exposure"
+   ],
+   "answer": 1,
+   "explain": "In the bomb survivors the leukemia excess began about 2 years after exposure, peaked at 6–8 years and then faded. Six months is shorter than the minimum latency, and by 20–25 years few excess leukemias remain. Rising with attained age describes solid cancers.",
+   "ref": "s6-6-2-3"
+  },
+  {
+   "id": "PHY10-006",
+   "kind": "scenario",
+   "topic": "Latency of solid cancers",
+   "stem": "A 45-year-old woman had a CT of the abdomen 18 months ago and has now been diagnosed with colon cancer. She asks whether the scan caused it. What is the best answer?",
+   "options": [
+    "Very unlikely, because radiation-induced solid cancers do not appear until about 10 years after exposure",
+    "Likely, because colon has one of the highest tissue weighting factors",
+    "Possibly, because solid cancers after radiation usually appear within 2 years",
+    "It cannot be judged without first calculating her effective dose"
+   ],
+   "answer": 0,
+   "explain": "The minimum latency for radiation-induced solid cancer is about 10 years, so a cancer found 18 months after a scan was already developing and the scan is an implausible cause. A 2-year minimum describes leukemia. Colon is a sensitive organ, but its weighting factor does not shorten latency.",
+   "ref": "s6-6-2-3"
+  },
+  {
+   "id": "PHY10-007",
+   "kind": "calculation",
+   "topic": "Statistical power of epidemiology",
+   "stem": "If risk is proportional to dose, an epidemiologic study needs about 1,000 subjects to detect the effect of 1 Sv. About how many would it need to detect the effect of 10 mSv with the same power?",
+   "options": [
+    "100,000",
+    "1 million",
+    "10 million",
+    "100 million"
+   ],
+   "answer": 2,
+   "explain": "Required sample size grows as the inverse square of dose. Dose falls 100-fold, so the sample must grow 100² = 10,000-fold: 1,000 × 10,000 = 10 million. 100,000 assumes a linear rather than square relationship and is the number needed at 100 mSv.",
+   "ref": "s6-6-1-power"
+  },
+  {
+   "id": "PHY10-008",
+   "kind": "pitfall",
+   "topic": "Bias in CT cohorts",
+   "stem": "In a pediatric CT cohort, a child scanned for persistent headaches is diagnosed with a brain tumor 6 months later, and the tumor is counted as a possible radiation effect. Which bias does this illustrate?",
+   "options": [
+    "Confounding by indication",
+    "Reverse causation",
+    "Recall bias",
+    "Healthy worker effect"
+   ],
+   "answer": 1,
+   "explain": "The tumor caused the scan, not the reverse: symptoms of an existing cancer prompted imaging. Confounding by indication refers to predisposing conditions (such as cancer syndromes) that lead to more scans and independently raise cancer risk. Studies exclude cancers in the first years after a scan to reduce reverse causation.",
+   "ref": "s6-6-1-bias"
+  },
+  {
+   "id": "PHY10-009",
+   "kind": "concept",
+   "topic": "Mutagenesis",
+   "stem": "Which statement about heritable radiation effects is correct?",
+   "options": [
+    "Radiation produces new kinds of mutation not seen spontaneously",
+    "The doubling dose is about 10 mGy, so diagnostic gonadal doses double mutation rates",
+    "Excess malformations have been documented in children of bomb survivors",
+    "No heritable effect has been shown in humans, and the doubling dose is about 1 Gy"
+   ],
+   "answer": 3,
+   "explain": "Radiation raises the frequency of the same mutations that occur spontaneously; the doubling dose is about 1 Gy, from mouse data. Studies of the children of bomb survivors found no excess of malformations, cancer or chromosome abnormalities, so ICRP 103 puts heritable risk at only about 0.2% per Sv.",
+   "ref": "s6-6-3"
+  },
+  {
+   "id": "PHY10-010",
+   "kind": "numbers",
+   "topic": "Spontaneous cancer incidence",
+   "stem": "When counseling a patient, a radiologist compares radiation risk with the natural lifetime probability of developing cancer in the United States. What is that probability?",
+   "options": [
+    "About 40%",
+    "About 5%",
+    "About 15%",
+    "About 70%"
+   ],
+   "answer": 0,
+   "explain": "Current U.S. data put the lifetime probability of developing cancer at about 40% (and of dying from it at about 16–17%). BEIR VII uses 42 in 100. Against that background, a 10 mSv exam adds about 0.1% to incidence.",
+   "ref": "s6-6-2-2"
+  },
+  {
+   "id": "PHY10-012",
+   "kind": "scenario",
+   "topic": "All-or-none period",
+   "stem": "A woman undergoes a long fluoroscopic procedure; the conceptus, later found to be 1 week post-conception, receives about 150 mGy. If the pregnancy continues, what outcome is expected?",
+   "options": [
+    "A high chance of skeletal and eye malformations",
+    "Microcephaly with severe intellectual disability",
+    "Normal development, because surviving embryos at this stage are not malformed",
+    "Growth restriction that becomes apparent in the third trimester"
+   ],
+   "answer": 2,
+   "explain": "Before implantation the embryo responds all-or-none: a high enough dose causes loss, but if the pregnancy continues, surviving uncommitted cells replace the lost ones and development is normal. Malformations and growth restriction belong to organogenesis (2–8 weeks), and intellectual disability to 8–25 weeks.",
+   "ref": "s6-7-1-1"
+  },
+  {
+   "id": "PHY10-013",
+   "kind": "numbers",
+   "topic": "Gestational sensitivity",
+   "stem": "During which period after conception is the fetal brain most sensitive to radiation-induced severe intellectual disability?",
+   "options": [
+    "0–2 weeks",
+    "8–15 weeks",
+    "2–8 weeks",
+    "26 weeks to term"
+   ],
+   "answer": 1,
+   "explain": "At 8–15 weeks after conception (10–17 menstrual weeks) neurons are proliferating and migrating, and bomb survivors exposed then had the highest rates of severe intellectual disability. 2–8 weeks is the period for malformations, and after about 25 weeks no tissue reaction is expected at diagnostic doses.",
+   "ref": "s6-7-1-1"
+  },
+  {
+   "id": "PHY10-014",
+   "kind": "calculation",
+   "topic": "IQ loss",
+   "stem": "A fetus at 10 weeks after conception receives 400 mGy from a radiation therapy mishap. Using about 25 IQ points lost per gray, what IQ loss is expected?",
+   "options": [
+    "About 1 point",
+    "About 4 points",
+    "About 25 points",
+    "About 10 points"
+   ],
+   "answer": 3,
+   "explain": "0.4 Gy × 25 points per Gy = 10 points. 25 points is the loss per full gray, and 1 or 4 points come from unit errors. At diagnostic doses below 100 mGy no IQ effect has been observed.",
+   "ref": "s6-7-1-1"
+  },
+  {
+   "id": "PHY10-015",
+   "kind": "calculation",
+   "topic": "Relative vs absolute risk",
+   "stem": "The background risk of childhood leukemia is about 1 in 3,000. A study suggests a fetal dose of 20 mGy doubles this risk. What is the excess absolute risk to the exposed child?",
+   "options": [
+    "1 in 1,500",
+    "1 in 3,000",
+    "1 in 6,000",
+    "2 in 100"
+   ],
+   "answer": 1,
+   "explain": "Doubling gives a total risk of 2 in 3,000 (1 in 1,500); the excess over background is 1 in 3,000. 1 in 1,500 is the total, not the excess, and 1 in 6,000 is the excess for a relative risk of 1.5. The large relative risk hides a tiny absolute one.",
+   "ref": "s6-7-1-2"
+  }
+ ]
+}

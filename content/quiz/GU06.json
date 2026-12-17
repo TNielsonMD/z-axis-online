@@ -1,0 +1,106 @@
+{
+  "slot": "GU06",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 25-year-old woman with known polycystic ovary syndrome presents to the emergency department with acute right pelvic pain. Axial contrast-enhanced CT is shown; compare the ovary at the white arrow with the one at the black arrow. What is the most likely diagnosis?",
+      "image": { "src": "5853358/bjr.20170052.g001.webp", "crop": [0, 0, 0.497, 0.91], "alt": "Axial contrast-enhanced CT of the pelvis" },
+      "options": ["Right ovarian torsion", "Polycystic ovarian morphology", "Ovarian hyperstimulation syndrome", "Right tubo-ovarian abscess", "Hemorrhagic corpus luteum cyst"],
+      "answer": 0,
+      "explain": "A unilaterally enlarged ovary with peripherally displaced follicles around a central hypodense edematous stroma, plus pelvic free fluid, is the CT picture of torsion. Polycystic ovaries and ovarian hyperstimulation enlarge the ovaries too, but bilaterally, and without a twisted pedicle or reduced enhancement. Here the contralateral ovary is normal in size and enhancement, which argues against a bilateral process.",
+      "ref": "s6"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A young woman presents with acute pelvic pain and vomiting. Coronal contrast-enhanced CT of the pelvis is shown. Click the abnormal ovary.",
+      "image": { "src": "5853358/bjr.20170052.g001.webp", "crop": [0.503, 0, 1, 0.91], "alt": "Coronal contrast-enhanced CT of the pelvis" },
+      "spot": [0.29, 0.38, 0.57, 0.70],
+      "explain": "The right ovary (image left) is enlarged with a hypodense edematous central stroma and a little adjacent free fluid, whereas the left ovary is small and normally enhancing. Ovarian enlargement over 4 cm is the most common CT finding of torsion, and a central afollicular stroma with peripheral follicles makes it more specific. Comparing with the normal contralateral ovary is key.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 29-year-old woman has severe left iliac fossa pain with guarding. Axial contrast-enhanced CT is shown; the asterisk marks a fat-attenuation lesion, the star marks the uterus, and the two arrows mark the ovaries. What is the most likely diagnosis?",
+      "image": { "src": "5853358/bjr.20170052.g002.webp", "crop": [0, 0, 0.492, 0.89], "alt": "Axial contrast-enhanced CT of the pelvis" },
+      "options": ["Left ovarian torsion with a dermoid lead point", "Ruptured dermoid with chemical peritonitis", "Left tubo-ovarian abscess", "Ectopic pregnancy", "Sigmoid diverticulitis with abscess"],
+      "answer": 0,
+      "explain": "A fat-containing mature cystic teratoma with a bulky left ovary (white arrow) that enhances less than the normal right ovary (black arrow) indicates torsion with the dermoid as the lead point. A dermoid is the tumor most often associated with torsion, although physiologic cysts are the most common lead lesion overall. Rupture would show fat droplets scattered in the peritoneum, which are absent here.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 25-year-old woman has acute pelvic pain and a large unilocular pelvic cyst on bedside ultrasound. Coronal contrast-enhanced CT is shown. What does the wavy arrow indicate?",
+      "image": { "src": "5853358/bjr.20170052.g003.webp", "crop": [0, 0, 0.497, 0.455], "alt": "Coronal contrast-enhanced CT of the abdomen and pelvis" },
+      "options": ["Twisted vascular pedicle", "Thickened fallopian tube", "Engorged gonadal vein", "Dilated distal ureter", "Normal contralateral ovary"],
+      "answer": 0,
+      "explain": "The swirled soft tissue at the base of the cyst is the twisted vascular pedicle (whirl sign), the most specific CT sign of torsion; when seen it confirms the diagnosis, although it is visible in fewer than a third of cases. It is best shown on coronal or sagittal reformations. The arrowheads mark smooth eccentric cyst wall thickening at the pedicle attachment, another supportive sign.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 37-year-old woman has acute left pelvic pain. Coronal contrast-enhanced CT shows a large left adnexal cystic mass. What does the thin black arrow indicate?",
+      "image": { "src": "5853358/bjr.20170052.g005.webp", "crop": [0.335, 0, 0.667, 0.455], "alt": "Coronal contrast-enhanced CT of the pelvis" },
+      "options": ["Thickened fallopian tube", "Sigmoid colon", "Normal contralateral ovary", "Dilated distal ureter", "Pelvic lymph node"],
+      "answer": 0,
+      "explain": "A tubular or amorphous soft-tissue structure between the adnexal mass and uterus is the congested, edematous fallopian tube, which is thickened in most torsion cases and may also appear as a beak-like protrusion over the mass. The arrowhead marks the twisted pedicle with a target-like appearance and intervening fat. A large complex mass can hide the tube, so its absence does not exclude torsion.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 13-year-old girl has 3 days of right iliac fossa pain, vomiting and low-grade fever; appendicitis is suspected clinically. The appendix is normal on CT. Coronal contrast-enhanced CT is shown. What is the next best step?",
+      "image": { "src": "5853358/bjr.20170052.g004.webp", "crop": [0, 0, 0.483, 0.885], "alt": "Coronal contrast-enhanced CT of the abdomen and pelvis" },
+      "options": ["Urgent laparoscopy for detorsion", "Intravenous antibiotics and observation", "Percutaneous aspiration of the cyst", "Follow-up ultrasound in 6 weeks", "Elective cystectomy after menses"],
+      "answer": 0,
+      "explain": "An enlarged, hypoenhancing right ovary (arrowheads) with an adjacent thin-walled cyst (arrows) in a girl with acute pain indicates adnexal torsion, a surgical emergency. Prompt laparoscopic detorsion is needed to restore blood flow and preserve the ovary before irreversible infarction. Antibiotics would suit a tubo-ovarian abscess, which this smooth thin-walled cyst does not resemble.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 30-year-old woman has a 7-cm ovarian cyst that twists on its pedicle. Which vascular structures are compromised first, causing the early ovarian edema and enlargement?",
+      "options": ["Venous and lymphatic outflow", "Ovarian artery inflow", "Uterine artery inflow", "Internal iliac artery branches", "Inferior epigastric veins"],
+      "answer": 0,
+      "explain": "The low-pressure veins and lymphatics in the twisted suspensory ligament are occluded first, so the ovary becomes edematous and enlarged. Rising intraovarian pressure then compromises arterial inflow, leading to thrombosis and hemorrhagic infarction. This sequence explains why arterial flow or enhancement can persist early in torsion.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 22-year-old woman has intermittent right pelvic pain. CT shows an enlarged right ovary with peripheral follicles, but the ovary enhances similarly to the left ovary. How should the preserved enhancement be interpreted?",
+      "options": ["It does not exclude torsion", "It excludes torsion", "It indicates infarction", "It indicates a malignant lead point", "It indicates polycystic ovaries"],
+      "answer": 0,
+      "explain": "Normal enhancement can occur with intermittent, partial or recent torsion and with the ovary's dual blood supply, so it never excludes torsion. Absent or minimal heterogeneous enhancement is the more specific finding and marks progression from ischemia to infarction. Enhancement must be weighed with the other signs: size, stromal edema, pedicle and tube.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 28-year-old woman has suspected subacute ovarian torsion. Which CT acquisition best detects hemorrhagic infarction of the ovary?",
+      "options": ["Unenhanced CT", "Arterial-phase CT", "Portal venous-phase CT", "Delayed excretory-phase CT", "Low-dose CT with positive oral contrast"],
+      "answer": 0,
+      "explain": "Hemorrhagic infarction develops after edema and is best seen on unenhanced CT as a hematocrit level within a cystic ovarian mass or a high-attenuation hematoma within an enlarged ovary. After contrast, intrinsic high attenuation is hard to separate from enhancement. Excretory and oral contrast phases add nothing to ovarian assessment.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 26-year-old woman has a left adnexal mass with fat stranding on CT. Which ancillary CT finding supports left ovarian torsion?",
+      "options": ["Uterine deviation toward the left", "Uterine deviation toward the right", "Bilateral ovarian enlargement", "Peritoneal nodularity", "Bilateral hydroureteronephrosis"],
+      "answer": 0,
+      "explain": "The shortened, twisted pedicle pulls the uterus toward the side of torsion, an important ancillary sign. The twisted ovary may also be displaced to an abnormal position (contralateral, far anterior or posterior midline), which can be judged only if the normal ovary is located. Bilateral enlargement suggests polycystic ovaries or hyperstimulation instead.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 40-year-old woman with known uterine fibroids has acute right pelvic pain. CT shows a right adnexal-region mass with reduced enhancement, surrounding fat stranding and a little free fluid. Which finding best argues against adnexal torsion?",
+      "options": ["A normal right ovary seen separately", "Absent enhancement of the mass", "Free fluid in the pelvis", "Periadnexal fat stranding", "Internal high-attenuation hemorrhage"],
+      "answer": 0,
+      "explain": "An infarcting pedunculated or broad ligament fibroid can look just like torsed adnexa, with poor enhancement, edema, hemorrhage and free fluid. Seeing a normal ipsilateral ovary separate from the mass makes torsion much less likely. The other findings are shared by both conditions and do not separate them.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 20-year-old woman has acute pelvic pain, and ovarian torsion is suspected. Which statement about torsion risk is correct?",
+      "options": ["The right ovary twists more often than the left", "Endometriosis adhesions increase torsion risk", "Pelvic inflammatory disease increases torsion risk", "Torsion is rare during pregnancy", "A lead mass is present in only a minority of cases"],
+      "answer": 0,
+      "explain": "Torsion is more frequent on the right because the sigmoid colon limits mobility of the left ovary. Adhesions from endometriosis or pelvic inflammatory disease fix the ovary and make torsion less likely. Incidence peaks in the first year of life, at menarche and in pregnancy, and an underlying mass is the lead point in most cases.",
+      "ref": "s4"
+    }
+  ]
+}

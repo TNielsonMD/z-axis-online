@@ -1,0 +1,232 @@
+<section><h2 id="s3-1">3.1 System of Units</h2>
+<p>Every dose limit, survey reading and radiopharmaceutical order in this book is written in one of a handful of quantities, each with an SI unit and an older traditional unit. The exam tests three skills: picking the right quantity for a job, attaching its unit, and converting between systems without slipping a factor of 10, 37 or 100.</p>
+<p>The quantities form a ladder (<a class="xref" href="#x-phy03-d1">Figure 3.1</a>). Exposure and air kerma describe the beam; absorbed dose is the energy left in tissue; equivalent and effective dose add biological weighting and can only be calculated.</p>
+<figure class="fig" id="x-phy03-d1"><img src="/physics/img/PHY03-d1.svg" width="860" height="560" alt="Staircase diagram linking exposure, air kerma, absorbed dose, equivalent dose and effective dose, with their units and the factor that converts each to the next"><figcaption><b class="cap-label">Figure 3.1.</b> <span class="cap-p"><strong>The ladder of radiation quantities.</strong> Each arrow shows the factor that converts one quantity to the next. Blue quantities can be measured; amber ones are computed.</span></figcaption></figure>
+<section><h3 id="s3-1-1">3.1.1 SI</h3>
+<p>The International System of Units (SI) builds every quantity from seven base units, of which the kilogram, metre, second and ampere matter here. The radiation units are all derived from them (<a class="xref" href="#ref-2">2</a>):</p>
+<ul>
+<li><strong>Becquerel (Bq)</strong> = one nuclear decay per second, s<sup>−1</sup>.</li>
+<li><strong>Coulomb per kilogram (C/kg)</strong> for exposure. It has no special name.</li>
+<li><strong>Gray (Gy)</strong> = 1 joule per kilogram, for kerma and absorbed dose.</li>
+<li><strong>Sievert (Sv)</strong> = also 1 J/kg, for equivalent and effective dose.</li>
+</ul>
+<p>Gray and sievert have the same dimensions but are not interchangeable. Gy is a physical energy concentration in a named material; Sv has been weighted and refers to stochastic risk. "mSv" for a skin dose or "mGy" for an effective dose is a classic distractor.</p>
+<h4 id="s3-1-1-1-prefixes">3.1.1.1 Prefixes: Nano- to Tera-</h4>
+<p>Values in medical radiation work span an enormous range, from nanograys of scatter behind a shielded wall to terabecquerels in a sealed source. Prefixes keep the numbers readable (<a class="xref" href="#x-phy03-t1">Table 3.1</a>); apart from centi, each step is a factor of 1,000.</p>
+<figure class="tbl" id="x-phy03-t1"><figcaption><b class="cap-label">Table 3.1.</b> <span class="cap-title">SI prefixes used in radiology, with typical examples</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Prefix (symbol)</th><th>Factor</th><th>Where you meet it</th></tr></thead>
+<tbody>
+<tr><td>nano (n)</td><td>10<sup>−9</sup></td><td>nGy/h of scatter outside a shielded room</td></tr>
+<tr><td>micro (μ)</td><td>10<sup>−6</sup></td><td>μSv for an extremity radiograph</td></tr>
+<tr><td>milli (m)</td><td>10<sup>−3</sup></td><td>mGy of CTDI<sub>vol</sub>; mSv; mCi of a dosage</td></tr>
+<tr><td>centi (c)</td><td>10<sup>−2</sup></td><td>cGy in radiation oncology (1 cGy = 1 rad)</td></tr>
+<tr><td>kilo (k)</td><td>10<sup>3</sup></td><td>kBq of a small check source (1 μCi = 37 kBq); keV</td></tr>
+<tr><td>mega (M)</td><td>10<sup>6</sup></td><td>MBq of a diagnostic dosage; MeV</td></tr>
+<tr><td>giga (G)</td><td>10<sup>9</sup></td><td>GBq of a therapy dosage</td></tr>
+<tr><td>tera (T)</td><td>10<sup>12</sup></td><td>TBq of a sealed source</td></tr>
+</tbody></table></div>
+</figure>
+<p>Two slips cause most errors: m (milli) and M (mega) differ by 10<sup>9</sup>, and conversions often need a prefix change (740 MBq = 0.74 GBq; 0.5 mSv = 500 μSv).</p>
+</section>
+<section><h3 id="s3-1-2">3.1.2 Traditional</h3>
+<p>The traditional units come from the centimetre–gram–second era: the <strong>roentgen</strong> (R) for exposure, the <strong>rad</strong> for absorbed dose, the <strong>rem</strong> for dose equivalent and the <strong>curie</strong> (Ci) for activity. NIST accepts them because they remain common in the United States but discourages their use (<a class="xref" href="#ref-2">2</a>).</p>
+<p>They have not gone away. The Nuclear Regulatory Commission (NRC) writes its rules in rem and curies with SI in parentheses, and defines all four units in 10 CFR 20.1004–20.1005 (<a class="xref" href="#ref-3">3</a>). FDA equipment rules give air kerma with the roentgen value beside it (<a class="xref" href="#ref-8">8</a>), survey meters read mR/h, and many departments order dosages in mCi. <a class="xref" href="#x-phy03-t2">Table 3.2</a> collects the quantities and conversions.</p>
+<figure class="tbl" id="x-phy03-t2"><figcaption><b class="cap-label">Table 3.2.</b> <span class="cap-title">Radiation quantities, units and conversions</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>What it describes</th><th>SI unit</th><th>Traditional unit</th><th>Conversion</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Activity, A</td><td>Decays per second in a source</td><td>Bq</td><td>Ci</td><td>1 Ci = 3.7 × 10<sup>10</sup> Bq; 1 mCi = 37 MBq</td><td>Dosages, sealed sources</td></tr>
+<tr><td>Exposure, X</td><td>Ion charge made by x- or γ-rays per mass of air</td><td>C/kg</td><td>R</td><td>1 R = 2.58 × 10<sup>−4</sup> C/kg</td><td>Survey meters, legacy specifications</td></tr>
+<tr><td>Kerma, K</td><td>Kinetic energy given to charged particles per mass</td><td>Gy</td><td>none</td><td>1 R ≈ 8.76 mGy air kerma</td><td>Tube output, fluoroscopy dose displays</td></tr>
+<tr><td>Absorbed dose, D</td><td>Energy absorbed per mass of a stated material</td><td>Gy</td><td>rad</td><td>1 Gy = 100 rad; 1 rad = 10 mGy</td><td>Organ, skin and fetal doses</td></tr>
+<tr><td>Equivalent dose, H<sub>T</sub></td><td>Organ dose weighted for radiation type</td><td>Sv</td><td>rem</td><td>1 Sv = 100 rem; 1 rem = 10 mSv</td><td>Organ limits for workers</td></tr>
+<tr><td>Effective dose, E</td><td>Sum of weighted organ doses; stochastic detriment</td><td>Sv</td><td>rem</td><td>1 mSv = 100 mrem</td><td>Comparing exams; dose limits</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Exact definitions from NIST and 10 CFR 20.1004–20.1005 (<a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-3">3</a>). The air kerma equivalent of the roentgen uses W<sub>air</sub>/e = 33.97 J/C (<a class="xref" href="#ref-10">10</a>).</p></div>
+</figure>
+</section>
+</section>
+<section><h2 id="s3-2">3.2 Radioactivity</h2>
+<p><strong>Activity</strong> is the number of nuclei that decay per unit time, A = λN, where λ is the decay constant and N the number of radioactive atoms. It counts events and says nothing about the energy emitted or the dose delivered: 370 MBq of F-18 and 370 MBq of Tc-99m give very different patient doses. Decay, half-life and equilibrium are covered in Chapter 35; here they matter only for converting and timing dosages.</p>
+<section><h3 id="s3-2-1">3.2.1 Dosage</h3>
+<p>In nuclear medicine, <strong>dosage</strong> means the amount of activity given to a patient, not a radiation dose. The NRC uses the word this way throughout 10 CFR 35: a <em>prescribed dosage</em> is the activity, or range of activity, that the authorized user documents, and a <em>unit dosage</em> is a single patient dosage prepared by a radiopharmacy that needs no further manipulation (<a class="xref" href="#ref-4">4</a>). Dosage is in MBq or mCi; dose is in mGy or mSv.</p>
+<p>Under 10 CFR 35.63, the activity of every dosage must be determined and recorded before it is given, by direct measurement in a dose calibrator or, for a unit dosage, by decay correction from the licensed supplier's measurement. A dosage outside the prescribed range, or more than 20% from the prescribed dosage, may not be used unless the authorized user directs otherwise (<a class="xref" href="#ref-4">4</a>). Because the activity in the syringe falls continuously, the clock matters (<a class="xref" href="#x-phy03-d3">Figure 3.2</a>).</p>
+<figure class="fig" id="x-phy03-d3"><img src="/physics/img/PHY03-d3.svg" width="860" height="480" alt="Decay curve of a Tc-99m syringe from 20 mCi at 08:00, with matching MBq scale and a shaded band showing the 20 percent window around a 15 mCi prescription"><figcaption><b class="cap-label">Figure 3.2.</b> <span class="cap-p"><strong>One dosage, two scales and a clock.</strong> A Tc-99m syringe holds 20 mCi (740 MBq) at 08:00 and half that after one 6-hour half-life. For a prescribed dosage of 15 mCi (555 MBq), the 20% window is 12–18 mCi, so this syringe is usable from about 08:55 to 12:26. The MBq axis is the mCi axis times 37.</span></figcaption></figure>
+<p>The window times in the figure come from the decay law: the syringe reaches 18 mCi when 2<sup>−t/6.01 h</sup> = 0.9, at t ≈ 0.9 h, and 12 mCi when the fraction is 0.6, at t ≈ 4.4 h.</p>
+</section>
+<section><h3 id="s3-2-2">3.2.2 SI – Becquerel (Bq)</h3>
+<p>One becquerel is one decay per second (<a class="xref" href="#ref-3">3</a>). It is a tiny unit (the natural potassium-40 in an adult body is several thousand becquerels), so diagnostic dosages are in MBq and therapy dosages in GBq: about 370 MBq of F-18 FDG, 740–1,110 MBq of Tc-99m MDP, several GBq of I-131 or Lu-177.</p>
+</section>
+<section><h3 id="s3-2-3">3.2.3 Traditional – Curie (Ci)</h3>
+<p>The curie was first set as roughly the activity of one gram of radium-226. It is now defined exactly: 1 Ci = 3.7 × 10<sup>10</sup> Bq = 37 GBq (<a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-3">3</a>). Because the prefixes scale together, the same factor of 37 links every matching pair:</p>
+<ul>
+<li>1 Ci = 37 GBq; 1 mCi = 37 MBq; 1 μCi = 37 kBq.</li>
+<li>MBq = mCi × 37. mCi = MBq ÷ 37 (about MBq × 0.027).</li>
+</ul>
+<p>Worked conversions: 10 mCi = 370 MBq; 25 mCi = 925 MBq; 100 mCi = 3.7 GBq; 555 MBq ÷ 37 = 15 mCi; 1 MBq ≈ 27 μCi.</p>
+<p class="callout"><strong>Exam point.</strong> 1 mCi = 37 MBq exactly. To check an answer, round 37 to 40: 20 mCi is "about 800" MBq, so 740 MBq is right and 74 or 7,400 MBq is a prefix slip.</p>
+</section>
+</section>
+<section><h2 id="s3-3">3.3 Exposure</h2>
+<p><strong>Exposure</strong> (X) is the total charge of ions of one sign produced in air by x- or γ-rays, divided by the mass of that air, once all the electrons set free by the photons have used up their energy in air. Three restrictions define it, and each is testable:</p>
+<ul>
+<li>It applies only to <strong>photons</strong>, not to electrons, alpha particles or neutrons.</li>
+<li>It applies only to <strong>air</strong>. There is no "exposure of tissue".</li>
+<li>It is practical only for photons up to about 3 MeV, because above that the secondary electrons travel too far for their ionization to be collected in a chamber of reasonable size.</li>
+</ul>
+<p>It is measured with an ionization chamber (Chapter 12) and describes the beam at a point, not what the patient absorbs.</p>
+<section><h3 id="s3-3-1">3.3.1 Coulomb/kilogram</h3>
+<p>The SI unit of exposure is the coulomb per kilogram of air. It has no special name and is rarely quoted clinically, because 1 C/kg is huge (about 3,900 R). It is a charge per mass, <em>not</em> the gray.</p>
+</section>
+<section><h3 id="s3-3-2">3.3.2 Roentgen (R)</h3>
+<p>The roentgen is defined as exactly 2.58 × 10<sup>−4</sup> C/kg (<a class="xref" href="#ref-2">2</a>). It can be turned into energy because making one ion pair in dry air costs on average W<sub>air</sub> = 33.97 eV, which is the same as 33.97 joules per coulomb of charge (<a class="xref" href="#ref-10">10</a>). So:</p>
+<p>1 R × 33.97 J/C = 2.58 × 10<sup>−4</sup> C/kg × 33.97 J/C ≈ 8.76 × 10<sup>−3</sup> J/kg = <strong>8.76 mGy of air kerma</strong>.</p>
+<p>The number is built into federal rules: tube-housing leakage of 100 mR in an hour at 1 m is written as 0.88 mGy, and the fluoroscopy rate limit of 10 R/min as 88 mGy/min (176 mGy/min, 20 R/min, with high-level control) (<a class="xref" href="#ref-8">8</a>).</p>
+<p>For quick estimates with diagnostic x-rays, many texts use a chain of rough equalities: 1 R of exposure gives about 1 rad (10 mGy) in soft tissue, which for x-rays is about 1 rem (10 mSv). It works because 1 R is 0.876 rad of air kerma and soft tissue absorbs 5–10% more energy per gram than air, giving about 0.92–0.96 rad (<a class="xref" href="#s3-5-1">Section 3.5.1</a>). It is fine for checking survey readings, not for calculations with exact factors, and it fails for bone at low energies.</p>
+<p><strong>2026 practice.</strong> Since the 2018 curriculum, equipment specifications, dose displays and AAPM and IEC documents have moved fully to air kerma; the roentgen survives mainly on survey meters.</p>
+</section>
+</section>
+<section><h2 id="s3-4">3.4 Kinetic Energy Released in Matter (KERMA)</h2>
+<p><strong>Kerma</strong> (K) is the sum of the initial kinetic energies of all charged particles released by uncharged radiation (photons or neutrons) in a small mass of material, divided by that mass. It is the first step of energy transfer: the photon interacts and an electron leaves carrying kinetic energy. Unlike exposure, kerma applies to any material and is an energy per mass.</p>
+<p>Kerma has two parts. <strong>Collision kerma</strong> is the energy the electrons will spend on ionization and excitation near their tracks. <strong>Radiative kerma</strong> is the part they will lose as bremsstrahlung, which escapes. In air and soft tissue at diagnostic energies the radiative part is a tiny fraction of a percent, so air kerma and air collision kerma are effectively equal, and air kerma is simply exposure in energy units.</p>
+<p>Air kerma has replaced exposure as the measured quantity behind nearly every patient dose indicator (<a class="xref" href="#x-phy03-p1">Figure 3.3</a>):</p>
+<ul>
+<li><strong>Radiography:</strong> entrance air kerma (Chapter 15).</li>
+<li><strong>Fluoroscopy:</strong> reference air kerma (K<sub>a,r</sub>, Gy) and kerma-area product (P<sub>KA</sub>, Gy·cm²), which is the same at any distance because beam area grows as kerma falls by the inverse square law (Chapter 21).</li>
+<li><strong>Mammography:</strong> incident air kerma, converted to mean glandular dose (Chapter 18).</li>
+<li><strong>CT:</strong> CTDI<sub>vol</sub> (mGy), measured in a PMMA phantom, and DLP (mGy·cm) (Chapter 24).</li>
+</ul>
+<figure class="fig" id="x-phy03-p1"><img src="/api/img?k=phys/PHY03-p1.webp" width="662" height="761" alt="Line drawings of a patient under a radiographic beam with the entrance dose point, under a fluoroscopic beam with dose-area product planes, and inside a CT gantry with CTDI and scan length"><figcaption><b class="cap-label">Figure 3.3.</b> <span class="cap-p"><strong>Where each modality's dose indicator is defined.</strong> Radiography uses a point value at the beam entrance (top left); fluoroscopy uses air kerma times beam area, equal at any plane (top right); CT uses a dose index times scan length (bottom). <span class="cap-src">Source: Verdun FR et al, RadioGraphics 2008, Figure 2.</span></span></figcaption></figure>
+<section><h3 id="s3-4-1">3.4.1 Gray (Gy)</h3>
+<p>Kerma is expressed in grays and has no traditional unit. Kerma and absorbed dose share the gray but happen in different places. Kerma counts energy <em>handed over</em> where the photon interacts. Absorbed dose counts energy <em>left behind</em> where the electrons slow down and stop.</p>
+<p>When the electrons stop close to where they start, the two are nearly equal. This is the condition of <strong>charged-particle equilibrium</strong> (CPE): as much electron energy enters a small volume as leaves it. Diagnostic x-rays produce electrons with ranges well under a millimetre, so CPE holds almost everywhere and dose equals collision kerma, except in thin layers at interfaces.</p>
+<p>Megavoltage therapy beams show the difference clearly (<a class="xref" href="#x-phy03-d2">Figure 3.4</a>). Their electrons travel forward for centimetres, so skin dose is low and builds up with depth while kerma is highest at the surface: the basis of skin sparing.</p>
+<figure class="fig" id="x-phy03-d2"><img src="/physics/img/PHY03-d2.svg" width="860" height="500" alt="Graph of collision kerma falling exponentially with depth and absorbed dose rising through a build-up region to a maximum near 1.5 cm, then running just above kerma"><figcaption><b class="cap-label">Figure 3.4.</b> <span class="cap-p"><strong>Kerma versus absorbed dose with depth.</strong> In a megavoltage beam, kerma is greatest at the surface while dose builds up with depth. The two curves meet at d<sub>max</sub>; past it, dose runs slightly above kerma because electrons deposit energy a little downstream of where they were released. Curves are illustrative.</span></figcaption></figure>
+</section>
+</section>
+<section><h2 id="s3-5">3.5 Absorbed Dose</h2>
+<p><strong>Absorbed dose</strong> (D) is the mean energy imparted by ionizing radiation to a small volume of matter, divided by its mass. It applies to every ionizing radiation and every material, but a dose means nothing until the material is named: 5 mGy to air and to bone are different situations.</p>
+<p>Absorbed dose is the physical quantity that predicts <strong>tissue reactions</strong> (deterministic effects). Thresholds for erythema, epilation, cataract, sterility and fetal malformation are all in Gy (Chapters 9, 10 and 21).</p>
+<p>Dose is an energy concentration, not a total energy. A whole-body 1 Gy warms tissue by only about 0.0002 °C yet is clinically serious: what matters is how energy is distributed along tracks. Dose times mass, the total energy, is the integral dose (joules).</p>
+<section><h3 id="s3-5-1">3.5.1 Gray (Gy)</h3>
+<p>One gray is 1 J/kg (<a class="xref" href="#ref-3">3</a>). Diagnostic organ doses are usually milligrays; the skin in a long interventional procedure can reach several Gy.</p>
+<h4 id="s3-5-1-air-to-tissue">From air kerma to tissue dose</h4>
+<p>A dosimeter measures air kerma, but the patient is made of tissue. Where CPE holds, the dose to a medium at a point equals the air kerma there multiplied by the ratio of the mass energy-absorption coefficients, (μ<sub>en</sub>/ρ)<sub>medium</sub> ÷ (μ<sub>en</sub>/ρ)<sub>air</sub>. From the NIST tables (<a class="xref" href="#ref-9">9</a>):</p>
+<ul>
+<li><strong>Soft tissue (skeletal muscle):</strong> ratio about 1.05 at 30–40 keV, 1.07 at 60 keV and 1.09 at 100 keV. Soft tissue receives 5–10% more dose than air in the same beam.</li>
+<li><strong>Cortical bone:</strong> ratio about 7.0 at 30 keV, 4.6 at 60 keV and 2.0 at 100 keV. Bone's higher atomic number boosts photoelectric absorption, so at low energies it absorbs several times more energy per gram than soft tissue.</li>
+</ul>
+<p>Older texts call the product 0.876 × ratio the <em>f-factor</em> (rad per roentgen): about 0.92–0.96 for soft tissue, which is why 1 R ≈ 1 rad there. At the skin, radiation scattered back from deeper tissue adds a further increase, so entrance skin dose is larger than the incident air kerma measured free in air. (Interactions: Chapter 2.)</p>
+</section>
+<section><h3 id="s3-5-2">3.5.2 Rad</h3>
+<p>The rad (radiation absorbed dose) is 100 erg per gram, which is 0.01 J/kg (<a class="xref" href="#ref-3">3</a>). So 1 Gy = 100 rad, 1 rad = 1 cGy = 10 mGy, and 1 mGy = 100 mrad. "180 cGy per fraction" and "180 rad per fraction" are the same. The Joint Commission's former fluoroscopy sentinel-event trigger was written as both 1,500 rad and 15 Gy to a single skin field; the current definition is based on permanent tissue injury, with no dose number (<a class="xref" href="#ref-15">15</a>; Chapter 21).</p>
+</section>
+</section>
+<section><h2 id="s3-6">3.6 Equivalent Dose</h2>
+<p>Equal absorbed doses of different radiations do not do equal harm: densely ionizing (high-LET) particles such as alpha particles cause more complex, less repairable DNA damage than x-rays. <strong>Equivalent dose</strong> to an organ or tissue T adjusts for this:</p>
+<p>H<sub>T</sub> = Σ<sub>R</sub> w<sub>R</sub> × D<sub>T,R</sub></p>
+<p>where D<sub>T,R</sub> is the mean absorbed dose to the organ from radiation type R and w<sub>R</sub> is its radiation weighting factor (<a class="xref" href="#ref-5">5</a>).</p>
+<section><h3 id="s3-6-1">3.6.1 Radiation Weighting Factors</h3>
+<p>The International Commission on Radiological Protection (ICRP) chooses w<sub>R</sub> from the relative biological effectiveness of each radiation for stochastic effects at low dose; they are judgement values, not measured RBEs (<a class="xref" href="#x-phy03-t3">Table 3.3</a>).</p>
+<figure class="tbl" id="x-phy03-t3"><figcaption><b class="cap-label">Table 3.3.</b> <span class="cap-title">Radiation weighting factors (ICRP 103) and NRC quality factors</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Radiation</th><th>ICRP 103 w<sub>R</sub></th><th>NRC quality factor Q (10 CFR 20.1004)</th></tr></thead>
+<tbody>
+<tr><td>Photons (x-rays, γ-rays), all energies</td><td>1</td><td>1</td></tr>
+<tr><td>Electrons, positrons, beta particles, muons</td><td>1</td><td>1</td></tr>
+<tr><td>Protons</td><td>2</td><td>10 (high-energy protons)</td></tr>
+<tr><td>Neutrons</td><td>Continuous function of energy: about 2.5 thermal, peak near 20 at about 1 MeV</td><td>10 if energy unknown; 2 to 11 by energy</td></tr>
+<tr><td>Alpha particles, fission fragments, heavy ions</td><td>20</td><td>20</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>ICRP 103 (<a class="xref" href="#ref-5">5</a>); 10 CFR 20.1004 (<a class="xref" href="#ref-3">3</a>). ICRP 60 had used 5 for protons and step values for neutrons.</p></div>
+</figure>
+<p>Every radiation in diagnostic imaging and nuclear medicine (photons, beta particles, positrons, conversion electrons) has w<sub>R</sub> = 1, so organ dose in mGy and equivalent dose in mSv are the same number. The factor matters for alpha emitters such as Ra-223, radon progeny and neutrons.</p>
+<p>Worked example: a worker's hand receives 0.5 mGy from gamma rays and 0.1 mGy from alpha particles. H = (1 × 0.5) + (20 × 0.1) = 2.5 mSv.</p>
+<p>The NRC keeps the older ICRP 26 terms, <strong>dose equivalent</strong> and <strong>quality factor</strong> Q; ICRP replaced them with equivalent dose and w<sub>R</sub> in 1990. Exam questions may use either.</p>
+<p class="callout"><strong>Exam point.</strong> Do not apply w<sub>R</sub> to judge tissue reactions. Skin, lens and fetal thresholds are in Gy of absorbed dose. ICRP Publication 147 (2021) concluded that equivalent dose is not needed as a separate protection quantity and that future limits for skin, extremities and lens should be set in absorbed dose (<a class="xref" href="#ref-6">6</a>).</p>
+</section>
+<section><h3 id="s3-6-2">3.6.2 Sievert (Sv)</h3>
+<p>Equivalent dose is expressed in sieverts. Because w<sub>R</sub> is dimensionless, 1 Sv is also 1 J/kg; the name signals weighting. NRC organ limits use it: 0.5 Sv a year to any organ, skin or extremity and 0.15 Sv to the lens (<a class="xref" href="#ref-7">7</a>; Chapter 11). Personal dosimeters report operational quantities designed to estimate these values: deep dose at 1 cm depth, lens dose at 0.3 cm and shallow dose at 0.007 cm.</p>
+</section>
+<section><h3 id="s3-6-3">3.6.3 Rem</h3>
+<p>The rem (roentgen equivalent man) is the traditional unit: dose equivalent in rem equals absorbed dose in rad times Q, and 1 rem = 0.01 Sv = 10 mSv (<a class="xref" href="#ref-3">3</a>). Useful pairs: 1 mrem = 10 μSv; 100 mrem = 1 mSv; 5 rem = 50 mSv.</p>
+</section>
+</section>
+<section><h2 id="s3-7">3.7 Effective Dose</h2>
+<p>Medical exposures are partial-body, and organs differ in radiosensitivity. <strong>Effective dose</strong> (E) puts any exposure on one scale as a weighted sum of organ equivalent doses:</p>
+<p>E = Σ<sub>T</sub> w<sub>T</sub> × H<sub>T</sub></p>
+<p>The meaning is: the uniform whole-body dose that would carry the same total stochastic detriment as the actual, non-uniform exposure. ICRP calculates it for a <em>reference person</em>, sex-averaged and averaged over ages, using computational phantoms rather than any real patient (<a class="xref" href="#ref-5">5</a>, <a class="xref" href="#ref-1">1</a>). It therefore cannot be measured, only calculated.</p>
+<h4 id="s3-7-uses">What effective dose is for</h4>
+<ul>
+<li><strong>Appropriate:</strong> comparing examinations, protocols and modalities (a CT versus a nuclear medicine study); optimization; dose limits; adding external and internal exposures; comparing with natural background, about 3.1 mSv a year in the United States (<a class="xref" href="#ref-13">13</a>).</li>
+<li><strong>Not appropriate:</strong> the cancer risk of a named patient, skin injury or other tissue reactions, and fetal dose. Use organ absorbed dose with age- and sex-specific risk models (<a class="xref" href="#ref-6">6</a>).</li>
+</ul>
+<p>Verdun and colleagues note an uncertainty of about ±40% even for a standard adult, far more for an individual, so effective dose should guide professionals optimizing protocols rather than be quoted to a patient as personal risk (<a class="xref" href="#ref-1">1</a>). ICRP 147 restated the position in 2021: effective dose may be used as an approximate indicator of possible stochastic risk, recognizing that lifetime cancer risk varies with age at exposure, sex and population group, and that best estimates for an individual need organ doses and specific risk models (<a class="xref" href="#ref-6">6</a>). Per mSv, the risk is higher for children and lower for older adults.</p>
+<h4 id="s3-7-estimating">Estimating effective dose in practice</h4>
+<p>Clinically, effective dose is estimated by multiplying a measurable dose indicator by a conversion coefficient derived from phantom calculations (<a class="xref" href="#ref-1">1</a>):</p>
+<ul>
+<li><strong>CT:</strong> E ≈ DLP × k. With the adult chest k-factor of 0.014 mSv/(mGy·cm), a DLP of 400 mGy·cm gives about 5.6 mSv; a head CT with DLP 1,000 mGy·cm and k = 0.0021 gives about 2.1 mSv (<a class="xref" href="#ref-11">11</a>). Pediatric k-factors are larger: for a newborn about 3 times the adult value for the chest or abdomen and about 5 times for the head (<a class="xref" href="#ref-11">11</a>).</li>
+<li><strong>Nuclear medicine:</strong> E = administered activity × dose coefficient. For F-18 FDG at about 0.019 mSv/MBq, 370 MBq gives about 7 mSv (<a class="xref" href="#ref-12">12</a>). This is where dosage (MBq) turns into dose (mSv).</li>
+<li><strong>Fluoroscopy and radiography:</strong> P<sub>KA</sub> or entrance air kerma times a projection-specific coefficient.</li>
+</ul>
+<p>Typical adult values give a sense of scale: chest radiograph 0.02 mSv, head CT about 2 mSv, abdomen CT about 8 mSv, and a few interventional procedures several tens of mSv (<a class="xref" href="#ref-12">12</a>).</p>
+<section><h3 id="s3-7-1">3.7.1 Tissue Weighting Factors</h3>
+<p>Tissue weighting factors (w<sub>T</sub>) give each organ's share of the detriment from uniform whole-body exposure and add to 1.00. ICRP has revised them twice; the NRC still uses the oldest set (<a class="xref" href="#x-phy03-t4">Table 3.4</a>).</p>
+<figure class="tbl" id="x-phy03-t4"><figcaption><b class="cap-label">Table 3.4.</b> <span class="cap-title">Tissue weighting factors in three generations of ICRP recommendations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Tissue</th><th>ICRP 103 (2007), current</th><th>ICRP 60 (1990)</th><th>ICRP 26 (1977), used by NRC</th></tr></thead>
+<tbody>
+<tr><td>Red bone marrow, colon, lung, stomach</td><td>0.12 each</td><td>0.12 each</td><td>Marrow 0.12, lung 0.12; colon and stomach in remainder</td></tr>
+<tr><td>Breast</td><td>0.12</td><td>0.05</td><td>0.15</td></tr>
+<tr><td>Remainder tissues (adrenals, heart, kidneys, pancreas, prostate or uterus, and others)</td><td>0.12 (shared)</td><td>0.05</td><td>0.30</td></tr>
+<tr><td>Gonads</td><td>0.08</td><td>0.20</td><td>0.25</td></tr>
+<tr><td>Bladder, esophagus, liver</td><td>0.04 each</td><td>0.05 each</td><td>remainder</td></tr>
+<tr><td>Thyroid</td><td>0.04</td><td>0.05</td><td>0.03</td></tr>
+<tr><td>Bone surface, skin</td><td>0.01 each</td><td>0.01 each</td><td>Bone surface 0.03; skin not weighted</td></tr>
+<tr><td>Brain, salivary glands</td><td>0.01 each</td><td>Brain in remainder</td><td>remainder</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>ICRP 103 (<a class="xref" href="#ref-5">5</a>); ICRP 60 (<a class="xref" href="#ref-14">14</a>); 10 CFR 20.1003 (<a class="xref" href="#ref-7">7</a>). Each column sums to 1.00.</p></div>
+</figure>
+<p>Two changes in ICRP 103 are favourite questions. The <strong>gonads fell</strong> from 0.20 to 0.08 because heritable effects have never been shown in human populations and their estimated risk was revised down. The <strong>breast rose</strong> from 0.05 to 0.12 because newer cancer incidence data show it to be among the most radiosensitive organs. Chest CT therefore has a higher effective dose under ICRP 103 than under ICRP 60.</p>
+<p>Worked example: a radioiodine study delivers an equivalent dose of 10 mSv to the thyroid and negligible dose elsewhere. E = 0.04 × 10 mSv = 0.4 mSv. Conversely, if every organ received 3 mSv, E = 3 mSv because the factors sum to 1.</p>
+<p>The NRC defines <strong>total effective dose equivalent</strong> (TEDE) as the external deep-dose equivalent plus the committed effective dose equivalent from intakes, using the ICRP 26 weights (<a class="xref" href="#ref-7">7</a>). The NRC dropped its plan to adopt ICRP 103 values, so in 2026 US worker doses still use 1977 factors while imaging effective doses use ICRP 103.</p>
+</section>
+<section><h3 id="s3-7-2">3.7.2 Sievert (Sv)</h3>
+<p>Effective dose is reported in sieverts, almost always millisieverts for imaging. The occupational limit is 50 mSv a year and the public limit 1 mSv a year (Chapter 11). For protection purposes ICRP uses a nominal detriment of about 5% per Sv, so 10 mSv corresponds to roughly 5 in 10,000 in a population, not for an individual (<a class="xref" href="#ref-5">5</a>; Chapter 10).</p>
+<p class="callout"><strong>Exam point.</strong> Effective dose is in Sv, is calculated (never measured), uses a sex- and age-averaged reference person, and is the right quantity to compare a CT with a nuclear medicine study. It is the wrong quantity for skin injury, fetal dose or a named patient's risk.</p>
+</section>
+<section><h3 id="s3-7-3">3.7.3 Rem</h3>
+<p>Effective dose in traditional units is in rem or mrem, with 1 rem = 10 mSv. The NRC writes its annual limits as 5 rem (0.05 Sv) TEDE for workers and 0.1 rem (1 mSv) for members of the public (<a class="xref" href="#ref-7">7</a>). Background of 3.1 mSv a year is about 310 mrem.</p>
+</section>
+</section>
+<section><h2 id="phy03-key">Key Points</h2>
+<ul>
+<li>Activity: 1 Bq = 1 decay per second; 1 Ci = 3.7 × 10<sup>10</sup> Bq; 1 mCi = 37 MBq; 1 μCi = 37 kBq.</li>
+<li>Dosage is administered activity (MBq, mCi); dose is energy or risk (mGy, mSv). NRC 35.63 requires measuring each dosage and allows a 20% deviation from the prescribed dosage unless the authorized user directs otherwise.</li>
+<li>Exposure is ion charge per mass of air, photons only, SI unit C/kg; 1 R = 2.58 × 10<sup>−4</sup> C/kg.</li>
+<li>1 R ≈ 8.76 mGy air kerma (W<sub>air</sub> = 33.97 eV per ion pair); 10 R/min = 88 mGy/min.</li>
+<li>Kerma is energy transferred to charged particles per mass, in Gy, for photons or neutrons in any material. Air kerma underlies ESAK, K<sub>a,r</sub>, P<sub>KA</sub>, CTDI and mammographic incident air kerma.</li>
+<li>Absorbed dose is energy absorbed per mass of a named material: 1 Gy = 1 J/kg = 100 rad. It governs tissue reactions.</li>
+<li>Kerma equals dose under charged-particle equilibrium, which holds at diagnostic energies; megavoltage beams show build-up and skin sparing.</li>
+<li>Soft tissue gets 5–10% more dose than air in the same beam; bone gets several times more at low photon energies.</li>
+<li>Equivalent dose H<sub>T</sub> = Σ w<sub>R</sub> D<sub>T,R</sub>, in Sv; w<sub>R</sub> = 1 for photons and electrons, 2 for protons, 20 for alpha particles, energy-dependent for neutrons.</li>
+<li>Effective dose E = Σ w<sub>T</sub> H<sub>T</sub>, in Sv; it is calculated for a reference person and is used to compare exams and set limits, not for individual risk.</li>
+<li>ICRP 103: breast 0.12 (up from 0.05), gonads 0.08 (down from 0.20), thyroid 0.04, skin 0.01; the factors sum to 1.</li>
+<li>The NRC still uses ICRP 26 weighting factors and the terms dose equivalent, quality factor and TEDE.</li>
+<li>1 Sv = 100 rem; 1 rem = 10 mSv; 1 mrem = 10 μSv.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="phy03-refs">References</h2><ol>
+<li id="ref-1">Verdun FR, Bochud F, Gudinchet F, Aroua A, Schnyder P, Meuli R. Radiation risk: what you should know to tell your patient. RadioGraphics 2008;28(7):1807–1816. doi:10.1148/rg.287085042</li>
+<li id="ref-2">Thompson A, Taylor BN. Guide for the Use of the International System of Units (SI). NIST Special Publication 811, 2008 edition, Chapter 5 and Table 9. https://www.nist.gov/pml/special-publication-811</li>
+<li id="ref-3">U.S. Nuclear Regulatory Commission. 10 CFR 20.1004, Units of radiation dose, and 20.1005, Units of radioactivity. eCFR, current text checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A</li>
+<li id="ref-4">U.S. Nuclear Regulatory Commission. 10 CFR 35.2, Definitions, and 35.63, Determination of dosages of unsealed byproduct material for medical use. eCFR, current text checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-35</li>
+<li id="ref-5">International Commission on Radiological Protection. The 2007 Recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann ICRP 2007;37(2–4).</li>
+<li id="ref-6">International Commission on Radiological Protection. Use of dose quantities in radiological protection. ICRP Publication 147. Ann ICRP 2021;50(1). doi:10.1177/0146645320911864</li>
+<li id="ref-7">U.S. Nuclear Regulatory Commission. 10 CFR 20.1003, Definitions (weighting factors, TEDE), 20.1201, Occupational dose limits for adults, and 20.1301, Dose limits for individual members of the public. eCFR, checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20</li>
+<li id="ref-8">U.S. Food and Drug Administration. 21 CFR 1020.30(k), Leakage radiation from the diagnostic source assembly, and 1020.32(d), Fluoroscopic air kerma rates. eCFR, checked December 2026. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-J/part-1020</li>
+<li id="ref-9">Hubbell JH, Seltzer SM. Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients (NIST Standard Reference Database 126): air, skeletal muscle (ICRU-44) and cortical bone (ICRU-44). https://physics.nist.gov/PhysRefData/XrayMassCoef/</li>
+<li id="ref-10">International Commission on Radiation Units and Measurements. Key Data for Ionizing-Radiation Dosimetry: Measurement Standards and Applications. ICRU Report 90. J ICRU 2014;14(1) (published 2016).</li>
+<li id="ref-11">American Association of Physicists in Medicine. The Measurement, Reporting, and Management of Radiation Dose in CT. AAPM Report 96, 2008, Table 3. https://www.aapm.org/pubs/reports/RPT_96.pdf</li>
+<li id="ref-12">Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li id="ref-13">National Council on Radiation Protection and Measurements. Ionizing Radiation Exposure of the Population of the United States. NCRP Report 160, 2009.</li>
+<li id="ref-14">International Commission on Radiological Protection. 1990 Recommendations of the International Commission on Radiological Protection. ICRP Publication 60. Ann ICRP 1991;21(1–3).</li>
+<li id="ref-15">The Joint Commission. Sentinel Event Data 2024 Annual Review (list of sentinel event types: fluoroscopy resulting in permanent tissue injury). https://www.jointcommission.org/-/media/tjc/documents/resources/patient-safety-topics/sentinel-event/2024/2024_sentinel-event-_annual-review_published-2024.pdf</li>
+</ol></section>

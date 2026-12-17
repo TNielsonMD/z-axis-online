@@ -1,0 +1,185 @@
+{
+ "slot": "PL80",
+ "questions": [
+  {
+   "id": "PHY36-006",
+   "kind": "scenario",
+   "topic": "Collimator Resolution",
+   "stem": "A planar bone image of a patient in a wheelchair is acquired with the LEHR collimator about 25 cm from the pelvis, and the image is blurry. Which change will most improve spatial resolution on the repeat image?",
+   "options": [
+    "Doubling the acquired counts",
+    "Changing from a 256 × 256 to a 512 × 512 matrix",
+    "Applying a stronger smoothing filter",
+    "Positioning the detector as close as possible to the patient"
+   ],
+   "answer": 3,
+   "explain": "Collimator resolution worsens roughly linearly with source distance and dominates system resolution beyond a few centimeters. More counts reduce noise but not blur; a finer matrix cannot add detail the collimator never passed; smoothing blurs further.",
+   "ref": "s14-1-6-3-3"
+  },
+  {
+   "id": "PHY36-007",
+   "kind": "calculation",
+   "topic": "System Resolution",
+   "stem": "At a given source depth, a camera's intrinsic resolution is 3 mm FWHM and its collimator resolution is 4 mm FWHM. What is the system resolution?",
+   "options": [
+    "3.5 mm",
+    "5 mm",
+    "7 mm",
+    "12 mm"
+   ],
+   "answer": 1,
+   "explain": "The terms add in quadrature: √(3² + 4²) = √25 = 5 mm. Simple addition (7 mm) overstates the blur and averaging (3.5 mm) understates it. The result is always at least as large as the larger term.",
+   "ref": "s14-1-6-3-3"
+  },
+  {
+   "id": "PHY36-008",
+   "kind": "concept",
+   "topic": "Collimator Sensitivity",
+   "stem": "A Tc-99m point source in air is moved from 5 cm to 20 cm in front of a parallel-hole collimator. How does the recorded count rate change?",
+   "options": [
+    "It stays about the same",
+    "It falls to about one quarter",
+    "It falls to about one sixteenth",
+    "It roughly doubles"
+   ],
+   "answer": 0,
+   "explain": "For a parallel-hole collimator the inverse-square loss is offset by each hole viewing a larger area, so sensitivity in air is nearly independent of distance. Resolution does worsen with distance. In a patient, extra depth would still reduce counts through attenuation; a pinhole, by contrast, loses sensitivity roughly as 1/z².",
+   "ref": "s14-1-6-3-2"
+  },
+  {
+   "id": "PHY36-009",
+   "kind": "calculation",
+   "topic": "Collimator Sensitivity and Resolution",
+   "stem": "A parallel-hole collimator is redesigned with holes twice as wide, the same hole length and negligible septal thickness. Compared with the original, it has approximately:",
+   "options": [
+    "Twice the sensitivity and the same resolution",
+    "Four times the sensitivity and half the FWHM",
+    "Four times the sensitivity and about twice the FWHM",
+    "Twice the sensitivity and about four times the FWHM"
+   ],
+   "answer": 2,
+   "explain": "Geometric efficiency scales with (d/L)², so doubling d gives about 4× the counts. Collimator resolution is proportional to d(L + z)/L, so the FWHM roughly doubles. Sensitivity and resolution cannot both improve by changing hole size.",
+   "ref": "s14-1-6-3-2"
+  },
+  {
+   "id": "PHY36-010",
+   "kind": "calculation",
+   "topic": "Pinhole Collimator",
+   "stem": "For pinhole thyroid imaging, the aperture is 25 cm from the crystal and the gland lies 5 cm from the aperture. How does the gland appear on the image?",
+   "options": [
+    "One fifth of its size, upright",
+    "Actual size, inverted",
+    "Five times its size, upright",
+    "Five times its size, inverted"
+   ],
+   "answer": 3,
+   "explain": "Pinhole magnification is f/z = 25/5 = 5, and rays crossing through the aperture invert the image. Because z differs for front and back of the gland, magnification varies with depth (parallax). Upright images come from parallel-hole and converging collimators.",
+   "ref": "s14-1-6-3-1"
+  },
+  {
+   "id": "PHY36-011",
+   "kind": "scenario",
+   "topic": "Collimator Energy Specification",
+   "stem": "A Ga-67 citrate study (photons at 93, 185 and 300 keV) is acquired by mistake with a low-energy high-resolution collimator. What is the most likely appearance?",
+   "options": [
+    "Hazy, low-contrast images as higher-energy photons penetrate the thin septa",
+    "Sharper images than usual, since LEHR has the finest holes",
+    "No image at all, because the collimator stops every photon above 160 keV",
+    "Concentric rings from a center-of-rotation error"
+   ],
+   "answer": 0,
+   "explain": "Ga-67 needs a medium-energy collimator. The thin septa of a low-energy collimator let 185 and 300 keV photons cross between holes, adding haze, reducing contrast and producing spokes around hot spots. Penetrating photons are not all stopped, and rings are a SPECT problem unrelated to collimator energy.",
+   "ref": "s14-1-6-3-4"
+  },
+  {
+   "id": "PHY36-012",
+   "kind": "scenario",
+   "topic": "Septal Penetration",
+   "stem": "On a post-therapy I-131 whole-body scan acquired with a high-energy collimator, a six-pointed star surrounds intense uptake in the thyroid bed. What causes the star?",
+   "options": [
+    "A failed photomultiplier tube under the neck",
+    "High-energy photons penetrating the septa of a hexagonal-hole collimator",
+    "Patient motion during the whole-body sweep",
+    "Skin contamination with radioiodine"
+   ],
+   "answer": 1,
+   "explain": "Very intense I-131 activity sends enough photons through the septa that the hexagonal hole pattern is printed as a six-spoked star, even with a high-energy collimator. A failed PMT gives a round defect fixed on the detector, motion gives blurring or doubling, and contamination gives focal spots without spokes.",
+   "ref": "s14-1-6-3-4"
+  },
+  {
+   "id": "PHY36-013",
+   "kind": "calculation",
+   "topic": "Matrix Size and Zoom",
+   "stem": "A camera with a 40 cm field of view acquires a 128 × 128 image with zoom 2. What is the pixel size?",
+   "options": [
+    "6.3 mm",
+    "3.1 mm",
+    "1.6 mm",
+    "0.8 mm"
+   ],
+   "answer": 2,
+   "explain": "Pixel size = FOV ÷ (matrix × zoom) = 400 mm ÷ (128 × 2) ≈ 1.6 mm, over a 20 cm field. Without zoom it would be 3.1 mm; 6.3 mm corresponds to a 64 × 64 matrix. Zoom does not improve the collimator's resolution.",
+   "ref": "s14-1-6-4-5"
+  },
+  {
+   "id": "PHY36-014",
+   "kind": "calculation",
+   "topic": "Matrix Size and Noise",
+   "stem": "A static image is reacquired with the same total counts over the same field but in a 256 × 256 matrix instead of 128 × 128. How does the relative noise in each pixel change?",
+   "options": [
+    "It is unchanged, because the total counts are the same",
+    "It doubles, because each pixel holds a quarter of the counts",
+    "It quadruples, because there are four times as many pixels",
+    "It halves, because smaller pixels sample more finely"
+   ],
+   "answer": 1,
+   "explain": "Four times as many pixels share the same counts, so each pixel has N/4 counts. Relative noise is 1/√N, so it rises by √4 = 2, not 4. This is why fine matrices are kept for high-count statics.",
+   "ref": "s14-1-6-4-5"
+  },
+  {
+   "id": "PHY36-015",
+   "kind": "calculation",
+   "topic": "Gated Acquisition",
+   "stem": "A gated blood pool study divides each R–R interval into 16 frames. The patient's heart rate is a steady 60 beats/min. How long is each frame?",
+   "options": [
+    "16 ms",
+    "37.5 ms",
+    "100 ms",
+    "62.5 ms"
+   ],
+   "answer": 3,
+   "explain": "At 60 beats/min the R–R interval is 1,000 ms; 1,000 ÷ 16 = 62.5 ms per frame. Counts from the same phase of hundreds of accepted beats are summed into each frame, since one beat has far too few counts for an image.",
+   "ref": "s14-1-6-4-3"
+  },
+  {
+   "id": "PHY36-016",
+   "kind": "scenario",
+   "topic": "List Mode",
+   "stem": "After a gated cardiac acquisition, the physician wants to exclude ectopic beats and re-bin the data into a different number of frames. Which acquisition mode would have allowed this without rescanning?",
+   "options": [
+    "List mode",
+    "Frame mode with arrhythmia rejection turned off",
+    "Static preset-count mode",
+    "Dynamic mode with 1-minute frames"
+   ],
+   "answer": 0,
+   "explain": "List mode stores every event with its position, energy and time stamp plus ECG triggers, so beats can be rejected and frames redefined afterward. Frame-mode data are already binned and cannot be regated; static and dynamic images contain no cardiac-phase information. The cost is larger files and more processing.",
+   "ref": "s14-1-6-4-4"
+  },
+  {
+   "id": "PHY36-017",
+   "kind": "scenario",
+   "topic": "Count Rate and Administered Activity",
+   "stem": "Under weight-based dosing, a child receives half the activity that would be used for the same study in a larger patient. Ignoring differences in body size and attenuation, and using the same collimator, how long must each view be acquired to collect the same number of counts?",
+   "options": [
+    "The same time",
+    "Half the time",
+    "About twice the time",
+    "About four times the time"
+   ],
+   "answer": 2,
+   "explain": "Counts collected = activity × sensitivity × time, so halving activity requires doubling time for the same counts and noise. Four times would apply only if the counts had to double. The longer time raises the chance of motion, which is why a higher-sensitivity collimator is sometimes chosen.",
+   "ref": "s14-1-6-4-6"
+  }
+ ]
+}

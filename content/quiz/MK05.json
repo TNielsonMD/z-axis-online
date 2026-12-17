@@ -1,0 +1,88 @@
+{
+  "slot": "MK05",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A PA radiograph of the wrist is labeled with numbers marking the radiocarpal and midcarpal articulations. In scapholunate advanced collapse (SLAC) wrist, which labeled articulation is characteristically spared, even in advanced disease?",
+      "image": { "src": "6132295/jagrr-1-e017-g001.webp", "crop": null, "alt": "PA radiograph of the wrist with numbered articulations" },
+      "options": ["Articulation 1", "Articulation 2", "Articulation 3", "Articulation 5"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Articulation 3 is the radiolunate joint. In SLAC wrist, arthritis starts at the radial styloid-scaphoid joint (1), spreads to the whole radioscaphoid joint (2), and finally reaches the capitolunate midcarpal joint (5), while the radiolunate joint stays preserved because the lunate remains congruent with its fossa. That preserved radiolunate joint is why proximal row carpectomy or four-corner fusion remain options in SLAC wrist.",
+      "ref": "s5"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 62-year-old man has chronic wrist pain and stiffness without prior fracture or inflammatory disease. PA radiograph of the wrist is shown. Click the articulation with degenerative change.",
+      "image": { "src": "6132295/jagrr-1-e017-g004.webp", "crop": [0, 0, 0.5, 1], "alt": "PA radiograph of the wrist" },
+      "spot": [0.42, 0.57, 0.65, 0.71],
+      "explain": "Joint space narrowing and subchondral sclerosis are confined to the radiolunate joint, while the radial styloid-scaphoid and radioscaphoid joints are preserved. Isolated radiolunate OA does not fit the SLAC pattern, which always involves the radioscaphoid joint first. Recognizing non-SLAC patterns matters because the usual SLAC procedures assume a preserved radiolunate joint.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 58-year-old man has chronic dorsal wrist pain. He has no history of fracture or inflammatory arthritis. PA radiograph of the wrist is shown. Which description best classifies the arthritis?",
+      "image": { "src": "6132295/jagrr-1-e017-g005.webp", "crop": [0, 0, 0.515, 1], "alt": "PA radiograph of the wrist" },
+      "options": ["Midcarpal OA with radioscaphoid sparing (non-SLAC)", "SLAC wrist, radial styloid-scaphoid stage", "SNAC wrist", "Inflammatory arthritis with pancarpal involvement", "Isolated scaphotrapeziotrapezoidal OA"],
+      "answer": 0,
+      "explain": "Narrowing and sclerosis involve the midcarpal joint around the capitate head (scaphocapitate and capitolunate), while the radioscaphoid joint is preserved. By definition SLAC requires radioscaphoid involvement (styloid-scaphoid, then the whole radioscaphoid joint, then capitolunate), so midcarpal disease with a normal radioscaphoid joint is a non-SLAC pattern. There is no scaphoid nonunion to suggest SNAC, and no diffuse narrowing, erosions or osteopenia to suggest inflammatory arthritis.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old man has a scapholunate ligament tear that was never treated after a fall years ago. If SLAC wrist develops, where do degenerative changes appear first?",
+      "options": ["Radial styloid-scaphoid joint", "Radiolunate joint", "Capitolunate joint", "Scaphotrapeziotrapezoidal joint", "Distal radioulnar joint"],
+      "answer": 0,
+      "explain": "SLAC wrist progresses in a predictable sequence: radial styloid-scaphoid arthritis first, then the proximal radioscaphoid joint, then the midcarpal (capitolunate) joint. The rotatory subluxed scaphoid loads the radial styloid abnormally, which is why styloid beaking is the earliest sign. The radiolunate joint is characteristically spared.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old carpenter has a painful wrist. PA radiograph shows a 5-mm gap between the scaphoid and lunate, pointed beaking of the radial styloid, and narrowing of the radioscaphoid joint; the radiolunate joint is preserved. There is no chondrocalcinosis and the scaphoid is intact. Which pattern of wrist arthritis is this?",
+      "options": ["SLAC wrist", "SNAC wrist", "Kienböck disease", "Scaphotrapeziotrapezoidal OA", "Rheumatoid arthritis"],
+      "answer": 0,
+      "explain": "Scapholunate diastasis of 4 mm or more indicates scapholunate dissociation. With styloid-scaphoid and radioscaphoid arthritis and radiolunate sparing, this is SLAC wrist, the classic result of chronic scapholunate ligament insufficiency. SNAC needs a scaphoid nonunion, and rheumatoid arthritis would give diffuse symmetric narrowing, erosions and periarticular osteopenia.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 74-year-old woman with no history of trauma has bilateral wrist pain. Radiographs show scapholunate widening, erosion of the proximal pole of the scaphoid, degenerative change extending across the carpus, and linear calcification in the triangular fibrocartilage. What is the most likely underlying cause?",
+      "options": ["Calcium pyrophosphate deposition disease", "Post-traumatic SLAC wrist", "Scaphoid nonunion advanced collapse", "Rheumatoid arthritis", "Gout"],
+      "answer": 0,
+      "explain": "CPPD arthropathy is a key mimic of SLAC wrist: it can produce scapholunate widening, an extended scaphoid with proximal pole erosion, and eventually pancarpal arthritis. Bilateral disease with no trauma and chondrocalcinosis of the TFCC point to CPPD rather than post-traumatic SLAC. The scapholunate gap is the tempting clue toward SLAC, but the context and calcification settle it.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old woman has wrist pain and morning stiffness. Which radiographic finding at the wrist most favors an inflammatory arthritis over primary osteoarthritis?",
+      "options": ["Periarticular osteopenia with diffuse symmetric narrowing", "Osteophytes with subchondral sclerosis", "Radial styloid beaking", "Focal radioscaphoid joint narrowing", "Scaphotrapeziotrapezoidal narrowing with osteophytes"],
+      "answer": 0,
+      "explain": "Inflammatory arthritis such as rheumatoid arthritis causes diffuse, symmetric joint space narrowing, marginal erosions and periarticular osteopenia, often pancarpal. Osteoarthritis is focal, follows mechanical patterns (SLAC, SNAC, STT), and forms osteophytes and subchondral sclerosis. Radial styloid beaking and focal radioscaphoid narrowing are early SLAC findings, not inflammatory ones.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old man had a scaphoid waist fracture 15 years ago that was never treated. Radiographs now show a persistent nonunion with degenerative change between the radial styloid and the distal scaphoid fragment. Which pattern of wrist arthritis is this?",
+      "options": ["SNAC wrist", "SLAC wrist", "Kienböck disease", "Preiser disease", "Scaphotrapeziotrapezoidal OA"],
+      "answer": 0,
+      "explain": "Scaphoid nonunion advanced collapse (SNAC) is the arthritis that follows a chronic scaphoid nonunion. It starts between the radial styloid and the distal scaphoid fragment and later involves the midcarpal joint, while the proximal fragment usually stays congruent with the radius. SLAC is the analogous pattern caused by scapholunate ligament insufficiency with an intact scaphoid. Preiser disease is idiopathic scaphoid osteonecrosis without a fracture.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 68-year-old woman has scaphotrapeziotrapezoidal (STT) osteoarthritis and DISI alignment on the lateral radiograph without scapholunate dissociation. As her arthritis progresses, which joint tends to be relatively spared?",
+      "options": ["Radioscaphoid joint", "Capitolunate joint", "Scaphocapitate joint", "Trapeziometacarpal joint", "Triquetrohamate joint"],
+      "answer": 0,
+      "explain": "STT arthritis can produce DISI alignment without disruption of the proximal row, probably from attenuation of the secondary stabilizers of the distal scaphoid. When it progresses, it tends to extend into the midcarpal joint while relatively sparing the radioscaphoid joint, the opposite of SLAC, where the radioscaphoid joint degenerates first. DISI alignment alone therefore does not prove scapholunate dissociation.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 32-year-old man has chronic dorsal wrist pain. PA radiograph shows narrowing of the radiolunate joint with a diffusely sclerotic, flattened, partly fragmented lunate; the scaphoid and scapholunate interval are normal. What is the most likely diagnosis?",
+      "options": ["Kienböck disease", "Primary radiolunate osteoarthritis", "SLAC wrist", "Preiser disease", "Ulnar impaction syndrome"],
+      "answer": 0,
+      "explain": "Diffuse lunate sclerosis with collapse and fragmentation indicates osteonecrosis of the lunate (Kienböck disease), which leads to secondary radiocarpal arthritis. It must be excluded before calling isolated radiolunate degeneration primary OA, where the lunate keeps its shape and the sclerosis is subchondral on both sides of the joint. Ulnar impaction causes focal subchondral change of the ulnar lunate with positive ulnar variance, not global lunate collapse.",
+      "ref": "s5"
+    }
+  ]
+}

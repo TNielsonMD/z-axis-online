@@ -1,0 +1,90 @@
+{
+  "slot": "BR02",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 72-year-old woman has a routine screening mammogram. What do the arrows indicate?",
+      "image": { "src": "2797739/IJRI-19-282-g003.webp", "crop": null, "alt": "Mammogram of the breast" },
+      "options": ["Vascular calcifications", "Fine linear branching calcifications", "Large rod-like secretory calcifications", "Dermal calcifications", "Milk of calcium"],
+      "answer": 0,
+      "explain": "Parallel, tram-track (railroad) calcifications outlining a long tortuous tubular structure are arterial wall calcifications, a typically benign finding that needs no workup. The pitfall is a short, single, linear segment of early vascular calcification, which can mimic fine linear calcification and must be distinguished from it. Fine linear branching calcifications are thin, irregular, and discontinuous and do not outline a vessel lumen.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 63-year-old woman has a diagnostic mammogram for a nontender lump. What is the most likely diagnosis?",
+      "image": { "src": "2797739/IJRI-19-282-g002.webp", "crop": [0.655, 0, 1, 1], "alt": "Mammogram, detail view of the breast" },
+      "options": ["Degenerating fibroadenoma", "Invasive ductal carcinoma", "Oil cyst from fat necrosis", "Milk of calcium in a cyst", "Secretory disease"],
+      "answer": 0,
+      "explain": "Large, coarse, dense calcifications with a popcorn configuration are the classic sign of an involuting (degenerating) fibroadenoma and are typically benign, BI-RADS 2. An oil cyst calcifies as a thin rim around a lucent fat-containing center rather than as solid chunky foci. Carcinoma calcifications are small, fine, and pleomorphic or linear, not large and coarse.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old woman has a screening mammogram; similar findings are present in both breasts. What is the most likely cause of the calcifications indicated by the arrows?",
+      "image": { "src": "2797739/IJRI-19-282-g004.webp", "crop": null, "alt": "Mammogram, detail view of the breast" },
+      "options": ["Secretory disease", "Ductal carcinoma in situ", "Vascular calcification", "Dermal calcification", "Milk of calcium"],
+      "answer": 0,
+      "explain": "Thick, smooth, solid rod-like calcifications that follow the ducts toward the nipple, often bilateral, are the large rod-like (secretory) calcifications of duct ectasia and secretory disease, a typically benign finding. DCIS is the tempting answer because both are ductal, but casting calcifications of DCIS are thin, irregular, fragmented, and branching rather than thick and smooth. Vascular calcification would show parallel tram-track walls along a vessel.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 51-year-old woman has faint, smudgy calcifications on the craniocaudal view. A 90-degree lateral magnification view is obtained. Which finding is shown at the arrow?",
+      "image": { "src": "2797739/IJRI-19-282-g005.webp", "crop": null, "alt": "Mammogram, magnified 90-degree lateral view" },
+      "options": ["Layering milk of calcium in a cyst", "Rim calcification of an oil cyst", "Fine linear casting calcification", "Coarse fibroadenoma calcification", "Lucent-centered dermal calcification"],
+      "answer": 0,
+      "explain": "Milk of calcium is calcium sediment within microcysts: it looks round, faint, and smudgy on the craniocaudal view, but on the true lateral view it layers dependently as a crescent or teacup shape with a flat or concave-up meniscus. This change in shape between projections confirms a typically benign finding that needs no biopsy. A thin curvilinear rim around a lucent center would instead indicate an oil cyst.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 56-year-old woman is recalled from screening for new calcifications. A magnification view is shown. Which BI-RADS morphology descriptor best fits the calcifications at the arrows?",
+      "image": { "src": "2797739/IJRI-19-282-g008.webp", "crop": null, "alt": "Mammogram, magnification view of the breast" },
+      "options": ["Fine linear branching", "Large rod-like", "Coarse popcorn-like", "Amorphous", "Round"],
+      "answer": 0,
+      "explain": "Thin, irregular, linear calcifications that branch represent calcium filling the lumen of ducts involved by cancer (casting) and are highly suspicious for malignancy, warranting BI-RADS 4 or 5 and biopsy. Large rod-like secretory calcifications are the main look-alike but are thick, smooth, and continuous, often with lucent centers. Amorphous calcifications are tiny and hazy without a definable linear shape.",
+      "ref": "s13"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 47-year-old woman has a diagnostic mammogram for an area of palpable thickening. Click the calcifications most suspicious for malignancy.",
+      "image": { "src": "2797739/IJRI-19-282-g010.webp", "crop": [0.05, 0.3, 0.95, 0.695], "alt": "Mammogram, detail view of the breast" },
+      "spot": [0.32, 0.46, 0.64, 1.0],
+      "explain": "The suspicious finding is the tight cluster of numerous tiny, variably shaped calcifications in the dense tissue, a grouped distribution of fine pleomorphic forms. Grouped calcifications can be benign or malignant, but a compact cluster with many calcifications in a small area and irregular shapes favors malignancy and needs biopsy. The larger coarse calcifications nearby are a reminder to characterize each group by morphology rather than by the mere presence of calcium.",
+      "ref": "s16"
+    },
+    {
+      "kind": "management",
+      "stem": "A 58-year-old woman's screening mammogram shows a possible small group of faint calcifications in the upper outer quadrant of the left breast. What is the next best step?",
+      "options": ["Diagnostic magnification views", "Targeted breast ultrasound", "Breast MRI", "Six-month follow-up mammogram", "Stereotactic biopsy"],
+      "answer": 0,
+      "explain": "Every area of calcifications should be magnified before a decision is made: magnification views with a small focal spot show the morphology, number, and distribution needed for a BI-RADS assessment. Ultrasound is poor at characterizing microcalcifications, and going straight to biopsy or follow-up skips the step that may show the calcifications to be typically benign (for example, milk of calcium or dermal calcifications).",
+      "ref": "s1"
+    },
+    {
+      "kind": "physics",
+      "stem": "Which equipment or viewing factor most improves the detection and characterization of breast microcalcifications?",
+      "options": ["Small focal spot", "Large focal spot", "Computed radiography plates", "Short source-to-image distance", "Bright ambient reading-room light"],
+      "answer": 0,
+      "explain": "A small focal spot reduces geometric unsharpness, which is essential for resolving tiny calcifications, especially on magnification views. A large focal spot and a short source-to-image distance both increase blur, and computed radiography has lower spatial resolution than full-field digital mammography for microcalcifications. Reading rooms should have low ambient light so faint calcifications are not missed.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "Fine calcifications of similar appearance are found in four different women. Which distribution is most suspicious for malignancy?",
+      "options": ["Segmental, in a duct and its branches", "Diffuse, scattered through both breasts", "Regional, in a large volume not following a duct", "Scattered, single foci in one breast", "Bilateral and symmetric"],
+      "answer": 0,
+      "explain": "Linear and segmental distributions suggest deposits within a duct and its branches, and because most breast cancers are ductal, arising in the terminal ducts, this pattern raises concern even when individual calcifications are not strongly suspicious. Diffuse or scattered calcifications throughout the breasts, often bilateral, are almost always benign. Regional calcifications occupy a large volume without following a duct and are more likely benign, though morphology still decides.",
+      "ref": "s17"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 60-year-old woman has a cluster of fine pleomorphic calcifications that are unchanged compared with mammograms from three years ago. What is the most appropriate management?",
+      "options": ["Image-guided biopsy", "Return to annual screening", "Six-month follow-up mammogram", "Breast MRI only", "Targeted ultrasound only"],
+      "answer": 0,
+      "explain": "Pleomorphic calcifications are suspicious (BI-RADS 4 or 5) and need biopsy regardless of stability, because calcifications of DCIS can remain unchanged for years. Stability is reassuring for a mass or for probably benign findings, but it does not downgrade a suspicious calcification morphology. Short-interval follow-up is reserved for probably benign findings, not for pleomorphic calcifications.",
+      "ref": "s19"
+    }
+  ]
+}

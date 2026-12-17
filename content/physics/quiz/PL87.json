@@ -1,0 +1,155 @@
+{
+ "slot": "PL87",
+ "questions": [
+  {
+   "id": "PHY39-015",
+   "kind": "scenario",
+   "topic": "Spills",
+   "stem": "A vial containing 74 MBq (2 mCi) of liquid sodium iodide I-131 breaks on the hot-lab floor. What is the correct first response?",
+   "options": [
+    "Clean it from the edge inward with absorbent paper, survey, then tell the RSO",
+    "Clear the area, cover the spill without cleaning it, close the room and call the RSO",
+    "Rope off the area, post a sign and let the spill decay in place over the weekend",
+    "Measure the dose rate with an ionization chamber before anyone is allowed to leave"
+   ],
+   "answer": 1,
+   "explain": "More than 1 mCi of I-131 is a major spill: clear, cover without cleaning, confine and call the RSO, who directs cleanup. Cleaning by the technologist is the minor-spill procedure, and roping off to decay suits only nuclides with half-lives under a day.",
+   "ref": "s14-4-1-4"
+  },
+  {
+   "id": "PHY39-016",
+   "kind": "scenario",
+   "topic": "Spills",
+   "stem": "Which of these spills is a major spill under the NRC model procedures?",
+   "options": [
+    "50 mCi (1.85 GBq) of Tc-99m MDP",
+    "5 mCi (185 MBq) of In-111 oxine",
+    "15 mCi (555 MBq) of Ga-67 citrate",
+    "80 mCi (2.96 GBq) of Tl-201 chloride"
+   ],
+   "answer": 2,
+   "explain": "Ga-67 is major above 10 mCi, so 15 mCi qualifies. Tc-99m and Tl-201 become major only above about 100 mCi, and 5 mCi of In-111 is below its 10 mCi threshold.",
+   "ref": "s14-4-1-4"
+  },
+  {
+   "id": "PHY39-017",
+   "kind": "calculation",
+   "topic": "Wipe tests",
+   "stem": "A wipe of the general waiting-room floor after an I-131 therapy patient leaves gives 260 cpm. Background is 50 cpm and the well counter's I-131 efficiency is 35%. What is the result and the action?",
+   "options": [
+    "210 dpm/100 cm², at the trigger: no action needed",
+    "74 dpm/100 cm², below the trigger: no action needed",
+    "600 dpm/100 cm², above the 200 dpm trigger: clean and rewipe",
+    "600 dpm/100 cm², below the 2,000 dpm trigger: no action needed"
+   ],
+   "answer": 2,
+   "explain": "Net counts are 260 − 50 = 210 cpm, and 210 ÷ 0.35 = 600 dpm/100 cm². A waiting room is an unrestricted area, where the I-131 trigger is 200 dpm/100 cm²; 2,000 applies only in restricted areas.",
+   "ref": "s14-4-1-5-1"
+  },
+  {
+   "id": "PHY39-018",
+   "kind": "calculation",
+   "topic": "Surface contamination doses",
+   "stem": "A technologist gets 0.5 MBq of FDG on 1 cm² of her finger and washes it off after 30 minutes. Taking the skin dose rate as 1.6 mGy/h per kBq/cm² and ignoring decay, what shallow dose equivalent is recorded (averaged over 10 cm²)?",
+   "options": [
+    "About 4 mSv",
+    "About 400 mSv",
+    "About 800 mSv",
+    "About 40 mSv"
+   ],
+   "answer": 3,
+   "explain": "500 kBq/cm² × 1.6 = 800 mGy/h; for 0.5 h that is 400 mGy to the 1 cm² spot. The shallow dose is averaged over the most exposed 10 cm², giving about 40 mSv. 400 mSv forgets the averaging.",
+   "ref": "s14-4-1-5-2"
+  },
+  {
+   "id": "PHY39-019",
+   "kind": "concept",
+   "topic": "Surface contamination doses",
+   "stem": "Per kBq/cm² of skin contamination, Tc-99m gives only about an eighth to a tenth of the skin dose rate of F-18. Why?",
+   "options": [
+    "Skin dose comes from charged particles; F-18 emits positrons, while Tc-99m emits few electrons and its photons pass through",
+    "Tc-99m's 140 keV photons are all absorbed in the dead outer layer of skin, so they never reach the basal cells",
+    "F-18's 511 keV photons deposit most of their energy within the first 0.07 mm of skin beneath the contamination",
+    "Tc-99m has a shorter physical half-life than F-18, so it delivers fewer decays per hour on the skin surface"
+   ],
+   "answer": 0,
+   "explain": "The basal layer at 0.07 mm is dosed by betas, positrons and conversion electrons. Photons, whether 140 or 511 keV, mostly pass through the skin, and Tc-99m (6 h) actually has a longer half-life than F-18 (110 min).",
+   "ref": "s14-4-1-5-2"
+  },
+  {
+   "id": "PHY39-020",
+   "kind": "calculation",
+   "topic": "Effective half-life",
+   "stem": "Ga-67 has a physical half-life of 78 h. If an organ clears it with a biological half-life of 78 h, what is the effective half-life?",
+   "options": [
+    "26 h",
+    "39 h",
+    "78 h",
+    "156 h"
+   ],
+   "answer": 1,
+   "explain": "1/Te = 1/78 + 1/78 = 2/78, so Te = 39 h. The effective half-life is always shorter than both; adding the half-lives (156 h) is a common error.",
+   "ref": "s14-4-1-6-1"
+  },
+  {
+   "id": "PHY39-021",
+   "kind": "calculation",
+   "topic": "MIRD",
+   "stem": "200 MBq of a Tc-99m agent is given; 50% is taken up at once by an organ and not cleared biologically (physical half-life 6 h). If S(organ ← organ) is 0.02 mGy per MBq·h, what is the self-dose to the organ?",
+   "options": [
+    "About 6 mGy",
+    "About 12 mGy",
+    "About 35 mGy",
+    "About 17 mGy"
+   ],
+   "answer": 3,
+   "explain": "Ã = 0.5 × 200 × 1.44 × 6 ≈ 864 MBq·h, and D = Ã × S = 864 × 0.02 ≈ 17 mGy. Leaving out the 1.44 factor gives 12 mGy; ignoring the 50% uptake gives about 35 mGy.",
+   "ref": "s14-4-1-6-2"
+  },
+  {
+   "id": "PHY39-022",
+   "kind": "concept",
+   "topic": "MIRD",
+   "stem": "In the MIRD schema, why is the absorbed fraction for I-131 betas in the thyroid taken as about 1 when the thyroid is both source and target?",
+   "options": [
+    "The thyroid absorbs all of I-131's 364 keV gamma rays",
+    "The thyroid is small, so the S value ignores photons",
+    "Betas are nonpenetrating and deposit their energy within millimetres, inside the gland",
+    "Absorbed fractions are set to 1 for every source organ by convention"
+   ],
+   "answer": 2,
+   "explain": "Electrons and alphas deposit their energy close to where they are emitted, so φ ≈ 1 for self-dose and about 0 for other organs. Photons are penetrating and have small absorbed fractions; this local beta dose is why I-131 gives the thyroid about 100 times the dose per MBq of I-123.",
+   "ref": "s14-4-1-6-2"
+  },
+  {
+   "id": "PHY39-023",
+   "kind": "scenario",
+   "topic": "Agreement States",
+   "stem": "A Veterans Affairs hospital in Indiana, an Agreement State since 2026, opens a nuclear medicine service. Who licenses and inspects its radioactive materials?",
+   "options": [
+    "The NRC",
+    "The Indiana state radiation program",
+    "The FDA",
+    "The Joint Commission"
+   ],
+   "answer": 0,
+   "explain": "The NRC keeps jurisdiction over federal facilities, such as Veterans Affairs hospitals, even inside Agreement States. The state program licenses non-federal users; the FDA regulates drugs and devices, and The Joint Commission accredits but does not license.",
+   "ref": "s14-4-1-7-2"
+  },
+  {
+   "id": "PHY39-024",
+   "kind": "pitfall",
+   "topic": "Radioactive waste",
+   "stem": "Which of these may be disposed of by decay-in-storage under the current NRC rule?",
+   "options": [
+    "A used Co-57 flood source",
+    "Gloves and syringes contaminated with I-131",
+    "Lu-177 waste containing Lu-177m",
+    "Any waste once it has been held for 10 half-lives"
+   ],
+   "answer": 1,
+   "explain": "Decay-in-storage is allowed only for nuclides with physical half-lives of 120 days or less, so I-131 (8 days) qualifies; the waste is released when a surface survey reads background. Co-57 sources and Lu-177m (160 days) exceed the limit, and 10 half-lives is a rule of thumb, not the criterion.",
+   "ref": "s14-4-1-5-3"
+  }
+ ]
+}

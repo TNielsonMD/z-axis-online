@@ -1,0 +1,215 @@
+{
+ "slot": "PL86",
+ "questions": [
+  {
+   "id": "PHY39-001",
+   "kind": "calculation",
+   "topic": "Transportation index",
+   "stem": "A box of radiopharmaceuticals reads 0.4 mSv/h (40 mrem/h) on contact and 0.015 mSv/h (1.5 mrem/h) at 1 m from its surface. Which DOT label does it need?",
+   "options": [
+    "Radioactive White-I",
+    "Radioactive Yellow-II",
+    "Radioactive Yellow-III",
+    "Yellow-III, exclusive-use vehicle only"
+   ],
+   "answer": 2,
+   "explain": "The transport index is the reading at 1 m in mrem/h, so TI = 1.5. The surface reading (0.4 mSv/h) alone would allow Yellow-II, but a TI above 1 requires Yellow-III, and the package takes the higher category. Exclusive use is needed only for a TI above 10 or a surface reading above 2 mSv/h.",
+   "ref": "s14-4-1-1-1-1"
+  },
+  {
+   "id": "PHY39-002",
+   "kind": "scenario",
+   "topic": "Receiving packages",
+   "stem": "A courier delivers a Yellow-II package of Tc-99m kits to the department at 6 p.m. on Friday, after everyone has gone home. By when must it be monitored?",
+   "options": [
+    "Within 3 hours of delivery, even if staff must be called in",
+    "Within 3 hours of the start of the next working day",
+    "Within 24 hours of delivery",
+    "Only before the first kit is used"
+   ],
+   "answer": 1,
+   "explain": "Labeled packages must be monitored within 3 hours of receipt during working hours, or within 3 hours of the start of the next working day if they arrive after hours (20.1906). There is no 24-hour allowance, and monitoring is not tied to use of the contents.",
+   "ref": "s14-4-1-1-1"
+  },
+  {
+   "id": "PHY39-003",
+   "kind": "pitfall",
+   "topic": "Transportation index",
+   "stem": "A shipping label shows a transport index (TI) of 2. What does this tell you?",
+   "options": [
+    "The highest dose rate 1 m from the package surface is about 0.02 mSv/h (2 mrem/h)",
+    "The dose rate on the package surface is 2 mrem/h",
+    "The dose rate 1 m from the package is 2 mSv/h",
+    "The package holds twice the Type A quantity"
+   ],
+   "answer": 0,
+   "explain": "The TI is the maximum dose rate at 1 m expressed as a number equal to mrem/h; TI 1 equals 0.01 mSv/h. It is not a surface reading, a reading in mSv/h, or a measure of activity.",
+   "ref": "s14-4-1-1-1-1"
+  },
+  {
+   "id": "PHY39-004",
+   "kind": "pitfall",
+   "topic": "Protective measures",
+   "stem": "A PET technologist asks whether wearing a 0.5 mm lead-equivalent apron in the uptake area is worthwhile. Roughly what fraction of 511 keV photons does it transmit?",
+   "options": [
+    "About 1%",
+    "About 25%",
+    "About 50%",
+    "Over 90%"
+   ],
+   "answer": 3,
+   "explain": "At 511 keV the half-value layer of lead is about 4 mm, so 0.5 mm transmits over 90% and the apron adds weight without real protection; aprons are not worn in PET. About a quarter is the narrow-beam transmission at 140 keV (Tc-99m), not at 511 keV.",
+   "ref": "s14-4-1-2-1"
+  },
+  {
+   "id": "PHY39-005",
+   "kind": "scenario",
+   "topic": "Shielding beta emitters",
+   "stem": "A technologist prepares a syringe of Y-90, a pure beta emitter. Which syringe shield gives the lowest dose to her hands?",
+   "options": [
+    "Lead fitted directly against the syringe",
+    "Acrylic about 1 cm thick around the syringe, with thin lead outside it",
+    "Thin lead against the syringe inside an outer acrylic layer",
+    "No shield, because the syringe wall stops all the betas"
+   ],
+   "answer": 1,
+   "explain": "Pure beta emitters are shielded low-Z first: acrylic stops the betas while producing little bremsstrahlung, and thin outer lead absorbs what is made. Lead next to the source converts several percent of the beta energy into penetrating x-rays. Y-90 betas travel up to about 1 cm in tissue, so a syringe wall does not stop them.",
+   "ref": "s14-4-1-2-3"
+  },
+  {
+   "id": "PHY39-006",
+   "kind": "calculation",
+   "topic": "Bremsstrahlung",
+   "stem": "Using the approximation that the fraction of beta energy converted to bremsstrahlung is Z × Emax ÷ 3000 (Emax in MeV), about what fraction of Y-90 beta energy (Emax 2.28 MeV) is converted in lead (Z = 82)?",
+   "options": [
+    "About 0.5%",
+    "About 2%",
+    "About 6%",
+    "About 25%"
+   ],
+   "answer": 2,
+   "explain": "82 × 2.28 ÷ 3000 ≈ 0.062, about 6%. About 0.5% is the figure for acrylic (effective Z about 6.5), which is why plastic goes next to a beta source.",
+   "ref": "s14-4-1-2-3"
+  },
+  {
+   "id": "PHY39-007",
+   "kind": "concept",
+   "topic": "Structural shielding",
+   "stem": "Why does a PET/CT facility need a formal structural shielding design, including floors and ceilings, when a gamma camera room usually needs only ordinary walls?",
+   "options": [
+    "511 keV photons need about 15 times more lead per half-value layer than 140 keV photons, and each patient emits them through an hour of uptake",
+    "Positrons escape the patient's body and travel several metres through room air before they annihilate in the walls",
+    "The NRC requires lead-lined walls, floors and ceilings in every room where F-18 or another positron emitter is used",
+    "Coincidence detection requires the scanner to emit its own 511 keV photons, which the room walls must then contain"
+   ],
+   "answer": 0,
+   "explain": "The half-value layer of lead is about 4 mm at 511 keV versus about 0.25 mm at 140 keV, and the PET patient emits these photons through uptake and scanning; AAPM TG-108 therefore calls for a shielding design. Positrons annihilate within millimetres in the body, the requirement comes from the dose calculation rather than a blanket NRC rule, and the scanner does not emit radiation.",
+   "ref": "s14-4-1-1-2"
+  },
+  {
+   "id": "PHY39-008",
+   "kind": "calculation",
+   "topic": "Exposure from patients",
+   "stem": "Right after injection of 370 MBq of FDG, the dose rate 1 m from the patient is about 34 µSv/h. A technologist spends 6 minutes at 0.5 m from the patient. About what dose does she receive?",
+   "options": [
+    "About 3 µSv",
+    "About 7 µSv",
+    "About 27 µSv",
+    "About 14 µSv"
+   ],
+   "answer": 3,
+   "explain": "Halving the distance quadruples the dose rate to about 136 µSv/h, and 6 minutes is 0.1 h, so the dose is about 14 µSv. About 3 µSv forgets the inverse-square increase; 7 µSv uses a factor of 2 instead of 4.",
+   "ref": "s14-4-1-2-1"
+  },
+  {
+   "id": "PHY39-009",
+   "kind": "scenario",
+   "topic": "Personal monitoring",
+   "stem": "A new nuclear medicine technologist is issued a ring dosimeter. How should she wear it while drawing and injecting doses?",
+   "options": [
+    "On the syringe hand, under the glove, with the chip on the palm side facing the source",
+    "On the non-dominant hand, under the glove, so that the chip stays clear of contamination",
+    "On the syringe hand, over the glove, so that it can be wiped clean between patients",
+    "On either hand, under the glove, with the chip turned to the back of the hand"
+   ],
+   "answer": 0,
+   "explain": "The ring should record the highest hand dose, so it goes on the syringe hand with the chip on the palm side facing the source, under the glove to keep it free of contamination. Wearing it on the other hand or with the chip facing away underestimates the extremity dose, and a ring over the glove is easily contaminated.",
+   "ref": "s14-4-1-2-2"
+  },
+  {
+   "id": "PHY39-010",
+   "kind": "regulation",
+   "topic": "Personal monitoring",
+   "stem": "Under 10 CFR 20.1502, an adult radiation worker must be individually monitored when she is likely to receive more than which annual dose?",
+   "options": [
+    "1 mSv effective dose or 15 mSv to an extremity",
+    "5 mSv effective dose or 50 mSv to an extremity",
+    "50 mSv effective dose or 500 mSv to an extremity",
+    "20 mSv effective dose or 150 mSv to an extremity"
+   ],
+   "answer": 1,
+   "explain": "Monitoring is required when more than 10% of an annual limit is likely: 5 mSv of the 50 mSv effective dose limit, 15 mSv lens, or 50 mSv of the 500 mSv skin and extremity limit. 50 and 500 mSv are the limits themselves.",
+   "ref": "s14-4-1-2-2"
+  },
+  {
+   "id": "PHY39-011",
+   "kind": "scenario",
+   "topic": "Release criteria",
+   "stem": "After I-131 therapy, a calculation shows that the patient's spouse is likely to receive 3 mSv from her. What does 10 CFR 35.75 require?",
+   "options": [
+    "She must stay in hospital until the projected dose falls below 1 mSv",
+    "She may be released with no instructions, because the dose is below 5 mSv",
+    "She may be released, with written instructions on reducing exposure to others",
+    "She may be released only if the spouse consents to receive up to 50 mSv"
+   ],
+   "answer": 2,
+   "explain": "Release is allowed when no one else is likely to exceed 5 mSv, and written instructions are required when anyone could exceed 1 mSv; 3 mSv meets both conditions. The 50 mSv caregiver allowance is only a 2026 proposal and was not in force.",
+   "ref": "s14-4-1-3-1"
+  },
+  {
+   "id": "PHY39-012",
+   "kind": "scenario",
+   "topic": "Release criteria",
+   "stem": "The morning after 5.55 GBq (150 mCi) of I-131 for thyroid cancer, a patient measures 0.09 mSv/h at 1 m. Which statement is correct?",
+   "options": [
+    "She may go home now, because the default release dose rate for I-131 is 0.2 mSv/h at 1 m",
+    "She may go home now, because the activity and dose-rate criteria no longer apply after the first day",
+    "She can never be released as an outpatient, because her administered activity exceeded 1.2 GBq",
+    "She does not meet the default dose-rate criterion; release needs more time or a patient-specific calculation"
+   ],
+   "answer": 3,
+   "explain": "The RG 8.39 default for I-131 is 0.07 mSv/h at 1 m, and 0.09 mSv/h exceeds it. Patients above 1.2 GBq are often released later on a measured dose rate or a patient-specific calculation, with a record, so release is not ruled out.",
+   "ref": "s14-4-1-3-1"
+  },
+  {
+   "id": "PHY39-013",
+   "kind": "calculation",
+   "topic": "Release criteria",
+   "stem": "In the default release model, a contact spends a quarter of the time at 1 m until the activity decays, with no excretion. If an I-131 patient's dose rate at 1 m is 0.07 mSv/h (half-life 192 h), what total dose does the model predict?",
+   "options": [
+    "About 0.5 mSv",
+    "About 2 mSv",
+    "About 19 mSv",
+    "About 5 mSv"
+   ],
+   "answer": 3,
+   "explain": "Dose = 0.07 × 1.44 × 192 × 0.25 ≈ 5 mSv, which is why 1.2 GBq (33 mCi) and 0.07 mSv/h are the same release limit. Forgetting the 0.25 occupancy factor gives about 19 mSv.",
+   "ref": "s14-4-1-3-1"
+  },
+  {
+   "id": "PHY39-014",
+   "kind": "regulation",
+   "topic": "Release records",
+   "stem": "In which case must the licensee keep a record of the basis for releasing a patient?",
+   "options": [
+    "I-131 patient released because the measured dose rate at 1 m was below 0.07 mSv/h",
+    "I-131 patient released after 0.9 GBq, below the 1.2 GBq table activity",
+    "Bone scan patient released after 740 MBq of Tc-99m MDP",
+    "In-111 patient released after 0.2 GBq, below the table activity"
+   ],
+   "answer": 0,
+   "explain": "Release on administered activity below the RG 8.39 table value needs no record. Release based on retained activity, a measured dose rate or a patient-specific calculation requires one, because decay, excretion or body shielding is being credited.",
+   "ref": "s14-4-1-3-1"
+  }
+ ]
+}

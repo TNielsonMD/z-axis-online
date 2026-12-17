@@ -1,0 +1,107 @@
+{
+  "slot": "CA08",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 13-year-old boy has progressive exertional dyspnea and a systolic murmur. Which finding is indicated by the thin arrows on this radiograph?",
+      "image": { "src": "4963741/jcdr-10-TE01-g001.webp", "crop": [0.51, 0.17, 1, 0.97], "alt": "Frontal chest radiograph" },
+      "options": ["Shunt vascularity (pulmonary plethora)", "Pulmonary venous hypertension", "Pulmonary oligemia", "Interstitial pulmonary edema", "Pruning of peripheral pulmonary arteries"],
+      "answer": 0,
+      "explain": "Enlarged, well-defined pulmonary arteries extending into the outer lung with a prominent main pulmonary artery segment indicate increased pulmonary arterial flow from a left-to-right shunt. Plethora becomes visible only once the shunt is large (Qp:Qs roughly 2:1 or more). Venous hypertension instead causes upper-lobe vessel redistribution, indistinct vessels, and septal lines, and pruning of peripheral arteries suggests established pulmonary arterial hypertension.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 30-year-old woman is evaluated for an incidental murmur. Chest radiograph showed increased pulmonary arterial markings. A four-chamber reconstruction from cardiac CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4963741/jcdr-10-TE01-g002.webp", "crop": [0.51, 0, 1, 0.47], "alt": "Cardiac CT, four-chamber reconstruction" },
+      "options": ["Secundum atrial septal defect", "Perimembranous ventricular septal defect", "Patent ductus arteriosus", "Aortic coarctation", "Pulmonary valve stenosis"],
+      "answer": 0,
+      "explain": "The arrows mark a defect in the mid portion of the interatrial septum, the location of a secundum ASD, with enlargement of the right-sided chambers from atrial-level left-to-right shunting. Secundum is the most common ASD type and the only one suited to transcatheter device closure. A VSD or PDA would load the left atrium and left ventricle rather than the right heart, because the shunted blood returns through the pulmonary veins to the left heart.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 8-month-old girl has poor weight gain and a murmur. Radiograph shows cardiomegaly with a prominent aortic knob. What is the most likely diagnosis?",
+      "image": { "src": "4963741/jcdr-10-TE01-g004.webp", "crop": [0.345, 0.565, 0.685, 1], "alt": "Axial contrast-enhanced CT of the chest" },
+      "options": ["Patent ductus arteriosus", "Aortopulmonary window", "Aortic coarctation", "Double aortic arch", "Pulmonary artery sling"],
+      "answer": 0,
+      "explain": "A tubular vascular channel connecting the proximal descending aorta to the left pulmonary artery is a patent ductus arteriosus. On radiographs a PDA causes plethora, left atrial and left ventricular enlargement, and, unlike ASD and VSD, a prominent aortic knob because the aorta upstream of the duct carries the shunt volume. An aortopulmonary window is a direct defect between the ascending aorta and main pulmonary artery, not a channel from the descending aorta.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 1-year-old girl is admitted with a severe chest infection. Chest radiograph showed a small right hemithorax with mediastinal shift to the right. A coronal CT minimum-intensity reconstruction is shown. What is the most likely diagnosis?",
+      "image": { "src": "4963741/jcdr-10-TE01-g008.webp", "crop": [0.48, 0.11, 1, 0.94], "alt": "Coronal CT of the chest, thick-slab reconstruction" },
+      "options": ["Scimitar syndrome", "Total anomalous pulmonary venous return", "Congenital absence of the right pulmonary artery", "Supracardiac partial anomalous venous return to the SVC", "Congenital lobar overinflation"],
+      "answer": 0,
+      "explain": "A curved vessel descending through the right lower lung toward the diaphragm (arrows) is an anomalous right pulmonary vein draining into the IVC. Combined with right lung hypoplasia and dextroposition of the heart, this is scimitar (hypogenetic lung) syndrome, which may also include a hypoplastic right pulmonary artery and lower-lobe sequestration with systemic arterial supply. Absent right pulmonary artery also gives a small right lung, but there is no anomalous draining vein and the right lung is supplied by systemic collaterals.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 4-year-old with complex congenital heart disease has a CT minimum-intensity projection of the airways. Both main bronchi are long and symmetric. Which condition is most likely associated?",
+      "image": { "src": "4963741/jcdr-10-TE01-g018.webp", "crop": [0, 0.53, 0.52, 1], "alt": "Coronal CT minimum-intensity projection of the airways" },
+      "options": ["Polysplenia (left isomerism)", "Asplenia (right isomerism)", "Situs inversus totalis", "Scimitar syndrome", "Holt-Oram syndrome"],
+      "answer": 0,
+      "explain": "Bilateral long, hyparterial main bronchi are a left-sided (bilobed) pattern on both sides, which is left isomerism and is associated with polysplenia. Asplenia (right isomerism) instead shows bilateral short, eparterial right-type bronchi and bilateral right atrial appendages. In situs inversus totalis the bronchi are mirror-imaged, not symmetric.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 22-year-old man has hypertension and a murmur heard over the back. An oblique sagittal CT angiogram is shown. What is the most likely diagnosis?",
+      "image": { "src": "4963741/jcdr-10-TE01-g016.webp", "crop": [0, 0.6, 0.365, 1], "alt": "Oblique sagittal CT angiogram of the thoracic aorta" },
+      "options": ["Aortic coarctation", "Ductus diverticulum", "Patent ductus arteriosus", "Traumatic aortic pseudoaneurysm", "Interrupted aortic arch"],
+      "answer": 0,
+      "explain": "Focal narrowing of the proximal descending thoracic aorta just beyond the arch (open arrow) is coarctation. CT and MRI show the site and length of the narrowing and the collateral network (intercostal and internal mammary arteries), and MRI adds flow quantification and postoperative follow-up. A ductus diverticulum is a smooth focal bulge, not a narrowing, at the aortic isthmus, and interrupted arch presents in neonates with complete loss of luminal continuity.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A newborn has a hypoplastic thumb and a shortened radius on the right. Echocardiography is requested. Which cardiac lesion is most characteristically associated?",
+      "options": ["Atrial septal defect", "Aortic coarctation", "Anomalous left coronary artery from the pulmonary artery", "Partial anomalous pulmonary venous return", "Bicuspid aortic valve"],
+      "answer": 0,
+      "explain": "Holt-Oram (heart-hand) syndrome combines upper-limb radial ray anomalies with a congenital heart defect, most characteristically an atrial septal defect. Lutembacher syndrome is a different ASD association (ASD with mitral stenosis). Coarctation and bicuspid aortic valve are classically associated with Turner syndrome, not radial ray defects.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 6-month-old infant has a large left-to-right shunt with pulmonary plethora. Which additional radiographic finding favors a ventricular septal defect over an atrial septal defect?",
+      "options": ["Left atrial enlargement", "Right atrial enlargement", "Dilated main pulmonary artery", "Small aortic knob", "Increased pulmonary arterial markings"],
+      "answer": 0,
+      "explain": "In a VSD (and a PDA) the shunted blood returns through the pulmonary veins to the left atrium and left ventricle, so the left atrium enlarges. In an ASD the left atrium decompresses across the defect, so the right atrium and right ventricle enlarge while the left atrium stays normal. Plethora and a dilated main pulmonary artery are seen in all large left-to-right shunts and do not discriminate.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old woman has right heart enlargement on echocardiography, but the atrial septum appears intact on the standard views. Cardiac MRI shows a defect at the junction of the superior vena cava and the right atrium. Which associated anomaly should be sought?",
+      "options": ["Right upper pulmonary vein draining into the SVC", "Right lower pulmonary vein draining into the IVC", "Left upper pulmonary vein draining into the coronary sinus", "Persistent left superior vena cava", "Cleft anterior mitral leaflet"],
+      "answer": 0,
+      "explain": "A superior sinus venosus defect sits high near the SVC orifice, where it is easily missed on transthoracic echo, and is typically associated with partial anomalous drainage of the right upper pulmonary vein into the SVC. Anomalous right veins to the IVC are the scimitar pattern, and a cleft mitral leaflet accompanies the ostium primum (AV canal) defect. CT or MRI is valuable to show all pulmonary veins when echo cannot.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 7-month-old boy has recurrent chest infections and a small right hemithorax with sparse right-sided vascular markings. CT angiography shows no right pulmonary artery and an enlarged left pulmonary artery. What is the main blood supply to the right lung?",
+      "options": ["Systemic collateral arteries", "Bronchial veins", "A pulmonary artery sling from the left pulmonary artery", "Anomalous pulmonary veins", "Retrograde flow from the pulmonary veins"],
+      "answer": 0,
+      "explain": "In congenital absence of a pulmonary artery, the affected lung is supplied by systemic collaterals arising from the aorta and its branches (and occasionally the coronary arteries). These collaterals explain the presentation with recurrent infection and hemoptysis. The right side is affected more often than the left, and the anomaly commonly coexists with lesions such as tetralogy of Fallot, septal defects, right aortic arch, and PDA.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 17-year-old boy has exertional chest pain. CT angiography shows a markedly dilated, tortuous right coronary artery from the aorta and a dilated left coronary artery that arises from the main pulmonary artery. What is the mechanism of his myocardial ischemia?",
+      "options": ["Coronary steal through collaterals into the low-pressure pulmonary artery", "Compression of the left main artery between the aorta and pulmonary artery", "Thrombosis of a coronary aneurysm after vasculitis", "Fistulous drainage of the right coronary artery into the right atrium", "Myocardial bridging of the left anterior descending artery"],
+      "answer": 0,
+      "explain": "This is anomalous origin of the left coronary artery from the pulmonary artery (ALCAPA). The right coronary artery enlarges to supply the left system through collaterals, and blood then drains retrograde out of the left coronary into the low-pressure pulmonary artery, a left-to-right shunt that steals flow from the myocardium. The infantile form, with poor collaterals, causes infarction and heart failure early, whereas patients who develop good collaterals survive to present later, as here. Compression between the great vessels is the mechanism of an interarterial anomalous coronary course, not ALCAPA.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "An infant with a complete atrioventricular canal defect has bilateral right-type bronchi, a midline liver, and no spleen on CT. Which associated abnormality should the radiologist specifically look for?",
+      "options": ["Intestinal malrotation", "Duodenal atresia", "Hypertrophic pyloric stenosis", "Biliary atresia", "Esophageal atresia"],
+      "answer": 0,
+      "explain": "Asplenia (right isomerism) and polysplenia (left isomerism) are both heterotaxy syndromes, and both commonly share atrioventricular canal defects and intestinal malrotation. Malrotation matters because of the risk of midgut volvulus, so its presence should be assessed. Biliary atresia is linked more to polysplenia than asplenia, and the other options have no specific association with heterotaxy.",
+      "ref": "s8"
+    }
+  ]
+}

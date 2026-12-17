@@ -1,0 +1,214 @@
+{
+  "slot": "IR01",
+  "questions": [
+    {
+      "kind": "management",
+      "stem": "A 62-year-old man with alcoholic cirrhosis and tense ascites is referred for large-volume paracentesis. His INR is 2.1 and platelet count is 45 × 10^9/L. He has no active bleeding. What is the most appropriate preprocedural management?",
+      "options": [
+        "Proceed without blood product correction",
+        "Transfuse FFP to an INR of 1.5 or less",
+        "Transfuse platelets to more than 50 × 10^9/L",
+        "Give vitamin K and repeat the INR in 24 hours",
+        "Give cryoprecipitate before the procedure"
+      ],
+      "answer": 0,
+      "explain": "Paracentesis is a low bleeding risk procedure, for which SIR guidance suggests correcting the INR only above about 2.0 to 3.0 and considering platelets only below 20 × 10^9/L. Both values are acceptable here. The thresholds of INR 1.5 to 1.8 and platelets 50 × 10^9/L apply to high-risk procedures, and FFP in cirrhosis adds volume that can worsen portal hypertension.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 54-year-old woman receiving chemotherapy for breast cancer needs a CT-guided biopsy of a deep retroperitoneal lymph node. Her INR is 1.1 and platelet count is 38 × 10^9/L. What is the most appropriate preprocedural management?",
+      "options": [
+        "Transfuse platelets before the biopsy",
+        "Proceed without correction",
+        "Transfuse FFP",
+        "Give 4-factor prothrombin complex concentrate",
+        "Give intravenous vitamin K"
+      ],
+      "answer": 0,
+      "explain": "A deep biopsy is a high bleeding risk procedure, for which platelet transfusion is recommended when the count is below 50 × 10^9/L; this threshold also reflects the consensus that counts above 50 × 10^9/L are adequate for most image-guided procedures. Proceeding without correction would be acceptable only for a low-risk procedure (platelets above 20 × 10^9/L). The INR is normal, so plasma, PCC and vitamin K have no role.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 70-year-old man taking warfarin for atrial fibrillation is scheduled in 2 weeks for elective percutaneous gastrostomy tube placement. His thrombotic risk is low and his INR is 2.5. What is the most appropriate plan for his warfarin?",
+      "options": [
+        "Hold warfarin for 5 days before the procedure",
+        "Hold warfarin only on the morning of the procedure",
+        "Continue warfarin without interruption",
+        "Give FFP on the morning of the procedure",
+        "Hold warfarin for 14 days before the procedure"
+      ],
+      "answer": 0,
+      "explain": "For an elective procedure, simply stopping warfarin about 5 days beforehand is enough: its half-life is about 36 to 42 hours, and the INR returns to normal 4 to 6 days after the last dose. Holding only on the day of the procedure leaves the INR elevated, and gastrostomy is a high bleeding risk procedure requiring an INR of about 1.5 to 1.8 or less. Blood products are unnecessary when there is time to let the drug wear off.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 66-year-old woman on warfarin needs a percutaneous liver biopsy tomorrow; the procedure cannot be postponed. Her INR today is 2.6 and she is not bleeding. What is the most appropriate management?",
+      "options": [
+        "Hold warfarin and give low-dose vitamin K",
+        "Hold warfarin alone and proceed tomorrow",
+        "Give 4-factor PCC now",
+        "Transfuse 4 units of FFP now",
+        "Continue warfarin and proceed"
+      ],
+      "answer": 0,
+      "explain": "When correction is needed within 1 to 2 days, adding vitamin K (2.5 to 5 mg orally or intravenously) to holding warfarin speeds up INR normalization, which holding alone cannot achieve by tomorrow. PCC and FFP are reserved for urgent or emergent situations such as active major bleeding. Vitamin K produces a sustained correction, so warfarin may take longer to become therapeutic again when it is restarted.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 78-year-old man taking warfarin presents with hemorrhagic shock from a bleeding duodenal ulcer and is brought for emergent mesenteric angiography and embolization. His INR is 3.8. What is the best way to reverse his anticoagulation?",
+      "options": [
+        "Intravenous vitamin K plus 4-factor PCC",
+        "Oral vitamin K alone",
+        "Holding warfarin alone",
+        "Protamine sulfate",
+        "Idarucizumab"
+      ],
+      "answer": 0,
+      "explain": "Emergent reversal of a vitamin K antagonist requires replacing the vitamin K-dependent factors (II, VII, IX, X) immediately with PCC, which reaches hemostatic levels within about 30 minutes and needs no thawing or cross-match, together with IV vitamin K for a sustained effect, because factor VII from PCC or plasma lasts only hours. FFP is an alternative but requires a large volume and carries a risk of TRALI. Oral vitamin K takes about a day to work.",
+      "ref": "s13"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 50-year-old man with a coagulopathy from sepsis and an INR of 2.4 has active hemorrhage from a small pancreaticoduodenal artery branch. Which embolic agent is most advantageous because it occludes the vessel without relying on the patient's own clotting?",
+      "options": [
+        "N-butyl cyanoacrylate glue",
+        "Gelatin sponge slurry",
+        "Autologous blood clot",
+        "Polyvinyl alcohol particles"
+      ],
+      "answer": 0,
+      "explain": "Liquid adhesive and polymer agents such as n-BCA and Onyx polymerize or precipitate on contact with blood to occlude the vessel directly, so they work even when the coagulation cascade is impaired. Gelatin sponge, particles and autologous clot provide a scaffold that depends on superimposed thrombosis to achieve durable occlusion, which is unreliable in coagulopathy. Correcting the coagulopathy is still desirable whenever possible.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 74-year-old man taking dabigatran for atrial fibrillation has a ruptured hepatic adenoma with active extravasation and requires emergent transarterial embolization. Which reversal agent is specific for his anticoagulant?",
+      "options": [
+        "Idarucizumab",
+        "Protamine sulfate",
+        "Vitamin K",
+        "Andexanet alfa",
+        "Desmopressin"
+      ],
+      "answer": 0,
+      "explain": "Dabigatran is a direct thrombin (factor IIa) inhibitor, and idarucizumab is a monoclonal antibody fragment that binds and neutralizes it rapidly. Dabigatran is also the most renally eliminated DOAC and the only one that can be partly removed by hemodialysis. Andexanet alfa reverses factor Xa inhibitors such as apixaban and rivaroxaban, not thrombin inhibitors, and protamine and vitamin K have no effect on DOACs.",
+      "ref": "s14"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 68-year-old woman taking apixaban needs a high-risk percutaneous procedure. She thinks her last dose was the previous evening. Her PT and PTT are both within normal limits. How should these results be interpreted?",
+      "options": [
+        "Normal PT and PTT do not reliably exclude a significant anticoagulant effect",
+        "Normal PT and PTT confirm that the drug has been cleared",
+        "A normal PTT means only the factor Xa effect remains",
+        "A normal PT means the procedure can proceed at any bleeding risk",
+        "Normal PT and PTT indicate apixaban resistance"
+      ],
+      "answer": 0,
+      "explain": "There is no FDA-approved routine test to quantify DOAC activity, and PT, PTT and thrombin time do not track the anticoagulant effect the way the INR tracks warfarin. Timing of discontinuation should be based on the drug's half-life and the patient's renal and hepatic function. Relying on normal standard tests is a common error that can lead to procedural bleeding.",
+      "ref": "s14"
+    },
+    {
+      "kind": "management",
+      "stem": "During a peripheral arterial intervention, a 64-year-old man received a 5,000-unit intravenous bolus of unfractionated heparin 30 minutes ago. He now has a large access-site hematoma that is expanding, and the operator decides to reverse the heparin. What dose of protamine is appropriate?",
+      "options": [
+        "5 mg",
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ],
+      "answer": 2,
+      "fixed": true,
+      "explain": "About 1 mg of protamine neutralizes 100 units of heparin, and because the heparin half-life is only 30 to 60 minutes, essentially the full bolus is still active within the first hour, so a full 50-mg dose is appropriate. Protamine should be given by slow IV push to avoid hypotension. Patients previously exposed to protamine-containing insulin or with fish allergy are at higher risk of anaphylaxis.",
+      "ref": "s15"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 59-year-old woman on therapeutic enoxaparin, last dose 4 hours ago, develops bleeding after a percutaneous kidney biopsy. Protamine is given. What should be expected regarding the effect of protamine?",
+      "options": [
+        "Partial reversal, because anti-Xa activity is not completely neutralized",
+        "Complete reversal, as with unfractionated heparin",
+        "No effect, because protamine does not bind low-molecular-weight heparin",
+        "Reversal only if vitamin K is given at the same time",
+        "Paradoxical worsening of anticoagulation in most patients"
+      ],
+      "answer": 0,
+      "explain": "Protamine neutralizes the larger heparin fractions that are mainly responsible for bleeding but does not completely reverse the anti-Xa activity of low-molecular-weight heparin, so reversal is only partial; dosing also differs from unfractionated heparin and depends on the time since the last dose. Before elective high-risk procedures, it is better to withhold therapeutic enoxaparin for two doses (one dose if prophylactic) than to rely on reversal.",
+      "ref": "s15"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 71-year-old man with heparin-induced thrombocytopenia is on an argatroban infusion and needs a percutaneous drain into a deep abdominal abscess. His INR is 2.3, and he has no liver disease and no vitamin K deficiency. What is the most appropriate management?",
+      "options": [
+        "Stop the argatroban 2 to 4 hours before the procedure and check the PTT",
+        "Transfuse FFP to normalize the INR",
+        "Give 4-factor PCC",
+        "Give protamine sulfate",
+        "Switch to a heparin infusion"
+      ],
+      "answer": 0,
+      "explain": "Argatroban, a parenteral direct thrombin inhibitor, prolongs the PT/INR as well as the PTT, so an elevated INR here reflects the drug rather than a factor deficiency. Its half-life is short (about 40 to 50 minutes), so for a high-risk procedure the infusion is held for 2 to 4 hours and the PTT is rechecked. Protamine only works against heparins, and heparin is contraindicated in heparin-induced thrombocytopenia.",
+      "ref": "s17"
+    },
+    {
+      "kind": "management",
+      "stem": "A 67-year-old man who had a coronary drug-eluting stent placed 4 months ago takes aspirin and clopidogrel. He needs a diagnostic thoracentesis for a new pleural effusion. What should be done with his antiplatelet therapy?",
+      "options": [
+        "Continue both agents",
+        "Stop clopidogrel 5 days before the procedure",
+        "Stop both agents 7 days before the procedure",
+        "Stop aspirin only, 3 days before the procedure",
+        "Transfuse platelets before the procedure"
+      ],
+      "answer": 0,
+      "explain": "SIR guidance does not endorse withholding antiplatelet agents for low bleeding risk procedures such as thoracentesis. Patients on dual antiplatelet therapy after recent coronary stenting have a high thrombotic risk, so interrupting therapy without cause could precipitate stent thrombosis. Withholding based on the drug's elimination half-life is reserved for high-risk procedures, in consultation with the cardiologist.",
+      "ref": "s18"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old woman takes clopidogrel for peripheral arterial disease. She skipped her dose on the morning of a high-risk renal biopsy, assuming this would restore platelet function because the drug's plasma half-life is only about 8 hours. Why is her bleeding risk still elevated?",
+      "options": [
+        "Clopidogrel irreversibly inhibits platelets, so recovery requires new platelets",
+        "Clopidogrel has an active metabolite with a half-life of several weeks",
+        "Clopidogrel also inhibits vitamin K-dependent clotting factors",
+        "Clopidogrel lowers the platelet count for several days",
+        "Clopidogrel accumulates in the kidney and causes local platelet dysfunction"
+      ],
+      "answer": 0,
+      "explain": "Clopidogrel, prasugrel and aspirin irreversibly block their platelet targets, so platelet function returns only as new platelets are produced; the antiplatelet effect of clopidogrel can last up to about 10 days after the last dose, despite its short plasma half-life. That is why it is held several days before high-risk procedures rather than on the morning of the procedure. Ticagrelor, by contrast, binds reversibly.",
+      "ref": "s18"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 57-year-old man with stable compensated cirrhosis needs a liver biopsy. His INR is 1.9 and platelet count is 85 × 10^9/L, with no history of bleeding. The referring team asks for prophylactic FFP to normalize the INR. What is the best response?",
+      "options": [
+        "Avoid prophylactic FFP, because the INR overstates bleeding risk in cirrhosis",
+        "Give 15 mL/kg of FFP to bring the INR below 1.5",
+        "Give vitamin K and delay the biopsy for 24 hours",
+        "Give 4-factor PCC immediately before the biopsy",
+        "Cancel the biopsy, because the INR contraindicates any liver biopsy"
+      ],
+      "answer": 0,
+      "explain": "In chronic liver disease, reduced synthesis of procoagulant factors is balanced by reduced natural anticoagulants and high von Willebrand factor, so hemostasis is rebalanced and an elevated INR does not predict procedural bleeding. Hepatology guidelines (AASLD) recommend against FFP transfusion in this setting because the volume raises portal pressure; viscoelastic testing such as TEG or ROTEM better estimates true bleeding risk. A transjugular route is an option when bleeding risk is truly high.",
+      "ref": "s20"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 34-year-old man with multiple injuries and pelvic arterial bleeding is in the angiography suite for embolization. He has trauma-induced coagulopathy. Which coagulation component is depleted early and should be monitored closely and kept in the high-normal range of about 200 mg/dL?",
+      "options": [
+        "Fibrinogen",
+        "Factor VIII",
+        "Von Willebrand factor",
+        "Antithrombin",
+        "Protein C"
+      ],
+      "answer": 0,
+      "explain": "Fibrinogen falls rapidly in trauma-induced coagulopathy because of consumption and hyperfibrinolysis, so it should be monitored closely and kept at a high-normal level of about 200 mg/dL, typically with fibrinogen concentrate or cryoprecipitate. Viscoelastic tests (TEG or ROTEM) added to standard INR and platelet testing allow goal-directed factor replacement. Bleeding source control, which interventional radiology often provides, remains the priority.",
+      "ref": "s19"
+    }
+  ]
+}

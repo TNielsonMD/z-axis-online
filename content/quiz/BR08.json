@@ -1,0 +1,90 @@
+{
+  "slot": "BR08",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old woman has a newly diagnosed 3-cm invasive ductal carcinoma of the left breast. Ultrasound of the left axilla is shown. What is the most likely diagnosis?",
+      "image": { "src": "4337126/rb-47-04-0240-g07.webp", "crop": null, "alt": "Grayscale ultrasound of the axilla" },
+      "options": ["Metastatic lymph node", "Normal lymph node", "Reactive lymph node", "Fatty-replaced lymph node", "Complicated cyst"],
+      "answer": 0,
+      "explain": "The node is entirely hypoechoic with no visible echogenic fatty hilum. Complete loss of the hilum is the most specific sonographic sign of nodal metastasis, although it is usually a late finding once the node is largely replaced by tumor. A reactive node keeps its fatty hilum with smooth, uniform cortical thickening, and a fatty-replaced node is mostly echogenic fat with a thin rim of cortex.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 55-year-old woman has a 2.5-cm invasive carcinoma in the right breast. Axillary ultrasound shows this lymph node, measured with calipers. What is the next best step?",
+      "image": { "src": "4337126/rb-47-04-0240-g10.webp", "crop": [0, 0, 1, 0.72], "alt": "Grayscale ultrasound of the axilla with caliper measurements" },
+      "options": ["Ultrasound-guided fine-needle aspiration or core biopsy of the node", "Repeat axillary ultrasound in 6 months", "No further axillary evaluation before surgery", "Contrast-enhanced CT of the chest", "Mammography of the axilla"],
+      "answer": 0,
+      "explain": "The cortex is markedly thickened and thicker than the remaining fatty hilum, which is a suspicious morphology in a patient with a known breast cancer. Suspicious nodes should be sampled percutaneously: a positive result changes axillary surgical planning and avoids an unnecessary sentinel node procedure, while a negative result does not exclude metastasis. Imaging follow-up is not appropriate in a newly diagnosed cancer.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "This schematic shows a lymph node with its cortex and fatty hilum, the thickness of each marked by an arrow. Using the cortex-to-hilum criterion rather than an absolute measurement, how should this node be classified?",
+      "image": { "src": "4337126/rb-47-04-0240-g09.webp", "crop": null, "alt": "Schematic drawing of a lymph node" },
+      "options": ["Cortical thickening, suspicious", "Normal cortex", "Fatty-replaced node", "Complete hilar effacement", "Focal cortical lobulation"],
+      "answer": 0,
+      "explain": "Because published absolute cutoffs for cortical thickness vary, some readers compare the maximum cortical thickness with the thickness of the fatty hilum: if the cortex is at least as thick as the hilum, the cortex is considered thickened. Here the cortex is clearly thicker than the hilum, so the node is suspicious, even though the hilum is still present. Hilar effacement would mean no fatty hilum remains at all.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "This schematic shows an axillary lymph node, with the fatty hilum marked H. How is this morphology best classified?",
+      "image": { "src": "4337126/rb-47-04-0240-g02.webp", "crop": null, "alt": "Schematic drawing of a lymph node" },
+      "options": ["Benign node with a thin uniform cortex", "Eccentric cortical thickening", "Diffuse cortical thickening exceeding the hilum", "Complete loss of the fatty hilum", "Focal cortical lobulation"],
+      "answer": 0,
+      "explain": "A normal node is oval with a large echogenic fatty hilum and a thin, uniform, hypoechoic cortex that is sometimes barely visible. Suspicious changes include cortical thickening, especially focal or eccentric, and shrinkage or loss of the hilum. None of these are present.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 60-year-old woman with breast cancer has axillary ultrasound. Which feature is the least reliable predictor of nodal metastasis?",
+      "options": ["Overall node size", "Absent fatty hilum", "Focal eccentric cortical bulge", "Peripheral (capsular) vascularity", "Cortex thicker than the hilum"],
+      "answer": 0,
+      "explain": "Node size alone correlates poorly with malignancy: large reactive nodes are common, and small nodes can contain metastases. Morphology matters more: cortical thickening, especially focal, loss of the fatty hilum, and peripheral vascular flow are the features that raise suspicion. Do not dismiss a small node with a focal cortical bulge, and do not biopsy a large node only because it is large if its morphology is normal.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman with a 1.8-cm breast cancer has axillary ultrasound. Tumor cells reach the node through afferent lymphatics entering its convex outer surface. What is the earliest sonographic change expected?",
+      "options": ["Focal eccentric cortical thickening", "Complete loss of the fatty hilum", "Round shape of the whole node", "Central hilar hypervascularity", "Microcalcifications within the hilum"],
+      "answer": 0,
+      "explain": "Afferent lymphatics enter on the convex side, so tumor deposits first collect in the peripheral cortex and cause a focal, eccentric cortical bulge or lobulation. Diffuse replacement with complete hilar loss and a rounded shape come later, in advanced involvement. Early, subtle cortical changes account for most false-negative ultrasound examinations.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 50-year-old woman with breast cancer has color Doppler evaluation of a borderline axillary lymph node. Which vascular pattern most favors metastatic involvement?",
+      "options": ["Peripheral (capsular) flow", "Central hilar flow", "Elevated resistive index", "Elevated peak systolic velocity", "Absent internal flow"],
+      "answer": 0,
+      "explain": "Normal and reactive nodes are supplied through the hilum, giving a central flow pattern. Metastatic nodes more often show peripheral or capsular flow as tumor recruits vessels through the capsule. In axillary nodes, spectral indices such as resistive index, pulsatility index, and peak systolic velocity do not reliably separate benign from malignant, so Doppler should be interpreted together with grayscale morphology, not alone.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 48-year-old woman has a 1.5-cm invasive ductal carcinoma and a clinically negative axilla. Axillary ultrasound shows only normal-appearing lymph nodes. What is the most appropriate axillary management at surgery?",
+      "options": ["Sentinel lymph node biopsy", "No axillary surgery", "Complete axillary lymph node dissection", "Fine-needle aspiration of a normal node", "Repeat axillary ultrasound in 6 months"],
+      "answer": 0,
+      "explain": "A normal axillary ultrasound does not exclude nodal disease: micrometastases (0.2 to 2 mm) and isolated tumor cells cause no visible change in node morphology and are found only at histology or immunohistochemistry. No imaging method has a high enough negative predictive value to replace surgical staging, so sentinel node biopsy is still done. Complete axillary dissection is not the first step in a clinically and sonographically negative axilla.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 57-year-old woman with breast cancer has a suspicious axillary node, and the institution has no on-site cytopathologist. Which advantage favors core needle biopsy over fine-needle aspiration?",
+      "options": ["Provides tissue for histology and immunohistochemistry", "Carries a lower risk of bleeding", "Eliminates the need for sentinel node biopsy when negative", "Can be performed without image guidance", "Avoids local anesthesia"],
+      "answer": 0,
+      "explain": "Core biopsy yields a histologic sample that allows immunohistochemistry, has higher sensitivity than fine-needle aspiration, and does not require an experienced cytopathologist. Fine-needle aspiration is faster, less invasive, and carries less risk of bleeding or nerve injury. Neither method excludes metastasis when negative, because small deposits can be missed, so a negative result still requires sentinel node biopsy.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 51-year-old woman with newly diagnosed breast cancer has an axillary node with a uniform cortex and a preserved fatty hilum. Above approximately what cortical thickness is the node commonly considered suspicious enough to sample?",
+      "options": ["0.5 mm", "1 mm", "3 mm", "8 mm", "15 mm"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Published cutoffs vary (roughly 2.3 to 3.5 mm), but a cortex thicker than about 3 mm is the most widely used threshold for suspicion and percutaneous sampling in a patient with breast cancer. A normal cortex is very thin, often under 2 mm, or barely visible. Waiting for much greater thickening would miss many nodes with early metastatic deposits.",
+      "ref": "s4"
+    }
+  ]
+}

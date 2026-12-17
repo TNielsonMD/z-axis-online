@@ -1,0 +1,365 @@
+{
+  "slot": "PHY21",
+  "questions": [
+    {
+      "id": "PHY21-001",
+      "kind": "calculation",
+      "topic": "Flat-Panel Spatial Resolution",
+      "stem": "A flat-panel fluoroscope has 200 µm detector elements. In its largest field it reads out with 2 × 2 binning. What is the limiting (Nyquist) spatial resolution in that field?",
+      "options": [
+        "1.25 lp/mm",
+        "2.5 lp/mm",
+        "5.0 lp/mm",
+        "0.63 lp/mm"
+      ],
+      "answer": 0,
+      "explain": "Unbinned, the Nyquist limit is 1/(2 × 0.2 mm) = 2.5 lp/mm. Binning 2 × 2 makes each pixel 400 µm wide, which halves the limit to 1.25 lp/mm. 2.5 lp/mm ignores the binning, and 0.63 lp/mm would need a fourfold larger pixel.",
+      "ref": "s10-3-1-2"
+    },
+    {
+      "id": "PHY21-002",
+      "kind": "scenario",
+      "topic": "Flat-Panel Spatial Resolution",
+      "stem": "A flat-panel C-arm with 200 µm elements reads out without binning in both its 30 cm and 20 cm fields. The operator switches from the 30 cm to the 20 cm field. What happens to the limiting spatial resolution at the detector?",
+      "options": [
+        "It improves by about 1.5 times, as in an image intensifier",
+        "It improves by about 2.25 times, the square of the field ratio",
+        "It is unchanged; the same pixels are shown larger on the monitor",
+        "It gets worse because fewer detector elements are used"
+      ],
+      "answer": 2,
+      "explain": "Without binning, a flat panel's resolution is fixed by its element pitch, so a smaller field only enlarges the same pixels on the display. The improvement with field size belongs to image intensifiers, where the TV raster covers less anatomy. Using fewer elements does not make each one coarser.",
+      "ref": "s10-3-1-2"
+    },
+    {
+      "id": "PHY21-003",
+      "kind": "calculation",
+      "topic": "Temporal Resolution",
+      "stem": "A guidewire tip moves at 15 cm/s. The system uses pulsed fluoroscopy with 4 ms pulses. About how far does the tip smear within one frame?",
+      "options": [
+        "0.06 mm",
+        "0.6 mm",
+        "5 mm",
+        "10 mm"
+      ],
+      "answer": 1,
+      "explain": "Blur = speed × exposure time = 150 mm/s × 0.004 s = 0.6 mm. About 5 mm would be the smear in a 33 ms continuous frame, and 10 mm would treat the whole 67 ms interval between 15 pulses/s as exposure time. 0.06 mm is a units slip.",
+      "ref": "s10-3-1-3"
+    },
+    {
+      "id": "PHY21-004",
+      "kind": "calculation",
+      "topic": "Noise",
+      "stem": "A fluoroscopist changes the dose level so that the receptor air kerma per frame is four times higher. Assuming quantum noise dominates, what happens to relative image noise?",
+      "options": [
+        "It falls to one quarter",
+        "It falls by about 30%",
+        "It is unchanged because the AERC compensates",
+        "It falls to one half"
+      ],
+      "answer": 3,
+      "explain": "Relative quantum noise goes as 1/√N, so four times the photons per frame gives 1/√4 = one half the noise. Quartering would require a 16-fold dose increase; a 30% fall (1/√2) is what doubling the dose gives.",
+      "ref": "s10-3-1-4"
+    },
+    {
+      "id": "PHY21-005",
+      "kind": "scenario",
+      "topic": "Image Intensifier Artifacts",
+      "stem": "A physicist images a uniform wire mesh on an older image-intensifier system. Straight wires near the edge bow outward, the effect is worst in the largest field, and it does not change as the C-arm is rotated. What is the cause?",
+      "options": [
+        "Projection onto the curved input phosphor (pincushion distortion)",
+        "Deflection of electrons by external magnetic fields (S distortion)",
+        "Interpolated dead detector elements",
+        "Veiling glare from light scattered in the output optics"
+      ],
+      "answer": 0,
+      "explain": "Pincushion distortion comes from projecting a flat x-ray pattern onto the curved input phosphor; it is largest at the periphery and in the largest field. S distortion is magnetic and changes with gantry orientation. Dead elements are a flat-panel problem, and glare lowers contrast rather than bending lines.",
+      "ref": "s10-3-2-1"
+    },
+    {
+      "id": "PHY21-006",
+      "kind": "calculation",
+      "topic": "Typical Dose Rates",
+      "stem": "An embolization uses 50 minutes of fluoroscopy at an entrance skin dose rate of 30 mGy/min, typical for an average adult. What skin dose comes from the fluoroscopy alone, before any acquisition runs?",
+      "options": [
+        "0.15 Gy",
+        "4.4 Gy",
+        "1.5 Gy",
+        "15 Gy"
+      ],
+      "answer": 2,
+      "explain": "30 mGy/min × 50 min = 1,500 mGy = 1.5 Gy. Acquisition runs use much more dose per frame and come on top of this. 4.4 Gy would require the 88 mGy/min regulatory maximum throughout; 0.15 and 15 Gy are factor-of-ten slips.",
+      "ref": "s10-4-7"
+    },
+    {
+      "id": "PHY21-007",
+      "kind": "scenario",
+      "topic": "Flat-Panel Artifacts",
+      "stem": "On a flat-panel angiography unit, a faint rectangular band and several blotches appear in every image. They stay fixed on the monitor as the table and patient are moved. What is the most likely fix?",
+      "options": [
+        "Increase the dose per frame to swamp the pattern with signal",
+        "Recalibrate the detector's gain and offset (flat-field) maps",
+        "Fit mu-metal shielding around the detector housing",
+        "Lower the pulse rate to give the detector longer to read out"
+      ],
+      "answer": 1,
+      "explain": "Patterns that stay fixed on the screen while the anatomy moves come from the detector, typically stale gain and offset calibration. Recalibration removes them. More dose does not remove a fixed-pattern error, mu-metal addresses magnetic distortion in image intensifiers, and pulse rate does not affect calibration.",
+      "ref": "s10-3-2-2"
+    },
+    {
+      "id": "PHY21-008",
+      "kind": "pitfall",
+      "topic": "Lag",
+      "stem": "With a heavy recursive (temporal) filter selected to reduce noise, a fast-moving catheter tip shows a fading comet tail behind it. What change most directly reduces this artifact?",
+      "options": [
+        "Reduce the temporal filter weighting, accepting more noise",
+        "Increase kV so the beam penetrates the patient better",
+        "Switch to a larger field of view to reduce magnification",
+        "Turn on stronger edge enhancement to sharpen the catheter"
+      ],
+      "answer": 0,
+      "explain": "Recursive filtering mixes earlier frames into the current one, which lowers noise but leaves a trailing ghost behind moving objects; lighter filtering shortens the trail. kV, field size and edge enhancement do not change how many old frames are blended in.",
+      "ref": "s10-3-2-3"
+    },
+    {
+      "id": "PHY21-009",
+      "kind": "regulation",
+      "topic": "Dose Rate Limits",
+      "stem": "Under the FDA standard, what is the maximum air kerma rate allowed in normal fluoroscopy on a unit with automatic exposure rate control?",
+      "options": [
+        "44 mGy/min",
+        "176 mGy/min",
+        "10 mGy/min",
+        "88 mGy/min"
+      ],
+      "answer": 3,
+      "explain": "21 CFR 1020.32 limits normal-mode fluoroscopy with AERC to 88 mGy/min (10 R/min). 176 mGy/min applies only with high-level control, 44 mGy/min to units without AERC, and 10 is the limit in R/min, not mGy/min.",
+      "ref": "s10-4-4-1"
+    },
+    {
+      "id": "PHY21-010",
+      "kind": "pitfall",
+      "topic": "Dose Rate Limits",
+      "stem": "During an annual survey the physicist measures 400 mGy/min at the compliance point during a recorded DSA run. What is the correct conclusion?",
+      "options": [
+        "The unit violates the 88 mGy/min normal-mode limit",
+        "The run is acceptable only if a continuous audible signal sounded",
+        "Recorded acquisitions are exempt from the fluoroscopic rate limits",
+        "The unit violates the 176 mGy/min high-level limit"
+      ],
+      "answer": 2,
+      "explain": "The FDA air kerma rate limits apply to fluoroscopy, not to images recorded for later viewing such as cine and DSA, which are exempt. Comparing the run with 88 or 176 mGy/min misapplies those limits; the continuous audible signal belongs to high-level fluoroscopy.",
+      "ref": "s10-4-4-1"
+    },
+    {
+      "id": "PHY21-011",
+      "kind": "regulation",
+      "topic": "Audible Alarms",
+      "stem": "During a long ERCP on a fluoroscope built in 2015, an audible signal sounds briefly. What does it indicate?",
+      "options": [
+        "The air kerma rate has exceeded 88 mGy/min",
+        "Another 5 minutes of fluoroscopy beam-on time has accumulated",
+        "The reference air kerma has reached 3 Gy",
+        "High-level control has been activated"
+      ],
+      "answer": 1,
+      "explain": "Fluoroscopes built since June 2006 must display fluoroscopy time and sound a signal after each 5 minutes of beam-on time; it is a reminder, not a dose limit. The unit cannot exceed 88 mGy/min in normal mode, the 3 Gy notification is a staff protocol, and high-level control sounds continuously while active.",
+      "ref": "s10-4-4-2"
+    },
+    {
+      "id": "PHY21-012",
+      "kind": "pitfall",
+      "topic": "Beam-On Time",
+      "stem": "A hospital's quality program flags high-dose interventional cases using fluoroscopy time alone. What is the main weakness of this approach?",
+      "options": [
+        "Fluoroscopy time is no longer displayed on modern equipment",
+        "It counts acquisition frames twice and so overstates dose",
+        "It depends on distance from the source, as air kerma does",
+        "It ignores dose rate, patient size, magnification and acquisition runs"
+      ],
+      "answer": 3,
+      "explain": "Fluoroscopy time is easy to record but is the poorest dose predictor: the same minutes can deliver very different doses, and acquisition runs, often the larger share, are not counted at all. The FDA requires the time display, and time has no distance dependence.",
+      "ref": "s10-4-5-5"
+    },
+    {
+      "id": "PHY21-013",
+      "kind": "concept",
+      "topic": "Interventional Reference Point",
+      "stem": "For an isocentric C-arm, where is the reference air kerma (Ka,r) shown on the console defined?",
+      "options": [
+        "At the isocentre, the point the C-arm rotates about",
+        "15 cm from the isocentre toward the x-ray tube",
+        "30 cm from the image receptor input surface",
+        "1 cm above the tabletop on the central ray"
+      ],
+      "answer": 1,
+      "explain": "The interventional reference point lies on the central ray 15 cm from the isocentre toward the source, approximating the entrance skin of an average patient. 30 cm from the receptor and 1 cm above the tabletop are compliance points for measuring the maximum air kerma rate, not the IRP.",
+      "ref": "s10-4-4-4"
+    },
+    {
+      "id": "PHY21-014",
+      "kind": "regulation",
+      "topic": "Operator Dose",
+      "stem": "An interventional radiologist's collar badge indicates a lens dose of 35 mSv for the year. How does this compare with current limits and recommendations?",
+      "options": [
+        "Below the US regulatory limit of 150 mSv but above the ICRP recommendation of 20 mSv a year",
+        "Above the US regulatory limit of 150 mSv a year",
+        "Below every current limit and recommendation",
+        "Above the NCRP recommendation of 50 mGy a year"
+      ],
+      "answer": 0,
+      "explain": "10 CFR 20 still sets a 150 mSv annual lens limit, so 35 mSv is legal, but it exceeds the ICRP recommendation of 20 mSv a year averaged over 5 years. It is below NCRP's 50 mGy. This is why the lens is the limiting organ for busy operators.",
+      "ref": "s10-4-9-1"
+    },
+    {
+      "id": "PHY21-015",
+      "kind": "calculation",
+      "topic": "Kerma-Area Product",
+      "stem": "A procedure ends with a KAP of 200 Gy·cm². Assume a single fixed projection with a 10 × 10 cm field at the skin and ignore table attenuation and backscatter. What is the skin air kerma?",
+      "options": [
+        "0.2 Gy",
+        "1.0 Gy",
+        "20 Gy",
+        "2.0 Gy"
+      ],
+      "answer": 3,
+      "explain": "KAP is air kerma × field area, so air kerma = 200 Gy·cm² ÷ 100 cm² = 2.0 Gy. The same KAP through a 20 × 20 cm field would give only 0.5 Gy, which is why KAP alone says nothing about peak skin dose. 0.2 and 20 Gy are factor-of-ten slips.",
+      "ref": "s10-4-5-3"
+    },
+    {
+      "id": "PHY21-016",
+      "kind": "concept",
+      "topic": "Kerma-Area Product",
+      "stem": "Which displayed metric best tracks the total radiation energy delivered to the patient, and so the stochastic risk and the scatter reaching staff?",
+      "options": [
+        "Reference air kerma (Ka,r)",
+        "Fluoroscopy time",
+        "Kerma-area product (KAP)",
+        "Peak skin dose"
+      ],
+      "answer": 2,
+      "explain": "KAP integrates air kerma over the field area, so it scales with the energy entering the patient and correlates with effective dose and staff scatter. Ka,r and peak skin dose are skin-injury indicators, and fluoroscopy time ignores dose rate and runs.",
+      "ref": "s10-4-5-3"
+    },
+    {
+      "id": "PHY21-017",
+      "kind": "calculation",
+      "topic": "Entrance Air Kerma",
+      "stem": "At the end of a single-projection procedure Ka,r is 2.0 Gy, and the skin lies exactly at the reference point. Table and pad transmit 80% of the beam, the backscatter factor is 1.3 and the air-to-tissue factor is 1.06. What is the estimated skin dose?",
+      "options": [
+        "2.0 Gy",
+        "1.6 Gy",
+        "2.2 Gy",
+        "2.8 Gy"
+      ],
+      "answer": 2,
+      "explain": "Skin dose = 2.0 × 0.8 × 1.3 × 1.06 ≈ 2.2 Gy. 1.6 Gy applies only the table loss; 2.8 Gy adds backscatter and the tissue factor but forgets the table; 2.0 Gy treats Ka,r as skin dose.",
+      "ref": "s10-4-5-2"
+    },
+    {
+      "id": "PHY21-018",
+      "kind": "scenario",
+      "topic": "Limitations of Dose Metrics",
+      "stem": "A thin patient is imaged in a single PA projection with the table raised toward the detector, so the entrance skin is about 10 cm farther from the tube than the interventional reference point. Considering distance alone, how does the displayed Ka,r compare with the true entrance skin air kerma?",
+      "options": [
+        "It overestimates it, because the skin is farther away than the IRP",
+        "It underestimates it, because the skin is farther away than the IRP",
+        "It equals it, because Ka,r must be accurate within ±35%",
+        "It cannot be compared, because Ka,r is measured at the collimator"
+      ],
+      "answer": 0,
+      "explain": "Ka,r is reported at a fixed point; skin farther from the source receives less air kerma by the inverse square law, so Ka,r overestimates. The opposite option reverses the inverse square law: underestimation happens when the skin is closer than the IRP, as in a large patient on a low table. The ±35% tolerance concerns display accuracy, and the collimator chamber measures KAP.",
+      "ref": "s10-4-6-2"
+    },
+    {
+      "id": "PHY21-019",
+      "kind": "scenario",
+      "topic": "Patient Dose Tracking",
+      "stem": "During a TIPS on a biplane system, the frontal plane shows Ka,r 2.2 Gy and the lateral plane 0.9 Gy. What should staff do now?",
+      "options": [
+        "Nothing until either plane reaches 3 Gy",
+        "Notify the operator now, then again at each further 1 Gy",
+        "Stop the procedure, because a regulatory limit has been reached",
+        "Nothing until the total reaches 5 Gy"
+      ],
+      "answer": 1,
+      "explain": "Notification starts at 3 Gy Ka,r, then every additional 1 Gy, and the two planes of a biplane system are summed: 2.2 + 0.9 = 3.1 Gy. There is no regulatory patient dose limit, and 5 Gy is the substantial radiation dose level for follow-up, not the first notification.",
+      "ref": "s10-4-6"
+    },
+    {
+      "id": "PHY21-020",
+      "kind": "scenario",
+      "topic": "Patient Dose Tracking",
+      "stem": "A single-plane hepatic embolization ends with Ka,r 6.5 Gy. No skin change is visible. What is the appropriate follow-up?",
+      "options": [
+        "Report it to The Joint Commission as a sentinel event",
+        "Take no action, because the skin looks normal at the end",
+        "Document the dose, tell the patient, and arrange a skin check at about 4 weeks",
+        "Arrange a biopsy of the entrance-field skin one week later"
+      ],
+      "answer": 2,
+      "explain": "6.5 Gy exceeds the 5 Gy Ka,r substantial radiation dose level, which triggers documentation, patient notification and follow-up near 4 weeks, when effects become apparent. A sentinel event now requires permanent tissue injury, and a normal skin on the day says nothing about later reactions.",
+      "ref": "s10-4-6"
+    },
+    {
+      "id": "PHY21-021",
+      "kind": "regulation",
+      "topic": "Sentinel Event",
+      "stem": "Under the definition The Joint Commission has used since January 2022, which fluoroscopy case is a sentinel event?",
+      "options": [
+        "Any case with a cumulative skin dose above 15 Gy to a single field",
+        "Any case in which the reference air kerma (Ka,r) exceeds 5 Gy",
+        "Any case using more than 60 minutes of total fluoroscopy time",
+        "Permanent tissue injury when optimization was not done or practice parameters were not followed"
+      ],
+      "answer": 3,
+      "explain": "Since 2022 the definition is outcome-based: permanent tissue injury when clinical and technical optimization was not implemented or recognized practice parameters were not followed. The 15 Gy to one field rule was the 2005–2021 definition, and 5 Gy and 60 minutes are follow-up triggers, not sentinel events.",
+      "ref": "s10-4-6-1"
+    },
+    {
+      "id": "PHY21-022",
+      "kind": "calculation",
+      "topic": "Geometry and Dose",
+      "stem": "With the SID fixed at 100 cm and receptor air kerma held constant by the AERC, the table is lowered so the source-to-skin distance falls from 60 cm to 40 cm. By what factor does entrance air kerma change?",
+      "options": [
+        "It rises by about 2.25 times",
+        "It rises by 1.5 times",
+        "It falls to about 0.44 times",
+        "It rises by 4 times"
+      ],
+      "answer": 0,
+      "explain": "Entrance air kerma scales as (SID/SSD)², so the ratio is (60/40)² = 2.25. A factor of 1.5 forgets to square the distance ratio; 0.44 inverts it. Lowering the table also raises magnification and staff scatter.",
+      "ref": "s10-4-8"
+    },
+    {
+      "id": "PHY21-023",
+      "kind": "calculation",
+      "topic": "Staff Dose",
+      "stem": "The patient's entrance air kerma rate is 40 mGy/min. An unshielded assistant stands 0.5 m from the patient for 15 minutes of beam-on time. Using the 0.1% rule for scatter at 1 m, what is the assistant's approximate eye-level air kerma?",
+      "options": [
+        "0.6 mGy",
+        "1.2 mGy",
+        "24 mGy",
+        "2.4 mGy"
+      ],
+      "answer": 3,
+      "explain": "Scatter at 1 m is 0.1% × 40 mGy/min = 40 µGy/min; at 0.5 m the inverse square law gives 4 × 40 = 160 µGy/min, and 160 × 15 = 2,400 µGy = 2.4 mGy. 0.6 mGy ignores the closer distance and 1.2 mGy treats distance linearly.",
+      "ref": "s10-4-9-1"
+    },
+    {
+      "id": "PHY21-024",
+      "kind": "scenario",
+      "topic": "Personnel Protection",
+      "stem": "For a lateral projection with the tube on the patient's right and the detector on the left, where should the operator stand to minimize scatter dose?",
+      "options": [
+        "On the right, beside the tube, because the detector scatters most",
+        "On the left, the detector side, because scatter is highest where the beam enters",
+        "Either side, because patient scatter is the same in all directions",
+        "Directly behind the tube housing, which shields the operator"
+      ],
+      "answer": 1,
+      "explain": "Scatter comes mainly from where the beam enters the patient, so the tube side is the hot side; standing on the image-receptor side lowers dose. Patient scatter is not isotropic, and the detector is not the main scatter source.",
+      "ref": "s10-4-9-2"
+    }
+  ]
+}

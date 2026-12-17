@@ -1,0 +1,80 @@
+{
+ "slot": "PL10",
+ "questions": [
+  {
+   "id": "PHY04-015",
+   "kind": "scenario",
+   "topic": "Interventional tubes",
+   "stem": "A hospital buys a new interventional fluoroscope whose tube is rated above 1 kW continuous output and 1 million heat units of anode storage. Which beam feature must it offer under current FDA rules?",
+   "options": [
+    "A flying focal spot that doubles sampling",
+    "A stationary anode for long fluoroscopy runs",
+    "Selectable or automatic added filtration beyond the minimum HVL",
+    "A molybdenum target to improve soft-tissue contrast"
+   ],
+   "answer": 2,
+   "explain": "21 CFR 1020.30(m)(2) requires fluoroscopes built since June 2006 with tubes of this power to offer extra filtration, usually copper, chosen by the user or automatically, to cut skin dose. Only a high-power tube can make up the lost output with more mA. Flying focal spots belong to CT, stationary anodes to low-power units, and molybdenum targets to mammography.",
+   "ref": "s4-4-3-4"
+  },
+  {
+   "id": "PHY04-016",
+   "kind": "regulation",
+   "topic": "Mammography beam quality",
+   "stem": "A mammography unit is operated at 30 kVp. Under the MQSA minimum, what is the lowest acceptable HVL?",
+   "options": [
+    "0.03 mm Al",
+    "0.30 mm Al",
+    "2.9 mm Al",
+    "3.0 mm Al"
+   ],
+   "answer": 1,
+   "explain": "MQSA requires an HVL of at least kVp/100 mm Al, so 30/100 = 0.30 mm Al. The 2.9 mm Al figure is the FDA minimum for a general radiographic beam at 80 kVp, not for mammography.",
+   "ref": "s4-4-3-1"
+  },
+  {
+   "id": "PHY04-019",
+   "kind": "regulation",
+   "topic": "Dental x-ray",
+   "stem": "An intraoral dental unit can operate above 50 kVp. Under FDA rules, what are its minimum source-to-skin distance and maximum field size at that distance?",
+   "options": [
+    "18 cm; a 7 cm diameter circle",
+    "30 cm; a 7 cm diameter circle",
+    "18 cm; a 10 cm diameter circle",
+    "38 cm; a 6 cm diameter circle"
+   ],
+   "answer": 0,
+   "explain": "21 CFR 1020.31 requires at least 18 cm SSD for intraoral units operable above 50 kVp, with the field containable in a 7 cm circle at the minimum SSD. The 30 cm figure is the minimum SSD for mobile radiography, and the larger field or longer distance options do not match the dental rule.",
+   "ref": "s4-4-3-6"
+  },
+  {
+   "id": "PHY04-020",
+   "kind": "pitfall",
+   "topic": "Dental radiation protection",
+   "stem": "A dental clinic asks whether to keep placing thyroid collars on every patient for bitewing radiographs. Which answer reflects current (2024) American Dental Association guidance?",
+   "options": [
+    "Use thyroid collars for all patients because they prevent most thyroid dose",
+    "Use thyroid collars only for adults over 40",
+    "Replace the collar with a full lead apron for every patient",
+    "Thyroid collars are no longer recommended; restrict the beam with rectangular collimation instead"
+   ],
+   "answer": 3,
+   "explain": "The 2024 ADA recommendations no longer advise thyroid collars or lead aprons for any dental patient, because they can block the beam and force repeats, and favour rectangular collimation. Age-based or apron-based shielding policies are outdated.",
+   "ref": "s4-4-3-6"
+  },
+  {
+   "id": "PHY04-021",
+   "kind": "concept",
+   "topic": "CT tubes",
+   "stem": "What is the main purpose of a flying focal spot in a CT tube?",
+   "options": [
+    "To double the sampling density and improve spatial resolution",
+    "To spread anode heat over a wider focal track",
+    "To reduce the heel effect across the detector",
+    "To switch the beam on and off for pulsed acquisitions"
+   ],
+   "answer": 0,
+   "explain": "Magnetically deflecting the electron beam between target positions from one projection to the next gives interleaved samples, doubling sampling density and improving resolution. Heat spreading is the job of anode rotation, and pulsing is done with grid control.",
+   "ref": "s4-4-3-3"
+  }
+ ]
+}

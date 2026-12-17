@@ -1,0 +1,242 @@
+{
+  "slot": "BR05",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 66-year-old woman had a reduction mammoplasty of the right breast several years ago. A lateromedial magnification view of the upper outer quadrant is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "6319846/bjr.20180213.g002.webp",
+        "crop": [
+          0.54,
+          0,
+          0.985,
+          0.465
+        ],
+        "alt": "Lateromedial magnification mammogram of the breast with an arrow"
+      },
+      "options": [
+        "Fat necrosis with oil cysts",
+        "Hamartoma",
+        "Involuting fibroadenomas",
+        "Galactoceles",
+        "Invasive ductal carcinoma"
+      ],
+      "answer": 0,
+      "explain": "Multiple radiolucent (fat-density) masses lined by curvilinear rim or eggshell calcifications in a post-surgical breast are oil cysts from fat necrosis; this appearance is considered pathognomonic and benign. A hamartoma is a single encapsulated mass with mixed fat and soft-tissue density (breast within a breast), without rim calcifications. Involuting fibroadenomas calcify with coarse popcorn calcifications inside a soft-tissue mass rather than lining lucent cysts.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 50-year-old woman had a right segmentectomy for breast cancer. Her surveillance tomosynthesis MLO image shows circumscribed oval masses (arrows) near the scar that are entirely fat density with a thin, visible capsule. Which BI-RADS assessment category is appropriate?",
+      "image": {
+        "src": "6319846/bjr.20180213.g001.webp",
+        "crop": [
+          0.545,
+          0,
+          1,
+          0.6
+        ],
+        "alt": "Mediolateral oblique digital breast tomosynthesis image with arrows"
+      },
+      "options": [
+        "BI-RADS 0",
+        "BI-RADS 2",
+        "BI-RADS 3",
+        "BI-RADS 4",
+        "BI-RADS 5"
+      ],
+      "fixed": true,
+      "answer": 1,
+      "explain": "Circumscribed, encapsulated, purely fat-containing masses at a surgical site are oil cysts, a classically benign form of fat necrosis, and are assessed as BI-RADS 2. Tomosynthesis reduces overlapping tissue, so the thin capsule and the fat content are often seen better than on 2D mammography. Short-interval follow-up (BI-RADS 3) is not needed for a typically benign finding.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old woman had a left segmentectomy with oncoplastic reconstruction for breast cancer. A new finding on surveillance mammography is shown on a craniocaudal magnification view (arrows). How are these calcifications best described?",
+      "image": {
+        "src": "6319846/bjr.20180213.g003.webp",
+        "crop": [
+          0.515,
+          0.03,
+          1,
+          0.84
+        ],
+        "alt": "Craniocaudal magnification mammogram with dotted arrows"
+      },
+      "options": [
+        "Fine linear branching in a linear distribution",
+        "Rim (eggshell) calcifications",
+        "Coarse dystrophic calcifications",
+        "Round punctate calcifications, diffuse",
+        "Coarse popcorn-like calcifications"
+      ],
+      "answer": 0,
+      "explain": "The new calcifications are thin, heterogeneous and branching, arranged in a line, which is a suspicious pattern for recurrence (such as DCIS) and requires stereotactic biopsy. Fat necrosis can occasionally produce pleomorphic, branching or angular calcifications, but that is only known after biopsy. The typically benign fat necrosis calcifications are rim (eggshell) and coarse dystrophic forms, which these are not.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 78-year-old woman had a left mastectomy with TRAM flap reconstruction. She now has hardness along the medial flap. Mammography shows lucent masses with peripheral calcifications. An axial T1-weighted MRI without fat suppression is shown (arrow). What is the most likely diagnosis?",
+      "image": {
+        "src": "6319846/bjr.20180213.g007.webp",
+        "crop": [
+          0.05,
+          0.52,
+          0.535,
+          1
+        ],
+        "alt": "Axial T1-weighted non-fat-suppressed breast MRI with an arrow"
+      },
+      "options": [
+        "Fat necrosis (oil cyst)",
+        "Recurrent carcinoma in the flap",
+        "Postoperative seroma",
+        "Breast abscess",
+        "Silicone granuloma"
+      ],
+      "answer": 0,
+      "explain": "The circumscribed mass has the same high T1 signal as the surrounding fat, with a thin hypointense rim, which is characteristic of an oil cyst from fat necrosis, the most common post-operative finding in flap reconstructions because of marginal blood supply. Confirming that the signal suppresses on fat-suppressed images and that there is no enhancing component allows biopsy to be avoided. A seroma or abscess contains fluid, which is low signal on T1 rather than fat signal, and recurrence would be a soft-tissue mass that enhances.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 33-year-old woman treated for DCIS with breast conservation and radiation has a surveillance MRI. A sagittal subtracted T1-weighted image shows 3 cm of clumped enhancement adjacent to the lumpectomy scar (arrow). Mammography and second-look ultrasound show no correlate. What is the next best step?",
+      "image": {
+        "src": "6319846/bjr.20180213.g008.webp",
+        "crop": [
+          0.6,
+          0.04,
+          1,
+          0.8
+        ],
+        "alt": "Sagittal subtracted T1-weighted breast MRI with an arrow"
+      },
+      "options": [
+        "MRI-guided biopsy",
+        "Six-month follow-up MRI",
+        "Routine annual MRI",
+        "Stereotactic biopsy",
+        "Repeat lumpectomy"
+      ],
+      "answer": 0,
+      "explain": "Clumped enhancement next to a lumpectomy scar is suspicious for recurrent DCIS (BI-RADS 4) and needs tissue sampling; with no mammographic or sonographic correlate, MRI guidance is required. Fat necrosis can enhance, especially in its early inflammatory phase, and was the result here, but that cannot be assumed without biopsy. Stereotactic biopsy needs a mammographic target, which is absent.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 61-year-old woman with a prior left mastectomy for breast cancer has a restaging FDG PET/CT. A focus of FDG uptake (SUVmax 6.4) is seen in the medial right breast (arrow). What is the next best step?",
+      "image": {
+        "src": "6319846/bjr.20180213.g006.webp",
+        "crop": [
+          0.02,
+          0,
+          0.5,
+          0.48
+        ],
+        "alt": "Axial fused FDG PET/CT image of the chest with an arrow"
+      },
+      "options": [
+        "Diagnostic mammography and targeted ultrasound",
+        "Start systemic therapy for metastasis",
+        "Repeat PET/CT in 3 months",
+        "Prophylactic right mastectomy",
+        "No further workup"
+      ],
+      "answer": 0,
+      "explain": "Focal FDG uptake in the breast is nonspecific: fat necrosis, especially in its acute inflammatory phase, can be markedly FDG-avid because of metabolically active inflammatory cells. The finding must be correlated with mammography and ultrasound and sampled if suspicious; here ultrasound showed an irregular vascular dermal lesion and FNA showed fat necrosis. Treating it as metastasis without tissue, or ignoring it, are both errors.",
+      "ref": "s7"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 73-year-old woman had a left segmentectomy for DCIS and now has a palpable lump (a triangular skin marker is placed over it). The left MLO view is shown. Click the finding that warrants biopsy.",
+      "image": {
+        "src": "6319846/bjr.20180213.g005.webp",
+        "crop": [
+          0.16,
+          0,
+          0.44,
+          0.7
+        ],
+        "alt": "Left mediolateral oblique mammogram with arrows and a skin marker"
+      },
+      "spot": [
+        0.58,
+        0.5,
+        0.84,
+        0.66
+      ],
+      "explain": "The irregular, non-calcified mass beneath the palpable marker is suspicious (BI-RADS 4C) and needs core biopsy, even though it proved to be fat necrosis; progressive fibrosis can make fat necrosis appear as a spiculated mass. The coarse dystrophic calcifications at the surgical site lower in the breast are the typically benign form of fat necrosis and need no biopsy. Tomosynthesis can show the spiculated margins and the lack of entrapped fat more clearly.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman develops a firm periareolar lump 2 months after a car crash in which her seat belt crossed her chest. Which statement about this likely process is correct?",
+      "options": [
+        "Trauma is the most common cause",
+        "It arises from ductal epithelium",
+        "It is a suppurative bacterial infection",
+        "Radiation therapy is the most common cause",
+        "It typically lies deep against the pectoralis"
+      ],
+      "answer": 0,
+      "explain": "Fat necrosis is a non-suppurative inflammatory process of adipose tissue, most often caused by trauma and next by surgery and radiation therapy. Traumatic fat necrosis tends to be superficial, near the skin or areola, where the breast is most exposed. It can mimic carcinoma clinically with skin retraction, tethering and even axillary lymphadenopathy.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old woman has a palpable superficial mass in an area of prior blunt trauma. On ultrasound it is circumscribed and uniformly hyperechoic relative to fat. How should this echotexture influence your assessment?",
+      "options": [
+        "It is reassuring; most hyperechoic masses are benign",
+        "It is suspicious; hyperechoic masses are usually cancers",
+        "It indicates an abscess",
+        "It confirms a simple cyst",
+        "It requires MRI before any decision"
+      ],
+      "answer": 0,
+      "explain": "The great majority of hyperechoic breast masses are benign, and hyperechoic cancers are rare (under about 1%), so a uniformly echogenic superficial mass in the right history is reassuring for fat necrosis. Fat necrosis has no single typical ultrasound appearance, however: hypoechoic, complex cystic-solid or shadowing masses, and any internal vascularity, are worrisome features that may need biopsy.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 62-year-old woman has a mass on screening tomosynthesis that contains some internal fat but has irregular, spiculated margins. What is the most appropriate management?",
+      "options": [
+        "Ultrasound and biopsy, as margins outweigh fat content",
+        "BI-RADS 2, because the mass contains fat",
+        "BI-RADS 3 with six-month follow-up",
+        "Return to routine screening",
+        "MRI to quantify the fat content"
+      ],
+      "answer": 0,
+      "explain": "Tomosynthesis can reveal fat inside a mass, but a fatty component is not the same as benignity. Shape and margin features shown by tomosynthesis should weigh more than the presence of fat when deciding on ultrasound and biopsy, so an irregular spiculated mass is suspicious regardless of fat. Only circumscribed, purely fat-containing lesions such as oil cysts are typically benign.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A circumscribed mass near a lumpectomy scar is hyperintense on T1-weighted images without fat suppression. On STIR, it shows marked signal loss (a black hole sign). What does this indicate?",
+      "options": [
+        "The mass contains fat, as in an oil cyst",
+        "The mass contains blood products",
+        "The mass is a proteinaceous cyst",
+        "The mass contains silicone",
+        "The mass is a T1-bright enhancing tumor"
+      ],
+      "answer": 0,
+      "explain": "STIR and other fat-suppression techniques null the signal of fat, so a T1-bright mass that becomes dark on STIR contains fat, the hallmark of an oil cyst from fat necrosis. Blood products and proteinaceous fluid are also T1-bright but do not suppress on fat-saturated sequences, which is why fat suppression is essential to separate fat from hemorrhage or enhancement. Confirming fat this way can make biopsy unnecessary.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 59-year-old woman with prior segmental mastectomy for atypical ductal hyperplasia has a small ill-defined enhancing mass next to a surgical clip on high-risk MRI, with rapid initial enhancement and delayed washout. Which statement is most accurate?",
+      "options": [
+        "Fat necrosis remains possible; biopsy is needed",
+        "The kinetics are diagnostic of recurrent carcinoma",
+        "The kinetics are diagnostic of fat necrosis",
+        "Six-month follow-up MRI is appropriate",
+        "Mammographic follow-up alone is sufficient"
+      ],
+      "answer": 0,
+      "explain": "Fat necrosis enhances variably because inflammatory neovessels are leaky, and kinetics range from slow persistent enhancement to rapid wash-in with washout. Washout therefore does not distinguish fat necrosis from cancer, and an ill-defined enhancing mass without fat signal needs targeted ultrasound and biopsy. Later, predominantly fibrotic fat necrosis is exactly the stage that appears as a non-fatty irregular enhancing mass.",
+      "ref": "s8"
+    }
+  ]
+}

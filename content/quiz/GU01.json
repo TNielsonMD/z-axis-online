@@ -1,0 +1,92 @@
+{
+  "slot": "GU01",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 64-year-old man has incidental renal lesions on contrast-enhanced CT. They are homogeneous, measure 8 HU before and 10 HU after contrast, and have imperceptible walls. A sagittal reconstruction is shown. Which Bosniak category best fits the largest lesion (arrow)?",
+      "image": { "src": "4337166/rb-47-02-0115-g01.webp", "crop": null, "alt": "Sagittal contrast-enhanced CT reconstruction of the kidney" },
+      "options": ["I", "II", "IIF", "III", "IV"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "A Bosniak I lesion is a simple cyst: homogeneous fluid attenuation (0-20 HU), a hairline wall, a sharp interface with the parenchyma, and no septa, calcification, or enhancement. When characterized with proper technique it is benign and needs no further imaging. Multiplicity does not change the category; each lesion is classified on its own features.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old woman has a 2.5-cm partially exophytic renal cyst on renal-mass protocol CT. It contains a single hairline-thin septum and a tiny linear calcification in its wall. Nothing enhances. Which Bosniak category applies?",
+      "options": ["I", "II", "IIF", "III", "IV"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "A few hairline-thin septa and small, fine calcifications in the wall or septa make a cyst minimally complicated (Bosniak II), which is benign and needs no follow-up. It is not category I because of the septum and calcification. Upgrading to IIF requires more: multiple or minimally thickened septa, minimally thickened smooth walls, or thicker calcification.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 47-year-old man has a 1.8-cm partially exophytic renal lesion that is homogeneous and measures 75 HU on unenhanced CT and 77 HU after contrast. Its wall is smooth and thin. Which category and course are most appropriate?",
+      "options": ["Bosniak II; no follow-up needed", "Bosniak I; no follow-up needed", "Bosniak IIF; imaging surveillance", "Bosniak III; surgical evaluation", "Bosniak IV; partial nephrectomy"],
+      "answer": 0,
+      "explain": "A small, homogeneous, sharply marginated cyst that is denser than renal parenchyma before contrast and does not enhance is a hyperattenuating (hemorrhagic or proteinaceous) cyst, classified as Bosniak II. The key is the lack of enhancement: the attenuation barely changes between phases. It is not category I because a simple cyst has water attenuation (0-20 HU).",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 55-year-old woman has a right renal cystic lesion on contrast-enhanced CT. The wall is minimally thickened (arrow) but smooth, there is a thin septum, and there is no enhancing nodule or soft tissue. Which Bosniak category best fits?",
+      "image": { "src": "4337166/rb-47-02-0115-g04.webp", "crop": [0.34, 0, 0.666, 1], "alt": "Axial contrast-enhanced CT of the right kidney" },
+      "options": ["I", "II", "IIF", "III", "IV"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Bosniak IIF covers cysts that are more complex than category II but do not meet category III criteria: multiple thin or minimally thickened septa, a minimally thickened smooth wall, and possibly thick or nodular calcification, without measurable enhancement of soft tissue. They are probably benign but need imaging follow-up. Category III requires thickened, irregular walls or septa with measurable enhancement.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 60-year-old man has a right renal cystic lesion with thick, nodular calcifications in its wall. On the contrast-enhanced phase it is impossible to tell whether the calcified wall enhances. Which technique is most useful to resolve this?",
+      "image": { "src": "4337166/rb-47-02-0115-g05.webp", "crop": [0, 0, 0.333, 1], "alt": "Sagittal CT reconstruction of the right kidney" },
+      "options": ["Subtraction of unenhanced from enhanced images", "Wider window and level settings only", "Maximum intensity projection reformats", "Delayed excretory-phase imaging alone", "Bone algorithm reconstruction"],
+      "answer": 0,
+      "explain": "Heavy calcification can mask subtle wall or septal enhancement, which is the feature that separates IIF from III. Subtracting the unenhanced from the enhanced images removes the calcium and leaves only true enhancement. Window changes and MIP reformats do not remove calcium, and MIPs actually accentuate it.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 32-year-old woman has a Bosniak IIF renal cyst found on CT. She asks how it will be monitored. Which strategy is most appropriate?",
+      "options": ["Serial imaging favoring ultrasound and MRI", "Partial nephrectomy now", "Percutaneous biopsy now", "No further imaging", "Annual chest radiograph"],
+      "answer": 0,
+      "explain": "IIF lesions are mostly benign but are followed with serial imaging to show stability; surveillance spares most patients surgery. In younger patients (under about 50), ultrasound and MRI are preferred for follow-up to limit cumulative radiation over years. Resection is reserved for lesions that progress to category III or IV features.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 49-year-old woman with fever and flank pain had a renal cyst aspirated three weeks ago. CT now shows that the cyst has a thickened, irregular, enhancing wall but no discrete soft tissue nodule. What is the most appropriate next step?",
+      "options": ["Percutaneous needle aspiration or biopsy", "No further evaluation", "Radical nephrectomy", "Follow-up CT in 5 years", "Renal scintigraphy"],
+      "answer": 0,
+      "explain": "A thick, irregular, enhancing wall is a Bosniak III feature, and category III includes infected and hemorrhagic cysts as well as cystic carcinoma. When the history suggests infection or prior instrumentation, percutaneous sampling is indicated to establish the cause before surgery is considered. Proceeding straight to nephrectomy ignores a likely benign, treatable explanation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 67-year-old man has microscopic hematuria. Contrast-enhanced CT of the left kidney is shown. Click the abnormality.",
+      "image": { "src": "4337166/rb-47-02-0115-g08.webp", "crop": [0, 0.51, 0.498, 1], "alt": "Axial contrast-enhanced CT of the left kidney" },
+      "spot": [0.37, 0.2, 0.72, 0.52],
+      "explain": "An exophytic cystic lesion arises from the anterior kidney and has a grossly thickened, nodular, enhancing wall. Enhancing soft tissue along the wall or septa makes it Bosniak IV, a cystic neoplasm that is renal cell carcinoma until proven otherwise. Do not let the low-attenuation center lead you to call it a complicated cyst: the thick enhancing wall is what matters.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 70-year-old woman has a lobulated cystic lesion in the left kidney (arrow) with thickened septa that enhance and enhancing soft tissue along the septa on contrast-enhanced CT. What is the most appropriate management?",
+      "image": { "src": "4337166/rb-47-02-0115-g09.webp", "crop": [0, 0.5, 0.495, 1], "alt": "Axial contrast-enhanced CT of the left kidney" },
+      "options": ["Surgical resection", "Follow-up CT in 6 months", "Ultrasound in 12 months", "No further imaging", "Percutaneous cyst aspiration"],
+      "answer": 0,
+      "explain": "Enhancing soft tissue adjacent to the wall or septa places the lesion in Bosniak IV, which is malignant in nearly all cases and is treated surgically. Surveillance is for IIF lesions, which lack measurable enhancing tissue. Distinguishing III from IV can be difficult, but both are surgical lesions, so the distinction matters less than recognizing either.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A complex renal cyst is classified on CT and then imaged with MRI. Which statement best describes how MRI compares with CT for Bosniak classification?",
+      "options": ["MRI may show septal or wall thickening not seen on CT, upgrading the lesion", "MRI shows calcifications more clearly than CT", "MRI cannot assess enhancement of septa", "MRI always downgrades lesions compared with CT", "MRI is less sensitive than CT for wall thickening"],
+      "answer": 0,
+      "explain": "The Bosniak approach can be applied to MRI, but the two modalities do not correlate perfectly. MRI is more sensitive to subtle septal and wall thickening and enhancement, so a lesion can be upgraded on MRI. MRI is poor at showing calcification, which is one of the classic CT features of the system.",
+      "ref": "s7"
+    }
+  ]
+}

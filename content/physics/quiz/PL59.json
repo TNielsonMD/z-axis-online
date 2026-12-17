@@ -1,0 +1,110 @@
+{
+ "slot": "PL59",
+ "questions": [
+  {
+   "id": "PHY27-001",
+   "kind": "scenario",
+   "topic": "M-Mode",
+   "stem": "A sonographer needs to document the embryonic heart rate in an early first-trimester pregnancy. Which mode does the AIUM recommend, and why?",
+   "options": [
+    "Spectral Doppler, because it measures blood velocity directly",
+    "M-mode, because it deposits less acoustic energy than spectral Doppler",
+    "Power Doppler, because it is nearly independent of the angle",
+    "Color Doppler, because it displays the direction of the flow"
+   ],
+   "answer": 1,
+   "explain": "The AIUM advises M-mode (or B-mode) for embryonic and fetal heart rate and reserves spectral Doppler, whose stationary beam and higher duty cycle deliver more energy, for clinical need. M-mode samples one line at the full PRF, so it times rapid motion well. Color and power Doppler add exposure without giving a rate.",
+   "ref": "s12-2-4-1"
+  },
+  {
+   "id": "PHY27-002",
+   "kind": "calculation",
+   "topic": "Maximum Depth",
+   "stem": "A curvilinear probe is set to display 20 cm of depth. Assuming 1540 m/s, what is the highest pulse repetition frequency that lets all echoes from 20 cm return before the next pulse?",
+   "options": [
+    "7,700 Hz",
+    "1,925 Hz",
+    "15,400 Hz",
+    "3,850 Hz"
+   ],
+   "answer": 3,
+   "explain": "Maximum depth ≈ 77,000/PRF (cm, PRF in Hz), so PRF ≤ 77,000/20 = 3,850 Hz; equivalently the round trip takes 20 × 13 µs = 260 µs. 7,700 Hz would suit only 10 cm, and 1,925 Hz wrongly counts the round trip twice.",
+   "ref": "s12-2-1-2"
+  },
+  {
+   "id": "PHY27-003",
+   "kind": "calculation",
+   "topic": "Duty Cycle",
+   "stem": "A 4-MHz transducer emits 4-cycle pulses at a PRF of 4 kHz. What is the duty cycle?",
+   "options": [
+    "0.1%",
+    "0.4%",
+    "1.6%",
+    "4%"
+   ],
+   "answer": 1,
+   "explain": "Pulse duration = 4 cycles × 0.25 µs = 1 µs; PRP = 1/4,000 Hz = 250 µs; duty cycle = 1/250 = 0.4%. Using a single cycle gives 0.1%. Imaging duty cycles are well under 1%, so the transducer listens most of the time.",
+   "ref": "s12-2-1-1"
+  },
+  {
+   "id": "PHY27-004",
+   "kind": "calculation",
+   "topic": "Frame Rate",
+   "stem": "An abdominal scan uses 12 cm depth, 160 lines per frame and two transmit focal zones. What is the approximate maximum frame rate?",
+   "options": [
+    "40 frames/s",
+    "80 frames/s",
+    "20 frames/s",
+    "10 frames/s"
+   ],
+   "answer": 2,
+   "explain": "Frame rate ≤ 77,000/(depth × lines × focal zones) = 77,000/(12 × 160 × 2) ≈ 20 frames/s. Forgetting the second focal zone gives 40; each extra transmit focal zone divides the frame rate.",
+   "ref": "s12-2-1-3"
+  },
+  {
+   "id": "PHY27-006",
+   "kind": "scenario",
+   "topic": "Gain vs Output Power",
+   "stem": "A liver image is uniformly too dark at all depths. Following ALARA, what should be adjusted first?",
+   "options": [
+    "Increase overall receiver gain",
+    "Increase acoustic output power",
+    "Increase far-field TGC only",
+    "Switch to a higher transmit frequency"
+   ],
+   "answer": 0,
+   "explain": "Receiver gain brightens the image without changing what the patient receives; output power raises the thermal and mechanical indices, so gain comes first. Far-field TGC would fix only deep darkness, and a higher frequency would worsen penetration.",
+   "ref": "s12-2-2-2"
+  },
+  {
+   "id": "PHY27-007",
+   "kind": "calculation",
+   "topic": "Time-Gain Compensation",
+   "stem": "Using the soft-tissue rule of thumb, how much weaker is an echo from 8 cm depth than one from just under the skin when imaging at 3 MHz?",
+   "options": [
+    "4 dB",
+    "12 dB",
+    "48 dB",
+    "24 dB"
+   ],
+   "answer": 3,
+   "explain": "Round-trip attenuation is about 1 dB/cm/MHz: 1 × 3 MHz × 8 cm = 24 dB, which TGC must add back. Using the one-way value (0.5 dB/cm/MHz) gives 12 dB, the classic error.",
+   "ref": "s12-2-2-2"
+  },
+  {
+   "id": "PHY27-008",
+   "kind": "scenario",
+   "topic": "Dynamic Range",
+   "stem": "A sonographer lowers the dynamic range (compression) setting on a liver image from 70 dB to 30 dB. What is the effect?",
+   "options": [
+    "The image becomes more contrasty and weak echoes drop to black",
+    "More gray shades appear and subtle texture differences are easier to see",
+    "Penetration improves because weak deep echoes are amplified",
+    "Acoustic output and the thermal index fall"
+   ],
+   "answer": 0,
+   "explain": "Dynamic range sets how many decibels of echo amplitude map from black to white. A narrow range gives a harsh, high-contrast image and discards weak echoes; a wide range gives more shades. It is a processing setting and changes neither penetration nor acoustic output.",
+   "ref": "s12-2-3"
+  }
+ ]
+}

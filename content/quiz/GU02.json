@@ -1,0 +1,89 @@
+{
+  "slot": "GU02",
+  "questions": [
+    {
+      "kind": "hotspot",
+      "stem": "A 57-year-old man with microscopic hematuria had a renal ultrasound that was reported as normal. Contrast-enhanced CT of the right kidney is obtained a few months later. Click the abnormality.",
+      "image": { "src": "6696749/rb-52-04-0254-g03.webp", "crop": [0.57, 0, 1, 0.95], "alt": "Coronal contrast-enhanced CT reconstruction of the right kidney" },
+      "spot": [0.28, 0.31, 0.76, 0.76],
+      "explain": "A heterogeneous, lower-attenuation mass projects centrally into the renal sinus and splays the contrast-filled collecting system; it proved to be a clear cell renal cell carcinoma. On ultrasound, a central mass can blend in with the echogenic renal sinus and be missed, especially when it is isoechoic or the patient is large. Ultrasound review should deliberately cover the whole parenchyma, the perinephric space, and the renal sinus, using color Doppler to look for displaced vessels.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 62-year-old woman has a 2-cm exophytic upper-pole renal lesion that measures 37 HU on unenhanced CT and 62 HU on the contrast-enhanced image shown. What is the most likely diagnosis?",
+      "image": { "src": "6696749/rb-52-04-0254-g05.webp", "crop": [0.545, 0, 1, 0.94], "alt": "Coronal contrast-enhanced CT reconstruction of the kidney" },
+      "options": ["Solid renal neoplasm", "Hemorrhagic cyst", "Proteinaceous cyst", "Simple cyst with pseudoenhancement", "Dromedary hump"],
+      "answer": 0,
+      "explain": "An increase of 25 HU after contrast exceeds the 20-HU threshold for true enhancement, so the lesion is solid even though it looks only faintly enhancing to the eye. Hemorrhagic and proteinaceous cysts can be hyperattenuating on unenhanced CT, which is why the unenhanced baseline is essential, but they do not enhance. Always place an ROI on every renal mass on both phases rather than judging enhancement visually.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 39-year-old woman has a mass-like area projecting into the central sinus of the left kidney on ultrasound. Contrast-enhanced coronal T1-weighted MRI is shown; the area matches the adjacent cortex in signal and enhancement on every sequence and phase. What is the most likely diagnosis?",
+      "image": { "src": "6696749/rb-52-04-0254-g06.webp", "crop": [0.565, 0.366, 1, 0.68], "alt": "Coronal contrast-enhanced T1-weighted MRI of the left kidney" },
+      "options": ["Hypertrophied column of Bertin", "Clear cell renal cell carcinoma", "Renal lymphoma", "Oncocytoma", "Urothelial carcinoma"],
+      "answer": 0,
+      "explain": "A hypertrophied column of Bertin is an extension of normal cortex between the pyramids that can bulge into the renal sinus and mimic a mass on ultrasound. On CT and MRI it is recognized because it behaves exactly like renal cortex on all phases and sequences. A renal cell carcinoma would show attenuation, signal, or enhancement that differs from the cortex in at least one phase.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 28-year-old woman with recurrent urinary tract infections has left flank pain. A hypoechoic mass-like area was seen in the left kidney on ultrasound. Coronal contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "6696749/rb-52-04-0254-g07.webp", "crop": [0.48, 0, 1, 0.93], "alt": "Coronal contrast-enhanced CT reconstruction of both kidneys" },
+      "options": ["Focal pyelonephritis", "Papillary renal cell carcinoma", "Renal lymphoma", "Angiomyolipoma", "Urothelial carcinoma"],
+      "answer": 0,
+      "explain": "Focal pyelonephritis can create a hypoattenuating, mass-like area that mimics a solid tumor, and an abscess can mimic a complex cystic neoplasm. Clinical context is the key discriminator, supported by an ill-defined interface with the parenchyma, edema, and asymmetric perinephric stranding. The diagnosis is confirmed when the lesion resolves on follow-up imaging after antibiotics; a neoplasm would persist.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 66-year-old man has an exophytic left renal lesion that looked like a simple cyst on portal venous CT. MRI is performed; the coronal T2-weighted image is shown, and subtraction images demonstrate enhancing components. What is the most likely diagnosis?",
+      "image": { "src": "6696749/rb-52-04-0254-g08.webp", "crop": [0, 0.51, 0.48, 1], "alt": "Coronal T2-weighted MRI of the left kidney" },
+      "options": ["Papillary renal cell carcinoma", "Clear cell renal cell carcinoma", "Hemorrhagic cyst", "Fat-poor angiomyolipoma", "Bosniak II cyst"],
+      "answer": 0,
+      "explain": "Papillary renal cell carcinoma is typically hypovascular, so it can look like a cyst on CT, and it is characteristically low in signal on T2-weighted images. Subtraction confirms true enhancement, proving it is solid. Clear cell carcinoma, the most common subtype, enhances avidly and is usually T2 hyperintense, so it is rarely mistaken for a cyst.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A renal-mass CT protocol is being designed. In which phase are small hypovascular renal masses most easily detected?",
+      "options": ["Nephrographic phase at about 80-100 seconds", "Corticomedullary phase at about 40-60 seconds", "Excretory phase at about 5-7 minutes", "Unenhanced phase", "Early arterial phase at about 15-20 seconds"],
+      "answer": 0,
+      "explain": "In the nephrographic phase the cortex and medulla enhance uniformly, so a small mass that enhances less than parenchyma stands out. In the corticomedullary phase, the still-unenhanced medulla can hide or mimic a small hypovascular lesion, although this phase is useful for hypervascular tumors and arterial anatomy. The excretory phase is for the collecting system and urothelial lesions.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 70-year-old man has a densely calcified, heterogeneous renal lesion. On CT it appears to gain about 15 HU after contrast, and the radiologist is unsure whether this is real. Which explanation and next step are most appropriate?",
+      "options": ["Beam-hardening pseudoenhancement; evaluate with MRI", "True enhancement; proceed directly to surgery", "Partial volume averaging; repeat CT with thicker slices", "Motion artifact; repeat CT in the excretory phase", "Contrast reaction; no further imaging"],
+      "answer": 0,
+      "explain": "Calcification and adjacent dense structures can falsely raise measured attenuation on contrast-enhanced CT (pseudoenhancement from beam hardening). MRI does not suffer from this effect, so densely calcified and heterogeneous hemorrhagic masses are better characterized there, ideally with subtraction images. Thicker slices would worsen partial volume averaging rather than resolve the question.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A renal lesion is bright on pre-contrast fat-suppressed T1-weighted MRI. Subtraction images are degraded by misregistration from inconsistent breath holds. How can enhancement best be assessed?",
+      "options": ["Compare ROI signal before and after contrast for a 15-20% increase", "Rely on visual brightness of the post-contrast image", "Use the in-phase chemical shift image", "Measure the ADC value on diffusion-weighted imaging", "Use the T2-weighted signal intensity"],
+      "answer": 0,
+      "explain": "Hemorrhagic or proteinaceous lesions are intrinsically T1 bright, so visual inspection of post-contrast images is unreliable and subtraction is the problem-solving tool. When misregistration spoils subtraction, ROIs on identical pre- and post-contrast sequences can quantify enhancement, with a relative signal increase above about 15-20% indicating enhancement. End-expiratory breath holds and motion-correction help prevent the misregistration in the first place.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 45-year-old man has several small notches in the outer contour of both kidneys on contrast-enhanced MRI. Which combination favors persistent fetal lobulation rather than renal scarring?",
+      "options": ["Indentations without cortical thinning or collecting-system retraction", "Cortical thinning directly over a clubbed calyx", "Wedge-shaped perfusion defect with a cortical rim sign", "Focal bulge on the lateral left kidney", "Indentations overlying calyces with parenchymal loss"],
+      "answer": 0,
+      "explain": "Fetal lobulation leaves smooth indentations between lobes, typically between calyces, with normal parenchymal thickness, normal enhancement, and a normal collecting system. Scars from reflux or infection overlie a calyx, thin the cortex, and retract or distort the underlying collecting system. A focal bulge on the lateral left kidney describes a dromedary hump, a different normal variant.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 74-year-old man with severe chronic kidney disease and a prior anaphylactic reaction to gadolinium has an indeterminate solid-appearing left renal lesion on ultrasound. Which test best characterizes whether it enhances?",
+      "options": ["Contrast-enhanced ultrasound", "Contrast-enhanced CT", "Gadolinium-enhanced MRI", "Unenhanced CT", "Renal scintigraphy"],
+      "answer": 0,
+      "explain": "Ultrasound contrast agents are microbubbles that are neither nephrotoxic nor hepatotoxic, so contrast-enhanced ultrasound is an alternative when CT and MR contrast are contraindicated. It can show enhancement of vessels, septa, mural nodules, and hypovascular solid lesions. Unenhanced CT cannot establish enhancement, which is the defining feature of a solid renal mass.",
+      "ref": "s3"
+    }
+  ]
+}

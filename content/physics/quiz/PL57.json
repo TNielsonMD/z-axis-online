@@ -1,0 +1,170 @@
+{
+ "slot": "PL57",
+ "questions": [
+  {
+   "id": "PHY26-001",
+   "kind": "calculation",
+   "topic": "Element thickness and resonance",
+   "stem": "A manufacturer wants a PZT element that resonates at 8 MHz. Sound travels at about 4000 m/s in PZT. How thick should the element be?",
+   "options": [
+    "0.10 mm",
+    "0.125 mm",
+    "0.25 mm",
+    "0.50 mm"
+   ],
+   "answer": 2,
+   "explain": "The element resonates when its thickness is half a wavelength in the element material. λ in PZT = 4000 m/s ÷ 8 MHz = 0.5 mm, so t = 0.25 mm. Using the full wavelength gives 0.50 mm, a quarter wavelength gives 0.125 mm, and half the wavelength in tissue (0.19 mm ÷ 2) gives about 0.10 mm.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-002",
+   "kind": "concept",
+   "topic": "Matching layer",
+   "stem": "Which description fits the matching layer on the face of a transducer?",
+   "options": [
+    "Half a wavelength thick, with the same impedance as soft tissue",
+    "A quarter wavelength thick, with impedance higher than PZT",
+    "A quarter wavelength thick, with impedance between PZT and soft tissue",
+    "A full wavelength thick, made of tungsten-loaded epoxy"
+   ],
+   "answer": 2,
+   "explain": "A matching layer is λ/4 thick and has an impedance between that of the element (about 30 MRayl) and tissue (about 1.6 MRayl), ideally their geometric mean. Tungsten-loaded epoxy is the backing material behind the element, not the face layer.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-003",
+   "kind": "calculation",
+   "topic": "Impedance mismatch",
+   "stem": "PZT has an acoustic impedance of about 30 MRayl and soft tissue about 1.6 MRayl. Without a matching layer, roughly what fraction of the incident intensity would reflect at a PZT–tissue interface?",
+   "options": [
+    "5%",
+    "19%",
+    "50%",
+    "81%"
+   ],
+   "answer": 3,
+   "explain": "R = [(Z2 − Z1)/(Z2 + Z1)]² = (28.4/31.6)² ≈ 0.81, so about 81% reflects. 19% is the fraction transmitted, not reflected. That mismatch is why a matching layer is needed.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-004",
+   "kind": "calculation",
+   "topic": "Matching layer impedance",
+   "stem": "For a single matching layer between PZT (30 MRayl) and soft tissue (1.6 MRayl), which impedance is closest to ideal?",
+   "options": [
+    "About 7 MRayl",
+    "About 1.6 MRayl",
+    "About 16 MRayl",
+    "About 32 MRayl"
+   ],
+   "answer": 0,
+   "explain": "The ideal single layer has the geometric mean impedance: √(30 × 1.6) = √48 ≈ 7 MRayl. The arithmetic mean (about 16 MRayl) is the common error; matching tissue exactly (1.6 MRayl) leaves the large mismatch at the PZT side.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-005",
+   "kind": "scenario",
+   "topic": "Damping",
+   "stem": "An engineer increases the backing (damping) material behind the elements of a broadband imaging probe. What is the main result?",
+   "options": [
+    "Higher sensitivity, a narrower bandwidth and a longer pulse",
+    "A longer pulse with a higher Q",
+    "A shorter pulse, wider bandwidth and better axial resolution",
+    "A longer near field and less beam divergence"
+   ],
+   "answer": 2,
+   "explain": "Damping stops ringing sooner, so the pulse has fewer cycles; a short pulse has a broad spectrum (low Q) and improves axial resolution. The cost is sensitivity, since energy is absorbed in the backing. Near-field length depends on aperture and wavelength, not on damping.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-007",
+   "kind": "concept",
+   "topic": "Resonance versus broadband transducers",
+   "stem": "Compared with a broadband imaging probe, a dedicated continuous-wave Doppler transducer typically has:",
+   "options": [
+    "Little damping, a narrow bandwidth and a high Q",
+    "Heavy damping, a wide bandwidth and a low Q",
+    "A thicker matching layer and a shorter pulse",
+    "More elements and a wider steering range"
+   ],
+   "answer": 0,
+   "explain": "Continuous-wave Doppler needs a single, efficient frequency, so the element is left largely undamped and rings at resonance: narrow bandwidth, high Q. Imaging probes are heavily damped for short pulses, which gives the opposite.",
+   "ref": "s12-1-7-3"
+  },
+  {
+   "id": "PHY26-008",
+   "kind": "pitfall",
+   "topic": "Piezoelectric materials",
+   "stem": "Why must a PZT ultrasound probe never be sterilized in an autoclave?",
+   "options": [
+    "Steam raises the acoustic impedance of the lens",
+    "Heat turns PZT into a high-Q, narrowband material",
+    "Heat thickens the element and halves its frequency",
+    "Heat depoles PZT, erasing what makes it piezoelectric"
+   ],
+   "answer": 3,
+   "explain": "PZT becomes piezoelectric only after poling, in which it is cooled from above its Curie temperature in a strong electric field. Heating past that temperature erases the alignment completely, and the soft PZT used in imaging already depoles partly at autoclave temperatures, so the element loses sensitivity. The other options describe effects that do not occur.",
+   "ref": "s12-1-7-1"
+  },
+  {
+   "id": "PHY26-009",
+   "kind": "scenario",
+   "topic": "Intracavitary transducers",
+   "stem": "Between patients, how should an endovaginal probe that was used with a probe cover be reprocessed?",
+   "options": [
+    "No cleaning is needed if the cover was intact",
+    "A low-level disinfectant wipe of the handle only",
+    "Cleaning followed by high-level disinfection",
+    "Steam sterilization in an autoclave"
+   ],
+   "answer": 2,
+   "explain": "Endocavitary probes contact mucous membranes, so they are semicritical devices that need cleaning and high-level disinfection after every patient; covers can leak, so an intact-looking cover is not enough. Autoclave heat would depole the elements and damage the probe.",
+   "ref": "s12-1-7-8"
+  },
+  {
+   "id": "PHY26-010",
+   "kind": "scenario",
+   "topic": "Phased arrays",
+   "stem": "A resident must image the heart of an adult through a narrow intercostal window. Which probe is best suited?",
+   "options": [
+    "A 12-MHz linear array",
+    "A phased array with a small footprint",
+    "A 1–5 MHz curvilinear array with a wide convex face",
+    "A high-frequency intravascular catheter"
+   ],
+   "answer": 1,
+   "explain": "A phased array fits its small face between the ribs and steers a sector of about 90° from that point, at frequencies low enough to reach the heart. A wide convex face cannot sit between the ribs, and a 12-MHz linear array lacks penetration and makes a rectangle only as wide as its face.",
+   "ref": "s12-1-7-5"
+  },
+  {
+   "id": "PHY26-011",
+   "kind": "concept",
+   "topic": "Linear and curvilinear arrays",
+   "stem": "What is the main image-format trade-off of a curvilinear array compared with a linear array?",
+   "options": [
+    "Its scan lines diverge, so lateral line spacing coarsens with depth",
+    "It must be steered electronically for every line",
+    "It cannot use transmit focusing",
+    "Its field of view is limited to the width of the footprint"
+   ],
+   "answer": 0,
+   "explain": "On a convex face each line leaves perpendicular to the surface, so the lines fan out: a wide deep field from a modest footprint, but wider spacing between lines at depth. A field no wider than the footprint describes the linear array, and steering every line describes the phased array.",
+   "ref": "s12-1-7-4"
+  },
+  {
+   "id": "PHY26-012",
+   "kind": "scenario",
+   "topic": "1.5D arrays and elevational focusing",
+   "stem": "Faint echoes fill a small anechoic breast cyst because the slice is thick at that depth. Which transducer design most directly reduces this artifact?",
+   "options": [
+    "A phased array with a wider sector",
+    "A 1.5D array with electronic elevational focusing",
+    "A probe with heavier backing",
+    "A lower-frequency curvilinear array"
+   ],
+   "answer": 1,
+   "explain": "Volume averaging across a thick slice is a problem of elevational resolution, which a 1D array fixes with its lens. A 1.5D array has several rows in elevation that can be focused electronically, keeping the slice thin over more depths. Heavier backing improves axial, not elevational, resolution.",
+   "ref": "s12-1-7-7"
+  }
+ ]
+}

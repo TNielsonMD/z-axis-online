@@ -1,0 +1,194 @@
+<section><h2 id="s5-1">5.1 Introductory Statistics</h2>
+<p>This chapter gives you two toolkits that later chapters lean on: the statistics used to describe measurements and judge papers, and the metrics used to describe image quality (contrast, resolution, noise, dynamic range, SNR, CNR, DQE and temporal resolution). The exam tests them as relationships: what happens to noise when dose doubles, which curve describes resolution, which error averaging can remove.</p>
+
+<section><h3 id="s5-1-1">5.1.1 Systematic and Random Error</h3>
+<p>Every measurement differs from the true value, and the difference has two parts that behave very differently.</p>
+<p><strong>Random error</strong> scatters repeated measurements unpredictably around their average: the number of photons reaching a pixel, electronic fluctuation, where a reader places the caliper. It shrinks with averaging: the mean of n independent readings is uncertain by 1/√n as much as one reading.</p>
+<p><strong>Systematic error</strong> (bias) shifts every measurement the same way. A CT scanner whose water calibration has drifted reads +6 HU in every water region; a dose calibrator on the wrong isotope setting reads high on every syringe; a wrong pixel-spacing tag mismeasures every lesion. Averaging does nothing to bias. Only calibration against a known standard removes it, which is why physicists scan water phantoms and check dose calibrators with reference sources.</p>
+<p class="callout"><strong>Exam point.</strong> Averaging more measurements, photons or frames reduces random error by √n. It never reduces systematic error; only calibration does.</p>
+</section>
+
+<section><h3 id="s5-1-2">5.1.2 Precision, Accuracy, and Reproducibility</h3>
+<p><strong>Accuracy</strong> is closeness of the average to the true value; bias spoils it. <strong>Precision</strong> is closeness of repeated measurements to each other; random error spoils it, and it is quoted as a standard deviation or coefficient of variation. The two are independent (<a class="xref" href="#x-phy06-d1">Figure 6.1</a>).</p>
+<figure class="fig" id="x-phy06-d1"><img src="/physics/img/PHY06-d1.svg" width="820" height="456" alt="Four panels of measurement distributions around a true value showing the combinations of accuracy and precision"><figcaption><b class="cap-label">Figure 6.1.</b> <span class="cap-p"><strong>Accuracy and precision are separate properties.</strong> Each panel shows repeated measurements (dots) and their distribution. A narrow distribution is precise; one centered on the true value (dashed line) is accurate. A shifted mean is systematic error; the width is random error.</span></figcaption></figure>
+<p>A daily CT water check reading 4, 4, 5, 4, 5 HU is precise but slightly biased; readings from −6 to +8 HU averaging 0 are accurate but imprecise. The ACR criterion for water, a mean within −7 to +7 HU, tests accuracy (<a class="xref" href="#ref-4">4</a>).</p>
+<p><strong>Repeatability</strong> is agreement under identical conditions (same scanner, operator, short interval). <strong>Reproducibility</strong> is agreement when conditions change: another day, reader, scanner or site. It is always the larger spread and the one that matters clinically: a nodule that "grew" 1 mm between two scanners and two readers may not have changed at all. Intra-observer and inter-observer variability are the radiology names for these ideas.</p>
+</section>
+
+<section><h3 id="s5-1-3">5.1.3 Statistical Distributions: Poisson and Normal</h3>
+<p>The <strong>Poisson distribution</strong> governs counts of independent random events: photons striking a detector element, decays in a sample. Its variance equals its mean, so for an expected count N the standard deviation is σ = √N and the relative uncertainty is 1/√N (<a class="xref" href="#ref-7">7</a>). A pixel expecting 100 photons fluctuates by ±10 (10%); one expecting 10,000 by ±100 (1%). This is the origin of quantum mottle (<a class="xref" href="#s5-3-4-mottle">5.3.4.1</a>). At small means the distribution is discrete and skewed, because counts cannot be negative.</p>
+<p>The <strong>normal (Gaussian) distribution</strong> is the symmetric bell curve set by a mean and SD: about 68% of values lie within ±1σ, 95% within ±2σ (more precisely ±1.96σ) and 99.7% within ±3σ (<a class="xref" href="#ref-7">7</a>). Above about 20 counts a Poisson distribution is practically normal with σ = √N, which is why the ±2σ rule is applied to counts (<a class="xref" href="#x-phy06-d2">Figure 6.2</a>).</p>
+<figure class="fig" id="x-phy06-d2"><img src="/physics/img/PHY06-d2.svg" width="860" height="400" alt="Left, a Poisson histogram with mean 4 overlaid by a normal curve; right, a normal curve with shaded one, two and three standard deviation bands"><figcaption><b class="cap-label">Figure 6.2.</b> <span class="cap-p"><strong>Poisson and normal distributions.</strong> Left: with 4 counts expected, the Poisson distribution is discrete and skewed, and σ = √4 = 2 (50% relative noise). Right: the normal distribution with its 68%, 95% and 99.7% intervals.</span></figcaption></figure>
+<p><strong>Worked example.</strong> For 1% precision at 1σ, 1/√N = 0.01, so N = 10,000 counts. For 1% at 95% confidence, N = (1.96/0.01)² ≈ 38,400 (<a class="xref" href="#ref-7">7</a>). Quadrupling counts halves the relative uncertainty. Counting statistics for nuclear medicine instruments are covered in Chapter 40.</p>
+</section>
+
+<section><h3 id="s5-1-4">5.1.4 Central Tendency: Mean, Median, and Mode</h3>
+<p>The <strong>mean</strong> is the sum divided by the count; the <strong>median</strong> is the middle sorted value (50th percentile); the <strong>mode</strong> is the most frequent value, or a histogram peak. They coincide for a symmetric distribution. In a skewed one the mean is dragged toward the long tail. Patient doses are the classic example: CTDI<sub>vol</sub> values of 8, 9, 10, 11 and 42 mGy have a median of 10 mGy but a mean of 16 mGy. Dose surveys therefore use medians and percentiles: the U.S. diagnostic reference level (DRL) is the 75th percentile of facility median doses, and the achievable dose the 50th (<a class="xref" href="#ref-3">3</a>). A CT-number histogram of the abdomen has one mode per tissue class (air, fat, soft tissue); histograms in windowing are covered in Chapter 7.</p>
+</section>
+
+<section><h3 id="s5-1-5">5.1.5 Dispersion: SD, Variance, Range, and Percentiles</h3>
+<ul>
+<li><strong>Range</strong>: maximum minus minimum; set by the two most extreme values, so sensitive to outliers.</li>
+<li><strong>Variance</strong>: average squared deviation from the mean, s² = Σ(x<sub>i</sub> − x̄)²/(n − 1). Its units are squared, but variances of independent quantities add, which makes it the working quantity in error propagation.</li>
+<li><strong>Standard deviation (SD)</strong>: the square root of the variance, in the original units. Image "noise" is the SD of pixel values in a uniform region of interest (ROI).</li>
+<li><strong>Coefficient of variation (CV)</strong>: SD/mean, a unitless relative spread.</li>
+<li><strong>Percentiles</strong>: the value below which a stated fraction of data falls. The interquartile range (25th–75th) ignores outliers and pairs with the median.</li>
+</ul>
+<p><strong>Worked example.</strong> ROI values 2, 4, 6, 4, 4 HU: mean 4; squared deviations sum to 8; variance 8/4 = 2 HU²; SD ≈ 1.4 HU; range 4 HU. Report symmetric data as mean ± SD and skewed data as median with interquartile range.</p>
+</section>
+
+<section><h3 id="s5-1-6">5.1.6 Correlation: Pearson Correlation</h3>
+<p>Pearson's r measures how closely two variables follow a straight line, from −1 (perfect inverse) through 0 to +1 (perfect direct). Its square is the fraction of variance explained: r = 0.8 gives r² = 0.64. Three traps: correlation is not causation; r captures only <em>linear</em> association (use Spearman's rank correlation for ranked or non-normal data); and correlation is not agreement. Two volume methods can correlate at r = 0.98 while one reads 20% high throughout. Agreement is assessed with a Bland–Altman plot of the difference between methods against their mean, giving the bias and 95% limits of agreement (bias ± 1.96 SD of the differences) (<a class="xref" href="#ref-9">9</a>).</p>
+</section>
+
+<section><h3 id="s5-1-7">5.1.7 Confidence Intervals and Standard Error</h3>
+<p>The SD describes the spread of individual measurements; the <strong>standard error of the mean</strong>, SE = SD/√n, describes how precisely the mean is known. More measurements leave the SD unchanged but shrink the SE. A <strong>95% confidence interval</strong> is about mean ± 1.96 SE (slightly wider for small samples, from the t distribution). <strong>Worked example.</strong> Sixteen water measurements: mean 3.0 HU, SD 2.0 HU. SE = 2.0/4 = 0.5 HU; 95% CI 2.0 to 4.0 HU. The interval excludes 0, so there is a small real bias. If the CI of a difference between groups includes zero, the difference is not significant at the 5% level; unlike a p-value, the CI also shows how large the effect might be.</p>
+</section>
+
+<section><h3 id="s5-1-8">5.1.8 Propagation of Error (Addition and Subtraction)</h3>
+<p>When independent quantities are added <em>or</em> subtracted, their variances add: σ = √(σ<sub>1</sub>² + σ<sub>2</sub>²). Subtraction removes signal but never noise.</p>
+<p><strong>Net counts.</strong> Gross 10,000 counts, background 2,500: net 7,500, σ = √12,500 ≈ 112 counts, or 1.5% of the net, worse than the 1% of the gross alone (<a class="xref" href="#ref-7">7</a>).</p>
+<p><strong>Image subtraction.</strong> Subtracting two images of noise σ gives √2 σ, 41% more, while unchanged anatomy cancels; digital subtraction angiography pays this penalty (Chapter 7). Averaging works the other way: n independent frames averaged have noise σ/√n, so averaging four fluoroscopic frames halves noise at the cost of lag. For products and ratios, such as SUV, the relative uncertainties add in quadrature.</p>
+<p class="callout"><strong>Exam point.</strong> σ = √(σ<sub>1</sub>² + σ<sub>2</sub>²) for sums and differences. Subtracting two equally noisy images raises noise by √2; averaging n frames lowers it by √n.</p>
+</section>
+</section>
+
+<section><h2 id="s5-2">5.2 Basic Hypothesis Testing and Regression</h2>
+<p>A study comparing two protocols starts from the <strong>null hypothesis</strong> of no difference. The <strong>p-value</strong> is the probability of a difference at least as large as observed <em>if</em> the null hypothesis were true; it is not the probability that the null is true. By convention p &lt; 0.05 (the significance level α) is "significant". Significance is not importance: a huge study can make 1 HU significant, and a small one can miss a real effect.</p>
+<p>A <strong>type I error</strong> is a false positive (rejecting a true null), probability α. A <strong>type II error</strong> is a false negative (missing a real difference), probability β. <strong>Power</strong> = 1 − β, usually designed at 80%; it rises with sample size, effect size and lower variability. Testing many outcomes inflates false positives (20 tests at α = 0.05 usually yield at least one by chance); a Bonferroni correction divides α by the number of tests.</p>
+<p>Match the test to the data: two means of roughly normal data, t-test (paired when the same patients are measured twice, as with two reconstructions of one scan); more than two groups, ANOVA; skewed data or ranks, nonparametric tests (Mann–Whitney, Wilcoxon); categorical counts, chi-square or Fisher exact. Judging a paper includes checking that a paired design was not analyzed as independent groups. Sensitivity, specificity and ROC analysis are in Chapter 8.</p>
+<p><strong>Linear regression</strong> fits y = a + bx by least squares; the slope gives change in y per unit x and r² the goodness of fit. Calibration curves (CT number against iodine concentration, dose-calibrator linearity) are regression lines. Extrapolating beyond the data is unreliable.</p>
+</section>
+
+<section><h2 id="s5-3">5.3 Imaging System Properties and Image Quality Metrics</h2>
+<p>Image quality rests on contrast, spatial resolution and noise, plus temporal resolution and dynamic range. Combined metrics (SNR, CNR, DQE) fold them together. Each trades against dose and against the others.</p>
+
+<section><h3 id="s5-3-1">5.3.1 Image Domains</h3>
+<h4 id="s5-3-1-1">5.3.1.1 Spatial</h4>
+<p>The spatial domain is the familiar image: a value at each position, in pixels or voxels measured in millimeters. Here blur is described by the <strong>point spread function</strong> (PSF): every object point is replaced by a small blob, and the image is the object convolved with the PSF.</p>
+<h4 id="s5-3-1-2">5.3.1.2 Frequency</h4>
+<p>Any image can also be built by adding sine patterns of different spatial frequencies; the Fourier transform converts between the two descriptions without losing information. Spatial frequency is measured in <strong>line pairs per mm (lp/mm)</strong>, one bright bar plus one gap. Bars 0.1 mm wide with 0.1 mm gaps give f = 1/(2 × 0.1 mm) = 5 lp/mm. Fine detail and edges need high frequencies; large structures live at low frequencies; noise spans all.</p>
+<p>In this domain blur becomes simple: convolution in space is multiplication in frequency, so the system passes the product of what each stage passes (<a class="xref" href="#s5-3-3-3">5.3.3.3</a>). MRI acquires its data in frequency space (k-space, Chapter 31). A sampled image can hold frequencies only up to the Nyquist limit, 1/(2 × pixel spacing): a 200 µm pixel cannot show anything finer than 2.5 lp/mm (<a class="xref" href="#ref-1">1</a>). Aliasing and Nyquist are covered in Chapter 7.</p>
+<h4 id="s5-3-1-3">5.3.1.3 Temporal</h4>
+<p>The temporal domain describes how signal changes with time: a contrast bolus in CT perfusion, a renogram time–activity curve, cardiac cine. It has the same tools as space: a sampling interval (frame time), a temporal blur (how long each frame integrates) and a temporal Nyquist limit (sample at least twice as fast as the fastest change). See <a class="xref" href="#s5-3-7">5.3.7</a>.</p>
+</section>
+
+<section><h3 id="s5-3-2">5.3.2 Contrast (Physical vs. Image vs. Display)</h3>
+<p>Contrast is the signal difference between an object and its background, often relative to the background: C = (S<sub>object</sub> − S<sub>background</sub>)/S<sub>background</sub>. A lesion's contrast passes through three stages (<a class="xref" href="#x-phy06-d3">Figure 6.3</a>).</p>
+<figure class="fig" id="x-phy06-d3"><img src="/physics/img/PHY06-d3.svg" width="880" height="360" alt="Block diagram of three boxes, subject contrast, image contrast and display contrast, joined by arrows"><figcaption><b class="cap-label">Figure 6.3.</b> <span class="cap-p"><strong>Three stages of contrast.</strong> Physical contrast is created in the patient, image contrast is what the detector records after blur, scatter and noise, and display contrast is what the monitor shows after windowing. In digital imaging only the first two depend on the acquisition.</span></figcaption></figure>
+<p><strong>Physical (subject) contrast</strong> is the difference in the physical quantity leaving the patient. For x-rays it comes from differences in attenuation coefficient (density, atomic number, energy) and thickness. Lower kV raises it because photoelectric absorption, strongly dependent on atomic number, grows; iodine and calcium gain most. In MRI it comes from proton density, T1 and T2 (set by TR and TE); in ultrasound from impedance differences; in nuclear medicine from uptake.</p>
+<p><strong>Image contrast</strong> is the difference in recorded values. Scatter adds a near-uniform background that dilutes contrast by 1/(1 + S/P), where S/P is the scatter-to-primary ratio: with S/P = 3, a quarter of the contrast survives, hence grids and collimation (Chapter 15). Blur lowers the contrast of small objects (MTF, below). Film's S-shaped characteristic curve tied image contrast to exposure; digital detectors respond linearly (<a class="xref" href="#s5-3-5">5.3.5</a>).</p>
+<p><strong>Display contrast</strong> is the luminance difference on the monitor, set by the look-up table. Narrowing a CT window from 400 to 100 HU makes a 10 HU difference four times more visible, and the noise four times more visible too. Windowing and display calibration are covered in Chapters 7 and 8.</p>
+<p class="callout"><strong>Exam point.</strong> Windowing scales contrast and visible noise together, so it cannot change CNR. Only acquisition (kV, contrast agent, scatter control, dose) or noise-reducing processing improves CNR.</p>
+</section>
+
+<section><h3 id="s5-3-3">5.3.3 Spatial Resolution</h3>
+<p>Spatial resolution is the ability to show two small, high-contrast objects close together as separate. In digital detectors it is limited by pixel size and by spread of x-rays and light inside the detector: direct-conversion amorphous selenium spreads less than an indirect scintillator, and needle-structured CsI less than a powder phosphor (<a class="xref" href="#ref-1">1</a>). Focal spot, magnification, motion and reconstruction kernel also contribute (geometric unsharpness, Chapter 14). More dose does not improve limiting resolution. <a class="xref" href="#x-phy06-t1">Table 6.1</a> compares modalities.</p>
+<figure class="tbl" id="x-phy06-t1"><figcaption><b class="cap-label">Table 6.1.</b> <span class="cap-title">Approximate spatial resolution by modality</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Modality</th><th>Main limit</th><th>Typical value</th></tr></thead>
+<tbody>
+<tr><td>Mammography (digital)</td><td>Pixel 50–100 µm</td><td>Nyquist 5–10 lp/mm</td></tr>
+<tr><td>Radiography (DR)</td><td>Pixel 100–200 µm</td><td>Nyquist 2.5–5 lp/mm</td></tr>
+<tr><td>CT (in plane)</td><td>Focal spot, detector width, kernel</td><td>ACR bar patterns span 4–12 lp/cm (0.4–1.2 lp/mm)</td></tr>
+<tr><td>MRI</td><td>Pixel = FOV/matrix</td><td>240 mm/256 ≈ 0.9 mm (about 0.5 lp/mm)</td></tr>
+<tr><td>Ultrasound (axial)</td><td>Half the spatial pulse length</td><td>5 MHz, 3-cycle pulse: about 0.5 mm</td></tr>
+<tr><td>PET</td><td>Crystal size, positron range, acollinearity</td><td>3.5–4.5 mm FWHM (NEMA)</td></tr>
+<tr><td>Gamma camera (LEHR, 10 cm)</td><td>Collimator</td><td>About 7–8 mm FWHM</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Pixel sizes and nuclear medicine values from the book's fact files (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-4">4</a>); MRI and ultrasound values worked from typical parameters (λ = 1540 m/s ÷ 5 MHz ≈ 0.31 mm). Vendor values vary.</p></div>
+</figure>
+
+<h4 id="s5-3-3-1">5.3.3.1 Point and Line Spread Functions</h4>
+<p>The PSF is the image of an infinitely small point. Because a point gives too little signal, physicists usually image a thin slit or wire and record the <strong>line spread function</strong> (LSF), a one-dimensional profile across it, or image a sharp edge and differentiate the edge profile to get the LSF. The edge method is standard for digital detectors.</p>
+
+<h4 id="s5-3-3-2">5.3.3.2 FWHM (Full Width at Half Maximum)</h4>
+<p>The FWHM is the width of the PSF or LSF at half its peak height (<a class="xref" href="#x-phy06-d4">Figure 6.4</a>, left): two points closer than about one FWHM merge. For a Gaussian, FWHM = 2.355σ. It is the standard resolution figure in nuclear medicine and PET, and also describes energy resolution (photopeak FWHM divided by its energy, about 9–10% at 140 keV for an Anger camera) and CT slice profiles (<a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-8">8</a>).</p>
+<p>Independent blurs add in quadrature. <strong>Worked example.</strong> Intrinsic resolution 3.5 mm and collimator resolution 7 mm give system FWHM ≈ √(3.5² + 7²) ≈ 7.8 mm. The worst component dominates, which is why collimator-to-patient distance matters more than the crystal (Chapter 36). FWHM ignores the tails, so the full width at tenth maximum (FWTM) is sometimes added.</p>
+
+<h4 id="s5-3-3-3">5.3.3.3 Modulation Transfer Function (MTF)</h4>
+<p>Modulation is the contrast of a sine pattern, M = (max − min)/(max + min). The MTF at each spatial frequency is output modulation divided by input modulation, calculated as the normalized magnitude of the Fourier transform of the LSF. It equals 1 at zero frequency (large objects keep their contrast) and falls toward zero at high frequency, as blur fills the gaps between fine bars. Put simply, it tells you what fraction of an object's contrast survives into the image, size by size (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy06-d4"><img src="/physics/img/PHY06-d4.svg" width="860" height="400" alt="Left, two bell-shaped line spread functions with their full widths at half maximum; right, the corresponding MTF curves falling with spatial frequency"><figcaption><b class="cap-label">Figure 6.4.</b> <span class="cap-p"><strong>From line spread function to MTF.</strong> A narrow LSF (blue, FWHM 0.2 mm) gives an MTF that stays high to high frequencies; a wide LSF (red, FWHM 0.5 mm) gives one that falls quickly. The 10% points, 4.0 and 1.6 lp/mm, are the limiting resolutions. Narrow in space means wide in frequency.</span></figcaption></figure>
+<p>The frequency where the MTF falls to about 10% is the <strong>limiting spatial resolution</strong>, roughly the finest group a bar phantom shows. A bar phantom gives only that endpoint; the MTF shows how well every object size is transferred, and two systems with the same limit can differ at the 1–2 lp/mm that carry most radiographic detail (<a class="xref" href="#ref-1">1</a>). The system MTF is the product of component MTFs: a focal spot passing 0.6 and a detector passing 0.5 at 2 lp/mm give 0.30.</p>
+<p class="callout"><strong>Exam point.</strong> Narrow PSF/LSF (small FWHM) means an MTF extending to high frequency. Limiting resolution is read near 10% MTF; system MTF is the product of component MTFs.</p>
+</section>
+
+<section><h3 id="s5-3-4">5.3.4 Noise</h3>
+<p>Noise is random variation in pixel values carrying no patient information, measured as the SD in a uniform ROI. It hides low-contrast objects: a 10 HU lesion is hard to see in 20 HU noise and obvious in 5 HU noise.</p>
+<h4 id="s5-3-4-mottle">5.3.4.1 Quantum Mottle</h4>
+<p>Photons arrive randomly, so the number per detector element follows Poisson statistics: with N photons, noise is √N and SNR = N/√N = √N. N is proportional to dose (mAs at fixed kV and geometry), so relative noise falls as 1/√dose. Quantum mottle dominates in a well-designed system at clinical doses, and it is the noise the radiologist controls.</p>
+<p><strong>Worked examples.</strong> Doubling mAs improves SNR by √2 (noise falls 29%); halving noise needs four times the dose. Cutting CT from 200 to 100 mAs raises noise from 10 to about 14 HU. Halving slice thickness at the same mAs halves photons per voxel and raises noise by √2.</p>
+<p class="callout"><strong>Exam point.</strong> SNR ∝ √N ∝ √dose. Doubling dose improves SNR by √2; halving noise costs 4 × the dose. Larger pixels or thicker slices are less noisy, at the cost of resolution.</p>
+<h4 id="s5-3-4-2">5.3.4.2 Other Sources</h4>
+<ul>
+<li><strong>Electronic noise</strong>: added regardless of exposure; small at normal doses but dominant at very low doses (the noise floor in <a class="xref" href="#x-phy06-p1">Figure 6.5</a>). Photon-counting CT rejects it with an energy threshold.</li>
+<li><strong>Structure (fixed-pattern) noise</strong>: pixel gain differences and dead pixels, the same in every image; removed by flat-field and defect correction (Chapter 7), not by dose.</li>
+<li><strong>Secondary quantum sink</strong>: a later stage (light photons, CR readout electrons) with fewer quanta than the x-ray stage adds its own Poisson noise.</li>
+<li><strong>Anatomical noise</strong>: overlapping normal structures that hide lesions; dose does not help, but tomosynthesis and CT do.</li>
+<li><strong>Processing</strong>: sharp kernels and edge enhancement amplify noise; smoothing, iterative and deep-learning reconstruction suppress it (Chapter 7).</li>
+</ul>
+<h4 id="s5-3-4-3">5.3.4.3 Noise Frequency</h4>
+<p>Two images with the same SD can look different because their noise texture differs. The <strong>noise power spectrum</strong> (NPS) shows how noise variance is spread across frequencies. Uncorrelated (white) noise has a flat NPS and looks fine-grained; smoothing removes high-frequency noise and leaves coarse, blotchy grain. Strong iterative reconstruction at low dose shifts the NPS to low frequencies, the "plastic" look radiologists notice even when SD is low; deep-learning reconstruction, clinical on CT since 2019, aims to lower SD with a more natural texture. SD alone is an incomplete noise metric.</p>
+</section>
+
+<section><h3 id="s5-3-5">5.3.5 Dynamic Range and Latitude</h3>
+<p><strong>Dynamic range</strong> is the span of input signal a detector records usefully, from just above its noise floor to saturation. <strong>Latitude</strong> is the range of exposures that still give an acceptable image; for film, the straight part of the characteristic curve.</p>
+<figure class="fig" id="x-phy06-p1"><img src="/api/img?k=phys/PHY06-p1.webp" width="679" height="661" alt="Log-log graph of signal response versus dose comparing a steep, narrow screen-film curve with a straight, wide digital detector line"><figcaption><b class="cap-label">Figure 6.5.</b> <span class="cap-p"><strong>Dynamic range of film and digital detectors.</strong> The screen-film curve is steep and S-shaped and gives useful signal over a narrow dose window (short arrow). The digital detector is linear from just above its electronic noise floor to saturation, over more than three decades of dose (long arrow). <span class="cap-src">Source: Körner M et al, RadioGraphics 2007, Figure 8.</span></span></figcaption></figure>
+<p>In <a class="xref" href="#x-phy06-p1">Figure 6.5</a> film responds usefully over about a fivefold range of dose, the digital detector over a few thousandfold (<a class="xref" href="#ref-1">1</a>). So exposure errors rarely force a repeat, and processing can make dense and lucent regions, such as mediastinum and lung, readable on one image. But it removes film's warning: an overexposed digital image looks excellent (less noise), so doses can drift up unnoticed, called <strong>dose creep</strong>. Exposure indicators (exposure index, deviation index) exist to catch it (Chapters 14–16).</p>
+<p class="callout"><strong>Exam point.</strong> Digital detectors have wide, linear dynamic range: few repeats, but overexposure is hidden (dose creep). Underexposure shows as noise, not as a light image.</p>
+</section>
+
+<section><h3 id="s5-3-6">5.3.6 CNR, SNR and DQE (Contrast-to-Noise Ratio, Signal-to-Noise Ratio, Detective Quantum Efficiency)</h3>
+<h4 id="s5-3-6-snr">SNR and CNR</h4>
+<p>SNR is mean signal divided by noise; for a photon-limited image it is √N. But a clean image of a lesion with no contrast is useless, so detection depends on <strong>CNR</strong> = (S<sub>lesion</sub> − S<sub>background</sub>)/σ: the signal difference in units of noise. A lesion 10 HU below liver in 10 HU noise has CNR 1; doubling mAs lowers noise to 7.1 HU and raises CNR to 1.4; CNR 2 needs four times the dose, or more contrast (lower kV with iodine), or less noise without lost contrast (iterative reconstruction). ACR CT accreditation scores low-contrast detectability by CNR: above 1.0 for adult head and abdomen, 0.7 for pediatric head and 0.4 for pediatric abdomen (<a class="xref" href="#ref-4">4</a>).</p>
+<p>Size matters too. In the <strong>Rose model</strong> an object is reliably seen only if its SNR over its whole area exceeds about 5, and that SNR grows as contrast × √(photon fluence × area) (<a class="xref" href="#ref-2">2</a>). Halving contrast needs four times the photons, so small low-contrast objects vanish first as dose falls; contrast-detail phantoms test this (Chapter 8).</p>
+<h4 id="s5-3-6-dqe">DQE</h4>
+<p>DQE asks what fraction of the information carried by the incident x-ray quanta survives into the image: DQE = SNR<sub>out</sub>²/SNR<sub>in</sub>², a function of spatial frequency (<a class="xref" href="#ref-1">1</a>). Because SNR<sub>in</sub>² equals the number of incident quanta, DQE is the fraction of photons the detector effectively uses. An ideal detector has DQE = 1. Real ones let photons pass unabsorbed, add noise and lose modulation at high frequency, so DQE is highest at low frequency and falls with frequency. It varies with kV, exposure level and detector material.</p>
+<figure class="fig" id="x-phy06-p2"><img src="/api/img?k=phys/PHY06-p2.webp" width="679" height="343" alt="Line graph of DQE against spatial frequency from 0.5 to 4 cycles per mm for two computed radiography systems and two flat-panel detectors"><figcaption><b class="cap-label">Figure 6.6.</b> <span class="cap-p"><strong>Measured DQE of four detectors.</strong> All curves fall with spatial frequency. The CsI indirect flat panel keeps the highest DQE across the diagnostic range; the unstructured powder CR plate is lowest, comparable to screen-film. <span class="cap-src">Source: Körner M et al, RadioGraphics 2007, Figure 9.</span></span></figcaption></figure>
+<p>DQE links image quality to dose: at fixed SNR the required dose is inversely proportional to DQE. A detector with DQE 0.3 needs twice the dose of one with 0.6. In Körner's measurements (<a class="xref" href="#x-phy06-p2">Figure 6.6</a>) DQE was highest, about 0.4, at the lowest frequency plotted (0.5 cycles/mm); the CsI flat panel led and powder CR trailed, so the CsI panel allows the largest dose reduction (<a class="xref" href="#ref-1">1</a>). DQE is now measured by IEC 62220-1-1 (2015), which replaced the 2003 standard Körner cites (<a class="xref" href="#ref-5">5</a>). Detectors have improved since 2007, but none reaches 1.</p>
+<p class="callout"><strong>Exam point.</strong> DQE = SNR<sub>out</sub>²/SNR<sub>in</sub>². Doubling DQE halves the dose needed for the same SNR.</p>
+</section>
+
+<section><h3 id="s5-3-7">5.3.7 Temporal Resolution</h3>
+<p>Temporal resolution is the time over which data for one image are collected. A moving structure blurs by speed × time: at 50 mm/s, 5 mm in 100 ms but 1 mm in 20 ms. Keep two ideas apart: the <strong>acquisition time per frame</strong> sets motion blur; the <strong>frame rate</strong> sets how well a rapid event is sampled.</p>
+<ul>
+<li><strong>Radiography</strong>: exposure time; a high-power generator delivers the mAs at high mA in milliseconds (Chapter 5).</li>
+<li><strong>Fluoroscopy</strong>: pulse width (milliseconds) sets blur; pulse rate (for example 7.5–15 pulses/s) sets smoothness and, at fixed dose per pulse, dose rate. Frame averaging lowers noise but adds lag (Chapters 19–21).</li>
+<li><strong>CT</strong>: a half-scan (180° plus the fan angle) gives about half the rotation time. Dual-source scanners need a quarter rotation: one with 0.25 s rotation quotes up to 66 ms (<a class="xref" href="#ref-6">6</a>). ECG gating and multi-segment reconstruction help further (Chapters 22–24).</li>
+<li><strong>Ultrasound</strong>: frame rate = 1540 m/s ÷ (2 × depth × lines × focal zones). At 10 cm, 128 lines, one focal zone: 7,700 lines/s ÷ 128 ≈ 60 frames/s. Doubling depth or adding a focal zone halves it (Chapter 27).</li>
+<li><strong>MRI</strong>: segmented cine phase duration = views per segment × TR, for example 10 × 4 ms = 40 ms (Chapter 31).</li>
+<li><strong>Nuclear medicine</strong>: frames last seconds to minutes. Gated cardiac SPECT at 60 beats/min with 8 bins gives 125 ms per bin.</li>
+</ul>
+<p>Faster frames collect fewer photons, lines or k-space views at the same dose rate, so temporal resolution trades against noise and spatial resolution. To reduce motion blur, shorten acquisition time per frame; raising frame rate alone does not.</p>
+<p class="callout"><strong>Exam point.</strong> Motion blur depends on acquisition time per image (exposure time, pulse width, half-rotation time), not frame rate. Ultrasound frame rate falls with depth, line density and focal zones.</p>
+</section>
+</section>
+
+<section><h2 id="phy06-key">Key Points</h2>
+<ul>
+<li>Random error falls as 1/√n with averaging; systematic error (bias) is removed only by calibration.</li>
+<li>Accuracy = closeness to truth; precision = closeness of repeats; reproducibility = agreement under changed conditions.</li>
+<li>Poisson: σ = √N, relative noise 1/√N (10,000 counts give 1%). Normal: ±1σ 68%, ±2σ 95%, ±3σ 99.7%.</li>
+<li>Skewed data (doses) use median and percentiles: DRL = 75th percentile, achievable dose = 50th.</li>
+<li>r² is the variance explained; high correlation is not agreement (Bland–Altman).</li>
+<li>SE = SD/√n; 95% CI ≈ mean ± 1.96 SE.</li>
+<li>For sums and differences variances add; subtraction raises noise by √2, averaging n frames lowers it by √n.</li>
+<li>Type I error = false positive (α); type II = false negative (β); power = 1 − β.</li>
+<li>FWHM is the width of the PSF/LSF; MTF is contrast transfer versus frequency, limiting resolution near 10%; system MTF is the product of component MTFs.</li>
+<li>SNR ∝ √dose: halving noise costs four times the dose.</li>
+<li>CNR = signal difference/noise; windowing cannot change it. ACR CT: CNR above 1.0 for adult head and abdomen.</li>
+<li>DQE = SNR<sub>out</sub>²/SNR<sub>in</sub>²; required dose is inversely proportional to DQE.</li>
+<li>Wide digital dynamic range hides overexposure (dose creep). Motion blur is set by acquisition time per frame, not frame rate.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy06-refs">References</h2><ol>
+<li id="ref-1">Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li id="ref-2">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li id="ref-3">American College of Radiology, AAPM, SPR. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-ray Imaging (revised 2023). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li id="ref-4">American College of Radiology. Phantom Testing: CT (revised 11-9-2022). https://accreditationsupport.acr.org/support/solutions/articles/11000056197-phantom-testing-ct</li>
+<li id="ref-5">International Electrotechnical Commission. IEC 62220-1-1:2015, Medical electrical equipment: characteristics of digital X-ray imaging devices, Part 1-1: determination of the detective quantum efficiency, detectors used in radiographic imaging. https://webstore.iec.ch/publication/21937</li>
+<li id="ref-6">Siemens Healthineers. SOMATOM Force technical specifications (rotation time up to 0.25 s; temporal resolution up to 66 ms). https://www.siemens-healthineers.com/en-us/computed-tomography/dual-source-ct/somatom-force</li>
+<li id="ref-7">Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012. Chapter 9, Nuclear counting statistics.</li>
+<li id="ref-8">American College of Radiology. Nuclear Medicine Quality Control Manual (2024). https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Quality-Control-Manuals/Nuclear-Medicine-Quality-Control-Manual.pdf</li>
+<li id="ref-9">Bland JM, Altman DG. Statistical methods for assessing agreement between two methods of clinical measurement. Lancet 1986;1(8476):307–310. doi:10.1016/S0140-6736(86)90837-8</li>
+</ol></section>

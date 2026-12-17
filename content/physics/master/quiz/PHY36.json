@@ -1,0 +1,365 @@
+{
+  "slot": "PHY36",
+  "questions": [
+    {
+      "id": "PHY36-001",
+      "kind": "scenario",
+      "topic": "Energy Discrimination",
+      "stem": "A 140 keV Tc-99m photon Compton-scatters through 45° in the patient and then travels straight down a collimator hole into the crystal. The camera uses a symmetric 20% window (126–154 keV). What happens to this event?",
+      "options": [
+        "It is rejected, because every scattered photon falls below the window",
+        "It is stopped by the septa, because it changed direction",
+        "It is accepted and recorded at the wrong location",
+        "It is accepted and recorded at its true point of origin"
+      ],
+      "answer": 2,
+      "explain": "A 45° scatter leaves the photon with about 130 keV, above the 126 keV lower edge, so the pulse-height analyzer accepts it. Because it now travels along a hole from the scatter site, it is placed there rather than at the source. The collimator judges only direction relative to the hole axis, and only larger scatter angles (beyond about 53° for a 20% window) are energy-rejected.",
+      "ref": "s14-1-6-2-3"
+    },
+    {
+      "id": "PHY36-002",
+      "kind": "pitfall",
+      "topic": "Energy Discrimination",
+      "stem": "Each morning a technologist peaks the camera on the Co-57 sheet source used for the extrinsic flood, then images Tc-99m patients all day without re-peaking. What is the expected effect on patient images?",
+      "options": [
+        "The 140 keV photopeak sits off center in the window, lowering counts and contrast and admitting more scatter",
+        "No effect, because Co-57 and Tc-99m emit photons of the same energy",
+        "Better uniformity, because the Co-57 window is narrower",
+        "A change in image magnification, because the window sets the pixel size"
+      ],
+      "answer": 0,
+      "explain": "Co-57 emits 122 keV photons, so a window centered there samples only the low side of the 140 keV Tc-99m photopeak plus scattered photons. Counts and contrast fall and scatter rises. Peaking must be done daily for each radionuclide imaged; the window has nothing to do with magnification or pixel size.",
+      "ref": "s14-1-6-2-3"
+    },
+    {
+      "id": "PHY36-003",
+      "kind": "concept",
+      "topic": "Spatial Localization",
+      "stem": "In Anger positioning logic, the position-weighted sums of the PMT signals are divided by the total signal Z = ΣS. What is the purpose of this division?",
+      "options": [
+        "To correct the image for attenuation in the patient",
+        "To make the computed position independent of the brightness of each flash",
+        "To convert the light signal into an energy in keV",
+        "To reject events that strike the edge of the crystal"
+      ],
+      "answer": 1,
+      "explain": "Dividing by the summed signal normalizes the centroid, so a bright and a dim flash at the same spot give the same X and Y. Z itself is the energy signal sent to the pulse-height analyzer. The division does not correct attenuation or reject edge events.",
+      "ref": "s14-1-6-2-2"
+    },
+    {
+      "id": "PHY36-004",
+      "kind": "scenario",
+      "topic": "Crystal Parameters",
+      "stem": "A department plans post-therapy I-131 (364 keV) imaging on a general-purpose camera with a 9.5 mm (3/8 inch) NaI(Tl) crystal. Apart from the collimator, what most limits detection efficiency?",
+      "options": [
+        "NaI(Tl) does not scintillate for photons above 200 keV",
+        "The photomultiplier tubes saturate above 300 keV",
+        "The pulse-height analyzer cannot be set above 200 keV",
+        "The crystal interacts with only about a third of 364 keV photons"
+      ],
+      "answer": 3,
+      "explain": "A 9.5 mm crystal interacts with about 92% of 140 keV photons but only about 37% of 364 keV photons; most pass straight through. A 15.9 mm crystal raises this to about 53% at some cost in intrinsic resolution. NaI scintillates at any energy and windows can be set for I-131.",
+      "ref": "s14-1-6-2-1"
+    },
+    {
+      "id": "PHY36-005",
+      "kind": "pitfall",
+      "topic": "Camera Corrections",
+      "stem": "The daily flood shows a large round cold area over one photomultiplier tube. To keep the schedule running, a colleague suggests acquiring a new high-count uniformity correction map to flatten the flood. Why is this inappropriate?",
+      "options": [
+        "Uniformity maps may only be acquired by the physicist once a year",
+        "Uniformity correction is applied before energy correction, so it would have no effect",
+        "Uniformity correction is meant for small residual variations; it would hide a hardware fault and add noise",
+        "Uniformity correction changes the energy window and would admit more scatter"
+      ],
+      "answer": 2,
+      "explain": "Uniformity correction is the last, fine step after energy and linearity correction. Using large correction factors to mask a failed or detuned tube leaves positioning and energy errors in place and amplifies noise; the tube must be repaired before patients are imaged. It does not change the energy window.",
+      "ref": "s14-1-6-2-4"
+    },
+    {
+      "id": "PHY36-006",
+      "kind": "scenario",
+      "topic": "Collimator Resolution",
+      "stem": "A planar bone image of a patient in a wheelchair is acquired with the LEHR collimator about 25 cm from the pelvis, and the image is blurry. Which change will most improve spatial resolution on the repeat image?",
+      "options": [
+        "Doubling the acquired counts",
+        "Changing from a 256 × 256 to a 512 × 512 matrix",
+        "Applying a stronger smoothing filter",
+        "Positioning the detector as close as possible to the patient"
+      ],
+      "answer": 3,
+      "explain": "Collimator resolution worsens roughly linearly with source distance and dominates system resolution beyond a few centimeters. More counts reduce noise but not blur; a finer matrix cannot add detail the collimator never passed; smoothing blurs further.",
+      "ref": "s14-1-6-3-3"
+    },
+    {
+      "id": "PHY36-007",
+      "kind": "calculation",
+      "topic": "System Resolution",
+      "stem": "At a given source depth, a camera's intrinsic resolution is 3 mm FWHM and its collimator resolution is 4 mm FWHM. What is the system resolution?",
+      "options": [
+        "3.5 mm",
+        "5 mm",
+        "7 mm",
+        "12 mm"
+      ],
+      "answer": 1,
+      "explain": "The terms add in quadrature: √(3² + 4²) = √25 = 5 mm. Simple addition (7 mm) overstates the blur and averaging (3.5 mm) understates it. The result is always at least as large as the larger term.",
+      "ref": "s14-1-6-3-3"
+    },
+    {
+      "id": "PHY36-008",
+      "kind": "concept",
+      "topic": "Collimator Sensitivity",
+      "stem": "A Tc-99m point source in air is moved from 5 cm to 20 cm in front of a parallel-hole collimator. How does the recorded count rate change?",
+      "options": [
+        "It stays about the same",
+        "It falls to about one quarter",
+        "It falls to about one sixteenth",
+        "It roughly doubles"
+      ],
+      "answer": 0,
+      "explain": "For a parallel-hole collimator the inverse-square loss is offset by each hole viewing a larger area, so sensitivity in air is nearly independent of distance. Resolution does worsen with distance. In a patient, extra depth would still reduce counts through attenuation; a pinhole, by contrast, loses sensitivity roughly as 1/z².",
+      "ref": "s14-1-6-3-2"
+    },
+    {
+      "id": "PHY36-009",
+      "kind": "calculation",
+      "topic": "Collimator Sensitivity and Resolution",
+      "stem": "A parallel-hole collimator is redesigned with holes twice as wide, the same hole length and negligible septal thickness. Compared with the original, it has approximately:",
+      "options": [
+        "Twice the sensitivity and the same resolution",
+        "Four times the sensitivity and half the FWHM",
+        "Four times the sensitivity and about twice the FWHM",
+        "Twice the sensitivity and about four times the FWHM"
+      ],
+      "answer": 2,
+      "explain": "Geometric efficiency scales with (d/L)², so doubling d gives about 4× the counts. Collimator resolution is proportional to d(L + z)/L, so the FWHM roughly doubles. Sensitivity and resolution cannot both improve by changing hole size.",
+      "ref": "s14-1-6-3-2"
+    },
+    {
+      "id": "PHY36-010",
+      "kind": "calculation",
+      "topic": "Pinhole Collimator",
+      "stem": "For pinhole thyroid imaging, the aperture is 25 cm from the crystal and the gland lies 5 cm from the aperture. How does the gland appear on the image?",
+      "options": [
+        "One fifth of its size, upright",
+        "Actual size, inverted",
+        "Five times its size, upright",
+        "Five times its size, inverted"
+      ],
+      "answer": 3,
+      "explain": "Pinhole magnification is f/z = 25/5 = 5, and rays crossing through the aperture invert the image. Because z differs for front and back of the gland, magnification varies with depth (parallax). Upright images come from parallel-hole and converging collimators.",
+      "ref": "s14-1-6-3-1"
+    },
+    {
+      "id": "PHY36-011",
+      "kind": "scenario",
+      "topic": "Collimator Energy Specification",
+      "stem": "A Ga-67 citrate study (photons at 93, 185 and 300 keV) is acquired by mistake with a low-energy high-resolution collimator. What is the most likely appearance?",
+      "options": [
+        "Hazy, low-contrast images as higher-energy photons penetrate the thin septa",
+        "Sharper images than usual, since LEHR has the finest holes",
+        "No image at all, because the collimator stops every photon above 160 keV",
+        "Concentric rings from a center-of-rotation error"
+      ],
+      "answer": 0,
+      "explain": "Ga-67 needs a medium-energy collimator. The thin septa of a low-energy collimator let 185 and 300 keV photons cross between holes, adding haze, reducing contrast and producing spokes around hot spots. Penetrating photons are not all stopped, and rings are a SPECT problem unrelated to collimator energy.",
+      "ref": "s14-1-6-3-4"
+    },
+    {
+      "id": "PHY36-012",
+      "kind": "scenario",
+      "topic": "Septal Penetration",
+      "stem": "On a post-therapy I-131 whole-body scan acquired with a high-energy collimator, a six-pointed star surrounds intense uptake in the thyroid bed. What causes the star?",
+      "options": [
+        "A failed photomultiplier tube under the neck",
+        "High-energy photons penetrating the septa of a hexagonal-hole collimator",
+        "Patient motion during the whole-body sweep",
+        "Skin contamination with radioiodine"
+      ],
+      "answer": 1,
+      "explain": "Very intense I-131 activity sends enough photons through the septa that the hexagonal hole pattern is printed as a six-spoked star, even with a high-energy collimator. A failed PMT gives a round defect fixed on the detector, motion gives blurring or doubling, and contamination gives focal spots without spokes.",
+      "ref": "s14-1-6-3-4"
+    },
+    {
+      "id": "PHY36-013",
+      "kind": "calculation",
+      "topic": "Matrix Size and Zoom",
+      "stem": "A camera with a 40 cm field of view acquires a 128 × 128 image with zoom 2. What is the pixel size?",
+      "options": [
+        "6.3 mm",
+        "3.1 mm",
+        "1.6 mm",
+        "0.8 mm"
+      ],
+      "answer": 2,
+      "explain": "Pixel size = FOV ÷ (matrix × zoom) = 400 mm ÷ (128 × 2) ≈ 1.6 mm, over a 20 cm field. Without zoom it would be 3.1 mm; 6.3 mm corresponds to a 64 × 64 matrix. Zoom does not improve the collimator's resolution.",
+      "ref": "s14-1-6-4-5"
+    },
+    {
+      "id": "PHY36-014",
+      "kind": "calculation",
+      "topic": "Matrix Size and Noise",
+      "stem": "A static image is reacquired with the same total counts over the same field but in a 256 × 256 matrix instead of 128 × 128. How does the relative noise in each pixel change?",
+      "options": [
+        "It is unchanged, because the total counts are the same",
+        "It doubles, because each pixel holds a quarter of the counts",
+        "It quadruples, because there are four times as many pixels",
+        "It halves, because smaller pixels sample more finely"
+      ],
+      "answer": 1,
+      "explain": "Four times as many pixels share the same counts, so each pixel has N/4 counts. Relative noise is 1/√N, so it rises by √4 = 2, not 4. This is why fine matrices are kept for high-count statics.",
+      "ref": "s14-1-6-4-5"
+    },
+    {
+      "id": "PHY36-015",
+      "kind": "calculation",
+      "topic": "Gated Acquisition",
+      "stem": "A gated blood pool study divides each R–R interval into 16 frames. The patient's heart rate is a steady 60 beats/min. How long is each frame?",
+      "options": [
+        "16 ms",
+        "37.5 ms",
+        "100 ms",
+        "62.5 ms"
+      ],
+      "answer": 3,
+      "explain": "At 60 beats/min the R–R interval is 1,000 ms; 1,000 ÷ 16 = 62.5 ms per frame. Counts from the same phase of hundreds of accepted beats are summed into each frame, since one beat has far too few counts for an image.",
+      "ref": "s14-1-6-4-3"
+    },
+    {
+      "id": "PHY36-016",
+      "kind": "scenario",
+      "topic": "List Mode",
+      "stem": "After a gated cardiac acquisition, the physician wants to exclude ectopic beats and re-bin the data into a different number of frames. Which acquisition mode would have allowed this without rescanning?",
+      "options": [
+        "List mode",
+        "Frame mode with arrhythmia rejection turned off",
+        "Static preset-count mode",
+        "Dynamic mode with 1-minute frames"
+      ],
+      "answer": 0,
+      "explain": "List mode stores every event with its position, energy and time stamp plus ECG triggers, so beats can be rejected and frames redefined afterward. Frame-mode data are already binned and cannot be regated; static and dynamic images contain no cardiac-phase information. The cost is larger files and more processing.",
+      "ref": "s14-1-6-4-4"
+    },
+    {
+      "id": "PHY36-017",
+      "kind": "scenario",
+      "topic": "Count Rate and Administered Activity",
+      "stem": "Under weight-based dosing, a child receives half the activity that would be used for the same study in a larger patient. Ignoring differences in body size and attenuation, and using the same collimator, how long must each view be acquired to collect the same number of counts?",
+      "options": [
+        "The same time",
+        "Half the time",
+        "About twice the time",
+        "About four times the time"
+      ],
+      "answer": 2,
+      "explain": "Counts collected = activity × sensitivity × time, so halving activity requires doubling time for the same counts and noise. Four times would apply only if the counts had to double. The longer time raises the chance of motion, which is why a higher-sensitivity collimator is sometimes chosen.",
+      "ref": "s14-1-6-4-6"
+    },
+    {
+      "id": "PHY36-018",
+      "kind": "calculation",
+      "topic": "Normalization and Decay Correction",
+      "stem": "In a 4-hour Tc-99m gastric emptying study, stomach counts at 4 hours without decay correction are 50% of the initial counts. Physical decay over 4 hours leaves 0.63 of the activity. What percentage of the meal is actually retained?",
+      "options": [
+        "50%",
+        "79%",
+        "63%",
+        "31%"
+      ],
+      "answer": 1,
+      "explain": "Dividing by the decay factor gives 0.50 ÷ 0.63 ≈ 0.79, so about 79% is retained and only about 21% has emptied. The uncorrected 50% overstates emptying because part of the count loss is decay. Multiplying instead of dividing (31%) corrects in the wrong direction.",
+      "ref": "s14-1-6-5-1"
+    },
+    {
+      "id": "PHY36-019",
+      "kind": "calculation",
+      "topic": "Region of Interest",
+      "stem": "A kidney ROI contains 300 pixels and 24,000 counts. A background ROI of 50 pixels contains 1,500 counts. What are the background-corrected kidney counts?",
+      "options": [
+        "22,500",
+        "23,970",
+        "9,000",
+        "15,000"
+      ],
+      "answer": 3,
+      "explain": "Background per pixel is 1,500 ÷ 50 = 30 counts. Scaled to the kidney ROI it is 300 × 30 = 9,000, so net counts = 24,000 − 9,000 = 15,000. Subtracting the raw background ROI total (22,500) ignores the difference in ROI size.",
+      "ref": "s14-1-6-5-2"
+    },
+    {
+      "id": "PHY36-020",
+      "kind": "calculation",
+      "topic": "Energy Resolution",
+      "stem": "During the annual survey, the Tc-99m photopeak measures 16.8 keV FWHM at 140 keV. What is the energy resolution and how should it be judged?",
+      "options": [
+        "12%, worse than the ACR expectation of less than 11%",
+        "6%, better than a typical camera",
+        "12%, within the typical range for an Anger camera",
+        "24%, too wide to measure reliably"
+      ],
+      "answer": 0,
+      "explain": "Energy resolution = FWHM ÷ photopeak energy = 16.8 ÷ 140 = 12%. Typical cameras measure about 9–10%, and the ACR manual expects less than 11%, so this needs investigation (crystal, PMTs or coupling). Worse energy resolution lets more scatter into the window.",
+      "ref": "s14-1-6-6-3"
+    },
+    {
+      "id": "PHY36-021",
+      "kind": "calculation",
+      "topic": "Uniformity",
+      "stem": "In the useful field of view of a daily flood, the maximum pixel holds 10,500 counts and the minimum 9,500 counts. What is the integral uniformity?",
+      "options": [
+        "10%",
+        "1%",
+        "5%",
+        "2.5%"
+      ],
+      "answer": 2,
+      "explain": "IU = (max − min) ÷ (max + min) × 100% = 1,000 ÷ 20,000 × 100% = 5%. Dividing by the minimum or the mean instead gives about 10%. About 5% may be tolerable for planar imaging but SPECT needs better uniformity, because flaws become rings.",
+      "ref": "s14-1-6-6-1"
+    },
+    {
+      "id": "PHY36-022",
+      "kind": "scenario",
+      "topic": "Intrinsic and Extrinsic QC",
+      "stem": "A camera head was bumped during a patient transfer. The next morning's intrinsic flood is normal, but a fixed cold spot appears in the same place on every patient image. Which test best shows the problem?",
+      "options": [
+        "Repeating the intrinsic flood with more counts",
+        "An extrinsic flood with the collimator in place",
+        "An energy resolution measurement",
+        "A count-rate performance test"
+      ],
+      "answer": 1,
+      "explain": "An intrinsic flood is acquired without the collimator, so it cannot show a dented or damaged collimator. An extrinsic flood with a Co-57 sheet or Tc-99m flood phantom images through the collimator and reveals the defect. Energy resolution and count-rate tests assess the detector, not the collimator.",
+      "ref": "s14-1-6-6"
+    },
+    {
+      "id": "PHY36-023",
+      "kind": "scenario",
+      "topic": "Spatial Linearity",
+      "stem": "On the routine four-quadrant bar phantom image, the bars in one quadrant are still resolved but are gently bowed instead of straight. What is the most likely cause?",
+      "options": [
+        "Too few counts in the bar phantom image",
+        "An energy window set for the wrong radionuclide",
+        "A cracked crystal",
+        "Spatial nonlinearity from PMT imbalance or an outdated linearity map"
+      ],
+      "answer": 3,
+      "explain": "Bowed or wavy bars are the sign of spatial nonlinearity, usually a tube out of balance with its neighbors or an outdated linearity correction; retuning and a new linearity map fix it. Low counts make the image grainy, an off-peak window lowers contrast, and a crack gives a sharp cold line.",
+      "ref": "s14-1-6-6-4"
+    },
+    {
+      "id": "PHY36-024",
+      "kind": "calculation",
+      "topic": "Dead Time",
+      "stem": "A gamma camera behaves as a paralyzable system with a dead time of 4 µs. What is the maximum count rate it can record, and at what true event rate?",
+      "options": [
+        "250 kcps, reached when the true rate is 250 kcps",
+        "125 kcps, reached when the true rate is 500 kcps",
+        "92 kcps, reached when the true rate is 250 kcps",
+        "No maximum; the recorded rate rises steadily toward 1/τ"
+      ],
+      "answer": 2,
+      "explain": "For a paralyzable system the recorded rate R e^(−Rτ) peaks at R = 1/τ = 250 kcps, where it equals 1/(eτ) = 250 ÷ 2.718 ≈ 92 kcps. Above that the recorded rate falls. Leveling off toward 1/τ describes a nonparalyzable system.",
+      "ref": "s14-1-6-6-7"
+    }
+  ]
+}

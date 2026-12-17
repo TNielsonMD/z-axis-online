@@ -1,0 +1,91 @@
+{
+  "slot": "GI03",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 47-year-old man with obesity and type 2 diabetes has persistently elevated aminotransferases. A color-coded proton density fat-fraction map from a multi-echo chemical-shift-encoded MRI is shown with the value from a right-lobe region of interest. Which histologic steatosis grade does this measurement most closely correspond to?",
+      "image": { "src": "6448753/CLD-4-129-g001.webp", "crop": [0.703, 0, 1, 1], "alt": "Axial color-coded quantitative MRI map of the upper abdomen with a region-of-interest value and color scale" },
+      "options": ["Grade 0 (none)", "Grade 1 (mild)", "Grade 2 (moderate)", "Grade 3 (severe)"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Normal hepatic PDFF is below about 5%, and the PDFF values that correlate with biopsy grades rise stepwise, with single-digit to mid-teen values in mild steatosis. A whole-liver fat fraction near 40% lies well into the range of severe (grade 3) steatosis. Grade 2 is the tempting choice, but moderate steatosis corresponds to values in the high teens to low 20s, not near 40%.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 30-year-old woman with sickle cell disease is evaluated for chronic liver disease. A color-coded parametric map from a multi-echo gradient-echo acquisition of the liver is shown with the region-of-interest value. What does the markedly elevated value in the liver reflect?",
+      "image": { "src": "6448753/CLD-4-129-g002.webp", "crop": [0.6, 0, 1, 1], "alt": "Axial color-coded parametric MRI map of the liver with a region-of-interest value and color scale" },
+      "options": ["Accelerated T2* signal decay from tissue iron", "Increased proton density fat fraction", "Increased shear stiffness from fibrosis", "Prolonged T2 relaxation from edema", "Reduced hepatopetal portal venous flow"],
+      "answer": 0,
+      "explain": "This is an R2* map (R2* = 1/T2*, in s⁻¹). Iron is paramagnetic and makes the gradient-echo signal decay much faster, so R2* rises in proportion to liver iron concentration; a value of several hundred s⁻¹ indicates heavy iron overload, as expected with transfusional hemosiderosis. Edema prolongs relaxation (lowers R2/R2*), and fat is measured with a separate fat-fraction map, not R2*.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 70-year-old woman with chronic hepatitis C undergoes MR elastography at 60 Hz. The wave image (top) and the stiffness map with a region-of-interest value (bottom) are shown. Which METAVIR fibrosis stage is most likely?",
+      "image": { "src": "6448753/CLD-4-129-g003.webp", "crop": [0.44, 0, 1, 1], "alt": "Axial MR elastography wave image and color-coded stiffness map of the liver with a region-of-interest value and color scale" },
+      "options": ["F0", "F1", "F2", "F3", "F4"],
+      "fixed": true,
+      "answer": 4,
+      "explain": "Normal liver stiffness on MR elastography is roughly 2–2.5 kPa, and values above about 5 kPa indicate cirrhosis; a stiffness of about 9 kPa therefore corresponds to F4. The wave image supports this, with long, broad wavelengths because shear waves travel faster in stiff tissue. F3 (bridging fibrosis) usually falls in the intermediate range below the cirrhotic threshold, not near 9 kPa.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old man with alcohol-related cirrhosis and splenomegaly undergoes 4D flow MRI of the portal venous system. Streamlines at the portal confluence are shown; arrowheads indicate the direction of flow. Which finding is shown?",
+      "image": { "src": "6448753/CLD-4-129-g004.webp", "crop": [0.505, 0.66, 1, 1], "alt": "4D flow MRI streamline visualization of the portal venous confluence with a velocity color scale" },
+      "options": ["Hepatofugal flow in the splenic vein", "Normal hepatopetal flow in all portal tributaries", "Hepatofugal flow in the superior mesenteric vein", "Occlusive thrombus in the superior mesenteric vein", "Arterioportal shunting into the main portal vein"],
+      "answer": 0,
+      "explain": "The arrowheads in the splenic vein point away from the confluence toward the spleen, and there is almost no flow into the main portal vein: hepatofugal splenic vein flow, a sign of portal hypertension in which blood is diverted into portosystemic collaterals. The SMV streamlines still run toward the liver, and the SMV is clearly patent. In a normal patient, flow in the splenic vein, SMV and portal vein is all hepatopetal.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "Chemical-shift-encoded MRI with multiple gradient echoes is used to measure proton density fat fraction in the liver. Which physical property allows the fat and water signals to be separated?",
+      "options": ["Difference in resonance frequency of fat and water protons", "Difference in T1 relaxation of fat and water", "Magnetic susceptibility of intracellular fat droplets", "Restricted diffusion of water in steatotic hepatocytes", "Different shear stiffness of fatty and normal liver"],
+      "answer": 0,
+      "explain": "Fat and water protons resonate at slightly different frequencies (chemical shift, about 3.5 ppm), so their signals move in and out of phase as echo time changes; sampling multiple echoes lets the signal be split into fat and water components. A fat fraction based on T1 differences is confounded rather than enabled by T1, which is why quantitative methods use low flip angles to minimize T1 bias.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman with biopsy-proven nonalcoholic steatohepatitis is enrolled in a drug trial that will track changes in liver fat over 12 months. Why is MRI proton density fat fraction preferred over serial biopsy for this purpose?",
+      "options": ["It samples the whole liver, avoiding sampling variability from heterogeneous steatosis", "It stages fibrosis and steatosis together in one measurement", "It is unaffected by coexisting hepatic iron", "It directly measures hepatic inflammation", "It requires no breath-hold or patient cooperation"],
+      "answer": 0,
+      "explain": "Steatosis is often unevenly distributed, so a tiny biopsy core can over- or underestimate fat; MRI fat-fraction maps cover the entire liver in a single breath-hold and can reliably detect small changes over time. PDFF measures fat only; it does not grade inflammation or stage fibrosis, which still requires other techniques such as elastography.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 12-year-old boy with beta-thalassemia major needs repeated quantification of liver iron, and the family prefers the shortest possible examination. What is the main advantage of R2* relaxometry over the R2-based (FerriScan) method?",
+      "options": ["Whole-liver coverage in a single short breath-hold", "Greater accuracy at very high iron concentrations", "Insensitivity to coexisting hepatic fat", "Direct measurement of tissue stiffness", "No need to acquire multiple echoes"],
+      "answer": 0,
+      "explain": "R2* mapping uses a multi-echo gradient-echo sequence that covers the whole liver in about 20 seconds and is sensitive to low iron levels. The R2-based method is FDA-approved and well validated but has limited coverage and takes 10–20 minutes. At extremely high iron loads the gradient-echo signal decays almost completely before the first echo, so R2* is not the more accurate method there.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 55-year-old man with chronic hepatitis B is referred for MR elastography to stage fibrosis. Which hardware or technical element is essential to this examination?",
+      "options": ["An external driver on the abdominal wall producing low-frequency shear waves", "Intravenous hepatobiliary contrast with a 20-minute delay", "A focused acoustic radiation force push pulse", "Diffusion gradients applied at multiple b-values", "A chemical-shift-encoded multi-echo readout"],
+      "answer": 0,
+      "explain": "MR elastography uses a driver placed over the liver that vibrates at about 60 Hz; motion-encoding gradients capture the resulting shear waves as phase shifts, and an inversion algorithm converts the wave images into a stiffness map in kPa. An acoustic radiation force push pulse is the mechanism of ultrasound shear-wave elastography, not MR elastography.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "Two patients undergo MR elastography with the same driver frequency: one has a histologically normal liver and the other has cirrhosis. Compared with the normal liver, how do the shear waves appear in the cirrhotic liver on the wave images?",
+      "options": ["Longer wavelength", "Shorter wavelength", "Same wavelength with higher amplitude", "No wave propagation into the liver"],
+      "answer": 0,
+      "explain": "Shear waves travel faster in stiffer tissue, and at a fixed frequency faster propagation means a longer wavelength, so the waves look broad and widely spaced in the cirrhotic liver and tightly packed in the normal liver. Shorter wavelengths are what you expect in soft, normal parenchyma.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 62-year-old man with cirrhosis, splenomegaly and esophageal varices is being considered for a trial of nonselective beta-blockers. Which measurement is the best-validated reference standard for quantifying the severity of his portal hypertension?",
+      "options": ["Hepatic venous pressure gradient from transjugular wedge pressures", "Peak portal vein velocity on Doppler ultrasound", "Portal vein diameter on contrast-enhanced CT", "Spleen volume on MRI", "Liver stiffness on MR elastography"],
+      "answer": 0,
+      "explain": "The hepatic venous pressure gradient (wedged minus free hepatic venous pressure), measured through a transjugular catheter, is the reference standard for the severity of portal hypertension. It is invasive and gives only a global value with no information about where collateral flow goes, which is why noninvasive tools such as 4D flow MRI and elastography are being developed; none of them has yet replaced HVPG.",
+      "ref": "s6"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  { "file": "PHY24-p1", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 6, "figure": "Slide 6", "panels": "all", "crop": [0.042, 0.222, 0.312, 0.71], "note": "streaks from dental amalgam and hardware (beam hardening, photon starvation)" },
+  { "file": "PHY24-p2", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 14, "figure": "Slide 14", "panels": "a, b and c", "crop": [0.008, 0.136, 0.996, 0.578], "note": "ring artifacts from a miscalibrated detector, low dose and contrast on the detector cover" },
+  { "file": "PHY24-p3", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 16, "figure": "Slide 16", "panels": "all", "crop": [0.040, 0.195, 0.402, 0.778], "note": "windmill artifact around dense foci in helical scan" },
+  { "file": "PHY24-p4", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 15, "figure": "Slide 15", "panels": "all three windows", "crop": [0.010, 0.228, 0.44, 0.755], "note": "coronary calcification blooming shrinks as the window widens" }
+]

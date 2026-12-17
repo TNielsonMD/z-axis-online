@@ -1,0 +1,110 @@
+{
+ "slot": "PL65",
+ "questions": [
+  {
+   "id": "PHY29-008",
+   "kind": "concept",
+   "topic": "Transverse magnetization",
+   "stem": "Which quantity directly induces the voltage measured by the receive coil?",
+   "options": [
+    "Phase-coherent transverse magnetization rotating at f0",
+    "Equilibrium magnetization M0 along B0",
+    "Longitudinal magnetization Mz as it recovers",
+    "The static main field B0 itself"
+   ],
+   "answer": 0,
+   "explain": "Only rotating, in-phase transverse magnetization changes the flux through the coil and induces a voltage. M0 and Mz lie along B0 and are effectively static, and B0 is constant, so none of them induces a signal.",
+   "ref": "s13-1-4-3"
+  },
+  {
+   "id": "PHY29-009",
+   "kind": "calculation",
+   "topic": "Flip angle",
+   "stem": "A gradient-echo sequence applies a 30° pulse to fully relaxed tissue. Immediately afterward, what are the transverse and longitudinal magnetizations?",
+   "options": [
+    "Mxy 0.87 M0, Mz 0.50 M0",
+    "Mxy 0.30 M0, Mz 0.70 M0",
+    "Mxy 1.00 M0, Mz 0",
+    "Mxy 0.50 M0, Mz 0.87 M0"
+   ],
+   "answer": 3,
+   "explain": "Mxy = M0 sin 30° = 0.50 M0 and Mz = M0 cos 30° = 0.87 M0. The reversed pair is the 60° answer, and the components are not linear in angle. Keeping most of Mz is why small flip angles allow very short TR.",
+   "ref": "s13-1-5-2"
+  },
+  {
+   "id": "PHY29-010",
+   "kind": "calculation",
+   "topic": "Flip angle and RF energy",
+   "stem": "A 1 ms rectangular 90° pulse needs B1 of about 5.9 μT. To make a 180° pulse of the same 1 ms duration, how must B1 amplitude and RF energy change?",
+   "options": [
+    "B1 ×2, energy ×4",
+    "B1 ×2, energy ×2",
+    "B1 ×4, energy ×4",
+    "B1 ×1.4, energy ×2"
+   ],
+   "answer": 0,
+   "explain": "Flip angle = γB1τ, so at fixed duration the amplitude must double. Deposited power goes as B1², so the energy quadruples. That is why refocusing-pulse-heavy sequences dominate SAR.",
+   "ref": "s13-1-5-2"
+  },
+  {
+   "id": "PHY29-011",
+   "kind": "scenario",
+   "topic": "Field strength and SNR",
+   "stem": "A protocol moves from 1.5 T to 3 T and SNR roughly doubles. If the 1.5 T SNR is good enough, how far could the number of signal averages (and scan time) be cut?",
+   "options": [
+    "To one half",
+    "To one quarter",
+    "To one eighth",
+    "It cannot be cut at all"
+   ],
+   "answer": 1,
+   "explain": "SNR grows as the square root of the number of averages, so a twofold SNR surplus allows four times fewer averages. Halving the averages would lower SNR only by √2.",
+   "ref": "s13-1-4-5"
+  },
+  {
+   "id": "PHY29-012",
+   "kind": "scenario",
+   "topic": "Field strength and SAR",
+   "stem": "A body sequence that gives a SAR of 0.8 W/kg at 1.5 T is copied unchanged to a 3 T scanner of the same design. The expected SAR is about:",
+   "options": [
+    "0.8 W/kg",
+    "1.6 W/kg",
+    "3.2 W/kg",
+    "6.4 W/kg"
+   ],
+   "answer": 2,
+   "explain": "SAR rises with the square of B0 for the same flip angles, so doubling the field gives 4 × 0.8 = 3.2 W/kg. Assuming linear scaling gives 1.6 W/kg; this is why 3 T protocols need longer TR, fewer slices or lower refocusing angles.",
+   "ref": "s13-1-4-5"
+  },
+  {
+   "id": "PHY29-013",
+   "kind": "concept",
+   "topic": "Free-induction decay",
+   "stem": "The free-induction decay recorded right after a 90° pulse decays with which time constant?",
+   "options": [
+    "T1",
+    "T2",
+    "T2*",
+    "TE"
+   ],
+   "answer": 2,
+   "explain": "The FID loses signal from both intrinsic spin-spin dephasing and static field inhomogeneity, so it decays with T2*. Only a refocused spin echo recovers the T2 envelope; T1 governs regrowth of Mz, and TE is a sequence parameter.",
+   "ref": "s13-1-5-3"
+  },
+  {
+   "id": "PHY29-014",
+   "kind": "calculation",
+   "topic": "T2 decay",
+   "stem": "A lesion has T2 = 50 ms. What fraction of its initial transverse magnetization remains at TE = 100 ms?",
+   "options": [
+    "About 37%",
+    "About 50%",
+    "About 5%",
+    "About 14%"
+   ],
+   "answer": 3,
+   "explain": "Mxy = e^(−TE/T2) = e^(−2) ≈ 0.14. 37% is what remains after one T2 (TE = 50 ms), and 5% after three T2 (TE = 150 ms).",
+   "ref": "s13-1-6-2-2"
+  }
+ ]
+}

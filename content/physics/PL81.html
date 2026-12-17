@@ -1,0 +1,90 @@
+<!--title: Gamma camera image processing and quality control-->
+<section><h2 id="s14-1-6-5">Image processing</h2>
+<p>The first half of this lesson is the arithmetic done on planar images after acquisition, which the exam tests as short calculations. The second is quality control, where the questions ask which test finds which fault and how often it is run.</p>
+
+<h3 id="s14-1-6-5-1">Normalization and subtraction</h3>
+<p><strong>Normalization</strong> puts images on a common scale: counts per second for frames of different length, counts per pixel for regions of different size, counts relative to a reference organ, or counts relative to the administered activity. Decay correction is a form of normalization, and it matters in long studies. In a 4-hour Tc-99m gastric emptying study, physical decay alone leaves 2<sup>−4/6</sup> ≈ 0.63 of the activity (the exponent is the time over the half-life), so uncorrected data would show 37% “emptying” that is only decay. The correction is to divide the measured fraction by the decay factor, which raises the retained fraction. Multiplying corrects in the wrong direction.</p>
+<p><strong>Subtraction</strong> removes unwanted activity, such as the background around a kidney, or one tracer's image from another's in dual-isotope parathyroid imaging. The images must be registered and scaled first. Subtraction always costs noise, because when counts subtract, their variances add. Gross counts of 10,000 (±1%) minus a background of 4,000 give 6,000 ± √14,000, which is about ±118, a 2% uncertainty. Counting statistics are covered in Lesson 89.</p>
+
+<h3 id="s14-1-6-5-2">Regions of interest</h3>
+<p>A <strong>region of interest (ROI)</strong> is a drawn region whose counts are summed or averaged. Background is subtracted per pixel, because the organ and background regions are rarely the same size. Take a kidney ROI of 400 pixels with 40,000 counts and a background ROI of 100 pixels with 2,000 counts. The background is 20 counts per pixel, so the net kidney counts are 40,000 − 400 × 20 = 32,000. Subtracting the raw background total instead is the wrong answer, and it will be one of the options. Results depend on where the regions are drawn, so protocols fix the method.</p>
+
+<h3 id="s14-1-6-5-3">Time–activity curves</h3>
+<p>Applying the same ROI to every frame of a dynamic or gated study gives a <strong>time–activity curve</strong>: the renogram, gallbladder filling and emptying, gastric emptying, or the ventricular volume curve of a MUGA study. Parameters such as time to peak, half-emptying time and ejection fraction come from these curves after background subtraction and, for long studies, decay correction. Their clinical use is covered in Lesson 84.</p>
+<p class="callout"><strong>What they ask.</strong> Decay-correct long Tc-99m studies, or decay will be read as emptying. Subtract background per pixel, scaled to the size of the organ ROI. When counts are subtracted their variances add, so the net count is smaller and its uncertainty is larger.</p>
+
+<h3 id="s14-1-6-5-4">Spatial filtering</h3>
+<p>A low-pass (smoothing) filter either averages each pixel with its neighbors, for example with a 9-point weighted kernel, or works in the frequency domain and suppresses frequencies above a cutoff (Butterworth and Hann are the names to recognize). Spatial frequency is quoted in cycles per pixel, and the highest frequency the matrix can represent, the Nyquist frequency, is 0.5 cycles/pixel. A lower cutoff gives a smoother, blurrier image.</p>
+<p>Edge-enhancing (high-pass) filters sharpen edges but amplify noise. Filtering trades noise for blur and adds no information. Reconstruction filters for SPECT and PET are in Lesson 83.</p>
+</section>
+
+<section><h2 id="s14-1-6-6">Quality control: intrinsic and extrinsic</h2>
+<p><strong>Intrinsic</strong> tests measure the detector without its collimator. They use a Tc-99m point source at least 3–5 times the detector's largest dimension away, so that the crystal is evenly irradiated. <strong>Extrinsic</strong> (system) tests leave the collimator on and use a sheet source, usually Co-57 (122 keV, 272-day half-life), or a fillable Tc-99m flood phantom.</p>
+<p>The distinction decides what each test can find. An intrinsic flood cannot show a damaged collimator, because the collimator is not on the camera. A fixed cold spot on every patient image with a normal intrinsic flood therefore points to the collimator, and an extrinsic flood is the test that shows it. <a class="xref" href="#x-phy36-t2">Table 81.1</a> gives the schedule in the current ACR manual.</p>
+
+<figure class="tbl" id="x-phy36-t2"><figcaption><b class="cap-label">Table 81.1.</b> <span class="cap-title">Gamma camera quality control schedule</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Test</th><th>Who and when</th><th>Method and criterion</th></tr></thead>
+<tbody>
+<tr><td>Energy peaking</td><td>Technologist, daily before first patient, for each radionuclide</td><td>Photopeak centered in the window</td></tr>
+<tr><td>Uniformity flood</td><td>Technologist, daily before first patient</td><td>Intrinsic or extrinsic; at least 4 million counts (large field), 3 million (small); visual check and integral uniformity against limits</td></tr>
+<tr><td>Spatial resolution and linearity</td><td>Technologist, at least monthly; weekly strongly recommended for older analog cameras</td><td>Four-quadrant bar phantom; ACR: intrinsic bars of 2.9 mm or less resolved, extrinsic LEHR 3.4 mm or less</td></tr>
+<tr><td>Uniformity calibration, center of rotation (SPECT)</td><td>Periodic, typically monthly, per manufacturer</td><td>High-count flood; COR scan</td></tr>
+<tr><td>Physicist survey</td><td>At least annually (within 14 months)</td><td>Intrinsic and extrinsic uniformity, energy resolution, count rate, sensitivity, resolution and linearity, SPECT phantom</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>From the ACR Nuclear Medicine QC Manual (2024). Analog positioning electronics drift more than digital ones, hence the weekly recommendation.</p></div>
+</figure>
+
+<p>One row needs a warning. The current ACR manual says the bar phantom is done at least monthly, with weekly strongly recommended for older analog cameras, but the classic textbook answer is weekly. Read the options before deciding which decade the question was written in.</p>
+
+<h3 id="s14-1-6-6-1">Uniformity</h3>
+<p>A flood image should be flat. <strong>Integral uniformity</strong> is IU = (max − min) ÷ (max + min) × 100%, computed over the useful field of view (UFOV) and over the central field of view (CFOV), which is the central 75% of the UFOV's width and height. The denominator is the sum of the maximum and the minimum, not the minimum alone or the mean. <strong>Differential uniformity</strong> applies the same formula over runs of five adjacent pixels, to find steep local changes. Limits come from the manufacturer or the physicist. Planar imaging tolerates about 5% nonuniformity, but SPECT needs better (often quoted as 1–3%), because a flaw is reinforced at every angle and becomes a ring (Lesson 85).</p>
+<p>A flood needs enough counts to mean anything. Pixel noise is 1/√N, so a pixel with 2,500 counts already varies by ±2% from statistics alone. That is the reason for the daily minimum of several million counts. Floods are also acquired at moderate count rates, so that dead time does not distort them.</p>
+<p>A detuned or failed PMT shows as a round cold or hot spot (<a class="xref" href="#x-phy36-p3">Figure 81.1</a>). An off-peak flood exaggerates the differences between PMTs, which makes it a sensitive check. A cracked crystal shows as a sharp cold line. A dented collimator shows only on extrinsic floods.</p>
+
+<figure class="fig" id="x-phy36-p3"><img src="/api/img?k=phys/PHY36-p3.webp" width="1000" height="351" alt="Two flood images from one gamma camera: the left shows a round cold defect with a ring in the upper right where a photomultiplier tube has decoupled, the right off-peak flood shows the pattern of all tubes with a distorted ring at the same place"><figcaption><b class="cap-label">Figure 81.1.</b> <span class="cap-p"><strong>A failed PMT on uniformity floods.</strong> A decoupled photomultiplier tube leaves a round defect on the daily flood (a). An off-peak flood (b) shows the whole tube array and the abnormal tube's distorted ring. A defect like this must be repaired before patients are imaged. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, PMT Malfunction slide.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Integral uniformity is (max − min) ÷ (max + min) × 100%. On a flood, a round spot is a PMT, a sharp cold line is a crack, and a defect seen only with the collimator on is the collimator.</p>
+
+<h3 id="s14-1-6-6-2">Spatial resolution</h3>
+<p>Resolution is checked routinely with a <strong>four-quadrant bar phantom</strong>: lead bars of four widths, with equal gaps, imaged intrinsically or on the collimator. The phantom is rotated between tests so that every quadrant is seen in every part of the field. The smallest resolved bar width is roughly the FWHM ÷ 1.75. The physicist can measure FWHM directly with line sources or slits.</p>
+
+<h3 id="s14-1-6-6-3">Energy resolution</h3>
+<p>Energy resolution is the photopeak FWHM divided by the photopeak energy. A 140 keV peak that is 13.3 keV wide has an energy resolution of 9.5%. Typical cameras measure 9–10% at 140 keV, and the ACR manual expects less than 11%. A worsening value means that fewer light photons are reaching the tubes (a yellowing crystal, a failing tube or poor coupling), and the consequence is that more scatter falls inside the window. When several windows are used, as for Ga-67 and In-111, the images in each window must also overlay exactly, which is tested as multiple-window spatial registration.</p>
+
+<h3 id="s14-1-6-6-4">Spatial linearity</h3>
+<p>Linearity means that straight lines in the object stay straight in the image. On the bar phantom, nonlinearity appears as wavy or bowed bars, usually from a PMT that is out of balance with its neighbors or from an outdated linearity map (<a class="xref" href="#x-phy36-p4">Figure 81.2</a>). Nonlinearity also causes nonuniformity, because bunched events make hot spots and spread events make cold ones. The fix is retuning and a new linearity map.</p>
+
+<figure class="fig" id="x-phy36-p4"><img src="/api/img?k=phys/PHY36-p4.webp" width="1000" height="328" alt="Two four-quadrant bar phantom images: the left has gently curved bars in the lower left quadrant, the right, after a new linearity map, has straight bars"><figcaption><b class="cap-label">Figure 81.2.</b> <span class="cap-p"><strong>Nonlinearity on a bar phantom.</strong> The bars in the lower left quadrant bow (outlined in a). After service acquires a new linearity map, they are straight (b). <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, Nonlinearity Artifact slide.</span></span></figcaption></figure>
+
+<h3 id="s14-1-6-6-5">Sensitivity</h3>
+<p>System sensitivity is the count rate per unit activity, in counts per second per MBq, for a known source in a shallow dish at a fixed distance in front of each collimator. The physicist compares it with the specification and with earlier results. A drop points to a mis-set window, a degraded detector or the wrong collimator in the protocol.</p>
+
+<h3 id="s14-1-6-6-6">Count-rate performance</h3>
+<p>As the true event rate rises, the recorded rate rises less than proportionally, reaches a maximum, and in an Anger camera can then fall (<a class="xref" href="#x-phy36-d5">Figure 81.3</a>). Specifications quote the maximum count rate, typically about 150–400 kcps, and the rate at which 20% of events are lost. Count-rate performance is measured with a decaying source followed over hours, or with two sources counted separately and then together. With no losses, the pair would equal the sum.</p>
+
+<h3 id="s14-1-6-6-7">Dead time</h3>
+<p><strong>Dead time</strong> (τ) is the time after an event during which the system cannot record another. In a <strong>nonparalyzable</strong> system, events that arrive during τ are lost but do not extend it: R<sub>obs</sub> = R<sub>true</sub> ÷ (1 + R<sub>true</sub>τ), which approaches 1/τ and levels off. In a <strong>paralyzable</strong> system, each new event restarts the dead period: R<sub>obs</sub> = R<sub>true</sub> e<sup>−R<sub>true</sub>τ</sup>. That curve peaks at 1/(eτ) when R<sub>true</sub> = 1/τ, and then falls. Anger cameras behave as paralyzable systems, because each scintillation lasts long enough for the next one to pile on top of it.</p>
+<p>With τ = 2 µs, a true rate of 50 kcps loses about 10%. The recorded rate peaks at 184 kcps when the true rate is 500 kcps, which is 1/τ. Past the peak the reading is ambiguous: a recorded 135 kcps could mean either 200 or 1,000 kcps true. Pile-up also sums two photons into one event, with a wrong position and an energy that is often above the window.</p>
+
+<figure class="fig" id="x-phy36-d5"><img src="/physics/img/PHY36-d5.svg" width="820" height="440" alt="Graph of observed count rate versus true count rate from 0 to 1000 kcps for an ideal detector, a nonparalyzable model and a paralyzable model with 2 microsecond dead time, the paralyzable curve peaking at 184 kcps at 500 kcps true and then falling"><figcaption><b class="cap-label">Figure 81.3.</b> <span class="cap-p"><strong>The two dead-time models with τ = 2 µs.</strong> The nonparalyzable curve levels toward 1/τ. The paralyzable curve, which describes an Anger camera, peaks at 1/(eτ) and then falls, so one observed rate corresponds to two true rates.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> The daily tests are energy peaking and the uniformity flood. The bar phantom tests resolution and linearity. Intrinsic means no collimator and a distant point source, and extrinsic means collimator on and a sheet source. Anger cameras are paralyzable, so at very high rates the observed count rate falls.</p>
+</section>
+
+<section><h2 id="pl81-key">If you remember nothing else</h2>
+<ul>
+<li>Four hours of Tc-99m decay leaves about 0.63 of the activity, so long studies must be decay-corrected.</li>
+<li>Background is subtracted per pixel, scaled to the organ ROI, and when counts subtract their variances add.</li>
+<li>Intrinsic tests use no collimator and a distant Tc-99m point source, extrinsic tests use the collimator and a sheet source (usually Co-57), and only an extrinsic flood shows collimator damage.</li>
+<li>Energy peaking and the uniformity flood are daily, the bar phantom checks resolution and linearity, and bowed or wavy bars mean nonlinearity.</li>
+<li>Integral uniformity is (max − min) ÷ (max + min) × 100%; planar imaging tolerates about 5%, and SPECT needs better because flaws become rings.</li>
+<li>Energy resolution is the photopeak FWHM divided by the photopeak energy, typically 9–10% at 140 keV, and the ACR manual expects less than 11%.</li>
+<li>Anger cameras are paralyzable: the recorded rate peaks at 1/(eτ) when the true rate is 1/τ and then falls.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl81-refs">Sources</h2>
+<ol>
+<li>American College of Radiology. Nuclear Medicine Quality Control Manual. Reston, VA: ACR; 2024. https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Quality-Control-Manuals/Nuclear-Medicine-Quality-Control-Manual.pdf</li>
+<li>National Electrical Manufacturers Association. NEMA NU 1-2023: Performance Measurements of Gamma Cameras. Rosslyn, VA: NEMA; 2023.</li>
+<li>Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39(4):1017–1018 (full online presentation). doi:10.1148/rg.2019180022</li>
+</ol></section>

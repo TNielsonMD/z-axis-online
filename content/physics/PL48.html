@@ -1,0 +1,109 @@
+<!--title: CT hardware, scanner types and scan modes-->
+<section><h2 id="s11-1-1">What is inside the gantry</h2>
+<p>A CT scanner measures x-ray transmission from every angle around the patient and computes a map of linear attenuation coefficients. This lesson covers the hardware and the scan modes, and Lesson 49 covers the settings and reconstruction.</p>
+
+<h3 id="s11-1-1-1">Gantry and beam geometry</h3>
+<p>Scanner geometry went through five “generations” (<a class="xref" href="#x-phy22-t1">Table 48.1</a>), and four of them now survive mainly in question banks. Every clinical scanner today is <strong>third generation, rotate–rotate</strong>: a fan beam spanning the patient falls on a curved detector arc opposite the tube, and tube, filters, collimators and detectors rotate together (<a class="xref" href="#x-phy22-d1">Figure 48.1</a>a). <strong>Slip rings</strong> carry power and data across the rotating joint, so the gantry spins continuously, which is what makes helical scanning possible. The fastest gantries now turn in 0.23–0.25 s.</p>
+<p>The focal spot sits roughly 0.5–0.6 m from the <strong>isocenter</strong> (the center of rotation) and about 1 m from the detector, so detector element sizes are quoted as their projected width at isocenter, for example 0.625 mm. The circle sampled at every angle is the <strong>scan field of view</strong> (SFOV), about 50 cm for body scanning.</p>
+
+<figure class="fig" id="x-phy22-d1"><img src="/physics/img/PHY22-d1.svg" width="880" height="480" alt="Left: transaxial view of a third-generation scanner with x-ray tube, bow-tie filter, fan beam, scan field of view circle around a patient at isocenter and a curved detector arc. Right: side view along z with collimator jaws, a beam whose penumbra falls on inactive elements outside eight active detector rows, and the N times T beam width at isocenter"><figcaption><b class="cap-label">Figure 48.1.</b> <span class="cap-p"><strong>Beam geometry.</strong> (a) The fan beam spans the scan field of view. (b) Along z the collimator sets the beam width N × T, opened slightly so that the penumbra misses the active rows (overbeaming).</span></figcaption></figure>
+
+<figure class="tbl" id="x-phy22-t1"><figcaption><b class="cap-label">Table 48.1.</b> <span class="cap-title">The five CT generations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Generation</th><th>Motion and beam</th><th>Detectors</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>1st</td><td>Translate–rotate, pencil beam</td><td>One or two</td><td>Minutes per slice</td></tr>
+<tr><td>2nd</td><td>Translate–rotate, narrow fan</td><td>Small linear array</td><td>Faster, still translating</td></tr>
+<tr><td>3rd</td><td>Rotate–rotate, fan or cone</td><td>Arc moving with tube</td><td>All modern scanners; bad element gives a ring</td></tr>
+<tr><td>4th</td><td>Rotate–stationary</td><td>Fixed 360° ring</td><td>No longer built</td></tr>
+<tr><td>5th</td><td>Electron beam swept over target rings, no moving parts</td><td>Stationary arcs</td><td>Fast cardiac imaging; obsolete</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s11-1-1-2">X-ray tube and flying focal spot</h3>
+<p>The CT tube is a rotating-anode tungsten tube (Lesson 9) built for long, high-power exposures, with generators up to about 120 kW per tube and a large anode heat capacity. The maximum mA is lower at low kV, so low-kV scans of large patients can run out of tube current.</p>
+<p>A <strong>fixed focal spot</strong> stays in one place on the anode track. A <strong>flying focal spot</strong> is deflected electromagnetically between two positions on alternate readings, so each detector element sees the patient from two source positions. An in-plane flying spot doubles the rays per view and improves in-plane resolution. A <strong>z-flying focal spot</strong> shifts by half a row along z: 32 rows of 0.6 mm yield 64 overlapping slices per rotation, with sharper slice profiles and fewer “windmill” artifacts, and the beam is no wider. A “128-slice” scanner may therefore have 64 physical rows.</p>
+
+<h3 id="s11-1-1-3">Filtration and the bow-tie filter</h3>
+<p><strong>Flat filtration</strong> (aluminum, sometimes copper) removes soft photons that would only add skin dose, and CT beams are heavily filtered. A <strong>tin prefilter</strong> on some scanners hardens the beam further: at 100 kV it raises the mean energy from 66.4 to 78.7 keV, which improves dose efficiency for noncontrast lung and sinus CT.</p>
+<p>The <strong>bow-tie filter</strong> is thin in the middle and thick at the edges, to match a patient who is thick in the middle and thin at the edges. It lowers peripheral and skin dose, evens out the flux reaching the detectors so that every channel stays within its dynamic range, and reduces scatter and differences in beam hardening.</p>
+<p>The filter assumes a centered patient. A patient lying too low or too high puts thick anatomy under the filter's thick edge, which raises noise, and leaves the near surface in a less filtered beam, which raises surface dose.</p>
+
+<h3 id="s11-1-1-4">Collimation</h3>
+<p><strong>Prepatient collimator</strong> jaws set the beam width along z, written <strong>N × T</strong>: N data channels of width T at isocenter. A 64 × 0.625 mm configuration is a 40 mm beam, and 320 × 0.5 mm covers 160 mm. In multidetector CT the detector rows, not the collimator, define slice thickness.</p>
+<p>A finite focal spot gives the beam edge a <strong>penumbra</strong> (<a class="xref" href="#x-phy22-d1">Figure 48.1</a>b). If it fell on the outer rows they would get less signal than the inner rows, so the jaws open a little wider than N × T. This <strong>overbeaming</strong> irradiates tissue with x-rays that never reach an active row. Its width is roughly fixed, so it wastes more of a narrow beam. If the penumbra adds 3 mm, a 4 × 1 mm beam is 4/7 ≈ 57% efficient along z, a 16 × 1.25 mm beam is 20/23 ≈ 87%, and a 40 mm beam is 40/43 ≈ 93%.</p>
+<p><strong>Overranging</strong> is a separate waste that occurs only in helical scanning. Reconstructing the first and last images needs data from beyond the planned range, a fraction of a rotation or more at each end, and more with wider beams and higher pitch. It matters most for short scans with wide beams and high pitch, such as pediatric and cardiac scans. <strong>Adaptive collimation</strong>, in which the jaws track the start and end of the helix, blocks most of it.</p>
+<p><strong>Postpatient collimation</strong> is the detector's antiscatter grid, two-dimensional on wide-cone scanners. It does not remove penumbra dose to the patient.</p>
+<p class="callout"><strong>What they ask.</strong> Overbeaming is worst with narrow beams, and overranging is worst with short, wide-beam, high-pitch helical scans. The names are close enough that the exam expects you to swap them.</p>
+
+<h3 id="s11-1-1-5">Detectors</h3>
+<p>Conventional detectors are <strong>energy-integrating</strong> solid-state elements. A ceramic scintillator (such as gadolinium oxysulfide or a garnet) converts x-rays to light, which a photodiode reads. It must absorb nearly every photon and emit its light fast with little afterglow, because each element is read thousands of times a second. Overall efficiency is absorption efficiency × geometric efficiency (the active fraction of the face, not lost to septa). Integration weights photons by energy, so the low-energy photons that carry most of the contrast count least, and electronic noise is added to every reading.</p>
+<p><strong>Photon-counting detectors</strong> are newer than the curriculum but worth knowing. A direct-conversion semiconductor (cadmium telluride or silicon) turns each photon into a pulse, which is counted and sorted into energy bins. The elements can be smaller (0.2 mm sections in one ultra-high-resolution mode), a threshold rejects electronic noise, equal weighting of photons raises the iodine contrast-to-noise ratio, and every scan is spectral.</p>
+<p><strong>Configuration</strong> is how the rows are read, individually or electronically binned, so one array may offer 64 × 0.625 mm or 32 × 1.25 mm (Lesson 49).</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Early scanners used xenon gas chambers, which had much lower absorption. The FDA cleared the first photon-counting system in September 2021.</p>
+</section>
+
+<section><h2 id="s11-1-2">Scanner types</h2>
+<h3 id="s11-1-2-1">Multidetector CT</h3>
+<p>Multidetector CT (MDCT) adds rows along z, so one rotation acquires many slices. Growth from 4 rows (1998) to 64 and then 256–320 rows made CT a volume technique: a 160 mm beam images the whole heart or brain in one rotation without table motion. Wide beams are cones, which need cone-beam reconstruction and bring more scatter.</p>
+
+<h3 id="s11-1-2-2">Dual source</h3>
+<p>A single-source scanner needs about half a rotation of data per image, so its temporal resolution is about half the rotation time. A dual-source scanner has two tube–detector pairs mounted about 90° apart, which together collect that 180° of data in a quarter turn. Its temporal resolution is therefore about a quarter of the rotation time: 66 ms at 0.25 s.</p>
+<p>The second detector is smaller, which limits its field of view. Dual source also allows high-pitch helical scanning (pitch above 3), which covers the whole heart in about 300 ms, within one heartbeat, and it is one way to do dual-energy imaging.</p>
+<p class="callout"><strong>What they ask.</strong> Temporal resolution is about half the rotation time with one source and about a quarter with two, which is 140 ms and 70 ms at a 0.28 s rotation.</p>
+
+<h3 id="s11-1-2-3">Flat-panel cone-beam CT</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Cone-beam CT uses a flat panel (Lesson 41) on a C-arm, a dental or ENT unit, or a radiotherapy linac. One slow rotation gives an isotropic volume with fine spatial resolution, but scatter and the panel's limited dynamic range make low-contrast resolution poor and CT numbers unreliable.</p>
+</section>
+
+<section><h2 id="s11-1-3">Scan modes</h2>
+<h3 id="s11-1-3-1">Localizer radiograph</h3>
+<p>The localizer (scout, topogram) is a line-scan projection radiograph: the tube is parked above, below or beside the patient while the table moves. It sets the scan range and feeds the patient's size and attenuation to the <strong>tube current modulation</strong> software (Lesson 50). Its dose is small compared with the scan's.</p>
+<p>Because the beam diverges, a frontal localizer magnifies whatever lies nearer the tube. With the tube under the table (PA) and the patient below isocenter, the patient looks wider than reality, so modulation picks more mA, which means more dose and less noise. With the tube above (AP), the same patient looks smaller and gets too little mA. A PA localizer also spares the breasts and thyroid.</p>
+<p class="callout"><strong>What they ask.</strong> Vertical miscentering on the localizer distorts the apparent patient size, so the modulated mA, the dose and the noise change although no protocol setting was touched. Miscentering also defeats the bow-tie filter, which raises noise and surface dose.</p>
+
+<h3 id="s11-1-3-2">Axial (sequential)</h3>
+<p>In axial, or step-and-shoot, mode the table is still during each rotation and then moves one beam width. Each slab has a complete 360° data set, so no helical interpolation is needed. It is slower, and it is used for head CT with gantry tilt to spare the orbits, spaced high-resolution chest images, prospective cardiac CT and single-rotation wide-detector scans.</p>
+
+<h3 id="s11-1-3-3">Helical (spiral)</h3>
+<p>In helical mode the gantry rotates continuously while the table moves, so the tube traces a helix. Coverage is fast, and images can be placed at any z. The price is that no plane is sampled over a full circle, so the data are interpolated along z, and overranging adds dose at the ends. Pitch is covered in Lesson 49.</p>
+
+<h3 id="s11-1-3-4">Cardiac and respiratory gating</h3>
+<p>There are three cardiac modes, given here from highest dose to lowest. Know the order and the rhythm each one needs.</p>
+<p><strong>Retrospective gating</strong> uses a low-pitch helix (about 0.2–0.4) with the tube on throughout, and the images are sorted to any phase. It is the mode for fast or irregular rhythms and for function across the whole cycle. ECG-based modulation lowers the current to about 20% (4% on some systems) outside the chosen phase, which saves up to about half the dose.</p>
+<p><strong>Prospective triggering</strong> is axial, with the tube on only in a chosen window, often 70–75% of the R–R interval. Dose can be more than 70% lower than with retrospective gating, depending on the study. Extra “padding” adds phases and dose. It needs a slow, regular rhythm and does not give the whole cycle.</p>
+<p><strong>High-pitch prospective helical</strong> scanning, on a dual-source scanner, covers the heart in one beat, often below 1 mSv in average-size patients, but only with a slow, regular rhythm (about 60 beats per minute or less).</p>
+<p><strong>Respiratory gating</strong>, with a belt or an optical marker, mainly serves 4D CT for radiotherapy planning, sorting the data into breathing phases.</p>
+
+<h3 id="s11-1-3-5">Dynamic modes and CT fluoroscopy</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Dynamic modes rescan the same anatomy to follow contrast, mainly for perfusion. <strong>Cine</strong> repeats axial rotations at one table position, limited to the detector width; <strong>shuttle</strong>, <strong>jog</strong> and adaptive 4D spiral modes move the table back and forth to cover more. Repeated exposure makes CTDI<sub>vol</sub> high: AAPM's suggested notification value for brain perfusion is 600 mGy. In <strong>CT fluoroscopy</strong>, for needle guidance, the tube rotates continuously at a fixed table position under foot-pedal control. Low mA limits the dose rate, but skin dose builds with beam-on time and the operator's hand is near the beam, so use intermittent scans and needle holders.</p>
+
+<h3 id="s11-1-3-7">Dual energy</h3>
+<p>Photoelectric absorption depends strongly on energy and atomic number, and Compton scattering mostly on electron density (Lesson 3). Attenuation measured with two spectra therefore separates materials such as iodine, calcium and water, and yields virtual monoenergetic, iodine and virtual noncontrast images (Lesson 51). The two spectra can come from a dual-source scanner (one tube at low kV and one at high kV, often tin filtered), rapid kV switching in one tube, a dual-layer detector whose top layer absorbs the softer photons, a split gold–tin filter, two sequential scans, or photon-counting energy bins.</p>
+</section>
+
+<section><h2 id="pl48-key">If you remember nothing else</h2>
+<ul>
+<li>Every modern scanner is third generation (rotate–rotate) on slip rings, and a bad detector element produces a ring.</li>
+<li>A z-flying focal spot doubles the sampling along z, so 32 rows of 0.6 mm give 64 slices.</li>
+<li>Beam width is N × T; overbeaming wastes the most with narrow beams, and overranging with short, high-pitch helical scans.</li>
+<li>Temporal resolution is about half the rotation time with one source and about a quarter with two (66 ms at 0.25 s).</li>
+<li>Centering matters twice: the bow-tie filter assumes it, and a patient below isocenter looks larger on a PA localizer and gets more mA.</li>
+<li>Retrospective gating gives every cardiac phase at the highest dose; the two prospective modes need a slow, regular rhythm.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl48-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 10 (Computed tomography).</li>
+<li>Dance DR, Christofides S, Maidment ADA, McLean ID, Ng KH, eds. Diagnostic Radiology Physics: A Handbook for Teachers and Students. Vienna: International Atomic Energy Agency; 2014. Chapter 11 (Geleijns J, Computed tomography). https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf</li>
+<li>Siemens Healthineers. SOMATOM Force dual source CT: product specifications (rotation time 0.25 s, temporal resolution 66 ms, generator 2 × 120 kW). https://www.siemens-healthineers.com/en-us/computed-tomography/dual-source-ct/somatom-force</li>
+<li>GE HealthCare. GE Healthcare introduces modular, scalable CT platform to minimize technology obsolescence (Revolution Apex, 0.23 s rotation). Press release, November 2021. https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-introduces-modular-scalable-ct-platform-to-minimize-technology-obsolescence</li>
+<li>Philips. Incisive CT Plus product data (focus–isocenter 570 mm, focus–detector 1040 mm). https://www.philips.com/c-dam/b2bhc/br/marketing/incisive_ct_plus.pdf</li>
+<li>Nagayama Y, Oda S, Nakaura T, et al. Radiation dose reduction at pediatric CT: use of low tube voltage and iterative reconstruction. RadioGraphics 2018;38(5):1421–1440. doi:10.1148/rg.2018180041</li>
+<li>Flohr TG, Stierstorfer K, Ulzheimer S, Bruder H, Primak AN, McCollough CH. Image reconstruction and image quality evaluation for a 64-slice CT scanner with z-flying focal spot. Med Phys 2005;32(8):2536–2547.</li>
+<li>Kaza RK, Platt JF, Goodsitt MM, et al. Emerging techniques for dose optimization in abdominal CT. RadioGraphics 2014;34(1):4–17. doi:10.1148/rg.341135038</li>
+<li>Litmanovich DE, Tack DM, Shahrzad M, Bankier AA. Dose reduction in cardiothoracic CT: review of currently available methods. RadioGraphics 2014;34(6):1469–1489. doi:10.1148/rg.346140084</li>
+<li>Siemens Healthineers. NAEOTOM Alpha photon-counting CT: product specifications (120 × 0.2 mm ultra-high-resolution collimation). https://www.siemens-healthineers.com/computed-tomography/naeotom/naeotom-alpha</li>
+<li>U.S. Food and Drug Administration. FDA clears first major imaging device advancement for computed tomography in nearly a decade (photon-counting CT). News release, 30 September 2021. https://www.fda.gov/news-events/press-announcements/fda-clears-first-major-imaging-device-advancement-computed-tomography-nearly-decade</li>
+<li>GE HealthCare. GE HealthCare's Photonova Spectra photon-counting CT receives FDA clearance. Press release, 23 March 2026. https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcares-photonova-spectra-photon-counting-ct-receives-fda-clearance</li>
+<li>American Association of Physicists in Medicine. AAPM recommendations regarding notification and alert values for CT scanners: guidelines for use of the NEMA XR 25 CT dose-check standard, version 1.0. 27 April 2011. https://www.aapm.org/pubs/CTProtocols/documents/NotificationLevelsStatement.pdf</li>
+</ol></section>

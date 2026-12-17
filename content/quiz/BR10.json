@@ -1,0 +1,203 @@
+{
+  "slot": "BR10",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 46-year-old woman with cosmetic breast augmentation undergoes chest CT for persistent cough. She has no breast symptoms. The implant contour is shown. What is the best interpretation of the undulations along the implant surface?",
+      "image": {
+        "src": "8817796/10-1055-s-0041-1735918-i2150390-2.webp",
+        "crop": null,
+        "alt": "Axial non-contrast chest CT through the left breast"
+      },
+      "options": [
+        "Normal infolds of an intact implant",
+        "Intracapsular rupture",
+        "Extracapsular rupture",
+        "Capsular contracture",
+        "Peri-implant seroma"
+      ],
+      "answer": 0,
+      "explain": "The implant is oval with homogeneous low-density filling and a continuous hyperdense shell; a few small undulations (infolds) are a normal finding, as is a trace of periprosthetic fluid. Intracapsular rupture would show the collapsed shell floating within the filling, and contracture causes overall deformity with many more infolds and a thickened capsule.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 55-year-old woman with silicone breast implants undergoes chest CT for fever of unknown origin. Her breasts are clinically unremarkable. What is the most likely diagnosis?",
+      "image": {
+        "src": "8817796/10-1055-s-0041-1735918-i2150390-3.webp",
+        "crop": [
+          0,
+          0,
+          0.41,
+          1
+        ],
+        "alt": "Axial contrast-enhanced chest CT through the right breast"
+      },
+      "options": [
+        "Intracapsular implant rupture",
+        "Extracapsular implant rupture",
+        "Normal radial folds",
+        "Capsular calcification",
+        "Double-lumen implant"
+      ],
+      "answer": 0,
+      "explain": "Multiple curvilinear hyperdense lines float within the implant filling: the collapsed shell inside an intact fibrous capsule, the linguini sign of intracapsular rupture. Normal radial folds are short and always attach to the periphery of the shell, and in extracapsular rupture filling material is seen outside the capsule in the surrounding tissues.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 60-year-old woman with long-standing silicone implants undergoes staging chest CT. Click the abnormality.",
+      "image": {
+        "src": "8817796/10-1055-s-0041-1735918-i2150390-3.webp",
+        "crop": [
+          0.42,
+          0,
+          1,
+          1
+        ],
+        "alt": "Axial contrast-enhanced chest CT through the left breast"
+      },
+      "spot": [
+        0.45,
+        0.1,
+        0.69,
+        0.31
+      ],
+      "explain": "The wavy, crumpled hyperdense lines in the anterior part of the implant are the collapsed shell lying within the filling (linguini sign), indicating intracapsular rupture. The remainder of the shell and the outer contour are smooth, and no silicone is seen outside the fibrous capsule.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 48-year-old woman with silicone breast implants undergoes chest CT for an enlarging lump of the lateral chest wall. What is the most likely diagnosis?",
+      "image": {
+        "src": "8817796/10-1055-s-0041-1735918-i2150390-4.webp",
+        "crop": null,
+        "alt": "Axial chest CT through the right hemithorax and breast"
+      },
+      "options": [
+        "Extracapsular silicone implant rupture",
+        "Intracapsular silicone implant rupture",
+        "Chest wall soft-tissue sarcoma",
+        "Postoperative seroma",
+        "Breast implant–associated lymphoma"
+      ],
+      "answer": 0,
+      "explain": "The implant shell is interrupted and material of the same density as the implant filling has escaped into the lateral chest wall soft tissues (arrow), which defines extracapsular rupture. In intracapsular rupture the filling stays contained by the fibrous capsule; the matching attenuation and continuity with the implant make a sarcoma or seroma unlikely.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 44-year-old woman with bilateral breast implants reports progressive firmness and discomfort of one breast. Axial CT is shown. What is the most likely diagnosis for the implant marked by the arrow?",
+      "image": {
+        "src": "8817796/10-1055-s-0041-1735918-i2150390-5.webp",
+        "crop": [
+          0.5,
+          0,
+          1,
+          1
+        ],
+        "alt": "Axial chest CT through both breast implants"
+      },
+      "options": [
+        "Capsular contracture",
+        "Intracapsular rupture",
+        "Extracapsular rupture",
+        "Normal infolds",
+        "Peri-implant hematoma"
+      ],
+      "answer": 0,
+      "explain": "The left implant is deformed compared with the smooth oval right implant, and a thin band of soft tissue around it (arrow) represents the thickened fibrous capsule. Deformity, more infolds and capsular thickening are the imaging signs of capsular contracture; there is no shell collapse within the filling (intracapsular rupture) and no extruded filling (extracapsular rupture).",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "An 83-year-old woman with implants placed decades ago undergoes CT for cancer staging. The peripheral rim of both implants is shown. This appearance indicates which process at its most severe stage?",
+      "image": {
+        "src": "8817796/10-1055-s-0041-1735918-i2150390-6.webp",
+        "crop": [
+          0,
+          0.1,
+          1,
+          1
+        ],
+        "alt": "Axial chest CT through both breasts"
+      },
+      "options": [
+        "Capsular contracture (fibrosis)",
+        "Extracapsular rupture",
+        "Silicone granuloma formation",
+        "Fat necrosis",
+        "Breast implant–associated lymphoma"
+      ],
+      "answer": 0,
+      "explain": "Thick, dense calcification lines the fibrous capsule of both implants; capsular calcification is seen in severe capsular fibrosis or contracture. Extracapsular rupture would show filling material outside the capsule rather than a calcified rim. These implants also contain subtle intracapsular rupture, a reminder to inspect the filling even when the rim draws attention.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 67-year-old woman with a breast implant placed after breast-conserving surgery undergoes staging CT for another malignancy. An enhancing nodule with irregular margins and punctate calcifications lies next to the implant (arrow). What is the next best step?",
+      "image": {
+        "src": "8817796/10-1055-s-0041-1735918-i2150390-7.webp",
+        "crop": [
+          0,
+          0,
+          0.425,
+          1
+        ],
+        "alt": "Axial contrast-enhanced chest CT of the anterior chest wall"
+      },
+      "options": [
+        "Targeted ultrasound and mammography",
+        "Implant removal and capsulectomy",
+        "Follow-up chest CT in 6 months",
+        "No further imaging; benign finding",
+        "Aspiration of peri-implant fluid for cytology"
+      ],
+      "answer": 0,
+      "explain": "On CT, breast cancer appears as an enhancing mass, but CT's limited resolution can hide the margin irregularities that mark malignancy and cannot show microcalcifications, so a solid lesion needs workup with ultrasound and mammography. Only coarse central calcifications (involuted fibroadenoma) allow a benign call on CT; aspiration cytology is for a large peri-implant effusion, not a solid mass.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A plastic surgeon asks about implant positioning for a planned cosmetic augmentation. Compared with subglandular placement, what is the main advantage of placing the implant beneath the pectoralis major?",
+      "options": [
+        "Lower rate of capsular contracture",
+        "Lower rate of intracapsular rupture",
+        "Easier detection of microcalcifications on CT",
+        "No fibrous capsule forms around it",
+        "Lower risk of implant-associated lymphoma"
+      ],
+      "answer": 0,
+      "explain": "Subglandular implants lie between the glandular tissue and the pectoralis muscle, whereas submuscular implants lie beneath the pectoralis major. Surgeons favor the submuscular position for cosmetic augmentation because it looks more natural and has a lower rate of capsular contracture. A fibrous capsule forms around every implant regardless of position.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 52-year-old woman with textured implants placed 9 years ago presents with new, marked swelling of one breast. CT shows a large volume of fluid surrounding an otherwise intact implant. What is the next best step?",
+      "options": [
+        "Image-guided aspiration for cytopathology",
+        "Reassurance as normal periprosthetic fluid",
+        "Empiric antibiotics and clinical follow-up",
+        "Bilateral explantation without further workup",
+        "Follow-up CT in 12 months"
+      ],
+      "answer": 0,
+      "explain": "A large, late peri-implant effusion is the main imaging finding of breast implant–associated anaplastic large cell lymphoma, so the fluid should be aspirated and sent for cytopathology. Only a minimal amount of periprosthetic fluid is considered normal; a large new collection years after surgery should not be dismissed.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old woman with known ruptured silicone implants has CT showing marked axillary, hilar and mediastinal lymphadenopathy. There is no peri-implant fluid collection. Which implant-related entity best explains the adenopathy?",
+      "options": [
+        "Silicone implant–induced lymphadenopathy",
+        "Breast implant–associated anaplastic large cell lymphoma",
+        "Capsular contracture",
+        "Acute postoperative infection",
+        "Silicone thorax"
+      ],
+      "answer": 0,
+      "explain": "Silicone implant–induced lymphadenopathy causes marked axillary, hilar and mediastinal adenopathy, most often after rupture, and is usually confirmed only when pathology shows silicone in the nodes after other causes (inflammation, malignancy, granulomatous disease) are excluded. Implant-associated lymphoma typically presents with a large peri-implant fluid collection, which is absent here.",
+      "ref": "s7"
+    }
+  ]
+}

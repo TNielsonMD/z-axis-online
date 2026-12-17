@@ -1,0 +1,5 @@
+[
+  { "file": "PHY30-p1", "pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.pdf", "page": 13, "figure": "Short T1 Inversion Recovery slide", "panels": "ssT2 TSE, T2 TSE FS and T2 STIR images", "crop": [0.046, 0.538, 0.642, 0.827], "note": "liver metastases: single-shot T2, spectral fat-saturated T2 with incomplete suppression, STIR with uniform suppression and lower SNR" },
+  { "file": "PHY30-p2", "pdf": "cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.pdf", "page": 18, "figure": "Figure 16", "panels": "a and b", "crop": [0.117, 0.064, 0.873, 0.246], "note": "in-phase spoiled GRE at flip angle 90 vs 15 degrees" },
+  { "file": "PHY30-p3", "pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.pdf", "page": 31, "figure": "T1 GRE Chemical Shift slide", "panels": "opposed-phase and in-phase images (bottom row, without the CT)", "crop": [0.533, 0.667, 0.823, 0.907], "note": "blooming of a metallic lead on the longer-TE in-phase image" }
+]

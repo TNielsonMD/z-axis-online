@@ -1,0 +1,605 @@
+{
+  "slot": "NIS5",
+  "questions": [
+    {
+      "id": "NIS5-001",
+      "kind": "concept",
+      "topic": "Billing & Coding",
+      "stem": "A national radiology society wants a new code created for an emerging image-guided procedure. Which body is responsible for authorizing new codes in the CPT code set?",
+      "options": [
+        "The AMA RBRVS Update Committee (RUC)",
+        "The Centers for Medicare and Medicaid Services",
+        "The AMA CPT Editorial Panel",
+        "The Radiology Coding Certification Board"
+      ],
+      "answer": 2,
+      "explain": "The AMA CPT Editorial Panel maintains the CPT code set, including authorizing new codes, modifying existing codes, and deleting codes no longer relevant. Societies advocate through the CPT Advisory Committee, which only makes recommendations to the Panel. The RUC recommends RVU valuations; it does not create codes.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-002",
+      "kind": "pitfall",
+      "topic": "Billing & Coding",
+      "stem": "A resident says that the AMA RUC sets the final RVU value of each CPT code. Which correction is accurate?",
+      "options": [
+        "CMS sets the final value, usually accepting the RUC’s recommendation",
+        "The RUC Advisory Committee sets the final value after reviewing the RUC’s proposal",
+        "The CPT Editorial Panel assigns the final RVU at the time it creates the code",
+        "Each national medical society sets the final RVUs for its own specialty’s codes"
+      ],
+      "answer": 0,
+      "explain": "The RUC makes recommendations to CMS for RVU valuation of each CPT code; CMS ultimately sets the valuation, though it has accepted the RUC’s recommendations in the vast majority of cases. The RUC Advisory Committee and the societies only recommend valuations to the RUC.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-003",
+      "kind": "scenario",
+      "topic": "Billing & Coding",
+      "stem": "A practice manager wants a single metric to compare the clinical productivity of the group’s radiologists. Which RVU component do many practices use for this purpose?",
+      "options": [
+        "Practice expense RVU",
+        "Malpractice RVU",
+        "Conversion factor RVU",
+        "Work RVU"
+      ],
+      "answer": 3,
+      "explain": "The work RVU reflects encounter time, intensity, effort, and skill, and is used by many practices to track physician productivity. The practice expense RVU reflects equipment, supplies, and nonphysician staff, and the malpractice RVU reflects professional liability expenses; the conversion factor is a dollar multiplier, not an RVU component.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-004",
+      "kind": "numbers",
+      "topic": "Billing & Coding",
+      "stem": "A procedure is valued at 2.0 RVUs. Using the 2021 Medicare conversion factor cited in the guide, what is the payment?",
+      "options": [
+        "$72.18",
+        "$69.78",
+        "$36.89",
+        "$17.45"
+      ],
+      "answer": 1,
+      "explain": "Payment = RVU x CF. The CF, set annually by CMS in the Final Rule of the Medicare Physician Fee Schedule, fell from $36.09 in 2020 to $34.89 in 2021, so 2.0 x $34.89 = $69.78. The $72.18 figure applies the 2020 conversion factor.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-005",
+      "kind": "scenario",
+      "topic": "Billing & Coding",
+      "stem": "An outpatient chest CT order gives the indication only as “rule out pneumonia.” Why may this claim fail the payer’s medical necessity check?",
+      "options": [
+        "Pneumonia is not one of the CMS priority clinical conditions for advanced imaging",
+        "Medical necessity is judged by CMS only after it reviews the radiologist’s impression",
+        "ICD-10 codes may describe confirmed diagnoses only, never signs or symptoms",
+        "“Rule out” cannot be coded by ICD-10, so no qualifying diagnosis matches the CPT code"
+      ],
+      "answer": 3,
+      "explain": "Medical necessity is usually a rules-based check at claim submission in which the CPT code must match a pre-approved ICD-10 diagnosis list. Terms such as “rule out” or “consistent with” cannot be coded by ICD-10 and therefore do not meet medical necessity criteria. ICD-10 codes can describe signs and symptoms, so a symptom-based indication would have been codable.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-006",
+      "kind": "concept",
+      "topic": "Billing & Coding",
+      "stem": "For CT and MRI, which detail documented in the report determines the CPT code for a specific body part?",
+      "options": [
+        "The number of views or series acquired for the body part",
+        "Whether the exam was without, with, or without and with contrast",
+        "Completion of an organ inventory checklist in the report",
+        "The number of reformatted images reviewed at the workstation"
+      ],
+      "answer": 1,
+      "explain": "For CT and MRI, details of contrast administration (without, with, or without and with contrast) determine the CPT code for a body part. More views generally raise the code level for radiography, and organ inventory checklists apply to ultrasound, not CT or MRI.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-007",
+      "kind": "concept",
+      "topic": "Billing & Coding",
+      "stem": "A professional coder is extracting specific diagnostic information from a radiologist’s report to assign ICD-10 codes. Which part of the report is the preferred source?",
+      "options": [
+        "The impression section",
+        "The technique section",
+        "The comparison section",
+        "The report metadata"
+      ],
+      "answer": 0,
+      "explain": "Coders extract ICD-10 information from statements about the indication and clinical history and from specific diagnostic information in the findings or, preferably, the impression section. The technique section and metadata hold exam details rather than the diagnosis that supports medical necessity.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-008",
+      "kind": "management",
+      "topic": "Billing & Coding",
+      "stem": "At 2 a.m., an emergency physician orders an abdominal CT for a patient covered by a Medicare Advantage plan that contracts with an RBM. The technologist asks whether preauthorization must be obtained first. What is the best response?",
+      "options": [
+        "The scan must wait until the RBM approves it when its office opens in the morning",
+        "Preauthorization is required because the plan contracts with an RBM",
+        "Preauthorization generally does not apply to emergency department services",
+        "Preauthorization may be skipped only if CDS software is consulted first"
+      ],
+      "answer": 2,
+      "explain": "RBM preauthorization is a condition of payment for elective outpatient advanced imaging, but as a general rule preauthorization requirements do not apply to emergency department and inpatient services. CDS consultation is a separate Medicare requirement, not a substitute that unlocks emergency imaging.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-009",
+      "kind": "scenario",
+      "topic": "Billing & Coding",
+      "stem": "An imaging center obtains RBM preauthorization for an elective outpatient lumbar spine MRI. When the claim is filed, the insurer denies it as not medically necessary. Which statement best explains this?",
+      "options": [
+        "The denial is invalid, because a preauthorization guarantees payment once it has been obtained",
+        "RBM preauthorization does not guarantee the insurer’s own medical necessity determination",
+        "The RBM approval lapsed because CDS was not consulted before scanning",
+        "Lumbar spine MRI is exempt from medical necessity review by private insurers"
+      ],
+      "answer": 1,
+      "explain": "Preauthorization is a necessary condition for payment, but preauthorization by an outsourced RBM does not always guarantee a subsequent favorable medical necessity determination by the insurer itself when the claim is filed. It is therefore not a guarantee of payment.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-010",
+      "kind": "regulation",
+      "topic": "Billing & Coding",
+      "stem": "Which of the following is NOT one of the 8 clinical priority conditions for which imaging Clinical Decision Support software scores order appropriateness?",
+      "options": [
+        "Suspected pulmonary embolism",
+        "Shoulder pain, including suspected rotator cuff injury",
+        "Headache, traumatic and nontraumatic",
+        "Suspected appendicitis"
+      ],
+      "answer": 3,
+      "explain": "The 8 priority conditions designated by CMS in 2016 are coronary artery disease, suspected pulmonary embolism, headache, hip pain, low back pain, shoulder pain, lung cancer, and cervical or neck pain. Suspected appendicitis is not on the initial list, although the list is expected to grow.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-011",
+      "kind": "numbers",
+      "topic": "Billing & Coding",
+      "stem": "A radiology practice is found to have knowingly submitted false claims for 50 Medicare exams. Under the False Claims Act, what penalty can a false claim ruling carry?",
+      "options": [
+        "Up to twice the billed amount plus $5,000 per claim filed",
+        "Repayment of the billed amount plus a flat $11,000 penalty per audit",
+        "Up to three times the billed amount plus $11,000 per claim filed",
+        "Up to three times the billed amount, capped at $15.5 million"
+      ],
+      "answer": 2,
+      "explain": "A false claim ruling can result in fines of up to three times the billed amount plus $11,000 per claim filed, because each exam or service billed to Medicare or Medicaid counts as a claim. The $15.5 million figure was the largest radiology practice settlement (2014), not a cap.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "NIS5-012",
+      "kind": "regulation",
+      "topic": "Patient Privacy",
+      "stem": "To which entities do the HIPAA Privacy and Security Rules apply?",
+      "options": [
+        "Healthcare providers, health plans, and clearinghouses",
+        "Hospitals that bill Medicare, but not private practices",
+        "Healthcare providers only, not insurers or plans",
+        "Only organizations that store electronic PHI"
+      ],
+      "answer": 0,
+      "explain": "HIPAA rules apply to healthcare providers, plans, and clearinghouses alike. They are not limited to Medicare billers or electronic records; the Privacy Rule covers PHI in any form, and the Security Rule adds standards for electronic PHI.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "NIS5-013",
+      "kind": "regulation",
+      "topic": "Patient Privacy",
+      "stem": "A hospital encrypts its reading-room workstations, adds automatic log-offs, and trains staff on handling electronic images. Which rule sets the national standards these technical and nontechnical safeguards implement?",
+      "options": [
+        "The HIPAA Security Rule",
+        "The HIPAA Privacy Rule",
+        "The False Claims Act",
+        "The Common Rule for research"
+      ],
+      "answer": 0,
+      "explain": "The Security Rule establishes national standards for securing PHI held or transferred in electronic form, operationalizing the Privacy Rule by addressing technical and nontechnical safeguards for e-PHI. The Privacy Rule sets the broader standards for protecting individually identifiable health information.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "NIS5-014",
+      "kind": "numbers",
+      "topic": "Patient Privacy",
+      "stem": "A research dataset keeps the first three digits of each patient’s ZIP code. Under the HIPAA definition of PHI, this is acceptable only if the three-digit area represents a population greater than what number?",
+      "options": [
+        "10,000",
+        "50,000",
+        "20,000",
+        "100,000"
+      ],
+      "answer": 2,
+      "explain": "Geographic subdivisions smaller than a state are PHI, except for the first three digits of a ZIP code representing a population greater than 20,000. Smaller areas could make a patient identifiable.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "NIS5-015",
+      "kind": "scenario",
+      "topic": "Patient Privacy",
+      "stem": "A radiologist is building a de-identified imaging dataset for a research collaboration. Which retained data element would still count as PHI?",
+      "options": [
+        "The year of each patient’s birth",
+        "The month and day of each patient’s admission",
+        "Each patient’s state of residence",
+        "The first three digits of a ZIP code covering 200,000 people"
+      ],
+      "answer": 1,
+      "explain": "All elements of dates except the year (birthdate, admission, discharge, and death dates) are PHI, so month and day must be removed. The year alone, the state, and a three-digit ZIP prefix representing more than 20,000 people fall outside the PHI identifiers listed in the guide.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "NIS5-016",
+      "kind": "regulation",
+      "topic": "Patient Privacy",
+      "stem": "Which disclosure of a patient’s PHI would require that patient’s authorization?",
+      "options": [
+        "Sending the report to the patient’s insurer to obtain payment",
+        "Releasing records during an investigation of suspected domestic violence",
+        "Reviewing the case in a departmental quality assurance program",
+        "Describing the patient’s imaging findings to a newspaper reporter"
+      ],
+      "answer": 3,
+      "explain": "PHI generally cannot be disclosed without the individual’s authorization, except as needed for treatment, payment, and healthcare operations such as quality assurance, or when required by law (for example, abuse, neglect, or domestic violence investigations). Disclosure to the media fits none of these exceptions.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "NIS5-017",
+      "kind": "concept",
+      "topic": "Research Ethics",
+      "stem": "Which document, now regarded as the cornerstone of human research ethics, recommended that all research protocols be reviewed by an independent committee before initiation, leading to the IRB system?",
+      "options": [
+        "The Nuremberg Code",
+        "The HIPAA Privacy Rule",
+        "The Declaration of Helsinki",
+        "The False Claims Act"
+      ],
+      "answer": 2,
+      "explain": "The Declaration of Helsinki recommended independent committee review of all research protocols, which led to the U.S. IRB system. The earlier Nuremberg Code was the first international codification of research ethics; its key principles were free choice to participate and a clear scientific rationale.",
+      "ref": "s5-1-3"
+    },
+    {
+      "id": "NIS5-018",
+      "kind": "scenario",
+      "topic": "Research Ethics",
+      "stem": "A radiologist proposes a retrospective review of 2,000 archived abdominal CT scans to evaluate a measurement technique. The study involves no more than minimal risk, and contacting every patient would be impractical. What may the IRB do?",
+      "options": [
+        "Require written consent from every patient before approval",
+        "Decline review, since retrospective imaging studies are not research",
+        "Approve the study only if it uses an open source public dataset",
+        "Waive the requirement for informed consent"
+      ],
+      "answer": 3,
+      "explain": "An IRB may waive informed consent when the research involves no more than minimal risk and cannot practically be carried out without the waiver, as in many retrospective imaging reviews. The study is still human subjects research, so it is not simply outside IRB review.",
+      "ref": "s5-1-3"
+    },
+    {
+      "id": "NIS5-019",
+      "kind": "management",
+      "topic": "Research Ethics",
+      "stem": "A section chief plans a project to measure and shorten report turnaround times in her own department, with no aim of producing generalizable knowledge. How do IRBs typically handle such a project?",
+      "options": [
+        "Exemption from formal protocol review as a quality improvement activity",
+        "Full board review with written consent from each affected patient",
+        "Referral to an outside IRB, because local IRBs cannot review quality projects",
+        "Approval only after the project is registered with HHS"
+      ],
+      "answer": 0,
+      "explain": "IRBs typically exempt a project from formal protocol review when it is a quality improvement activity whose primary objective is to improve local practice rather than to create generalizable knowledge. Registration with HHS is an obligation of IRBs themselves, not of individual projects.",
+      "ref": "s5-1-3"
+    },
+    {
+      "id": "NIS5-020",
+      "kind": "scenario",
+      "topic": "Research Ethics",
+      "stem": "A resident wants to train a nodule-detection algorithm using only an open source public chest radiograph dataset. What is the IRB requirement?",
+      "options": [
+        "Expedited IRB review is still required whenever patient images of any kind are involved",
+        "Not required, because it does not meet federal definitions of human subjects research",
+        "The IRB must formally waive informed consent before the work begins",
+        "IRB approval is required only if the results will be published"
+      ],
+      "answer": 1,
+      "explain": "IRB approval is not required for studies that do not meet federal definitions of human subjects research, such as studies using open source public datasets. A consent waiver applies to human subjects research and is unnecessary here.",
+      "ref": "s5-1-3"
+    },
+    {
+      "id": "NIS5-021",
+      "kind": "numbers",
+      "topic": "Malpractice",
+      "stem": "Approximately what percentage of all radiologists are named in a medical malpractice lawsuit each year?",
+      "options": [
+        "1%",
+        "7%",
+        "19%",
+        "90%"
+      ],
+      "answer": 1,
+      "explain": "About 7% of radiologists are named in a malpractice lawsuit each year, with indemnity payments averaging about $480,000. The 19 refers to the months the average radiologist spends with an open claim, and more than 90% of physicians report at least sometimes practicing defensive medicine.",
+      "ref": "s5-2-1"
+    },
+    {
+      "id": "NIS5-022",
+      "kind": "management",
+      "topic": "Malpractice",
+      "stem": "A radiologist who has been covered by a claims-made malpractice policy is retiring. What should she arrange so that claims filed after she leaves remain covered?",
+      "options": [
+        "Tail insurance",
+        "Nothing, since claims-made policies cover any event during the coverage period",
+        "A higher policy cap on her current claims-made policy",
+        "Enrollment of her past cases in hospital peer review"
+      ],
+      "answer": 0,
+      "explain": "Claims-made policies protect physicians only while the policy is in effect, so physicians usually need tail insurance when changing jobs or retiring. Coverage for any event during the coverage period regardless of when the claim is filed describes an occurrence policy.",
+      "ref": "s5-2-1"
+    },
+    {
+      "id": "NIS5-023",
+      "kind": "scenario",
+      "topic": "Malpractice",
+      "stem": "A radiologist had an “occurrence” malpractice policy at her previous job. Two years after leaving, she is sued over a study she interpreted there. Which statement is correct?",
+      "options": [
+        "The claim is not covered because the policy had already lapsed before the claim was filed",
+        "Coverage depends on whether she purchased tail insurance when she left",
+        "Her new employer’s claims-made policy must cover the earlier event",
+        "The policy covers the claim because the event occurred during the coverage period"
+      ],
+      "answer": 3,
+      "explain": "Occurrence policies cover any claim for an event that took place during the coverage period, even if the claim is filed after the policy lapses. Tail insurance is needed with claims-made policies, which cover only while in effect.",
+      "ref": "s5-2-1"
+    },
+    {
+      "id": "NIS5-024",
+      "kind": "concept",
+      "topic": "Malpractice",
+      "stem": "A radiologist negligently missed a lung mass on a chest radiograph. The next day the patient has a hemorrhagic stroke, and the family sues over the stroke. Which element of negligence would be most difficult to establish?",
+      "options": [
+        "Duty",
+        "Breach of duty",
+        "Causation",
+        "Damages"
+      ],
+      "answer": 2,
+      "explain": "Causation requires that the breach be the proximate cause of the injury; the guide uses this exact example to show that linking a missed lung mass to a hemorrhagic stroke the next day would be difficult. Duty and breach exist here because the radiologist interpreted the study and missed the mass.",
+      "ref": "s5-2-1"
+    },
+    {
+      "id": "NIS5-025",
+      "kind": "scenario",
+      "topic": "Malpractice",
+      "stem": "While consulting in the ICU, a radiologist notices a CD of an outside CT in a patient’s purse. The images were never submitted for formal review under hospital policy. If a finding on that CD is later missed, which negligence element is lacking for the radiologist?",
+      "options": [
+        "Damages",
+        "Causation",
+        "Breach of the standard of care",
+        "Established duty"
+      ],
+      "answer": 3,
+      "explain": "A physician must have an established duty to the patient. The guide notes that no duty exists to interpret a CT on a CD in a patient’s purse unless those images were submitted for formal review under established hospital policy. Without duty, there can be no breach.",
+      "ref": "s5-2-1"
+    },
+    {
+      "id": "NIS5-026",
+      "kind": "concept",
+      "topic": "Malpractice",
+      "stem": "Jurors who know that a patient was later diagnosed with lung cancer believe they would have spotted the nodule on the earlier radiograph. What is this tendency called?",
+      "options": [
+        "Automation bias",
+        "Satisfaction of search",
+        "Hindsight bias",
+        "Anchoring bias"
+      ],
+      "answer": 2,
+      "explain": "Hindsight bias is the tendency for people who know the outcome of a case to believe falsely that they would have predicted it. This jury bias makes missed-cancer cases hard to defend, especially since up to 90% of missed lung cancers on chest radiographs are identifiable in retrospect.",
+      "ref": "s5-2-2"
+    },
+    {
+      "id": "NIS5-027",
+      "kind": "concept",
+      "topic": "Malpractice",
+      "stem": "A radiologist sees and describes an adrenal mass but does not appreciate its significance or adequately communicate it. How is this negligent diagnosis claim categorized?",
+      "options": [
+        "Failure of perception",
+        "Failure of interpretation",
+        "Procedural complication",
+        "Breach of confidentiality"
+      ],
+      "answer": 1,
+      "explain": "Failures of interpretation involve identifying a finding but not appropriately appreciating or adequately communicating its significance. Failures of perception mean not identifying the finding at all. A failure to communicate a correctly identified finding is typically a system error.",
+      "ref": "s5-2-2"
+    },
+    {
+      "id": "NIS5-028",
+      "kind": "concept",
+      "topic": "Malpractice",
+      "stem": "What is the most common cause of malpractice lawsuits against radiologists?",
+      "options": [
+        "Alleged errors in diagnosis",
+        "Complications of invasive procedures",
+        "Deficiencies in communication",
+        "Breaches of patient privacy"
+      ],
+      "answer": 0,
+      "explain": "The most common cause of malpractice lawsuits against radiologists is alleged errors in diagnosis. Procedural complications and communication deficiencies are the other two main categories of negligence claims, but they are less common.",
+      "ref": "s5-2-2"
+    },
+    {
+      "id": "NIS5-029",
+      "kind": "scenario",
+      "topic": "Malpractice",
+      "stem": "After a CT-guided lung biopsy, which action would most increase the radiologist’s malpractice risk?",
+      "options": [
+        "Discharging the patient home with an enlarging pneumothorax",
+        "Choosing a needle trajectory that avoids crossing aerated lung",
+        "Obtaining a postprocedural chest radiograph",
+        "Disclosing the pneumothorax promptly to the patient"
+      ],
+      "answer": 0,
+      "explain": "Claims based on complications succeed when the radiologist failed to minimize, identify, or treat the complication; discharging a patient with an enlarging pneumothorax is a failure to treat. Avoiding aerated lung, obtaining a postprocedural radiograph, and prompt disclosure all reduce risk.",
+      "ref": "s5-2-3"
+    },
+    {
+      "id": "NIS5-030",
+      "kind": "pitfall",
+      "topic": "Malpractice",
+      "stem": "A plaintiff’s attorney argues that because a hematoma followed a renal biopsy, the radiologist must have been negligent. Which principle from the guide addresses this argument?",
+      "options": [
+        "Any complication establishes a breach of the standard of care",
+        "Complications by themselves do not indicate negligence",
+        "A complication is negligent only if it was not on the consent form",
+        "A signed consent form excludes complications from malpractice claims"
+      ],
+      "answer": 1,
+      "explain": "Every invasive procedure carries a risk of complication, and complications by themselves do not indicate negligence. Claims succeed when the radiologist failed to exercise appropriate care in minimizing, identifying, or treating the complication. A consent form does not bar a claim, though detailed documentation may help in defense.",
+      "ref": "s5-2-3"
+    },
+    {
+      "id": "NIS5-031",
+      "kind": "management",
+      "topic": "Malpractice",
+      "stem": "A bowel perforation occurs during an image-guided abscess drainage. Which approach do most risk managers advocate?",
+      "options": [
+        "Limiting discussion with the family until risk management completes its review",
+        "Recording the event only in the peer review file so that it is protected from discovery",
+        "Full and prompt disclosure, ongoing communication, and contemporaneous documentation",
+        "Disclosing the complication only if the patient asks about it directly"
+      ],
+      "answer": 2,
+      "explain": "Patients and families are more likely to sue if they believe details of their care were withheld, so most risk managers advocate full and prompt disclosure of untoward events and ongoing communication. Detailed, contemporaneous documentation in the report or medical record may prove helpful in court.",
+      "ref": "s5-2-3"
+    },
+    {
+      "id": "NIS5-032",
+      "kind": "numbers",
+      "topic": "Communication",
+      "stem": "On an outpatient CT, a radiologist identifies pneumoperitoneum, a critical result. How should it generally be communicated?",
+      "options": [
+        "By tracked electronic message within 12 hours, with telephone backup if needed",
+        "By direct contact with a responsible clinician within 12 hours of the observation",
+        "By faxed preliminary report to the ordering office within 60 minutes",
+        "By direct contact with a responsible clinician within 60 minutes, and documented"
+      ],
+      "answer": 3,
+      "explain": "Critical results require direct contact between the radiologist and the requesting or responding clinician or another licensed provider responsible for the patient, generally within 60 minutes of the observation, and the communication must be documented. The 12-hour window applies to less urgent Level 2 results.",
+      "ref": "s5-2-4-nonroutine"
+    },
+    {
+      "id": "NIS5-033",
+      "kind": "numbers",
+      "topic": "Communication",
+      "stem": "A CT in a stable inpatient shows a new intra-abdominal abscess. At institutions that use result levels, this is a “Level 2” result. Within what time frame is communication generally warranted?",
+      "options": [
+        "60 minutes",
+        "24 hours",
+        "12 hours",
+        "72 hours"
+      ],
+      "answer": 2,
+      "explain": "Level 2 results are new or unexpected findings that could cause mortality or significant morbidity if not treated in a timely manner; they are less dire than critical results and generally warrant communication within 12 hours. The radiologist may call directly or have a call service or assistant call.",
+      "ref": "s5-2-4-nonroutine"
+    },
+    {
+      "id": "NIS5-034",
+      "kind": "scenario",
+      "topic": "Communication",
+      "stem": "A CT for flank pain shows an incidental solid renal mass with no urgent complications. Which communication approach is consistent with the guide?",
+      "options": [
+        "Electronic reporting with tracking that confirms receipt, plus phone confirmation if needed",
+        "The finding must be telephoned to the ordering physician within 60 minutes of detection",
+        "No communication is needed beyond the routine final report",
+        "The radiologist must call the patient directly before finalizing the report, in all cases"
+      ],
+      "answer": 0,
+      "explain": "A solid renal mass is an example of a Level 3 result: communication is not particularly time sensitive, but mechanisms must ensure it is not overlooked. Such findings may be reported electronically when tracking confirms successful receipt, supplemented by telephone confirmation when necessary, so relying on the routine report alone is not enough.",
+      "ref": "s5-2-4-nonroutine"
+    },
+    {
+      "id": "NIS5-035",
+      "kind": "regulation",
+      "topic": "Communication",
+      "stem": "Which statement about The Joint Commission’s requirements for critical results is correct?",
+      "options": [
+        "TJC publishes a standard national list of critical results that every accredited facility must adopt",
+        "Critical results may be communicated by any means as long as it is documented within 24 hours",
+        "Only findings on the ACR critical results list must be reported on a timely basis",
+        "Each accredited facility defines its own critical tests and results and monitors reporting"
+      ],
+      "answer": 3,
+      "explain": "TJC requires timely reporting of critical results, and accredited facilities must define their own critical tests and critical results and monitor performance in reporting them. Each facility has leeway; there is no standard list for either category.",
+      "ref": "s5-2-4-nonroutine"
+    },
+    {
+      "id": "NIS5-036",
+      "kind": "scenario",
+      "topic": "Communication",
+      "stem": "Overnight, a resident’s preliminary report called a head CT negative. The next morning, the attending’s final interpretation identifies a small subdural hematoma. What should happen?",
+      "options": [
+        "Replace the preliminary report so that only the corrected final report remains in the archive",
+        "Clearly document the change and report it promptly so the treating physician receives it",
+        "Finalize the report and rely on the clinician to notice the change when reviewing it",
+        "Refer the discrepancy to peer review before any contact with the clinical team"
+      ],
+      "answer": 1,
+      "explain": "Any clinically significant variation between a preliminary and final interpretation should be clearly documented and reported as soon as possible in a manner that ensures receipt by the ordering or treating physician. Preliminary reports should be archived, not replaced, because they may have guided immediate clinical decisions.",
+      "ref": "s5-2-4-nonroutine"
+    },
+    {
+      "id": "NIS5-037",
+      "kind": "scenario",
+      "topic": "Communication",
+      "stem": "At a clinical conference, a surgeon asks a radiologist to look at outside images on a laptop, then makes a treatment decision based on the radiologist’s opinion. No formal report is generated. What does the guide recommend?",
+      "options": [
+        "No radiologist documentation is needed, because the surgeon’s note serves as the official record",
+        "The radiologist should document the consultation independently of the surgeon’s documentation",
+        "The radiologist should record the opinion only after a formal second-opinion read is billed",
+        "Informal consultations carry less risk than formal reports, so no special steps are needed"
+      ],
+      "answer": 1,
+      "explain": "Informal “curbside” communications carry added risk because the clinician’s note may be the only written record, and they often occur without comparisons or full history. They are largely discouraged; when they occur, radiologists should document them independently from the referring clinician’s documentation.",
+      "ref": "s5-2-4-informal"
+    },
+    {
+      "id": "NIS5-038",
+      "kind": "management",
+      "topic": "Communication",
+      "stem": "A radiologist finds an acute intracerebral hemorrhage on an outpatient head CT, but the ordering physician cannot be reached despite repeated attempts. What may be appropriate?",
+      "options": [
+        "Waiting until the ordering physician’s office opens the next morning",
+        "Sending a tracked electronic message and closing the case",
+        "Reclassifying the finding as a Level 3 result so that routine reporting applies",
+        "Conveying the result directly to the patient, depending on the findings"
+      ],
+      "answer": 3,
+      "explain": "When the ordering physician or responsible provider cannot be contacted expeditiously, it may be appropriate to convey critical results directly to the patient, depending on the nature of the findings. Acute intracerebral hemorrhage is a critical result that generally requires direct communication within 60 minutes, so waiting or relying on an electronic message is inappropriate.",
+      "ref": "s5-2-4-nonroutine"
+    },
+    {
+      "id": "NIS5-039",
+      "kind": "scenario",
+      "topic": "Legal Discovery",
+      "stem": "A radiologist named in a malpractice lawsuit wants to talk through the case with a trusted colleague over lunch. Why is this discouraged?",
+      "options": [
+        "Communication with one’s attorney is protected, but other conversations may be discoverable",
+        "Colleagues are required to report such conversations to the state medical board",
+        "Peer review laws forbid any discussion of an open claim between physicians",
+        "Discussing the case with a colleague automatically voids the radiologist’s malpractice coverage"
+      ],
+      "answer": 0,
+      "explain": "Most communication about a case, written or oral, is discoverable and can be used at trial. Nearly all attorney–client communication is protected, so physicians in lawsuits are strongly discouraged from speaking with anyone other than their attorneys about the case. Informal talks with colleagues outside established peer review are typically not protected.",
+      "ref": "s5-2-5"
+    },
+    {
+      "id": "NIS5-040",
+      "kind": "regulation",
+      "topic": "Legal Discovery",
+      "stem": "A missed fracture is discussed twice: once at a formal departmental peer review conference and once in a hallway conversation between two radiologists. Which discussion is most likely protected from legal discovery?",
+      "options": [
+        "Only the hallway conversation",
+        "Both, because both serve quality improvement",
+        "Only the formal peer review conference",
+        "Neither, because all communications are discoverable"
+      ],
+      "answer": 2,
+      "explain": "Most jurisdictions protect approved peer review activities from discovery to encourage quality improvement without fear of increased tort risk. Communications are protected only if they occur within established peer review processes; informal conversations with colleagues outside those processes are typically discoverable.",
+      "ref": "s5-2-5"
+    }
+  ]
+}

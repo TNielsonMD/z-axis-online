@@ -1,0 +1,89 @@
+{
+  "slot": "NU01",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 54-year-old man with renal cell carcinoma has FDG PET/CT for restaging. He reports left jaw pain and swelling since a dental abscess two months ago, and CT shows cortical erosion and periosteal reaction of the left mandibular body. What is the most likely cause of the uptake?",
+      "image": { "src": "11440872/fnume-02-847810-g0006.webp", "crop": [0.02, 0.565, 0.53, 0.97], "alt": "Axial fused FDG PET/CT of the neck at the level of the mandible" },
+      "options": ["Mandibular osteomyelitis", "Renal cell carcinoma metastasis", "Physiologic salivary gland uptake", "Physiologic masticator muscle uptake", "Attenuation-correction artifact from dental hardware"],
+      "answer": 0,
+      "explain": "Intense FDG uptake in the left mandibular body with a recent dental infection and destructive, periosteal-reacting bone on CT fits osteomyelitis. Activated leukocytes and macrophages avidly take up FDG, so infection cannot be separated from tumor by intensity alone, and a metastasis is the trap in a patient with known cancer. Clinical history and the CT component are what increase specificity, with biopsy if doubt persists.",
+      "ref": "s9"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 56-year-old woman with ovarian cancer has FDG PET/CT for restaging. She has long-standing left shoulder pain. Axial fused PET/CT through the shoulders is shown. Click the focus of abnormal uptake.",
+      "image": { "src": "11440872/fnume-02-847810-g0010.webp", "crop": [0, 0, 0.485, 1], "alt": "Axial fused FDG PET/CT through the shoulders" },
+      "spot": [0.72, 0.48, 0.86, 0.68],
+      "explain": "There is a focus of intense uptake at the left shoulder, localized on CT to the acromioclavicular joint, which had degenerative changes. Osteoarthritis and active synovitis commonly cause joint-centered uptake, which must not be reported as an osseous metastasis. Correlating every skeletal focus with the CT for joint location and degenerative features avoids this pitfall.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 69-year-old woman with left breast carcinoma has staging FDG PET/CT. CT shows joint space narrowing and subchondral cysts in both glenohumeral joints without bone destruction. What is the most likely explanation for the shoulder uptake on this maximum intensity projection?",
+      "image": { "src": "11440872/fnume-02-847810-g0008.webp", "crop": [0, 0.46, 0.42, 1], "alt": "FDG PET maximum intensity projection image" },
+      "options": ["Degenerative glenohumeral arthropathy", "Bilateral humeral head metastases", "Activated brown fat", "Diffuse muscular uptake from exertion", "Axillary nodal metastases"],
+      "answer": 0,
+      "explain": "Symmetric, joint-centered uptake at both shoulders with subchondral cysts and joint-space narrowing on CT reflects osteodegenerative and synovitic change, a frequent finding in older patients. Uptake in arthropathies depends on active synovitis, as in rheumatoid, psoriatic, and gouty arthritis. Brown fat is the tempting alternative, but it lies in the supraclavicular, cervical, and paravertebral fat and maps to fat rather than to the joint on CT.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 38-year-old woman with HIV on antiretroviral therapy has FDG PET/CT to stage cervical carcinoma. CT shows a low-attenuation left psoas collection with little surrounding inflammation that is continuous with a destroyed and collapsed L4 vertebral body. What is the most likely cause of the uptake?",
+      "image": { "src": "11440872/fnume-02-847810-g0005.webp", "crop": [0, 0.58, 0.545, 0.97], "alt": "Axial, sagittal, and coronal fused FDG PET/CT of the abdomen" },
+      "options": ["Tuberculous psoas abscess", "Necrotic nodal metastasis", "Psoas hematoma", "Retroperitoneal sarcoma", "Physiologic ureteric activity"],
+      "answer": 0,
+      "explain": "A rim-avid psoas collection extending from a destroyed vertebra in an immunocompromised patient is a tuberculous (cold) abscess, the classic paraspinal spread of spinal tuberculosis. Immunosuppressed patients with AIDS-defining cancers such as cervical carcinoma are prone to infections that mimic metastatic disease on FDG PET. A necrotic nodal metastasis would not be continuous with a destroyed vertebral body and disc, and ureteric activity is tubular and follows the urinary tract.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 59-year-old woman with breast cancer has restaging FDG PET/CT. The CT component shows facet joint space narrowing, subchondral sclerosis, and osteophytes at the site of the focal uptake shown on this axial PET image of the pelvis, without a lytic or sclerotic lesion. What is the most likely cause?",
+      "image": { "src": "11440872/fnume-02-847810-g0012.webp", "crop": [0.49, 0.02, 0.95, 0.83], "alt": "Axial FDG PET image of the lower lumbar spine and pelvis" },
+      "options": ["Facet joint osteoarthritis", "Vertebral metastasis", "Sacral insufficiency fracture", "Physiologic bowel activity", "Pyogenic spondylodiscitis"],
+      "answer": 0,
+      "explain": "Focal uptake that localizes to a facet joint with degenerative changes on CT and no destructive lesion is osteodegenerative, a common cause of spinal FDG activity. The intensity of uptake correlates poorly with the severity of degeneration, so an intense focus does not by itself imply malignancy. A metastasis would usually involve the pedicle or vertebral body with a lytic or sclerotic correlate on CT.",
+      "ref": "s11"
+    },
+    {
+      "kind": "physics",
+      "stem": "Why does FDG accumulate and remain within metabolically active cells long enough to be imaged?",
+      "options": ["It is phosphorylated by hexokinase and not further metabolized", "It binds irreversibly to the glucose transporter", "It is incorporated into glycogen stores", "It is converted to lactate and retained", "It crosses the membrane only by passive diffusion"],
+      "answer": 0,
+      "explain": "FDG enters cells through glucose transporters and is phosphorylated by hexokinase to FDG-6-phosphate, which is not a substrate for further glycolysis, so it is metabolically trapped. Uptake therefore depends on transporter expression, serum glucose, insulin, and cellular demand. Transport is facilitated by GLUT proteins, not passive diffusion, and the tracer is not converted to glycogen or lactate.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 61-year-old man with type 2 diabetes and lymphoma has FDG PET/CT. Images show intense, diffuse, symmetric uptake throughout the skeletal muscles with relatively reduced tumor and brain contrast. What is the most likely cause?",
+      "options": ["Insulin injected shortly before tracer administration", "Diffuse muscular lymphoma infiltration", "Statin-induced myositis", "Extravasation of the tracer dose", "Hyperglycemia at the time of injection"],
+      "answer": 0,
+      "explain": "Insulin drives GLUT-4 to the muscle cell membrane, so recent insulin injection (or a recent meal) shunts FDG into skeletal muscle, producing diffuse symmetric uptake that degrades lesion detection. Strenuous exercise before the scan can cause a similar picture in the exercised muscle groups. Hyperglycemia lowers FDG uptake by competition but does not by itself cause diffuse muscle uptake.",
+      "ref": "s10"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 54-year-old man with melanoma has new focal uptake in two adjacent right lateral ribs and in the right pubic rami on PET/CT. Nothing is seen on the CT reviewed in soft-tissue window. Before calling these bone metastases, what should be done next?",
+      "options": ["Review the CT in bone window and ask about recent trauma", "Report as bone metastases", "Perform an immediate bone biopsy", "Repeat PET/CT with delayed imaging only", "Review the non-attenuation-corrected images"],
+      "answer": 0,
+      "explain": "Fractures take up FDG during healing and can mimic metastases, and a subtle fracture line is easily missed if the CT is viewed only in soft-tissue window. Adjacent ribs in a line and pubic rami are typical fracture sites, and chemotherapy, radiotherapy, steroids, and osteoporosis predispose to insufficiency fractures. A careful history of trauma and bone-window review usually resolve the question without biopsy.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 56-year-old man with a metallic object in the soft tissues of the left thigh has intense focal uptake adjacent to it on CT attenuation-corrected FDG PET images. Why can metal produce falsely increased activity?",
+      "options": ["CT-based correction overestimates attenuation at 511 keV", "Metal emits positrons after neutron activation", "Metal causes Compton scatter of the CT beam into the PET detectors", "Metal increases local tracer delivery", "Photon attenuation is greater at 511 keV than at CT energies"],
+      "answer": 0,
+      "explain": "Metal attenuates the lower-energy CT x-rays much more than 511-keV annihilation photons, so scaling CT numbers to PET energy overestimates attenuation and the correction inflates activity near the metal. Checking the non-attenuation-corrected images confirms the artifact: true uptake persists there, while the artifactual hot spot disappears. The same applies to orthopedic hardware, dental work, pacemakers, and ports.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 42-year-old woman treated for Hodgkin lymphoma has a new intensely FDG-avid focus in the subcutaneous tissue of the buttock; aspiration shows an inflammatory lesion. What chiefly explains FDG uptake in inflammatory tissue?",
+      "options": ["Activated leukocytes and macrophages overexpress GLUT-1 and GLUT-3", "Inflammatory cells lack hexokinase activity", "Edema concentrates free FDG in the interstitium", "Fibrin deposits bind FDG", "Inflammation increases renal excretion of FDG"],
+      "answer": 0,
+      "explain": "Activated neutrophils, lymphocytes, and macrophages have high glycolytic demand and upregulated GLUT-1 and GLUT-3 transporters, and cytokines and growth factors further increase uptake. This is why infection and inflammation cannot be distinguished from tumor by FDG avidity alone. History, the CT appearance, and sometimes tissue sampling are needed before attributing a new focus to lymphoma.",
+      "ref": "s8"
+    }
+  ]
+}

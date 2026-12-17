@@ -1,0 +1,605 @@
+{
+  "slot": "NIS2",
+  "questions": [
+    {
+      "id": "NIS2-001",
+      "kind": "concept",
+      "topic": "Quality",
+      "stem": "According to the study guide, quality has which two important dimensions?",
+      "options": [
+        "Excellence and consistency",
+        "Efficiency and cost",
+        "Accuracy and speed",
+        "Safety and satisfaction"
+      ],
+      "answer": 0,
+      "explain": "The guide states that quality has two important dimensions, excellence and consistency: it is not enough to provide excellent care; it must be done on a consistent basis, and lack of consistency is a marker of poor quality. Safety and patient satisfaction matter, but they are not the two dimensions the guide names.",
+      "ref": "s2-1-1"
+    },
+    {
+      "id": "NIS2-002",
+      "kind": "pitfall",
+      "topic": "Quality",
+      "stem": "Radiologists in a practice believe their reports are excellent, but patient surveys describe them as confusing and delayed. According to the study guide, whose perspective is the ultimate arbiter of “quality”?",
+      "options": [
+        "The interpreting radiologist’s",
+        "The referring physician’s",
+        "The patient’s",
+        "The accrediting organization’s"
+      ],
+      "answer": 2,
+      "explain": "The guide states that while excellence may be subjective, the ultimate arbiter of quality is the patient, and that those who wish to provide quality care must seek consistent excellence from the patient's perspective, which may differ from that of the provider. Assuming the professional's own judgment defines quality is the misconception being corrected.",
+      "ref": "s2-1-1"
+    },
+    {
+      "id": "NIS2-003",
+      "kind": "management",
+      "topic": "Quality",
+      "stem": "Four radiologists in one practice use markedly different CT protocols and report formats for the same clinical indication, although each believes his or her own approach is excellent. Which step best addresses this according to the study guide?",
+      "options": [
+        "Let each radiologist keep a personal approach if his or her outcomes are good",
+        "Adopt the protocol of the most senior radiologist for the whole group",
+        "Track outcomes only, since variation in process does not affect quality",
+        "Collaborate to develop and adhere to evidence-based practice standards"
+      ],
+      "answer": 3,
+      "explain": "Because consistent outcomes depend on consistent methods, a major goal of quality is decreasing unnecessary variation in both processes and outcomes; in a multi-professional practice this generally requires the professionals to collaborate in developing and adhering to practice standards based on the evidence. Leaving process variation alone ignores that consistent excellence depends on consistent processes.",
+      "ref": "s2-1-1"
+    },
+    {
+      "id": "NIS2-004",
+      "kind": "scenario",
+      "topic": "Quality",
+      "stem": "Before finalizing a report, a radiologist rereads it and corrects a dictation error in which “no” was transcribed as “new.” This activity is best classified as which of the following?",
+      "options": [
+        "Quality control",
+        "Quality assurance",
+        "Quality improvement",
+        "Continuous quality improvement"
+      ],
+      "answer": 0,
+      "explain": "Quality control refers to measuring and testing elements of performance to ensure standards are met and correcting instances of poor quality; the guide's own example is a radiologist reviewing and correcting errors in a report before finalizing it. Quality assurance is broader, adding strategies designed to prevent poor quality, such as templates with audit-based metrics.",
+      "ref": "s2-1-2"
+    },
+    {
+      "id": "NIS2-005",
+      "kind": "concept",
+      "topic": "Quality",
+      "stem": "Which statement best distinguishes quality assurance (QA) from quality improvement (QI)?",
+      "options": [
+        "QA is the most basic quality activity; QI consists of correcting individual errors",
+        "QA changes organizational structure; QI tests individual elements of performance",
+        "QA aims to maintain performance presumed adequate; QI assumes quality can be better",
+        "QA and QI are interchangeable terms for monitoring performance quality"
+      ],
+      "answer": 2,
+      "explain": "The guide states that QA typically is designed to maintain rather than improve performance, implying quality was presumed adequate, whereas QI assumes quality is not as good as it could be and improves it through changes in processes, systems, and even organizational structure. Quality control, not QA, is described as the most basic level of quality activity.",
+      "ref": "s2-1-2"
+    },
+    {
+      "id": "NIS2-006",
+      "kind": "scenario",
+      "topic": "Quality",
+      "stem": "A radiology group agrees on a measurable goal of more consistent reporting, implements standardized templates, monitors reports and adjusts the templates, and sustains the change through feedback and accountability. This project is best described as which of the following?",
+      "options": [
+        "Quality control",
+        "Quality assurance",
+        "Quality improvement",
+        "Peer review"
+      ],
+      "answer": 2,
+      "explain": "Quality improvement refers to activities designed to improve performance in a systematic and sustainable way: agreeing on a measurable objective, measuring performance, understanding causes, implementing strategies, and embedding them so performance does not relapse. The guide uses exactly this template project as its QI example; QA would maintain performance rather than deliberately improve it.",
+      "ref": "s2-1-2"
+    },
+    {
+      "id": "NIS2-007",
+      "kind": "pitfall",
+      "topic": "Quality",
+      "stem": "Which of the following reflects how quality methods and philosophies have evolved over the past several decades, as described in the study guide?",
+      "options": [
+        "Errors are made visible rather than quietly fixed",
+        "Quality is primarily the purview of a quality department",
+        "The focus is on detecting and correcting errors after they occur",
+        "Leaders improve processes without frontline staff involvement"
+      ],
+      "answer": 0,
+      "explain": "The guide describes a shift toward making errors visible rather than quietly fixing them, because exposing errors allows them to be detected, corrected, and their causes addressed. The other choices describe the older approach the field has moved away from: quality is now everyone's responsibility (especially leaders'), the focus is on preventing errors, and frontline staff are increasingly engaged.",
+      "ref": "s2-1-2"
+    },
+    {
+      "id": "NIS2-008",
+      "kind": "concept",
+      "topic": "Quality",
+      "stem": "As organizations shifted from seeking to maintain the status quo to seeking to constantly improve performance, the field of quality moved from relying solely on quality assurance to what approach?",
+      "options": [
+        "Expanded quality control",
+        "Retrospective outcome auditing",
+        "Continuous quality improvement",
+        "Centralized quality inspection"
+      ],
+      "answer": 2,
+      "explain": "The guide states that the field of quality has transitioned from relying solely on a QA approach to one of continuous quality improvement (CQI). Quality control is the most basic level of quality activity and would be a step backward from QA, not the endpoint of that transition.",
+      "ref": "s2-1-2"
+    },
+    {
+      "id": "NIS2-009",
+      "kind": "scenario",
+      "topic": "IOM Reports",
+      "stem": "An outpatient imaging center redesigns scheduling so that patients no longer wait weeks for MRI and results reach clinicians without delay. Which aim of healthcare from the 2001 IOM report Crossing the Quality Chasm does this most directly advance?",
+      "options": [
+        "Efficient",
+        "Effective",
+        "Patient-centered",
+        "Timely"
+      ],
+      "answer": 3,
+      "explain": "The Chasm report defines timely care as reducing waits and potentially harmful delays for both those who receive and those who give care. Efficient care is defined as avoiding waste, in particular waste of equipment, supplies, ideas, and energy, which is not the focus here.",
+      "ref": "s2-1-3"
+    },
+    {
+      "id": "NIS2-010",
+      "kind": "scenario",
+      "topic": "IOM Reports",
+      "stem": "A health system expands screening for patients likely to benefit while also reducing imaging in patients unlikely to benefit. Which aim from the IOM Crossing the Quality Chasm report does this best represent?",
+      "options": [
+        "Efficient",
+        "Equitable",
+        "Safe",
+        "Effective"
+      ],
+      "answer": 3,
+      "explain": "The Chasm report defines effective care as providing services based on scientific knowledge to all who can benefit and refraining from providing services to those not likely to benefit, that is, avoiding underuse and overuse. Efficient care is about avoiding waste of equipment, supplies, ideas, and energy, which is the tempting but less precise match.",
+      "ref": "s2-1-3"
+    },
+    {
+      "id": "NIS2-011",
+      "kind": "scenario",
+      "topic": "IOM Reports",
+      "stem": "An audit finds that the quality of imaging care a hospital provides differs systematically according to patients' race and preferred language. Which aim from the IOM Crossing the Quality Chasm report is most directly unmet?",
+      "options": [
+        "Patient-centered",
+        "Equitable",
+        "Effective",
+        "Timely"
+      ],
+      "answer": 1,
+      "explain": "The Chasm report defines equitable care as care that does not vary in quality because of personal characteristics. Patient-centered care refers to respecting and responding to individual preferences, needs, and values; it is related, but variation in quality by personal characteristics is the definition of inequity.",
+      "ref": "s2-1-3"
+    },
+    {
+      "id": "NIS2-012",
+      "kind": "scenario",
+      "topic": "Competencies",
+      "stem": "An interventional radiologist serves as the primary case manager for a patient whose care spans oncology, surgery, and two hospital sites, calling on system resources to coordinate care. Which ACGME/ABMS core competency does this best demonstrate?",
+      "options": [
+        "Systems-based Practice",
+        "Practice-based Learning and Improvement",
+        "Interpersonal and Communication Skills",
+        "Patient Care and Procedural Skills"
+      ],
+      "answer": 0,
+      "explain": "Systems-based Practice means demonstrating awareness of and responsibility to the larger context and systems of healthcare and calling on system resources to provide optimal care, with examples such as coordinating care across sites or serving as primary case manager. Interpersonal and Communication Skills focuses on effective information exchange and teaming, not on using system resources.",
+      "ref": "s2-1-4"
+    },
+    {
+      "id": "NIS2-013",
+      "kind": "scenario",
+      "topic": "Competencies",
+      "stem": "A radiology resident reviews her own biopsy complication rates, appraises the published literature on needle technique, and changes her practice accordingly. Which ACGME/ABMS core competency does this best demonstrate?",
+      "options": [
+        "Practice-based Learning and Improvement",
+        "Medical Knowledge",
+        "Systems-based Practice",
+        "Patient Care and Procedural Skills"
+      ],
+      "answer": 0,
+      "explain": "Practice-based Learning and Improvement is the ability to investigate and evaluate patient care practices, appraise and assimilate scientific evidence, and improve the practice of medicine. Medical Knowledge concerns knowing established and evolving sciences and applying them, but not the cycle of evaluating and improving one's own practice.",
+      "ref": "s2-1-4"
+    },
+    {
+      "id": "NIS2-014",
+      "kind": "numbers",
+      "topic": "Competencies",
+      "stem": "In 1999, the ACGME and the ABMS described how many core competencies that all physicians should attain?",
+      "options": [
+        "Four",
+        "Eight",
+        "Six",
+        "Ten"
+      ],
+      "answer": 2,
+      "explain": "In 1999 the ACGME and ABMS described six core competencies: practice-based learning and improvement, patient care and procedural skills, systems-based practice, medical knowledge, interpersonal and communication skills, and professionalism. Ten is the number of professional responsibilities in the ABIM Physician Charter, a different framework.",
+      "ref": "s2-1-4"
+    },
+    {
+      "id": "NIS2-015",
+      "kind": "numbers",
+      "topic": "IOM Reports",
+      "stem": "The 2000 IOM report To Err is Human made national headlines with its estimate of in-hospital deaths per year attributable to medical errors. What was the estimate?",
+      "options": [
+        "Between 4,400 and 9,800",
+        "Between 150,000 and 250,000",
+        "Between 440,000 and 980,000",
+        "Between 44,000 and 98,000"
+      ],
+      "answer": 3,
+      "explain": "To Err is Human found that between 44,000 and 98,000 in-hospital deaths per year were attributable to medical errors, suggesting an epidemic exceeding deaths from motor vehicle accidents, breast cancer, or AIDS. The other ranges are not figures from the report.",
+      "ref": "s2-2-1"
+    },
+    {
+      "id": "NIS2-016",
+      "kind": "numbers",
+      "topic": "IOM Reports",
+      "stem": "What total societal cost of medical errors was projected in the 2000 IOM report To Err is Human?",
+      "options": [
+        "Between $1.7 billion and $2.9 billion",
+        "Between $17 billion and $29 billion",
+        "Between $5 billion and $10 billion",
+        "Between $170 billion and $290 billion"
+      ],
+      "answer": 1,
+      "explain": "The report projected the total societal costs of medical errors to be between $17 billion and $29 billion. The other ranges misplace the decimal or are not from the report.",
+      "ref": "s2-2-1"
+    },
+    {
+      "id": "NIS2-017",
+      "kind": "concept",
+      "topic": "IOM Reports",
+      "stem": "How did the 2000 IOM report To Err is Human define medical error?",
+      "options": [
+        "Any adverse outcome that occurs during a hospitalization, whatever its cause",
+        "A planned action not completed as intended, or a wrong plan used to achieve an aim",
+        "An injury to a patient that results from negligent or substandard care",
+        "A deviation from the standard of care that causes patient harm"
+      ],
+      "answer": 1,
+      "explain": "The report defined medical error as the failure of a planned action to be completed as intended or the use of a wrong plan to achieve an aim. The definition does not require harm or negligence, which is why the harm-based choices are wrong.",
+      "ref": "s2-2-1"
+    },
+    {
+      "id": "NIS2-018",
+      "kind": "management",
+      "topic": "IOM Reports",
+      "stem": "After several wrong-patient errors, a hospital board proposes identifying and dismissing the employees involved as its main safety strategy. According to the 2000 IOM report To Err is Human, which strategy is most likely to be successful and sustainable?",
+      "options": [
+        "Identify and remove the individuals responsible for errors",
+        "Tighten professional licensing examinations for staff",
+        "Design safety into the systems and processes of care",
+        "Increase malpractice penalties for those who commit errors"
+      ],
+      "answer": 2,
+      "explain": "The report emphasized that most errors are multifactorial and attributable to unsafe systems and processes as well as human error, so the only strategy likely to be both successful and sustainable is to design safety into systems and processes of care. Blaming and rooting out the bad apples, the authors contended, is not a viable strategy.",
+      "ref": "s2-2-1"
+    },
+    {
+      "id": "NIS2-019",
+      "kind": "scenario",
+      "topic": "IOM Reports",
+      "stem": "A radiologist correctly diagnoses a renal cell carcinoma and finalizes the report promptly, but because of a breakdown in follow-up the explanation never reaches the patient. Under the definition in the 2015 IOM report Improving Diagnosis in Health Care, is this a diagnostic error?",
+      "options": [
+        "Yes, because failing to communicate it to the patient is included",
+        "No, because communication failures are classified as system errors",
+        "No, because the interpretation was accurate and timely",
+        "Yes, but only if the delay results in measurable harm"
+      ],
+      "answer": 0,
+      "explain": "The IOM defined diagnostic error as the failure to establish an accurate and timely explanation of the patient's health problem(s) or to communicate that explanation to the patient. The definition is purposely patient-focused, so an accurate report that never reaches the patient still qualifies.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "NIS2-020",
+      "kind": "numbers",
+      "topic": "IOM Reports",
+      "stem": "According to the 2015 IOM report Improving Diagnosis in Health Care, on average what percentage of postmortem exams were associated with diagnostic errors that might have affected patient outcomes?",
+      "options": [
+        "10%",
+        "1%",
+        "25%",
+        "40%"
+      ],
+      "answer": 0,
+      "explain": "The report stated that, on average, 10% of postmortem exams were associated with diagnostic errors that might have affected patient outcomes. The authors concluded that reducing diagnostic error should be a key component of quality improvement efforts.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "NIS2-021",
+      "kind": "numbers",
+      "topic": "IOM Reports",
+      "stem": "A 1997 poll commissioned by the National Patient Safety Foundation, cited in the 2015 IOM report on diagnosis, found that approximately what proportion of those surveyed had experience with diagnostic error, personally or through a close friend or relative?",
+      "options": [
+        "One in two",
+        "One in twenty",
+        "One in six",
+        "One in one hundred"
+      ],
+      "answer": 2,
+      "explain": "The poll found that approximately one in six of those surveyed had experience with diagnostic error, either personally or through a close friend or relative. The report notes that diagnostic error tends to be underappreciated because data are sparse, few reliable measures exist, and errors are often identified only in retrospect.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "NIS2-022",
+      "kind": "regulation",
+      "topic": "IOM Reports",
+      "stem": "Among its recommendations, the 2015 IOM report Improving Diagnosis in Health Care stated that oversight bodies should require healthcare organizations to do which of the following?",
+      "options": [
+        "Publicly report each physician's individual diagnostic error rate",
+        "Monitor the diagnostic process and learn from errors and near misses",
+        "Obtain a second interpretation for every diagnostic imaging study",
+        "Convert all diagnostic services to fee-for-service payment"
+      ],
+      "answer": 1,
+      "explain": "The report recommended that oversight bodies require healthcare organizations to have programs in place to monitor the diagnostic process and identify, learn from, and reduce diagnostic errors and near misses in a timely fashion. Fee-for-service payment was criticized, not endorsed, because it lacks incentives to coordinate care among team members.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "NIS2-023",
+      "kind": "scenario",
+      "topic": "IOM Reports",
+      "stem": "Radiologists in a hospital network often cannot determine which clinician is responsible for an inpatient when they need to communicate an unexpected finding. Which communication recommendation from the 2015 IOM report most directly addresses this problem?",
+      "options": [
+        "Provide dedicated funding for research on diagnostic error",
+        "Clearly identify the patient’s care team for the radiology team",
+        "Develop shared quality and reporting metrics",
+        "Enhance professional education and training in the diagnostic process"
+      ],
+      "answer": 1,
+      "explain": "With respect to radiology, the report identified communication failures as a significant contributor to diagnostic error and recommended, among other steps, ensuring clear identification of the patient's care team to facilitate contact by the radiology team. Shared quality and reporting metrics are also recommended, but they would not tell the radiologist whom to call.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "NIS2-024",
+      "kind": "scenario",
+      "topic": "Human Factors",
+      "stem": "A bag of epidural anesthetic is mistakenly connected to a patient's intravenous line, causing cardiac arrest. The bag resembled IV medication bags, and the same catheter could access both. From a human factors perspective, what is the underlying cause?",
+      "options": [
+        "The nurse’s inadequate knowledge of epidural pharmacology",
+        "Reckless disregard of the medication administration policy",
+        "Insufficient staffing on the labor and delivery unit",
+        "A simple but overlooked problem with system design"
+      ],
+      "answer": 3,
+      "explain": "The guide uses this example to show that the interaction between workers, equipment, and environment can increase the risk of consequential errors; each such hazard was ultimately attributed to a relatively simple, yet overlooked, problem with system design. Human factors engineering aims to design systems that account for real, fallible humans rather than to blame the individual.",
+      "ref": "s2-2-3-background"
+    },
+    {
+      "id": "NIS2-025",
+      "kind": "scenario",
+      "topic": "Human Factors",
+      "stem": "A radiology chair regularly spends time at the scanners and in the reading room to see how work is actually being done, rather than relying on written policies describing how it should be done. Which high reliability organization principle does this illustrate?",
+      "options": [
+        "Reluctance to simplify",
+        "Sensitivity to operations",
+        "Commitment to resilience",
+        "Deference to expertise"
+      ],
+      "answer": 1,
+      "explain": "Sensitivity to operations means members of the organization, especially leaders, continuously understand the messy reality of what is actually happening in the workplace rather than what is supposed to be happening, and respond accordingly. Reluctance to simplify refers to digging deeper rather than accepting simple explanations when problems arise.",
+      "ref": "s2-2-3-hro"
+    },
+    {
+      "id": "NIS2-026",
+      "kind": "scenario",
+      "topic": "Human Factors",
+      "stem": "An interventional radiology suite adopts a standardized pre-procedure checklist and sequence for every case. According to human factors engineering principles, what is a key benefit of this standardized approach?",
+      "options": [
+        "Team communication during the procedure becomes unnecessary",
+        "Staff can spot unintended variances and focus on unique aspects of the case",
+        "Each operator can more easily customize the procedural steps to personal preference",
+        "Cross-training needs increase, building more flexible staff"
+      ],
+      "answer": 1,
+      "explain": "Human factors engineering holds that standardization increases reliability, improves information flow, and minimizes cross-training needs; an agreed-upon standardized approach lets team members identify unintended variances (which may represent errors) and frees them to focus on the unique aspects of the case. Standardization reduces, rather than increases, cross-training needs.",
+      "ref": "s2-2-3-standardization"
+    },
+    {
+      "id": "NIS2-027",
+      "kind": "scenario",
+      "topic": "Human Factors",
+      "stem": "A radiologist phoning a critical result asks the clinician to read back the finding and discusses it until both agree on its meaning and the next step. This part of the communication is best described as which of the following?",
+      "options": [
+        "Convergence",
+        "Conveyance",
+        "Affordance",
+        "Deference to expertise"
+      ],
+      "answer": 0,
+      "explain": "The guide divides communication into conveyance, the transmission of information from sender to receiver, and convergence, the verification, discussion, and clarification until both parties recognize that they agree (or fail to agree) on the meaning. Read-back and discussion are convergence, which is especially critical when information is ambiguous or miscommunication would be severe.",
+      "ref": "s2-2-3-communication"
+    },
+    {
+      "id": "NIS2-028",
+      "kind": "scenario",
+      "topic": "Human Factors",
+      "stem": "An MRI technologist stops a patient's portable oxygen cylinder at the zone entrance. Although no harm occurred, the department treats the near miss as a warning sign of a larger vulnerability and analyzes it promptly. Which high reliability organization principle does this illustrate?",
+      "options": [
+        "Sensitivity to operations",
+        "Commitment to resilience",
+        "Deference to expertise",
+        "Preoccupation with failure"
+      ],
+      "answer": 3,
+      "explain": "Preoccupation with failure means members recognize that even minor lapses can have severe consequences, are deliberately watchful for clues that indicate trouble, and have processes to detect and respond to threats before they cause harm. Commitment to resilience concerns adjusting and innovating once unexpected trouble has already occurred.",
+      "ref": "s2-2-3-hro"
+    },
+    {
+      "id": "NIS2-029",
+      "kind": "scenario",
+      "topic": "Human Factors",
+      "stem": "During a contrast reaction in CT, the attending radiologist defers to an experienced CT technologist who knows the injector and room equipment better than anyone present, while remaining in charge of the response. Which high reliability organization principle does this illustrate?",
+      "options": [
+        "Sensitivity to operations",
+        "Preoccupation with failure",
+        "Deference to expertise",
+        "Commitment to resilience"
+      ],
+      "answer": 2,
+      "explain": "Deference to expertise recognizes that people with greater authority often have less useful knowledge than those with lesser authority; HROs overcome the dangers of hierarchy by having leaders defer to relevant expertise regardless of its source while preserving the organizational structure. Commitment to resilience is about empowering people to adjust and innovate after unexpected events, not about where expertise lies.",
+      "ref": "s2-2-3-hro"
+    },
+    {
+      "id": "NIS2-030",
+      "kind": "concept",
+      "topic": "Human Error",
+      "stem": "In the skill-rule-knowledge (SRK) model of human error, actions that require an intermediate level of attention, such as deciding when to proceed at a four-way stop, are classified as which type?",
+      "options": [
+        "Skill-based",
+        "Rules-based",
+        "Knowledge-based",
+        "At-risk"
+      ],
+      "answer": 1,
+      "explain": "The SRK model classifies actions performed largely automatically as skill-based, those requiring an intermediate level of attention as rules-based, and those requiring a high level of concentration in new situations as knowledge-based. At-risk behavior is a category from the just culture model, not the SRK model.",
+      "ref": "s2-2-4"
+    },
+    {
+      "id": "NIS2-031",
+      "kind": "management",
+      "topic": "Human Error",
+      "stem": "An experienced radiologist who knows the correct side inadvertently dictates “left” instead of “right” while reading rapidly. Which intervention is most likely to prevent a recurrence?",
+      "options": [
+        "A continuing medical education course on anatomic laterality conventions",
+        "Closer supervision of the radiologist by a senior colleague",
+        "Formal disciplinary counseling of the radiologist",
+        "Software that blocks signing until a laterality mismatch is resolved"
+      ],
+      "answer": 3,
+      "explain": "A slip during automatic performance is a skill-based error, which tends to respond to behavior-shaping constraints such as forcing functions that make the wrong action hard to perform. Additional training is generally less effective for skill-based errors, just as a radiologist who dictates “100 mg” for “100 µg” is unlikely to benefit from a course on metric units.",
+      "ref": "s2-2-4"
+    },
+    {
+      "id": "NIS2-032",
+      "kind": "pitfall",
+      "topic": "Human Error",
+      "stem": "Clinicians frequently order MRI for an indication where evidence favors ultrasound, because they believe MRI is the better test. Which approach does the study guide suggest is more likely to succeed?",
+      "options": [
+        "A hard-stop decision-support rule that forces ultrasound orders",
+        "Removal of MRI from the order menu for that indication",
+        "Education and consensus-building with the ordering clinicians",
+        "Disciplinary action against clinicians who order MRI"
+      ],
+      "answer": 2,
+      "explain": "Ordering a test one believes is warranted is a rules- or knowledge-based decision, for which behavior-shaping constraints are less effective. The guide notes that a decision-support rule forcing ultrasound when the physician thinks MRI is warranted is more likely to be ignored and less likely to succeed than education and consensus-building.",
+      "ref": "s2-2-4"
+    },
+    {
+      "id": "NIS2-033",
+      "kind": "concept",
+      "topic": "Human Error",
+      "stem": "Installing a handle on the pull side of a door and a flat plate on the push side is an example of which error-prevention strategy?",
+      "options": [
+        "A forcing function",
+        "An affordance",
+        "A checklist",
+        "Intelligent decision support"
+      ],
+      "answer": 1,
+      "explain": "The guide describes affordances as enablers that make it easy to perform the right action, giving the door handle and push plate as the example. Forcing functions instead make it hard to perform the wrong action, as with a microwave that cannot be operated with the door open.",
+      "ref": "s2-2-4"
+    },
+    {
+      "id": "NIS2-034",
+      "kind": "concept",
+      "topic": "Safety Culture",
+      "stem": "According to the Agency for Healthcare Research and Quality (AHRQ), which of the following is NOT a key feature of a culture of safety?",
+      "options": [
+        "Acknowledgment of the high-risk nature of the organization’s activities",
+        "An environment where errors and near misses can be reported without fear",
+        "Disciplinary review of the person responsible for each reported error",
+        "Organizational commitment of resources to address safety concerns"
+      ],
+      "answer": 2,
+      "explain": "AHRQ's key features are acknowledgment of the high-risk nature of activities with determination to achieve consistently safe operations, a blame-free environment for reporting errors and near misses, collaboration across ranks and disciplines, and organizational commitment of resources. Routine disciplinary review of individuals contradicts the blame-free reporting environment.",
+      "ref": "s2-2-5-background"
+    },
+    {
+      "id": "NIS2-035",
+      "kind": "scenario",
+      "topic": "Safety Culture",
+      "stem": "In a department where trainees fear punishment from senior staff, leadership notes that very few safety events are reported and concludes that the error rate is low. What is the best interpretation?",
+      "options": [
+        "The department has achieved high reliability, as shown by its low error rate",
+        "Close supervision by senior staff has reduced trainee errors",
+        "A culture of safety survey is unnecessary given the low event count",
+        "A steep authority gradient is likely suppressing reporting of errors"
+      ],
+      "answer": 3,
+      "explain": "With steep authority gradients, especially where there is fear of punishment, quality and safety problems are rarely reported to senior leadership; such gradients undermine safety culture and make error rates harder to measure. Safety culture can instead be measured with validated surveys such as AHRQ's Patient Safety Culture Surveys and the Safety Attitudes Questionnaire.",
+      "ref": "s2-2-5-authority-gradient"
+    },
+    {
+      "id": "NIS2-036",
+      "kind": "scenario",
+      "topic": "Safety Culture",
+      "stem": "A CT technologist who followed protocol selects the wrong patient from a worklist containing two patients with nearly identical names, and the patient receives an unnecessary contrast-enhanced scan and has a reaction. Under the just culture model, what is the recommended approach to the technologist?",
+      "options": [
+        "Coach",
+        "Punish/sanction",
+        "Remove from the environment",
+        "Console"
+      ],
+      "answer": 3,
+      "explain": "This is human error, which the just culture model treats as a product of current system design and behavioral choices; the recommended approach to the individual is to console, while the system is fixed by modifying choices, processes, training, or design. The response is based on the type of behavior, not the outcome, so the harm that occurred does not change it.",
+      "ref": "s2-2-5-just-culture"
+    },
+    {
+      "id": "NIS2-037",
+      "kind": "scenario",
+      "topic": "Safety Culture",
+      "stem": "A radiologist has gotten into the habit of placing critical findings in the report without calling them, believing the risk is insignificant because clinicians usually read the report. Under the just culture model, what is the recommended approach?",
+      "options": [
+        "Coach the radiologist and better incentivize correct behavior",
+        "Console the radiologist and redesign the reporting system only",
+        "Take punitive action, since policy was not followed",
+        "No action, since no patient has yet been harmed"
+      ],
+      "answer": 0,
+      "explain": "This is at-risk behavior, a workaround of convenience in which the person believes the risk is insignificant or justified; the guide gives failing to communicate critical results as an example. The recommended approach is to coach, with strategies including counseling the individual, better incentivizing correct behavior, and modifying processes or training as needed.",
+      "ref": "s2-2-5-just-culture"
+    },
+    {
+      "id": "NIS2-038",
+      "kind": "pitfall",
+      "topic": "Safety Culture",
+      "stem": "A surgeon refuses to perform the required time out before a procedure despite reminders; the procedure goes well and the patient is unharmed. Under the just culture model, which response is appropriate?",
+      "options": [
+        "Consoling, because the procedure was successful",
+        "Firm, possibly punitive action for reckless behavior",
+        "No action, because no patient was harmed",
+        "Coaching only, because time outs are a convenience step"
+      ],
+      "answer": 1,
+      "explain": "Willfully ignoring firmly established safety norms, such as refusing a time out, is reckless behavior that may merit firm, possibly punitive action even if no patients were harmed. In the just culture model the response depends on the type of behavior, not the outcome or severity of the event, so the absence of harm is not a reason to take no action.",
+      "ref": "s2-2-5-just-culture"
+    },
+    {
+      "id": "NIS2-039",
+      "kind": "concept",
+      "topic": "Safety Culture",
+      "stem": "The term “second victim” refers to which of the following?",
+      "options": [
+        "A patient harmed by a second, unrelated error during the same hospitalization",
+        "A family member who witnesses an adverse event affecting a patient",
+        "A colleague who faces retaliation after reporting another’s error",
+        "A healthcare worker traumatized by an error or adverse event in which they were involved"
+      ],
+      "answer": 3,
+      "explain": "A second victim is a healthcare worker who is traumatized by an error or adverse patient event in which they were involved; such individuals often feel intense guilt, sorrow, and anxiety and may show signs similar to post-traumatic stress disorder. Many hospitals have developed internal programs to identify, console, and advocate for them.",
+      "ref": "s2-2-5-just-culture"
+    },
+    {
+      "id": "NIS2-040",
+      "kind": "management",
+      "topic": "Safety Culture",
+      "stem": "After a technologist who followed protocol files a safety report about a contrast extravasation, a manager proposes using the report to begin disciplinary proceedings against her. What does the study guide recommend?",
+      "options": [
+        "Focus on the patient, the event, and the processes and systems",
+        "Proceed with discipline, because the event caused patient harm",
+        "Delete the report to protect the technologist from consequences",
+        "Require the technologist to self-report to her licensing board"
+      ],
+      "answer": 0,
+      "explain": "In a safety-reporting system the primary focus is on the patient, the event, and the processes and systems, to identify opportunities for sustainable improvement; the individual should not be the focus unless acting recklessly, and the system should not be used to instigate punitive action. Deleting the report would defeat the purpose of reporting and archiving incidents and near misses.",
+      "ref": "s2-2-5-just-culture"
+    }
+  ]
+}

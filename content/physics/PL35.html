@@ -1,0 +1,101 @@
+<!--title: Patient dose in radiography: AEC, ESAK, KAP and QC-->
+<section><h2 id="s8-4-1">What drives patient dose</h2>
+<p>The dose from one radiograph is small, but radiographs are very common, so habits matter. Three things drive the dose: the size of the patient, what is placed in the beam, and how the automatic exposure control (AEC) is used. The AEC is the part the exam likes.</p>
+
+<h3 id="s8-4-1-1">Patient habitus</h3>
+<p>Thickness drives dose. Soft tissue has a half-value layer of a few centimeters, so every few extra centimeters of patient roughly doubles the entrance air kerma needed for the same detector signal. Large patients also make more scatter and risk saturation with manual technique. Children need tight collimation, because a generous field covers most of a small trunk.</p>
+
+<h3 id="s8-4-1-2">Patient shielding</h3>
+<p>Routine gonadal and fetal shielding is no longer recommended (AAPM 2019; NCRP Statement No. 13, 2021). The dose it saves is negligible, it does not stop internal scatter, and a misplaced shield hides anatomy or, if it lies over the AEC sensor, raises the exposure. This reverses teaching that was current in 2018. Some states still mention shielding in their rules, so the complete exam answer is that routine shielding is not recommended and local rules should be checked.</p>
+
+<h3 id="s8-4-1-3">Using the AEC properly</h3>
+<p>The AEC ends the exposure when its sensors, which sit behind the patient, have received a preset air kerma (Lesson 29). Whatever lies over the sensor therefore decides the exposure. A sensor under lung or air is satisfied early and ends the exposure too soon, which gives a noisy image. A sensor under bone, metal or a lead shield receives too little radiation, and the beam stays on until the sensor is satisfied or the backup stops it. The federal backup limit is 600 mAs (or 60 kWs) above 50 kV.</p>
+<p>Choose the sensors under the anatomy of interest, center the part over them and keep them fully covered by the irradiated body part. A field collimated off a sensor lets it see too little radiation, so the beam runs long.</p>
+<p>The AEC fixes detector exposure, not patient dose. A higher kV reaches the same detector exposure with fewer mAs and a lower patient dose.</p>
+<p>Most portable and free-detector work has no AEC. Dose then depends on a measured thickness, the correct SID and a good technique chart. Overestimating the patient's size by one step can double the exposure and saturate the panel.</p>
+<p class="callout"><strong>What they ask.</strong> The AEC sensor sits behind the patient and controls detector exposure, not patient dose. Lead, metal or bone over the sensor makes the exposure run long, possibly to the 600 mAs backup. Lung or air over the sensor ends it early.</p>
+</section>
+
+<section><h2 id="s8-4-2">Dose quantities and indicators</h2>
+<p>Radiography has several dose numbers, and each answers a different question. The exam checks that you know which is which, and it expects you to calculate the first one.</p>
+
+<h3 id="s8-4-2-1">Entrance skin air kerma</h3>
+<p><strong>Incident air kerma</strong> is measured free in air at the point where the beam enters the skin. <strong>Entrance skin air kerma (ESAK)</strong> adds the radiation scattered back out of the patient: ESAK = incident air kerma × backscatter factor (BSF). The BSF grows with beam HVL and field size. In diagnostic and interventional radiology it is typically 1.2–1.6, and about 1.35 is a common single value for radiography.</p>
+<p>The calculation has three steps: tube output times mAs, an inverse-square correction to the skin distance, and then backscatter. Suppose a tube gives 0.05 mGy/mAs at 100 cm, and an AP abdomen uses 20 mAs with the skin 73 cm from the focus. Incident air kerma = 0.05 × 20 × (100/73)<sup>2</sup> ≈ 1.9 mGy. With a backscatter factor of 1.35, ESAK ≈ 2.5 mGy. The wrong options on the exam are the answers you get by skipping the inverse-square step or the backscatter factor.</p>
+<p>ESAK predicts skin dose. That matters for tissue reactions in fluoroscopy (Lesson 46), but in radiography it is far below any threshold, and it says nothing about deeper organs.</p>
+
+<h3 id="s8-4-2-2">Kerma-area product</h3>
+<p>The <strong>kerma-area product (KAP)</strong> is air kerma times beam area, in Gy·cm<sup>2</sup>, and it is measured by a chamber on the collimator. Kerma falls as 1/d<sup>2</sup> while beam area grows as d<sup>2</sup>, so KAP is the same at any distance. In the abdomen example, the air kerma at 100 cm is 1.0 mGy, and over a 35 × 43 cm field there (1,505 cm<sup>2</sup>) that gives about 1.5 Gy·cm<sup>2</sup>. The 1.9 mGy at the skin, over the roughly 800 cm<sup>2</sup> field at that distance, gives the same.</p>
+<p>KAP falls with field area. Collimating each side to three-quarters cuts KAP by 44%. Collimating a 35 × 43 cm field to 17.5 × 21.5 cm halves each side, so the area and the KAP fall to 25% while the air kerma on the axis is unchanged. KAP tracks stochastic risk better than ESAK does, because it reflects how much tissue is irradiated.</p>
+
+<h3 id="s8-4-2-3">Effective dose</h3>
+<p>Effective dose (Lesson 7) weights organ doses by tissue sensitivity. It describes a reference population, not an individual. Common radiographs range from about 0.001 mSv for an extremity to 1.5 mSv for a lumbar spine. A PA chest equals a few days of US natural background, which is about 3 mSv a year (Lesson 23).</p>
+
+<h3 id="s8-4-2-4">Exposure index and deviation index</h3>
+<p>EI and DI (Lesson 33) describe <strong>detector</strong> exposure, not patient dose. A large patient needs far more entrance kerma for the same EI. They remain the best routine flag for technique errors, but they depend on correct field recognition and they drift with beam quality.</p>
+
+<h3 id="s8-4-2-5">Diagnostic reference levels</h3>
+<p>A <strong>diagnostic reference level (DRL)</strong> is the 75th percentile of facility median doses for a standard exam, and the <strong>achievable dose</strong> is the 50th percentile (Lesson 24). They trigger a review. They are never limits, and they are never applied to one patient. If a facility's median incident air kerma for an AP abdomen on a standard phantom is 4.0 mGy and the US DRL is 3.4 mGy, the facility reviews its technique and equipment. No limit has been broken, and no patient is reported. US radiography DRLs are given as incident air kerma on phantoms and date from 1998–2002 surveys, so current doses are probably lower.</p>
+
+<h3 id="s8-4-2-6">Typical values</h3>
+<p>The effective dose column of <a class="xref" href="#x-phy16-t2">Table 35.1</a> is worth memorizing, because these numbers turn up as straight recall.</p>
+
+<figure class="tbl" id="x-phy16-t2"><figcaption><b class="cap-label">Table 35.1.</b> <span class="cap-title">Typical doses in radiography</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Exam</th><th>Adult effective dose (mSv)</th><th>Conceptus dose (mGy)</th><th>US DRL (mGy)</th></tr></thead>
+<tbody>
+<tr><td>Extremity</td><td>0.001</td><td>&lt; 0.001</td><td>–</td></tr>
+<tr><td>Chest PA</td><td>0.02</td><td>–</td><td>0.15</td></tr>
+<tr><td>Chest PA and lateral</td><td>0.1</td><td>0.0005–0.01</td><td>–</td></tr>
+<tr><td>Cervical spine</td><td>0.2</td><td>&lt; 0.001</td><td>–</td></tr>
+<tr><td>Lumbar spine</td><td>1.5</td><td>1.0–10</td><td>4.2 (AP)</td></tr>
+<tr><td>Abdomen (AP)</td><td>0.7</td><td>0.1–3.0</td><td>3.4</td></tr>
+<tr><td>Pelvis</td><td>0.6</td><td>–</td><td>–</td></tr>
+<tr><td>Child chest</td><td>About 0.01–0.02</td><td>–</td><td>0.12 grid; 0.06 no grid</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>The child chest value is a median per exam. DRLs are incident air kerma on a phantom.</p></div>
+</figure>
+
+<p>The table carries three lessons. First, an abdomen or lumbar spine study costs roughly 35–75 times a PA chest: 1.5 mSv for a lumbar spine against 0.02 mSv is about 75. A factor of 1,000 is closer to the ratio between a lumbar spine and an extremity. Second, a child's chest radiograph is of the same order as an adult's, but children's organs are more sensitive, so collimation and size-based technique matter most for them.</p>
+<p>Third, even direct abdominal or lumbar views keep the conceptus far below the 50 mGy under which no deterministic effect is expected (Lesson 28). A single AP abdomen gives the conceptus about 0.1–3.0 mGy. Radiographs that do not include the abdomen or pelvis (chest, extremities, head and neck) need no pregnancy screening under the ACR–SPR practice parameter.</p>
+<p class="callout"><strong>What they ask.</strong> Extremity 0.001 mSv, PA chest 0.02, PA and lateral chest 0.1, abdomen 0.7, lumbar spine 1.5 mSv. KAP is independent of distance, and collimation cuts scatter and KAP together. A DRL is the 75th percentile and triggers a review, not a penalty.</p>
+</section>
+
+<section><h2 id="s8-4-3">Quality assurance and quality control</h2>
+<p>This is the low-yield end of the lesson, so it is short. Digital systems drift rather than fail, which is why QC watches the data continuously.</p>
+<p>The <strong>reject rate</strong> is rejected images over all acquisitions, sorted by reason, room, exam and technologist. AAPM TG-151 suggested a target of 8%, with investigation above 10% or below 5%. For pediatric clinics the target is 5% and the upper level is 7%. A very low rate is not good news, because it suggests that rejects are going unrecorded or that poor images are being accepted. AAPM TG-305 (2023) standardized the data fields and reasons so that reject rates can be compared across vendors.</p>
+<p>EIs from all units are reviewed the same way, by exam, room and technologist. A shifted mean DI points to a technique or calibration change, and a wide spread points to inconsistent practice. The physicist checks that the indicated EI matches the measured detector air kerma.</p>
+<p>Three people share the work. The <strong>medical physicist</strong> does acceptance and periodic testing (output, beam quality, collimation, AEC, detector response, EI accuracy, artifacts), helps set technique charts and EI targets, and reviews the QC data. <strong>QC technologists</strong> clean detectors, run calibrations and flat-field checks, and collect the reject and EI data. The <strong>supervising radiologist</strong> sets the image-quality expectations and makes sure problems are fixed. Eventually that is you.</p>
+<p>No federal rule requires accreditation of general radiography. Mammography needs it under MQSA, and Medicare requires it for outpatient CT, MRI, nuclear medicine and PET billed under the physician fee schedule (MIPPA), but not for radiographs.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The FDA regulates manufacturers and the states regulate users. FDA equipment rules include a minimum HVL of 2.9 mm Al at 80 kV (units made since June 2006), reproducibility with CV ≤ 0.05, light and x-ray field edges within 2% of SID, positive beam limitation within 3% of SID in either dimension (4% summed), the AEC backup of 600 mAs, and at least 30 cm source-to-skin distance for mobile units. States handle equipment registration, operator credentials, shielding review, and inspections and physicist surveys at intervals they set.</p>
+</section>
+
+<section><h2 id="pl35-key">If you remember nothing else</h2>
+<ul>
+<li>Routine gonadal and fetal shielding is no longer recommended (AAPM 2019, NCRP 2021), although some state rules still mention it.</li>
+<li>The AEC controls detector exposure and not patient dose, and anything dense over its sensor makes the exposure run long, up to the 600 mAs backup.</li>
+<li>ESAK = incident air kerma × backscatter factor, after an inverse-square correction to the skin distance.</li>
+<li>KAP is independent of distance, falls with field area, and tracks stochastic risk better than ESAK.</li>
+<li>EI and DI describe detector exposure, not patient dose.</li>
+<li>A DRL is the 75th percentile of facility medians and triggers a review; it is not a limit.</li>
+<li>Typical effective doses are 0.001 mSv for an extremity, 0.02 for a PA chest, 0.7 for an abdomen and 1.5 for a lumbar spine, and an abdominal radiograph gives the conceptus about 0.1–3.0 mGy, far below 50 mGy.</li>
+<li>The reject-rate target is 8% (5% for pediatric clinics), and a very low rate suggests unrecorded rejects or poor images being accepted.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl35-refs">Sources</h2>
+<ol>
+<li>American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (approved April 2019; PS 8-A). https://www.aapm.org/org/policies/details.asp?id=2552</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography (2021). https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment. https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li>Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li>International Commission on Radiological Protection. ICRP Publication 117: Radiological protection in fluoroscopically guided procedures performed outside the imaging department. Ann ICRP 2010;40(6). Backscatter factor summarized at https://icrpaedia.org/Backscatter_factor</li>
+<li>Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li>Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. doi:10.1118/1.3121505</li>
+<li>Dave JK, Jones AK, Fisher R, et al. Current state of practice regarding digital radiography exposure indicators and deviation indices: report of AAPM Imaging Physics Committee Task Group 232. Med Phys 2018;45(11). doi:10.1002/mp.13212</li>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Pediatric Radiology. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-Ray Imaging (revised 2023). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li>Afroz S, Østerås BH, Thevathas US, Dohlen G, et al. Use of ionizing radiation in a Norwegian cohort of children with congenital heart disease: imaging frequency and radiation dose for the HARMONIC study. Pediatr Radiol 2023;53(12):2502–2514. doi:10.1007/s00247-023-05774-8</li>
+<li>American College of Obstetricians and Gynecologists. Committee Opinion No. 723: Guidelines for diagnostic imaging during pregnancy and lactation. Obstet Gynecol 2017;130(4):e210–e216. doi:10.1097/AOG.0000000000002355</li>
+<li>American College of Radiology, Society for Pediatric Radiology. ACR–SPR Practice Parameter for Imaging Pregnant or Potentially Pregnant Patients with Ionizing Radiation (revised 2023). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=23</li>
+<li>Jones AK, Heintz P, Geiser W, et al. Ongoing quality control in digital radiography: report of AAPM Imaging Physics Committee Task Group 151. Med Phys 2015;42(11):6658–6670. doi:10.1118/1.4932623</li>
+<li>Little K, Reiser I, Apgar B, et al. AAPM task group report 305: guidance for standardization of vendor-neutral reject analysis in radiography. J Appl Clin Med Phys 2023;24(5):e13938. doi:10.1002/acm2.13938</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30, Diagnostic x-ray systems and their major components. https://www.ecfr.gov/current/title-21/section-1020.30</li>
+</ol></section>

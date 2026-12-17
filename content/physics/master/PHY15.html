@@ -1,0 +1,208 @@
+<section><h2 id="s8-2">8.2 Effective Use</h2>
+<p>Chapter 14 assembled the radiographic system; this chapter is about running it well. For each body part and patient you choose a receptor setup, grid, distance, kV and exposure control, and every choice trades image quality against dose. Expect calculations on magnification, Bucky factor and grid cutoff, and scenarios about portables, AEC and when to leave the grid out. Image quality metrics, artifacts and dose indicators are in Chapter 16.</p>
+
+<section><h3 id="s8-2-1">8.2.1 Applications</h3>
+<p>Every projection balances <strong>contrast</strong> for the structures in question, enough photons for acceptable <strong>noise</strong>, <strong>sharpness</strong> (small focal spot, short exposure, little magnification) and the lowest <strong>dose</strong> that meets the task. Regions differ in thickness, in the attenuation range inside one field, and in motion, so each has its own recipe (<a class="xref" href="#x-phy15-t1">Table 15.1</a>).</p>
+<figure class="tbl" id="x-phy15-t1"><figcaption><b class="cap-label">Table 15.1.</b> <span class="cap-title">Typical adult setup by region and typical effective dose</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Region</th><th>kV</th><th>Grid</th><th>SID and receptor</th><th>Effective dose (mSv)</th></tr></thead>
+<tbody>
+<tr><td>Skull, facial bones</td><td>≈70–85</td><td>Yes</td><td>100 cm, Bucky, AEC</td><td>Skull 0.1</td></tr>
+<tr><td>Chest, PA and lateral</td><td>120–150</td><td>≥10:1 (12:1 preferred) or air gap</td><td>≥180 cm, wall stand, AEC</td><td>PA 0.02; PA + lateral 0.1</td></tr>
+<tr><td>Abdomen, pelvis</td><td>≈70–85</td><td>Yes, 10:1–12:1</td><td>100 cm, table Bucky, AEC</td><td>Abdomen 0.7; pelvis 0.6</td></tr>
+<tr><td>Spine</td><td>≈70–85</td><td>Yes (lateral cervical often air gap)</td><td>100 cm; lateral cervical 150–180 cm</td><td>Cervical 0.2; thoracic 1.0; lumbar 1.5</td></tr>
+<tr><td>Hand, wrist, foot, ankle</td><td>≈50–65</td><td>No</td><td>100 cm, tabletop, manual</td><td>0.001</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Chest from the ACR–SPR–STR practice parameter (<a class="xref" href="#ref-3">3</a>); other kV ranges are customary textbook values (<a class="xref" href="#ref-14">14</a>); effective doses from Mettler et al (<a class="xref" href="#ref-13">13</a>). Local charts differ.</p></div>
+</figure>
+
+<h4 id="s8-2-1-1">8.2.1.1 Head/Neck</h4>
+<p>CT has replaced most skull radiography for trauma, but skull, facial bone, shunt and soft-tissue neck views remain, and the skull is part of every pediatric skeletal survey. The skull is thick and bony, imaged with a grid at moderate kV. A PA skull puts the orbits against the detector, so the lenses receive exit rather than entrance dose and the orbits are magnified less.</p>
+<p>In the lateral cervical spine, the shoulders hold the neck 10 cm or more from the detector. A longer SID (150–180 cm) cuts the magnification, and the patient-to-detector gap acts as an <strong>air gap</strong> that lets much scatter miss the detector, so this view is often taken without a grid.</p>
+
+<h4 id="s8-2-1-2">8.2.1.2 Chest</h4>
+<p>The chest has the widest attenuation range of any routine view: air-filled lung beside a dense mediastinum. The ACR–SPR–STR practice parameter (revised 2022) recommends <strong>120–150 kVp</strong>, scatter rejection at least equal to a 10:1 grid (12:1 preferred), a PA exposure time of no more than 40 ms, an SID of at least 72 in (about 180 cm) for upright views, and a 0.6–1.2 mm focal spot (<a class="xref" href="#ref-3">3</a>). High kV compresses subject contrast so lung and mediastinum both fit the useful signal range and ribs obscure less lung; the large, high-kV field needs a high-ratio grid; the short time freezes cardiac motion; and the long SID with a PA projection keeps the anterior heart close to the detector.</p>
+<p><a class="xref" href="#x-phy15-d4">Figure 15.1a</a> works the numbers. In a PA view at 180 cm, the heart sits about 8 cm from the detector: M = 180/172 = 1.05. In a supine AP portable at 100 cm it sits about 16 cm away: M = 100/84 = 1.19. A 13 cm heart projects at 13.6 cm on the PA view and 15.5 cm on the portable, 14% wider. The left lateral view puts the heart nearer the detector for the same reason. Dual-energy subtraction, bone suppression and tomosynthesis attack the remaining problem of overlying ribs (<a class="xref" href="#ref-3">3</a>).</p>
+<figure class="fig" id="x-phy15-d4"><img src="/physics/img/PHY15-d4.svg" width="880" height="470" alt="Left: ray diagrams of the heart projected at 180 cm PA and 100 cm AP portable with magnifications 1.05 and 1.19. Right: bar chart of relative mAs, entrance air kerma and detector air kerma at 100 and 180 cm SID under AEC"><figcaption><b class="cap-label">Figure 15.1.</b> <span class="cap-p"><strong>Geometry sets magnification and entrance dose.</strong> (a) A PA view at long SID magnifies the anterior heart least; a supine AP portable at short SID magnifies it 14% more. (b) Under AEC, moving from 100 to 180 cm keeps the detector air kerma, needs 3.24 times the mAs, yet lowers entrance air kerma by about a quarter.</span></figcaption></figure>
+<p class="callout"><strong>Exam point.</strong> Magnification M = SID/SOD. The heart looks larger on an AP than on a PA chest because it is farther from the detector, not because of scatter or focal spot size.</p>
+
+<h4 id="s8-2-1-3">8.2.1.3 Abdomen/Pelvis</h4>
+<p>The adult abdomen is 20–30 cm of soft tissue with little intrinsic contrast. It is imaged at about 70–85 kV, always with a grid in adults, at 100 cm in the table Bucky under AEC. Iodinated studies favor 70–80 kV, near the 33 keV iodine K-edge; barium studies use 100–120 kV to see through the dense column. Each extra 3–4 cm of tissue is roughly one half-value layer, so the mAs about doubles (Chapter 5). The ACR reference level for an AP abdomen (22 cm phantom) is 3.4 mGy incident air kerma, with an achievable dose of 2.4 mGy (<a class="xref" href="#ref-12">12</a>). Collimation is the protective tool; routine gonadal and fetal shielding is no longer recommended (AAPM 2019, NCRP 2021) because shields hide anatomy, do not stop internal scatter and drive the AEC up when they cover a chamber (<a class="xref" href="#ref-11">11</a>).</p>
+
+<h4 id="s8-2-1-4">8.2.1.4 Spinal</h4>
+<p>A lateral lumbar view must penetrate the thick lumbosacral junction without burning out the upper levels, and the thoracic spine runs from the thin upper chest to the thick thoracolumbar region. Wedge filters, putting the thicker end under the cathode side of the beam (heel effect, Chapter 16) and equalization processing all help. A lumbar spine series is about 1.5 mSv (<a class="xref" href="#ref-13">13</a>); the reference level for an AP lumbosacral view is 4.2 mGy (<a class="xref" href="#ref-12">12</a>).</p>
+<p><strong>Scoliosis</strong> films are repeated through adolescence, often in girls with developing breasts. Projection matters most: in a pediatric phantom, breast surface dose in the PA view was 0.15–0.34 times that in the AP view (<a class="xref" href="#ref-8">8</a>). Long-length images are stitched from several exposures or made with slot-scanning systems, which lower scatter and dose (<a class="xref" href="#ref-5">5</a>).</p>
+
+<h4 id="s8-2-1-5">8.2.1.5 Extremities</h4>
+<p>Hands, wrists and feet are thin, produce little scatter and need no grid. The part lies on the detector on the tabletop, so OID is near zero. Low kV (about 50–65) maximizes bone and soft-tissue contrast, and the low mAs allows the small focal spot for trabecular detail and hairline fractures. The part cannot cover an AEC chamber, so technique is manual. Effective dose is about 0.001 mSv (<a class="xref" href="#ref-13">13</a>). Thick parts (shoulder, femur, a large knee) behave like the trunk and go in the Bucky with a grid.</p>
+
+<h4 id="s8-2-1-6">8.2.1.6 Adult/Pediatric/Neonatal</h4>
+<ul>
+<li><strong>Less scatter.</strong> Thin bodies and small fields lower the scatter-to-primary ratio, so a grid often costs more than it repays. The ACR says to avoid grids in children less than 10–12 cm thick (<a class="xref" href="#ref-4">4</a>); phantom work puts the threshold at 5–12 cm depending on field of view and detector, and advises deciding by thickness and field size, not age (<a class="xref" href="#ref-6">6</a>). The ACR reference levels for a pediatric PA chest are 0.12 mGy with a grid and 0.06 mGy without (<a class="xref" href="#ref-12">12</a>).</li>
+<li><strong>More motion.</strong> Portable units should achieve exposure times of about 30 ms for newborns and infants (<a class="xref" href="#ref-4">4</a>), so mA is high; immobilize when needed.</li>
+<li><strong>Unreliable AEC.</strong> Small anatomy may only partly cover a chamber and end the exposure early; size-based manual technique is the norm (<a class="xref" href="#ref-5">5</a>).</li>
+<li><strong>Added filtration</strong> of 0.1 mm Cu or more lowers entrance skin air kerma (<a class="xref" href="#ref-5">5</a>).</li>
+</ul>
+<p>Neonates are imaged with portables in the incubator. Poor NICU collimation can double the exposure, so a chest request should not include the abdomen below the costophrenic sulci unless both are ordered (<a class="xref" href="#ref-4">4</a>). A magnification view of the neonatal airway needs the smallest focal spot.</p>
+</section>
+
+<section><h3 id="s8-2-2">8.2.2 Acquisition Modes</h3>
+<h4 id="s8-2-2-1">8.2.2.1 Stationary vs. Portable</h4>
+<p>A <strong>stationary room</strong> has a high-power generator, a tube that locks into detents centered on the Bucky or wall stand, matched grids, AEC, fixed SIDs and shielded walls: reproducible geometry and technique. A <strong>portable unit</strong> trades all of that for access:</p>
+<ul>
+<li><strong>Less power.</strong> The battery-powered generator gives longer exposures; the ACR expects portable units to keep exposure times to about 100 ms for adults (<a class="xref" href="#ref-4">4</a>).</li>
+<li><strong>Variable geometry.</strong> SID and angle are set by eye, often near 100 cm; the ACR asks for 40–72 in, as close to 72 in as possible for upright patients (<a class="xref" href="#ref-4">4</a>). Air–fluid levels show only with a horizontal beam.</li>
+<li><strong>Uncertain grid alignment.</strong> Any tilt or decentering cuts off primary, so portables use 6:1–8:1 grids, no grid, or software scatter correction. Without a grid the ACR suggests 70–100 kV for adults; above 100 kV, use a grid (<a class="xref" href="#ref-4">4</a>).</li>
+<li><strong>Manual technique.</strong> With no AEC behind a free detector, the chart needs the measured thickness and the actual SID (<a class="xref" href="#ref-2">2</a>).</li>
+<li><strong>Minimum source-to-skin distance</strong> of 30 cm, required of mobile units by the FDA (<a class="xref" href="#ref-9">9</a>).</li>
+</ul>
+<p>Scatter falls with the inverse square of distance. For typical portable chest techniques, measured scatter was about 0.2–0.3 μGy at 1 m and below 0.1 μGy at 2 m (<a class="xref" href="#ref-7">7</a>), so neighboring patients need not be moved. Staff stand about 2 m (6 ft) away and out of the beam; the Medicare rule for portable x-ray suppliers requires an exposure switch that allows this (<a class="xref" href="#ref-10">10</a>).</p>
+
+<h4 id="s8-2-2-2">8.2.2.2 Bucky, Wall Stand, Free Cassette and Tabletop</h4>
+<p>The <strong>Bucky</strong> is the tray under the tabletop or in the wall stand that holds grid, AEC chambers and detector aligned with the tube. The <strong>free cassette</strong> is now usually a wireless flat panel used outside any holder (<a class="xref" href="#ref-2">2</a>). <a class="xref" href="#x-phy15-t2">Table 15.2</a> compares the setups.</p>
+<figure class="tbl" id="x-phy15-t2"><figcaption><b class="cap-label">Table 15.2.</b> <span class="cap-title">Receptor setups compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Setup</th><th>Grid</th><th>AEC</th><th>Typical SID</th><th>Used for</th><th>Main pitfalls</th></tr></thead>
+<tbody>
+<tr><td>Table Bucky</td><td>Moving or fixed, focused ≈100 cm</td><td>Yes</td><td>100 cm</td><td>Abdomen, pelvis, spine, skull, large joints</td><td>Table adds OID; wrong AEC cell</td></tr>
+<tr><td>Wall stand</td><td>Focused 180 cm (or interchangeable)</td><td>Yes</td><td>180 cm chest</td><td>Upright chest, abdomen, spine</td><td>SID not matched to grid focus</td></tr>
+<tr><td>Free detector</td><td>Clip-on stationary, or none</td><td>Usually no</td><td>Set by eye</td><td>Portables, cross-table, stretcher, weight-bearing</td><td>Cutoff, backscatter, drops, technique errors</td></tr>
+<tr><td>Tabletop</td><td>None</td><td>No</td><td>100 cm</td><td>Hands, wrists, feet, small children</td><td>Scatter if the part is thick</td></tr>
+</tbody></table></div>
+</figure>
+<p>The free detector is the most error-prone mode: the tube-to-detector angle is unknown, a clip-on grid must be centered and perpendicular, and the beam often spills past the panel. Radiation scattered behind the panel can then image its electronics onto the radiograph (<a class="xref" href="#x-phy15-p1">Figure 15.2</a>); the cure is a field kept within the detector, tight collimation and, if needed, lead behind it (<a class="xref" href="#ref-2">2</a>). Tabletop work gives the shortest OID and sharpest image; the table Bucky adds a few centimeters of tabletop and grid, acceptable where the grid is essential.</p>
+<figure class="fig" id="x-phy15-p1"><img src="/api/img?k=phys/PHY15-p1.webp" width="1000" height="399" alt="Three panels: a portable hip radiograph with faint circuit-board shadows, a radiograph of the detector electronics, and the hip image with matching features outlined in yellow"><figcaption><b class="cap-label">Figure 15.2.</b> <span class="cap-p"><strong>Backscatter in free-detector imaging.</strong> (a, left) Portable hip radiograph with a faint superimposed pattern. (b, middle) The detector exposed upside down shows its circuit boards. (c, right) Matching features outlined in yellow. Large patients, open collimation and beams not fully intercepted by the panel make this likelier. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 5.</span></span></figcaption></figure>
+
+<h4 id="s8-2-2-3">8.2.2.3 Manual vs. AEC Technique</h4>
+<p>An AEC ends the exposure when the chambers behind the grid reach a preset air kerma; the operator still sets kV (Chapter 5). It works when the anatomy fully covers the selected chamber and nothing much denser or lighter than tissue lies over it. Use it for trunk exams in the Bucky or wall stand. Use <strong>manual, size-based technique</strong> for extremities, portables, free-detector and cross-table views, small children, fields smaller than the chamber, and hardware or prostheses over a chamber (<a class="xref" href="#ref-5">5</a>).</p>
+<p>Because AEC holds the <em>detector</em> dose constant, patient dose follows:</p>
+<ul>
+<li><strong>Adding a grid</strong> raises patient dose by about the Bucky factor, automatically.</li>
+<li><strong>Raising kV</strong> lowers mAs more than tube output rises, so entrance dose falls.</li>
+<li><strong>Increasing SID</strong> keeps detector dose and noise. For a 24 cm chest with the detector 4 cm behind it, 100 → 180 cm needs (180/100)² = 3.24 times the mAs, but the skin moves from 72 to 152 cm from the source, so entrance air kerma changes by (180/152)² ÷ (100/72)² ≈ 0.73 (<a class="xref" href="#x-phy15-d4">Figure 15.1b</a>). Magnification and focal spot blur fall; exposure time rises.</li>
+</ul>
+<p class="callout"><strong>Exam point.</strong> Under AEC, a longer SID gives the same detector dose and noise, less magnification and blur, a lower entrance skin dose and a longer exposure time.</p>
+</section>
+
+<section><h3 id="s8-2-3">8.2.3 Scatter and Scatter Reduction</h3>
+<h4 id="s8-2-3-1">8.2.3.1 Scatter-to-Primary Ratio</h4>
+<p>At radiographic energies most interactions in soft tissue are Compton scatters. <strong>Primary</strong> photons cross the patient without interacting and carry the image; <strong>scattered</strong> photons arrive from the whole irradiated volume as a nearly featureless haze. The <strong>scatter-to-primary ratio</strong> (SPR) is S/P at the detector.</p>
+<p>Scatter adds equally to an object and its background, so contrast falls by the factor 1/(1 + SPR) (<a class="xref" href="#x-phy15-d3">Figure 15.3a</a>): half is lost at SPR 1, 80% at SPR 4. Processing can stretch displayed contrast back, but not remove the quantum noise scatter adds, so contrast-to-noise stays degraded.</p>
+<figure class="fig" id="x-phy15-d3"><img src="/physics/img/PHY15-d3.svg" width="880" height="516" alt="Left: curve of contrast retained versus scatter-to-primary ratio with points at 4 and 0.46. Right: stacked bars of primary and scatter entering and leaving a 12:1 grid"><figcaption><b class="cap-label">Figure 15.3.</b> <span class="cap-p"><strong>Scatter, contrast and the grid's price.</strong> (a) Contrast falls as 1/(1 + S/P). (b) In this illustrative example a 12:1 grid passes 70% of primary but 8% of scatter, cutting S/P from 4 to 0.46; the detector gets one fifth of the incident radiation, so the mAs must rise about fivefold.</span></figcaption></figure>
+<p>SPR depends on:</p>
+<ul>
+<li><strong>Thickness</strong>, strongly. Thick trunks without a grid reach SPRs of several; thin extremities stay well below 1 (<a class="xref" href="#ref-15">15</a>).</li>
+<li><strong>Field size</strong>, strongly. The irradiated volume is the scatter source; SPR climbs as the field opens, then levels off for very large fields.</li>
+<li><strong>kV</strong>, weakly. In pediatric phantoms SPR depended strongly on field of view and only weakly on kVp (<a class="xref" href="#ref-6">6</a>). Higher kV mainly costs subject contrast.</li>
+<li><strong>Air gap.</strong> Scatter leaves at wide angles, so a detector farther away intercepts less of it.</li>
+</ul>
+<p class="callout"><strong>Exam point.</strong> Collimation and part thickness control how much scatter is produced; grids and air gaps control how much reaches the detector. Lowering mA or changing grid ratio does not change scatter production.</p>
+
+<h4 id="s8-2-3-2">8.2.3.2 Anti-Scatter Grid</h4>
+<p>A grid is a stack of thin lead strips separated by aluminum or carbon-fiber interspace. In a <strong>focused grid</strong> the strips point at the focal spot, so primary travels along the interspaces while oblique scatter runs into lead (<a class="xref" href="#x-phy15-d1">Figure 15.4</a>). Scatter travelling nearly parallel to the primary still passes.</p>
+<figure class="fig" id="x-phy15-d1"><img src="/physics/img/PHY15-d1.svg" width="860" height="490" alt="Cross-section of a focused grid with lead strips angled toward the focal spot, primary rays passing through interspaces and oblique scatter absorbed, plus a magnified pair of strips showing height h, gap D and acceptance angle theta"><figcaption><b class="cap-label">Figure 15.4.</b> <span class="cap-p"><strong>How a grid separates primary from scatter.</strong> (a) Strips aimed at the focal spot pass primary; steeply angled scatter is absorbed, near-vertical scatter is not. (b) The ratio r = h/D sets the steepest path that can pass: about 9.5° for 6:1 and 4.8° for 12:1.</span></figcaption></figure>
+<p>Performance is described by transmissions: T<sub>p</sub> for primary (the strips block part of it), T<sub>s</sub> for scatter and T<sub>t</sub> for the total. From them come the <strong>Bucky factor</strong> B = 1/T<sub>t</sub>, the factor by which exposure and patient dose must rise; the <strong>contrast improvement factor</strong> K = T<sub>p</sub>/T<sub>t</sub>; and the <strong>selectivity</strong> Σ = T<sub>p</sub>/T<sub>s</sub>.</p>
+<p>A worked example (<a class="xref" href="#x-phy15-d3">Figure 15.3b</a>): a thick trunk sends P = 1 and S = 4 into a 12:1 grid with T<sub>p</sub> = 0.70 and T<sub>s</sub> = 0.08. Out come 0.70 primary and 0.32 scatter, 1.02 of 5 incident, so T<sub>t</sub> ≈ 0.20 and B ≈ 4.9. SPR falls from 4 to 0.46, contrast rises from 20% to 69% of its scatter-free value (K ≈ 3.4), and Σ = 8.75. About five times the dose buys more than three times the contrast.</p>
+<p><strong>Moving and stationary grids.</strong> A reciprocating Bucky grid blurs its strips out. Stationary grids need a high strip frequency (the ACR asks for at least 103 lines per inch, about 40 per cm) (<a class="xref" href="#ref-3">3</a>). A frequency close to the pixel sampling frequency produces moiré, and grid-line suppression software works only for the frequency it was built for (<a class="xref" href="#ref-2">2</a>) (Chapter 16).</p>
+<p><strong>Alternatives.</strong> An air gap with a long SID (lateral cervical spine, magnification views) rejects scatter without a grid. Slot-scanning systems irradiate a narrow fan matched to a moving detector, so little scatter forms (<a class="xref" href="#ref-1">1</a>). Several vendors now offer <strong>software scatter correction</strong> ("virtual" or "simulated" grids) that estimates scatter from the image and subtracts it; the ACR asks each facility to set a policy on grids or software correction with its medical physicist (<a class="xref" href="#ref-5">5</a>). Software restores contrast but not the noise scatter adds. One group found vendor charts cut mAs by only 0–35% from gridded technique, when about 75% would have kept detector exposure equal; detector targets rose, and oversized manual techniques saturated the detector (<a class="xref" href="#x-phy15-p2">Figure 15.5</a>) (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy15-p2"><img src="/api/img?k=phys/PHY15-p2.webp" width="1000" height="435" alt="Two abdominal radiographs: a portable pelvis whose lower part, including the femurs, is replaced by a featureless gray area, and an upper abdomen with a clipped black region at the right hemidiaphragm marked by an arrow"><figcaption><b class="cap-label">Figure 15.5.</b> <span class="cap-p"><strong>Detector saturation with simulated-grid imaging.</strong> Both images used software scatter correction and a manual technique one size step too large. (a, left) Portable abdomen at about twice the recommended exposure: the femurs and surrounding soft tissue are lost. (b, right) About 40% too much: clipping at the right hemidiaphragm (arrow). Processing could not recover either. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 6.</span></span></figcaption></figure>
+</section>
+
+<section><h3 id="s8-2-4">8.2.4 System Setup and Patient Positioning</h3>
+<h4 id="s8-2-4-1">8.2.4.1 Collimation, Light Field and FOV</h4>
+<p>Collimate to the anatomy needed, with all four field edges visible. By federal rule the light field must match the x-ray field within 2% of the SID; positive beam limitation keeps the x-ray field within 3% of the SID of the receptor size in either dimension (4% summed) (<a class="xref" href="#ref-9">9</a>) (Chapter 5).</p>
+<p>Tighter collimation lowers kerma-area product and effective dose, lowers scatter and raises contrast, and helps processing. Software finds the collimated borders and builds the gray-scale histogram and exposure index from the pixels inside; when it misreads them or includes raw beam, the image is rendered wrongly and the exposure index is off, usually fixable by reshuttering and reprocessing rather than a repeat (<a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-5">5</a>). <strong>Electronic collimation</strong> after exposure removes no dose and must never hide anatomy or a field opened too wide (<a class="xref" href="#ref-5">5</a>). In a neonate, opening a chest field to include the abdomen roughly doubles the irradiated area, which is why the ACR counts poor NICU collimation as a doubling of exposure (<a class="xref" href="#ref-4">4</a>).</p>
+
+<h4 id="s8-2-4-2">8.2.4.2 Positioning: Dose and Image Quality</h4>
+<ul>
+<li><strong>Exit side for sensitive organs.</strong> Entrance dose far exceeds exit dose in a trunk: PA chest and scoliosis views for breast, PA skull for lens (<a class="xref" href="#ref-8">8</a>).</li>
+<li><strong>Anatomy against the detector.</strong> M = SID/SOD, and focal spot blur grows with (M − 1), so a structure far from the detector is larger and blurrier.</li>
+<li><strong>Centering and angle.</strong> A central ray not perpendicular to the anatomy elongates or foreshortens it. Center over the active AEC chambers. Angle the tube only along the grid strips (which run along the table), never across them.</li>
+<li><strong>Motion.</strong> Suspended respiration, immobilization and short exposures; long AEC exposures on large patients invite blur.</li>
+<li><strong>Large patients.</strong> Dose roughly doubles per 3–4 cm. A body wider than the detector may need two overlapping exposures rather than a field opened past the detector.</li>
+<li><strong>Anode orientation.</strong> Thicker anatomy toward the cathode (Chapter 16).</li>
+</ul>
+
+<h4 id="s8-2-4-3">8.2.4.3 Anti-Scatter Grid</h4>
+<p>Grid choice and placement are setup decisions; errors cause <strong>grid cutoff</strong>, loss of primary in the strips.</p>
+
+<h4 id="s8-2-4-3-1">8.2.4.3.1 Grid Ratio</h4>
+<p>Grid ratio r = h/D, strip height over interspace width. A higher ratio narrows the acceptance angle (tan θ = 1/r), passes less scatter and improves contrast, but raises the Bucky factor and tolerates less misalignment. Typical ratios: 4:1–5:1 in mammography, 6:1–8:1 for portables, 10:1–12:1 in table and wall Bucky work, with 40–80 lines per cm (<a class="xref" href="#ref-15">15</a>). <a class="xref" href="#x-phy15-t3">Table 15.3</a> quantifies the trade-off.</p>
+<figure class="tbl" id="x-phy15-t3"><figcaption><b class="cap-label">Table 15.3.</b> <span class="cap-title">Grid ratio: acceptance, dose and alignment tolerance</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Ratio</th><th>Acceptance angle θ</th><th>mAs conversion factor</th><th>Primary lost, 2 cm off center at 100 cm</th><th>Primary lost, 2° tilt across strips</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>5:1</td><td>11.3°</td><td>2</td><td>10%</td><td>17%</td><td>Mammography</td></tr>
+<tr><td>6:1</td><td>9.5°</td><td>3</td><td>12%</td><td>21%</td><td>Portable</td></tr>
+<tr><td>8:1</td><td>7.1°</td><td>4</td><td>16%</td><td>28%</td><td>Portable, general</td></tr>
+<tr><td>12:1</td><td>4.8°</td><td>5</td><td>24%</td><td>42%</td><td>Table and wall Bucky</td></tr>
+<tr><td>16:1</td><td>3.6°</td><td>6</td><td>32%</td><td>56%</td><td>High-kV special use</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Conversion factors are the technologist's rule-of-thumb Bucky factors relative to no grid (<a class="xref" href="#ref-14">14</a>). Cutoff from the idealized geometry in the text (loss ≈ r × misalignment angle), ignoring strip thickness.</p></div>
+</figure>
+
+<h4 id="s8-2-4-3-2">8.2.4.3.2 Focal Distance and SID</h4>
+<p>A focused grid has a <strong>focal distance</strong> f<sub>0</sub> where the planes of its strips converge (for example 100 cm for a table Bucky, 180 cm for a chest stand) and a usable range around it that narrows as the ratio rises. It also has a top side.</p>
+<p>Cutoff follows from one idea: a ray meeting the strips at an angle Δ (radians) from their direction meets a strip shadow h·Δ wide in an interspace D wide, so the fraction of primary lost is about r × Δ (<a class="xref" href="#x-phy15-d2">Figure 15.6</a>).</p>
+<ul>
+<li><strong>Off-distance.</strong> At distance x from center, Δ = x·|1/SID − 1/f<sub>0</sub>|: no loss at the center, growing toward both edges. A 12:1 grid focused at 100 cm and used at 120 cm loses 12 × 10 × (1/100 − 1/120) = 20% of primary 10 cm from center. Used at 180 cm, it loses 91% at 17 cm, which is why a chest stand needs a grid focused at 180 cm.</li>
+<li><strong>Lateral decentering</strong> by b: Δ = b/f<sub>0</sub> everywhere, a uniform 24% loss for a 12:1 grid 2 cm off center at 100 cm. Under AEC the system adds mAs, so the cost appears as dose.</li>
+<li><strong>Off-level</strong> (tilted across the strips by α): uniform loss ≈ r·tan α, 42% for 12:1 at 2°.</li>
+<li><strong>Upside down.</strong> Δ = x(1/SID + 1/f<sub>0</sub>): only a band about 4 cm either side of center survives for a 12:1 grid.</li>
+</ul>
+<figure class="fig" id="x-phy15-d2"><img src="/physics/img/PHY15-d2.svg" width="880" height="480" alt="Graph of relative primary transmission across the field for an aligned grid, 6:1 and 12:1 grids used off-distance, a decentered 12:1 grid and an upside-down 12:1 grid"><figcaption><b class="cap-label">Figure 15.6.</b> <span class="cap-p"><strong>Patterns of grid cutoff (idealized, grids focused at 100 cm).</strong> Off-distance use underexposes both edges, twice as much for 12:1 as for 6:1. Decentering lowers transmission uniformly. An upside-down grid passes only a central band.</span></figcaption></figure>
+<p>Parallel (unfocused) grids cut off the diverging beam at the edges and suit only long SIDs or small fields; crossed grids forbid any tube angle.</p>
+<p class="callout"><strong>Exam point.</strong> Higher ratio: better scatter rejection, more dose, less tolerance. Off-distance cutoff underexposes both edges (they look light and noisy); decentering and tilt reduce exposure uniformly; an upside-down focused grid leaves a central band.</p>
+
+<h4 id="s8-2-4-3-3">8.2.4.3.3 Appropriate Selection</h4>
+<p>Use a grid for parts thicker than about 10–12 cm and above about 60 kV (<a class="xref" href="#ref-15">15</a>); leave it out for hands, feet and small children (<a class="xref" href="#ref-4">4</a>, <a class="xref" href="#ref-6">6</a>). Match the focal distance to the SID (<a class="xref" href="#ref-5">5</a>), the ratio to the alignment you can guarantee (high in locked rooms, low for portables), the frequency to the detector and suppression software, and the strip direction to any tube angle.</p>
+
+<h4 id="s8-2-4-3-4">8.2.4.3.4 Bucky Factor</h4>
+<p>The <strong>Bucky factor</strong> is radiation incident on the grid divided by radiation transmitted, equal to the mAs with the grid divided by the mAs without it for the same detector exposure. Patient dose rises by the same factor. It is typically 3–6, about 4–5 for 12:1 (<a class="xref" href="#ref-15">15</a>), and grows with grid ratio and with incoming scatter, so with thickness, field size and kV.</p>
+<p>With the conversion factors in <a class="xref" href="#x-phy15-t3">Table 15.3</a>: a knee at 4 mAs without a grid needs about 20 mAs with a 12:1 grid; a portable abdomen at 10 mAs with a 6:1 grid needs about 10 × 5/3 ≈ 17 mAs with 12:1. Removing the grid from a thin child roughly halves the dose (<a class="xref" href="#ref-12">12</a>).</p>
+<p class="callout"><strong>Exam point.</strong> Bucky factor = mAs with grid ÷ mAs without = 1/T<sub>t</sub>; larger for higher ratios and thicker patients. Under AEC, inserting a grid raises patient dose by about this factor.</p>
+</section>
+
+<section><h3 id="s8-2-5">8.2.5 Technique Selection</h3>
+<ol>
+<li><strong>kV for the task.</strong> Lower kV raises subject contrast through photoelectric absorption; higher kV penetrates more and lowers dose for the same detector signal (<a class="xref" href="#x-phy15-t1">Table 15.1</a>). Processing restores displayed contrast, so a modest kV increase often lowers dose acceptably, but not for subtle soft-tissue or iodine contrast.</li>
+<li><strong>mAs, or AEC, for noise.</strong> Quantum noise falls as 1/√mAs while dose rises with mAs. Rule of thumb: +15% kV roughly doubles detector exposure, so mAs can be halved (<a class="xref" href="#ref-14">14</a>). From 80 kV, 20 mAs to 92 kV, 10 mAs, the detector signal is similar; with output roughly ∝ kV², entrance air kerma falls to about (92/80)² × 0.5 ≈ 0.66.</li>
+<li><strong>Time and focal spot.</strong> Short times need high mA and so the large focal spot; use the small spot where detail matters and mAs is low.</li>
+<li><strong>SID, grid and collimation</strong> from the setup rules above.</li>
+</ol>
+<p>Charts are indexed to <strong>measured thickness</strong> and built for each detector, processing and grid combination (<a class="xref" href="#ref-5">5</a>). Digital processing normalizes brightness, so overexposure is invisible and techniques drift upward ("dose creep"); each exam therefore has a target exposure index, and every image's deviation index shows how far it landed (<a class="xref" href="#ref-16">16</a>) (Chapter 16). Underexposure shows as noise; gross overexposure can saturate the detector, as in <a class="xref" href="#x-phy15-p2">Figure 15.5</a> (<a class="xref" href="#ref-2">2</a>). The wide dynamic range of digital detectors removes most failed exposures, not the duty to choose the dose (<a class="xref" href="#ref-1">1</a>).</p>
+</section>
+</section>
+
+<section><h2 id="phy15-key">Key Points</h2>
+<ul>
+<li>M = SID/SOD: the heart is magnified about 5% on a 180 cm PA chest and 19% on a 100 cm AP portable.</li>
+<li>ACR chest: 120–150 kVp, ≥10:1 grid (12:1 preferred) or air gap, PA exposure ≤40 ms, SID ≥72 in (180 cm).</li>
+<li>Extremities: tabletop, no grid, 50–65 kV, small focal spot, manual technique, about 0.001 mSv.</li>
+<li>Children: grid by thickness and field size (avoid below about 10–12 cm), short exposures, ≥0.1 mm Cu, size-based manual technique, tight NICU collimation.</li>
+<li>Portables: manual technique, low-ratio or no grid (70–100 kV without one), SSD ≥30 cm, operator about 2 m (6 ft) away; scatter at 2 m is below 0.1 μGy.</li>
+<li>AEC fixes detector dose: adding a grid raises patient dose by the Bucky factor; a longer SID lowers entrance dose and blur but lengthens exposure.</li>
+<li>Contrast is reduced by 1/(1 + SPR); SPR rises strongly with thickness and field size, weakly with kV.</li>
+<li>Collimation and thickness control scatter production; grids, air gaps and slot scanning control what reaches the detector. Software scatter correction restores contrast, not SNR.</li>
+<li>r = h/D; Bucky factor = mAs with ÷ without grid = 1/T<sub>t</sub>, typically 3–6; K = T<sub>p</sub>/T<sub>t</sub>.</li>
+<li>Cutoff ≈ r × misalignment angle: off-distance underexposes both edges, decentering and tilt act uniformly, upside-down leaves a central band; angle only along the strips.</li>
+<li>Sensitive organs on the exit side (PA for scoliosis and skull); anatomy of interest against the detector.</li>
+<li>Routine gonadal and fetal shielding is no longer recommended; collimate instead. Electronic masking removes no dose.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy15-refs">References</h2><ol>
+<li id="ref-1">Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li id="ref-2">Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li id="ref-3">American College of Radiology, Society for Pediatric Radiology, Society of Thoracic Radiology. ACR–SPR–STR Practice Parameter for the Performance of Chest Radiography. Revised 2022 (Resolution 11). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=129</li>
+<li id="ref-4">American College of Radiology, Society for Pediatric Radiology, Society of Thoracic Radiology. ACR–SPR–STR Practice Parameter for the Performance of Portable (Mobile Unit) Chest Radiography. Revised 2022 (Resolution 12), amended 2023. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=149</li>
+<li id="ref-5">American College of Radiology, American Association of Physicists in Medicine, Society for Imaging Informatics in Medicine, Society for Pediatric Radiology. ACR–AAPM–SIIM–SPR Practice Parameter for Digital Radiography. Revised 2022 (Resolution 47), amended 2023. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=135</li>
+<li id="ref-6">Fritz S, Jones AK. Guidelines for anti-scatter grid use in pediatric digital radiography. Pediatr Radiol 2014;44(3):313–321. doi:10.1007/s00247-013-2824-9</li>
+<li id="ref-7">Brady Z, Scoullar H, Grinsted B, et al. Technique, radiation safety and image quality for chest X-ray imaging through glass and in mobile settings during the COVID-19 pandemic. Phys Eng Sci Med 2020;43(3):765–779. doi:10.1007/s13246-020-00899-8</li>
+<li id="ref-8">Nemoto M, Chida K. Reducing the breast cancer risk and radiation dose of radiography for scoliosis in children: a phantom study. Diagnostics 2020;10(10):753. doi:10.3390/diagnostics10100753</li>
+<li id="ref-9">U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment (light field alignment, positive beam limitation, minimum source-skin distance for mobile systems). https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li id="ref-10">Centers for Medicare &amp; Medicaid Services. 42 CFR 486.108, Condition for coverage: safety standards (portable x-ray services). https://www.ecfr.gov/current/title-42/section-486.108</li>
+<li id="ref-11">American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (approved April 2019). https://www.aapm.org/org/policies/details.asp?id=2552; National Council on Radiation Protection and Measurements. Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography (2021). https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+<li id="ref-12">American College of Radiology, American Association of Physicists in Medicine, Society for Pediatric Radiology. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-ray Imaging. Revised 2023 (Resolution 22), Table 1. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li id="ref-13">Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li id="ref-14">Bushong SC. Radiologic Science for Technologists: Physics, Biology, and Protection. 9th ed. St. Louis: Mosby Elsevier; 2008.</li>
+<li id="ref-15">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li id="ref-16">Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. https://pmc.ncbi.nlm.nih.gov/articles/PMC3908678</li>
+</ol></section>

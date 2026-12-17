@@ -1,0 +1,230 @@
+{
+ "slot": "PL29",
+ "questions": [
+  {
+   "id": "PHY14-001",
+   "kind": "calculation",
+   "topic": "Inverse-square law",
+   "stem": "A PA chest is acquired at 100 cm SID with 5 mAs. The patient is moved to the upright stand at 180 cm SID with the same kV. What mAs keeps the detector air kerma unchanged?",
+   "options": [
+    "9 mAs",
+    "16 mAs",
+    "2.8 mAs",
+    "25 mAs"
+   ],
+   "answer": 1,
+   "explain": "Detector air kerma scales as mAs/SID², so mAs2 = 5 × (180/100)² = 5 × 3.24 ≈ 16 mAs. 9 mAs scales linearly with distance, forgetting the square; 2.8 mAs inverts the ratio; 25 mAs squares 5 rather than the distance ratio.",
+   "ref": "s8-1-1-1"
+  },
+  {
+   "id": "PHY14-002",
+   "kind": "concept",
+   "topic": "Beam divergence and KAP",
+   "stem": "A KAP meter on the collimator face reads 1.5 Gy·cm² for an exposure. Ignoring air attenuation and scatter, what is the kerma-area product of the same beam measured in a plane at the detector, much farther from the source?",
+   "options": [
+    "Lower, by the inverse square of the distance ratio",
+    "Higher, because the field area is larger",
+    "The same, 1.5 Gy·cm²",
+    "Lower, in direct proportion to the distance ratio"
+   ],
+   "answer": 2,
+   "explain": "Air kerma falls as 1/d² while the field area grows as d², so their product is independent of distance from the source. That is why a collimator-mounted KAP meter reports what enters the patient. The other options apply only one of the two effects.",
+   "ref": "s8-1-1-2"
+  },
+  {
+   "id": "PHY14-003",
+   "kind": "calculation",
+   "topic": "Geometric magnification",
+   "stem": "A radiopaque marker lies 75 cm from the focal spot and the SID is 100 cm. Its image measures 24 mm. What is the marker's true size?",
+   "options": [
+    "32 mm",
+    "24 mm",
+    "6 mm",
+    "18 mm"
+   ],
+   "answer": 3,
+   "explain": "M = SID/SOD = 100/75 = 1.33, so the true size is 24/1.33 = 18 mm. 32 mm multiplies by M instead of dividing; 24 mm ignores magnification; 6 mm uses the OID/SID fraction (25/100) instead of dividing by M.",
+   "ref": "s8-1-1-3"
+  },
+  {
+   "id": "PHY14-004",
+   "kind": "scenario",
+   "topic": "AP versus PA chest",
+   "stem": "A patient's cardiac silhouette looks larger on a portable AP chest at 100 cm SID than on yesterday's PA chest at 180 cm, with no change in clinical status. What is the main reason?",
+   "options": [
+    "The heart is farther from the detector and the SID is shorter, so SID/SOD is larger",
+    "The portable unit uses a larger focal spot, which enlarges the shadow",
+    "More scatter reaches the detector on portables, which widens edges",
+    "The stationary grid on portables magnifies central structures"
+   ],
+   "answer": 0,
+   "explain": "Magnification is SID/SOD. On an AP view the anterior heart is far from the detector, and the shorter SID increases the ratio further: about 1.18 versus 1.05 on a PA at 180 cm. Focal spot size changes edge blur, not shadow size; scatter and grids do not magnify.",
+   "ref": "s8-1-1-3"
+  },
+  {
+   "id": "PHY14-005",
+   "kind": "calculation",
+   "topic": "Focal-spot blur",
+   "stem": "A structure lies 20 cm above the detector at 100 cm SID and is imaged with a 1.2 mm focal spot. What is the width of the focal-spot penumbra at its edges?",
+   "options": [
+    "0.24 mm",
+    "0.15 mm",
+    "0.30 mm",
+    "1.5 mm"
+   ],
+   "answer": 2,
+   "explain": "Blur = f × OID/SOD = 1.2 × 20/80 = 0.30 mm. 0.24 mm divides by the SID instead of the SOD; 0.15 mm would need the 0.6 mm spot; 1.5 mm multiplies the spot by M = 1.25 rather than by M − 1.",
+   "ref": "s8-1-1-3"
+  },
+  {
+   "id": "PHY14-006",
+   "kind": "scenario",
+   "topic": "SID and patient dose under AEC",
+   "stem": "Under AEC with kV fixed, the SID for an abdominal view is increased from 100 cm to 180 cm while patient position relative to the detector is unchanged. What happens?",
+   "options": [
+    "Entrance skin air kerma rises about 3.2-fold",
+    "Image noise increases because less radiation reaches the detector",
+    "Entrance skin air kerma falls and the exposure time lengthens",
+    "Nothing changes, because AEC holds every quantity constant"
+   ],
+   "answer": 2,
+   "explain": "AEC holds detector air kerma constant, so noise is unchanged. With the skin farther from the source, the inverse-square gain between skin and detector is smaller, so entrance kerma falls (about a quarter in the chapter's example) while the tube must run about 3.24 times longer. The 3.2-fold rise applies to tube output, not skin dose.",
+   "ref": "s8-1-1-3"
+  },
+  {
+   "id": "PHY14-007",
+   "kind": "calculation",
+   "topic": "Anode angle and field coverage",
+   "stem": "A tube with a 10° anode angle is used at 100 cm SID. Approximately how wide a field can it cover along the anode–cathode axis, centered on the central ray? (tan 10° ≈ 0.18)",
+   "options": [
+    "About 18 cm",
+    "About 35 cm",
+    "About 43 cm",
+    "About 57 cm"
+   ],
+   "answer": 1,
+   "explain": "Coverage toward the anode is about SID × tan θ = 100 × 0.18 ≈ 18 cm, so a centered field is about twice that, roughly 35 cm, too small for a 43 cm detector at this distance. 18 cm is only the half-width; 43 and 57 cm would need larger anode angles or longer SIDs.",
+   "ref": "s8-1-1-2"
+  },
+  {
+   "id": "PHY14-008",
+   "kind": "regulation",
+   "topic": "Light field alignment",
+   "stem": "During an annual survey of an upright chest unit at 180 cm SID, what is the largest total misalignment between light-field and x-ray-field edges allowed along one axis under federal rules?",
+   "options": [
+    "1.8 cm",
+    "2.0 cm",
+    "5.4 cm",
+    "3.6 cm"
+   ],
+   "answer": 3,
+   "explain": "The FDA standard allows a total misalignment of 2% of the SID along each axis: 0.02 × 180 cm = 3.6 cm. 2.0 cm is the 2% value at 100 cm; 1.8 cm uses 1%; 5.4 cm uses 3%.",
+   "ref": "s8-1-2-3"
+  },
+  {
+   "id": "PHY14-009",
+   "kind": "scenario",
+   "topic": "Compensation filtration",
+   "stem": "On AP foot radiographs the toes are repeatedly clipped (saturated) while the tarsal bones are well exposed. Which equipment change best addresses this at the source?",
+   "options": [
+    "A wedge filter with its thick end over the toes",
+    "A higher-ratio grid under the foot",
+    "Stronger edge enhancement in post-processing",
+    "Switching to the large focal spot"
+   ],
+   "answer": 0,
+   "explain": "A compensation (wedge) filter adds attenuation over the thin toes, evening out the exposure, lowering dose there and keeping that region below saturation. Processing cannot recover clipped pixels, a grid is not used for thin extremities and does not equalize thickness, and focal spot size affects blur, not exposure balance.",
+   "ref": "s8-1-2-2"
+  },
+  {
+   "id": "PHY14-010",
+   "kind": "calculation",
+   "topic": "Grid ratio",
+   "stem": "A focused grid has lead strips 2.4 mm tall and a grid ratio of 12:1. What is the width of the interspace between strips?",
+   "options": [
+    "0.2 mm",
+    "0.02 mm",
+    "28.8 mm",
+    "5 mm"
+   ],
+   "answer": 0,
+   "explain": "Grid ratio = strip height ÷ interspace width, so width = 2.4/12 = 0.2 mm. 28.8 mm multiplies instead of dividing, 5 mm inverts the ratio (12/2.4), and 0.02 mm slips a decimal place.",
+   "ref": "s8-1-2-4"
+  },
+  {
+   "id": "PHY14-011",
+   "kind": "concept",
+   "topic": "Bucky mechanism",
+   "stem": "Why does the Bucky in a radiographic table move the grid during the exposure?",
+   "options": [
+    "To raise primary transmission through the interspaces",
+    "To keep the strips aimed at the focal spot at any SID",
+    "To lower the Bucky factor to about 1",
+    "To blur the strip shadows so no grid lines or moiré appear"
+   ],
+   "answer": 3,
+   "explain": "Moving the grid smears the lead-strip shadows into a uniform background, preventing visible lines and moiré from interaction with the detector's sampling. Motion does not change primary transmission or the dose penalty, and it cannot correct a focal distance mismatch.",
+   "ref": "s8-1-2-4"
+  },
+  {
+   "id": "PHY14-012",
+   "kind": "pitfall",
+   "topic": "Software scatter correction",
+   "stem": "A department replaces portable grids with vendor software scatter correction ('virtual grid'). Which statement is correct?",
+   "options": [
+    "It restores contrast, but scatter's noise remains and saturation becomes more likely",
+    "It removes scattered photons before they reach the detector",
+    "It cuts patient dose by the Bucky factor with identical image quality",
+    "It can be used only with CR imaging plates, not flat panels"
+   ],
+   "answer": 0,
+   "explain": "Software estimates and subtracts scatter after detection, so contrast improves but the quantum noise the scattered photons added stays. Vendor techniques for simulated-grid imaging aim at a higher detector air kerma than gridded imaging, and Walz-Flannigan and colleagues saw more saturation artifacts. Nothing is removed before detection, image quality is not identical to a real grid, and it is used with DR.",
+   "ref": "s8-1-2-4"
+  },
+  {
+   "id": "PHY14-013",
+   "kind": "scenario",
+   "topic": "AEC calibration",
+   "stem": "A room's CR plates are replaced with a CsI flat panel, but the AEC is left at its CR calibration. Images look excellent. What is the most likely consequence?",
+   "options": [
+    "Patients receive more dose than the new detector needs, and exposure indices run high",
+    "Images will be underexposed and noisy",
+    "The AEC cannot terminate exposures with a flat panel",
+    "Patient dose falls automatically to match the more efficient detector"
+   ],
+   "answer": 0,
+   "explain": "The AEC ends the exposure at a set detector air kerma. A CsI panel needs less air kerma than CR for the same noise, so the old target overexposes; the wide dynamic range hides this, and only the EI reveals it. Dose falls only after recalibration.",
+   "ref": "s8-1-2-5"
+  },
+  {
+   "id": "PHY14-014",
+   "kind": "regulation",
+   "topic": "Control console",
+   "stem": "Which feature of a radiographic control is required by the FDA performance standard?",
+   "options": [
+    "Display of the kerma-area product after each exposure",
+    "Display of the exposure index",
+    "An audible signal when the exposure ends",
+    "Automatic selection of the focal spot"
+   ],
+   "answer": 2,
+   "explain": "21 CFR 1020.31 requires technique factors to be indicated before exposure, a visible signal while x-rays are produced and an audible signal at termination. KAP is shown only where a meter is fitted, EI comes from IEC/AAPM practice rather than this rule, and focal spot choice is left to the operator.",
+   "ref": "s8-1-2-7"
+  },
+  {
+   "id": "PHY14-015",
+   "kind": "scenario",
+   "topic": "Dynamic range and dose creep",
+   "stem": "A technologist's DR abdomen technique has drifted to four times the target detector exposure. How does the image look?",
+   "options": [
+    "Dark, because the detector is overexposed",
+    "Normal brightness with less noise, so the error goes unnoticed without the exposure index",
+    "Noisier, because of detector saturation everywhere",
+    "Washed out, with low contrast throughout"
+   ],
+   "answer": 1,
+   "explain": "Digital detectors are linear over about four decades and processing rescales the values of interest, so a 4× overexposure looks normal and slightly smoother (noise halved). That is dose creep. Only gross overexposure reaches saturation, and darkening with overexposure is a film behavior.",
+   "ref": "s8-1-3-1-1"
+  }
+ ]
+}

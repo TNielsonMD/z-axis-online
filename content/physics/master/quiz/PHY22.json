@@ -1,0 +1,365 @@
+{
+ "slot": "PHY22",
+ "questions": [
+  {
+   "id": "PHY22-001",
+   "kind": "calculation",
+   "topic": "Pitch",
+   "stem": "A scanner acquires helically with 64 × 0.625 mm detector configuration and a table feed of 50 mm per rotation. What is the pitch?",
+   "options": [
+    "0.8",
+    "1.0",
+    "1.25",
+    "1.56"
+   ],
+   "answer": 2,
+   "explain": "Pitch is table travel per rotation divided by the total nominal beam width N × T. Here N × T = 64 × 0.625 = 40 mm, so pitch = 50/40 = 1.25. Dividing by a single row width or inverting the ratio (40/50 = 0.8) are the usual errors.",
+   "ref": "s11-1-4-5"
+  },
+  {
+   "id": "PHY22-002",
+   "kind": "calculation",
+   "topic": "Pitch",
+   "stem": "On a scanner that displays mA, a chest protocol at pitch 1.0 gives CTDIvol 15 mGy. The technologist raises pitch to 1.25 and leaves mA, kV and rotation time unchanged. What CTDIvol should be displayed?",
+   "options": [
+    "11.25 mGy",
+    "12 mGy",
+    "15 mGy",
+    "18.75 mGy"
+   ],
+   "answer": 1,
+   "explain": "CTDIvol = CTDIw/pitch, so at fixed mA it scales as 1/pitch: 15 × (1/1.25) = 12 mGy, a 20% reduction. Subtracting 25% (11.25 mGy) is the common mistake; 15 mGy would apply only if the scanner held effective mAs constant.",
+   "ref": "s11-1-4-5"
+  },
+  {
+   "id": "PHY22-003",
+   "kind": "scenario",
+   "topic": "Effective mAs",
+   "stem": "On a scanner whose protocols are set in effective mAs (mAs ÷ pitch), a technologist increases pitch from 0.9 to 1.4 to shorten a breath-hold, keeping the same effective mAs. What happens?",
+   "options": [
+    "CTDIvol falls by about a third and noise rises",
+    "Noise falls because fewer rotations are needed",
+    "CTDIvol rises because the beam is wider",
+    "CTDIvol and noise are essentially unchanged because the scanner raises mA"
+   ],
+   "answer": 3,
+   "explain": "When effective mAs is held, the scanner raises the tube current in proportion to pitch, so mAs/pitch and therefore CTDIvol and noise stay about the same; only scan time shortens. The 1/pitch dose drop applies to scanners where mA is held fixed.",
+   "ref": "s11-1-4-4"
+  },
+  {
+   "id": "PHY22-004",
+   "kind": "calculation",
+   "topic": "Effective mAs",
+   "stem": "A protocol uses 250 mA, 0.5 s rotation and pitch 0.8. What are the mAs per rotation and the effective mAs?",
+   "options": [
+    "125 mAs and 156 effective mAs",
+    "125 mAs and 100 effective mAs",
+    "200 mAs and 156 effective mAs",
+    "100 mAs and 125 effective mAs"
+   ],
+   "answer": 0,
+   "explain": "mAs per rotation = 250 mA × 0.5 s = 125 mAs. Effective mAs = mAs ÷ pitch = 125/0.8 ≈ 156. Multiplying by pitch instead of dividing gives 100, which would wrongly suggest that overlapping rotations lower dose.",
+   "ref": "s11-1-4-4"
+  },
+  {
+   "id": "PHY22-005",
+   "kind": "calculation",
+   "topic": "Tube Current (mA)",
+   "stem": "A radiologist wants image noise (standard deviation in HU) in a routine abdomen series cut in half, with kV, kernel and slice thickness unchanged. By what factor must the mAs, and the dose, increase?",
+   "options": [
+    "1.41",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "Quantum noise varies as 1/√(photons), and dose is proportional to photons. Halving noise therefore needs four times the photons: four times the mAs and CTDIvol. Doubling mAs only lowers noise by √2 (about 29%).",
+   "ref": "s11-1-4-2"
+  },
+  {
+   "id": "PHY22-006",
+   "kind": "scenario",
+   "topic": "Tube Voltage (kV)",
+   "stem": "A CT angiogram in a slim patient is changed from 120 kV to 80 kV with the same mAs. Which combination of effects is expected?",
+   "options": [
+    "CTDIvol falls by more than half and iodine attenuation rises substantially",
+    "CTDIvol falls by about a third and iodine attenuation is unchanged",
+    "CTDIvol is unchanged and image noise falls",
+    "CTDIvol falls by more than half and fat CT numbers rise by a similar amount"
+   ],
+   "answer": 0,
+   "explain": "Output varies roughly as kV², so 120 → 80 kV at fixed mAs cuts CTDIvol by roughly 55–65%. The spectrum moves toward the iodine K-edge (33.2 keV), raising iodine attenuation (about 70% in one phantom study). Noise rises, not falls, and fat, dominated by Compton scattering, changes little.",
+   "ref": "s11-1-4-1"
+  },
+  {
+   "id": "PHY22-007",
+   "kind": "pitfall",
+   "topic": "CT Number",
+   "stem": "A renal lesion measured 15 HU on a contrast-enhanced scan at 120 kV last year. Today's contrast-enhanced scan at 80 kV shows 55 HU and no other change. What is the best interpretation?",
+   "options": [
+    "New enhancement, suspicious for a solid tumor",
+    "Hemorrhage into the cyst since the prior study",
+    "Calibration failure, because water must read the same at every kV",
+    "Probable pseudoenhancement from the lower kV; HU thresholds set at 120 kV do not apply"
+   ],
+   "answer": 3,
+   "explain": "CT numbers depend on effective beam energy. At low kV iodine-enhanced parenchyma brightens and a simple cyst can measure far higher, as in a published case of about 18 HU at 120 kV and nearly 60 HU at 80 kV. Calibration keeps water near 0 HU at each kV, but other materials still shift.",
+   "ref": "s11-1-4-1"
+  },
+  {
+   "id": "PHY22-008",
+   "kind": "calculation",
+   "topic": "Image Quality Parameters",
+   "stem": "A GE abdomen protocol uses a noise index of 12 applied to 5 mm images. A colleague wants the first reconstructed series to be 1.25 mm while keeping the same dose. Which noise index should be entered?",
+   "options": [
+    "6",
+    "12",
+    "17",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "Noise varies as 1/√(slice thickness), so 1.25 mm images are √(5/1.25) = 2 times noisier at the same dose. The equivalent noise index is 12 × 2 = 24. Leaving it at 12 against the thin series would make the scanner deliver about four times the dose.",
+   "ref": "s11-1-4-8"
+  },
+  {
+   "id": "PHY22-009",
+   "kind": "calculation",
+   "topic": "Image Quality Parameters",
+   "stem": "A noise-index protocol is changed from NI 10 to NI 14 with everything else the same and the mA staying within its limits. Approximately how does CTDIvol change?",
+   "options": [
+    "Falls to about 51% of the original",
+    "Falls to about 71% of the original",
+    "Rises to about 140% of the original",
+    "Rises to about 196% of the original"
+   ],
+   "answer": 0,
+   "explain": "Dose varies as 1/noise², so dose ∝ 1/NI². The new dose is (10/14)² ≈ 0.51 of the original. A higher noise index tolerates more noise and therefore lowers dose; 71% would be the error of using a linear rather than squared relation.",
+   "ref": "s11-1-4-8"
+  },
+  {
+   "id": "PHY22-010",
+   "kind": "scenario",
+   "topic": "Localizer Radiograph",
+   "stem": "A patient lies on the table well below isocenter. A single PA localizer (tube below the table) is acquired and tube current modulation plans the scan from it. What is the likely result?",
+   "options": [
+    "The patient appears smaller, so mA, dose and noise all fall",
+    "The patient appears larger, so mA and dose rise and noise falls",
+    "Apparent size is unchanged because the localizer is corrected for magnification",
+    "Only the bow-tie filter selection changes; mA is unaffected"
+   ],
+   "answer": 1,
+   "explain": "The localizer is a divergent-beam projection. Lying low puts the patient nearer the tube under the table, so the PA image magnifies the body. Modulation reads the patient as larger and raises mA: more dose, less noise. With an AP localizer the same patient would look smaller and get too little mA.",
+   "ref": "s11-1-3-1"
+  },
+  {
+   "id": "PHY22-011",
+   "kind": "pitfall",
+   "topic": "Bow-Tie Filters",
+   "stem": "A large patient is scanned with the table set too high, so the body center sits well above isocenter. Considering the bow-tie filter alone, what is expected?",
+   "options": [
+    "Lower surface dose because the filter edges are thicker",
+    "No effect, because the bow-tie only matters for the scan field of view",
+    "Higher surface dose and higher noise, because the filter's thin center and thick edges no longer match the body",
+    "Lower noise because more photons reach the detector center"
+   ],
+   "answer": 2,
+   "explain": "The bow-tie is thin in the middle and thick at the edges, designed for a centered patient who is thick in the middle. Off center, thick anatomy sits under the thick edge (raising noise) while the near surface gets less filtered beam (raising skin dose). Centering is part of dose optimization.",
+   "ref": "s11-1-1-3"
+  },
+  {
+   "id": "PHY22-012",
+   "kind": "calculation",
+   "topic": "Collimation",
+   "stem": "Overbeaming on a scanner adds a penumbra of about 3 mm in total beyond the nominal beam width. With a 16 × 1.25 mm configuration, what fraction of the beam along z falls on active detector rows?",
+   "options": [
+    "About 57%",
+    "About 87%",
+    "About 93%",
+    "100%, because the penumbra is blocked by the postpatient grid"
+   ],
+   "answer": 1,
+   "explain": "The nominal beam width is 16 × 1.25 = 20 mm, so the irradiated width is about 23 mm and the z-efficiency is 20/23 ≈ 87%. A 4 mm beam would be only about 57% efficient and a 40 mm beam about 93%, which is why overbeaming wastes most with narrow beams. The antiscatter grid does not remove penumbra dose to the patient.",
+   "ref": "s11-1-1-4"
+  },
+  {
+   "id": "PHY22-013",
+   "kind": "scenario",
+   "topic": "Detector Configuration",
+   "stem": "A chest CT is acquired with 32 × 1.25 mm detector configuration and the raw data are still on the scanner. The referring physician later asks for 0.625 mm images of a nodule. What is possible?",
+   "options": [
+    "0.625 mm images can be reconstructed from the raw data",
+    "0.625 mm images can be made by halving the reconstruction interval",
+    "Only a narrower display field of view can provide 0.625 mm slices",
+    "The thinnest available images are 1.25 mm; 0.625 mm would need a new acquisition"
+   ],
+   "answer": 3,
+   "explain": "The detector channel width T chosen at acquisition sets the thinnest slice that can ever be reconstructed. Data from 1.25 mm channels can make 1.25 mm or thicker images, not 0.625 mm. Overlapping the interval improves reformats but does not make the slice thinner; DFOV changes in-plane pixel size only.",
+   "ref": "s11-1-4-6"
+  },
+  {
+   "id": "PHY22-014",
+   "kind": "calculation",
+   "topic": "Display Field of View",
+   "stem": "A 512 × 512 image is reconstructed with a 36 cm display field of view. What is the pixel size?",
+   "options": [
+    "About 0.35 mm",
+    "About 0.70 mm",
+    "About 1.4 mm",
+    "About 7.0 mm"
+   ],
+   "answer": 1,
+   "explain": "Pixel size = DFOV ÷ matrix = 360 mm / 512 ≈ 0.70 mm. Halving the FOV to 18 cm would give 0.35 mm pixels. DFOV is a reconstruction choice and does not change dose.",
+   "ref": "s11-1-4-7"
+  },
+  {
+   "id": "PHY22-015",
+   "kind": "concept",
+   "topic": "Detector Types",
+   "stem": "Compared with an energy-integrating scintillator detector, which property belongs to a photon-counting CT detector?",
+   "options": [
+    "It converts x-rays to light, read by a photodiode",
+    "It weights each photon by its energy, emphasizing high-energy photons",
+    "An energy threshold rejects electronic noise and photons are sorted into energy bins",
+    "It requires a separate dual-energy acquisition to produce spectral images"
+   ],
+   "answer": 2,
+   "explain": "Photon-counting detectors use a direct-conversion semiconductor (CdTe or silicon) that turns each photon into a pulse; a threshold removes electronic noise and pulses are binned by energy, so every scan is spectral. Light conversion and energy weighting describe the conventional integrating detector, which undervalues the low-energy photons that carry most contrast.",
+   "ref": "s11-1-1-5"
+  },
+  {
+   "id": "PHY22-016",
+   "kind": "calculation",
+   "topic": "CT Number",
+   "stem": "At an effective energy where μ of water is 0.206 cm⁻¹, a tissue has μ = 0.1957 cm⁻¹. What is its CT number (μ of air taken as 0)?",
+   "options": [
+    "About −50 HU",
+    "About −5 HU",
+    "About +50 HU",
+    "About −500 HU"
+   ],
+   "answer": 0,
+   "explain": "HU = 1000 × (μ − μwater)/μwater = 1000 × (0.1957 − 0.206)/0.206 = 1000 × (−0.0103/0.206) ≈ −50 HU. Each 1% change in μ relative to water is 10 HU, and this tissue attenuates 5% less than water.",
+   "ref": "s11-1-5-6"
+  },
+  {
+   "id": "PHY22-017",
+   "kind": "calculation",
+   "topic": "Reconstruction Thickness",
+   "stem": "Noise in a 1.25 mm reconstruction of a liver scan is 20 HU. The same raw data are reconstructed at 5 mm with the same kernel and algorithm. What noise is expected, and how does patient dose change?",
+   "options": [
+    "10 HU; dose unchanged",
+    "5 HU; dose unchanged",
+    "10 HU; dose reduced by a factor of 4",
+    "40 HU; dose unchanged"
+   ],
+   "answer": 0,
+   "explain": "Noise varies as 1/√thickness, so going from 1.25 to 5 mm (4 times thicker) halves noise: 20 → 10 HU. Reconstruction thickness is a post-acquisition choice and does not change dose; the price is more partial volume averaging.",
+   "ref": "s11-1-5-7"
+  },
+  {
+   "id": "PHY22-018",
+   "kind": "pitfall",
+   "topic": "Acquisition vs Reconstruction Parameters",
+   "stem": "Which change to an abdomen protocol alters the patient's radiation dose, all else equal?",
+   "options": [
+    "Switching from a soft-tissue to a sharp kernel",
+    "Changing the reconstruction interval from 5 mm to 2.5 mm",
+    "Reducing the rotation time from 0.8 to 0.5 s at fixed mA",
+    "Reducing the display field of view from 40 to 30 cm"
+   ],
+   "answer": 2,
+   "explain": "At fixed mA, mAs per rotation and CTDIvol are proportional to rotation time, so 0.8 → 0.5 s cuts dose by about 37% (and raises noise). Kernel, interval and DFOV are reconstruction choices that change noise and resolution, never dose.",
+   "ref": "s11-1-5-4"
+  },
+  {
+   "id": "PHY22-019",
+   "kind": "pitfall",
+   "topic": "Iterative Reconstruction",
+   "stem": "A department lowers abdominal CT dose by 50% and uses strong iterative reconstruction so that the measured standard deviation in the liver matches the old FBP images. What is the main concern?",
+   "options": [
+    "The images will be noisier than before",
+    "Equal noise does not guarantee equal detection of subtle low-contrast lesions such as small liver metastases",
+    "Iterative reconstruction raises CTDIvol, so the saving is lost",
+    "Iterative reconstruction makes spatial resolution independent of contrast"
+   ],
+   "answer": 1,
+   "explain": "IR is nonlinear: it lowers standard deviation but shifts the noise texture toward low frequencies, and its resolution depends on contrast and dose. Low-contrast detectability falls with dose more than the matched standard deviation suggests, so dose cuts justified by noise alone can miss lesions. IR does not change CTDIvol.",
+   "ref": "s11-1-5-3"
+  },
+  {
+   "id": "PHY22-020",
+   "kind": "scenario",
+   "topic": "Sinogram",
+   "stem": "On a third-generation scanner, one detector channel begins to read 2% low at every angle. How does this appear?",
+   "options": [
+    "A sine curve in the sinogram and a streak in the image",
+    "No artifact, because the air calibration corrects it automatically during the scan",
+    "A horizontal line in the sinogram and a single bad pixel in the image",
+    "A vertical line in the sinogram and a ring centered on isocenter in the image"
+   ],
+   "answer": 3,
+   "explain": "In the sinogram each channel is a fixed detector position, so an error at every angle draws a straight line along the angle axis. Because the channel always looks along rays at the same distance from isocenter, back projection turns it into a ring. A sine curve in the sinogram is the signature of an off-center object, not a faulty channel.",
+   "ref": "s11-1-5-1"
+  },
+  {
+   "id": "PHY22-021",
+   "kind": "concept",
+   "topic": "Filtered Back Projection",
+   "stem": "Why are projections filtered with a ramp-type kernel before back projection?",
+   "options": [
+    "To remove photons below the iodine K-edge",
+    "To cancel the 1/r blur that simple back projection gives every point",
+    "To reduce the noise of low-dose projections",
+    "To correct for beam hardening in the patient"
+   ],
+   "answer": 1,
+   "explain": "Simple back projection smears each projection along its rays, turning a point into a star whose intensity falls as 1/r. The ramp filter adds negative side lobes to each projection so these tails cancel. The ramp actually amplifies high-frequency noise, which is why low-dose FBP images look grainy.",
+   "ref": "s11-1-5-2"
+  },
+  {
+   "id": "PHY22-022",
+   "kind": "calculation",
+   "topic": "Dual Source",
+   "stem": "A single-source and a dual-source scanner both rotate in 0.28 s. What are their approximate temporal resolutions for cardiac imaging?",
+   "options": [
+    "280 ms and 140 ms",
+    "140 ms and 70 ms",
+    "140 ms and 35 ms",
+    "70 ms and 70 ms"
+   ],
+   "answer": 1,
+   "explain": "A single-source scanner needs about half a rotation of data, so 0.28/2 = 140 ms. Two tube–detector pairs about 90° apart together collect that 180° in a quarter turn, so about 0.28/4 = 70 ms. A full rotation is not needed for one image.",
+   "ref": "s11-1-2-2"
+  },
+  {
+   "id": "PHY22-023",
+   "kind": "scenario",
+   "topic": "Cardiac Gating",
+   "stem": "A patient with atrial fibrillation at about 90 beats per minute needs coronary CT angiography and an assessment of left ventricular function across the cardiac cycle. Which acquisition is most appropriate?",
+   "options": [
+    "Prospective triggering at 70–75% of the R–R interval with no padding",
+    "High-pitch prospective helical acquisition in one heartbeat",
+    "Non-gated helical acquisition at pitch 1.5",
+    "Retrospective ECG gating with a low-pitch helix, using ECG-based tube current modulation where possible"
+   ],
+   "answer": 3,
+   "explain": "Retrospective gating keeps the tube on throughout a low-pitch helix, so images can be sorted to any phase: needed for function and for an irregular, fast rhythm. ECG-based modulation lowers mA outside the chosen phase to save dose. Prospective and high-pitch modes need a slow, regular rhythm and do not give the whole cycle.",
+   "ref": "s11-1-3-4"
+  },
+  {
+   "id": "PHY22-024",
+   "kind": "concept",
+   "topic": "Flying Focal Spot",
+   "stem": "A scanner has 64 physical detector rows of 0.6 mm and a z-flying focal spot. How many slices per rotation does it acquire, and why?",
+   "options": [
+    "128, because the focal spot shifts by half a row along z on alternate readings, doubling z sampling",
+    "64, because the focal spot motion only improves in-plane resolution",
+    "128, because the flying spot doubles the beam width",
+    "32, because the focal spot motion halves the usable rows"
+   ],
+   "answer": 0,
+   "explain": "A z-flying focal spot is deflected between two positions along z, half a row apart, on alternate readings. Each row then samples two overlapping positions, doubling the slices per rotation (64 rows → 128 slices) without widening the beam. This is why marketed slice counts can exceed the physical row count.",
+   "ref": "s11-1-1-2"
+  }
+ ]
+}

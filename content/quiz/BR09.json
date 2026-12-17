@@ -1,0 +1,106 @@
+{
+  "slot": "BR09",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 47-year-old woman has breast MRI. Axial diffusion-weighted images of the left breast at three b values are shown. What is the lesion at the arrow most likely?",
+      "image": { "src": "6546796/13244_2019_745_Fig1_HTML.webp", "crop": null, "alt": "Axial diffusion-weighted breast MRI at three b values" },
+      "options": ["Simple cyst", "Invasive carcinoma", "Breast abscess", "Cellular fibroadenoma", "Acute hematoma"],
+      "answer": 0,
+      "explain": "The lesion at the arrow is very bright at b 0 and fades progressively as the b value rises, meaning its signal comes from long T2 and free water motion rather than restricted diffusion: a simple cyst. In contrast, the lesion at the star becomes more conspicuous at high b values, the behavior of a highly cellular tumor with restricted diffusion. Abscesses and hematomas with intact red cells keep their signal at high b values because they restrict diffusion.",
+      "ref": "s2"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 23-year-old woman has a palpable left breast lump. Axial diffusion-weighted MRI at b 1000 s/mm² is shown; the ADC map is dark in the same region. Click the abnormality.",
+      "image": { "src": "6546796/13244_2019_745_Fig2_HTML.webp", "crop": [0.505, 0, 1, 0.5], "alt": "Axial diffusion-weighted breast MRI, high b value" },
+      "spot": [0.72, 0.12, 0.93, 0.72],
+      "explain": "The bright area in the lateral left breast, low on the ADC map, is restricted diffusion corresponding to segmental enhancement from invasive ductal carcinoma. A region is called restricted when it is brighter than normal fibroglandular tissue on high-b images and darker on the ADC map. DWI should be acquired in the same plane as the DCE series so that the two can be compared side by side.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old woman has a rim-enhancing breast mass with a nonenhancing center on DCE-MRI. On the ADC map shown, the wall (arrows) has lower ADC than the center. Which diagnosis does this pattern favor?",
+      "image": { "src": "6546796/13244_2019_745_Fig4_HTML.webp", "crop": [0.47, 0, 1, 1], "alt": "Axial ADC map of the breast" },
+      "options": ["Necrotic carcinoma", "Breast abscess", "Complicated cyst", "Fat necrosis", "Organizing hematoma"],
+      "answer": 0,
+      "explain": "In a necrotic carcinoma, the cellular tumor wall restricts diffusion more than the liquefied necrotic center, so the necrosis-to-wall ADC ratio is above 1. In an abscess, the viscous pus with inflammatory cells and debris restricts more than the wall, so the center is darker on the ADC map and the ratio is below 1. Comparing the center with the wall is therefore more useful than a single ADC value for rim-enhancing lesions.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old woman has a palpable mass, and core biopsy shows invasive carcinoma. Post-contrast T1-weighted, b 800 diffusion-weighted, and ADC images are shown. Which histologic subtype best explains the diffusion behavior?",
+      "image": { "src": "6546796/13244_2019_745_Fig8_HTML.webp", "crop": null, "alt": "Axial breast MRI: post-contrast T1, diffusion-weighted image, and ADC map" },
+      "options": ["Mucinous carcinoma", "High-grade invasive ductal carcinoma", "Invasive lobular carcinoma", "Tubular carcinoma"],
+      "answer": 0,
+      "explain": "The lesion is bright on the b 800 image but even brighter on the ADC map, so it does not restrict diffusion: the DWI signal is T2 shine-through. Mucinous carcinoma has low cellularity and abundant extracellular mucin with high water mobility, making it a classic false negative on DWI. High-grade ductal carcinoma is densely cellular and typically shows marked restriction. This is why DWI is read together with DCE and T2-weighted images, never alone.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 50-year-old woman with a biopsy-proven breast carcinoma (star) has preoperative MRI. Diffusion-weighted, ADC, and post-contrast T1-weighted images are shown. What do the arrows most likely represent?",
+      "image": { "src": "6546796/13244_2019_745_Fig9_HTML.webp", "crop": null, "alt": "Axial breast MRI: diffusion-weighted image, ADC map, and post-contrast T1" },
+      "options": ["Additional foci of carcinoma", "Intramammary lymph nodes", "Simple cysts", "Fat necrosis", "Susceptibility artifact"],
+      "answer": 0,
+      "explain": "The arrowed lesions are bright on the b 800 image, dark on the ADC map, and enhance like the index tumor, so they are most likely additional tumor foci (multicentric disease). DWI can add specificity when staging the extent of disease, and the ADC map gives tumor size that correlates well with pathology. Intramammary nodes can also restrict, but they are usually solitary, contain a fatty hilum, and lie in the upper outer quadrant; any additional lesion that would change surgery still needs tissue confirmation.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "On breast MRI, a lesion is hyperintense on the b 800 s/mm² diffusion-weighted image and also hyperintense on the ADC map. What best explains its signal on the diffusion-weighted image?",
+      "options": ["T2 shine-through", "Restricted diffusion", "Susceptibility artifact", "Failed fat suppression", "Perfusion contamination"],
+      "answer": 0,
+      "explain": "Diffusion-weighted signal depends on T2 relaxation as well as diffusion, so a lesion with very long T2 can stay bright at high b values without true restriction. The ADC map removes the T2 effect: true restriction is bright on DWI and dark on ADC, while T2 shine-through is bright on both. Always check the ADC map before calling a bright DWI lesion restricted.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A breast MRI protocol is being designed with a two-b-value DWI sequence. For lesion detection, which range is preferred for the high b value?",
+      "options": ["0–50 s/mm²", "100–300 s/mm²", "800–1500 s/mm²", "3000–5000 s/mm²"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "High b values of about 800 to 1500 s/mm² suppress the background fibroglandular and fluid signal enough for restricting lesions to stand out, while keeping adequate signal-to-noise. Low b values are dominated by T2 and perfusion effects. Much higher b values give too little signal for routine clinical breast imaging.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 56-year-old woman has a 2.5-cm enhancing breast mass with a central necrotic area. Where should the region of interest be placed to measure its ADC?",
+      "options": ["Solid portion, excluding necrosis, fat, and normal tissue", "Entire lesion, including the necrotic center", "Adjacent normal fibroglandular tissue", "Brightest area on the b 0 image", "Surrounding perilesional edema"],
+      "answer": 0,
+      "explain": "ADC should be measured in the solid part of the lesion, guided by the enhancing component and the darkest region on the ADC map, while avoiding necrosis, fat, cystic areas, and normal parenchyma. Including necrosis or fluid falsely raises the mean ADC and can make a carcinoma look benign. Normal fibroglandular tissue is measured separately only when calculating a normalized ADC ratio.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 26-year-old woman has a circumscribed oval enhancing mass on breast MRI that is bright on high-b-value DWI and dark on the ADC map. Which benign lesion can produce this appearance?",
+      "options": ["Highly cellular fibroadenoma", "Simple cyst", "Lipoma", "Postoperative seroma", "Oil cyst"],
+      "answer": 0,
+      "explain": "Restricted diffusion reflects high cellularity or high viscosity, not malignancy itself. Benign lesions that can restrict include cellular fibroepithelial lesions, abscesses, mastitis, hematomas, cysts with thick contents, intramammary lymph nodes, and papillomas. Simple cysts and seromas contain free water with a high ADC, and fat-containing lesions are dark on fat-suppressed DWI.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 44-year-old woman starts neoadjuvant chemotherapy for a 4-cm invasive breast carcinoma. Which early MRI change indicates a favorable response?",
+      "options": ["Rise in tumor ADC before tumor size decreases", "Fall in tumor ADC within the first week", "Increased tumor signal on high-b-value DWI", "Unchanged ADC until the tumor shrinks", "New washout kinetics in the tumor"],
+      "answer": 0,
+      "explain": "Effective chemotherapy causes cell death, loss of cellularity, and expansion of the extracellular space, so water diffuses more freely and the ADC rises, often within days and before the tumor measurably shrinks. A falling ADC or increasing DWI signal suggests persistent or increasing cellularity. This makes ADC a potential early biomarker of response.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A breast imaging group wants to use ADC to reduce benign biopsies of lesions found on DCE-MRI. How should the ADC cutoff be chosen compared with a cutoff intended for unenhanced screening?",
+      "options": ["Lower cutoff, favoring specificity", "Higher cutoff, favoring sensitivity", "Cutoff equal to the ADC of free water", "Identical cutoff for both purposes"],
+      "answer": 0,
+      "explain": "Lesions with an ADC below the cutoff are called suspicious. A lower cutoff labels fewer lesions as malignant, which raises specificity and helps avoid biopsies of benign enhancing lesions. For screening without contrast, missing cancer is the bigger concern, so a higher cutoff is chosen to maximize sensitivity. Benign and malignant ADC values overlap considerably, so no single universal cutoff exists.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "In a breast DWI protocol, the lower b value is set at 50 s/mm² instead of 0 s/mm². What is the main purpose of this choice?",
+      "options": ["Reduce the contribution of capillary perfusion and flow", "Eliminate T2 shine-through", "Improve fat suppression", "Reduce susceptibility artifact", "Shorten the acquisition time"],
+      "answer": 0,
+      "explain": "At very low b values, signal loss from microcirculation (pseudodiffusion) adds to true diffusion and inflates the calculated ADC. Starting at b ≥ 50 s/mm² removes much of this perfusion effect, the same separation that intravoxel incoherent motion modeling tries to quantify. It does not remove T2 shine-through, which is handled by reading the ADC map.",
+      "ref": "s2"
+    }
+  ]
+}

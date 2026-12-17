@@ -1,0 +1,90 @@
+{
+  "slot": "NR20",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 79-year-old man has a year of worsening sacral pain and constipation. He has no known malignancy. Sagittal fat-suppressed T2-weighted MRI of the sacrum shows a midline mass that was low signal on T1. What is the most likely diagnosis?",
+      "image": { "src": "6838768/jbsr-103-1-1887-g2.webp", "crop": [0.5, 0, 1, 1], "alt": "Sagittal fat-suppressed T2-weighted MRI of the sacrum" },
+      "options": ["Chordoma", "Giant cell tumor", "Ewing sarcoma", "Aneurysmal bone cyst", "Sacral hemangioma"],
+      "answer": 0,
+      "explain": "A lobulated, very T2 hyperintense, heterogeneous midline mass destroying the lower sacrum with a large anterior and posterior soft-tissue component in an older man is classic for chordoma, the most common primary sacral tumor, arising from notochordal remnants. Dark T2 foci represent septations or old hemorrhage, and bright T1 foci hemorrhage or protein. Giant cell tumor affects younger adults (often women), sits off-midline, and commonly crosses the sacroiliac joint, with nonspecific rather than markedly bright T2 signal.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 65-year-old woman has an incidental S1 lesion with a sharp margin, preserved vertebral height, and intact cortex. Axial T2-weighted MRI is shown. Which sign does the arrow indicate?",
+      "image": { "src": "6838768/jbsr-103-1-1887-g4.webp", "crop": [0, 0.655, 0.5, 1], "alt": "Axial T2-weighted MRI of the sacrum" },
+      "options": ["Polka-dot sign of thickened trabeculae", "Fluid-fluid levels from blood sedimentation", "Rings-and-arcs chondroid matrix", "Peripheral hyperintense halo", "Fat-fluid level"],
+      "answer": 0,
+      "explain": "Punctate low-signal dots within a hyperintense lesion represent thickened vertical trabeculae seen in cross-section, the polka-dot sign of hemangioma. Typical hemangiomas are fat-rich and bright on T1 and T2, whereas atypical ones have more vascular than fatty tissue, are T1 iso- to hypointense, and can be harder to call. Fluid-fluid levels instead suggest an aneurysmal bone cyst.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 16-year-old girl has several months of buttock pain. Axial fat-suppressed T2-weighted MRI of the pelvis is shown; the lesion is expansile, multiseptated, and has a thin low-signal rim. What is the most likely diagnosis?",
+      "image": { "src": "6838768/jbsr-103-1-1887-g6.webp", "crop": null, "alt": "Axial fat-suppressed T2-weighted MRI of the pelvis" },
+      "options": ["Aneurysmal bone cyst", "Chordoma", "Ewing sarcoma", "Enchondroma", "Osteoblastic metastasis"],
+      "answer": 0,
+      "explain": "Multiple fluid-fluid levels within a multiloculated, expansile lesion with a thin peripheral rim of bone are characteristic of aneurysmal bone cyst, seen mainly in children and adolescents; the layering reflects sedimentation of blood products in slow-flowing cystic spaces. Only the septa enhance. If solid enhancing tissue is present, the appearance overlaps with giant cell tumor, which can also contain fluid-fluid levels.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 14-year-old boy has progressive low back pain, fever, and new urinary retention. Axial T2-weighted MRI of the sacrum shows a destructive lesion. What is the most likely diagnosis?",
+      "image": { "src": "6838768/jbsr-103-1-1887-g7.webp", "crop": [0.336, 0, 0.664, 1], "alt": "Axial T2-weighted MRI of the sacrum" },
+      "options": ["Ewing sarcoma", "Chordoma", "Giant cell tumor", "Sacral hemangioma", "Enchondroma"],
+      "answer": 0,
+      "explain": "A destructive sacral lesion in a teenager with a soft-tissue mass larger than its bony component, extending into the spinal canal (arrow, replacing the normal bright CSF) and presacral space, is typical of Ewing sarcoma. Its high cellularity gives relatively homogeneous, only iso-intense T2 signal, unlike the very bright lobulated signal of chordoma. Chordoma affects older adults, and giant cell tumor is more often seen from late adolescence into middle age with an eccentric location.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 13-year-old girl undergoing treatment for a known soft-tissue sarcoma has new pelvic pain. Axial fat-suppressed contrast-enhanced T1-weighted MRI is shown; the lesions were low signal on T1. What is the most likely diagnosis?",
+      "image": { "src": "6838768/jbsr-103-1-1887-g8.webp", "crop": [0.5, 0, 1, 1], "alt": "Axial fat-suppressed contrast-enhanced T1-weighted MRI of the pelvis" },
+      "options": ["Bone metastases", "Multifocal hemangiomas", "Red marrow reconversion", "Multiple enchondromas", "Sacral insufficiency fractures"],
+      "answer": 0,
+      "explain": "Multiple T1 hypointense, avidly enhancing lesions scattered through the sacrum and iliac bones, some with central necrosis (arrows), in a patient with a known primary are metastases. Because the sacrum is rich in hematopoietic marrow, metastasis is the most common sacral tumor overall, and multiplicity strongly favors it over a primary lesion. Red marrow reconversion is diffuse and symmetric, lacks discrete necrotic nodules, and enhances only mildly.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 32-year-old woman has sacral pain. MRI shows a solid, intensely enhancing, expansile lytic mass centered off the midline in the upper sacrum that extends across the sacroiliac joint into the ilium. What is the most likely diagnosis?",
+      "options": ["Giant cell tumor", "Chordoma", "Sacral hemangioma", "Enchondroma", "Osteoblastic metastasis"],
+      "answer": 0,
+      "explain": "Giant cell tumor is the second most common primary sacral tumor, favors young adult women, involves both sides of the midline in the upper sacrum, and often crosses the sacroiliac joint; its solid parts are T1 low to intermediate and enhance intensely, with variable T2 signal. Chordoma is midline, usually in the lower sacrum and coccyx, and occurs in older patients with a male predominance. Fluid-fluid levels can occur in giant cell tumor, so they do not exclude it.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 48-year-old man has a lobulated T2 hyperintense lesion in the sacral body with septal enhancement. The lesion also shows cortical destruction, surrounding marrow edema, and a small soft-tissue mass. What is the next best step?",
+      "options": ["Biopsy", "Follow-up MRI in 12 months", "No further management", "Technetium-99m bone scan", "Radiographs of the pelvis"],
+      "answer": 0,
+      "explain": "A lobulated T2-bright lesion with septal (ring-and-arc) enhancement is cartilaginous, and a sacral enchondroma should be quiet: no marrow edema, no soft-tissue mass, no cortical destruction, and no solid enhancement. When these aggressive features appear, chondrosarcoma is likely and tissue sampling is required. Imaging follow-up is appropriate only for a lesion without these features.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 60-year-old woman with treated breast cancer has an S1 lesion that is T1 isointense and T2 heterogeneous hyperintense with enhancement. Which additional feature most favors an atypical hemangioma over a metastasis?",
+      "options": ["Preserved vertebral height with intact cortex", "Cortical disruption with soft-tissue extension", "Peripheral T2 hyperintense halo", "Diffuse low signal on all sequences", "Pathologic collapse of the body"],
+      "answer": 0,
+      "explain": "Atypical hemangiomas contain less fat and more vascular tissue, so their T1 and T2 appearance overlaps with metastases. A sharp margin, maintained vertebral height, an intact cortex, and enlarged paraspinal vessels favor hemangioma. A peripheral T2 hyperintense rim is uncommon but highly specific for metastasis, and cortical destruction or collapse also points toward malignancy.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 72-year-old man with prostate cancer and a rising PSA has new sacral pain. Sacral metastases are found on MRI. Which signal pattern do they most likely show?",
+      "options": ["Low signal on all sequences", "High T1 and high T2 signal", "Low T1 signal with fluid-fluid levels", "High T1 signal that suppresses on fat saturation", "Target sign with peripheral T2 halo only"],
+      "answer": 0,
+      "explain": "Prostate cancer is the main exception to the rule that sacral metastases are osteolytic: its metastases are predominantly osteoblastic, and sclerotic bone is hypointense on all sequences. Lytic metastases from lung, breast, kidney, and other primaries are T1 hypointense and iso- to hyperintense on T2 and STIR. High T1 signal that suppresses with fat saturation suggests fat, as in a typical hemangioma.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old woman has a solitary lytic sacral lesion found during workup for back pain. Before any history is obtained, which type of sacral tumor is statistically most likely?",
+      "options": ["Metastasis", "Chordoma", "Giant cell tumor", "Ewing sarcoma", "Chondrosarcoma"],
+      "answer": 0,
+      "explain": "Because the sacrum is rich in hematopoietic marrow, metastases are by far the most common sacral tumors, and primary tumors account for only a small fraction. Chordoma is the most common primary sacral tumor, which makes it a tempting but wrong answer to the overall question. A primary bone tumor becomes more likely when the lesion is solitary and there is no history of cancer, so the clinical history must always be sought.",
+      "ref": "s1"
+    }
+  ]
+}

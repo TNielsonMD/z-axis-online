@@ -1,0 +1,105 @@
+<!--title: Equivalent dose and effective dose-->
+<section><h2 id="s3-6">Equivalent dose</h2>
+<p>The top two rungs of the ladder are both in sieverts, and both are calculated, not measured. Equivalent dose adjusts an organ's absorbed dose for the type of radiation. Effective dose then adjusts for which organs were irradiated. The exam asks you to compute both, to know which weighting factors changed, and above all to know what effective dose may and may not be used for.</p>
+<p>Equal absorbed doses of different radiations do not do equal harm. Densely ionizing (high-LET) particles such as alpha particles cause more complex, less repairable DNA damage than x-rays. <strong>Equivalent dose</strong> to an organ or tissue T adjusts for this:</p>
+<p>H<sub>T</sub> = Σ<sub>R</sub> w<sub>R</sub> × D<sub>T,R</sub></p>
+<p>Here D<sub>T,R</sub> is the mean absorbed dose to the organ from radiation type R, and w<sub>R</sub> is the radiation weighting factor for that type.</p>
+
+<h3 id="s3-6-1">Radiation weighting factors</h3>
+<p>The International Commission on Radiological Protection (ICRP) chooses w<sub>R</sub> from the relative biological effectiveness of each radiation for stochastic effects at low dose. They are judgment values, not measured RBEs (<a class="xref" href="#x-phy03-t3">Table 7.1</a>). The ICRP 103 values to know are 1 for photons and electrons, 2 for protons, 20 for alpha particles, and an energy-dependent value for neutrons. The proton value is the change to remember: ICRP 60 had used 5 for protons, and step values for neutrons where ICRP 103 uses a continuous function of energy.</p>
+
+<figure class="tbl" id="x-phy03-t3"><figcaption><b class="cap-label">Table 7.1.</b> <span class="cap-title">Radiation weighting factors (ICRP 103) and NRC quality factors</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Radiation</th><th>ICRP 103 w<sub>R</sub></th><th>NRC quality factor Q (10 CFR 20.1004)</th></tr></thead>
+<tbody>
+<tr><td>Photons (x-rays, γ-rays), all energies</td><td>1</td><td>1</td></tr>
+<tr><td>Electrons, positrons, beta particles, muons</td><td>1</td><td>1</td></tr>
+<tr><td>Protons</td><td>2</td><td>10 (high-energy protons)</td></tr>
+<tr><td>Neutrons</td><td>Continuous function of energy: about 2.5 thermal, peak near 20 at about 1 MeV</td><td>10 if energy unknown; 2 to 11 by energy</td></tr>
+<tr><td>Alpha particles, fission fragments, heavy ions</td><td>20</td><td>20</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>ICRP 60 had used 5 for protons and step values for neutrons.</p></div>
+</figure>
+
+<p>Every radiation in diagnostic imaging and nuclear medicine (photons, beta particles, positrons, conversion electrons) has w<sub>R</sub> = 1. Organ dose in mGy and equivalent dose in mSv are therefore the same number: an absorbed dose of 12 mGy to the bladder wall from an F-18 FDG study is an equivalent dose of 12 mSv. The factor matters for alpha emitters such as Ra-223, for radon progeny and for neutrons.</p>
+<p>As a worked example, suppose a worker's hand receives 0.5 mGy from gamma rays and 0.1 mGy from alpha particles. Then H = (1 × 0.5) + (20 × 0.1) = 2.5 mSv. Weight each radiation separately, then add. The wrong answers come from ignoring the weighting, from dropping the gamma component, or from applying 20 to the total absorbed dose.</p>
+<p>The NRC keeps the older ICRP 26 terms, <strong>dose equivalent</strong> and <strong>quality factor</strong> (Q). ICRP replaced them with equivalent dose and w<sub>R</sub> in 1990. Exam questions may use either set of words.</p>
+<p class="callout"><strong>What they ask.</strong> Do not apply w<sub>R</sub> to judge tissue reactions. Skin, lens and fetal thresholds are in Gy of absorbed dose. ICRP Publication 147 (2021) concluded that equivalent dose is not needed as a separate protection quantity, and that future limits for skin, extremities and lens should be set in absorbed dose.</p>
+
+<h3 id="s3-6-2">Sievert</h3>
+<p>Equivalent dose is expressed in sieverts. Because w<sub>R</sub> is dimensionless, 1 Sv is also 1 J/kg, and the separate name is there to signal that weighting has been applied. NRC organ limits use it: 0.5 Sv a year to any organ, skin or extremity, and 0.15 Sv a year to the lens (Lesson 24). Personal dosimeters report operational quantities designed to estimate these values: deep dose at 1 cm depth, lens dose at 0.3 cm and shallow dose at 0.007 cm.</p>
+
+<h3 id="s3-6-3">Rem</h3>
+<p>The rem (roentgen equivalent man) is the traditional unit. Dose equivalent in rem equals absorbed dose in rad times Q, and 1 rem = 0.01 Sv = 10 mSv. The pairs to have ready are 1 mrem = 10 μSv, 100 mrem = 1 mSv and 5 rem = 50 mSv. The lens limit above is written by the NRC as 15 rem, which is 150 mSv.</p>
+</section>
+
+<section><h2 id="s3-7">Effective dose</h2>
+<p>Medical exposures are partial-body, and organs differ in radiosensitivity. <strong>Effective dose</strong> (E) puts any exposure on one scale as a weighted sum of organ equivalent doses:</p>
+<p>E = Σ<sub>T</sub> w<sub>T</sub> × H<sub>T</sub></p>
+<p>Its meaning is the uniform whole-body dose that would carry the same total stochastic detriment as the actual, non-uniform exposure. ICRP calculates it for a <em>reference person</em>, who is sex-averaged and averaged over ages, using computational phantoms and not any real patient. Effective dose therefore cannot be measured, only calculated.</p>
+
+<h4 id="s3-7-uses">What it is for, and what it is not for</h4>
+<p>Effective dose is appropriate for comparing examinations, protocols and modalities, such as a CT pulmonary angiogram protocol against a V/Q scan protocol. It is also the right quantity for optimization, for dose limits, for adding external and internal exposures, and for comparison with natural background, which is about 3.1 mSv a year in the United States.</p>
+<p>It is not appropriate for the cancer risk of a named patient, for skin injury or other tissue reactions, or for fetal dose. Those need organ absorbed dose, with age- and sex-specific risk models where the question is cancer risk. The uncertainty of effective dose is about ±40% even for a standard adult and far more for an individual. It should guide professionals who are optimizing protocols, and it should not be quoted to a patient as a personal risk.</p>
+<p>ICRP 147 restated this position in 2021. Effective dose may be used as an approximate indicator of possible stochastic risk, with the understanding that lifetime cancer risk varies with age at exposure, sex and population group. Per mSv, the risk is higher for children and lower for older adults.</p>
+
+<h4 id="s3-7-estimating">Estimating it in practice</h4>
+<p>Clinically, effective dose is estimated by multiplying a measurable dose indicator by a conversion coefficient derived from phantom calculations.</p>
+<p>For CT, E ≈ DLP × k. With the adult chest k-factor of 0.014 mSv/(mGy·cm), a DLP of 400 mGy·cm gives about 5.6 mSv. A head CT with a DLP of 1,000 mGy·cm and k = 0.0021 gives about 2.1 mSv. Pediatric k-factors are larger: for a newborn they are about 3 times the adult value for the chest or abdomen and about 5 times for the head.</p>
+<p>For nuclear medicine, E = administered activity × dose coefficient. F-18 FDG has a coefficient of about 0.019 mSv/MBq, so 370 MBq gives about 7 mSv. This is the step where dosage (MBq) turns into dose (mSv). For fluoroscopy and radiography, P<sub>KA</sub> or entrance air kerma is multiplied by a projection-specific coefficient.</p>
+<p>For a sense of scale, typical adult values are 0.02 mSv for a chest radiograph, about 2 mSv for a head CT and about 8 mSv for an abdomen CT. A few interventional procedures reach several tens of mSv.</p>
+
+<h3 id="s3-7-1">Tissue weighting factors</h3>
+<p>Tissue weighting factors (w<sub>T</sub>) give each organ's share of the detriment from uniform whole-body exposure, and they add to 1.00. ICRP has revised them twice, and the NRC still uses the oldest set (<a class="xref" href="#x-phy03-t4">Table 7.2</a>).</p>
+
+<figure class="tbl" id="x-phy03-t4"><figcaption><b class="cap-label">Table 7.2.</b> <span class="cap-title">Tissue weighting factors in three generations of ICRP recommendations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Tissue</th><th>ICRP 103 (2007), current</th><th>ICRP 60 (1990)</th><th>ICRP 26 (1977), used by NRC</th></tr></thead>
+<tbody>
+<tr><td>Red bone marrow, colon, lung, stomach</td><td>0.12 each</td><td>0.12 each</td><td>Marrow 0.12, lung 0.12; colon and stomach in remainder</td></tr>
+<tr><td>Breast</td><td>0.12</td><td>0.05</td><td>0.15</td></tr>
+<tr><td>Remainder tissues (adrenals, heart, kidneys, pancreas, prostate or uterus, and others)</td><td>0.12 (shared)</td><td>0.05</td><td>0.30</td></tr>
+<tr><td>Gonads</td><td>0.08</td><td>0.20</td><td>0.25</td></tr>
+<tr><td>Bladder, esophagus, liver</td><td>0.04 each</td><td>0.05 each</td><td>remainder</td></tr>
+<tr><td>Thyroid</td><td>0.04</td><td>0.05</td><td>0.03</td></tr>
+<tr><td>Bone surface, skin</td><td>0.01 each</td><td>0.01 each</td><td>Bone surface 0.03; skin not weighted</td></tr>
+<tr><td>Brain, salivary glands</td><td>0.01 each</td><td>Brain in remainder</td><td>remainder</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Each column sums to 1.00. The NRC lists the ICRP 26 values in 10 CFR 20.1003.</p></div>
+</figure>
+
+<p>Two changes in ICRP 103 are favorite questions. The <strong>gonads fell</strong> from 0.20 to 0.08, because heritable effects have never been shown in human populations and their estimated risk was revised down. The <strong>breast rose</strong> from 0.05 to 0.12, because newer cancer incidence data show it to be among the most radiosensitive organs. Chest CT therefore has a higher effective dose under ICRP 103 than under ICRP 60. For completeness, the thyroid went from 0.05 to 0.04 and the lung stayed at 0.12.</p>
+<p>As a worked example, suppose a radioiodine study delivers an equivalent dose of 10 mSv to the thyroid and negligible dose elsewhere. Then E = 0.04 × 10 mSv = 0.4 mSv. With two organs, weight each one and add: 20 mSv to the thyroid and 5 mSv to the esophagus give 0.04 × 20 + 0.04 × 5 = 1.0 mSv. Conversely, if every organ received 3 mSv, E = 3 mSv, because the factors sum to 1.</p>
+<p>The NRC defines <strong>total effective dose equivalent</strong> (TEDE) as the external deep-dose equivalent plus the committed effective dose equivalent from intakes, using the ICRP 26 weights (breast 0.15, gonads 0.25). The NRC dropped its plan to adopt ICRP 103 values. US worker doses are therefore still calculated with factors from 1977, while published effective doses for imaging use ICRP 103. That is not a typo, and it is why the two can differ.</p>
+<p class="callout"><strong>What they ask.</strong> In ICRP 103 the breast rose from 0.05 to 0.12 and the gonads fell from 0.20 to 0.08. The NRC still uses ICRP 26 weighting factors, along with the terms dose equivalent, quality factor and TEDE.</p>
+
+<h3 id="s3-7-2">Sievert</h3>
+<p>Effective dose is reported in sieverts, and for imaging almost always in millisieverts. The occupational limit is 50 mSv a year and the public limit is 1 mSv a year (Lesson 24). For protection purposes ICRP uses a nominal detriment of about 5% per Sv, so 10 mSv corresponds to roughly 5 in 10,000. That figure describes a population, not an individual (Lesson 22).</p>
+<p class="callout"><strong>What they ask.</strong> Effective dose is in Sv, is calculated and never measured, uses a sex- and age-averaged reference person, and is the right quantity for comparing a CT with a nuclear medicine study. It is the wrong quantity for skin injury, fetal dose or a named patient's risk.</p>
+
+<h3 id="s3-7-3">Rem</h3>
+<p>In traditional units, effective dose is in rem or mrem, with 1 rem = 10 mSv. The NRC writes its annual limits as 5 rem (0.05 Sv) TEDE for workers and 0.1 rem (1 mSv) for members of the public. Background of 3.1 mSv a year is about 310 mrem.</p>
+</section>
+
+<section><h2 id="pl07-key">If you remember nothing else</h2>
+<ul>
+<li>Equivalent dose is H<sub>T</sub> = Σ w<sub>R</sub> D<sub>T,R</sub>, in Sv, with w<sub>R</sub> = 1 for photons and electrons, 2 for protons, 20 for alpha particles and an energy-dependent value for neutrons.</li>
+<li>Photons, beta particles, positrons and conversion electrons all have w<sub>R</sub> = 1, so for them organ dose in mGy and equivalent dose in mSv are the same number; alpha emitters such as Ra-223 are the exception.</li>
+<li>Tissue reactions are judged in Gy of absorbed dose, not with w<sub>R</sub> and not with effective dose.</li>
+<li>Effective dose is E = Σ w<sub>T</sub> H<sub>T</sub>, in Sv; it is calculated for a reference person and is used to compare exams and set limits, not to state an individual's risk.</li>
+<li>For CT, E ≈ DLP × k, and the adult chest k-factor is 0.014 mSv/(mGy·cm).</li>
+<li>ICRP 103 has breast 0.12 (up from 0.05), gonads 0.08 (down from 0.20), thyroid 0.04 and skin 0.01, and the factors sum to 1.</li>
+<li>The NRC still uses ICRP 26 weighting factors and the terms dose equivalent, quality factor and TEDE.</li>
+<li>1 Sv = 100 rem, 1 rem = 10 mSv and 1 mrem = 10 μSv.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl07-refs">Sources</h2>
+<ol>
+<li>International Commission on Radiological Protection. The 2007 Recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann ICRP 2007;37(2–4).</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 20.1004, Units of radiation dose, and 20.1005, Units of radioactivity. eCFR, current text checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A</li>
+<li>International Commission on Radiological Protection. Use of dose quantities in radiological protection. ICRP Publication 147. Ann ICRP 2021;50(1). doi:10.1177/0146645320911864</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 20.1003, Definitions (weighting factors, TEDE), 20.1201, Occupational dose limits for adults, and 20.1301, Dose limits for individual members of the public. eCFR, checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20</li>
+<li>Verdun FR, Bochud F, Gudinchet F, Aroua A, Schnyder P, Meuli R. Radiation risk: what you should know to tell your patient. RadioGraphics 2008;28(7):1807–1816. doi:10.1148/rg.287085042</li>
+<li>National Council on Radiation Protection and Measurements. Ionizing Radiation Exposure of the Population of the United States. NCRP Report 160, 2009.</li>
+<li>American Association of Physicists in Medicine. The Measurement, Reporting, and Management of Radiation Dose in CT. AAPM Report 96, 2008, Table 3. https://www.aapm.org/pubs/reports/RPT_96.pdf</li>
+<li>Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li>International Commission on Radiological Protection. 1990 Recommendations of the International Commission on Radiological Protection. ICRP Publication 60. Ann ICRP 1991;21(1–3).</li>
+</ol></section>

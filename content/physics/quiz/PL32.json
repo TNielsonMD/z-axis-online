@@ -1,0 +1,185 @@
+{
+ "slot": "PL32",
+ "questions": [
+  {
+   "id": "PHY15-007",
+   "kind": "calculation",
+   "topic": "Scatter-to-primary ratio",
+   "stem": "Without a grid, the scatter-to-primary ratio behind a thick abdomen is 3. What fraction of the scatter-free subject contrast remains?",
+   "options": [
+    "75%",
+    "67%",
+    "33%",
+    "25%"
+   ],
+   "answer": 3,
+   "explain": "Scatter adds a uniform background, so contrast is multiplied by 1/(1 + SPR) = 1/4 = 25%. 75% is the scatter fraction, and 33% and 67% come from using 1/SPR or its complement.",
+   "ref": "s8-2-3-1"
+  },
+  {
+   "id": "PHY15-008",
+   "kind": "concept",
+   "topic": "Scatter production",
+   "stem": "Which change reduces the amount of scatter produced in the patient?",
+   "options": [
+    "Collimating to a smaller field",
+    "Changing from an 8:1 to a 12:1 grid",
+    "Lowering the tube current",
+    "Increasing the air gap between patient and detector"
+   ],
+   "answer": 0,
+   "explain": "Scatter comes from the irradiated volume, so a smaller field produces less. A higher-ratio grid and an air gap reduce the scatter that reaches the detector, not the amount produced, and lowering mA scales primary and scatter equally.",
+   "ref": "s8-2-3-1"
+  },
+  {
+   "id": "PHY15-009",
+   "kind": "pitfall",
+   "topic": "Software scatter correction",
+   "stem": "A department replaces the 8:1 grid on portable abdomens with software scatter correction and lowers the mAs so the detector receives the same exposure as before. Compared with gridded images, the new images will most likely show:",
+   "options": [
+    "Similar displayed contrast but a lower contrast-to-noise ratio",
+    "A higher contrast-to-noise ratio at lower dose with no trade-off",
+    "Grid lines left behind by the suppression software",
+    "Lower displayed contrast that processing cannot raise"
+   ],
+   "answer": 0,
+   "explain": "The software subtracts an estimate of the scatter, restoring displayed contrast, but the scattered photons' quantum noise remains and fewer of the detected photons are primary. That is why vendor charts for these modes cut mAs much less than the full grid allowance.",
+   "ref": "s8-2-3-2"
+  },
+  {
+   "id": "PHY15-010",
+   "kind": "calculation",
+   "topic": "Bucky factor",
+   "stem": "Primary and scatter reach a grid in the ratio 1 : 3. The grid transmits 60% of primary (Tp = 0.60) and 10% of scatter (Ts = 0.10). What is the Bucky factor?",
+   "options": [
+    "1.7",
+    "2.7",
+    "4.4",
+    "6.0"
+   ],
+   "answer": 2,
+   "explain": "Transmitted = 0.60 + 0.30 = 0.90 of 4 incident, so Tt = 0.225 and B = 1/Tt ≈ 4.4. 6.0 is the selectivity Tp/Ts, 2.7 is the contrast improvement factor Tp/Tt, and 1.7 is 1/Tp.",
+   "ref": "s8-2-3-2"
+  },
+  {
+   "id": "PHY15-011",
+   "kind": "calculation",
+   "topic": "Contrast improvement factor",
+   "stem": "Primary and scatter reach a grid in equal amounts (SPR = 1). The grid has Tp = 0.70 and Ts = 0.10. What is its contrast improvement factor?",
+   "options": [
+    "0.70",
+    "1.75",
+    "2.50",
+    "7.0"
+   ],
+   "answer": 1,
+   "explain": "Tt = (0.70 + 0.10)/2 = 0.40, and K = Tp/Tt = 0.70/0.40 = 1.75. 2.50 is the Bucky factor 1/Tt, and 7.0 is the selectivity Tp/Ts.",
+   "ref": "s8-2-3-2"
+  },
+  {
+   "id": "PHY15-014",
+   "kind": "calculation",
+   "topic": "Grid cutoff",
+   "stem": "A 10:1 focused grid with a 100 cm focal distance is used at 100 cm, but the tube is 3 cm off center across the grid strips. About what fraction of primary is lost?",
+   "options": [
+    "3%",
+    "0%",
+    "30%",
+    "60%"
+   ],
+   "answer": 2,
+   "explain": "For lateral decentering the loss ≈ r × b/f0 = 10 × 3/100 = 0.30, the same everywhere in the field. 3% forgets the grid ratio, 0% wrongly assumes that working at the focal distance protects against decentering, and 60% doubles the angle.",
+   "ref": "s8-2-4-3-2"
+  },
+  {
+   "id": "PHY15-015",
+   "kind": "scenario",
+   "topic": "Grid cutoff",
+   "stem": "A 12:1 grid focused at 100 cm is left in a wall stand used for PA chests at 180 cm SID. The images will most likely show:",
+   "options": [
+    "Uniformly reduced exposure across the whole image",
+    "Reduced exposure on one lateral side only",
+    "Normal exposure centrally, falling toward both lateral edges",
+    "Exposure confined to a narrow central band"
+   ],
+   "answer": 2,
+   "explain": "Off-distance use misaligns the beam and strips by an angle that grows with distance from the center, so cutoff is symmetric and worst at both edges; at 17 cm from center this grid loses about 90% of primary. Uniform loss suggests decentering or tilt, one-sided loss is unusual for off-distance use, and a narrow central band suggests an upside-down grid.",
+   "ref": "s8-2-4-3-2"
+  },
+  {
+   "id": "PHY15-016",
+   "kind": "pitfall",
+   "topic": "Grid cutoff",
+   "stem": "A focused 12:1 grid is placed upside down in a table Bucky at its focal distance. The image shows:",
+   "options": [
+    "A narrow exposed band in the center with severe loss toward both edges",
+    "Uniform underexposure of about 24%",
+    "Visible grid lines but no change in exposure",
+    "Loss on the anode side of the image only"
+   ],
+   "answer": 0,
+   "explain": "Inverted strips tilt away from the focal spot, so the mismatch angle doubles with distance from the center; for a 12:1 grid only about 4 cm on each side of center survives. Uniform 24% loss is what 2 cm of lateral decentering would cause.",
+   "ref": "s8-2-4-3-2"
+  },
+  {
+   "id": "PHY15-017",
+   "kind": "scenario",
+   "topic": "Tube angulation",
+   "stem": "An AP axial view is taken in the table Bucky with a 30° caudal tube angle. The linear grid's strips run along the long axis of the table. What happens at the grid?",
+   "options": [
+    "Severe cutoff, because any angle misaligns a focused grid",
+    "No grid cutoff, because the angle is along the strips",
+    "Uniform cutoff equal to the grid ratio times the angle",
+    "Cutoff only on the side toward which the tube is angled"
+   ],
+   "answer": 1,
+   "explain": "Tilting along the strips does not change the angle at which rays cross the interspaces, so there is no cutoff. Angling across the strips would cause a uniform loss of about r × tan α. Bucky grids are oriented so routine cranial and caudal angles run along the strips.",
+   "ref": "s8-2-4-2"
+  },
+  {
+   "id": "PHY15-018",
+   "kind": "calculation",
+   "topic": "Grid conversion factors",
+   "stem": "A portable abdomen is acceptable at 12 mAs with a 6:1 grid (conversion factor 3). The technologist switches to a 12:1 grid (conversion factor 5). What mAs keeps the detector exposure about the same?",
+   "options": [
+    "7.2 mAs",
+    "24 mAs",
+    "60 mAs",
+    "20 mAs"
+   ],
+   "answer": 3,
+   "explain": "New mAs = 12 × 5/3 = 20 mAs. 7.2 mAs inverts the ratio, and 60 mAs multiplies by 5 without removing the factor already applied for the 6:1 grid.",
+   "ref": "s8-2-4-3-4"
+  },
+  {
+   "id": "PHY15-023",
+   "kind": "scenario",
+   "topic": "Collimation",
+   "stem": "A technologist exposes a hand with the collimator open to 35 × 43 cm, then electronically crops the image to the hand before sending it to PACS. Which statement is correct?",
+   "options": [
+    "Patient dose falls to that of a hand-sized field once the image is cropped",
+    "Only the scatter is reduced; the kerma-area product is unchanged",
+    "Dose, scatter and kerma-area product are those of the wide field; masking removes none of them",
+    "Dose is unchanged, but masking removes the scatter and raises contrast"
+   ],
+   "answer": 2,
+   "explain": "Electronic collimation acts after the exposure, so the patient received the wide field's kerma-area product and the image already contains its scatter; masking hides pixels but does not remove scatter from the hand. It must never be used to hide poor collimation.",
+   "ref": "s8-2-4-1"
+  },
+  {
+   "id": "PHY15-024",
+   "kind": "calculation",
+   "topic": "Technique selection",
+   "stem": "An exposure at 70 kV and 20 mAs gives the target exposure index. Using the 15% rule, the technologist raises the kV to 80. About what mAs keeps the detector exposure the same?",
+   "options": [
+    "5 mAs",
+    "10 mAs",
+    "20 mAs",
+    "40 mAs"
+   ],
+   "answer": 1,
+   "explain": "80 kV is about 15% above 70 kV, which roughly doubles detector exposure, so the mAs is halved to 10. Keeping 20 mAs would double the exposure index, and 40 mAs moves in the wrong direction.",
+   "ref": "s8-2-5"
+  }
+ ]
+}

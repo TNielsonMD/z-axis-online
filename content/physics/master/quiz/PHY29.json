@@ -1,0 +1,365 @@
+{
+ "slot": "PHY29",
+ "questions": [
+  {
+   "id": "PHY29-001",
+   "kind": "calculation",
+   "topic": "Larmor frequency",
+   "stem": "A 3.0 T scanner must transmit RF at the hydrogen resonance frequency. What is that frequency?",
+   "options": [
+    "42.6 MHz",
+    "63.9 MHz",
+    "127.7 MHz",
+    "255.4 MHz"
+   ],
+   "answer": 2,
+   "explain": "f0 = 42.58 MHz/T × 3.0 T ≈ 127.7 MHz. 63.9 MHz is the 1.5 T value, 42.6 MHz is the frequency per tesla (1 T), and 255 MHz would correspond to 6 T.",
+   "ref": "s13-1-3-3"
+  },
+  {
+   "id": "PHY29-002",
+   "kind": "calculation",
+   "topic": "Field units",
+   "stem": "Current ACR guidance uses a 9 G line to bound the static-field hazard area. Expressed in SI units, 9 G equals:",
+   "options": [
+    "0.09 mT",
+    "0.9 mT",
+    "9 mT",
+    "0.9 T"
+   ],
+   "answer": 1,
+   "explain": "1 mT = 10 G, so 9 G = 0.9 mT. 9 mT would be 90 G, and 0.9 T is 9,000 G, roughly the field inside a low-field scanner.",
+   "ref": "s13-1-2-1"
+  },
+  {
+   "id": "PHY29-003",
+   "kind": "concept",
+   "topic": "Susceptibility classes",
+   "stem": "Hemosiderin in an old hematoma behaves magnetically as which class of material?",
+   "options": [
+    "Diamagnetic",
+    "Paramagnetic",
+    "Superparamagnetic",
+    "Ferromagnetic"
+   ],
+   "answer": 2,
+   "explain": "Hemosiderin and ferritin contain iron oxide crystals too small for more than one domain: they magnetize strongly in the field but keep no magnetization afterward, which is superparamagnetism. Ferromagnetic materials have coupled domains and remanence; paramagnetic species such as Gd3+ have a much smaller positive susceptibility.",
+   "ref": "s13-1-1-1"
+  },
+  {
+   "id": "PHY29-004",
+   "kind": "concept",
+   "topic": "Susceptibility classes",
+   "stem": "Which of these hemoglobin states or ions is diamagnetic?",
+   "options": [
+    "Oxyhemoglobin",
+    "Deoxyhemoglobin",
+    "Methemoglobin",
+    "Gd3+ ion"
+   ],
+   "answer": 0,
+   "explain": "Oxyhemoglobin has all electrons paired and is diamagnetic, like water and most tissue. Deoxyhemoglobin and methemoglobin contain iron with unpaired electrons and are paramagnetic, as is Gd3+ with seven unpaired electrons.",
+   "ref": "s13-1-1-1"
+  },
+  {
+   "id": "PHY29-005",
+   "kind": "calculation",
+   "topic": "Spin populations",
+   "stem": "At body temperature the excess of protons in the parallel (low-energy) state is about 3.3 per million per tesla. At 3 T the excess is closest to:",
+   "options": [
+    "1 per million",
+    "3 per million",
+    "100 per million",
+    "10 per million"
+   ],
+   "answer": 3,
+   "explain": "The excess scales linearly with B0: 3.3 × 3 ≈ 10 per million (about 5 per million at 1.5 T). 3 per million is roughly the 1 T value; 100 per million would need about 30 T.",
+   "ref": "s13-1-3-1"
+  },
+  {
+   "id": "PHY29-006",
+   "kind": "calculation",
+   "topic": "Larmor equation and gradients",
+   "stem": "A 20 mT/m gradient is switched on along z. By how much does the proton precession frequency change 5 cm from isocenter?",
+   "options": [
+    "42.6 MHz",
+    "4.26 kHz",
+    "426 kHz",
+    "42.6 kHz"
+   ],
+   "answer": 3,
+   "explain": "ΔB = 0.020 T/m × 0.05 m = 1 mT, and Δf = 42.58 MHz/T × 0.001 T ≈ 42.6 kHz. 4.26 kHz would need only 0.1 mT, and 42.6 MHz is the frequency shift for a full tesla.",
+   "ref": "s13-1-3-3"
+  },
+  {
+   "id": "PHY29-007",
+   "kind": "calculation",
+   "topic": "Chemical shift",
+   "stem": "Fat protons resonate about 3.5 ppm below water. What is the fat–water frequency difference at 3 T?",
+   "options": [
+    "About 3.5 Hz",
+    "About 128 Hz",
+    "About 224 Hz",
+    "About 447 Hz"
+   ],
+   "answer": 3,
+   "explain": "3.5 × 10⁻⁶ × 127.7 MHz ≈ 447 Hz. 224 Hz is the 1.5 T value; the shift in hertz doubles with field because it is a fixed fraction of the Larmor frequency.",
+   "ref": "s13-1-3-3"
+  },
+  {
+   "id": "PHY29-008",
+   "kind": "concept",
+   "topic": "Transverse magnetization",
+   "stem": "Which quantity directly induces the voltage measured by the receive coil?",
+   "options": [
+    "Phase-coherent transverse magnetization rotating at f0",
+    "Equilibrium magnetization M0 along B0",
+    "Longitudinal magnetization Mz as it recovers",
+    "The static main field B0 itself"
+   ],
+   "answer": 0,
+   "explain": "Only rotating, in-phase transverse magnetization changes the flux through the coil and induces a voltage. M0 and Mz lie along B0 and are effectively static, and B0 is constant, so none of them induces a signal.",
+   "ref": "s13-1-4-3"
+  },
+  {
+   "id": "PHY29-009",
+   "kind": "calculation",
+   "topic": "Flip angle",
+   "stem": "A gradient-echo sequence applies a 30° pulse to fully relaxed tissue. Immediately afterward, what are the transverse and longitudinal magnetizations?",
+   "options": [
+    "Mxy 0.87 M0, Mz 0.50 M0",
+    "Mxy 0.30 M0, Mz 0.70 M0",
+    "Mxy 1.00 M0, Mz 0",
+    "Mxy 0.50 M0, Mz 0.87 M0"
+   ],
+   "answer": 3,
+   "explain": "Mxy = M0 sin 30° = 0.50 M0 and Mz = M0 cos 30° = 0.87 M0. The reversed pair is the 60° answer, and the components are not linear in angle. Keeping most of Mz is why small flip angles allow very short TR.",
+   "ref": "s13-1-5-2"
+  },
+  {
+   "id": "PHY29-010",
+   "kind": "calculation",
+   "topic": "Flip angle and RF energy",
+   "stem": "A 1 ms rectangular 90° pulse needs B1 of about 5.9 μT. To make a 180° pulse of the same 1 ms duration, how must B1 amplitude and RF energy change?",
+   "options": [
+    "B1 ×2, energy ×4",
+    "B1 ×2, energy ×2",
+    "B1 ×4, energy ×4",
+    "B1 ×1.4, energy ×2"
+   ],
+   "answer": 0,
+   "explain": "Flip angle = γB1τ, so at fixed duration the amplitude must double. Deposited power goes as B1², so the energy quadruples. That is why refocusing-pulse-heavy sequences dominate SAR.",
+   "ref": "s13-1-5-2"
+  },
+  {
+   "id": "PHY29-011",
+   "kind": "scenario",
+   "topic": "Field strength and SNR",
+   "stem": "A protocol moves from 1.5 T to 3 T and SNR roughly doubles. If the 1.5 T SNR is good enough, how far could the number of signal averages (and scan time) be cut?",
+   "options": [
+    "To one half",
+    "To one quarter",
+    "To one eighth",
+    "It cannot be cut at all"
+   ],
+   "answer": 1,
+   "explain": "SNR grows as the square root of the number of averages, so a twofold SNR surplus allows four times fewer averages. Halving the averages would lower SNR only by √2.",
+   "ref": "s13-1-4-5"
+  },
+  {
+   "id": "PHY29-012",
+   "kind": "scenario",
+   "topic": "Field strength and SAR",
+   "stem": "A body sequence that gives a SAR of 0.8 W/kg at 1.5 T is copied unchanged to a 3 T scanner of the same design. The expected SAR is about:",
+   "options": [
+    "0.8 W/kg",
+    "1.6 W/kg",
+    "3.2 W/kg",
+    "6.4 W/kg"
+   ],
+   "answer": 2,
+   "explain": "SAR rises with the square of B0 for the same flip angles, so doubling the field gives 4 × 0.8 = 3.2 W/kg. Assuming linear scaling gives 1.6 W/kg; this is why 3 T protocols need longer TR, fewer slices or lower refocusing angles.",
+   "ref": "s13-1-4-5"
+  },
+  {
+   "id": "PHY29-013",
+   "kind": "concept",
+   "topic": "Free-induction decay",
+   "stem": "The free-induction decay recorded right after a 90° pulse decays with which time constant?",
+   "options": [
+    "T1",
+    "T2",
+    "T2*",
+    "TE"
+   ],
+   "answer": 2,
+   "explain": "The FID loses signal from both intrinsic spin-spin dephasing and static field inhomogeneity, so it decays with T2*. Only a refocused spin echo recovers the T2 envelope; T1 governs regrowth of Mz, and TE is a sequence parameter.",
+   "ref": "s13-1-5-3"
+  },
+  {
+   "id": "PHY29-014",
+   "kind": "calculation",
+   "topic": "T2 decay",
+   "stem": "A lesion has T2 = 50 ms. What fraction of its initial transverse magnetization remains at TE = 100 ms?",
+   "options": [
+    "About 37%",
+    "About 50%",
+    "About 5%",
+    "About 14%"
+   ],
+   "answer": 3,
+   "explain": "Mxy = e^(−TE/T2) = e^(−2) ≈ 0.14. 37% is what remains after one T2 (TE = 50 ms), and 5% after three T2 (TE = 150 ms).",
+   "ref": "s13-1-6-2-2"
+  },
+  {
+   "id": "PHY29-015",
+   "kind": "calculation",
+   "topic": "T1 recovery",
+   "stem": "Tissue with T1 = 800 ms is imaged with a 90° pulse every TR = 1600 ms. About what fraction of M0 has recovered before each pulse?",
+   "options": [
+    "63%",
+    "86%",
+    "95%",
+    "50%"
+   ],
+   "answer": 1,
+   "explain": "Mz = M0(1 − e^(−TR/T1)) = 1 − e^(−2) ≈ 0.86. 63% would be TR = T1, and 95% needs TR = 3 T1.",
+   "ref": "s13-1-6-4-2"
+  },
+  {
+   "id": "PHY29-016",
+   "kind": "calculation",
+   "topic": "T2*",
+   "stem": "A tissue has T2 = 100 ms, and field inhomogeneity across the voxel contributes T2′ = 25 ms. What is T2*?",
+   "options": [
+    "125 ms",
+    "75 ms",
+    "25 ms",
+    "20 ms"
+   ],
+   "answer": 3,
+   "explain": "Rates add: 1/T2* = 1/100 + 1/25 = 0.05 ms⁻¹, so T2* = 20 ms. T2* is always shorter than both T2 and T2′; adding or subtracting the times themselves is the common error.",
+   "ref": "s13-1-6-3"
+  },
+  {
+   "id": "PHY29-017",
+   "kind": "scenario",
+   "topic": "Susceptibility near metal",
+   "stem": "After lumbar fusion with steel pedicle screws, gradient-echo images show a large signal void around the hardware. Which change best reduces the void?",
+   "options": [
+    "Switch to a fast spin-echo sequence",
+    "Lengthen the TE",
+    "Move the patient to a 3 T scanner",
+    "Lower the receiver bandwidth"
+   ],
+   "answer": 0,
+   "explain": "Refocusing pulses in spin echo reverse the static dephasing caused by the metal's field distortion. Longer TE and higher field enlarge the void, and lower bandwidth worsens distortion.",
+   "ref": "s13-1-6-3-2"
+  },
+  {
+   "id": "PHY29-018",
+   "kind": "scenario",
+   "topic": "T2* and iron",
+   "stem": "On dual-echo gradient-echo imaging at 1.5 T, the liver is darker on the 4.6 ms (in-phase) echo than on the 2.3 ms (opposed-phase) echo. What is the most likely cause?",
+   "options": [
+    "Hepatic steatosis",
+    "Hepatic iron overload",
+    "Prior gadolinium injection",
+    "Chemical-shift misregistration"
+   ],
+   "answer": 1,
+   "explain": "Signal loss on the later echo means T2* decay: iron shortens T2* so the liver darkens as TE lengthens. Fat does the opposite, with loss on the opposed-phase echo, and misregistration affects edges, not the whole organ.",
+   "ref": "s13-1-6-3-1"
+  },
+  {
+   "id": "PHY29-019",
+   "kind": "scenario",
+   "topic": "Susceptibility blooming",
+   "stem": "Which change will increase blooming around a small cerebral microbleed on a gradient-echo sequence?",
+   "options": [
+    "Shortening the TE",
+    "Moving from 3 T to 1.5 T",
+    "Increasing the voxel size",
+    "Switching to spin echo"
+   ],
+   "answer": 2,
+   "explain": "T2* dephasing grows with TE, field strength and voxel size, because a larger voxel spans more of the field variation. The other three choices all reduce blooming.",
+   "ref": "s13-1-6-3-1"
+  },
+  {
+   "id": "PHY29-020",
+   "kind": "concept",
+   "topic": "Spin-lattice relaxation",
+   "stem": "Why does fat have a much shorter T1 than CSF?",
+   "options": [
+    "Fat molecules move at rates near the Larmor frequency",
+    "Fat has a higher proton density than CSF",
+    "Fat protons resonate 3.5 ppm below water",
+    "Fat contains many unpaired electrons"
+   ],
+   "answer": 0,
+   "explain": "T1 relaxation needs fluctuating fields at the Larmor frequency; medium-sized fat molecules move near that rate, while free water tumbles far too fast. Chemical shift changes frequency, not T1, and fat is diamagnetic, not paramagnetic.",
+   "ref": "s13-1-6-4-1"
+  },
+  {
+   "id": "PHY29-021",
+   "kind": "scenario",
+   "topic": "Field-strength dependence",
+   "stem": "A brain protocol is moved from 1.5 T to 3 T. Which change in tissue relaxation is expected?",
+   "options": [
+    "T1 and T2 both lengthen markedly",
+    "Neither T1 nor T2 changes",
+    "T1 shortens while T2 lengthens",
+    "T1 lengthens while T2 changes little"
+   ],
+   "answer": 3,
+   "explain": "At higher field fewer molecular motions match the higher Larmor frequency, so T1 lengthens, typically by about 15–40%. T2 stays similar or shortens slightly. TR and inversion times must be adjusted accordingly.",
+   "ref": "s13-1-6-4-4"
+  },
+  {
+   "id": "PHY29-022",
+   "kind": "calculation",
+   "topic": "Inversion recovery",
+   "stem": "Fat has T1 ≈ 260 ms at 1.5 T. After a 180° inversion pulse, at about what time does fat's longitudinal magnetization pass through zero?",
+   "options": [
+    "90 ms",
+    "130 ms",
+    "180 ms",
+    "260 ms"
+   ],
+   "answer": 2,
+   "explain": "Mz = M0(1 − 2e^(−t/T1)) is zero at t = T1 × ln 2 ≈ 0.69 × 260 ≈ 180 ms. 130 ms is half of T1, and at 260 ms Mz has already recovered to about +0.26 M0.",
+   "ref": "s13-1-6-4-2"
+  },
+  {
+   "id": "PHY29-023",
+   "kind": "scenario",
+   "topic": "Short-T1 substances",
+   "stem": "A subacute hematoma is bright on T1-weighted images. Which substance explains this, and how?",
+   "options": [
+    "Methemoglobin, a paramagnetic species that shortens T1",
+    "Oxyhemoglobin, a diamagnetic species that lengthens T2",
+    "Hemosiderin, which shortens T1 through chemical shift",
+    "Calcium, which raises the mobile proton density"
+   ],
+   "answer": 0,
+   "explain": "Methemoglobin has unpaired electrons whose strong fluctuating fields shorten T1, so subacute blood is bright on T1-weighted images. Hemosiderin mainly causes T2* loss, and calcium is diamagnetic with few mobile protons.",
+   "ref": "s13-1-6-4-3"
+  },
+  {
+   "id": "PHY29-024",
+   "kind": "pitfall",
+   "topic": "Dipoles in a field",
+   "stem": "A technologist says a ferromagnetic clip is pulled hardest at isocenter because the field is strongest there. What is correct?",
+   "options": [
+    "Both torque and pull peak at isocenter",
+    "Torque peaks at isocenter; pull peaks near the bore entrance",
+    "Neither torque nor pull acts in a uniform field",
+    "Pull peaks at isocenter; torque peaks near the bore entrance"
+   ],
+   "answer": 1,
+   "explain": "A dipole in a uniform field feels torque but no net pull; translational force needs a spatial gradient, which is steepest near the bore entrance. Torque is greatest where the field is strongest, at isocenter.",
+   "ref": "s13-1-2-2"
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+  "slot": "PHY35",
+  "questions": [
+    {
+      "id": "PHY35-001",
+      "kind": "calculation",
+      "topic": "Decay equation",
+      "stem": "A syringe contains 800 MBq of Tc-99m (half-life 6.0 h) at 08:00. The injection is delayed until 11:00. About how much activity is in the syringe at 11:00?",
+      "options": [
+        "400 MBq",
+        "566 MBq",
+        "600 MBq",
+        "707 MBq"
+      ],
+      "answer": 1,
+      "explain": "Three hours is half a half-life, so the remaining fraction is (1/2)^0.5 ≈ 0.71, and 800 × 0.71 ≈ 566 MBq. 400 MBq would need a full half-life. 600 MBq assumes linear loss of 25% in half a half-life, which ignores the exponential shape of decay.",
+      "ref": "s14-1-2-equation"
+    },
+    {
+      "id": "PHY35-002",
+      "kind": "calculation",
+      "topic": "Precalibrated doses",
+      "stem": "A PET center needs 370 MBq of F-18 FDG at the moment of injection, scheduled 110 minutes after the dose is calibrated at the radiopharmacy. What activity should be ordered at calibration time?",
+      "options": [
+        "555 MBq",
+        "629 MBq",
+        "740 MBq",
+        "1,110 MBq"
+      ],
+      "answer": 2,
+      "explain": "110 minutes is one F-18 half-life, so the ordered activity must be twice the needed activity: 2 × 370 = 740 MBq. 555 MBq adds only 50%, and 1,110 MBq would cover more than one and a half half-lives. Precalibrated doses always carry the activity that will decay before use.",
+      "ref": "s14-1-2-equation"
+    },
+    {
+      "id": "PHY35-003",
+      "kind": "calculation",
+      "topic": "Effective half-life",
+      "stem": "A Tc-99m agent (physical half-life 6 h) is cleared from an organ with a biological half-life of 24 h. What is its effective half-life in that organ?",
+      "options": [
+        "4.8 h",
+        "6 h",
+        "15 h",
+        "30 h"
+      ],
+      "answer": 0,
+      "explain": "1/T_E = 1/6 + 1/24 = 5/24, so T_E = 24/5 = 4.8 h. The effective half-life is always shorter than both the physical and biological half-lives, so 6 h or more cannot be right. 15 h is the arithmetic mean and 30 h the sum, neither of which applies to combined exponential removal.",
+      "ref": "s14-1-2-halflife"
+    },
+    {
+      "id": "PHY35-004",
+      "kind": "concept",
+      "topic": "Effective half-life",
+      "stem": "Xe-133 has a physical half-life of 5.25 days. In a patient with normal lungs, which quantity mainly determines how long the gas irradiates the lungs after a ventilation study?",
+      "options": [
+        "The 5.25-day physical half-life",
+        "The sum of physical and biological half-lives",
+        "The mean life, 1.44 times the physical half-life",
+        "The biological (washout) half-life of a few minutes"
+      ],
+      "answer": 3,
+      "explain": "When one half-life is much shorter than the other, it dominates the effective half-life. The gas is exhaled within minutes, so T_E is close to the biological half-life. The physical half-life and mean life matter only for gas retained elsewhere, and half-lives never add directly.",
+      "ref": "s14-1-2-halflife"
+    },
+    {
+      "id": "PHY35-005",
+      "kind": "concept",
+      "topic": "N/Z ratio and stability",
+      "stem": "Stable iodine-127 has 74 neutrons. I-131 has 78 neutrons and I-123 has 70. Why does I-131 decay by β− emission while I-123 decays by electron capture?",
+      "options": [
+        "I-131 has the longer half-life, which favors β− emission",
+        "I-131 is neutron-rich and I-123 proton-rich compared with stable iodine",
+        "I-123 has too much energy for β− decay",
+        "I-131 is heavier, so it must emit an electron to lose mass"
+      ],
+      "answer": 1,
+      "explain": "A nucleus decays toward the band of stability. I-131 has excess neutrons, so a neutron converts to a proton (β−); I-123 has too few, so a proton converts to a neutron by electron capture. Half-life and total mass do not choose the decay mode.",
+      "ref": "s14-1-1-stability"
+    },
+    {
+      "id": "PHY35-006",
+      "kind": "concept",
+      "topic": "Positron decay and electron capture",
+      "stem": "A proton-rich nuclide's atomic mass exceeds that of its daughter by the equivalent of 0.8 MeV. How can it decay?",
+      "options": [
+        "Positron emission only",
+        "Positron emission or electron capture",
+        "Electron capture only",
+        "β− emission only"
+      ],
+      "answer": 2,
+      "explain": "Positron emission needs at least 1.022 MeV, the energy of two electron masses. Below that, electron capture, which has no threshold, is the only way to reduce Z. β− decay would move a proton-rich nucleus further from stability.",
+      "ref": "s14-1-1-ec"
+    },
+    {
+      "id": "PHY35-007",
+      "kind": "calculation",
+      "topic": "Positron decay",
+      "stem": "F-18 decays to O-18 with a total decay energy (Q) of 1.656 MeV. What is the maximum kinetic energy of its positrons?",
+      "options": [
+        "0.634 MeV",
+        "1.145 MeV",
+        "1.656 MeV",
+        "0.511 MeV"
+      ],
+      "answer": 0,
+      "explain": "In positron decay 1.022 MeV goes into creating the positron and shedding an electron, so E_max = 1.656 − 1.022 = 0.634 MeV. Subtracting only 0.511 MeV gives 1.145 MeV, a common error. 0.511 MeV is the energy of each annihilation photon, not the positron's kinetic energy.",
+      "ref": "s14-1-1-positron"
+    },
+    {
+      "id": "PHY35-008",
+      "kind": "numbers",
+      "topic": "Beta-minus decay",
+      "stem": "I-131 emits β− particles with a maximum energy of 606 keV. What is the approximate mean β− energy?",
+      "options": [
+        "606 keV, because β particles are monoenergetic",
+        "303 keV, half the maximum",
+        "About 190 keV, a third of the maximum",
+        "364 keV, the gamma-ray energy"
+      ],
+      "answer": 2,
+      "explain": "The decay energy is shared randomly with an antineutrino, so β particles have a continuous spectrum with a mean of about one third of E_max (192 keV for I-131). They are not monoenergetic, and 364 keV is I-131's gamma ray, a separate emission.",
+      "ref": "s14-1-1-beta"
+    },
+    {
+      "id": "PHY35-009",
+      "kind": "calculation",
+      "topic": "Internal conversion",
+      "stem": "In some Tc-99m decays the 140.5 keV transition energy is given to a K-shell electron instead of being emitted as a gamma ray. The technetium K-shell binding energy is about 21 keV. What is the kinetic energy of the ejected electron?",
+      "options": [
+        "140.5 keV",
+        "161.5 keV",
+        "21 keV",
+        "About 119 keV"
+      ],
+      "answer": 3,
+      "explain": "In internal conversion the electron leaves with the transition energy minus its binding energy: 140.5 − 21 ≈ 119 keV. Adding the binding energy is backwards, and 21 keV is the energy spent freeing the electron. The vacancy then yields characteristic x-rays and Auger electrons.",
+      "ref": "s14-1-1-gamma"
+    },
+    {
+      "id": "PHY35-010",
+      "kind": "pitfall",
+      "topic": "Electron capture",
+      "stem": "Thallium-201 myocardial perfusion images are acquired with an energy window around 69–83 keV. What are these photons?",
+      "options": [
+        "Gamma rays emitted by the thallium nucleus",
+        "Characteristic x-rays of mercury after electron capture",
+        "Bremsstrahlung from β particles",
+        "Scattered 167 keV gamma rays"
+      ],
+      "answer": 1,
+      "explain": "Tl-201 decays by electron capture to mercury, and filling the inner-shell vacancy releases mercury K x-rays at 69–83 keV, the main imaging photons. Its own gamma rays (for example 167 keV) are sparse. There are no β particles to produce bremsstrahlung, and the window is set on primary photons, not scatter.",
+      "ref": "s14-1-1-ec"
+    },
+    {
+      "id": "PHY35-011",
+      "kind": "scenario",
+      "topic": "Positron range",
+      "stem": "A PET program compares tracers labeled with different positron emitters. All else being equal, which nuclide's images are blurred most by positron range?",
+      "options": [
+        "F-18",
+        "C-11",
+        "Ga-68",
+        "Rb-82"
+      ],
+      "answer": 3,
+      "explain": "Positron range grows with positron energy. Rb-82 has the most energetic positrons of the clinical tracers (E_max 3.4 MeV), with a mean range of about 7 mm in water, against 3.5 mm for Ga-68 and 0.6 mm for F-18. The farther the positron travels before annihilating, the farther the detected event lies from the decay, blurring the image.",
+      "ref": "s14-1-1-positron"
+    },
+    {
+      "id": "PHY35-012",
+      "kind": "scenario",
+      "topic": "Transient equilibrium",
+      "stem": "A Mo-99/Tc-99m generator is fully eluted at 06:00 on Monday and then left alone. About when will the Tc-99m activity on the column reach its maximum?",
+      "options": [
+        "12:00 Monday, one Tc-99m half-life later",
+        "18:00 Monday",
+        "About 05:00 Tuesday",
+        "Thursday, one Mo-99 half-life later"
+      ],
+      "answer": 2,
+      "explain": "For Mo-99 and Tc-99m the daughter activity peaks about 23 hours after elution, which is why generators are eluted once a day. After one Tc-99m half-life only about half the maximum has regrown. After the peak, Tc-99m falls with Mo-99's half-life.",
+      "ref": "s14-1-1-equilibrium"
+    },
+    {
+      "id": "PHY35-013",
+      "kind": "concept",
+      "topic": "Secular equilibrium",
+      "stem": "Which parent–daughter pair reaches secular equilibrium?",
+      "options": [
+        "Mo-99 and Tc-99m",
+        "Sr-82 and Rb-82",
+        "Te-131 and I-131",
+        "Tc-99m and Tc-99"
+      ],
+      "answer": 1,
+      "explain": "Secular equilibrium needs a parent that lives roughly 100 times longer than the daughter or more: Sr-82 (25 days) and Rb-82 (75 s). Mo-99/Tc-99m is transient equilibrium (about 11 times). Te-131 (25 min) is shorter-lived than I-131 (8 days), so no equilibrium forms, and Tc-99 (2.1 × 10^5 years) is nearly stable.",
+      "ref": "s14-1-1-equilibrium"
+    },
+    {
+      "id": "PHY35-014",
+      "kind": "calculation",
+      "topic": "Mo-99 breakthrough",
+      "stem": "At 07:00 an eluate contains 800 mCi of Tc-99m and 80 µCi of Mo-99. At 13:00 a technologist wants to use it. What is the Mo-99 ratio then, and can it be administered?",
+      "options": [
+        "About 0.19 µCi/mCi; above the limit, so it cannot be used",
+        "0.10 µCi/mCi; below the limit, so it can be used",
+        "About 0.05 µCi/mCi; below the limit, so it can be used",
+        "About 0.38 µCi/mCi; above the limit, so it cannot be used"
+      ],
+      "answer": 0,
+      "explain": "After 6 h the Tc-99m has halved to about 400 mCi, while Mo-99 (1% per hour) is about 75 µCi, giving about 0.19 µCi/mCi, above the 0.15 µCi/mCi limit. The ratio at elution (0.10) is no longer valid because Tc-99m decays much faster than Mo-99. The ratio rises with time, so it cannot fall to 0.05.",
+      "ref": "s14-1-3-qc"
+    },
+    {
+      "id": "PHY35-015",
+      "kind": "regulation",
+      "topic": "Rb-82 generator",
+      "stem": "Under NRC rules, what breakthrough testing is required for a Sr-82/Rb-82 generator?",
+      "options": [
+        "Mo-99 breakthrough on every elution",
+        "Sr-82 only, once a week",
+        "No testing; the label replaces NRC limits",
+        "Sr-82 and Sr-85, before the first patient each day"
+      ],
+      "answer": 3,
+      "explain": "The eluate is tested before the first patient each day against limits of 0.02 µCi Sr-82 and 0.2 µCi Sr-85 per mCi of Rb-82. Mo-99 testing applies to Tc-99m generators. The CardioGen-82 label adds stricter alert levels on top of the NRC limits, not instead of them.",
+      "ref": "s14-1-3-other"
+    },
+    {
+      "id": "PHY35-016",
+      "kind": "scenario",
+      "topic": "Aluminum breakthrough",
+      "stem": "A Tc-99m sulfur colloid liver–spleen scan shows unexpected diffuse lung activity. Which problem with the generator eluate is the most likely cause?",
+      "options": [
+        "Mo-99 breakthrough",
+        "Free pertechnetate",
+        "Excess aluminum ion",
+        "Low specific activity of Tc-99m"
+      ],
+      "answer": 2,
+      "explain": "Aluminum ion leaching from the alumina column makes colloid particles clump, so they lodge in the lungs; the USP limit is 10 µg/mL. Mo-99 adds dose but does not change distribution. Free pertechnetate goes to thyroid, salivary glands and stomach, not lungs.",
+      "ref": "s14-1-3-qc"
+    },
+    {
+      "id": "PHY35-017",
+      "kind": "scenario",
+      "topic": "Radiochemical purity",
+      "stem": "A Tc-99m MDP bone scan shows activity in the thyroid, salivary glands and stomach. The kit vial had been punctured repeatedly with a vented needle. What is the most likely explanation?",
+      "options": [
+        "Free pertechnetate after air oxidized the stannous ion",
+        "Hydrolyzed-reduced technetium colloid",
+        "Mo-99 breakthrough in the eluate",
+        "Aluminum ion in the eluate"
+      ],
+      "answer": 0,
+      "explain": "Air oxidizes the stannous reducing agent, so pertechnetate is not reduced and does not bind MDP; free pertechnetate goes to thyroid, salivary glands and stomach. Hydrolyzed-reduced colloid goes to liver and spleen. Mo-99 and aluminum do not produce this pattern.",
+      "ref": "s14-1-4-qc"
+    },
+    {
+      "id": "PHY35-018",
+      "kind": "calculation",
+      "topic": "Thin-layer chromatography",
+      "stem": "A Tc-99m MDP preparation is tested by thin-layer chromatography. In acetone, 4% of the activity is at the solvent front. In saline, 3% of the activity is at the origin. What is the radiochemical purity, and does it meet a 90% requirement?",
+      "options": [
+        "89%; fails",
+        "93%; passes",
+        "96%; passes",
+        "97%; passes"
+      ],
+      "answer": 1,
+      "explain": "The acetone front holds free pertechnetate (4%) and the saline origin holds hydrolyzed-reduced colloid (3%), so the labeled fraction is 100 − 4 − 3 = 93%, which passes. 96% and 97% each ignore one impurity, and 89% double-counts.",
+      "ref": "s14-1-4-qc"
+    },
+    {
+      "id": "PHY35-019",
+      "kind": "concept",
+      "topic": "Specific activity",
+      "stem": "Which carrier-free radionuclide has the highest specific activity (activity per unit mass)?",
+      "options": [
+        "I-131",
+        "Mo-99",
+        "Tc-99m",
+        "F-18"
+      ],
+      "answer": 3,
+      "explain": "Maximum specific activity is proportional to λ divided by mass number, so it rises as half-life and mass number fall. F-18 has both the shortest half-life (110 min) and the lowest mass number of these, about 3.5 GBq per nanogram against about 0.2 GBq/ng for Tc-99m. I-131 and Mo-99 are longer-lived and heavier.",
+      "ref": "s14-1-4-sa"
+    },
+    {
+      "id": "PHY35-020",
+      "kind": "concept",
+      "topic": "Neutron activation",
+      "stem": "Lu-177 can be made by irradiating Lu-176 directly or by irradiating Yb-176, which becomes Yb-177 and decays to Lu-177. What is the disadvantage of the direct route?",
+      "options": [
+        "Stable carrier lowers specific activity, and Lu-177m is co-produced",
+        "The product is proton-rich and decays mainly by positron emission",
+        "It needs a high-energy cyclotron rather than a nuclear reactor",
+        "The Lu-177 emits no gamma rays, so the therapy cannot be imaged"
+      ],
+      "answer": 0,
+      "explain": "In (n,γ) activation the product is the same element as the target, so unreacted Lu-176 stays as carrier and lowers specific activity, and the direct route also makes Lu-177m (160 days). The indirect route yields a different element from the target, so Lu-177 is separated carrier-free. Neutron capture makes neutron-rich β− emitters in a reactor, and Lu-177 emits 113 and 208 keV gamma rays that allow imaging.",
+      "ref": "s14-1-3-activation"
+    },
+    {
+      "id": "PHY35-021",
+      "kind": "scenario",
+      "topic": "Positron-emitting isotopes",
+      "stem": "A hospital with no cyclotron and no nearby radiopharmacy that makes short-lived tracers wants to start myocardial perfusion PET. Which tracer is practical?",
+      "options": [
+        "N-13 ammonia",
+        "O-15 water",
+        "Rb-82 from a Sr-82/Rb-82 generator",
+        "C-11 acetate"
+      ],
+      "answer": 2,
+      "explain": "Rb-82 comes from an on-site generator whose 25-day parent can be shipped, so no cyclotron is needed. N-13 (10 min), O-15 (2 min) and C-11 (20 min) decay too fast to transport and must be made by a cyclotron next to the scanner.",
+      "ref": "s14-1-3-pet"
+    },
+    {
+      "id": "PHY35-022",
+      "kind": "scenario",
+      "topic": "Radiopharmaceutical dose",
+      "stem": "A referring cardiologist asks why a Tl-201 stress–rest study using 185 MBq gives a higher effective dose than a Tc-99m sestamibi study using about 1,100 MBq. What is the main reason?",
+      "options": [
+        "Tl-201 emits β particles that deposit local dose",
+        "Its long half-life and low-energy emissions give more dose per MBq",
+        "Tc-99m is excreted before it can deposit much dose",
+        "Thallium has much higher myocardial uptake than sestamibi"
+      ],
+      "answer": 1,
+      "explain": "Tl-201 lives 73 hours and emits low-energy photons and electrons that are largely absorbed, giving about 0.22 mSv per MBq against about 0.0085 mSv/MBq for sestamibi, so one sixth of the activity yields about four times the dose. Tl-201 decays by electron capture, not β emission.",
+      "ref": "s14-1-4-drl"
+    },
+    {
+      "id": "PHY35-023",
+      "kind": "scenario",
+      "topic": "Diagnostic reference levels",
+      "stem": "A department finds that its typical adult bone scan activity is above the national diagnostic reference level. What does this mean?",
+      "options": [
+        "The department has violated an NRC dose limit",
+        "Every patient above the level must be reported as a medical event",
+        "The level applies to each patient, so dosages must be reduced to it",
+        "The protocol should be reviewed to see whether the higher activity is justified"
+      ],
+      "answer": 3,
+      "explain": "A DRL, set at about the 75th percentile of facility values, is an investigation trigger for protocols, not a limit. It does not apply to individual patients and exceeding it is not a regulatory violation or a medical event.",
+      "ref": "s14-1-4-drl"
+    },
+    {
+      "id": "PHY35-024",
+      "kind": "concept",
+      "topic": "Tracer concept",
+      "stem": "Which property is desirable in a therapeutic radiopharmaceutical but undesirable in a diagnostic one?",
+      "options": [
+        "Abundant β− or α particle emission",
+        "High target-to-background uptake",
+        "Stable attachment of the label",
+        "Administration in tracer (very small) mass"
+      ],
+      "answer": 0,
+      "explain": "Particles deposit their energy within millimeters or less, which kills tumor cells in therapy but only adds dose without signal in imaging. High target uptake, a stable label and tracer mass are wanted in both kinds of agent.",
+      "ref": "s14-1-5"
+    }
+  ]
+}

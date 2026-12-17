@@ -1,0 +1,108 @@
+{
+  "slot": "NR11",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old man has sudden severe retro-orbital headache, vomiting and blurred vision. Unenhanced coronal head CT is shown; there is no subarachnoid blood. What is the most likely diagnosis?",
+      "image": { "src": "4263799/13244_2014_362_Fig1_HTML.webp", "crop": [0.34, 0, 0.66, 1], "alt": "Coronal unenhanced head CT reformat through the sella" },
+      "options": ["Pituitary apoplexy", "Rathke cleft cyst", "Craniopharyngioma", "Planum sphenoidale meningioma", "Suprasellar germinoma"],
+      "answer": 0,
+      "explain": "An expanded sella containing a patchy hyperdense lesion in a patient with thunderclap headache and visual symptoms is pituitary apoplexy until proven otherwise: hemorrhagic infarction of a (often previously unknown) macroadenoma. Rathke cleft cysts and other sellar lesions can be dense on CT but rarely cause this abrupt clinical syndrome. MRI should follow to confirm blood and assess the chiasm.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 62-year-old man with a known sellar mass develops acute headache and diplopia. Coronal T2-weighted MRI is shown. What does the arrow indicate?",
+      "image": { "src": "4263799/13244_2014_362_Fig3_HTML.webp", "crop": [0, 0, 0.33, 0.49], "alt": "Coronal T2-weighted MRI through the sella" },
+      "options": ["Sphenoid sinus mucosal thickening", "Cavernous internal carotid artery", "Displaced normal pituitary gland", "Oculomotor nerve in the cavernous sinus", "Hemosiderin rim of the tumor"],
+      "answer": 0,
+      "explain": "Thickening of the sphenoid sinus mucosa just beneath a hemorrhagic macroadenoma is a highly specific sign of acute pituitary apoplexy, thought to reflect venous engorgement, and it usually resolves on follow-up. It should not be dismissed as incidental sinus disease. A hemosiderin rim would be a thin dark line along the margin of the mass itself, not in the sinus.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A pituitary macroadenoma in a patient with acute headache is shown on coronal unenhanced T1-weighted MRI. The bright component is also hyperintense on T2-weighted images. Approximately how old is the hemorrhage?",
+      "image": { "src": "4263799/13244_2014_362_Fig3_HTML.webp", "crop": [0.34, 0, 0.66, 0.49], "alt": "Coronal unenhanced T1-weighted MRI through the sella" },
+      "options": ["Less than 24 hours", "1–7 days", "7–21 days", "More than 21 days"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Blood that is bright on both T1 and T2 contains extracellular methemoglobin, the subacute stage (roughly 7–21 days). In the acute phase deoxyhemoglobin makes the clot dark on T2 and iso to slightly dark on T1; in the chronic phase hemosiderin and ferritin make it dark on both. T1 brightness alone does not prove subacute blood, so always read it with T2.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 50-year-old woman with a pituitary adenoma presented with apoplexy several weeks ago. Coronal T2-weighted MRI is shown. What does the arrow indicate?",
+      "image": { "src": "4263799/13244_2014_362_Fig4_HTML.webp", "crop": [0.335, 0, 0.665, 1], "alt": "Coronal T2-weighted MRI through the sella" },
+      "options": ["Hemosiderin rim around the hemorrhage", "Compressed optic chiasm", "Flow void of the anterior cerebral artery", "Calcified cyst wall", "Pituitary stalk"],
+      "answer": 0,
+      "explain": "A thin peripheral rim of marked T2 hypointensity around a hemorrhagic pituitary lesion represents hemosiderin and ferritin deposition. It is somewhat unexpected because pituitary tumors lack a blood-brain barrier, but it is a described feature of apoplexy. A calcified craniopharyngioma wall could also be dark, so CT is used when calcification is in question.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old woman has headaches. A midline sellar-suprasellar lesion is hyperintense on unenhanced T1, shows no enhancement and no fluid-debris level. Coronal T2-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "4263799/13244_2014_362_Fig6_HTML.webp", "crop": [0, 0.5, 0.33, 1], "alt": "Coronal T2-weighted MRI through the sella" },
+      "options": ["Rathke cleft cyst", "Pituitary apoplexy", "Craniopharyngioma", "Dermoid cyst", "Partially thrombosed aneurysm"],
+      "answer": 0,
+      "explain": "A non-enhancing midline cyst that is T1 bright from protein and contains a small T2-hypointense intracystic nodule (arrow), made of proteinaceous concretion, is typical of a Rathke cleft cyst. Pituitary apoplexy can also be T1 bright, but it arises in an adenoma, may show a fluid-debris level, sphenoid mucosal thickening or a hemosiderin rim, and usually has an acute clinical onset.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 55-year-old woman with headache is referred for transsphenoidal resection of a presumed hemorrhagic pituitary adenoma. A round sellar-suprasellar lesion has mixed internal signal and a dark rim on coronal T2-weighted MRI. What is the next best step before surgery?",
+      "image": { "src": "4263799/13244_2014_362_Fig5_HTML.webp", "crop": [0.03, 0.535, 0.545, 1], "alt": "Coronal T2-weighted MRI through the sella" },
+      "options": ["Contrast-enhanced MR angiography", "Diffusion-weighted imaging", "Dynamic contrast pituitary MRI", "Unenhanced CT for calcification", "Repeat MRI in 3 months"],
+      "answer": 0,
+      "explain": "A round lesion with laminated mixed signal and a dark rim can be a partially thrombosed aneurysm of the carotid siphon, which can be T1 bright and mimic a hemorrhagic adenoma. Vascular imaging, best a contrast-enhanced MR angiogram, should exclude an aneurysm before any transsphenoidal approach. CT for calcification helps with craniopharyngioma but does not exclude an aneurysm.",
+      "ref": "s6"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 47-year-old man with a known pituitary adenoma has sudden headache. Coronal unenhanced T1-weighted MRI is shown. Click the abnormality.",
+      "image": { "src": "4263799/13244_2014_362_Fig7_HTML.webp", "crop": [0.67, 0, 1, 0.49], "alt": "Coronal unenhanced T1-weighted MRI through the sella" },
+      "spot": [0.38, 0.42, 0.64, 0.66],
+      "explain": "The T1-hyperintense focus within the sella is hemorrhage inside the adenoma, the most common MRI feature of pituitary apoplexy. On unenhanced T1 images, bright signal in the sella must be checked against T2 and T2* images to separate blood from protein, fat or the normal posterior pituitary bright spot.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 29-year-old woman had a massive postpartum hemorrhage requiring transfusion. Weeks later she cannot breastfeed and has fatigue and amenorrhea. What is the most likely diagnosis?",
+      "options": ["Sheehan syndrome", "Lymphocytic hypophysitis", "Pituitary macroadenoma apoplexy", "Rathke cleft cyst", "Empty sella syndrome"],
+      "answer": 0,
+      "explain": "Sheehan syndrome is ischemic infarction of the pituitary gland in the peripartum period caused by hypovolemia, a form of apoplexy that occurs without a pre-existing adenoma and leads to hypopituitarism (failure of lactation is classic). Lymphocytic hypophysitis also affects peripartum women but is autoimmune and is not triggered by hemorrhagic shock.",
+      "ref": "s1"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "In a patient with acute headache, sagittal unenhanced T1-weighted MRI shows a small bright focus in the posterior sella with a normal-sized gland. T2 and T2* images are normal. What does this most likely represent?",
+      "options": ["Normal posterior pituitary", "Small pituitary hemorrhage", "Fat-containing dermoid", "Thrombosed aneurysm", "Rathke cleft cyst"],
+      "answer": 0,
+      "explain": "The posterior pituitary is normally bright on T1 because of stored vasopressin and should not be mistaken for intrapituitary blood. Blood would usually change signal on T2 and bloom on T2*-weighted gradient-echo images. A dermoid would lose signal on fat-suppressed images and is not a small posterior focus in a normal gland.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "Conventional spin-echo MRI in a patient with suspected pituitary apoplexy is equivocal. Which sequence is most sensitive for detecting blood products within the adenoma?",
+      "options": ["T2*-weighted gradient echo", "Fat-suppressed T1-weighted", "FLAIR", "Diffusion-weighted imaging", "Time-of-flight MR angiography"],
+      "answer": 0,
+      "explain": "T2*-weighted gradient-echo imaging is very sensitive to the paramagnetic effects of deoxyhemoglobin, methemoglobin and hemosiderin, so blood shows as marked low signal (a rim, mass or spot) even when spin-echo images are unremarkable. Diffusion imaging can show infarction but is degraded near the sella by susceptibility artifact from the skull base and sphenoid air.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A hemorrhagic sellar mass shows a horizontal fluid-debris level: the upper layer is bright on T1 and the dependent layer is iso- to hypointense. What does this finding most strongly suggest?",
+      "options": ["Late subacute hemorrhage in pituitary apoplexy", "Proteinaceous Rathke cleft cyst", "Cystic craniopharyngioma", "Ruptured dermoid cyst", "Hyperacute hemorrhage"],
+      "answer": 0,
+      "explain": "A fluid-debris level in a pituitary mass reflects free extracellular methemoglobin layering above settled red cell remnants, a late subacute stage, and is considered a specific sign of pituitary apoplexy. Rathke cleft cysts characteristically lack a fluid-debris level and instead may contain a T2-dark intracystic nodule.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 60-year-old man with pituitary apoplexy and an isolated third nerve palsy, without visual field loss, is managed conservatively and recovers. What imaging follow-up is most appropriate?",
+      "options": ["MRI at 3–6 months, then yearly for at least 5 years", "No further imaging once symptoms resolve", "CT at 1 month, then as needed", "MRI only if new symptoms develop", "MRI every month for 1 year"],
+      "answer": 0,
+      "explain": "The underlying adenoma can regrow and bleed again after apoplexy, whether managed conservatively or surgically, so MRI follow-up is recommended at 3–6 months and then yearly for at least 5 years. Waiting for symptoms risks missing silent regrowth, and CT is not sensitive enough to follow the hemorrhage and tumor.",
+      "ref": "s7"
+    }
+  ]
+}

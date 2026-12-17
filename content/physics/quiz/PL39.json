@@ -1,0 +1,230 @@
+{
+ "slot": "PL39",
+ "questions": [
+  {
+   "id": "PHY18-005",
+   "kind": "calculation",
+   "topic": "Average Glandular Dose",
+   "stem": "For a CC view, the incident air kerma at the breast surface is 8 mGy. The combined conversion factor g × c × s for this breast and beam is 0.22. What is the average glandular dose for this view?",
+   "options": [
+    "0.36 mGy",
+    "1.8 mGy",
+    "3.6 mGy",
+    "8.0 mGy"
+   ],
+   "answer": 1,
+   "explain": "AGD = K × g × c × s = 8 × 0.22 ≈ 1.8 mGy. Quoting the 8 mGy entrance value as the glandular dose ignores the strong attenuation in the breast, and 3.6 mGy doubles the factor. The answer is a typical digital value for one view.",
+   "ref": "s9-4-1-2"
+  },
+  {
+   "id": "PHY18-006",
+   "kind": "regulation",
+   "topic": "MQSA Dose Limit",
+   "stem": "What does the MQSA dose limit specify?",
+   "options": [
+    "Average glandular dose of no more than 3.0 mGy per craniocaudal view of a standard 4.2 cm breast phantom at clinical technique",
+    "Average glandular dose of no more than 3.0 mGy for a complete four-view screening examination of any patient",
+    "Entrance air kerma of no more than 3.0 mGy per view of any patient",
+    "Average glandular dose of no more than 1.0 mGy per view for tomosynthesis only"
+   ],
+   "answer": 0,
+   "explain": "The single MQSA dose limit applies to the average glandular dose for one CC view of an FDA-accepted phantom simulating a standard 4.2 cm breast, using the facility's clinical technique. It is not a per-patient or per-exam limit and is not expressed as entrance air kerma; the ACR applies the same 3.0 mGy to DBT.",
+   "ref": "s9-4-1-3"
+  },
+  {
+   "id": "PHY18-007",
+   "kind": "pitfall",
+   "topic": "MQSA Dose Limit",
+   "stem": "A woman with 8 cm thick, extremely dense breasts has a screening exam. The unit reports an average glandular dose of 3.4 mGy for her right CC view. The annual physics survey shows the standard phantom dose is 1.6 mGy. What is the correct conclusion?",
+   "options": [
+    "The facility has violated MQSA and must stop imaging until the unit is repaired",
+    "The exam must be repeated at lower kV to bring the dose under 3.0 mGy",
+    "The AEC is faulty because no patient view may exceed 3.0 mGy",
+    "No violation: the 3.0 mGy limit applies to the standard phantom, and a thick dense breast may exceed it"
+   ],
+   "answer": 3,
+   "explain": "The limit applies to the machine's technique for a standard phantom, which here measures 1.6 mGy. A thick dense breast legitimately needs more exposure. Lowering kV would raise the dose further, and nothing here suggests an AEC fault.",
+   "ref": "s9-4-1-3"
+  },
+  {
+   "id": "PHY18-008",
+   "kind": "calculation",
+   "topic": "Breast Thickness and Compression",
+   "stem": "A technologist improves compression so that a breast measures 5 cm instead of 6 cm. If kV is unchanged, about how does the entrance air kerma needed for the same detector signal change?",
+   "options": [
+    "It roughly doubles",
+    "It is essentially unchanged",
+    "It falls by about 15%",
+    "It falls by about half"
+   ],
+   "answer": 3,
+   "explain": "At mammographic energies about half the beam is lost per centimetre of breast, so removing 1 cm roughly halves the entrance air kerma needed at fixed kV. A 15% fall would follow only from the thickness ratio, which ignores exponential attenuation. Thinner tissue never needs more exposure.",
+   "ref": "s9-4-2-3"
+  },
+  {
+   "id": "PHY18-009",
+   "kind": "calculation",
+   "topic": "Effective Dose of Screening",
+   "stem": "A four-view screening exam delivers 1.5 mGy average glandular dose per view, so each breast receives about 3 mGy. Using a breast tissue weighting factor of 0.12, what is the approximate effective dose?",
+   "options": [
+    "0.18 mSv",
+    "0.36 mSv",
+    "0.72 mSv",
+    "6.0 mSv"
+   ],
+   "answer": 1,
+   "explain": "The organ dose averaged over both breasts is about 3 mGy, so E ≈ 0.12 × 3 ≈ 0.36 mSv, close to the usual 0.4 mSv. Using the 1.5 mGy single-view dose gives 0.18 mSv, adding the two breasts (6 mGy × 0.12 = 0.72 mSv) double counts, and 6.0 mSv forgets the weighting factor.",
+   "ref": "s9-4-1-2"
+  },
+  {
+   "id": "PHY18-013",
+   "kind": "scenario",
+   "topic": "DBT Ripple Artifact",
+   "stem": "A tomosynthesis system acquires 15 projections. On slices well away from a metallic biopsy clip, a ladder of faint clip-shaped copies appears. What best describes these copies?",
+   "options": [
+    "About 9 copies, each with the full contrast of the clip",
+    "About 15 copies, each with the full contrast of the clip",
+    "About 15 copies, each with about one-fifteenth of the clip's contrast",
+    "A single copy whose size equals the sweep angle in degrees"
+   ],
+   "answer": 2,
+   "explain": "Each projection back-projects the clip along its own ray, so out-of-plane slices show as many copies as projections, each carrying about 1/N of the contrast. Nine is the projection count of a different system, and the copies are faint, not full contrast.",
+   "ref": "s9-3-2"
+  },
+  {
+   "id": "PHY18-014",
+   "kind": "scenario",
+   "topic": "DBT Truncation Artifact",
+   "stem": "On a tomosynthesis MLO, curved stepped lines appear near the top of several slices, and the synthesized 2D image shows a bright line in the same region. The cine of the projections shows the shoulder near the field edge. What is the artifact?",
+   "options": [
+    "Ghosting from the previous exposure",
+    "Truncation from tissue outside the reconstructed volume",
+    "Grid lines from a grid that failed to retract",
+    "Motion during the sweep"
+   ],
+   "answer": 1,
+   "explain": "Structures outside the reconstructed volume, such as the shoulder, still attenuate oblique projections and leave stair-step lines on slices and a bright line on the synthesized image. Ghosting copies a prior exposure, grid lines are fine and regular, and motion gives wavy blur.",
+   "ref": "s9-3-2"
+  },
+  {
+   "id": "PHY18-015",
+   "kind": "scenario",
+   "topic": "Patient Artifacts",
+   "stem": "A screening mammogram shows fine, very dense punctate densities over the axillary skin of both breasts, which were not present on last year's study. What is the best next step?",
+   "options": [
+    "Recall for stereotactic biopsy",
+    "Report as indeterminate calcifications and follow up in 6 months",
+    "Ask the patient to clean the skin and repeat the views",
+    "Recalibrate the detector before further imaging"
+   ],
+   "answer": 2,
+   "explain": "Antiperspirant, powder and creams contain metal salts that mimic calcifications in the axilla and on the skin; cleaning the skin and repeating resolves the question. Biopsy or short-interval follow-up would be unnecessary, and a detector fault would appear at fixed positions on every image.",
+   "ref": "s9-3-3"
+  },
+  {
+   "id": "PHY18-016",
+   "kind": "pitfall",
+   "topic": "Motion in Tomosynthesis",
+   "stem": "Why is patient motion easier to miss on tomosynthesis slices than on a 2D mammogram?",
+   "options": [
+    "DBT acquisitions are too short for motion to occur",
+    "Reconstruction software removes motion automatically",
+    "The grid used in DBT suppresses motion blur",
+    "The slices already contain out-of-plane blur that hides the added blur"
+   ],
+   "answer": 3,
+   "explain": "DBT slices normally carry blur from out-of-plane structures, so motion blur blends in; look at the skin line, axilla and inframammary fold and review the projections in cine. DBT scans can take up to about 25 s, so motion is not prevented, and no grid or standard reconstruction removes it.",
+   "ref": "s9-3-3"
+  },
+  {
+   "id": "PHY18-017",
+   "kind": "scenario",
+   "topic": "Accreditation Phantom",
+   "stem": "The weekly ACR digital mammography phantom image is scored at 3.0 fibers, 2.5 speck groups and 2.5 masses with no artifacts. What should the facility do?",
+   "options": [
+    "Treat it as a failure and correct the problem before imaging further patients",
+    "Continue imaging; the overall score exceeds the passing total",
+    "Continue imaging and correct the problem within 30 days",
+    "Repeat the phantom next week and act only if it fails twice"
+   ],
+   "answer": 0,
+   "explain": "The ACR DM phantom requires at least 2.0 fibers, 3.0 speck groups and 2.0 masses; 2.5 speck groups fails. A failed phantom image test must be corrected before further clinical exams, not within 30 days. There is no combined passing total.",
+   "ref": "s9-4-4"
+  },
+  {
+   "id": "PHY18-018",
+   "kind": "scenario",
+   "topic": "Compression Force",
+   "stem": "During the semiannual compression test, the initial power-driven compression reaches 220 N (about 50 lb) before stopping. What is the correct assessment?",
+   "options": [
+    "Pass, because the minimum of 111 N (25 lb) is exceeded",
+    "Fail, because the power drive must stop at no more than 200 N (45 lb)",
+    "Pass, because only manual compression force is regulated",
+    "Fail, because power compression may not exceed 111 N (25 lb)"
+   ],
+   "answer": 1,
+   "explain": "MQSA requires compression of at least 111 N (25 lb) with the initial power drive limited to between 111 and 200 N (25–45 lb). At 220 N the maximum is exceeded. 111 N is the minimum, not the maximum.",
+   "ref": "s9-4-4"
+  },
+  {
+   "id": "PHY18-019",
+   "kind": "regulation",
+   "topic": "Responsibilities Under MQSA",
+   "stem": "Under MQSA, who has general responsibility for ensuring that the facility's whole quality assurance program meets the requirements?",
+   "options": [
+    "The quality control technologist",
+    "The medical physicist",
+    "The lead interpreting physician",
+    "The FDA inspector"
+   ],
+   "answer": 2,
+   "explain": "The lead interpreting physician carries general responsibility for the QA program, and no one may keep a QA task unless that physician judges them qualified. The QC technologist performs routine QC tasks and the physicist surveys equipment, but neither owns the whole program; the inspector checks compliance.",
+   "ref": "s9-4-5-2"
+  },
+  {
+   "id": "PHY18-020",
+   "kind": "regulation",
+   "topic": "Accreditation Bodies",
+   "stem": "As of 2026, which organizations are FDA-approved accreditation bodies for mammography?",
+   "options": [
+    "The Joint Commission and the ACR",
+    "The ACR and the State of Arkansas",
+    "The NCRP and the State of Texas",
+    "The FDA itself and the AAPM"
+   ],
+   "answer": 1,
+   "explain": "The ACR and the State of Arkansas are the approved accreditation bodies. FDA certifies and inspects facilities (Illinois, Iowa, South Carolina and Texas also certify in their states) but does not accredit. TJC, NCRP and AAPM have no MQSA accreditation role.",
+   "ref": "s9-4-5-1"
+  },
+  {
+   "id": "PHY18-021",
+   "kind": "scenario",
+   "topic": "Patient Protection",
+   "stem": "A woman who is 20 weeks pregnant has a new palpable breast mass and is referred for diagnostic mammography. She asks whether the exam is safe and whether she should wear a thyroid collar. What is the best response?",
+   "options": [
+    "Postpone mammography until after delivery because of fetal dose",
+    "Perform it only with a thyroid shield and an abdominal apron in place",
+    "Use ultrasound only, because mammography is contraindicated in pregnancy",
+    "Proceed; fetal dose is about 0.001–0.01 mGy, a lap apron may be offered, and no thyroid shield should be used"
+   ],
+   "answer": 3,
+   "explain": "Fetal dose from mammography is tiny, so pregnancy is not a contraindication. AAPM advises against thyroid shields, which can enter the field and force a repeat, and reserves a lap apron for patients who are or may be pregnant or who ask. Delaying evaluation of a palpable mass is the real risk.",
+   "ref": "s9-4-5-3"
+  },
+  {
+   "id": "PHY18-023",
+   "kind": "scenario",
+   "topic": "2D vs Tomosynthesis Dose",
+   "stem": "A facility currently screens with combination mode (acquired 2D plus DBT in the same compression). It switches to DBT with synthesized 2D images. What is the expected effect on breast dose?",
+   "options": [
+    "Dose falls by about 45% because the acquired 2D exposure is eliminated",
+    "Dose is unchanged because synthesis reuses the same projections",
+    "Dose doubles because synthesized images need extra projections",
+    "Dose falls by about 90% because DBT uses one-tenth of the 2D dose"
+   ],
+   "answer": 0,
+   "explain": "Combination mode roughly doubles dose compared with 2D alone; synthesizing the 2D image from the DBT data removes the second exposure and cut dose by about 45% in reported data. Synthesized images need no extra projections, and DBT alone is comparable to a 2D view, not one-tenth of it.",
+   "ref": "s9-4-2-4"
+  }
+ ]
+}

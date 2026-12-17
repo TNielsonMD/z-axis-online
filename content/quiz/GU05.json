@@ -1,0 +1,106 @@
+{
+  "slot": "GU05",
+  "questions": [
+    {
+      "kind": "physics",
+      "stem": "You are setting up diffusion-weighted imaging of the pelvis for a sonographically indeterminate adnexal mass. Which internal reference confirms that the high b value is adequate?",
+      "options": ["Urine in the bladder is fully suppressed", "Subcutaneous fat is fully suppressed", "Gluteal muscle appears bright", "Endometrium appears dark", "Iliac vessels show flow voids"],
+      "answer": 0,
+      "explain": "Freely diffusing water should lose its signal at a sufficiently high b value, so the bladder urine is used as the internal check: once it is dark, the b value (usually 800 to 1000 s/mm2, sometimes up to 1200 to 1400) is adequate. If urine stays bright, the b value must be increased before the adnexal mass can be judged. Fat suppression and flow voids say nothing about diffusion weighting.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old woman has a solid right adnexal mass of intermediate T2 signal that is markedly bright on the b1200 diffusion image. The ADC map at the same level is shown (arrow). What does this combination indicate?",
+      "image": { "src": "5408043/330_2016_4600_Fig2_HTML.webp", "crop": [0.672, 0, 1, 1], "alt": "Axial ADC map of the pelvis" },
+      "options": ["True restricted diffusion", "T2 shine-through", "T2 blackout effect", "Chemical shift artifact", "Susceptibility artifact"],
+      "answer": 0,
+      "explain": "High signal on the high-b-value image with low signal on the ADC map is true restricted diffusion, as in this ovarian carcinoma. T2 shine-through is high on both the high b image and ADC, typical of very T2-bright cyst fluid. The T2 blackout effect describes fibrous tissue that is dark on T2, DWI and ADC.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 60-year-old woman has a solid right adnexal mass of intermediate T2 signal that was indeterminate on ultrasound. The axial b1200 diffusion image is shown (arrow). What is the next best step in the MRI evaluation?",
+      "image": { "src": "5408043/330_2016_4600_Fig2_HTML.webp", "crop": [0.335, 0, 0.665, 1], "alt": "Axial high-b-value diffusion-weighted MRI of the pelvis" },
+      "options": ["Contrast-enhanced T1 imaging, ideally dynamic", "Fat-suppressed T1 imaging", "ADC quantification to classify the mass", "FDG PET/CT", "Repeat ultrasound in 6 weeks"],
+      "answer": 0,
+      "explain": "A solid mass of intermediate T2 signal, or any solid mass with more than low DWI signal, needs contrast-enhanced T1 imaging, ideally DCE MRI, because high DWI signal occurs in both benign and malignant lesions. ADC values overlap too much to classify adnexal masses. FDG PET/CT is not recommended for indeterminate adnexal masses because of physiologic ovarian uptake and uptake in benign lesions.",
+      "ref": "s14"
+    },
+    {
+      "kind": "management",
+      "stem": "A 31-year-old woman who is 18 weeks pregnant has a solid 5-cm left adnexal mass that was indeterminate on ultrasound. On MRI it is uniformly dark on T2-weighted images and remains dark on b1000 diffusion images. What is the most appropriate conclusion?",
+      "options": ["Highly likely benign; gadolinium is unnecessary", "Indeterminate; gadolinium-enhanced imaging is required", "Suspicious for malignancy; refer to gynecologic oncology", "Restricted diffusion; obtain ADC measurements", "Hemorrhagic lesion; add fat-suppressed T1"],
+      "answer": 0,
+      "explain": "A solid mass that is low on T2 and low on high-b-value DWI is highly likely benign (ovarian fibroma, Brenner tumor, cystadenofibroma, pedunculated leiomyoma), whatever its enhancement pattern. DWI can therefore replace contrast-enhanced imaging as the confirmatory sequence, which matters in pregnancy where gadolinium is avoided. Only intermediate or high DWI signal would require contrast-enhanced imaging.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 34-year-old woman has a complex adnexal mass that is homogeneously high in signal on T1-weighted MRI. Which additional sequence best determines whether the high signal is from fat or blood?",
+      "options": ["Fat-suppressed T1 in the same plane", "Oblique T2 through the mass", "Diffusion-weighted imaging", "Dynamic contrast-enhanced T1", "Heavily T2-weighted single-shot imaging"],
+      "answer": 0,
+      "explain": "T1-bright masses are separated by fat-suppressed T1 with chemical presaturation, acquired in exactly the same plane as the T1 sequence: signal drop indicates fat (mature teratoma) and persistent high signal indicates blood (endometrioma, hemorrhagic cyst). DWI adds nothing here and can mislead, because both teratomas and endometriomas may show high DWI signal. Contrast is reserved for a suspected solid nodule.",
+      "ref": "s13"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 26-year-old woman has a fat-containing adnexal mass confirmed on fat-suppressed T1 MRI. A small component shows high signal on b1000 diffusion images with low ADC. How should this be interpreted?",
+      "options": ["Expected in a benign teratoma and not alone suspicious", "Diagnostic of malignant transformation", "Indicates superimposed abscess", "Indicates T2 shine-through from sebum", "Requires ADC quantification to exclude cancer"],
+      "answer": 0,
+      "explain": "Epidermoid and keratinous components of benign mature teratomas restrict diffusion just like malignant tissue, and parts of benign teratomas can even enhance rapidly. DWI should therefore not be used to diagnose or risk-stratify teratomas; malignant transformation is suggested by capsular breach or a large heterogeneous solid component. ADC values overlap too much to help.",
+      "ref": "s13"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 38-year-old woman with known endometriosis has a T1-bright left adnexal cyst that remains bright on fat-suppressed T1. A small mural nodule is seen. Which finding is most concerning for endometriosis-associated cancer?",
+      "options": ["Enhancement of the nodule on subtraction images", "T2 shading of the cyst contents", "High signal of the cyst on DWI", "Multiple bilateral T1-bright cysts", "A dark rim on T2-weighted images"],
+      "answer": 0,
+      "explain": "An enhancing solid nodule inside an endometrioma suggests endometriosis-associated cancer, and subtraction images are recommended because the cyst contents are already T1 bright. T2 shading, bilaterality and a dark rim are typical benign endometrioma features. High DWI signal is common in endometriomas and does not help.",
+      "ref": "s13"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 24-year-old woman has a complex pelvic mass on ultrasound. Axial T2-weighted MRI is shown; the outlined tissue is stretched around the mass. What does this finding indicate?",
+      "image": { "src": "5408043/330_2016_4600_Fig5_HTML.webp", "crop": [0, 0, 0.445, 0.318], "alt": "Axial T2-weighted MRI of the pelvis" },
+      "options": ["The mass arises from the ovary", "The mass arises from the uterus", "The mass arises from the fallopian tube", "The mass is peritoneal in origin", "The mass is retroperitoneal in origin"],
+      "answer": 0,
+      "explain": "Normal ovarian tissue with follicles forming a sharp, beak-like rim around the mass (the beak sign) shows that the mass is intraovarian, here a mature teratoma. Uterine origin is shown instead by myometrium cupping the mass (claw sign) or bridging vessels. Establishing the organ of origin is the first step with any solid or indeterminate adnexal mass.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has a solid right adnexal mass on ultrasound that could not be separated from the uterus. Sagittal T2-weighted MRI is shown; the outlined tissue is continuous with the myometrium. What is the most likely diagnosis?",
+      "image": { "src": "5408043/330_2016_4600_Fig5_HTML.webp", "crop": [0, 0.328, 0.445, 0.645], "alt": "Sagittal T2-weighted MRI of the pelvis" },
+      "options": ["Exophytic uterine leiomyoma", "Ovarian fibroma", "Brenner tumor", "Ovarian metastasis", "Granulosa cell tumor"],
+      "answer": 0,
+      "explain": "A T2-dark solid mass cupped by myometrium (the claw sign) arises from the uterus: an exophytic leiomyoma. An ovarian fibroma has similar dark T2 signal but is separate from the uterus, often with only the contralateral ovary visible. Most well-defined solid 'adnexal' masses turn out to be leiomyomas or fibromas rather than metastases.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 50-year-old woman has a large solid pelvic mass of uncertain origin on ultrasound. Sagittal T2-weighted MRI is shown. Which sign does the arrow indicate?",
+      "image": { "src": "5408043/330_2016_4600_Fig5_HTML.webp", "crop": [0, 0.65, 0.445, 1], "alt": "Sagittal T2-weighted MRI of the pelvis" },
+      "options": ["Bridging vessel sign", "Beak sign", "Whirlpool sign", "Target sign", "Dark rim sign"],
+      "answer": 0,
+      "explain": "Flow voids crossing between the uterus and the mass (bridging vessels) show that a broad-based or pedunculated mass is a uterine leiomyoma supplied from the myometrium. An oblique T2 sequence through the point of contact makes the pedicle and vessels more conspicuous. The beak sign would instead indicate ovarian origin.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 62-year-old woman has a cystic ovarian mass with an irregular solid septal component. On dynamic contrast-enhanced MRI, the solid component enhances earlier and more steeply than the outer myometrium. How should this be interpreted?",
+      "options": ["Type 3 curve, highly predictive of malignancy", "Type 1 curve, typical of a fibroma", "Type 2 curve, intermediate risk", "Normal ovarian stromal enhancement", "Uninterpretable without ADC values"],
+      "answer": 0,
+      "explain": "DCE curves are read against the outer myometrium as the internal reference, so the acquisition plane must include both the solid component and the myometrium. A curve steeper than myometrium (type 3) is, after peritoneal implants, the strongest predictor of malignancy. A weak, progressive (type 1) curve predicts benignity, as in fibromas and cystadenofibromas.",
+      "ref": "s15"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 40-year-old woman is scheduled for pelvic MRI of an indeterminate adnexal mass. Which patient preparation step is recommended?",
+      "options": ["Give an intravenous or intramuscular smooth muscle relaxant", "Give oral positive contrast the night before", "Have the patient empty the bladder completely", "Schedule the scan in the secretory phase", "Insert vaginal gel before imaging"],
+      "answer": 0,
+      "explain": "An antiperistaltic smooth muscle relaxant given intravenously or intramuscularly reduces bowel motion artifact on the T2-weighted and post-contrast sequences. An intravenous cannula is placed so contrast can be given when the algorithm calls for it. Vaginal gel and cycle timing are not part of the recommended preparation.",
+      "ref": "s11"
+    }
+  ]
+}

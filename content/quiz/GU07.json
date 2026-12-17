@@ -1,0 +1,217 @@
+{
+  "slot": "GU07",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 44-year-old multiparous woman has heavy menstrual bleeding, dysmenorrhea and an enlarged, tender uterus. MRI was performed in the late proliferative phase. Sagittal T2-weighted image is shown; the double arrow spans the low-signal inner myometrium. What is the most likely diagnosis?",
+      "image": {
+        "src": "5707223/13244_2017_576_Fig1_HTML.webp",
+        "crop": null,
+        "alt": "Sagittal T2-weighted MRI of the uterus"
+      },
+      "options": [
+        "Diffuse adenomyosis",
+        "Multiple intramural leiomyomas",
+        "Endometrial carcinoma",
+        "Transient myometrial contraction",
+        "Uterine leiomyosarcoma"
+      ],
+      "answer": 0,
+      "explain": "A globular enlarged uterus with a markedly thickened, ill-defined low-signal junctional zone containing punctate T2-bright foci is diffuse adenomyosis. The low signal reflects smooth muscle hyperplasia around ectopic endometrium, and the bright foci are ectopic glands, cystic glands or hemorrhage. Leiomyomas form discrete, well-defined masses with mass effect rather than diffuse junctional zone widening.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 39-year-old woman has dysmenorrhea and menorrhagia. On sagittal T2-weighted MRI, above which maximal junctional zone thickness is adenomyosis highly predicted?",
+      "options": [
+        "5 mm",
+        "8 mm",
+        "12 mm",
+        "20 mm"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "A maximal junctional zone thickness of 12 mm or more is the most established MRI criterion for adenomyosis. A junctional zone under 8 mm generally excludes it. Values between 8 and 12 mm are indeterminate and need ancillary criteria.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 41-year-old woman has dysmenorrhea. Pelvic MRI shows a maximal junctional zone thickness of 10 mm in the posterior wall. Which additional finding best supports the diagnosis of adenomyosis?",
+      "options": [
+        "Junctional zone to myometrium thickness ratio over 40%",
+        "Sharply defined junctional zone margins",
+        "Uniform junctional zone thickness throughout",
+        "Endometrial thickness of 12 mm",
+        "Homogeneous low signal on T1-weighted images"
+      ],
+      "answer": 0,
+      "explain": "When the junctional zone measures 8 to 12 mm, ancillary criteria are needed: a junctional zone to myometrium ratio over 40%, a difference of more than 5 mm between maximal and minimal junctional zone thickness, poorly defined margins, T2- or T1-bright myometrial foci, and linear high-T2 striations from the endometrium. Sharp margins and uniform thickness argue against adenomyosis. Endometrial thickness is not a criterion.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 38-year-old woman has dysmenorrhea and an enlarged uterus with an ill-defined, thickened low-signal junctional zone on T2-weighted MRI. Axial fat-suppressed 3D T1-weighted image is shown. What does the bright focus (arrow) represent?",
+      "image": {
+        "src": "5707223/13244_2017_576_Fig3_HTML.webp",
+        "crop": [
+          0.503,
+          0,
+          1,
+          1
+        ],
+        "alt": "Axial fat-suppressed T1-weighted MRI of the pelvis"
+      },
+      "options": [
+        "Hemorrhage within ectopic endometrium",
+        "Macroscopic fat within the myometrium",
+        "Dystrophic calcification",
+        "Gas within the myometrium",
+        "Arterial inflow artifact"
+      ],
+      "answer": 0,
+      "explain": "T1-bright foci on fat-suppressed images within an abnormal junctional zone are hemorrhagic foci of ectopic endometrium. This is the most specific MRI sign of adenomyosis (high positive predictive value) but is present in only about half of cases. Fat would lose signal with fat suppression, and calcification and gas are dark on T1.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 33-year-old woman has pelvic pain. On the first sagittal T2-weighted sequence of her pelvic MRI, a hypointense band (arrow) crosses the myometrium perpendicular to the junctional zone, causing apparent focal thickening. What is the next best step?",
+      "image": {
+        "src": "5707223/13244_2017_576_Fig5_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.497,
+          1
+        ],
+        "alt": "Sagittal T2-weighted MRI of the pelvis"
+      },
+      "options": [
+        "Repeat the T2 sequence a few minutes later",
+        "Give gadolinium and obtain delayed images",
+        "Report focal adenomyosis",
+        "Recommend hysteroscopic biopsy",
+        "Repeat MRI during menstruation"
+      ],
+      "answer": 0,
+      "explain": "Transient uterine contractions appear as T2-dark bands perpendicular to the junctional zone or as focal junctional zone thickening that mimics focal adenomyosis. Repeating the acquisition a few minutes later shows the change, confirming a physiologic contraction; an antispasmodic such as hyoscine also helps. Imaging during menstruation would worsen the problem, since the junctional zone thickens then.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 35-year-old premenopausal woman is referred for MRI to evaluate suspected adenomyosis. When is the study best performed?",
+      "options": [
+        "Late proliferative phase",
+        "During menstruation",
+        "After starting combined oral contraceptives",
+        "After starting a GnRH agonist"
+      ],
+      "answer": 0,
+      "explain": "Junctional zone thickness is hormone dependent; during menstruation it can thicken markedly and mimic adenomyosis, so the late proliferative phase is preferred. Hormonal treatment such as contraceptive drugs can make the junctional zone impossible to measure, lowering sensitivity, as can menopause.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 47-year-old woman has menorrhagia. Sagittal T2-weighted MRI shows a thickened junctional zone with linear high-signal striations radiating from the endometrium into the myometrium, making the endometrial-myometrial interface look ill defined. Which condition can this appearance mimic?",
+      "options": [
+        "Endometrial carcinoma invading the myometrium",
+        "Cervical carcinoma",
+        "Gestational trophoblastic disease",
+        "Leiomyosarcoma",
+        "Submucosal leiomyoma"
+      ],
+      "answer": 0,
+      "explain": "Pseudo-widening of the endometrium is invasion of the myometrium by the basal endometrium in adenomyosis, and it can look like endometrial carcinoma invading the myometrium. Recognizing the linear striations within a thickened junctional zone helps avoid this error. A submucosal leiomyoma is a well-defined mass, not a striated, ill-defined interface.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 42-year-old woman has dysmenorrhea and heavy menses. Sagittal T2-weighted MRI shows the myometrial lesion (arrow). It has ill-defined margins, minimal mass effect and small internal T2-bright foci, without peripheral large vessels. What is the most likely diagnosis?",
+      "image": {
+        "src": "5707223/13244_2017_576_Fig7_HTML.webp",
+        "crop": null,
+        "alt": "Sagittal T2-weighted MRI of the uterus"
+      },
+      "options": [
+        "Adenomyoma",
+        "Intramural leiomyoma",
+        "Leiomyosarcoma",
+        "Endometrial carcinoma",
+        "Transient uterine contraction"
+      ],
+      "answer": 0,
+      "explain": "Adenomyoma is a T2-dark myometrial mass with ill-defined borders, little mass effect and internal bright foci. A leiomyoma is also T2 dark but has well-defined borders and mass effect, often with large peripheral vessels. The two often coexist, since leiomyomas are present in about half of uteri with adenomyosis.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 17-year-old girl has severe dysmenorrhea that does not respond to medication. Coronal T2-weighted MRI is shown; the black arrow marks the normal endometrial cavity. The lesion at the white arrow does not communicate with it and was T1 bright. What is the most likely diagnosis?",
+      "image": {
+        "src": "5707223/13244_2017_576_Fig9_HTML.webp",
+        "crop": null,
+        "alt": "Coronal T2-weighted MRI of the uterus"
+      },
+      "options": [
+        "Juvenile cystic adenomyoma",
+        "Ovarian endometrioma",
+        "Cystic degeneration of a leiomyoma",
+        "Nabothian cyst",
+        "Endometrial polyp"
+      ],
+      "answer": 0,
+      "explain": "A myometrial nodule with a central blood-filled cavity that does not connect to the endometrial cavity, in an otherwise normal uterus in a young woman with severe medication-resistant dysmenorrhea, is a juvenile cystic adenomyoma (accessory cavitated uterine mass). The cavity is T1 bright from blood and is lined by functional endometrium. A degenerated leiomyoma is in the differential but is not typical of this age and history.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 45-year-old woman has menorrhagia and an enlarged uterus. Sagittal T2-weighted MRI is shown. What do the numerous small T2-bright myometrial cysts (arrow) represent?",
+      "image": {
+        "src": "5707223/13244_2017_576_Fig10_HTML.webp",
+        "crop": [
+          0.557,
+          0,
+          1,
+          1
+        ],
+        "alt": "Sagittal T2-weighted MRI of the pelvis"
+      },
+      "options": [
+        "Dilated ectopic endometrial glands",
+        "Dilated arcuate veins",
+        "Cystic degeneration of a leiomyoma",
+        "Nabothian cysts",
+        "Hydropic chorionic villi"
+      ],
+      "answer": 0,
+      "explain": "Exuberant cysts within a poorly defined, widened junctional zone give diffuse adenomyosis a 'Swiss cheese' appearance; the cysts are dilated ectopic endometrial glands cut in cross section, often with nodules and linear striations. Nabothian cysts lie in the cervix, not the uterine body. Cystic degeneration of a leiomyoma occurs within a well-defined mass.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 32-year-old woman with infertility and deep dyspareunia has an ill-defined T2-dark lesion with small bright foci in the outer posterior myometrium, extending from the serosa, with a normal junctional zone. What should be considered first?",
+      "options": [
+        "Deep endometriosis invading the uterus from outside",
+        "Diffuse adenomyosis",
+        "Subserosal leiomyoma",
+        "Leiomyosarcoma",
+        "Uterine contraction"
+      ],
+      "answer": 0,
+      "explain": "An adenomyosis-like lesion in the subserosal region should raise deep infiltrating endometriosis, which starts outside the uterus and secondarily involves the serosa and outer myometrium. Adenomyosis is a disease of the inner myometrium arising from the basal endometrium, so a normal junctional zone argues against it. Other sites of endometriosis should be sought.",
+      "ref": "s13"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 40-year-old woman is referred for MRI of suspected diffuse adenomyosis. Which sequence is most important for the diagnosis?",
+      "options": [
+        "Sagittal T2-weighted imaging",
+        "Gadolinium-enhanced T1-weighted imaging",
+        "Diffusion-weighted imaging",
+        "In- and opposed-phase T1 imaging",
+        "MR angiography"
+      ],
+      "answer": 0,
+      "explain": "T2-weighted images show the uterine zonal anatomy and are key for measuring the junctional zone and seeing bright foci; fat-suppressed T1 adds detection of hemorrhagic foci. Gadolinium does not help diagnose diffuse adenomyosis and is reserved for an indeterminate nodule or an associated adnexal mass. Imaging in more than one T2 plane helps.",
+      "ref": "s4"
+    }
+  ]
+}

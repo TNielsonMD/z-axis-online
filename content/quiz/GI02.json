@@ -1,0 +1,89 @@
+{
+  "slot": "GI02",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 57-year-old man with hepatitis C cirrhosis has a surveillance MRI. Which LI-RADS major feature does the arrow indicate on this arterial phase image?",
+      "image": { "src": "8043699/CLD-17-108-g002.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial contrast-enhanced T1-weighted MRI of the liver, arterial phase" },
+      "options": ["Nonrim arterial phase hyperenhancement", "Rim arterial phase hyperenhancement", "Nonperipheral washout", "Enhancing capsule", "Enhancing tumor in vein"],
+      "answer": 0,
+      "explain": "The observation enhances homogeneously and more than the surrounding liver throughout, not just at its periphery, which is nonrim arterial phase hyperenhancement, the major feature most characteristic of HCC. Rim APHE, with enhancement confined to the periphery, is a targetoid feature that points toward LR-M instead. Washout and capsule are assessed on the portal venous or delayed phases, not the arterial phase.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 60-year-old man with cirrhosis has a 2.5-cm observation that showed nonrim arterial phase hyperenhancement. The delayed phase image is shown. What LI-RADS category should be assigned?",
+      "image": { "src": "8043699/CLD-17-108-g002.webp", "crop": [0.503, 0, 1, 1], "alt": "Axial contrast-enhanced T1-weighted MRI of the liver, delayed phase" },
+      "options": ["LR-5", "LR-4", "LR-3", "LR-M", "LR-TIV"],
+      "answer": 0,
+      "explain": "On the delayed phase the observation is darker than liver (nonperipheral washout) and is surrounded by a smooth enhancing rim (capsule). An observation of 20 mm or more with nonrim APHE needs only one additional major feature to be LR-5, and here there are two. LR-M would require targetoid or other non-HCC features such as rim APHE or peripheral washout.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "The schematic shows a 15-mm observation (left) with nonrim arterial phase hyperenhancement (middle) and nonperipheral washout (right) in a patient with cirrhosis. The observation was not visible on the prior surveillance ultrasound. Which LI-RADS v2018 category applies?",
+      "image": { "src": "8043699/CLD-17-108-g003.webp", "crop": [0, 0.2, 0.385, 0.45], "alt": "Schematic icons of observation size and enhancement features" },
+      "options": ["LR-5", "LR-4", "LR-3", "LR-5us", "LR-M"],
+      "answer": 0,
+      "explain": "In v2018, every 10- to 19-mm observation with nonrim APHE and nonperipheral washout is LR-5. Earlier versions required visibility on a prior surveillance ultrasound for LR-5us, and otherwise assigned LR-4. Removing that requirement aligned LI-RADS with the AASLD guidance and also eliminated the -us and -g subcategories.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "The schematic shows a 25-mm observation (left) with nonrim arterial phase hyperenhancement (middle) in a cirrhotic liver; it has grown by 120% over the past 9 months (right). There is no washout or capsule. Which LI-RADS v2018 category applies?",
+      "image": { "src": "8043699/CLD-17-108-g004.webp", "crop": [0, 0.54, 0.52, 0.67], "alt": "Schematic icons of observation size, enhancement and growth" },
+      "options": ["LR-4", "LR-5", "LR-3", "LR-M", "LR-TIV"],
+      "answer": 0,
+      "explain": "In v2018, threshold growth means a size increase of at least 50% within 6 months or less. Growth of 100% or more over more than 6 months is now subthreshold growth, an ancillary feature favoring malignancy, not a major feature. An observation of 20 mm or more with nonrim APHE and no additional major feature is LR-4, and ancillary features cannot upgrade it to LR-5. Under earlier versions this observation would have been LR-5.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old woman with cirrhosis has a 4-cm hepatic mass with unequivocal enhancing soft tissue expanding the adjacent right portal vein. How should this be categorized and reported?",
+      "options": ["LR-TIV, with the most likely etiology stated", "LR-5, because tumor in vein confirms HCC", "LR-M, because tumor in vein excludes HCC", "LR-4, pending biopsy", "LR-NC, because the vein obscures the mass"],
+      "answer": 0,
+      "explain": "Definite enhancing soft tissue within a vein is categorized LR-TIV regardless of the features of any adjacent mass. Tumor in vein is not necessarily HCC; other malignancies such as cholangiocarcinoma can invade veins, so the report should state the most likely etiology based on the other imaging features. Bland thrombus does not enhance and is not tumor in vein.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 62-year-old man with cirrhosis has a 3-cm observation with rim arterial phase hyperenhancement, peripheral washout, and delayed central enhancement. What category should be assigned?",
+      "options": ["LR-M", "LR-5", "LR-4", "LR-TIV", "LR-3"],
+      "answer": 0,
+      "explain": "Rim APHE, peripheral washout, and delayed central enhancement are targetoid features, so the observation is LR-M (probably or definitely malignant, not HCC specific). Targetoid morphology is typical of intrahepatic cholangiocarcinoma and combined HCC-cholangiocarcinoma, which often prompts biopsy. It does not entirely exclude HCC, but it should not be called LR-5, because LR-5 relies on nonrim APHE and nonperipheral washout.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "In a patient with cirrhosis, an observation is LR-4 based on its major features. It also shows ancillary features favoring HCC in particular. What is the final category?",
+      "options": ["LR-4", "LR-5", "LR-M", "LR-3"],
+      "answer": 0,
+      "explain": "Ancillary features are optional and can move a category by one step, upgrading with features favoring malignancy or downgrading with features favoring benignity, but they can never upgrade an observation to LR-5. LR-5 must be reached with major features alone, which keeps its high specificity for HCC. If features favoring both benignity and malignancy are present, the category is not adjusted at all.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old woman with cirrhosis has a liver MRI in which the arterial phase is severely degraded by respiratory motion. An observation is seen on the portal venous phase, but arterial enhancement cannot be assessed. What category should be assigned?",
+      "options": ["LR-NC", "LR-3", "LR-4", "LR-M", "LR-1"],
+      "answer": 0,
+      "explain": "LR-NC (not categorizable) is used when image degradation or omission of a required phase prevents assessment of the major features. Without a usable arterial phase, APHE cannot be judged, so the observation cannot be placed reliably in LR-3, LR-4, or LR-5. The report should recommend repeat or alternative imaging.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A radiologist compares a surveillance MRI with a prior study in a patient with cirrhosis. Which change meets the LI-RADS v2018 definition of threshold growth?",
+      "options": ["Size increase of 50% or more within 6 months or less", "Size increase of 100% or more over more than 6 months", "New observation of 10 mm or more within 24 months", "Size increase of 20% or more within 12 months", "Any measurable increase over 12 months"],
+      "answer": 0,
+      "explain": "v2018 simplified threshold growth to a single definition: an increase in size of at least 50% in 6 months or less. The two older definitions, a new observation of at least 10 mm within 24 months and an increase of at least 100% over more than 6 months, are now subthreshold growth, an ancillary feature favoring malignancy in general. Measurement variability is the reason small increases do not qualify.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with cirrhosis has an 8-mm observation with nonrim arterial phase hyperenhancement, nonperipheral washout, and an enhancing capsule. What LI-RADS category should be assigned?",
+      "options": ["LR-4", "LR-5", "LR-3", "LR-M"],
+      "answer": 0,
+      "explain": "LI-RADS, AASLD, and OPTN agree that an observation must measure at least 10 mm to be diagnosed as HCC noninvasively. An observation under 10 mm with nonrim APHE and two or more additional major features is therefore LR-4, not LR-5, however typical its enhancement pattern. Tiny arterially enhancing foci in cirrhosis are often benign shunts, which is part of the reason for the size floor.",
+      "ref": "s3"
+    }
+  ]
+}

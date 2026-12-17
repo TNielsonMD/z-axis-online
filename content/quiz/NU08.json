@@ -1,0 +1,183 @@
+{
+  "slot": "NU08",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 26-year-old man is referred after an incidental finding on neck ultrasound. Anterior 99mTc-pertechnetate (left) and 99mTc-sestamibi (right) images of the neck are shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "4579617/IJNM-30-323-g002.webp",
+        "crop": [
+          0.43,
+          0,
+          1,
+          0.47
+        ],
+        "alt": "Anterior planar 99mTc-pertechnetate and 99mTc-sestamibi images of the head and neck"
+      },
+      "options": [
+        "Thyroid hemiagenesis",
+        "Autonomous nodule suppressing the remaining gland",
+        "Subacute thyroiditis of one lobe",
+        "Lingual thyroid",
+        "Prominent pyramidal lobe"
+      ],
+      "answer": 0,
+      "explain": "Only one thyroid lobe is seen on both studies, with no tissue in the expected position of the other lobe, consistent with hemiagenesis. The key mimic is an autonomous (toxic) nodule suppressing the rest of the gland on pertechnetate; sestamibi uptake does not depend on TSH-driven trapping, so persistent absence of the lobe on the sestamibi image (and on ultrasound) confirms that it is truly missing. Hemiagenesis is usually discovered incidentally while the patient is being imaged for another thyroid problem.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 3-year-old with congenital hypothyroidism is taking levothyroxine. An anterior 99mTc-sestamibi image of the head, neck and upper chest is shown, with no focal uptake from the tongue base to the upper mediastinum. What is the most likely diagnosis?",
+      "image": {
+        "src": "4579617/IJNM-30-323-g002.webp",
+        "crop": [
+          0,
+          0.05,
+          0.425,
+          0.455
+        ],
+        "alt": "Anterior planar 99mTc-sestamibi image of the head, neck and upper chest"
+      },
+      "options": [
+        "Thyroid agenesis",
+        "Lingual thyroid",
+        "Dyshormonogenesis",
+        "Thyroid hemiagenesis",
+        "Hashimoto thyroiditis"
+      ],
+      "answer": 0,
+      "explain": "There is no thyroid tissue anywhere along the path of descent, which in a child with congenital hypothyroidism indicates thyroid agenesis (athyreosis). A lingual thyroid would show a focus at the tongue base, and dyshormonogenesis typically produces a normally located, often enlarged gland. Sestamibi was chosen because thyroxine therapy suppresses pertechnetate trapping and could make a present gland look absent.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 45-year-old woman with hyperthyroidism has a 99mTc-pertechnetate thyroid scan before planned total thyroidectomy. Click the developmental variant that could be missed at surgery.",
+      "image": {
+        "src": "4579617/IJNM-30-323-g004.webp",
+        "crop": [
+          0.475,
+          0.45,
+          1,
+          1
+        ],
+        "alt": "Anterior planar 99mTc-pertechnetate image of the thyroid"
+      },
+      "spot": [
+        0.33,
+        0.25,
+        0.53,
+        0.57
+      ],
+      "explain": "The faint band of activity extending upward from the isthmus between the lobes is pyramidal lobe tissue, a remnant of the lower thyroglossal duct that points toward the hyoid bone. Because it is easily missed, it may be left unresected at thyroidectomy and cause recurrent hyperthyroidism or, after cancer surgery, residual uptake. Here it is doubled, forming an inverted V.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 40-year-old euthyroid woman with no history of thyroid cancer has a 99mTc-pertechnetate thyroid scan. What does the arrow most likely indicate?",
+      "image": {
+        "src": "4579617/IJNM-30-323-g006.webp",
+        "crop": [
+          0,
+          0,
+          0.462,
+          0.365
+        ],
+        "alt": "Anterior planar 99mTc-pertechnetate image of the neck"
+      },
+      "options": [
+        "Thyrothymic thyroid rest",
+        "Pyramidal lobe",
+        "Lingual thyroid",
+        "Salivary gland activity",
+        "Thyroglossal duct cyst"
+      ],
+      "answer": 0,
+      "explain": "A small focus of functioning thyroid tissue below the lower pole of a lobe is a thyrothymic rest, ectopic tissue left along the thyrothymic tract. Rests may be separate nodules or prolongations of a lobe, and some have no attachment and can present as a mediastinal mass; they matter during thyroid and parathyroid surgery. A pyramidal lobe lies above the isthmus, not below the gland.",
+      "ref": "s9"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 30-year-old woman with hypothyroidism who takes levothyroxine is referred for thyroid scintigraphy to look for a developmental anomaly. Which radiopharmaceutical is most appropriate?",
+      "options": [
+        "99mTc-sestamibi",
+        "99mTc-pertechnetate",
+        "Iodine-131 sodium iodide",
+        "99mTc-MDP",
+        "Gallium-67 citrate"
+      ],
+      "answer": 0,
+      "explain": "Exogenous thyroxine suppresses TSH and therefore the trapping of pertechnetate (and iodine), so thyroid tissue may not be visualized on a pertechnetate scan and can be falsely called absent. Sestamibi uptake does not depend on the trapping mechanism, so it can show the thyroid without stopping therapy. Iodine-131 relies on the same suppressed trapping and gives a higher radiation dose.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A newborn has an elevated TSH on neonatal screening and is diagnosed with congenital hypothyroidism. Which cause is most common?",
+      "options": [
+        "Thyroid dysgenesis (agenesis or ectopia)",
+        "Dyshormonogenesis",
+        "Maternal antithyroid drug exposure",
+        "Central hypothyroidism",
+        "Transient iodine deficiency"
+      ],
+      "answer": 0,
+      "explain": "Structural thyroid dysgenesis, mainly agenesis and ectopia, accounts for the large majority (about 85%) of congenital hypothyroidism. Dyshormonogenesis is the next most important cause and, unlike dysgenesis, typically shows a normally located and often enlarged gland on scintigraphy.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 14-year-old girl has progressive dysphagia and a smooth midline mass at the base of the tongue. A 99mTc-pertechnetate scan shows intense uptake in the mass and no uptake in the lower neck. What is the most likely diagnosis?",
+      "options": [
+        "Lingual thyroid",
+        "Thyroglossal duct cyst",
+        "Squamous cell carcinoma of the tongue base",
+        "Lymphatic malformation",
+        "Branchial cleft cyst"
+      ],
+      "answer": 0,
+      "explain": "Functioning thyroid tissue at the foramen cecum with no orthotopic gland is a lingual thyroid, by far the most common site of ectopic thyroid (about 90%). It may cause dysphagia, dysphonia or dyspnea. A thyroglossal duct cyst is a cystic mass that does not concentrate pertechnetate (unless it contains thyroid tissue in its wall) and typically lies near the hyoid.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 6-year-old boy has a painless midline neck mass at the level of the thyrohyoid membrane that is closely related to the hyoid bone. Which is the most likely diagnosis?",
+      "options": [
+        "Thyroglossal duct cyst",
+        "Second branchial cleft cyst",
+        "Dermoid cyst of the floor of the mouth",
+        "Cystic hygroma",
+        "Thyrothymic thyroid rest"
+      ],
+      "answer": 0,
+      "explain": "Thyroglossal duct cysts are the most common congenital neck abnormality and present as a midline (occasionally slightly paramedian) mass intimately associated with the hyoid bone, at the level of the thyrohyoid membrane. A second branchial cleft cyst is lateral, near the angle of the mandible and the anterior border of the sternocleidomastoid. Thyrothymic rests lie below the thyroid gland.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 38-year-old woman with Graves disease undergoes total thyroidectomy. One year later she has recurrent hyperthyroidism, and a scan shows a band of tissue in the midline above the expected position of the isthmus, extending toward the hyoid. Which structure was most likely left behind?",
+      "options": [
+        "Pyramidal lobe",
+        "Thyrothymic rest",
+        "Lingual thyroid",
+        "Parathyroid gland",
+        "Zuckerkandl tubercle"
+      ],
+      "answer": 0,
+      "explain": "The pyramidal lobe is a conical remnant of the thyroglossal duct that rises from the isthmus or the medial part of a lobe (most often the left) toward the hyoid, to which it is tethered by a fibrous or muscular band (levator glandulae thyroideae). Because it is easily overlooked, it may be left at thyroidectomy and cause recurrent hyperthyroidism or cancer. Thyrothymic rests lie below the gland, toward the mediastinum.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "Sestamibi thyroid scintigraphy in a child on levothyroxine for congenital hypothyroidism shows an intact right lobe and a rudimentary left lobe. The child also has a chromosomal syndrome. Which syndrome is associated with an increased incidence of thyroid dysgenesis?",
+      "options": [
+        "Down syndrome",
+        "Turner syndrome",
+        "Marfan syndrome",
+        "Neurofibromatosis type 1",
+        "Beckwith-Wiedemann syndrome"
+      ],
+      "answer": 0,
+      "explain": "Patients with Down syndrome (trisomy 21) have an increased incidence of thyroid dysgenesis, including hypoplastic or rudimentary lobes, in addition to their known tendency to autoimmune thyroid disease. Turner syndrome is associated mainly with autoimmune (Hashimoto) hypothyroidism rather than structural dysgenesis.",
+      "ref": "s4"
+    }
+  ]
+}

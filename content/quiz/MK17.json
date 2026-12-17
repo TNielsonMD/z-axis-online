@@ -1,0 +1,101 @@
+{
+  "slot": "MK17",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old man with an elevated serum alkaline phosphatase has a skull radiograph showing a large, sharply marginated radiolucent area spanning the frontal and parietal bones, without sclerosis. If this is Paget disease, which phase does it represent?",
+      "options": ["Early osteolytic phase", "Mixed osteolytic-osteoblastic phase", "Late osteosclerotic phase", "Sarcomatous transformation", "Healing phase after bisphosphonate therapy"],
+      "answer": 0,
+      "explain": "A large, well-circumscribed lucency in the skull is osteoporosis circumscripta, the classic manifestation of the early, resorptive (osteolytic) phase of Paget disease, when osteoclastic activity predominates. In the mixed and later osteoblastic phases, patchy sclerotic areas appear and coalesce (cotton wool skull). Sarcoma would be expected to show aggressive bone destruction with a soft-tissue mass rather than a sharply marginated lucency.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 74-year-old man reports that his hat no longer fits and that his hearing has worsened. Skull radiographs show a thickened calvarium with multiple ill-defined, patchy, fluffy sclerotic areas that tend to coalesce. Calcium is normal and alkaline phosphatase is markedly elevated. What is the most likely diagnosis?",
+      "options": ["Paget disease", "Multiple myeloma", "Hyperparathyroidism", "Fibrous dysplasia", "Osteoblastic metastases"],
+      "answer": 0,
+      "explain": "Patchy, confluent sclerotic foci in a thickened calvarium (cotton wool appearance), enlarging head size, and hearing loss in an older adult with markedly raised alkaline phosphatase and normal calcium are classic for Paget disease in its osteoblastic phase. Myeloma produces punched-out lytic lesions and hyperparathyroidism a salt-and-pepper skull. Fibrous dysplasia affects younger patients and typically causes ground-glass expansion rather than fluffy sclerosis.",
+      "ref": "s12"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 79-year-old woman with long-standing Paget disease has a pelvic radiograph showing dense sclerosis and enlargement of the right hemipelvis. Bone scintigraphy shows no increased uptake in this area. What is the best explanation?",
+      "options": ["Metabolically inactive (burnt-out) sclerotic disease", "False-negative scan from osteosarcoma", "Superimposed osteomyelitis", "Technical error from bladder activity", "Undiagnosed metastatic disease"],
+      "answer": 0,
+      "explain": "Uptake on bone scintigraphy reflects osteoblastic activity and blood flow, so active Paget disease is intensely hot, often before radiographic changes appear. Lesions in which bone formation has become inactive (late sclerotic, burnt-out disease) may be negative on bone scan despite obvious radiographic abnormality. A cold scan in a known pagetic bone should therefore not be read as excluding the disease.",
+      "ref": "s12"
+    },
+    {
+      "kind": "management",
+      "stem": "A 68-year-old man has incidentally discovered Paget disease of the right tibia on a knee radiograph and a raised alkaline phosphatase. What is the best next imaging study to determine the extent of skeletal involvement?",
+      "options": ["Whole-body bone scintigraphy", "MRI of the tibia with contrast", "CT of the chest, abdomen, and pelvis", "Dual-energy X-ray absorptiometry", "FDG PET/CT"],
+      "answer": 0,
+      "explain": "A whole-body bone scan (or a radiographic skeletal survey) is used to map the extent of Paget disease, because active pagetic bone shows markedly increased tracer uptake and the scan covers the entire skeleton at once. Radiographs of the hot areas can then confirm the diagnosis. MRI or CT of one region would not show polyostotic disease, and DXA measures bone density rather than disease extent.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 77-year-old man with long-standing polyostotic Paget disease develops new, progressive, unremitting pain in the femur. Radiographs show a new area of aggressive cortical destruction with a soft-tissue mass in previously pagetic bone. What is the most likely diagnosis?",
+      "options": ["Osteosarcoma", "Fissure (incremental) fracture", "Paget disease in the lytic phase", "Osteonecrosis", "Hematogenous osteomyelitis"],
+      "answer": 0,
+      "explain": "Sarcomatous transformation, most often osteosarcoma (less often chondrosarcoma or fibrosarcoma), is the most serious complication of Paget disease and should be suspected with new, persistent pain and cortical destruction or a soft-tissue mass. It occurs in fewer than 1% of patients but carries a poor prognosis. Uncomplicated Paget disease, even in the lytic phase, does not breach the cortex or produce a soft-tissue mass.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 71-year-old woman with Paget disease has an anteriorly and laterally bowed femur. Radiographs show several short, transverse lucent lines in the cortex. Where on the bone do these fissure fractures characteristically occur?",
+      "options": ["Convex side of the bowed bone", "Concave side of the bowed bone", "Medullary cavity", "Subchondral bone of the femoral head", "Lesser trochanter"],
+      "answer": 0,
+      "explain": "Pagetic bone is enlarged but mechanically weak, and bowing places the convex cortex under tension, where small transverse fissure (incremental, pseudo) fractures develop. These can progress to complete pathologic fractures. Insufficiency fractures of osteomalacia (Looser zones) occur on the concave or medial side, which is a useful distinction.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man has polyostotic Paget disease. Which skeletal site is least likely to be involved?",
+      "options": ["Bones of the hands and feet", "Pelvis", "Femur", "Spine", "Skull"],
+      "answer": 0,
+      "explain": "Paget disease most often involves the pelvis, femur, spine, skull, and tibia, while the upper limbs, clavicles, ribs, and scapulae are less frequently affected. The hands and feet are rarely involved. An expansile sclerotic lesion in a small bone of the hand or foot should therefore prompt consideration of other diagnoses.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 72-year-old ambulatory man has extensive, active polyostotic Paget disease. Which laboratory profile is most typical?",
+      "options": ["Markedly elevated alkaline phosphatase, normal calcium", "Normal alkaline phosphatase, high calcium", "Elevated alkaline phosphatase, low phosphate, low calcium", "Normal alkaline phosphatase, monoclonal protein", "Elevated parathyroid hormone, high calcium"],
+      "answer": 0,
+      "explain": "The compensatory osteoblastic activity of Paget disease raises serum alkaline phosphatase, often many-fold in active polyostotic disease, and urinary hydroxyproline reflects increased bone resorption. Calcium homeostasis is usually maintained, although hypercalcemia can develop with immobilization. Low calcium and phosphate with high alkaline phosphatase suggest osteomalacia, and high calcium with high parathyroid hormone suggests hyperparathyroidism.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 80-year-old woman with extensive Paget disease of the skull has occipital headaches and progressive hearing loss. On a lateral skull radiograph, the skull base is flattened. Which term describes this finding?",
+      "options": ["Platybasia", "Leontiasis ossea", "Osteoporosis circumscripta", "Craniosynostosis", "Hyperostosis frontalis interna"],
+      "answer": 0,
+      "explain": "Softened pagetic bone at the skull base can flatten under the weight of the head (platybasia), which may progress to basilar invagination and compress the brainstem and cranial nerves. Leontiasis ossea refers to overgrowth of the facial bones producing a lion-like facies. Osteoporosis circumscripta is the lytic calvarial phase, and hyperostosis frontalis interna is a benign inner-table thickening unrelated to Paget disease.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 69-year-old man with Paget disease of the proximal femur and severe secondary hip arthritis is scheduled for elective total hip arthroplasty. What is recommended before surgery?",
+      "options": ["Specific antipagetic (bisphosphonate) therapy", "Preoperative embolization of the femoral artery", "Biopsy of the femoral lesion", "Low-dose radiation therapy to the hip", "No specific preparation"],
+      "answer": 0,
+      "explain": "Pagetic bone is highly vascular, so antipagetic therapy, usually a bisphosphonate, is recommended before elective surgery on pagetic bone to reduce turnover and vascularity, and with it intraoperative blood loss. Intravenous therapy may be chosen when a rapid effect is needed. Biopsy is not needed for typical radiographic Paget disease unless sarcoma is suspected.",
+      "ref": "s15"
+    },
+    {
+      "kind": "management",
+      "stem": "A 73-year-old woman with normal renal function has symptomatic polyostotic Paget disease with bone pain and a markedly elevated alkaline phosphatase. Which treatment is preferred?",
+      "options": ["Intravenous zoledronic acid", "Subcutaneous salmon calcitonin", "Oral etidronate", "Systemic glucocorticoids", "Teriparatide"],
+      "answer": 0,
+      "explain": "Nitrogen-containing bisphosphonates are first-line therapy, and a single intravenous infusion of zoledronic acid is the most potent option with the longest sustained effect. Calcitonin and the older, less potent bisphosphonate etidronate have been superseded. Bisphosphonates are contraindicated in significant renal impairment, and an acute-phase reaction (fever, myalgia) is common in the days after an infusion.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "A biopsy is performed on an expansile sclerotic lesion of the tibia in a 70-year-old man to exclude malignancy. Which histologic finding is characteristic of Paget disease?",
+      "options": ["Mosaic pattern of bone with irregular cement lines", "Ground-glass woven bone without osteoblastic rimming", "Sheets of plasma cells", "Malignant osteoid production by atypical cells", "Trabecular thinning with normal mineralization"],
+      "answer": 0,
+      "explain": "Repeated, disorganized cycles of resorption and formation produce irregular fragments of woven and lamellar bone joined by prominent, deeply staining reversal (cement) lines in a jigsaw or mosaic pattern, with large osteoclasts containing many nuclei. Woven bone trabeculae without osteoblastic rimming describe fibrous dysplasia. Malignant osteoid production would indicate osteosarcoma, the most feared complication.",
+      "ref": "s13"
+    }
+  ]
+}

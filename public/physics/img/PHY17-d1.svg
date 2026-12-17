@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#374151"/></marker></defs>
+<text x="16" y="28" font-size="15" font-weight="700" fill="#1f2937">A. Contact view (screening)</text>
+<polygon points="110,86 110,370 350,370" fill="#fef3c7" stroke="none"/>
+<rect x="70" y="44" width="190" height="40" rx="8" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="80" y="69" font-size="12" fill="#1f2937">cathode</text>
+<text x="250" y="69" font-size="12" text-anchor="end" fill="#1f2937">anode</text>
+<circle cx="110" cy="84" r="3.5" fill="#dc2626"/>
+<text x="272" y="62" font-size="13" fill="#1f2937">X-ray tube</text>
+<text x="272" y="78" font-size="13" fill="#1f2937">0.3 mm focal spot</text>
+<rect x="94" y="90" width="44" height="4" fill="#7c3aed"/>
+<rect x="94" y="99" width="44" height="6" fill="#2563eb"/>
+<text x="150" y="98" font-size="13" fill="#1f2937">Be window, then K-edge or Al filter</text>
+<rect x="76" y="122" width="34" height="9" fill="#374151"/>
+<rect x="142" y="122" width="52" height="9" fill="#374151"/>
+<text x="200" y="131" font-size="13" fill="#1f2937">Collimator</text>
+<line x1="110" y1="84" x2="110" y2="370" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text transform="translate(102,200) rotate(-90)" font-size="12" text-anchor="middle" fill="#dc2626">chest-wall edge</text>
+<rect x="100" y="282" width="250" height="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M110,290 L248,290 Q286,292 286,313 Q286,334 248,336 L110,336 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="76" y="338" width="274" height="6" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<rect x="100" y="346" width="250" height="8" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<path d="M108,346 v8 M116,346 v8 M124,346 v8 M132,346 v8 M140,346 v8 M148,346 v8 M156,346 v8 M164,346 v8 M172,346 v8 M180,346 v8 M188,346 v8 M196,346 v8 M204,346 v8 M212,346 v8 M220,346 v8 M228,346 v8 M236,346 v8 M244,346 v8 M252,346 v8 M260,346 v8 M268,346 v8 M276,346 v8 M284,346 v8 M292,346 v8 M300,346 v8 M308,346 v8 M316,346 v8 M324,346 v8 M332,346 v8 M340,346 v8" stroke="#374151" stroke-width="1.5"/>
+<rect x="100" y="356" width="250" height="14" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="358" y="290" font-size="13" fill="#1f2937">Paddle</text>
+<text x="358" y="318" font-size="13" fill="#1f2937">Breast</text>
+<text x="358" y="341" font-size="13" fill="#1f2937">Support</text>
+<text x="358" y="356" font-size="13" fill="#1f2937">Grid</text>
+<text x="358" y="372" font-size="13" fill="#1f2937">Detector</text>
+<rect x="70" y="250" width="36" height="160" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text transform="translate(92,330) rotate(-90)" font-size="12" text-anchor="middle" fill="#1f2937">patient</text>
+<line x1="42" y1="86" x2="42" y2="368" stroke="#374151" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text transform="translate(32,226) rotate(-90)" font-size="13" text-anchor="middle" fill="#1f2937">SID ≈ 65–70 cm</text>
+<text x="120" y="398" font-size="13" fill="#1f2937">Half-field beam: no tissue at the</text>
+<text x="120" y="414" font-size="13" fill="#1f2937">chest wall falls outside the field</text>
+<line x1="470" y1="20" x2="470" y2="420" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="486" y="28" font-size="15" font-weight="700" fill="#1f2937">B. Magnification view</text>
+<polygon points="520,86 520,370 670,370" fill="#fef3c7" stroke="none"/>
+<rect x="490" y="44" width="150" height="40" rx="8" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<circle cx="520" cy="84" r="2" fill="#dc2626"/>
+<text x="652" y="62" font-size="13" fill="#1f2937">0.1 mm focal spot</text>
+<text x="652" y="78" font-size="13" fill="#1f2937">(small spot)</text>
+<line x1="520" y1="84" x2="520" y2="370" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="510" y="226" width="100" height="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M520,233 L568,233 Q586,234 586,245 Q586,256 568,257 L520,257 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="500" y="259" width="120" height="7" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<text x="636" y="250" font-size="13" fill="#1f2937">Breast on raised</text>
+<text x="636" y="266" font-size="13" fill="#1f2937">magnification stand</text>
+<text x="662" y="318" font-size="13" fill="#1f2937">Air gap,</text><text x="662" y="334" font-size="13" fill="#1f2937">grid removed</text>
+<rect x="500" y="356" width="190" height="14" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="700" y="368" font-size="13" fill="#1f2937">Detector</text>
+<line x1="806" y1="86" x2="806" y2="243" stroke="#374151" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="800" y="170" font-size="13" text-anchor="end" fill="#1f2937">SOD</text>
+<line x1="838" y1="86" x2="838" y2="368" stroke="#374151" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="832" y="210" font-size="13" text-anchor="end" fill="#1f2937">SID</text>
+<text x="486" y="398" font-size="13" fill="#1f2937">M = SID ÷ SOD ≈ 1.8 here (FDA: one value in 1.4–2.0)</text>
+<text x="486" y="414" font-size="13" fill="#1f2937">Focal-spot blur = f × (M − 1): 0.1 mm × 0.8 = 0.08 mm</text>
+</svg>

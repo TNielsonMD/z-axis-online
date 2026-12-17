@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" font-family="Inter, Helvetica, Arial, sans-serif" fill="#1f2937">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0,-62)">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+<marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+</defs>
+<!-- gamma ray -->
+<path d="M18,190 q6,-10 12,0 t12,0 t12,0 t12,0" fill="none" stroke="#dc2626" stroke-width="2"/>
+<line x1="66" y1="190" x2="92" y2="190" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="18" y="172" font-size="14" fill="#b91c1c">γ, 140 keV</text>
+<!-- crystal -->
+<rect x="96" y="120" width="80" height="140" fill="#dbeafe" stroke="#374151" stroke-width="2"/>
+<text x="136" y="112" font-size="14" text-anchor="middle" font-weight="700">NaI(Tl)</text>
+<polygon points="136,176 141,186 152,186 143,193 147,204 136,197 125,204 129,193 120,186 131,186" fill="#d97706"/>
+<g stroke="#d97706" stroke-width="1.5">
+<line x1="146" y1="182" x2="172" y2="160"/><line x1="148" y1="192" x2="172" y2="192"/><line x1="146" y1="200" x2="172" y2="226"/>
+</g>
+<!-- coupling -->
+<rect x="176" y="120" width="8" height="140" fill="#fef3c7" stroke="#374151" stroke-width="1.5"/>
+<!-- PMT envelope -->
+<rect x="184" y="110" width="372" height="160" rx="22" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="370" y="100" font-size="14" text-anchor="middle" font-weight="700">Photomultiplier tube (vacuum)</text>
+<!-- photocathode -->
+<line x1="192" y1="122" x2="192" y2="258" stroke="#7c3aed" stroke-width="4"/>
+<!-- dynodes: 10 alternating -->
+<g fill="#9ca3af" stroke="#374151" stroke-width="1.5">
+<rect x="236" y="214" width="26" height="8"/>
+<rect x="262" y="156" width="26" height="8"/>
+<rect x="288" y="214" width="26" height="8"/>
+<rect x="314" y="156" width="26" height="8"/>
+<rect x="340" y="214" width="26" height="8"/>
+<rect x="366" y="156" width="26" height="8"/>
+<rect x="392" y="214" width="26" height="8"/>
+<rect x="418" y="156" width="26" height="8"/>
+<rect x="444" y="214" width="26" height="8"/>
+<rect x="470" y="156" width="26" height="8"/>
+</g>
+<!-- anode -->
+<rect x="516" y="170" width="10" height="40" fill="#374151"/>
+<!-- electron path growing -->
+<polyline points="196,190 249,213 275,165 301,213 327,165 353,213 379,165 405,213 431,165 457,213 483,165 514,190" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<polyline points="353,213 379,165 405,213 431,165 457,213 483,165 514,190" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="431,165 457,213 483,165 514,190" fill="none" stroke="#2563eb" stroke-width="4.5"/>
+<text x="210" y="248" font-size="12" fill="#5b21b6">photo-</text>
+<text x="210" y="262" font-size="12" fill="#5b21b6">cathode</text>
+<text x="366" y="246" font-size="13" text-anchor="middle">10 dynodes, each more positive</text>
+<text x="366" y="138" font-size="13" text-anchor="middle">≈4 electrons out per electron in</text>
+<text x="536" y="160" font-size="12" text-anchor="middle">anode</text>
+<!-- to amplifier -->
+<line x1="526" y1="190" x2="584" y2="190" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="586" y="160" width="108" height="60" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="640" y="186" font-size="13" text-anchor="middle">Preamp +</text>
+<text x="640" y="203" font-size="13" text-anchor="middle">amplifier</text>
+<line x1="694" y1="190" x2="714" y2="190" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<!-- PHA -->
+<rect x="716" y="110" width="146" height="160" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="789" y="130" font-size="13" text-anchor="middle" font-weight="700">Pulse-height</text>
+<text x="789" y="146" font-size="13" text-anchor="middle" font-weight="700">analyzer</text>
+<rect x="806" y="172" width="26" height="70" fill="#fef3c7"/>
+<path d="M728,236 L740,226 L760,222 L780,220 L796,232 L806,232 Q814,232 819,180 Q824,232 832,234 L850,236" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="728" y1="242" x2="852" y2="242" stroke="#374151" stroke-width="1.5"/>
+<text x="789" y="260" font-size="12" text-anchor="middle">pulse height → energy</text>
+<text x="819" y="167" font-size="12" text-anchor="middle" fill="#92400e">window</text>
+<line x1="789" y1="270" x2="789" y2="300" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="716" y="302" width="146" height="44" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="789" y="329" font-size="13" text-anchor="middle">Count / image pixel</text>
+<!-- numbers row -->
+<g font-size="13">
+<rect x="20" y="300" width="160" height="70" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="100" y="324" text-anchor="middle">≈5,000 light photons</text>
+<text x="100" y="342" text-anchor="middle">(≈38–41 per keV,</text>
+<text x="100" y="359" text-anchor="middle">415 nm)</text>
+<rect x="196" y="300" width="160" height="70" rx="6" fill="#fee2e2" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="276" y="324" text-anchor="middle">QE ≈ 20–30%</text>
+<text x="276" y="342" text-anchor="middle">≈1,000 photo-</text>
+<text x="276" y="359" text-anchor="middle">electrons</text>
+<rect x="372" y="300" width="180" height="70" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="462" y="324" text-anchor="middle">Gain 4<tspan dy="-6" font-size="12">10</tspan><tspan dy="6" dx="5">≈ 10</tspan><tspan dy="-6" font-size="12">6</tspan></text>
+<text x="462" y="342" text-anchor="middle">≈10<tspan dy="-6" font-size="12">9</tspan><tspan dy="6" dx="5">electrons per pulse</tspan></text>
+<text x="462" y="359" text-anchor="middle">height ∝ energy</text>
+</g>
+<line x1="180" y1="335" x2="194" y2="335" stroke="#374151" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="356" y1="335" x2="370" y2="335" stroke="#374151" stroke-width="1.5" marker-end="url(#ar)"/>
+</g>
+</svg>

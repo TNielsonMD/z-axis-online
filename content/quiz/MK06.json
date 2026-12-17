@@ -1,0 +1,108 @@
+{
+  "slot": "MK06",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 31-year-old man has 4 years of low back pain that is worse in the morning and improves with exercise. An AP radiograph of the pelvis is shown; both sacroiliac joints show similar changes. Using the New York radiographic grading system, what grade of sacroiliitis is present?",
+      "image": { "src": "3693836/poljradiol-78-2-43-g001.webp", "crop": [0.52, 0.02, 0.96, 0.47], "alt": "AP radiograph of the lower lumbar spine and pelvis" },
+      "options": ["Grade 1", "Grade 2", "Grade 3", "Grade 4"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Both joints show distinct, extensive periarticular sclerosis with irregular, eroded and widened joint margins but no complete fusion, which is grade 3 (advanced) sacroiliitis. Grade 2 is limited to small, single erosions with a little sclerosis and no widening, while grade 4 means total ankylosis with the joint line no longer visible. Bilateral grade 3 easily meets the radiologic arm of the modified New York criteria.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old man has had chronic low back stiffness since his early twenties. It is worst on waking and eases with activity. An AP radiograph of the pelvis is shown. What is the most likely diagnosis?",
+      "image": { "src": "3693836/poljradiol-78-2-43-g001.webp", "crop": [0.51, 0.49, 0.95, 0.95], "alt": "AP radiograph of the lumbar spine and pelvis" },
+      "options": ["Ankylosing spondylitis", "Diffuse idiopathic skeletal hyperostosis", "Osteitis condensans ilii", "Sacroiliac osteoarthritis", "Rheumatoid arthritis"],
+      "answer": 0,
+      "explain": "Both sacroiliac joint lines have disappeared, replaced by continuous bone: bilateral grade 4 sacroiliitis (total ankylosis), the end stage of ankylosing spondylitis in a man with lifelong inflammatory back pain. DISH can bridge the upper, ligamentous part of the joint in older patients, but the synovial joint itself stays open and the patient lacks inflammatory pain. Osteoarthritis and osteitis condensans cause sclerosis without intra-articular fusion.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 38-year-old man has long-standing inflammatory back pain and progressive loss of spinal mobility. Which sign is shown on this AP radiograph of the lumbar spine?",
+      "image": { "src": "3693836/poljradiol-78-2-43-g002.webp", "crop": [0.05, 0, 0.42, 1], "alt": "AP radiograph of the lumbar spine" },
+      "options": ["Bamboo spine", "Rugger-jersey spine", "Picture-frame vertebrae", "Ivory vertebra", "H-shaped vertebrae"],
+      "answer": 0,
+      "explain": "Thin syndesmophytes bridge every disc space and the facet and interspinous ligaments are ossified, giving the smooth undulating outline of a bamboo spine, the hallmark of advanced ankylosing spondylitis. Rugger-jersey spine is band-like endplate sclerosis of renal osteodystrophy, and picture-frame vertebrae are cortical thickening of Paget disease; neither bridges the disc spaces.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 42-year-old man with HLA-B27–positive axial spondyloarthritis has a lateral lumbar radiograph. Which finding is shown along the anterior vertebral bodies?",
+      "image": { "src": "3693836/poljradiol-78-2-43-g002.webp", "crop": [0.6, 0, 0.95, 1], "alt": "Lateral radiograph of the lumbar spine" },
+      "options": ["Squared vertebral bodies with thin marginal syndesmophytes", "Bulky non-marginal paravertebral ossification", "Claw osteophytes with disc-space narrowing", "Anterior wedge compression deformities", "Scalloping of the posterior vertebral bodies"],
+      "answer": 0,
+      "explain": "The anterior vertebral margins are straight (squaring) and thin vertical bony bridges run from corner to corner across the discs: marginal syndesmophytes, typical of ankylosing spondylitis. These are the same features scored in the mSASSS (squaring = 1, syndesmophyte = 2, bridging = 3). Bulky, asymmetric, non-marginal ossification is the pattern of psoriatic and reactive arthritis, and degenerative osteophytes project horizontally before curving, usually with disc narrowing.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 50-year-old man with long-standing ankylosing spondylitis has a lateral radiograph of the cervical spine. Which finding is shown?",
+      "image": { "src": "3693836/poljradiol-78-2-43-g003.webp", "crop": [0.15, 0.25, 0.85, 0.95], "alt": "Lateral radiograph of the cervical spine" },
+      "options": ["Multilevel ankylosis of the facet joints", "Atlantoaxial subluxation with odontoid erosion", "Ossification of the posterior longitudinal ligament", "Congenital C2–C3 block vertebra", "Uncovertebral hypertrophy with foraminal narrowing"],
+      "answer": 0,
+      "explain": "The articular pillars from C2 down to C6 form one continuous column of bone with no visible facet joint spaces, with syndesmophytes anteriorly: facet ankylosis of ankylosing spondylitis. Radiographs show syndesmophytes and ankylosis better than MRI, which is why lateral cervical and lumbar films are used for mSASSS scoring. A congenital block vertebra involves a single level with a waist-like narrowed disc remnant, not multilevel fusion in an adult with inflammatory disease.",
+      "ref": "s3"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 15-year-old boy has 6 months of buttock pain that wakes him at night. A coronal oblique STIR MRI of the sacroiliac joints is shown. Click the abnormality.",
+      "image": { "src": "3693836/poljradiol-78-2-43-g004.webp", "crop": [0.36, 0.25, 0.65, 0.75], "alt": "Coronal oblique STIR MRI of the sacroiliac joints" },
+      "spot": [0.08, 0.12, 0.38, 0.75],
+      "explain": "Subchondral high STIR signal on the iliac side of the right sacroiliac joint is bone marrow edema (osteitis), the key active lesion for MRI sacroiliitis under ASAS. It is periarticular and subchondral, centered on the joint, and is low on T1 and enhances after contrast. Edema alone is not specific: trauma, infection and tumor can do the same, so its location and the clinical picture matter.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 40-year-old man has had axial spondyloarthritis for 15 years and now has little pain. A coronal oblique T1-weighted MRI of the sacroiliac joints is shown. What does the bright periarticular marrow signal represent?",
+      "image": { "src": "3693836/poljradiol-78-2-43-g005.webp", "crop": [0.03, 0.12, 0.5, 0.8], "alt": "Coronal oblique T1-weighted MRI of the sacrum and sacroiliac joints" },
+      "options": ["Fatty marrow metaplasia", "Active bone marrow edema", "Subchondral sclerosis", "Active erosions with synovitis", "Normal red marrow"],
+      "answer": 0,
+      "explain": "Periarticular marrow that is brighter than normal marrow on T1 is fat metaplasia, a chronic (post-inflammatory) lesion that suppresses completely on fat-saturated images and does not enhance. Active bone marrow edema is the opposite: low on T1 and high on STIR. Sclerosis is dark on every sequence, and red marrow is intermediate, not brighter than fatty marrow.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 29-year-old man has inflammatory back pain and limited lumbar motion. Which pelvic radiograph finding fulfills the radiologic criterion of the modified New York criteria for ankylosing spondylitis?",
+      "options": ["Bilateral grade 2 sacroiliitis", "Unilateral grade 2 sacroiliitis with a normal opposite joint", "Bilateral grade 1 sacroiliitis", "Grade 2 on one side and grade 1 on the other", "Normal radiographs with sacroiliac bone marrow edema on MRI"],
+      "answer": 0,
+      "explain": "The radiologic criterion is bilateral sacroiliitis of at least grade 2, or unilateral grade 3–4. Unilateral grade 2 (even with grade 1 on the other side) is not enough. MRI bone marrow edema with normal radiographs counts as imaging sacroiliitis under the ASAS axial SpA criteria, but not under the modified New York criteria, which are purely radiographic.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 24-year-old woman has 6 months of inflammatory back pain and normal sacroiliac joint radiographs. MRI is requested to look for early sacroiliitis. Which sequence best shows the active lesions on which the MRI diagnosis is based?",
+      "options": ["Coronal oblique STIR", "Coronal oblique T1 spin echo", "Axial T2* gradient echo", "Sagittal proton density without fat saturation", "Coronal opposed-phase gradient echo"],
+      "answer": 0,
+      "explain": "Active sacroiliitis (bone marrow edema, synovitis, capsulitis, enthesitis) is best seen on fluid-sensitive fat-suppressed images such as STIR or fat-saturated T2, or on contrast-enhanced fat-saturated T1. T1 spin echo is essential too, but for chronic lesions: fat metaplasia, erosions, sclerosis and ankylosis. Images are angled coronal oblique, parallel to the long axis of the sacrum.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 33-year-old man with suspected axial spondyloarthritis has STIR MRI showing subchondral bone marrow edema and fluid-bright signal in the right sacroiliac joint space. Contrast-enhanced fat-suppressed T1 imaging is considered. What does contrast mainly add?",
+      "options": ["Separates synovitis from simple joint fluid", "Shows fatty marrow metaplasia", "Shows subchondral sclerosis", "Confirms bony ankylosis", "Detects syndesmophytes"],
+      "answer": 0,
+      "explain": "Bone marrow edema is already visible on STIR, so contrast is not routinely required; its main value is showing whether the bright joint signal is enhancing inflamed synovium (synovitis) or non-enhancing effusion, and whether erosions are active (filled with enhancing tissue). Fat metaplasia and sclerosis are judged on T1, and syndesmophytes and ankylosis are best seen on radiographs.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 58-year-old woman with mechanical low back pain has sacroiliac MRI showing subchondral sclerosis that is dark on T1 and STIR. Which feature favors osteoarthritis rather than spondyloarthritis?",
+      "options": ["Narrow, sharply marginated sclerosis", "Broad sclerosis with ill-defined margins", "Periarticular fatty marrow metaplasia", "Multiple erosions with joint widening", "Subchondral edema around enhancing erosions"],
+      "answer": 0,
+      "explain": "Degenerative sclerosis is narrow and clearly demarcated, whereas spondyloarthritis sclerosis has blurred margins and widens as the disease progresses. Erosions with joint widening, active erosions surrounded by edema, and periarticular fat metaplasia all point toward inflammatory sacroiliitis. Sclerosis alone is a chronic finding and should not be taken as proof of SpA.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 28-year-old man with inflammatory back pain has sagittal STIR MRI of the lumbar spine showing triangular foci of high signal at the anterior corners of several vertebral bodies, low on T1 and enhancing after contrast. What do these lesions most likely represent?",
+      "options": ["Inflammatory corner lesions of spondyloarthritis", "Modic type 1 endplate changes", "Limbus vertebrae", "Schmorl nodes", "Vertebral metastases"],
+      "answer": 0,
+      "explain": "Edema at the vertebral body corners (shiny corners, corner inflammatory lesions) is a characteristic active spinal lesion of spondyloarthritis and is thought to be where syndesmophytes later form; several such lesions in a young adult strongly support SpA, and with time they can turn into corner fat deposits. Modic 1 change lines the whole endplate next to a degenerated disc, and a limbus vertebra is a separate corner fragment from disc herniation, not marrow edema.",
+      "ref": "s10"
+    }
+  ]
+}

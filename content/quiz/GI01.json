@@ -1,0 +1,89 @@
+{
+  "slot": "GI01",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 29-year-old woman taking oral contraceptives has an incidental 3-cm left hepatic lobe mass that is isointense to liver on in-phase T1-weighted imaging. The opposed-phase image is shown. What is the most likely diagnosis?",
+      "image": { "src": "8043715/CLD-17-113-g003.webp", "crop": [0.515, 0.03, 0.995, 0.465], "alt": "Axial opposed-phase T1-weighted MRI of the upper abdomen" },
+      "options": ["HNF-1α–mutated hepatocellular adenoma", "Inflammatory hepatocellular adenoma", "β-catenin–mutated hepatocellular adenoma", "Focal nodular hyperplasia", "Hepatic hemangioma"],
+      "answer": 0,
+      "explain": "Uniform signal loss throughout the lesion on opposed-phase compared with in-phase imaging reflects diffuse intracellular fat, the hallmark of the HNF-1α–mutated adenoma; the mutation down-regulates liver fatty acid binding protein and drives intratumoral lipogenesis. Inflammatory adenomas can contain some fat, but it is usually small in amount and focal, and they are typically markedly T2 hyperintense. FNH and hemangioma do not show diffuse signal dropout.",
+      "ref": "s3"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 29-year-old woman taking oral contraceptives has a hepatic adenoma. Portal venous phase T1-weighted MRI is shown. Click the lesion.",
+      "image": { "src": "8043715/CLD-17-113-g003.webp", "crop": [0.56, 0.535, 0.995, 0.97], "alt": "Axial contrast-enhanced T1-weighted MRI, portal venous phase" },
+      "spot": [0.44, 0.06, 0.63, 0.31],
+      "explain": "The lesion in the left lateral liver is hypointense to the surrounding liver on the portal venous phase. HNF-1α–mutated adenomas show moderate arterial enhancement that does not persist into the portal venous and delayed phases, unlike inflammatory adenomas, whose enhancement persists.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 41-year-old obese woman with diabetes and hepatic steatosis has a liver mass. MRI includes T2-weighted, in- and opposed-phase, and dynamic contrast-enhanced images. Which hepatocellular adenoma subtype is most likely?",
+      "image": { "src": "8043715/CLD-17-113-g001.webp", "crop": null, "alt": "Axial MRI of the liver: T2-weighted, in-phase and opposed-phase T1, and arterial, portal venous and delayed post-contrast T1-weighted images" },
+      "options": ["Inflammatory adenoma", "HNF-1α–mutated adenoma", "β-catenin–mutated adenoma", "Unclassified adenoma", "Focal nodular hyperplasia"],
+      "answer": 0,
+      "explain": "Marked T2 hyperintensity with arterial enhancement that persists on portal venous and delayed phases is the signature of the inflammatory adenoma, caused by dilated sinusoids and peliosis; together these features are both sensitive and specific. The small focus of fat (arrow) is a pitfall: inflammatory adenomas can contain some fat, but it is focal and mild rather than the diffuse dropout of the HNF-1α subtype. Inflammatory adenomas are linked with obesity, diabetes, and steatosis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 36-year-old woman has a right hepatic lobe mass. Which sign is shown by the arrows on the T2-weighted image?",
+      "image": { "src": "8043715/CLD-17-113-g002.webp", "crop": [0, 0, 0.495, 0.48], "alt": "Axial fat-suppressed T2-weighted MRI of the liver" },
+      "options": ["Atoll sign", "Central scar", "Target sign", "Light-bulb sign", "Enhancing capsule"],
+      "answer": 0,
+      "explain": "An incomplete band of T2 hyperintensity along the periphery of the lesion is the atoll sign, produced by peripheral dilated sinusoids and characteristic of the inflammatory adenoma. A central scar suggests FNH (or a β-catenin adenoma, whose scar is poorly defined), and the light-bulb sign describes the uniformly very bright T2 signal of a hemangioma or cyst.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 34-year-old woman taking oral contraceptives has a 4-cm right lobe mass with arterial enhancement that persists into the portal venous phase. There is no history of liver disease or malignancy. Gadoxetate-enhanced MRI was performed; the 20-minute hepatobiliary phase image is shown. What is the most likely diagnosis?",
+      "image": { "src": "8043715/CLD-17-113-g002.webp", "crop": [0.505, 0.52, 1, 1], "alt": "Axial T1-weighted MRI of the liver, hepatobiliary phase" },
+      "options": ["Hepatocellular adenoma", "Focal nodular hyperplasia", "Hepatocellular carcinoma", "Hypervascular metastasis", "Focal fatty sparing"],
+      "answer": 0,
+      "explain": "The lesion is hypointense to liver on the hepatobiliary phase because adenoma hepatocytes lack normal transporter function, which with persistent arterial enhancement in a young woman on oral contraceptives favors an (inflammatory) adenoma. FNH contains functioning hepatocytes with abnormal biliary drainage and is typically iso- or hyperintense on the hepatobiliary phase, which is the key discriminator. HCC is unlikely without liver disease and would usually wash out rather than show persistent enhancement.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 32-year-old woman has a hepatocellular adenoma that presented with intra-abdominal bleeding. Which adenoma subtype carries the highest risk of hemorrhage?",
+      "options": ["Inflammatory", "HNF-1α–mutated", "β-catenin–mutated", "Unclassified"],
+      "answer": 0,
+      "explain": "Inflammatory adenomas, the most common subtype, contain dilated sinusoids, peliosis, and thick-walled arteries, which give them the highest hemorrhage risk among the subtypes. The β-catenin–mutated adenoma has the highest risk of malignant transformation, not of bleeding. HNF-1α–mutated adenomas are the least aggressive, with low risk of both hemorrhage and malignant transformation when small.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old man with glycogen storage disease type I has several liver masses. Which hepatocellular adenoma subtype is of greatest concern in this patient, and why?",
+      "options": ["β-catenin–mutated, for malignant transformation", "Inflammatory, for hemorrhage", "HNF-1α–mutated, for malignant transformation", "Unclassified, for hemorrhage", "HNF-1α–mutated, for hemorrhage"],
+      "answer": 0,
+      "explain": "β-catenin–mutated adenomas are more common in men and are associated with glycogen storage disease, androgen or anabolic steroid use, and familial adenomatous polyposis. Mutations in the β-catenin gene drive autonomous hepatocyte proliferation and are shared with many hepatocellular carcinomas, giving this subtype the highest risk of malignant transformation; it can be hard to distinguish from well-differentiated HCC even on pathology. Inflammatory adenomas bleed most but carry a lower malignant risk unless they also carry a β-catenin mutation.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 38-year-old man has a 3-cm liver mass that MRI characterizes as a hepatocellular adenoma. What is the most appropriate management?",
+      "options": ["Surgical resection", "Repeat MRI in 6 months", "Annual ultrasound surveillance", "Discontinue hormonal agents and reimage in 12 months", "No follow-up is needed"],
+      "answer": 0,
+      "explain": "Resection is recommended for any hepatocellular adenoma in a male patient regardless of size, because men are more likely to harbor the β-catenin–mutated subtype with its high malignant risk. The 5-cm threshold and the lifestyle change with repeat MRI at 6 months apply to women with HNF-1α or inflammatory adenomas. If the patient is a poor surgical candidate, ablation after biopsy can be considered.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 27-year-old woman taking oral contraceptives has a 4-cm liver lesion with diffuse signal loss on opposed-phase imaging and no other worrisome features. What is the most appropriate next step?",
+      "options": ["Stop oral contraceptives, encourage weight loss, and repeat MRI in 6 months", "Surgical resection", "Percutaneous biopsy", "Transarterial embolization", "Annual ultrasound only, continuing oral contraceptives"],
+      "answer": 0,
+      "explain": "This is an HNF-1α–mutated adenoma under 5 cm in a woman, which is managed conservatively: stop oral contraceptives, encourage weight loss, and reimage with contrast-enhanced MRI after 6 months. Resection is considered if the mass remains larger than 5 cm or grows significantly on follow-up, while lesions that are smaller than 5 cm or shrinking move to annual surveillance. Biopsy is reserved for adenomas that MRI cannot confidently classify as HNF-1α or inflammatory.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 30-year-old man with a liver mass is thought to have focal nodular hyperplasia because the mass is iso- to hyperintense on the gadoxetate hepatobiliary phase. Which hepatocellular adenoma subtype can mimic this appearance?",
+      "options": ["β-catenin–mutated adenoma", "HNF-1α–mutated adenoma", "Inflammatory adenoma without β-catenin mutation", "Unclassified adenoma"],
+      "answer": 0,
+      "explain": "Activation of the Wnt/β-catenin pathway up-regulates OATP1B3, the transporter that carries gadoxetate into hepatocytes, so β-catenin–mutated adenomas can be iso- or hyperintense on the hepatobiliary phase and mimic FNH. This is a dangerous pitfall because this subtype carries the highest malignant risk, and it is also more common in men. HNF-1α and typical inflammatory adenomas are hypointense on the hepatobiliary phase.",
+      "ref": "s3"
+    }
+  ]
+}

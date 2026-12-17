@@ -1,0 +1,225 @@
+<section><h2 id="s6-1">6.1 Principles</h2>
+<p>This chapter follows radiation damage from the first ionization to visible injury: how energy is deposited, how DNA breaks and is repaired, why some cells and tissues are far more sensitive than others, and the thresholds for tissue reactions in skin, lens, gonads and the whole body. Cancer risk, the fetus and dose–response models are in Chapter 10.</p>
+
+<section><h3 id="s6-1-1">6.1.1 Linear Energy Transfer (LET)</h3>
+<p><strong>Linear energy transfer</strong> is the energy a charged particle deposits locally per unit length of track, in keV/μm. It grows with the square of the particle's charge and falls as its speed rises, so slow, heavy, highly charged particles ionize densely. Photons have no LET of their own; x-rays and γ-rays act through the electrons they set moving.</p>
+<p>Representative values: cobalt-60 γ-rays about 0.3 keV/μm, 250 kVp x-rays about 2, 14 MeV neutrons (through recoil protons) about 12, and α particles and other heavy charged particles 100–200 keV/μm (<a class="xref" href="#ref-1">1</a>). About 10 keV/μm divides low from high LET. Everything in diagnostic imaging (x-rays, γ-rays, β particles, positrons and annihilation photons) is low LET.</p>
+<p>What differs is the spacing of ionizations (<a class="xref" href="#x-phy09-d1">Figure 9.1</a>). A low-LET electron leaves isolated events, far apart compared with the 2 nm width of DNA, so most lesions are single and repairable. An α track is so dense that one particle breaks both strands at several nearby points.</p>
+<figure class="fig" id="x-phy09-d1"><img src="/physics/img/PHY09-d1.svg" width="860" height="440" alt="Two panels comparing a sparse low-LET electron track and a dense alpha track crossing a DNA double helix, with direct and indirect action labelled"><figcaption><b class="cap-label">Figure 9.1.</b> <span class="cap-p"><strong>Track structure sets the kind of damage.</strong> Left: an x-ray secondary electron ionizes sparsely; it can hit DNA directly, but more often ionizes water, and the hydroxyl radical reaches DNA (indirect action). Right: an α particle ionizes so densely that one track makes clustered double-strand breaks, almost all by direct action.</span></figcaption></figure>
+</section>
+
+<section><h3 id="s6-1-2">6.1.2 Relative Biological Effectiveness (RBE)</h3>
+<p><strong>Relative biological effectiveness</strong> = dose of a reference radiation (classically 250 kVp x-rays) ÷ dose of the test radiation giving the same biological effect (<a class="xref" href="#ref-1">1</a>). If 1 Gy of neutrons kills as many cells as 3 Gy of x-rays, the neutron RBE for that end point is 3.</p>
+<p>RBE rises with LET to a maximum near 100 keV/μm, where ionizations are about 2 nm apart, the diameter of the DNA helix, so one track is most likely to cut both strands (<a class="xref" href="#ref-2">2</a>). Beyond that, tracks deposit more energy than is needed to kill the cells they cross; this overkill wastes dose and RBE falls (<a class="xref" href="#x-phy09-d2">Figure 9.2</a>). RBE is not a fixed property of a radiation: it changes with end point, dose, dose rate, fractionation and tissue.</p>
+<p>The <strong>oxygen enhancement ratio</strong> (OER) moves the opposite way: about 2.5–3 for x-rays (hypoxic cells need about three times the dose), falling to about 1 near 150 keV/μm (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy09-d2"><img src="/physics/img/PHY09-d2.svg" width="780" height="440" alt="Graph of RBE and oxygen enhancement ratio against LET on a log scale, RBE peaking near 100 keV per micrometre while OER falls from 3 to 1"><figcaption><b class="cap-label">Figure 9.2.</b> <span class="cap-p"><strong>RBE and OER against LET (schematic).</strong> RBE is about 1 at low LET, peaks near 100 keV/μm and falls with overkill. OER is about 3 for x-rays and approaches 1 for densely ionizing radiation. The height of the RBE peak depends on the end point.</span></figcaption></figure>
+<p class="callout"><strong>Exam point.</strong> α particles have the highest LET of the common radiations; x-rays, γ-rays and β particles are low LET. RBE peaks near 100 keV/μm; OER falls toward 1 as LET rises.</p>
+
+<section><h4 id="s6-1-2-1">6.1.2.1 Radiation Weighting Factors</h4>
+<p>Measured RBEs are too variable for protection work, so ICRP condenses them into a <strong>radiation weighting factor</strong> (w<sub>R</sub>), chosen from RBEs for stochastic effects at low dose (<a class="xref" href="#ref-3">3</a>). Equivalent dose is H<sub>T</sub> = Σ w<sub>R</sub> × D<sub>T,R</sub>, in sieverts (Chapter 3). The NRC still uses the older <em>quality factor</em> (Q) (<a class="xref" href="#ref-4">4</a>). Values are in <a class="xref" href="#x-phy09-t1">Table 9.1</a>.</p>
+<figure class="tbl" id="x-phy09-t1"><figcaption><b class="cap-label">Table 9.1.</b> <span class="cap-title">LET and weighting of common radiations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Radiation</th><th>LET</th><th>ICRP 103 w<sub>R</sub></th><th>NRC Q</th></tr></thead>
+<tbody><tr><td>X-rays, γ-rays, electrons, β, positrons</td><td>Low</td><td>1</td><td>1</td></tr>
+<tr><td>Protons</td><td>Low to moderate</td><td>2</td><td>10 (high energy)</td></tr>
+<tr><td>Neutrons</td><td>Intermediate</td><td>Function of energy, ≈2.5 (thermal) to ≈20 (near 1 MeV)</td><td>2–11 by energy; 10 if unknown</td></tr>
+<tr><td>α particles, fission fragments, heavy ions</td><td>High (100–200 keV/μm and above)</td><td>20</td><td>20</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>ICRP 103 (<a class="xref" href="#ref-3">3</a>); 10 CFR 20.1004 (<a class="xref" href="#ref-4">4</a>).</p></div>
+</figure>
+<p>Worked examples: 10 mGy of α particles to lung is 10 × 20 = 200 mSv. An organ receiving 2 mGy from photons and 0.5 mGy from 1 MeV neutrons (w<sub>R</sub> ≈ 20) gets 2 + 10 = 12 mSv. In imaging w<sub>R</sub> = 1, so 10 mGy to an organ is 10 mSv.</p>
+<p>Weighting factors exist for stochastic risk. Tissue reactions are judged on absorbed dose: the skin erythema threshold is 2 Gy, not 2 Sv.</p>
+</section>
+</section>
+
+<section><h3 id="s6-1-3">6.1.3 Tissue Weighting Factors</h3>
+<p>A <strong>tissue weighting factor</strong> (w<sub>T</sub>) is an organ's share of the total stochastic detriment (cancer plus heritable effects, adjusted for lethality, quality of life and years lost) from uniform whole-body exposure. The factors sum to 1, and <strong>effective dose</strong> is E = Σ w<sub>T</sub> × H<sub>T</sub> (<a class="xref" href="#ref-3">3</a>). ICRP 103 (2007) values:</p>
+<ul><li><strong>0.12 each:</strong> red marrow, colon, lung, stomach, breast, and the remainder tissues together</li>
+<li><strong>0.08:</strong> gonads</li>
+<li><strong>0.04 each:</strong> bladder, esophagus, liver, thyroid</li>
+<li><strong>0.01 each:</strong> bone surface, brain, salivary glands, skin</li></ul>
+<p>Breast rose from 0.05 (ICRP 60) to 0.12, and gonads fell from 0.20 to 0.08 because heritable risk was revised down. The NRC still uses the ICRP 26 (1977) factors, with gonads at 0.25 (<a class="xref" href="#ref-4">4</a>); Chapter 3 compares all three sets.</p>
+<p>Worked example: 10 mGy to the thyroid alone gives E = 0.04 × 10 = 0.4 mSv. Add 5 mGy to the lungs and E = 0.4 + 0.12 × 5 = 1.0 mSv.</p>
+<p>Because w<sub>T</sub> is averaged over both sexes and all ages and applied to a reference phantom, effective dose describes a reference person, not the patient on the table. It is good for comparing examinations, but uncertain by about ±40% even for a standard adult, and more for a real patient (<a class="xref" href="#ref-5">5</a>). For individual risk, use organ doses with age- and sex-specific coefficients (<a class="xref" href="#s6-4-3">Section 6.4.3</a>).</p>
+<p class="callout"><strong>Exam point.</strong> E = Σ w<sub>T</sub> × w<sub>R</sub> × D<sub>T</sub>. Marrow, colon, lung, stomach, breast and remainder are 0.12; gonads 0.08; skin, brain, bone surface and salivary glands 0.01. Effective dose is for populations, not individuals.</p>
+</section>
+</section>
+
+<section><h2 id="s6-2">6.2 Molecular Effects of Radiation</h2>
+<p>The critical target for cell killing, mutation and cancer is DNA, and the critical lesion is the double-strand break.</p>
+
+<section><h3 id="s6-2-1">6.2.1 Direct vs. Indirect Effects</h3>
+<p>In <strong>direct action</strong> the particle ionizes DNA itself. In <strong>indirect action</strong> it ionizes water, and the products diffuse a few nanometres to DNA. Cells are mostly water, so about two-thirds of x-ray damage is indirect (<a class="xref" href="#ref-1">1</a>):</p>
+<ul><li>H<sub>2</sub>O → H<sub>2</sub>O<sup>+</sup> + e<sup>−</sup>; then H<sub>2</sub>O<sup>+</sup> → H<sup>+</sup> + ·OH.</li>
+<li>The <strong>hydroxyl radical</strong> (·OH), with its unpaired electron, takes a hydrogen atom from DNA and leaves a DNA radical.</li></ul>
+<p>Oxygen decides the outcome. O<sub>2</sub> combines with the DNA radical to make a peroxy radical, fixing the damage; under hypoxia, sulfhydryl compounds can donate hydrogen back and restore the site. This <strong>oxygen fixation hypothesis</strong> explains the OER of about 3 and the resistance of hypoxic tumor cells.</p>
+<p>High-LET radiation acts mostly directly, so oxygen and radical scavengers matter little. Radioprotectors such as amifostine scavenge radicals and therefore protect mainly against low-LET damage. Biological expression takes hours (lymphocyte death), weeks (skin, marrow, gut), years (cataract) or decades (cancer).</p>
+</section>
+
+<section><h3 id="s6-2-2">6.2.2 Effects of Radiation on DNA</h3>
+<p>One gray of low-LET radiation produces, per cell nucleus, roughly 1,000 single-strand breaks, 20–40 double-strand breaks and 1,000 or more damaged bases (<a class="xref" href="#ref-6">6</a>).</p>
+<ul><li><strong>Base damage and single-strand breaks</strong> are repaired quickly and accurately, using the intact opposite strand as template.</li>
+<li><strong>Double-strand breaks</strong> are the lethal lesion. <em>Non-homologous end joining</em> works in all phases and dominates in G1 but can lose sequence. <em>Homologous recombination</em> copies the sister chromatid accurately, so it works only in late S and G2.</li>
+<li><strong>Clustered damage</strong>, several lesions within a few nanometres, typifies high-LET tracks and is hard to repair: the molecular basis of high RBE.</li></ul>
+<p>Misrepaired breaks become <strong>chromosome aberrations</strong>. Dicentrics and rings are unstable and usually kill the cell at a later mitosis; translocations and small deletions are stable, pass to daughter cells and can lead toward cancer. Counting dicentrics in cultured blood lymphocytes is the reference method for estimating accident dose. Repair capacity is inherited: patients with ataxia-telangiectasia (loss of the ATM signaling protein) are severely radiosensitive (<a class="xref" href="#ref-2">2</a>).</p>
+</section>
+</section>
+
+<section><h2 id="s6-3">6.3 Cellular Effects of Radiation</h2>
+<section><h3 id="s6-3-1">6.3.1 Law of Bergonié and Tribondeau</h3>
+<p>In 1906 Bergonié and Tribondeau, irradiating rat testes, found that dividing spermatogonia died first while mature sperm survived. Their law: cells are more radiosensitive the more actively they divide, the longer their future of divisions and the less differentiated they are (<a class="xref" href="#ref-2">2</a>). It explains why marrow, gut lining, epidermis, testis and the embryo are sensitive and neurons resistant.</p>
+<p>The tested exceptions: <strong>small lymphocytes</strong> neither divide nor are undifferentiated, yet they are the most radiosensitive cells, dying by apoptosis within hours (interphase death); <strong>oocytes</strong> also do not divide but are sensitive.</p>
+</section>
+
+<section><h3 id="s6-3-2">6.3.2 Radiosensitivity of Different Cell Types</h3>
+<ul><li><strong>Highest:</strong> lymphocytes, spermatogonia, erythroblasts and other marrow precursors, intestinal crypt stem cells.</li>
+<li><strong>High:</strong> epidermal basal cells, hair follicle matrix cells, lens epithelium, oocytes.</li>
+<li><strong>Intermediate:</strong> endothelial cells, fibroblasts, glandular epithelium.</li>
+<li><strong>Lowest:</strong> mature neurons, muscle, mature bone and cartilage cells, mature blood cells (<a class="xref" href="#ref-2">2</a>).</li></ul>
+<p>"Resistant" means resistant to being killed. Such organs still develop late injury at high doses through damage to small vessels.</p>
+</section>
+
+<section><h3 id="s6-3-3">6.3.3 Cell Cycle Radiosensitivity</h3>
+<p>Cells are most sensitive in mitosis (M) and G2 and most resistant in late S, when homologous recombination is available; in cells with a long G1, early G1 is also resistant (<a class="xref" href="#ref-1">1</a>). A single dose leaves survivors bunched in resistant phases; between fractions they move into sensitive phases (reassortment).</p>
+</section>
+
+<section><h3 id="s6-3-4">6.3.4 Cell Damage, Survival, Repair, and Death</h3>
+<p>For a dividing cell, death means <strong>reproductive (clonogenic) death</strong>: loss of the ability to divide indefinitely. Most cells die attempting mitosis with unrepaired chromosome damage (mitotic catastrophe), so loss shows only when the tissue next needs new cells. Lymphocytes die by apoptosis instead.</p>
+<p>A <strong>cell survival curve</strong> plots surviving fraction on a log scale against dose (<a class="xref" href="#x-phy09-d3">Figure 9.3</a>). For low-LET radiation it has a <em>shoulder</em>, where sublethal damage is repaired before it can combine into lethal damage, then becomes nearly straight with slope 1/D<sub>0</sub>. Each D<sub>0</sub> on this part cuts survival to 37% of its previous value; D<sub>0</sub> is about 1.3 Gy for many mammalian cells (<a class="xref" href="#ref-1">1</a>). Three more D<sub>0</sub> (about 4 Gy) multiply survival by 0.37<sup>3</sup> ≈ 0.05. High-LET curves are steeper and straight from zero.</p>
+<p>The <strong>linear-quadratic model</strong> writes survival as S = e<sup>−(αD + βD²)</sup>: α for single-track kills, β for two-track kills. α/β, the dose at which they contribute equally, is about 10 Gy for early-reacting tissues and most tumors and 2–3 Gy for late-reacting tissues, which are therefore most sensitive to dose per fraction (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy09-d3"><img src="/physics/img/PHY09-d3.svg" width="780" height="460" alt="Cell survival curves on a log scale for low-LET single dose with a shoulder, high-LET straight steep line, and low-LET given as five fractions with repeated shoulders"><figcaption><b class="cap-label">Figure 9.3.</b> <span class="cap-p"><strong>Cell survival curves.</strong> Low-LET radiation (blue) shows a shoulder, then a straight line of slope 1/D<sub>0</sub> (drawn with D<sub>0</sub> = 1.3 Gy). High-LET radiation (red) has no shoulder. Giving 10 Gy as five 2 Gy fractions (green) allows repair between fractions; the shoulder repeats and about fifty times more cells survive.</span></figcaption></figure>
+<p>Sublethal damage repair is why <strong>fractionation and low dose rate spare</strong> normal tissue. Radiotherapy exploits the four Rs (repair, reassortment, repopulation, reoxygenation). In imaging, skin doses from separate procedures are somewhat less harmful than one acute dose, but doses to the same field weeks apart should still be added when judging risk.</p>
+</section>
+</section>
+
+<section><h2 id="s6-4">6.4 Systemic Effects of Radiation</h2>
+<section><h3 id="s6-4-1">6.4.1 Tissue and Organs</h3>
+<p>A tissue reaction appears only when enough cells die to exhaust the tissue's reserve; hence the threshold. Tissue organization sets the timing:</p>
+<ul><li><strong>Hierarchical tissues</strong> (marrow, gut lining, epidermis, testis): stem cells feed maturing, then functional, cells. Radiation sterilizes stem cells while functional cells live out their lifespan, so injury appears when they are not replaced, at a time set mainly by turnover rather than dose: hair loss at about 3 weeks, moist desquamation at about 4 (<a class="xref" href="#ref-7">7</a>).</li>
+<li><strong>Flexible tissues</strong> (liver, kidney, thyroid, vessels, connective tissue) turn over slowly; injury appears months to years later as fibrosis, atrophy and vascular damage.</li></ul>
+<p>ICRP defines a tissue-reaction <strong>threshold</strong> as the dose causing the effect in about 1% of people (<a class="xref" href="#ref-7">7</a>). Above it, incidence rises along a sigmoid and severity grows with dose. Fractionation raises thresholds (lens and testis excepted); repair defects and prior irradiation lower them. Organs of parallel units (lung, kidney, liver) tolerate high doses to small volumes; serial organs (spinal cord, bowel) can fail from one damaged segment. ICRP also set about 0.5 Gy as the threshold for circulatory disease (<a class="xref" href="#ref-7">7</a>).</p>
+</section>
+
+<section><h3 id="s6-4-2">6.4.2 Whole Body</h3>
+<p>A dose to the whole body is far more dangerous than the same dose to part of it, because unirradiated marrow and gut repopulate damaged regions. A fluoroscopy patient survives several gray to one skin field; the same whole-body dose can kill (<a class="xref" href="#x-phy09-d5">Figure 9.5</a>).</p>
+<p>The whole-body ladder: blood counts fall from about 0.5 Gy, the hematopoietic syndrome begins near 0.7–1 Gy, half of untreated people die at 3–4 Gy, the gut fails above about 10 Gy and the circulation and brain above about 50 Gy (<a class="xref" href="#ref-8">8</a>, <a class="xref" href="#ref-7">7</a>). Imaging sits two to three orders of magnitude lower: typical effective doses are about 1.6 mSv for head CT, 6.1 mSv for chest CT and 7.7 mSv for abdomen–pelvis CT (<a class="xref" href="#ref-9">9</a>). At these doses only stochastic risk matters, about 5% per sievert for a whole population (Chapter 10).</p>
+</section>
+
+<section><h3 id="s6-4-3">6.4.3 Population (Age and Gender)</h3>
+<p>Age at exposure matters most. Children have more dividing cells and decades in which a cancer can appear, so their lifetime risk per unit dose is two to three times the all-ages average: the EPA's BEIR VII-based incidence coefficient is 0.26 per Gy for exposure before age 15, against 0.116 per Gy for all ages (<a class="xref" href="#ref-10">10</a>). Risk falls steadily with age (<a class="xref" href="#x-phy09-d4">Figure 9.4</a>).</p>
+<p>Females carry more risk at every age, about 1.5 times males averaged over ages (BEIR VII: about 1,380 versus 900 excess cancers per 100,000 people given 0.1 Gy) (<a class="xref" href="#ref-11">11</a>), mainly from breast, lung and thyroid cancer (<a class="xref" href="#ref-12">12</a>).</p>
+<figure class="fig" id="x-phy09-d4"><img src="/physics/img/PHY09-d4.svg" width="780" height="450" alt="Line graph of excess cancer incidence per 100,000 people given 10 milligray against age at exposure for all cancers in females and males and for female breast cancer, all falling with age"><figcaption><b class="cap-label">Figure 9.4.</b> <span class="cap-p"><strong>Age and sex change risk per unit dose.</strong> Lifetime attributable risk of cancer incidence after a uniform 10 mGy, from the EPA's BEIR VII-based tables. A newborn girl carries about six times the risk of a 50-year-old woman; girls exceed boys; breast risk (violet) falls about threefold between ages 20 and 40.</span></figcaption></figure>
+<p>The breast shows the age effect most clearly. Per 10,000 women given 1 Gy to the breast, the EPA projects 454 excess breast cancers after exposure at age 20, 146 at 40 and 72 at 50 (<a class="xref" href="#ref-10">10</a>). Worked example: breast dose 10 mGy at age 20 gives 454 × 0.01 ÷ 10,000 ≈ 1 in 2,200; the same dose at 50 gives about 1 in 14,000. Thyroid risk is even more age-dependent: large after exposure in infancy, negligible after 40 (<a class="xref" href="#ref-10">10</a>). Kalra and colleagues summarize the scale: 10 mSv adds roughly 1 in 1,000 to lifetime cancer incidence for a woman of 32 or a man of 19 (<a class="xref" href="#ref-12">12</a>).</p>
+<p>These estimates are uncertain by a factor of two or more, but the ranking guides practice: size- and age-tailored CT (Image Gently), care with breast and thyroid dose in young women, and the recognition that a 75-year-old has little time left for a radiogenic cancer to appear (<a class="xref" href="#ref-5">5</a>).</p>
+<p class="callout"><strong>Exam point.</strong> Risk per unit dose is highest in the young (two to three times the adult average) and higher in females at every age. The young female breast is the classic sensitive organ; its risk falls about threefold from age 20 to 40.</p>
+</section>
+</section>
+
+<section><h2 id="s6-5">6.5 Tissue Reactions (Deterministic) Effects</h2>
+<p>ICRP now calls deterministic effects <strong>tissue reactions</strong>, because treatment after exposure can modify them (<a class="xref" href="#ref-3">3</a>). They have a threshold, severity that increases with dose and a latency set by cell turnover. <a class="xref" href="#x-phy09-d5">Figure 9.5</a> sets the thresholds against the doses imaging delivers.</p>
+<figure class="fig" id="x-phy09-d5"><img src="/physics/img/PHY09-d5.svg" width="840" height="640" alt="Vertical logarithmic dose scale from 0.001 to 100 Gy with local tissue thresholds on the left, whole-body acute radiation syndrome doses on the right, and bars for CT organ doses and interventional skin doses"><figcaption><b class="cap-label">Figure 9.5.</b> <span class="cap-p"><strong>Thresholds against imaging doses.</strong> Left: approximate thresholds for local tissue reactions. Right: acute whole-body doses for the radiation syndromes. Organ doses from one CT (tens of mGy) lie below the lowest thresholds; peak skin doses in complex fluoroscopic interventions overlap the skin and hair thresholds. Values from ICRP 118 and CDC (<a class="xref" href="#ref-7">7</a>, <a class="xref" href="#ref-8">8</a>).</span></figcaption></figure>
+
+<section><h3 id="s6-5-1">6.5.1 Acute Radiation Syndromes</h3>
+<p>Acute radiation syndrome (ARS) follows a large, rapid dose to all or most of the body, above about 0.7 Gy (<a class="xref" href="#ref-8">8</a>). It occurs in accidents and radiological attacks, never in diagnostic imaging (emergency response: Chapter 13). The syndromes overlap, and the one that kills first names the picture (<a class="xref" href="#x-phy09-t2">Table 9.2</a>).</p>
+
+<h4 id="s6-5-1-1">6.5.1.1 Sequence of Events</h4>
+<p>Each syndrome runs through four stages (<a class="xref" href="#ref-8">8</a>): <strong>prodromal</strong> (nausea, vomiting, anorexia, fatigue); <strong>latent</strong>, when the patient feels well while stem cells fail; <strong>manifest illness</strong>; and <strong>recovery or death</strong>. Higher doses bring an earlier, harsher prodrome and a shorter latent stage.</p>
+
+<h4 id="s6-5-1-2">6.5.1.2 Hematopoietic</h4>
+<p>About 0.7–10 Gy (mild changes from 0.3 Gy) (<a class="xref" href="#ref-8">8</a>). Lymphocytes fall within 24–48 hours; granulocytes and platelets fall over weeks as precursors are not replaced. After 1–6 weeks of latency, infection and bleeding appear; deaths occur over weeks to months.</p>
+
+<h4 id="s6-5-1-3">6.5.1.3 Gastrointestinal</h4>
+<p>Above about 10 Gy (symptoms from 6 Gy) (<a class="xref" href="#ref-8">8</a>). Crypt stem cells die, villi are not renewed and the mucosa is denuded. After a latent stage of under a week come diarrhea, fluid and electrolyte loss and sepsis on top of marrow failure; death usually follows within 2 weeks.</p>
+
+<h4 id="s6-5-1-4">6.5.1.4 Neurovascular</h4>
+<p>Above about 50 Gy (symptoms from 20 Gy) (<a class="xref" href="#ref-8">8</a>). Vomiting within minutes, then confusion, hypotension and cerebral edema from vascular injury; death within about 3 days.</p>
+<figure class="tbl" id="x-phy09-t2"><figcaption><b class="cap-label">Table 9.2.</b> <span class="cap-title">Acute radiation syndromes after whole-body low-LET exposure</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Syndrome</th><th>Dose (Gy)</th><th>Prodrome begins</th><th>Latent stage</th><th>Death</th></tr></thead>
+<tbody><tr><td>Hematopoietic</td><td>≈0.7–10</td><td>1 h to 2 days</td><td>1–6 weeks</td><td>Infection, bleeding; weeks to months</td></tr>
+<tr><td>Gastrointestinal</td><td>&gt;≈10</td><td>Hours</td><td>&lt;1 week</td><td>Fluid loss, sepsis; within 2 weeks</td></tr>
+<tr><td>Cardiovascular/CNS</td><td>&gt;≈50</td><td>Minutes</td><td>Hours or less</td><td>Circulatory collapse, brain edema; within 3 days</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>CDC (<a class="xref" href="#ref-8">8</a>). Other sources give somewhat different ranges.</p></div>
+</figure>
+
+<h4 id="s6-5-1-5">6.5.1.5 LD50/60</h4>
+<p>LD50/60 is the whole-body dose that kills half of those exposed within 60 days. Untreated it is about 3–4 Gy (ICRP 118: 3.3–4.5 Gy; CDC: 2.5–5 Gy); with antibiotics, transfusions and supportive care, about 6–7 Gy (<a class="xref" href="#ref-7">7</a>, <a class="xref" href="#ref-8">8</a>). About 10 Gy kills nearly everyone (<a class="xref" href="#ref-8">8</a>). Older books quote LD50/30 or 4.5 Gy.</p>
+
+<h4 id="s6-5-1-6">6.5.1.6 Monitoring and Intervention</h4>
+<p>Earlier vomiting means a higher dose. The practical laboratory measure is the <strong>absolute lymphocyte count</strong>, which falls faster at higher doses: CDC advises counts every 2–3 hours for the first 8–12 hours, then every 4–6 hours for 2–3 days (<a class="xref" href="#ref-8">8</a>). The dicentric assay is the most reliable biodosimeter but takes days in a reference laboratory. Treatment is supportive: decontamination, antibiotics, antivirals, blood products, fluids and expert consultation (REAC/TS in the United States). Under the FDA Animal Rule, filgrastim and pegfilgrastim (2015), sargramostim (2018) and romiplostim (2021), plus, since 2022, about ten biosimilars, are approved for the hematopoietic syndrome (<a class="xref" href="#ref-13">13</a>). Stem-cell transplant suits only a few patients.</p>
+<p class="callout"><strong>Exam point.</strong> Hematopoietic ≈1–10 Gy (death in weeks to months); GI ≈10 Gy and up (within 2 weeks); neurovascular ≈50 Gy and up (within days). LD50/60 ≈3–4 Gy untreated, ≈6–7 Gy with care. Lymphocytes fall first.</p>
+</section>
+
+<section><h3 id="s6-5-2">6.5.2 Skin Effects</h3>
+<p>Skin is the organ most likely to reach a threshold in radiology. The targets are the epidermal basal layer, hair follicles and dermal vessels. Because the epidermis turns over in weeks, injury appears after the patient has gone home and is often mistaken for contact dermatitis. The classic site is the upper back after a long cardiac, neurovascular or hepatic intervention with the tube under the table.</p>
+<p>Thresholds are peak skin doses in gray (<a class="xref" href="#x-phy09-t3">Table 9.3</a>). ICRP 118 values are the current reference; the FDA's 1994 advisory, still copied in review books, gives lower values for desquamation and ulceration (<a class="xref" href="#ref-7">7</a>, <a class="xref" href="#ref-14">14</a>).</p>
+<figure class="tbl" id="x-phy09-t3"><figcaption><b class="cap-label">Table 9.3.</b> <span class="cap-title">Skin and hair reactions after a single acute exposure</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Effect</th><th>ICRP 118 (Gy)</th><th>FDA 1994 (Gy)</th><th>Onset</th></tr></thead>
+<tbody><tr><td>Early transient erythema</td><td>≈2</td><td>2</td><td>Hours</td></tr>
+<tr><td>Temporary epilation</td><td>≈3</td><td>3</td><td>≈3 weeks</td></tr>
+<tr><td>Main erythema</td><td>≈6</td><td>6</td><td>≈10 days</td></tr>
+<tr><td>Permanent epilation</td><td>≈7</td><td>7</td><td>≈3 weeks</td></tr>
+<tr><td>Dry desquamation</td><td>≈14</td><td>10</td><td>≈4 weeks</td></tr>
+<tr><td>Moist desquamation</td><td>≈18</td><td>15</td><td>≈4 weeks</td></tr>
+<tr><td>Secondary ulceration</td><td>≈24</td><td>20</td><td>&gt;6 weeks</td></tr>
+<tr><td>Dermal atrophy, telangiectasia</td><td>≈10</td><td>11–12</td><td>&gt;1 year</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>ICRP 118 Table 2.2 and FDA 1994 (<a class="xref" href="#ref-7">7</a>, <a class="xref" href="#ref-14">14</a>). Onset comes sooner at higher dose.</p></div>
+</figure>
+<p>For counseling, Balter and colleagues' dose bands are more practical (<a class="xref" href="#ref-15">15</a>): below 2 Gy, nothing expected; 2–5 Gy, transient erythema and temporary hair loss with recovery; 5–10 Gy, erythema and hair loss, at the upper end permanent partial hair loss and later atrophy; 10–15 Gy, possible desquamation, permanent epilation, late telangiectasia; above 15 Gy, moist desquamation, ulceration and necrosis, often needing surgery. The bands exclude the scalp, and skin dose estimates are uncertain by about ±50%. Large fields, prior irradiation and coexisting disease worsen outcomes.</p>
+<p>Worked example: the FDA cited typical fluoroscopic skin dose rates of 0.02–0.05 Gy/min (<a class="xref" href="#ref-14">14</a>). At 0.05 Gy/min, 60 minutes on one entrance site gives 3 Gy, enough for hair loss; high-dose-rate modes, large patients and steep angles multiply the rate. Rotating the entry site, collimating, lowering frame rate and keeping the detector close to the patient reduce peak dose (Chapter 21).</p>
+<p>NCRP Report 168 set <strong>substantial radiation dose levels</strong> that trigger follow-up: peak skin dose 3 Gy, reference air kerma 5 Gy, kerma-area product 500 Gy·cm² or fluoroscopy time 60 minutes (<a class="xref" href="#ref-16">16</a>). They are not injury thresholds. The Joint Commission once called more than 15 Gy to one field a sentinel event; since 2022 its definition is outcome-based, permanent tissue injury when optimization or practice parameters were not followed (<a class="xref" href="#ref-17">17</a>) (Chapter 11).</p>
+<p>CT can cross skin thresholds too. In 2009 the FDA reported 206 patients at one hospital who received up to about eight times the intended dose during CT brain perfusion, some with patchy hair loss and erythema; by late 2010 it knew of about 385 patients at six hospitals (<a class="xref" href="#ref-18">18</a>). Hair loss 3 weeks after a perfusion scan implies at least about 3 Gy to the scalp.</p>
+<p class="callout"><strong>Exam point.</strong> Transient erythema ≈2 Gy (hours); temporary epilation ≈3 Gy (3 weeks); main erythema ≈6 Gy; permanent epilation ≈7 Gy; moist desquamation ≈15–18 Gy. Follow up peak skin dose ≥3 Gy or K<sub>a,r</sub> ≥5 Gy.</p>
+</section>
+
+<section><h3 id="s6-5-3">6.5.3 Lens Effects</h3>
+<p>The lens never sheds cells, and its only dividing cells are epithelial cells at the equator. Damaged cells form abnormal fibers that migrate to the back of the lens, producing the <strong>posterior subcapsular cataract</strong>, unlike the nuclear cataract of aging. Latency is years, shorter at higher dose.</p>
+<p>Older ICRP thresholds were about 0.5–2 Gy acute for detectable opacities and 5 Gy for vision-impairing cataract, higher if fractionated. In 2011 ICRP cut the threshold to <strong>0.5 Gy</strong>, whether the dose is acute, fractionated or protracted, and noted there may be no threshold at all (<a class="xref" href="#ref-19">19</a>, <a class="xref" href="#ref-7">7</a>).</p>
+<p>Lens dose limits now differ by body (Chapter 11): ICRP recommends 20 mSv a year averaged over 5 years, with no year above 50 mSv (<a class="xref" href="#ref-19">19</a>); NCRP Commentary 26 recommends 50 mGy a year (<a class="xref" href="#ref-20">20</a>); the NRC limit in 10 CFR 20.1201 remains 0.15 Sv (15 rem) a year, because the NRC ended its ICRP-alignment rulemaking in 2016 (<a class="xref" href="#ref-4">4</a>). Interventionalists can exceed 0.5 Gy over a career without eye protection, so leaded glasses with side shields and ceiling-mounted shields matter. For patients, keep the orbits out of the head CT beam by angling the gantry or tilting the chin.</p>
+<p class="callout"><strong>Exam point.</strong> Radiation cataract is posterior subcapsular. ICRP threshold 0.5 Gy (2011), independent of dose rate. Lens limits: ICRP 20 mSv/y, NCRP 50 mGy/y, NRC 150 mSv/y.</p>
+</section>
+
+<section><h3 id="s6-5-4">6.5.4 Reproductive Impact</h3>
+<p><strong>Testes.</strong> Spermatogonia are highly sensitive and mature sperm resistant, so fertility continues for weeks after exposure before counts fall. About 0.1–0.15 Gy acute causes a temporary fall in sperm count; recovery takes 9–18 months after 1 Gy and 5 years or more after 4 Gy; permanent sterility needs about 6 Gy acute (<a class="xref" href="#ref-7">7</a>). Unusually, fractionation does not spare the testis: its fractionated threshold is lower. Leydig cells are resistant, so testosterone and libido are preserved (<a class="xref" href="#ref-2">2</a>).</p>
+<p><strong>Ovaries.</strong> Oocytes do not divide but are sensitive. Permanent sterility, with menopause because the hormone-producing follicles are lost, follows about 3 Gy acute or 6 Gy fractionated (<a class="xref" href="#ref-7">7</a>). The dose needed falls with age as the oocyte pool shrinks, so older women lose fertility at lower doses.</p>
+<p>Diagnostic gonadal doses (at most tens of mGy in pelvic CT) are far below these thresholds, and no delay before conception is needed. Heritable effects, which are stochastic and undemonstrated in human offspring, are in Chapter 10. The AAPM (2019, endorsed by the ACR) and NCRP Statement 13 (2021) recommend ending routine gonadal shielding, because shields often hide anatomy or upset automatic exposure control (<a class="xref" href="#ref-21">21</a>) (Chapter 12).</p>
+</section>
+</section>
+
+<section><h2 id="phy09-key">Key Points</h2>
+<ul><li>α particles are high LET (100–200 keV/μm); x-rays, γ-rays, β particles and positrons are low LET.</li>
+<li>RBE peaks near 100 keV/μm, then falls with overkill. OER is about 3 for x-rays and approaches 1 at high LET.</li>
+<li>w<sub>R</sub>: photons and electrons 1, protons 2, α particles 20, neutrons energy-dependent up to about 20. 10 mGy of α = 200 mSv.</li>
+<li>w<sub>T</sub> (ICRP 103): marrow, colon, lung, stomach, breast, remainder 0.12; gonads 0.08; bladder, esophagus, liver, thyroid 0.04; skin, brain, bone surface, salivary glands 0.01.</li>
+<li>About two-thirds of low-LET damage is indirect, via ·OH; oxygen fixes it. The double-strand break is the lethal lesion.</li>
+<li>Lymphocytes are the most sensitive cells (an exception to Bergonié and Tribondeau). M and G2 are the most sensitive phases, late S the least.</li>
+<li>Low-LET survival curves have a repair shoulder; D<sub>0</sub> ≈ 1.3 Gy; fractionation spares.</li>
+<li>Children are two to three times more sensitive than the average adult; females more than males at every age.</li>
+<li>ARS: hematopoietic ≈1–10 Gy, GI ≈10 Gy and up, neurovascular ≈50 Gy and up. LD50/60 ≈3–4 Gy untreated, ≈6–7 Gy with care.</li>
+<li>Skin: erythema 2 Gy, temporary epilation 3 Gy, permanent epilation 7 Gy, moist desquamation ≈15–18 Gy. Follow up peak skin dose ≥3 Gy.</li>
+<li>Lens: posterior subcapsular cataract, threshold 0.5 Gy. Limits: ICRP 20 mSv/y, NCRP 50 mGy/y, NRC 150 mSv/y.</li>
+<li>Testes: temporary oligospermia ≈0.1–0.15 Gy, permanent sterility ≈6 Gy. Ovaries: permanent sterility ≈3 Gy, lower with age.</li></ul>
+</section>
+<section class="refs"><h2 id="phy09-refs">References</h2><ol>
+<li id="ref-1">International Atomic Energy Agency. Radiation Oncology Physics: A Handbook for Teachers and Students (Podgorsak EB, ed.). Chapter 14, Basic radiobiology. Vienna: IAEA, 2005. https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf</li>
+<li id="ref-2">Hall EJ, Giaccia AJ. Radiobiology for the Radiologist, 8th ed. Philadelphia: Wolters Kluwer, 2019.</li>
+<li id="ref-3">International Commission on Radiological Protection. The 2007 Recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann ICRP 2007;37(2–4).</li>
+<li id="ref-4">U.S. Nuclear Regulatory Commission. 10 CFR 20.1003 (definitions, tissue weighting factors), 20.1004 (units and quality factors) and 20.1201 (occupational dose limits for adults). eCFR, checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20</li>
+<li id="ref-5">Verdun FR, Bochud F, Gudinchet F, Aroua A, Schnyder P, Meuli R. Radiation risk: what you should know to tell your patient. RadioGraphics 2008;28(7):1807–1816. doi:10.1148/rg.287085042</li>
+<li id="ref-6">Goodhead DT. Initial events in the cellular effects of ionizing radiations: clustered damage in DNA. Int J Radiat Biol 1994;65(1):7–17. doi:10.1080/09553009414550021</li>
+<li id="ref-7">International Commission on Radiological Protection. ICRP Statement on Tissue Reactions and Early and Late Effects of Radiation in Normal Tissues and Organs: Threshold Doses for Tissue Reactions in a Radiation Protection Context. ICRP Publication 118. Ann ICRP 2012;41(1/2). doi:10.1016/j.icrp.2012.02.001</li>
+<li id="ref-8">Centers for Disease Control and Prevention. Acute Radiation Syndrome: Information for Clinicians. Accessed December 2026. https://www.cdc.gov/radiation-emergencies/hcp/clinical-guidance/ars.html</li>
+<li id="ref-9">RadiologyInfo.org (ACR and RSNA). Radiation dose in X-ray and CT exams. Accessed December 2026. https://www.radiologyinfo.org/en/info/safety-xray</li>
+<li id="ref-10">U.S. Environmental Protection Agency. EPA Radiogenic Cancer Risk Models and Projections for the U.S. Population (Blue Book). EPA 402-R-11-001, 2011; Tables 3-12a, 3-12b and 3-14. https://19january2021snapshot.epa.gov/sites/static/files/2015-05/documents/bbfinalversion.pdf</li>
+<li id="ref-11">National Research Council, Committee on the Biological Effects of Ionizing Radiation. Health Risks from Exposure to Low Levels of Ionizing Radiation: BEIR VII Phase 2. Washington, DC: National Academies Press, 2006. doi:10.17226/11340</li>
+<li id="ref-12">Kalra MK, Sodickson AD, Mayo-Smith WW. CT radiation: key concepts for gentle and wise use. RadioGraphics 2015;35(6):1706–1721. doi:10.1148/rg.2015150118</li>
+<li id="ref-13">U.S. Food and Drug Administration. Radiological and Nuclear Emergency Preparedness: approved medical countermeasures for hematopoietic acute radiation syndrome. Accessed December 2026. https://www.fda.gov/emergency-preparedness-and-response/medical-countermeasure-mcm-issues/radiological-and-nuclear-emergency-preparedness</li>
+<li id="ref-14">U.S. Food and Drug Administration. Public Health Advisory: Avoidance of serious x-ray-induced skin injuries to patients during fluoroscopically-guided procedures. September 1994. https://www.fda.gov/media/74894/download</li>
+<li id="ref-15">Balter S, Hopewell JW, Miller DL, Wagner LK, Zelefsky MJ. Fluoroscopically guided interventional procedures: a review of radiation effects on patients’ skin and hair. Radiology 2010;254(2):326–341. doi:10.1148/radiol.2542082312</li>
+<li id="ref-16">Jaschke W, Schmuth M, Trianni A, Bartal G. Radiation-induced skin injuries to patients: what the interventional radiologist needs to know. Cardiovasc Intervent Radiol 2017;40(8):1131–1140 (tabulates the NCRP Report 168 substantial radiation dose levels). https://pmc.ncbi.nlm.nih.gov/articles/PMC5489635</li>
+<li id="ref-17">Fisher RF, Applegate KE, Berkowitz LK, et al. AAPM Medical Physics Practice Guideline 12.a: Fluoroscopy dose management. J Appl Clin Med Phys 2022;23(3):e13526. https://pmc.ncbi.nlm.nih.gov/articles/PMC8906204</li>
+<li id="ref-18">U.S. Food and Drug Administration. Safety investigation of CT brain perfusion scans: initial notification (October 8, 2009) and update (November 9, 2010). https://webarchive.library.unt.edu/web/20121020123935/http://www.fda.gov/MedicalDevices/Safety/AlertsandNotices/ucm185898.htm</li>
+<li id="ref-19">International Commission on Radiological Protection. Statement on Tissue Reactions (approved April 21, 2011, Seoul). ICRP ref 4825-3093-1464. https://www.icrp.org/docs/2011%20Seoul.pdf</li>
+<li id="ref-20">National Council on Radiation Protection and Measurements. Guidance on Radiation Dose Limits for the Lens of the Eye. NCRP Commentary No. 26. Bethesda, MD: NCRP, 2016.</li>
+<li id="ref-21">American Association of Physicists in Medicine. Position Statement on the Use of Patient Gonadal and Fetal Shielding, April 2019; and National Council on Radiation Protection and Measurements. NCRP Recommendations for Ending Routine Gonadal Shielding During Abdominal and Pelvic Radiography. NCRP Statement No. 13, January 2021.</li>
+</ol></section>

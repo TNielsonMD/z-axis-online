@@ -1,0 +1,108 @@
+{
+  "slot": "TH06",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 72-year-old man has 2 years of progressive exertional dyspnea and bibasilar 'velcro' crackles. He has no exposure history and no features of connective tissue disease. Thin-section CT through the lung bases is shown, with circles marking the most important finding. Which CT pattern is present?",
+      "image": { "src": "13530495/DiagnIntervRadiol-32-5-643-figure-2.webp", "crop": [0, 0.505, 0.5, 1], "alt": "Axial thin-section CT of the chest in lung window at the lung bases" },
+      "options": ["Usual interstitial pneumonia", "Fibrotic non-specific interstitial pneumonia", "Organizing pneumonia", "Pleuroparenchymal fibroelastosis", "Alveolar macrophage pneumonia"],
+      "answer": 0,
+      "explain": "Clustered subpleural cysts stacked in layers (honeycombing) with reticulation and a basal, subpleural predominance are the UIP pattern, the radiologic hallmark of idiopathic pulmonary fibrosis. Fibrotic NSIP can also show basal reticulation and traction bronchiectasis, but it is more uniform, often has ground glass and subpleural sparing, and rarely shows honeycombing.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 51-year-old woman with systemic sclerosis has worsening dyspnea. Axial CT of the lung bases shows bilateral ground-glass opacity, fine reticulation and traction bronchiectasis (arrows). What do the arrowheads indicate?",
+      "image": { "src": "13530495/DiagnIntervRadiol-32-5-643-figure-3.webp", "crop": [0, 0.51, 0.5, 1], "alt": "Axial thin-section CT of the chest in lung window at the lung bases" },
+      "options": ["Subpleural sparing", "Honeycombing", "Calcified pleural plaques", "Paraseptal emphysema", "Subpleural reticulation"],
+      "answer": 0,
+      "explain": "The arrowheads mark a thin band of relatively normal lung just beneath the pleura, sparing the ground glass and reticulation. Subpleural sparing is a useful clue to NSIP, the most common pattern in connective tissue disease–associated ILD, and helps separate it from UIP. Honeycombing is the tempting answer, but in UIP the fibrosis and honeycomb cysts reach the pleural surface instead of sparing it.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 63-year-old woman has 6 weeks of cough, low-grade fever and dyspnea that did not improve with two courses of antibiotics. Serial CT shows opacities that change location, and her peripheral eosinophil count is normal. What is the most likely diagnosis?",
+      "image": { "src": "13530495/DiagnIntervRadiol-32-5-643-figure-6.webp", "crop": [0, 0, 0.365, 0.49], "alt": "Axial CT of the chest in lung window at the level of the upper lobes" },
+      "options": ["Organizing pneumonia", "Usual interstitial pneumonia", "Pulmonary alveolar proteinosis", "Acute eosinophilic pneumonia", "Lymphoid interstitial pneumonia"],
+      "answer": 0,
+      "explain": "Patchy peripheral and peribronchovascular consolidation that migrates over time and does not respond to antibiotics is typical of organizing pneumonia. Other clues are the reversed halo sign and perilobular (arcade-like) opacities. Acute eosinophilic pneumonia causes diffuse bilateral ground glass and consolidation with acute respiratory failure, and chronic eosinophilic pneumonia usually comes with eosinophilia. OP generally responds well to corticosteroids.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 42-year-old man who is HIV-negative and afebrile has several months of slowly progressive dyspnea and mild cough. Thin-section CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "13530495/DiagnIntervRadiol-32-5-643-figure-10.webp", "crop": [0, 0.51, 0.512, 1], "alt": "Axial thin-section CT of the chest in lung window" },
+      "options": ["Pulmonary alveolar proteinosis", "Usual interstitial pneumonia", "Pulmonary alveolar microlithiasis", "Respiratory bronchiolitis–interstitial lung disease", "Chronic eosinophilic pneumonia"],
+      "answer": 0,
+      "explain": "Geographic ground-glass opacity with superimposed smooth interlobular septal thickening and intralobular lines (crazy paving), sharply demarcated from normal lung, is the classic appearance of pulmonary alveolar proteinosis, which is most often autoimmune. Crazy paving is nonspecific in acute illness (for example infection, edema or hemorrhage), but a subacute course in an afebrile patient favors PAP. Recognizing it matters because whole-lung lavage or targeted therapy can avoid invasive testing.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 78-year-old woman with long-standing constipation, treated for years with an oral laxative taken at bedtime, has multiple lung lesions on CT. A soft-tissue window image is shown; the starred areas are lower in attenuation than muscle. What is the most likely diagnosis?",
+      "image": { "src": "13530495/DiagnIntervRadiol-32-5-643-figure-11.webp", "crop": [0.515, 0.515, 1, 1], "alt": "Axial contrast-enhanced CT of the chest in soft-tissue window at the level of the heart" },
+      "options": ["Exogenous lipoid pneumonia", "Multiple pulmonary hamartomas", "Invasive mucinous adenocarcinoma", "Organizing pneumonia", "Septic emboli"],
+      "answer": 0,
+      "explain": "Consolidations and irregular masses containing fat attenuation (negative Hounsfield units), in a patient who aspirates mineral oil–based laxatives, are diagnostic of exogenous lipoid pneumonia. Finding fat inside lung opacities separates it from infection and tumor. Hamartomas can contain fat too, but they are well-circumscribed solitary nodules, often with popcorn calcification, rather than multifocal irregular consolidations in dependent lung.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 29-year-old man has CT for mild exertional dyspnea that has developed over years, even though his chest radiographs have been abnormal for a long time. Lung windows showed a dense ground-glass appearance; a soft-tissue window image is shown. A mutation in which gene is responsible?",
+      "image": { "src": "13530495/DiagnIntervRadiol-32-5-643-figure-12.webp", "crop": [0, 0.505, 0.515, 1], "alt": "Axial non-contrast CT of the chest in soft-tissue window" },
+      "options": ["SLC34A2", "CFTR", "FLCN", "TSC2", "SFTPC"],
+      "answer": 0,
+      "explain": "Innumerable calcific micronodules with dense, predominantly subpleural and basal calcification are pulmonary alveolar microlithiasis. It is caused by SLC34A2 mutations, which disturb phosphate transport and lead to calcium phosphate microliths in the alveoli. Imaging is typically far worse than the symptoms, and a black pleura sign may be seen. FLCN (Birt-Hogg-Dubé) and TSC2 (lymphangioleiomyomatosis) cause cystic lung disease, not calcification.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 47-year-old woman with dry eyes and dry mouth has mild dyspnea. Coronal CT is shown; axial images also showed lower-lobe ground-glass opacity and interlobular septal thickening. Which condition is most strongly associated with this pattern?",
+      "image": { "src": "13530495/DiagnIntervRadiol-32-5-643-figure-14.webp", "crop": [0.553, 0.505, 1, 1], "alt": "Coronal CT of the chest in lung window" },
+      "options": ["Sjögren disease", "Tuberous sclerosis complex", "Birt-Hogg-Dubé syndrome", "Alpha-1 antitrypsin deficiency", "Pulmonary Langerhans cell histiocytosis"],
+      "answer": 0,
+      "explain": "Scattered thin-walled cysts with ground-glass opacity and septal thickening, mostly in the lower lobes, are the lymphoid interstitial pneumonia pattern, which is most often linked to autoimmune disease (classically Sjögren) or immunodeficiency. Lymphangioleiomyomatosis in tuberous sclerosis produces diffuse, uniform cysts without ground glass. LIP matters because it carries a risk of progression to lymphoma.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man is being evaluated for possible idiopathic pulmonary fibrosis. Which CT finding is the most specific for a usual interstitial pneumonia pattern?",
+      "options": ["Honeycombing", "Traction bronchiectasis", "Subpleural reticulation", "Ground-glass opacity", "Lower-lobe volume loss"],
+      "answer": 0,
+      "explain": "Honeycombing, meaning clustered subpleural cystic airspaces with well-defined walls, is the most specific CT feature of UIP. Traction bronchiectasis and reticulation show fibrosis but are shared with fibrotic NSIP and fibrotic hypersensitivity pneumonitis. Prominent ground glass argues against UIP and toward NSIP or an inflammatory process.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 44-year-old man who currently smokes 30 cigarettes a day has mild cough and dyspnea. CT shows ill-defined centrilobular ground-glass nodules and patchy ground-glass opacity predominating in the upper lobes, with bronchial wall thickening. What is the most likely diagnosis?",
+      "options": ["Respiratory bronchiolitis–interstitial lung disease", "Alveolar macrophage pneumonia", "Usual interstitial pneumonia", "Pulmonary alveolar proteinosis", "Pleuroparenchymal fibroelastosis"],
+      "answer": 0,
+      "explain": "Upper-lobe centrilobular ground-glass nodules and patchy ground glass in a heavy smoker are typical of RB-ILD, which often improves when the patient stops smoking. Alveolar macrophage pneumonia (formerly desquamative interstitial pneumonia) is also smoking-related, but it causes more diffuse, basal-predominant ground glass, sometimes with small cysts. In both conditions, distribution is the main clue.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 39-year-old woman with asthma has 3 months of cough, weight loss and night sweats, and marked peripheral blood eosinophilia. CT shows bilateral peripheral consolidation and ground-glass opacity predominating in the upper lobes, sparing the central lung. What is the most likely diagnosis?",
+      "options": ["Chronic eosinophilic pneumonia", "Acute eosinophilic pneumonia", "Cardiogenic pulmonary edema", "Pulmonary alveolar proteinosis", "Diffuse alveolar damage"],
+      "answer": 0,
+      "explain": "Peripheral, upper-lobe consolidation (the 'photographic negative' of pulmonary edema) with a subacute course and eosinophilia in an asthmatic patient is chronic eosinophilic pneumonia, which responds well to corticosteroids. Acute eosinophilic pneumonia presents over days with respiratory failure and diffuse bilateral ground glass and consolidation, not a peripheral upper-lobe distribution.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old bird keeper has progressive dyspnea. CT shows diffuse centrilobular nodules, peribronchiolar reticulation and mosaic attenuation, with air trapping on expiratory images. Which pattern, newly recognized in the 2025 ERS/ATS classification, describes this airway-centered process?",
+      "options": ["Bronchiolocentric interstitial pneumonia", "Usual interstitial pneumonia", "Non-specific interstitial pneumonia", "Lymphoid interstitial pneumonia", "Diffuse alveolar damage"],
+      "answer": 0,
+      "explain": "Bronchiolocentric interstitial pneumonia is defined by inflammation and fibrosis centered on the small airways, with centrilobular nodules, tree-in-bud opacities, peribronchiolar reticulation and air trapping. It is seen in hypersensitivity pneumonitis, aspiration, connective tissue disease and drug reactions. NSIP is tempting because it also occurs in these settings, but it is subpleural and lower-lobe predominant, not centered on the airways.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man in the ICU with septic shock develops refractory hypoxemia and needs mechanical ventilation. CT shows diffuse ground-glass opacity and consolidation with a gradient toward the dependent lung. Which radiologic–pathologic pattern does this represent?",
+      "options": ["Diffuse alveolar damage", "Organizing pneumonia", "Non-specific interstitial pneumonia", "Alveolar macrophage pneumonia", "Pulmonary alveolar proteinosis"],
+      "answer": 0,
+      "explain": "Diffuse alveolar damage (formerly acute interstitial pneumonia when idiopathic) is the pathologic correlate of ARDS. In the exudative phase it shows diffuse ground glass and consolidation with a dependent gradient. In survivors, reticulation and traction bronchiectasis may develop as the lung remodels. Organizing pneumonia gives patchy peripheral or peribronchovascular consolidation without acute respiratory failure.",
+      "ref": "s2"
+    }
+  ]
+}

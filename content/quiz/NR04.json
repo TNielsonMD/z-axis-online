@@ -1,0 +1,226 @@
+{
+  "slot": "NR04",
+  "questions": [
+    {
+      "kind": "hotspot",
+      "stem": "A 34-year-old man underwent left decompressive craniectomy for severe traumatic brain injury with small frontotemporal contusions. On postoperative day 1 his GCS drops by 3 points. Axial non-contrast head CT is shown. Click the most significant new abnormality.",
+      "image": {
+        "src": "6256258/fneur-09-00977-g0001.webp",
+        "crop": [
+          0.505,
+          0,
+          1,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the head after craniectomy"
+      },
+      "spot": [
+        0.47,
+        0.26,
+        0.82,
+        0.53
+      ],
+      "explain": "A large hematoma has formed in the left temporal lobe under the craniectomy defect: expansion of a contusion after decompression. Removing the bone removes the tamponade effect and lowers ICP, so contusions tend to grow, mostly on the side of the decompression and within the first 1-2 days. This is the complication most strongly linked to poor outcome and the reason for routine early postoperative CT.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 27-year-old man is 4 days out from a left frontotemporoparietal decompressive craniectomy for diffuse traumatic brain swelling. Axial non-contrast head CT is shown. What complication is shown?",
+      "image": {
+        "src": "6256258/fneur-09-00977-g0002.webp",
+        "crop": [
+          0.485,
+          0,
+          1,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the head after craniectomy"
+      },
+      "options": [
+        "External cerebral herniation",
+        "Sinking skin flap",
+        "Subgaleal hygroma",
+        "Epidural hematoma",
+        "Post-traumatic hydrocephalus"
+      ],
+      "answer": 0,
+      "explain": "Swollen, hypodense left hemisphere protrudes well beyond the margins of the bone defect: external (transcalvarial) cerebral herniation, which typically appears in the first week. Cortical veins kink at the bone edge, causing venous congestion, infarction, and further swelling. A sinking skin flap is the opposite: a concave scalp contour months later when the brain has slackened.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 31-year-old woman underwent left decompressive craniectomy for cerebral venous sinus thrombosis with hemorrhagic venous infarction. Two months later she develops fever and new seizures. Axial CT is shown. What is the lesion marked by the asterisk?",
+      "image": {
+        "src": "6256258/fneur-09-00977-g0003.webp",
+        "crop": [
+          0.67,
+          0,
+          1,
+          1
+        ],
+        "alt": "Axial CT of the head after craniectomy"
+      },
+      "options": [
+        "Brain abscess",
+        "Subdural hygroma",
+        "Resolving intraparenchymal hematoma",
+        "Bland venous infarct",
+        "Porencephalic cyst"
+      ],
+      "answer": 0,
+      "explain": "A rounded fluid collection with a thin, well-defined rim under the operative site in a febrile patient two months after craniectomy is a brain abscess. Deep infections (abscess, epidural abscess, subdural empyema) are a recognized complication of decompression, promoted by wound breakdown and CSF leak. A hygroma is an extra-axial crescentic CSF-density collection without a rim, not a rounded intraparenchymal lesion.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 19-year-old man had a right decompressive craniectomy for traumatic brain injury 7 weeks ago. After initial improvement he becomes increasingly drowsy and the scalp over the defect becomes tense. Axial non-contrast head CT is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "6256258/fneur-09-00977-g0005.webp",
+        "crop": null,
+        "alt": "Axial non-contrast CT of the head after craniectomy"
+      },
+      "options": [
+        "Communicating hydrocephalus",
+        "Ex vacuo ventricular enlargement",
+        "Syndrome of the trephined",
+        "Contralateral epidural hematoma",
+        "External cerebral herniation"
+      ],
+      "answer": 0,
+      "explain": "Enlarged lateral and third ventricles with rounded frontal horns and dilated temporal horns, together with clinical decline and a tense flap more than a month after surgery, indicate communicating hydrocephalus from disturbed CSF absorption. Ex vacuo enlargement follows tissue loss, so the sulci widen in proportion and the flap is lax rather than tense. Hydrocephalus predicts a worse outcome and needs CSF diversion.",
+      "ref": "s16"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old woman underwent left decompressive craniectomy for a malignant MCA infarct. Six months later, after a good early recovery, she develops worsening confusion, headache, and new weakness that is worse when she sits up. Axial non-contrast head CT is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "6256258/fneur-09-00977-g0006.webp",
+        "crop": [
+          0.352,
+          0,
+          0.678,
+          0.49
+        ],
+        "alt": "Axial non-contrast CT of the head after craniectomy"
+      },
+      "options": [
+        "Syndrome of the trephined",
+        "Post-traumatic hydrocephalus",
+        "Recurrent MCA territory infarct",
+        "Chronic subdural hematoma",
+        "External cerebral herniation"
+      ],
+      "answer": 0,
+      "explain": "The scalp over the defect is deeply concave and the underlying hemisphere is pushed inward: a sinking skin flap. Combined with delayed new deficits, this is the syndrome of the trephined, from atmospheric pressure on unprotected brain causing CBF and CSF flow disturbances, typically months after surgery and often posture dependent. Hydrocephalus would produce a tense, bulging flap rather than a sunken one.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 45-year-old man is 2 years out from decompressive craniectomy and has had progressive cognitive decline and headaches over several months. There is no infection. Axial non-contrast head CT is shown. What is the most appropriate definitive treatment?",
+      "image": {
+        "src": "6256258/fneur-09-00977-g0006.webp",
+        "crop": [
+          0.163,
+          0.505,
+          0.486,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the head after craniectomy"
+      },
+      "options": [
+        "Cranioplasty",
+        "Ventriculoperitoneal shunt",
+        "Lumbar drain placement",
+        "Burr-hole drainage of the subdural space",
+        "Serial imaging without intervention"
+      ],
+      "answer": 0,
+      "explain": "The scalp is sunken over both sides of the calvarial defect, causing the syndrome of the trephined, and cranioplasty restores normal pressure and blood flow, often with marked neurologic improvement. CSF diversion (shunt or lumbar drain) lowers intracranial pressure further and can worsen the sinking or precipitate paradoxical herniation. If cranioplasty must be delayed, external scalp retraction has been described as a temporary measure.",
+      "ref": "s17"
+    },
+    {
+      "kind": "management",
+      "stem": "A 40-year-old man undergoes decompressive craniectomy for severe traumatic brain injury with several small, conservatively managed contusions and a nondisplaced contralateral skull fracture. He is sedated and difficult to examine. What postoperative imaging is most appropriate?",
+      "options": [
+        "Routine head CT at about 24 and 48 hours",
+        "Head CT only if pupils become unequal",
+        "MRI of the brain at 1 week",
+        "Head CT at 4 weeks before cranioplasty",
+        "Transcranial Doppler daily for 1 week"
+      ],
+      "answer": 0,
+      "explain": "New or expanding hematomas after decompression usually develop within the first 1-2 days and can be fatal; in sedated patients clinical signs come late. Routine CT at about 24 and 48 hours detects them early, particularly with contusions or a contralateral fracture. Waiting for pupillary change risks discovering an expanded hematoma too late.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 36-year-old man had a right decompressive craniectomy for traumatic brain injury and had a nondisplaced left parietal skull fracture on the admission CT. Twelve hours after surgery the right pupil dilates. What is the most likely cause?",
+      "options": [
+        "New epidural hematoma at the contralateral fracture site",
+        "External cerebral herniation through the defect",
+        "Subdural hygroma under the craniectomy",
+        "Paradoxical herniation from the sinking flap",
+        "Post-traumatic communicating hydrocephalus"
+      ],
+      "answer": 0,
+      "explain": "Releasing the tamponade from raised ICP allows bleeding at remote sites, and new epidural or subdural hematomas contralateral to the decompression typically appear within 1-2 days, often at a fracture. A contralateral expanding mass produces deterioration that the craniectomy cannot relieve. Hygroma, hydrocephalus, and paradoxical herniation are later complications.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A neurosurgeon plans a decompressive craniectomy for refractory intracranial hypertension after traumatic brain injury. Which technical choice most reduces the risk of external cerebral herniation and venous infarction at the bone edge?",
+      "options": [
+        "A large frontotemporoparietal flap about 15 cm across",
+        "A small temporal craniectomy limited to the squama",
+        "Watertight primary dural closure without augmentation",
+        "Bone margin placed within 1 cm of the midline",
+        "Early pressure dressing over the defect"
+      ],
+      "answer": 0,
+      "explain": "A small defect lets the swelling brain bulge through a tight opening, kinking cortical veins at the edge, which causes congestion, infarction, and laceration. A large frontotemporoparietal craniectomy (at least 12 x 15 cm or 15 cm diameter) with augmentative duraplasty allows more uniform expansion. Bringing the margin very close to the midline instead raises the risk of hygroma and hydrocephalus.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "Twelve days after left decompressive craniectomy for TBI, a 29-year-old man who is improving has a follow-up CT showing a thin crescentic CSF-density collection over the left convexity and along the falx, with no mass effect. What is the most appropriate management?",
+      "options": [
+        "Observation with follow-up imaging",
+        "Urgent burr-hole drainage",
+        "Emergent ventriculoperitoneal shunt",
+        "Immediate cranioplasty",
+        "Intravenous antibiotics"
+      ],
+      "answer": 0,
+      "explain": "A subdural hygroma (effusion) is very common after decompression, typically appears 1-4 weeks after surgery, and usually resolves spontaneously. Drainage is reserved for the uncommon tense hygroma that compresses the brain (external brain tamponade). CSF density and the absence of a rim, gas, or clinical sepsis argue against empyema.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "Which feature of the craniectomy is associated with a higher risk of both subdural hygroma and communicating hydrocephalus?",
+      "options": [
+        "Superior margin within 2.5 cm of the midline",
+        "Flap extending to the floor of the middle cranial fossa",
+        "Use of an n-shaped scalp incision",
+        "Augmentative duraplasty",
+        "Bone flap stored in an abdominal pouch"
+      ],
+      "answer": 0,
+      "explain": "A superior (medial) bone edge closer than 2.5 cm to the midline is the factor associated with both subdural hygroma and hydrocephalus, both of which reflect disturbed CSF flow after decompression; surgeons keep the margin at least 2.5 cm from the midline to avoid them. Augmentative duraplasty is thought to reduce effusions rather than cause them, and the incision shape and bone flap storage site are unrelated to CSF dynamics.",
+      "ref": "s16"
+    },
+    {
+      "kind": "management",
+      "stem": "A 50-year-old woman with a large sunken flap 4 months after craniectomy has a lumbar puncture for suspected meningitis. Hours later she becomes obtunded, and CT shows marked midline shift away from the defect with effaced basal cisterns. What is the most appropriate immediate management?",
+      "options": [
+        "Trendelenburg positioning and intravenous hydration",
+        "Mannitol and hyperventilation",
+        "External ventricular drain placement",
+        "Upright positioning to reduce ICP",
+        "Repeat lumbar puncture to measure pressure"
+      ],
+      "answer": 0,
+      "explain": "This is paradoxical herniation: atmospheric pressure on the sunken flap combined with CSF removal pushes the brain away from the defect and down through the tentorium. Treatment raises intracranial pressure and volume: flat or Trendelenburg position, IV fluids, stopping CSF drainage (or a blood patch), and then early cranioplasty. Standard ICP-lowering measures such as mannitol, hyperventilation, or CSF drainage worsen it.",
+      "ref": "s9"
+    }
+  ]
+}

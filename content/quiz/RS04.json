@@ -1,0 +1,171 @@
+{
+  "slot": "RS04",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 28-year-old woman at 10 weeks' gestation had an abdominopelvic CT after a motor vehicle collision. The medical physicist estimates the fetal dose at 25 mGy. What is the most appropriate counseling?",
+      "options": [
+        "There is no evidence of increased malformation or pregnancy loss at this dose",
+        "The dose exceeds the threshold for congenital malformations",
+        "There is a high risk of severe intellectual disability",
+        "Termination of pregnancy should be recommended",
+        "The fetus should be expected to show growth restriction"
+      ],
+      "answer": 0,
+      "explain": "There is no evidence that fetal doses below about 100 mGy increase the rate of congenital malformation, stillbirth, miscarriage, growth restriction or intellectual disability. The deterministic thresholds for malformation (about 200 mGy in organogenesis) and severe intellectual disability (threshold estimates starting around 60 mGy at 8 to 15 weeks) are not reached by a single diagnostic CT. A dose of 25 mGy is therefore no reason to consider termination.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A woman learns she was pregnant at the time of a high-dose fluoroscopic procedure. Exposure during which period after fertilization results in an all-or-none effect, either embryonic death or no consequence?",
+      "options": [
+        "0 to 2 weeks",
+        "2 to 8 weeks",
+        "8 to 15 weeks",
+        "16 to 25 weeks",
+        "After 25 weeks"
+      ],
+      "fixed": true,
+      "answer": 0,
+      "explain": "Before implantation (0 to 2 weeks after fertilization) the embryo has few cells, so a significant dose either kills it or is fully repaired: the all-or-none effect, with a threshold of roughly 50 to 100 mGy. Malformations are not expected from exposure in this period. The 2 to 8 week window is organogenesis, when malformations become the main concern.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 31-year-old woman at 5 weeks after fertilization receives an estimated fetal dose of 250 mGy during a complex interventional procedure. Which fetal effect is the main concern for exposure at this stage?",
+      "options": [
+        "Congenital malformation",
+        "Severe intellectual disability",
+        "All-or-none embryonic loss",
+        "No deterministic effect at this dose"
+      ],
+      "answer": 0,
+      "explain": "Weeks 2 to 8 after fertilization are the period of organogenesis, and the main deterministic risk is congenital malformation (skeleton, eyes, genitals), with a threshold of about 200 mGy; growth restriction becomes possible at about 200 to 250 mGy. Severe intellectual disability is mainly a risk of exposure at 8 to 15 weeks, during neuronal proliferation and migration. The all-or-none effect applies only before implantation.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A pregnant patient may need a procedure with a substantial fetal dose. During which period after fertilization is the developing central nervous system most vulnerable to radiation-induced severe intellectual disability and microcephaly?",
+      "options": [
+        "0 to 2 weeks",
+        "2 to 8 weeks",
+        "8 to 15 weeks",
+        "16 to 25 weeks",
+        "After 25 weeks"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Weeks 8 to 15 are the period of rapid neuronal proliferation and migration, so the risk of severe intellectual disability, intellectual (IQ) loss and microcephaly is highest then. The risk is lower at 16 to 25 weeks, and after about 25 weeks diagnostic exposures have little or no deterministic effect. The 2 to 8 week window carries the highest risk of structural malformation rather than CNS effects.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 26-year-old woman at 22 weeks' gestation has right lower quadrant pain, fever and leukocytosis. Graded-compression ultrasound does not show the appendix. What is the next best imaging step?",
+      "options": [
+        "Non-contrast MRI of the abdomen and pelvis",
+        "Contrast-enhanced CT of the abdomen and pelvis",
+        "Gadolinium-enhanced MRI of the abdomen and pelvis",
+        "Abdominal radiograph series",
+        "Labeled white blood cell scintigraphy"
+      ],
+      "answer": 0,
+      "explain": "MRI uses no ionizing radiation, has no proven fetal harm, and shows deep soft tissues such as the appendix well without contrast, so it is the preferred alternative to CT in pregnancy. Gadolinium is not needed for appendicitis and carries its own fetal and maternal risks, so it is reserved for situations where enhancement is essential. CT would be reasonable if MRI were unavailable, because a needed diagnosis should not be delayed.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A pregnant patient needs a gadolinium-enhanced MRI that the radiologist and referring physician agree is essential. If a gadolinium-based agent is used, which agent has a macrocyclic chelate structure?",
+      "options": [
+        "Gadoterate meglumine",
+        "Gadopentetate dimeglumine",
+        "Gadobenate dimeglumine",
+        "Gadoxetate disodium"
+      ],
+      "answer": 0,
+      "explain": "Gadoterate meglumine (like gadobutrol and gadoteridol) is a macrocyclic agent; its cage-like chelate holds gadolinium more tightly than linear chelates. Gadopentetate, gadobenate and gadoxetate are linear agents. Long-term gadolinium risks include nephrogenic systemic fibrosis and retained gadolinium, which is why a stable agent at the lowest diagnostic dose is chosen when contrast is truly needed.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 30-year-old woman at 24 weeks' gestation has acute dyspnea, tachycardia and a swollen, tender left calf. What is the most appropriate first imaging test?",
+      "options": [
+        "Bilateral lower extremity compression ultrasound",
+        "CT pulmonary angiography",
+        "Ventilation-perfusion scintigraphy",
+        "Catheter pulmonary angiography",
+        "Gadolinium-enhanced MR pulmonary angiography"
+      ],
+      "answer": 0,
+      "explain": "In a pregnant patient with suspected pulmonary embolism and leg symptoms, lower extremity compression ultrasound comes first: a deep vein thrombosis justifies anticoagulation without exposing the fetus to radiation. Only if it is negative or unhelpful do you go on to a chest study such as CT pulmonary angiography or V/Q scintigraphy. Gadolinium MRA is not appropriate here.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 32-year-old woman at 18 weeks' gestation has hyperthyroidism, and her endocrinologist asks about an iodine-131 uptake study. What is the main reason radioiodine is contraindicated in pregnancy?",
+      "options": [
+        "The fetal thyroid takes up radioiodine",
+        "Radioiodine causes neural tube defects",
+        "Radioiodine is concentrated in the placenta",
+        "Radioiodine is nephrotoxic to the fetus",
+        "Radioiodine causes fetal cardiac malformations"
+      ],
+      "answer": 0,
+      "explain": "Radioiodine crosses the placenta, and once the fetal thyroid begins to concentrate iodine (from about the end of the first trimester) the gland can receive a very high dose, leading to hypothyroidism or thyroid ablation. That is why radioiodine thyroid studies are avoided in pregnancy. The other options are not recognized effects of radioiodine.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A pregnant patient undergoes a nuclear medicine study with a radiopharmaceutical cleared by the kidneys. Which instruction best reduces the fetal radiation dose?",
+      "options": [
+        "Hydrate well and void frequently after the study",
+        "Restrict fluids until imaging is complete",
+        "Delay voiding until the next day",
+        "Lie prone for several hours after injection",
+        "Take potassium iodide before the injection"
+      ],
+      "answer": 0,
+      "explain": "For renally excreted tracers, radioactivity collects in the maternal bladder right next to the uterus, which makes it a major source of fetal dose. Hydration and frequent voiding speed excretion and shorten the time the fetus is exposed to that bladder activity. Restricting fluids or delaying voiding does the opposite. Potassium iodide blocks thyroid uptake of free radioiodine and does nothing for the bladder dose.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A first-trimester obstetric ultrasound is being performed with an obstetric preset. Which ultrasound technique has the greatest potential to raise tissue temperature and should be used only when it answers a clinical question?",
+      "options": [
+        "Doppler imaging",
+        "Grayscale B-mode imaging",
+        "Transvaginal grayscale imaging",
+        "Transperineal grayscale imaging"
+      ],
+      "answer": 0,
+      "explain": "Ultrasound uses no ionizing radiation, but Doppler modes put more acoustic energy into a small region and have the greatest potential to heat tissue. Doppler in early pregnancy should therefore be used only when it answers a clinical question, with the output kept as low as practical (ALARA). Grayscale imaging with obstetric presets stays well within the FDA intensity limit (720 mW/cm2).",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 27-year-old woman at 26 weeks' gestation needs a two-view chest radiograph for suspected pneumonia. What is the main source of fetal radiation exposure from this examination?",
+      "options": [
+        "Internal scatter from the irradiated chest",
+        "The primary beam passing through the uterus",
+        "Leakage radiation from the tube housing",
+        "Backscatter from the image detector"
+      ],
+      "answer": 0,
+      "explain": "In a chest radiograph the uterus lies outside the primary beam, so the fetus receives only a tiny dose from radiation scattered inside the mother's body. That dose is negligible, and a justified study should not be withheld. In an abdominal or pelvic radiograph, by contrast, the fetus is directly in the primary beam.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 32-year-old woman at 14 weeks' gestation arrives hypotensive after a high-speed motor vehicle collision, and the trauma team suspects internal injuries. Which approach to imaging is most appropriate?",
+      "options": [
+        "Perform the indicated CT now with a dose-optimized protocol",
+        "Defer CT until the fetus reaches 25 weeks",
+        "Obtain MRI first, then CT only if MRI is inconclusive",
+        "Use serial abdominal radiographs in place of CT",
+        "Delay imaging until a fetal dose estimate is completed"
+      ],
+      "answer": 0,
+      "explain": "When imaging with ionizing radiation is clinically needed, it should be done without delay, with the protocol optimized to keep fetal exposure as low as possible. The mother's survival is the best protection for the fetus, and the dose from a single diagnostic CT is far below the thresholds for fetal harm. MRI is a good alternative in stable patients but is too slow and too far from resuscitation for an unstable trauma patient.",
+      "ref": "s2"
+    }
+  ]
+}

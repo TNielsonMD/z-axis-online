@@ -1,0 +1,91 @@
+{
+  "slot": "IR03",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 43-year-old woman with Crohn disease and an ileostomy has massive bleeding from the stoma. A superselective superior mesenteric artery branch arteriogram is shown. What does the arrowhead indicate?",
+      "image": { "src": "8947995/gr3.webp", "crop": [0.25, 0, 0.5, 1], "alt": "Superselective mesenteric digital subtraction angiogram" },
+      "options": ["Active contrast extravasation", "Early draining vein", "Tumor blush", "Saccular aneurysm", "Mucosal hyperemia"],
+      "answer": 0,
+      "explain": "An irregular, ill-defined cloud of contrast that pools outside the vessel and does not conform to a vascular shape is contrast extravasation, the direct sign of active bleeding. A pseudoaneurysm or aneurysm is a round, well-defined outpouching that fills and washes out with the artery, and an early draining vein is a tubular structure opacifying in the arterial phase. Extravasation is the most specific angiographic finding but is seen only if the patient is bleeding at the moment of injection.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 77-year-old man drains about 200 mL of bright red blood through a T-tube one day after common bile duct stone extraction. A selective hepatic arteriogram is shown. What is the most likely diagnosis?",
+      "image": { "src": "8947995/gr4.webp", "crop": [0, 0, 0.5, 1], "alt": "Selective hepatic digital subtraction angiogram" },
+      "options": ["Hepatic artery pseudoaneurysm", "Hepatic arteriovenous malformation", "Hypervascular hepatocellular carcinoma", "Portal vein laceration", "Duodenal ulcer bleeding"],
+      "answer": 0,
+      "explain": "Hemobilia after biliary instrumentation is classically from an iatrogenic hepatic artery pseudoaneurysm, seen here as a small rounded contrast collection arising from an intrahepatic branch. It was treated with microcoil embolization, which gives precise, radiopaque occlusion. An AVM would show a tangle of vessels with early venous filling, and a hypervascular tumor would show a blush with neovascularity rather than a single focal outpouching.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 27-year-old man has had intermittent melena for 5 years. Upper and lower endoscopy are unrevealing. An arterial-phase superior mesenteric arteriogram is shown; the black arrowheads mark a vessel opacifying early. What is the most likely diagnosis?",
+      "image": { "src": "8947995/gr6.webp", "crop": [0.25, 0, 0.5, 1], "alt": "Superior mesenteric digital subtraction angiogram, arterial phase" },
+      "options": ["Cecal angiodysplasia", "Meckel diverticulum", "Cecal adenocarcinoma", "Diverticular bleeding", "Crohn ileocolitis"],
+      "answer": 0,
+      "explain": "A vascular tangle in the cecum with an early draining vein (a vein opacifying during the arterial phase) is the hallmark of angiodysplasia, an arteriovenous shunting lesion that classically causes chronic or intermittent bleeding from the right colon. A Meckel diverticulum would be supplied by a persistent vitelline artery in the distal ileum and is usually diagnosed with a pertechnetate scan. Diverticular bleeding presents as acute extravasation, not arteriovenous shunting; this lesion was treated with liquid embolic (Onyx).",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 97-year-old woman has repeated hematochezia. A middle colic arteriogram shows active extravasation fed by multiple small branches that cannot be selected with a microcatheter. What is the next best endovascular step?",
+      "image": { "src": "8947995/gr1.webp", "crop": [0.5, 0, 1, 0.5], "alt": "Middle colic digital subtraction angiogram" },
+      "options": ["Intra-arterial vasopressin infusion", "Coil embolization of the middle colic trunk", "Covered stent in the superior mesenteric artery", "Glue embolization of the middle colic trunk", "Gelatin sponge embolization of the SMA trunk"],
+      "answer": 0,
+      "explain": "Selective intra-arterial vasopressin lowers perfusion pressure and allows clot to form, and its niche is bleeding that cannot be reached superselectively, diffuse mucosal oozing, or multiple bleeding sites. Embolization should be done only when the microcatheter can be placed close to the bleeding point; occluding a main trunk risks bowel ischemia without reliably stopping collateral-fed bleeding. A covered stent is for a bleeding or injured large artery, not small mucosal branches.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 74-year-old woman has an enlarging saccular aneurysm of the common hepatic artery with a narrow neck. A selective arteriogram is shown. Which treatment best excludes the aneurysm while preserving flow in the parent artery?",
+      "image": { "src": "8947995/gr7.webp", "crop": [0.67, 0, 1, 0.5], "alt": "Selective celiac digital subtraction angiogram" },
+      "options": ["Covered stent placement", "Gelatin sponge particle embolization", "Intra-arterial vasopressin infusion", "Polyvinyl alcohol particle embolization", "Coil occlusion of the common hepatic artery"],
+      "answer": 0,
+      "explain": "A covered stent across the neck excludes the aneurysm (or pseudoaneurysm, laceration or fistula) while keeping the parent artery open, and suits a narrow-necked lesion in an artery large enough to take the stent. Coil occlusion of the common hepatic artery would sacrifice the parent vessel. Particles and vasopressin are used for small-vessel or mucosal bleeding and do not treat a saccular aneurysm.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 80-year-old man has sudden painless hematochezia with hemodynamic instability. He has no history of radiation, inflammatory bowel disease or recent polypectomy. What is the most common cause of acute lower gastrointestinal bleeding?",
+      "options": ["Colonic diverticular bleeding", "Angiodysplasia", "Colorectal carcinoma", "Ischemic colitis", "Radiation proctitis"],
+      "answer": 0,
+      "explain": "Diverticular hemorrhage is the leading cause of acute lower GI bleeding, typically painless, brisk and arterial, from a vasa recta stretched over the diverticular dome. Anorectal disease, colitis, radiation proctitis, iatrogenic bleeding, vascular malformations and cancer are less common. For upper GI bleeding the leading cause is peptic ulcer disease.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 70-year-old man with intermittent hematochezia is referred for mesenteric angiography. Traditionally, approximately what minimum bleeding rate is needed to show contrast extravasation on catheter angiography?",
+      "options": ["0.05-0.1 mL/min", "0.5-1.0 mL/min", "5-10 mL/min", "25-50 mL/min"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "Catheter angiography has traditionally been thought to need active bleeding of about 0.5-1.0 mL/min to show extravasation, although modern DSA may be more sensitive. Rates of 0.05-0.1 mL/min are the range detectable by tagged red blood cell scintigraphy. The bleeding must also be active at the moment of injection, which is why intermittent bleeding commonly gives a negative study.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 65-year-old woman with a duodenal bleed is taken for angiography 6 hours after her last melena, while on an intravenous vasoconstrictor infusion. The gastroduodenal arteriogram is negative. Which factor most likely explains the negative study?",
+      "options": ["Bleeding was intermittent and vasoconstricted at the time of injection", "Superselective catheterization of the gastroduodenal artery", "Use of magnified and oblique projections", "Increased volume of iodinated contrast medium", "Use of road-mapping during catheterization"],
+      "answer": 0,
+      "explain": "Angiography only shows bleeding that is active during the injection; intermittent bleeding, vasospasm and vasoconstrictor drugs are common causes of a false-negative study. Superselective catheterization, more contrast, magnification and alternative projections all increase sensitivity, so they would not explain a negative result. When bleeding is localized by endoscopy, empiric embolization remains an option despite a negative angiogram.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 72-year-old man has recurrent hematemesis from a posterior duodenal bulb ulcer that failed endoscopic therapy; the endoscopist placed a clip at the ulcer. Gastroduodenal arteriography shows no extravasation. What is the next best step?",
+      "options": ["Empiric embolization of the gastroduodenal artery", "End the procedure and repeat angiography in 24 hours", "Systemic intravenous vasopressin", "Covered stent in the common hepatic artery", "Embolization of the splenic artery"],
+      "answer": 0,
+      "explain": "When the bleeding site is localized by endoscopy but not controlled, and angiography shows no extravasation, empiric embolization of the artery supplying that site (here the gastroduodenal artery, marked by the clip) is appropriate, with outcomes similar to embolization of visible extravasation. Ending the procedure leaves an ongoing bleeding source untreated. A covered stent and splenic artery embolization do not address the culprit territory.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 79-year-old man has diffuse mucosal bleeding from multiple small branches of the ileocolic artery, which cannot be selected superselectively. Intra-arterial vasopressin infusion is being considered. Which condition is a contraindication to this therapy?",
+      "options": ["Severe coronary artery disease", "Diffuse mucosal oozing", "Multiple bleeding sites", "High surgical risk", "Microcatheter-inaccessible bleeding branch"],
+      "answer": 0,
+      "explain": "Vasopressin is a potent systemic vasoconstrictor, so it should be avoided in severe coronary artery disease, extreme hypertension, limb ischemia or arrhythmias, and it does not work for bleeding from a large-diameter artery. Diffuse oozing, multiple bleeding sites, inaccessible branches and high surgical risk are actually indications for it. Its downsides include systemic side effects, high rebleeding rates and prolonged catheter dwell times.",
+      "ref": "s6"
+    }
+  ]
+}

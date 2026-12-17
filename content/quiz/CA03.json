@@ -1,0 +1,273 @@
+{
+  "slot": "CA03",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 42-year-old woman has chest pain, a positive troponin and inferolateral ST elevation. Emergency coronary angiography is normal, but an apical wall motion abnormality is noted. Cardiac MRI the next day shows an apical defect on the 4-chamber first-pass rest perfusion image shown, and late gadolinium enhancement shows a transmural apical lesion. What is the next best step?",
+      "image": {
+        "src": "3839139/cdt-02-02-128-f2.webp",
+        "crop": [
+          0.01,
+          0.06,
+          0.495,
+          1
+        ],
+        "alt": "Four-chamber first-pass rest perfusion cardiac MRI"
+      },
+      "options": [
+        "Transesophageal echocardiography",
+        "Repeat coronary angiography with intravascular ultrasound",
+        "Endomyocardial biopsy",
+        "Follow-up cine MRI in 6 weeks",
+        "FDG PET of the heart"
+      ],
+      "answer": 0,
+      "explain": "A perfusion defect with transmural scar in a single territory despite a normal angiogram points to an embolic infarction (a small distal branch occluded or a clot that lysed before angiography). Transesophageal echocardiography should then look for the embolic source, such as a patent foramen ovale allowing paradoxical embolism. Waiting for wall motion to normalize fits Takotsubo cardiomyopathy, which has no infarct scar.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 50-year-old man had an acute non-revascularized myocardial infarction 3 days ago. Four-chamber late gadolinium enhancement MRI shows bright transmural enhancement at the apex. What does the dark core within the enhancing apical myocardium represent?",
+      "image": {
+        "src": "3839139/cdt-02-02-128-f2.webp",
+        "crop": [
+          0.51,
+          0.06,
+          1,
+          1
+        ],
+        "alt": "Four-chamber late gadolinium enhancement cardiac MRI"
+      },
+      "options": [
+        "Microvascular obstruction",
+        "Viable myocardium",
+        "Epicardial fat",
+        "Myocardial calcification",
+        "Pericardial effusion"
+      ],
+      "answer": 0,
+      "explain": "In an acute non-revascularized infarct, a dark core inside bright transmural enhancement is microvascular obstruction (no-reflow): gadolinium cannot reach the necrotic center through the occluded microvasculature. It is not viable myocardium, even though it is not bright; the lesion is transmural scar, and the core is a marker of severe injury.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 31-year-old man has shortness of breath and palpitations during exercise, a positive troponin and normal coronary arteries. A short-axis T2-weighted black-blood (triple inversion recovery fast spin echo) image is shown. Which finding is shown?",
+      "image": {
+        "src": "3839139/cdt-02-02-128-f3.webp",
+        "crop": [
+          0.01,
+          0.06,
+          0.495,
+          1
+        ],
+        "alt": "Short-axis T2-weighted black-blood cardiac MRI"
+      },
+      "options": [
+        "Myocardial edema",
+        "Slow-flow artifact",
+        "Epicardial fat",
+        "Pericardial effusion",
+        "Normal myocardial signal"
+      ],
+      "answer": 0,
+      "explain": "The left ventricular wall is hyperintense on the T2-weighted image, indicating myocardial edema, an early marker of acute inflammatory or ischemic injury. The main pitfall on black-blood images is slow flow, which produces bright signal within the ventricular lumen rather than in the wall; compare with cine at the same position or add an orthogonal slice when unsure.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 31-year-old man with exertional palpitations, a positive troponin and normal coronary arteries undergoes cardiac MRI. A short-axis late gadolinium enhancement image is shown. Which enhancement pattern is present?",
+      "image": {
+        "src": "3839139/cdt-02-02-128-f3.webp",
+        "crop": [
+          0.51,
+          0.06,
+          1,
+          1
+        ],
+        "alt": "Short-axis late gadolinium enhancement cardiac MRI"
+      },
+      "options": [
+        "Epicardial, non-ischemic",
+        "Subendocardial, ischemic",
+        "Transmural in a single coronary territory",
+        "Right ventricular insertion point",
+        "Diffuse with failed myocardial nulling"
+      ],
+      "answer": 0,
+      "explain": "Bright rims of enhancement along the epicardial (outer) portion of the wall, sparing the subendocardium, are a non-ischemic pattern. This is typical of myocarditis and of cardiac sarcoidosis, which often shows epicardial rims with focal transmural spots; in this patient biopsy proved sarcoidosis. Infarction always involves the subendocardium, extending outward within one coronary territory.",
+      "ref": "s10"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 58-year-old man presents with fatigue and a mildly elevated troponin; coronary angiography is normal. A 4-chamber cine SSFP image is shown. Click the abnormality.",
+      "image": {
+        "src": "3839139/cdt-02-02-128-f4.webp",
+        "crop": [
+          0.01,
+          0.06,
+          0.495,
+          1
+        ],
+        "alt": "Four-chamber cine SSFP cardiac MRI"
+      },
+      "spot": [
+        0.46,
+        0.13,
+        0.82,
+        0.43
+      ],
+      "explain": "The interventricular septum is markedly thickened, which on cine alone resembles hypertrophic cardiomyopathy or advanced hypertensive heart disease. Tissue characterization with late gadolinium enhancement is what separates these causes; in this patient the myocardium could not be nulled, and biopsy showed transthyretin amyloidosis.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old man with heart failure, preserved ejection fraction, left ventricular hypertrophy and dilated atria undergoes cardiac MRI. On late gadolinium enhancement, the myocardium cannot be nulled despite several inversion times, and the blood pool is darker than the myocardium. What is the most likely diagnosis?",
+      "image": {
+        "src": "3839139/cdt-02-02-128-f4.webp",
+        "crop": [
+          0.51,
+          0.06,
+          1,
+          1
+        ],
+        "alt": "Four-chamber late gadolinium enhancement cardiac MRI"
+      },
+      "options": [
+        "Cardiac amyloidosis",
+        "Hypertrophic cardiomyopathy",
+        "Hypertensive heart disease",
+        "Fabry disease",
+        "Aortic stenosis"
+      ],
+      "answer": 0,
+      "explain": "Extensive, rapid gadolinium uptake by amyloid-infiltrated myocardium makes it impossible to null, giving bright myocardium with relatively dark blood. Preserved systolic function, dilated atria and pericardial or pleural effusions support the diagnosis; when amyloid is suspected beforehand, LGE should be started earlier than usual. Hypertrophic cardiomyopathy shows patchy LGE in the hypertrophied segments with normal nulling of the remaining myocardium.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 64-year-old man with heart failure undergoes cardiac MRI. Which late gadolinium enhancement pattern most strongly indicates an ischemic cause?",
+      "options": [
+        "Subendocardial or transmural within one coronary territory",
+        "Midwall linear stripe in the septum",
+        "Epicardial patches in the lateral wall",
+        "Patchy foci scattered across several territories",
+        "Focal enhancement at the RV insertion points"
+      ],
+      "answer": 0,
+      "explain": "Infarction begins at the subendocardium and spreads outward, so ischemic scar is subendocardial or transmural and confined to a coronary territory. Non-ischemic lesions occupy the midwall or epicardial layers and may cross territories. Note that the absence of scar does not exclude coronary disease, as even three-vessel disease with good collaterals can show no LGE.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old man has 2 years of progressive dyspnea and no history of chest pain. Coronary angiography is normal. Cardiac MRI shows a dilated left ventricle with thin walls, a reduced ejection fraction, a dilated left atrium and a linear midwall stripe of late enhancement in the septum. What is the most likely diagnosis?",
+      "options": [
+        "Dilated cardiomyopathy",
+        "Prior anteroseptal infarction",
+        "Cardiac amyloidosis",
+        "Hypertrophic cardiomyopathy",
+        "Left ventricular non-compaction"
+      ],
+      "answer": 0,
+      "explain": "Dilated, thin-walled ventricles with midwall septal LGE are typical of dilated cardiomyopathy; about a third of patients with DCM have midwall LGE, which predicts a worse outcome. Infarct scar would be subendocardial or transmural in a coronary territory. Non-compaction would show prominent apical and lateral trabeculations over a thin compact layer.",
+      "ref": "s18"
+    },
+    {
+      "kind": "management",
+      "stem": "A 68-year-old woman develops chest pain and a positive troponin the day after her husband's funeral. Coronary angiography is normal. Cardiac MRI shows apical ballooning with apical edema on T2-weighted images and no late gadolinium enhancement. What is the most appropriate next step?",
+      "options": [
+        "Follow-up imaging in weeks to confirm normal wall motion",
+        "Transesophageal echocardiography for an embolic source",
+        "Endomyocardial biopsy",
+        "Repeat coronary angiography within 48 hours",
+        "Implantable cardioverter-defibrillator"
+      ],
+      "answer": 0,
+      "explain": "Apical ballooning after emotional stress in a postmenopausal woman, with edema but no apical infarct scar, is Takotsubo cardiomyopathy; the absence of LGE despite the large wall motion abnormality is the key. The diagnosis is confirmed when wall motion normalizes on follow-up within weeks. A search for an embolic source is reserved for patients with infarct-type LGE and normal coronaries.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 24-year-old man has chest pain and a positive troponin a week after a flu-like illness. Coronary angiography is normal and viral myocarditis is suspected. When should cardiac MRI ideally be performed to detect myocardial edema?",
+      "options": [
+        "As soon as the patient is clinically stable",
+        "At 4 to 6 weeks",
+        "At 3 months",
+        "At 6 months"
+      ],
+      "answer": 0,
+      "fixed": true,
+      "explain": "Myocardial edema in myocarditis is transient and fades about 2 to 3 weeks after presentation, so CMR should be done early, once the patient is stable. The corresponding epicardial or patchy LGE lesions, typically in the lateral wall, persist longer but slowly shrink, so a late study can miss the acute picture.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 41-year-old woman has unexplained left ventricular hypertrophy. Her brother had the same condition and was treated with enzyme replacement therapy. Cardiac MRI shows midwall late gadolinium enhancement in the basal inferolateral (posterolateral) wall. What is the most likely diagnosis?",
+      "options": [
+        "Fabry disease",
+        "Hypertrophic cardiomyopathy",
+        "Cardiac amyloidosis",
+        "Cardiac sarcoidosis",
+        "Hypertensive heart disease"
+      ],
+      "answer": 0,
+      "explain": "Anderson-Fabry disease is an X-linked deficiency of galactosidase activity with storage in the myocardium, causing LVH; LGE characteristically involves the posterolateral (basal inferolateral) wall. Although X-linked, female carriers can be affected. Hypertrophic cardiomyopathy more often shows patchy LGE in the hypertrophied septum and RV insertion points.",
+      "ref": "s16"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old man has left ventricular hypertrophy on cardiac MRI. Which feature most favors hypertrophic cardiomyopathy over hypertensive heart disease?",
+      "options": [
+        "Asymmetric, septal-predominant hypertrophy",
+        "Symmetric hypertrophy of septum and lateral wall",
+        "Preserved systolic function",
+        "Dilated left atrium",
+        "Intramural late enhancement"
+      ],
+      "answer": 0,
+      "explain": "Hypertrophic cardiomyopathy is usually asymmetric and most pronounced in the septum, with or without outflow tract obstruction. Long-standing hypertension typically causes symmetric hypertrophy of the septum and lateral wall. Preserved systolic function, left atrial dilation from diastolic dysfunction and intramural LGE occur in both, so they do not discriminate.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old woman with progressive dyspnea has cardiac MRI showing a dilated right ventricle, enlarged right atrium, tricuspid regurgitation and a dilated pulmonary artery. Where is late gadolinium enhancement most characteristic in this condition?",
+      "options": [
+        "Right ventricular insertion points",
+        "Diffuse right ventricular free wall",
+        "Left ventricular subendocardium",
+        "Left ventricular lateral epicardium",
+        "Left atrial wall"
+      ],
+      "answer": 0,
+      "explain": "These are markers of pulmonary arterial hypertension, in which focal LGE at the anterior and inferior RV insertion points reflects stress where the pressure-loaded RV joins the septum. If pulmonary hypertension is excluded, an intracardiac shunt should be sought by comparing aortic and pulmonary flow (Qp/Qs).",
+      "ref": "s22"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 35-year-old man has a dilated right ventricle on cardiac MRI, and arrhythmogenic right ventricular cardiomyopathy is being considered. Which finding argues most against ARVC as the explanation?",
+      "options": [
+        "Severe tricuspid regurgitation",
+        "Regional right ventricular dyskinesia",
+        "Reduced right ventricular ejection fraction",
+        "Ventricular tachycardia",
+        "Left ventricular involvement"
+      ],
+      "answer": 0,
+      "explain": "ARVC typically presents with ventricular arrhythmias rather than heart failure, and shows a dilated RV with reduced RVEF and regional akinesia or dyskinesia; the LV may also be involved. Severe tricuspid regurgitation is not a typical feature and suggests another cause of RV enlargement, such as primary valve disease. ARVC is never diagnosed by CMR alone but by combining imaging, ECG and history.",
+      "ref": "s21"
+    },
+    {
+      "kind": "physics",
+      "stem": "On late gadolinium enhancement images, a bright focus is seen along the epicardial surface of the right ventricle. It is also bright on cine and on pre-contrast T1-weighted spin echo images. What is it most likely to be, and how is it confirmed?",
+      "options": [
+        "Fat; confirm with fat suppression",
+        "Fibrosis; confirm with a later LGE acquisition",
+        "Edema; confirm with T2-weighted imaging",
+        "Thrombus; confirm with first-pass perfusion",
+        "Slow flow; confirm with phase-contrast imaging"
+      ],
+      "answer": 0,
+      "explain": "Fat is bright on LGE, cine and pre-contrast T1-weighted images, whereas true enhancement is bright only after contrast. Dedicated fat suppression confirms it. Comparing with cine at the same position also shows whether a questionable LGE focus lies within the myocardium or outside it, for example in the lumen, pericardial fat or fluid.",
+      "ref": "s7"
+    }
+  ]
+}

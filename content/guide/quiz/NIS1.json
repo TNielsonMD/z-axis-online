@@ -1,0 +1,305 @@
+{
+  "slot": "NIS1",
+  "questions": [
+    {
+      "id": "NIS1-001",
+      "kind": "concept",
+      "topic": "Professionalism",
+      "stem": "The American Board of Internal Medicine (ABIM) Physician Charter lists ten professional responsibilities. Which three fundamental principles of medical professionalism do they support?",
+      "options": [
+        "Primacy of patient welfare, patient autonomy, and social justice",
+        "Beneficence, nonmaleficence, and physician autonomy",
+        "Professional competence, honesty with patients, and confidentiality",
+        "Patient welfare, cost containment, and professional self-regulation"
+      ],
+      "answer": 0,
+      "explain": "The Charter's three fundamental principles are primacy of patient welfare, patient autonomy, and social justice. Professional competence, honesty, and confidentiality are among the ten professional responsibilities that support those principles, not the principles themselves.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-002",
+      "kind": "pitfall",
+      "topic": "Professionalism",
+      "stem": "A well-informed patient insists on a whole-body CT for which there is no clinical indication, saying that patients have the right to decide their own care. According to the ABIM Charter's principle of patient autonomy, how should the radiologist view this request?",
+      "options": [
+        "Patients’ decisions are paramount, so the study should be performed",
+        "Autonomy obliges the study if the patient pays for it personally",
+        "The request should be decided by administration under social justice",
+        "Autonomy does not extend to demands for inappropriate care"
+      ],
+      "answer": 3,
+      "explain": "Under the principle of patient autonomy, patients' decisions about their care are paramount only as long as they are in keeping with ethical practice and do not lead to demands for inappropriate care. Reading autonomy as an unconditional right to any requested test is the common misconception; paying out of pocket does not change that limit.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-003",
+      "kind": "scenario",
+      "topic": "Professionalism",
+      "stem": "To raise throughput, a hospital administrator pressures the radiology department to shorten MRI protocols beyond the point where diagnostic quality is preserved. Which principle of the ABIM Charter states that the physician-patient relationship must not be compromised by market forces, societal pressures, or administrative exigencies?",
+      "options": [
+        "Social justice",
+        "Primacy of patient welfare",
+        "Patient autonomy",
+        "Commitment to scientific knowledge"
+      ],
+      "answer": 1,
+      "explain": "The principle of primacy of patient welfare requires physicians to be dedicated to serving the interest of the patient and states that trust in the physician-patient relationship must not be compromised by market forces, societal pressures, or administrative exigencies. Social justice concerns fair distribution of healthcare resources and eliminating discrimination, not resisting administrative pressure on an individual patient's care.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-004",
+      "kind": "concept",
+      "topic": "Professionalism",
+      "stem": "Which fundamental principle of the ABIM Charter calls on the medical profession to promote the fair distribution of healthcare resources and on physicians to work actively to eliminate discrimination in healthcare?",
+      "options": [
+        "Principle of social justice",
+        "Principle of patient autonomy",
+        "Principle of primacy of patient welfare",
+        "Commitment to professional competence"
+      ],
+      "answer": 0,
+      "explain": "The principle of social justice states that the profession must promote the fair distribution of healthcare resources and that physicians should work actively to eliminate discrimination in healthcare. Primacy of patient welfare focuses on serving the individual patient's interest and protecting trust, not on distribution of resources across society.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-005",
+      "kind": "management",
+      "topic": "Professionalism",
+      "stem": "A radiologist realizes that she overlooked a lung nodule on a chest CT 1 year ago; the patient has now presented with a larger, more advanced tumor. According to the ABIM Charter's commitment to honesty with patients, what is the appropriate course?",
+      "options": [
+        "Disclose the error only if the patient asks directly about the prior study",
+        "Add an addendum to the old report without informing the patient",
+        "Avoid disclosure because the outcome cannot now be changed",
+        "Communicate the error promptly to the patient and report it for analysis"
+      ],
+      "answer": 3,
+      "explain": "The commitment to honesty with patients states that medical errors should be communicated promptly to patients whenever injury has occurred, and that physicians should be committed to reporting and analyzing mistakes to develop prevention and improvement strategies. Quietly amending the record without telling the patient fails both parts of that commitment.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-006",
+      "kind": "concept",
+      "topic": "Professionalism",
+      "stem": "Under the ABIM Charter's commitment to patient confidentiality, which circumstance is given as one in which considerations of public interest may override the commitment?",
+      "options": [
+        "When a family member requests the results",
+        "When patients endanger others",
+        "When an insurer needs records to speed payment",
+        "When the information is stored electronically"
+      ],
+      "answer": 1,
+      "explain": "The Charter says physicians are responsible for safeguarding patient information, but considerations of public interest may occasionally override this commitment, such as when patients endanger others. Widespread use of electronic information systems makes the commitment more pressing, not less binding.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-007",
+      "kind": "scenario",
+      "topic": "Professionalism",
+      "stem": "A radiologist who performs a patient's ongoing image-guided treatments asks the patient, a real estate agent, to arrange a below-market sale of a property to him, citing their close relationship. Which ABIM Charter commitment does this most directly violate?",
+      "options": [
+        "Commitment to maintaining trust by managing conflicts of interest",
+        "Commitment to a just distribution of finite resources",
+        "Commitment to improving access to care",
+        "Commitment to maintaining appropriate relations with patients"
+      ],
+      "answer": 3,
+      "explain": "Given the inherent vulnerability and dependency of patients, the commitment to maintaining appropriate relations with patients says physicians should never exploit patients for sexual advantage, personal financial gain, or other private purpose. The conflict-of-interest commitment addresses private gain mainly through interactions with for-profit companies and industry relationships, not exploitation of a patient.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-008",
+      "kind": "scenario",
+      "topic": "Professionalism",
+      "stem": "A radiology department works with hospitals and payers to develop evidence-based guidelines that eliminate superfluous follow-up imaging, aiming to reduce patient exposure to harm, decrease health expenses, and free capacity for patients who need studies. Which ABIM Charter commitment does this effort best illustrate?",
+      "options": [
+        "Commitment to improving access to care",
+        "Commitment to a just distribution of finite resources",
+        "Commitment to maintaining trust by managing conflicts of interest",
+        "Commitment to professional competence"
+      ],
+      "answer": 1,
+      "explain": "The commitment to a just distribution of finite resources asks physicians to work with other physicians, hospitals, and payers to develop evidence-based guidelines, including scrupulous avoidance of superfluous tests and procedures to reduce harm, decrease expenses, and improve access for those who need them. Improving access to care is about reducing barriers to equitable healthcare (education, laws, finances, geography, discrimination), not cutting unnecessary tests.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-009",
+      "kind": "scenario",
+      "topic": "Professionalism",
+      "stem": "A radiologist who serves on a national committee writing therapeutic guidelines for a contrast agent also receives consulting fees from the agent's manufacturer. What does the ABIM Charter expect of her?",
+      "options": [
+        "Recognize, disclose to the public, and deal with the conflict of interest",
+        "Disclose the relationship privately to the committee chair and continue serving",
+        "No action, provided the guideline itself is evidence-based",
+        "Step down from consulting only if the guideline favors the agent"
+      ],
+      "answer": 0,
+      "explain": "Physicians have an obligation to recognize, disclose to the general public, and deal with conflicts of interest, and industry relationships should be disclosed especially when physicians write editorials or therapeutic guidelines. A private disclosure to a single colleague does not meet the expectation of disclosure to the general public.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-010",
+      "kind": "concept",
+      "topic": "Professionalism",
+      "stem": "Participating in self-regulation, including remediation and discipline of members who have failed to meet professional standards, and accepting external scrutiny of professional performance fall under which ABIM Charter commitment?",
+      "options": [
+        "Commitment to improving quality of care",
+        "Commitment to professional responsibilities",
+        "Commitment to scientific knowledge",
+        "Commitment to maintaining trust by managing conflicts of interest"
+      ],
+      "answer": 1,
+      "explain": "The commitment to professional responsibilities covers individual and collective obligations to work collaboratively, be respectful of one another, and participate in self-regulation, including remediation and discipline, as well as internal assessment and acceptance of external scrutiny. Improving quality of care centers on working with other professionals to reduce errors and optimize outcomes.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-011",
+      "kind": "numbers",
+      "topic": "Professionalism",
+      "stem": "How are the elements of the ABIM Physician Charter organized?",
+      "options": [
+        "Thirteen professional responsibilities supporting three fundamental principles",
+        "Six professional responsibilities supporting ten fundamental principles",
+        "Ten professional responsibilities supporting three fundamental principles",
+        "Ten professional responsibilities supporting six fundamental principles"
+      ],
+      "answer": 2,
+      "explain": "The Charter specifies ten professional responsibilities that support three fundamental principles (primacy of patient welfare, patient autonomy, and social justice). Thirteen is the number of radiology-specific ethical principles listed from the ACR, which is a separate list.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "NIS1-012",
+      "kind": "scenario",
+      "topic": "Radiology Ethics",
+      "stem": "A practice's overnight studies are interpreted by an outside teleradiologist. To simplify workflow, a group partner signs those reports under his own name the next morning, without any indication of who rendered the interpretations. How should this practice be regarded under the ACR Code of Ethics?",
+      "options": [
+        "Acceptable, provided the partner proofreads each report before signing",
+        "Acceptable, because the group carries the liability for the reports",
+        "Unethical only if the teleradiologist lacks board certification",
+        "Unethical, because readers would believe the signer was the interpreter"
+      ],
+      "answer": 3,
+      "explain": "The ACR states that radiologists should not sign a report or claim attribution of an interpretation rendered by another physician, making the reader of the report believe the signing radiologist was the interpreter. Proofreading the text does not make the signer the interpreter, so it does not cure the misattribution.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-013",
+      "kind": "scenario",
+      "topic": "Radiology Ethics",
+      "stem": "A radiologist routinely directs his referring physicians' patients to an outpatient imaging center in which he holds an ownership stake. Which ACR ethical principle is most directly implicated?",
+      "options": [
+        "Self-referral",
+        "Undue influence",
+        "Misleading billing arrangements",
+        "Professional limitations"
+      ],
+      "answer": 0,
+      "explain": "The ACR states that referring patients to healthcare facilities in which radiologists have a financial interest is not in the best interest of patients and may violate the Rules of Ethics. Undue influence concerns the healthcare delivery system improperly influencing which studies are selected and performed, not a radiologist's own financial stake in a facility.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-014",
+      "kind": "regulation",
+      "topic": "Radiology Ethics",
+      "stem": "A plaintiff's attorney asks a radiologist to serve as an expert witness in a malpractice case and offers a fee equal to a percentage of any settlement or award. What should the radiologist do according to the ACR?",
+      "options": [
+        "Decline the fee, because pay contingent on litigation outcome is unacceptable",
+        "Accept the fee, provided the testimony is scientifically correct",
+        "Accept the fee, provided the arrangement is fully disclosed to the court in advance",
+        "Accept the fee only when testifying on behalf of the defense"
+      ],
+      "answer": 0,
+      "explain": "The ACR states that compensation contingent upon the outcome of litigation is unacceptable, and that expert testimony must be nonpartisan, scientifically correct, and clinically accurate. Accurate testimony or disclosure does not make a contingency fee acceptable, because the fee itself gives the witness a stake in the outcome.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-015",
+      "kind": "management",
+      "topic": "Radiology Ethics",
+      "stem": "A general radiologist covering a small hospital is asked to interpret a complex congenital heart MRI, an area in which she has little experience. What is the most appropriate approach under the ACR principle of professional limitations?",
+      "options": [
+        "Interpret it without voicing uncertainty to preserve the referrer’s confidence",
+        "Add a standard disclaimer to every report she issues",
+        "Seek consultation as appropriate and disclose the limitation to the referrer",
+        "Return the study unread without comment to the referrer"
+      ],
+      "answer": 2,
+      "explain": "The ACR Bylaws state that radiologists should be aware of their limitations and seek consultation in clinical situations where appropriate, and that any limitations should be appropriately disclosed to patients and referring physicians. Concealing uncertainty or returning the study without explanation fails both the consultation and the disclosure expectations.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-016",
+      "kind": "regulation",
+      "topic": "Radiology Ethics",
+      "stem": "A radiologist discovers that a colleague in her group has been billing for studies he never interpreted. According to the ACR, what is she expected to do?",
+      "options": [
+        "Confront the colleague privately and take no further action if he stops",
+        "Report the conduct only if a patient was harmed by it",
+        "Report the conduct to the appropriate governing body",
+        "Wait and raise the issue at the colleague's next credentialing review"
+      ],
+      "answer": 2,
+      "explain": "To safeguard the public and the profession against physicians deficient in moral character or professional competence, the ACR expects radiologists to report any perceived illegal or unethical conduct of medical professionals to the appropriate governing body. The obligation does not depend on patient harm and is not satisfied by a private conversation.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-017",
+      "kind": "scenario",
+      "topic": "Radiology Ethics",
+      "stem": "A hospital offers a radiology group an exclusive contract that would prohibit its radiologists from performing certain medically necessary procedures that reimburse poorly. Under the ACR Code of Ethics, which principle advises against entering this agreement?",
+      "options": [
+        "Self-referral",
+        "Misleading billing arrangements",
+        "Agreements for provision of high-quality care",
+        "Participation in quality and safety activities"
+      ],
+      "answer": 2,
+      "explain": "The ACR states that radiologists should not enter into an agreement that prohibits the provision of medically necessary care or that requires care at below acceptable standards. The misleading billing principle concerns arrangements that mislead patients or payers about the fees charged, not which services may be provided.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-018",
+      "kind": "pitfall",
+      "topic": "Radiology Ethics",
+      "stem": "A radiology fellow builds a grand rounds lecture by copying text and figures from a colleague's published review without citing it, reasoning that internal teaching talks are not publications. How does the ACR view this?",
+      "options": [
+        "Acceptable, because internal educational talks are exempt",
+        "Acceptable, because the review is freely available online to anyone",
+        "Unethical only if the lecture is later published or recorded",
+        "Unethical, because it uses others’ work without attribution"
+      ],
+      "answer": 3,
+      "explain": "The ACR states that claiming others' intellectual property as one's own is unethical, including plagiarism or the use of others' work without attribution. No exemption is given for educational settings or for freely available sources, so the fellow's reasoning is the misconception.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-019",
+      "kind": "regulation",
+      "topic": "Radiology Ethics",
+      "stem": "According to the ACR rules of ethics, which radiologists should participate in quality assurance, technology assessment, utilization review, and other policy matters that affect the quality and safety of care?",
+      "options": [
+        "Only radiologists who hold department leadership roles",
+        "Radiologists who actively interpret images",
+        "Only radiologists who practice in academic centers",
+        "Only radiologists appointed to the hospital quality committee"
+      ],
+      "answer": 1,
+      "explain": "The ACR states that radiologists who actively interpret images should participate in quality assurance, technology assessment, utilization review, and other matters of policy that affect the quality and safety of care. The expectation applies to practicing interpreters generally, not just to those in leadership or committee roles.",
+      "ref": "s1-2"
+    },
+    {
+      "id": "NIS1-020",
+      "kind": "scenario",
+      "topic": "Radiology Ethics",
+      "stem": "A private radiology practice's website states that its radiologists provide “100% accurate” interpretations and “never miss a cancer.” Which ACR ethical principle does this most directly violate?",
+      "options": [
+        "Misleading billing arrangements",
+        "Research integrity",
+        "Misleading publicizing",
+        "Undue influence"
+      ],
+      "answer": 2,
+      "explain": "The ACR states that radiologists should not publicize themselves through any medium or forum of public communication in an untruthful, misleading, or deceptive manner. The misleading billing principle concerns arrangements that mislead patients or payers about fees, not advertising claims about accuracy.",
+      "ref": "s1-2"
+    }
+  ]
+}

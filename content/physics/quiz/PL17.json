@@ -1,0 +1,170 @@
+{
+ "slot": "PL17",
+ "questions": [
+  {
+   "id": "PHY08-001",
+   "kind": "calculation",
+   "topic": "Pixel pitch",
+   "stem": "A 3-megapixel display (1536 × 2048 pixels) has a 54 cm diagonal, so its pixel pitch is about 0.21 mm. What is the highest spatial frequency it can present?",
+   "options": [
+    "About 1.2 cycles/mm",
+    "About 2.4 cycles/mm",
+    "About 4.8 cycles/mm",
+    "About 0.21 cycles/mm"
+   ],
+   "answer": 1,
+   "explain": "The display Nyquist frequency is 1/(2 × pitch) = 1/(2 × 0.21 mm) ≈ 2.4 cycles/mm, close to the roughly 2.5 cycles/mm the eye resolves at 60 cm. 4.8 cycles/mm forgets the factor of 2, and 1.2 cycles/mm divides by 2 twice.",
+   "ref": "s5-6-2-pitch"
+  },
+  {
+   "id": "PHY08-002",
+   "kind": "calculation",
+   "topic": "Ambient luminance",
+   "stem": "A display is calibrated to Lmin 0.8 and Lmax 349.8 cd/m² in a room that adds 0.2 cd/m² of reflected light. Overhead lights are switched on and the reflected (ambient) luminance rises to 2.0 cd/m². What is the new effective luminance ratio L′max/L′min?",
+   "options": [
+    "About 350",
+    "About 175",
+    "About 126",
+    "About 35"
+   ],
+   "answer": 2,
+   "explain": "L′min = 0.8 + 2.0 = 2.8 and L′max = 349.8 + 2.0 = 351.8 cd/m², so the ratio is 351.8/2.8 ≈ 126, down from 350. Ambient light adds the same amount to every level, so it hurts the dark end most; 350 ignores the ambient term.",
+   "ref": "s5-6-2-luminance"
+  },
+  {
+   "id": "PHY08-003",
+   "kind": "numbers",
+   "topic": "Display luminance",
+   "stem": "Under current ACR–AAPM recommendations, what is the minimum maximum luminance (L′max) for a display used to interpret mammograms?",
+   "options": [
+    "250 cd/m²",
+    "350 cd/m²",
+    "1,000 cd/m²",
+    "420 cd/m²"
+   ],
+   "answer": 3,
+   "explain": "Mammography displays should reach L′max of at least 420 cd/m² with L′min of at least 1.2 cd/m². 350 cd/m² is the figure for other diagnostic displays and 250 cd/m² for non-diagnostic uses.",
+   "ref": "s5-6-2-luminance"
+  },
+  {
+   "id": "PHY08-004",
+   "kind": "scenario",
+   "topic": "Ambient lighting",
+   "stem": "A radiologist reads chest radiographs in a room with open blinds and finds that subtle lung detail in the darkest areas looks washed out, although the display passed its annual test. What is the best correction?",
+   "options": [
+    "Lower the room illuminance to about 25–75 lux",
+    "Raise the display maximum luminance to 600 cd/m²",
+    "Widen the window width on every image",
+    "Install a 10-bit graphics card"
+   ],
+   "answer": 0,
+   "explain": "Reflected room light adds to every gray level and compresses contrast at the dark end; the recommended reading-room illuminance is 25–75 lux. A brighter backlight does not remove the reflected light, widening the window lowers displayed contrast, and bit depth does not address glare.",
+   "ref": "s5-6-3-ambient"
+  },
+  {
+   "id": "PHY08-005",
+   "kind": "concept",
+   "topic": "GSDF",
+   "stem": "What is the purpose of calibrating a diagnostic display to the DICOM Grayscale Standard Display Function?",
+   "options": [
+    "To raise the maximum luminance as high as the backlight allows",
+    "To make luminance a linear function of pixel value",
+    "To convert 12-bit pixel values into 8-bit values by windowing",
+    "To make equal pixel-value steps appear as equal contrast steps across the gray scale"
+   ],
+   "answer": 3,
+   "explain": "The GSDF assigns each gray level a luminance spaced in just noticeable differences, so a given pixel difference is equally visible in dark and bright regions and images look the same on every calibrated display. A linear luminance scale would lose contrast in the dark, and windowing is a separate lookup-table step.",
+   "ref": "s5-6-2-gsdf"
+  },
+  {
+   "id": "PHY08-006",
+   "kind": "scenario",
+   "topic": "Mammography display",
+   "stem": "A digital mammogram of about 3,300 × 4,100 pixels is displayed whole ('fit to screen') on a 5-megapixel display. What should the radiologist do to search reliably for fine calcifications?",
+   "options": [
+    "Review the image at full resolution (one image pixel per display pixel) by zooming and panning",
+    "Move closer to the screen while keeping the whole-image view",
+    "Raise the window width so calcifications stand out",
+    "Switch to a 3-megapixel display, which has a coarser pixel pitch"
+   ],
+   "answer": 0,
+   "explain": "A 5 MP display holds only about 38% of such an image at full resolution, so the whole-image view is minified about 1.6-fold and fine calcifications can be averaged away. Zooming to 1:1 restores the acquired detail; leaning in cannot recover pixels that were never displayed, and a coarser display makes it worse.",
+   "ref": "s5-6-2-pitch"
+  },
+  {
+   "id": "PHY08-007",
+   "kind": "regulation",
+   "topic": "Display QC",
+   "stem": "According to the 2024 ACR–AAPM display standard, which display QC task should a trained user perform at least quarterly?",
+   "options": [
+    "Measuring the luminance response at 18 gray levels with an external photometer",
+    "Visual review of a test pattern such as TG18-QC or TG270-sQC",
+    "Quantitative measurement of luminance uniformity",
+    "Cross-checking the built-in sensor against an external meter"
+   ],
+   "answer": 1,
+   "explain": "Visual test-pattern and uniform-field review is the at-least-quarterly user task. Luminance response measurements are annual physicist tests, uniformity is measured at setup, and the built-in sensor is cross-checked about every 10,000 backlight hours.",
+   "ref": "s5-6-2-qc"
+  },
+  {
+   "id": "PHY08-008",
+   "kind": "scenario",
+   "topic": "Viewing angle",
+   "stem": "At a four-display workstation, a radiologist notices that faint low-density detail is hard to see on the far-right display, which faces straight ahead and is viewed obliquely, but looks normal when the display is turned toward her. Why?",
+   "options": [
+    "The far display has a larger pixel pitch",
+    "The far display is out of GSDF calibration",
+    "Viewing distance has exceeded the eye's acuity limit",
+    "Viewing an LCD off axis raises its dark levels and lowers its bright levels, shrinking the luminance ratio"
+   ],
+   "answer": 3,
+   "explain": "LCD luminance depends on viewing direction; off axis the luminance ratio shrinks and the calibrated response no longer holds, so the defect disappears when the display is angled toward the viewer. Pixel pitch and calibration do not change with the display's orientation.",
+   "ref": "s5-6-3-angle"
+  },
+  {
+   "id": "PHY08-009",
+   "kind": "calculation",
+   "topic": "Rose model",
+   "stem": "In a quantum-limited image, a 2 mm disk of a certain contrast is just at the detection threshold. By what factor must the dose (photon fluence) increase for a 1 mm disk of the same contrast to be equally detectable?",
+   "options": [
+    "2",
+    "√2",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "For quantum noise SNR ∝ C × d × √(fluence). Halving d halves SNR, so √(fluence) must double, which means four times the fluence. A factor of 2 forgets the square root.",
+   "ref": "s5-7-1"
+  },
+  {
+   "id": "PHY08-010",
+   "kind": "scenario",
+   "topic": "Conspicuity",
+   "stem": "A CT protocol's tube current–time product is cut from 90 to 10 mAs and image noise rises markedly. Which finding is most likely to be missed at the lower dose?",
+   "options": [
+    "A 1 cm liver lesion differing from liver by 10 HU",
+    "A segmental pulmonary embolus in a well-enhanced artery",
+    "A densely calcified granuloma",
+    "A large pneumothorax"
+   ],
+   "answer": 0,
+   "explain": "Small, low-contrast objects lose detectability first when noise rises, because SNR scales with contrast times size. An embolus inside bright contrast, a calcification and a large pneumothorax are high-contrast or large and survive heavy noise.",
+   "ref": "s5-7-1"
+  },
+  {
+   "id": "PHY08-011",
+   "kind": "scenario",
+   "topic": "Perceptual errors",
+   "stem": "Eye-tracking shows that a radiologist dwelt on a 9 mm lung nodule for over a second. Asked later, she recalls the opacity but thought it was an end-on vessel, so she did not report it. How is this miss classified?",
+   "options": [
+    "Search error",
+    "Decision error",
+    "Recognition error",
+    "Satisfaction of search"
+   ],
+   "answer": 1,
+   "explain": "The lesion was fixated and noticed but judged normal, which is a decision error. A search error means the eye never fixated the lesion; a recognition error means it was fixated but not noticed.",
+   "ref": "s5-7-1"
+  }
+ ]
+}

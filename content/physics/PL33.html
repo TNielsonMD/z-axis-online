@@ -1,0 +1,77 @@
+<!--title: Sharpness, contrast, noise and the exposure index-->
+<section><h2 id="s8-3-1-1">Sharpness: three blurs at once</h2>
+<p>Lessons 29–32 built the radiography system and used it. The last three radiography lessons ask what limits the picture, what goes wrong with it and what it costs in dose. Nearly every exam question here is a trade: the setting that sharpens the image usually adds noise or dose somewhere else.</p>
+<p>A radiograph is described by its sharpness, its contrast sensitivity and its noise, plus time, because anything that moves is smeared (Lesson 34). Sharpness comes first. Three blurs act at once: the focal spot, the detector and motion. They add roughly in quadrature (the total is about the square root of the sum of the squares), so the largest one dominates and shrinking a small one buys almost nothing.</p>
+
+<h3 id="s8-3-1-1-1">Focal spot and geometric blur</h3>
+<p>A real focal spot has width, so each edge of an object casts a partial shadow called the <strong>penumbra</strong> (<a class="xref" href="#x-phy16-d1">Figure 33.1</a>). Its width at the detector is U = f × OID/SOD = f × (M − 1), where f is the effective focal spot size, OID is the object-to-image distance, SOD is the source-to-object distance and M is the magnification. The denominator is SOD, not SID, and dividing by the SID is the standard wrong answer.</p>
+<p>Take a 1.2 mm spot at 100 cm SID. A structure 10 cm above the detector has an SOD of 90 cm, so U = 1.2 × 10/90 ≈ 0.13 mm, and the 0.6 mm small spot halves that. Move the structure to 25 cm from the detector (SOD 75 cm) and the large-spot blur rises to 1.2 × 25/75 = 0.4 mm.</p>
+<p>The small spot is not free. It concentrates heat, so the tube accepts less mA and the exposure has to be longer, which invites motion. Use the small spot for thin, still, detailed anatomy, and the large spot when output and short times matter.</p>
+
+<figure class="fig" id="x-phy16-d1"><img src="/physics/img/PHY16-d1.svg" width="780" height="540" alt="Diagram of rays from the two edges of a focal spot passing the edges of an object and forming an umbra and penumbra on the detector, with SID, SOD and OID marked"><figcaption><b class="cap-label">Figure 33.1.</b> <span class="cap-p"><strong>Where geometric blur comes from.</strong> Rays from opposite edges of the focal spot pass each object edge at different angles, so the edge becomes a ramp of width U. The ramp grows with focal spot size and with OID/SOD.</span></figcaption></figure>
+
+<h3 id="s8-3-1-1-2">Detector blur</h3>
+<p>The detector samples the image on a grid of pitch p. The highest spatial frequency it can record without aliasing is the <strong>Nyquist frequency</strong>, 1/(2p). That is 2.5 lp/mm for 200 µm elements and about 3.6 lp/mm for 139 µm elements.</p>
+<p>The conversion layer adds its own spread. In an indirect detector the light diverges inside the scintillator, and needle-structured cesium iodide channels it better than powdered gadolinium oxysulfide. A thicker phosphor absorbs more x-rays, which lowers noise, but it blurs more. Direct selenium drifts the charge straight down an electric field, so its blur is close to the element size. CR adds laser scatter in the plate.</p>
+<p>The tested point is that more dose lowers noise but never raises limiting resolution. Doubling the mAs to show a hairline fracture raises SNR by √2, so relative noise falls to 0.71 of its value (about 29% lower). Limiting resolution is unchanged, because it is set by element pitch and detector spread.</p>
+
+<h3 id="s8-3-1-1-3">Magnification</h3>
+<p>Magnification is M = SID/SOD. Magnifying enlarges the object relative to the detector elements, so detector blur measured in the object shrinks as 1/M, while focal spot blur grows with (M − 1). <a class="xref" href="#x-phy16-d2">Figure 33.2</a> shows the result. With a 0.3 mm spot, modest magnification sharpens the image. With a 1.2 mm spot, any magnification makes it worse. At 1.5× a 0.3 mm spot gives 0.15 mm of blur at the detector and a 1.2 mm spot gives 0.6 mm, which is why a neonatal airway magnification view needs the smallest spot.</p>
+
+<figure class="fig" id="x-phy16-d2"><img src="/physics/img/PHY16-d2.svg" width="760" height="470" alt="Graph of total blur in the object plane against magnification from 1 to 2 for focal spots of 0.3 and 1.2 millimetres, with a dashed curve for detector blur alone"><figcaption><b class="cap-label">Figure 33.2.</b> <span class="cap-p"><strong>Magnification helps only with a small focal spot.</strong> The 0.3 mm spot (blue) reaches a shallow minimum near M ≈ 1.4, while the 1.2 mm spot (red) worsens steadily. The values are illustrative, with blurs added in quadrature.</span></figcaption></figure>
+
+<p>Unequal magnification of structures at different depths is <strong>distortion</strong>. On a portable AP chest at 100 cm with the center of the heart 15 cm from the detector, M = 100/(100 − 15) ≈ 1.18. On a PA chest at 180 cm with the heart 8 cm away, M ≈ 1.05. The same heart therefore looks larger on the portable image.</p>
+<p>Lengthening the SID lowers both magnification and focal spot blur. Under AEC it needs more mAs, but the skin is farther from the source, so entrance air kerma falls slightly and noise is unchanged.</p>
+<p class="callout"><strong>What they ask.</strong> Focal spot blur = f × OID/SOD. A small focal spot, the part against the detector and a long SID all sharpen the image. Magnification views need the small (about 0.3 mm) spot, because focal spot blur f × (M − 1) dominates. More mAs only lowers noise, and kV changes contrast and dose.</p>
+</section>
+
+<section><h2 id="s8-3-1-2">Low-contrast detectability</h2>
+<p>Whether you can see a faint lesion depends on its contrast-to-noise ratio (CNR) and its size, not on pixel size. A larger lesion integrates more photons, so it can be seen at lower contrast, and small, faint objects disappear first as dose falls (contrast-detail analysis and the Rose model, Lessons 14 and 18). Anything that lowers contrast (high kV, scatter) or raises noise (low detector dose) costs low-contrast detectability.</p>
+
+<h3 id="s8-3-1-2-1">Subject and image contrast</h3>
+<p><strong>Subject contrast</strong> is the difference in transmission between a structure and its surroundings. It is set by thickness, density, atomic number and beam energy. Lower kV raises photoelectric absorption, which rises steeply with atomic number, so bone, calcium and iodine stand out. Higher kV flattens contrast but lowers patient dose for the same detector signal. Subject contrast does not depend on mAs.</p>
+<p><strong>Image contrast</strong> in a digital system is set mainly by the processing look-up table, so brightness no longer reveals exposure. Windowing can stretch contrast, but it cannot improve CNR, because it scales signal and noise together.</p>
+
+<h3 id="s8-3-1-2-2">Collimation and scatter</h3>
+<p>Scatter reduces contrast by the factor 1/(1 + SPR), where SPR is the scatter-to-primary ratio. If an abdomen without a grid has an SPR of 3, contrast falls to 25%, and a grid that brings the SPR down to 0.5 restores 67%. A lateral lumbar spine with an SPR of 4 keeps 1/5, or 20%. The tempting wrong answer uses 1/SPR.</p>
+<p>Scatter also adds noise without signal, so it lowers CNR even after the display restores the contrast. It grows with the irradiated volume, so tight collimation is the cheapest control, and it lowers dose as well. Grids were covered in Lesson 32. Software scatter correction (a “virtual grid”) restores contrast in processing, but the scatter's noise stays.</p>
+<p class="callout"><strong>What they ask.</strong> With scatter, contrast is 1/(1 + SPR) of its scatter-free value. Collimate first, then add a grid. Windowing and software scatter correction change the displayed contrast but not the CNR.</p>
+</section>
+
+<section><h2 id="s8-3-1-3">Noise and SNR</h2>
+<p>X-ray photons arrive by Poisson statistics. N counts have a standard deviation of √N, so SNR = √N. Because N is proportional to detector air kerma, <strong>SNR ∝ √(detector air kerma)</strong>. Doubling the mAs raises SNR by √2 (41%), and halving the noise takes four times the dose. Going from 5 mAs to 20 mAs at the same kV quadruples the detector air kerma, so SNR doubles. A detector with a higher DQE (Lesson 14) reaches the same SNR with less dose.</p>
+
+<h3 id="s8-3-1-3-1">Exposure index and deviation index</h3>
+<p>Every digital system reports an <strong>exposure index (EI)</strong>, which is an estimate of the detector air kerma in the region of interest. IEC 62494-1 defines EI = 100 × K, with K in µGy in a standard beam (RQA5, about 70 kV with 21 mm of added aluminum). An EI of 250 means about 2.5 µGy at the detector, and EI doubles when exposure doubles.</p>
+<p>Each view has a target chosen by the site, EI<sub>T</sub>, and the <strong>deviation index</strong> compares the image with it: DI = 10 × log<sub>10</sub>(EI/EI<sub>T</sub>). With EI<sub>T</sub> = 300, an EI of 600 gives DI = +3.0, which is double the target. An EI of 240 gives DI ≈ −1.0, which is 20% under. One DI unit is about a 26% change in detector exposure, +3 is double and −3 is half (<a class="xref" href="#x-phy16-d4">Figure 33.3</a>).</p>
+<p>AAPM TG-116 attached actions to the number. Below −3, repeat the image. Between −1 and −3, consult the radiologist before repeating. Above +1 the image is overexposed, and it is repeated only if the anatomy is saturated.</p>
+<p>An underexposed digital image is noisy, so somebody notices. An overexposed one looks better, so nobody complains, and the index is the only evidence (dose creep, Lesson 34).</p>
+
+<figure class="fig" id="x-phy16-d4"><img src="/physics/img/PHY16-d4.svg" width="840" height="390" alt="Scale of deviation index from minus 4 to plus 4 with colored action bands, the matching exposure ratio and relative quantum noise for each step"><figcaption><b class="cap-label">Figure 33.3.</b> <span class="cap-p"><strong>Reading the deviation index.</strong> One DI unit is about a 26% change in detector exposure, and three units is a factor of two. Underexposure shows as noise, whereas overexposure looks good and must be caught by the number. The bands are from AAPM TG-116.</span></figcaption></figure>
+
+<p class="lowyield"><strong>Low-yield, read once.</strong> Legacy vendor indices differ from the IEC index and, naturally, from each other: the Fuji S number falls as exposure rises, and the Carestream EI rises by 300 per doubling. Real DIs also scatter widely. AAPM TG-232 found standard deviations of 1.3–3.6 and advised site-specific limits.</p>
+<p class="callout"><strong>What they ask.</strong> EI is proportional to detector air kerma, and DI = 10 log<sub>10</sub>(EI/EI<sub>T</sub>). DI +1 is about 26% over, +3 is double and −3 is half, and below −3 is a repeat. A target of 400 with an EI of 800 gives DI = 10 × log<sub>10</sub>(800/400) = +3.0.</p>
+
+<h3 id="s8-3-1-3-2">Quantum, electronic, structured and anatomical noise</h3>
+<p>For each kind of noise, ask whether more dose would fix it. <strong>Quantum noise</strong> (mottle) dominates a well-exposed image, and only more photons reduce it. <strong>Electronic noise</strong> from amplifiers and dark current is independent of exposure, so it matters at very low detector doses, as in neonates.</p>
+<p><strong>Structured noise</strong> is a fixed pattern caused by gain differences and phosphor grain. Flat-field correction removes most of it, but because it scales with signal it can limit high-exposure images. <strong>Anatomical noise</strong> is overlapping normal anatomy. It often limits nodule detection more than quantum noise does, and dose does nothing for it.</p>
+</section>
+
+<section><h2 id="pl33-key">If you remember nothing else</h2>
+<ul>
+<li>Focal spot blur is U = f × OID/SOD = f × (M − 1), so a small spot, the part against the detector and a long SID all sharpen the image.</li>
+<li>Magnification (M = SID/SOD) shrinks detector blur but grows focal spot blur, so magnification views need a spot of about 0.3 mm.</li>
+<li>Detector resolution is limited by element pitch (Nyquist = 1/(2p)) and conversion-layer spread, and more dose never improves it.</li>
+<li>Scatter cuts contrast to 1/(1 + SPR) of its value and adds noise, so collimate first and then use a grid.</li>
+<li>SNR is proportional to the square root of detector air kerma, so halving the noise costs four times the dose.</li>
+<li>EI = 100 × detector air kerma in µGy and DI = 10 log<sub>10</sub>(EI/EI<sub>T</sub>), so +3 is double the target and −3 is half.</li>
+<li>TG-116 says to repeat below −3, to ask the radiologist between −1 and −3, and to repeat an overexposed image only if anatomy is saturated.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl33-refs">Sources</h2>
+<ol>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li>International Electrotechnical Commission. IEC 62494-1:2008, Medical electrical equipment – Exposure index of digital X-ray imaging systems – Part 1: Definitions and requirements for general radiography. https://webstore.iec.ch/en/publication/7107</li>
+<li>Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. doi:10.1118/1.3121505</li>
+<li>Dave JK, Jones AK, Fisher R, et al. Current state of practice regarding digital radiography exposure indicators and deviation indices: report of AAPM Imaging Physics Committee Task Group 232. Med Phys 2018;45(11). doi:10.1002/mp.13212</li>
+</ol></section>

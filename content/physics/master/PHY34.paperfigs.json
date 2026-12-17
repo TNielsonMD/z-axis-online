@@ -1,0 +1,4 @@
+[
+  { "file": "PHY34-p1", "pdf": "tsai-et-al-2015-a-practical-guide-to-mr-imaging-safety-what-radiologists-need-to-know.pdf", "page": 3, "figure": "Figure 1", "panels": "all", "crop": [0.449, 0.061, 0.883, 0.310], "note": "5 G and 100 G lines marked on the floor around an actively shielded 1.5 T magnet" },
+  { "file": "PHY34-p2", "pdf": "tsai-et-al-2015-a-practical-guide-to-mr-imaging-safety-what-radiologists-need-to-know.pdf", "page": 6, "figure": "Figure 2", "panels": "a and b", "crop": [0.116, 0.061, 0.672, 0.342], "note": "third-degree calf burn from contact with a coil cable, and the type of phased-array coil involved" }
+]

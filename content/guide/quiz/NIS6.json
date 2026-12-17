@@ -1,0 +1,365 @@
+{
+  "slot": "NIS6",
+  "questions": [
+    {
+      "id": "NIS6-001",
+      "kind": "concept",
+      "topic": "Standards",
+      "stem": "Where is information about the patient, exam, series, imaging facility, and scanner stored within a DICOM image?",
+      "options": [
+        "In the pixel data, encoded as burned-in text on each image",
+        "In the DICOM header, as separately identified metadata fields",
+        "In an accompanying HL7 message sent with each image",
+        "In the RIS only, linked to each image by its accession number"
+      ],
+      "answer": 1,
+      "explain": "The DICOM standard covers both pixel data and metadata. The metadata in the DICOM header holds image, series, exam, patient, facility, and scanner information in separate fields, each with a unique identifier so it can be queried directly. HL7 handles nonimage data exchange between systems.",
+      "ref": "s6-1-dicom"
+    },
+    {
+      "id": "NIS6-002",
+      "kind": "regulation",
+      "topic": "Standards",
+      "stem": "Before buying a new ultrasound unit, a hospital’s PACS team needs to know exactly how the vendor implements DICOM, including any vendor-defined private data elements. What should the vendor provide?",
+      "options": [
+        "An HL7 FHIR implementation profile",
+        "A RadLex Playbook code mapping",
+        "A HIPAA de-identification certificate",
+        "A DICOM conformance statement"
+      ],
+      "answer": 3,
+      "explain": "To enable interoperability, vendors that implement DICOM are expected to provide customers with conformance statements detailing their use of the standard. Standard data elements must contain specific information, while private elements can be vendor defined, which is why the statement matters.",
+      "ref": "s6-1-dicom"
+    },
+    {
+      "id": "NIS6-003",
+      "kind": "concept",
+      "topic": "Standards",
+      "stem": "Which standard is generally considered the most widely implemented healthcare-related standard in the world?",
+      "options": [
+        "HL7 V2",
+        "HL7 V3",
+        "HL7 FHIR",
+        "DICOM"
+      ],
+      "answer": 0,
+      "explain": "HL7 V2, a text-based messaging standard, is considered the most widely implemented healthcare-related standard worldwide. HL7 V3 is more human-readable but less widely adopted because of its complexity, and the newer FHIR standard uses internet transactions to exchange data.",
+      "ref": "s6-1-hl7"
+    },
+    {
+      "id": "NIS6-004",
+      "kind": "scenario",
+      "topic": "Standards",
+      "stem": "A health system that merged three hospitals finds that the same exam is named differently at each site. Which resource defines standard imaging exam names, descriptions, and codes?",
+      "options": [
+        "The DICOM Modality Work List",
+        "The ICD-10 classification",
+        "The RadLex Playbook",
+        "The HL7 V2 standard"
+      ],
+      "answer": 2,
+      "explain": "The RadLex Playbook, a special portion of the RadLex ontology, defines standard imaging exam names, descriptions, and codes, and has been merged with LOINC. ICD-10 codes diagnoses, and the Modality Work List carries order information to the modality.",
+      "ref": "s6-1-ontologies"
+    },
+    {
+      "id": "NIS6-005",
+      "kind": "scenario",
+      "topic": "Reading Room",
+      "stem": "An enterprise imaging project needs one central archive for radiology and cardiology DICOM images as well as dermatology photographs and digital pathology slides. Which technology is designed for this?",
+      "options": [
+        "A radiology information system (RIS)",
+        "The PACS short-term storage cache",
+        "A vendor-neutral archive (VNA)",
+        "The DICOM Modality Work List"
+      ],
+      "answer": 2,
+      "explain": "A VNA stores data in a central archive that can support viewers for multiple types of DICOM images and non-DICOM data such as photographs and pathology slides; enterprise imaging relies heavily on it. A major challenge is formatting the metadata that accompanies non-DICOM images.",
+      "ref": "s6-2-vna"
+    },
+    {
+      "id": "NIS6-006",
+      "kind": "regulation",
+      "topic": "Reading Room",
+      "stem": "A department is redesigning its reading rooms. What ambient lighting range does the ACR-AAPM-SIIM technical standard recommend?",
+      "options": [
+        "25 to 50 lux",
+        "5 to 10 lux",
+        "100 to 150 lux",
+        "300 to 500 lux"
+      ],
+      "answer": 0,
+      "explain": "The ACR-AAPM-SIIM technical standard recommends ideal reading room ambient lighting of 25 to 50 lux, similar to standing under a street light at night in dark surroundings. Much brighter office-level lighting would degrade perceived image contrast.",
+      "ref": "s6-2-image-displays"
+    },
+    {
+      "id": "NIS6-007",
+      "kind": "numbers",
+      "topic": "Reading Room",
+      "stem": "A breast imaging center is buying diagnostic monitors. What is the recommended minimum maximum gray value luminance for mammographic interpretation?",
+      "options": [
+        "250 cd/m²",
+        "350 cd/m²",
+        "400 cd/m²",
+        "420 cd/m²"
+      ],
+      "answer": 3,
+      "explain": "Maximum gray value luminance should be at least 420 cd/m² for mammographic interpretation and at least 350 cd/m² for nonmammographic interpretation. The 400 cd/m² figure is the peak luminance of top-performing 2017 flat screen televisions, cited for reference.",
+      "ref": "s6-2-image-displays"
+    },
+    {
+      "id": "NIS6-008",
+      "kind": "numbers",
+      "topic": "Reading Room",
+      "stem": "Approximately how much can lossless compression reduce an image file’s size?",
+      "options": [
+        "About 10:1",
+        "About 3:1",
+        "About 20:1",
+        "About 50:1"
+      ],
+      "answer": 1,
+      "explain": "Lossless compression removes redundant information, such as the black background of a CT image, while preserving content, so it can only reduce file size by about 3:1. Lossy compression reaches about 10:1 by irreversibly discarding minimally important information.",
+      "ref": "s6-2-compression"
+    },
+    {
+      "id": "NIS6-009",
+      "kind": "scenario",
+      "topic": "Reading Room",
+      "stem": "A radiologist who types for long hours with the wrist angled upward develops a repetitive strain injury involving the median nerve. Which condition is this?",
+      "options": [
+        "Cubital tunnel syndrome",
+        "DeQuervain tenosynovitis",
+        "Thoracic outlet syndrome",
+        "Carpal tunnel syndrome"
+      ],
+      "answer": 3,
+      "explain": "Carpal tunnel syndrome involves the median nerve and often results from wrist dorsiflexion due to upward angulation while typing. Cubital tunnel syndrome involves the ulnar nerve, and DeQuervain tenosynovitis results from repetitive strain of the thumb. A neutral position with forearm, wrist, and hand parallel to the floor helps prevent these injuries.",
+      "ref": "s6-2-ergonomics"
+    },
+    {
+      "id": "NIS6-010",
+      "kind": "scenario",
+      "topic": "Workflow",
+      "stem": "A CT technologist selects the next patient’s exam from a list on the scanner console instead of typing in demographics. How did the order information reach the scanner?",
+      "options": [
+        "The EMR sent it directly to the scanner via HL7",
+        "The RIS sent it via the DICOM Modality Work List",
+        "The PACS pushed it via DICOM storage transactions",
+        "The reporting software sent it via HL7 transactions"
+      ],
+      "answer": 1,
+      "explain": "The order is placed in the EMR and sent to the RIS by HL7; the RIS then communicates order information to the modality via the DICOM Modality Work List, avoiding manual entry errors. The modality sends images to PACS via DICOM, and reports go to the RIS and EMR via HL7.",
+      "ref": "s6-3-workflow-steps"
+    },
+    {
+      "id": "NIS6-011",
+      "kind": "numbers",
+      "topic": "Workflow",
+      "stem": "PACS is generally expected to perform at “four nines” uptime. Approximately how much downtime per year does this allow?",
+      "options": [
+        "About 5 minutes",
+        "About 9 hours",
+        "About 50 minutes",
+        "About 4 days"
+      ],
+      "answer": 2,
+      "explain": "Four nines means 99.99% uptime, which translates to no more than about 50 minutes of downtime a year. Radiology systems are high-availability systems that must be able to perform automated recovery and failover.",
+      "ref": "s6-3-downtime"
+    },
+    {
+      "id": "NIS6-012",
+      "kind": "management",
+      "topic": "Workflow",
+      "stem": "On an otherwise routine weekday, a power outage takes the RIS offline for several hours. Which policies govern the precautions, backups, and failover routines needed to keep caring for patients?",
+      "options": [
+        "Business continuity policies",
+        "Disaster recovery policies",
+        "Fault tolerance policies",
+        "Data drift monitoring policies"
+      ],
+      "answer": 0,
+      "explain": "Business continuity policies cover the precautions, backups, and failover routines needed to keep caring for patients when a system failure, such as a power outage, occurs under otherwise routine conditions. Disaster recovery policies address large-scale, unexpected disasters, and fault tolerance describes a system continuing to work despite a failed component.",
+      "ref": "s6-3-downtime"
+    },
+    {
+      "id": "NIS6-013",
+      "kind": "concept",
+      "topic": "Privacy & Security",
+      "stem": "Which feature distinguishes de-identification of images from anonymization?",
+      "options": [
+        "De-identified images may be re-identified by an approved entity using a key",
+        "De-identification removes more identifiable data from the exam than anonymization does",
+        "Anonymization removes only the PHI held in the DICOM metadata",
+        "Anonymized images can be re-identified later by the originating hospital"
+      ],
+      "answer": 0,
+      "explain": "De-identification removes HIPAA-defined PHI so identity cannot be directly determined, but the images may contain information that lets an approved entity identify the patient using a key. Anonymization removes all PHI and other identifiable data so identity cannot be re-established in the future.",
+      "ref": "s6-4-deid-images"
+    },
+    {
+      "id": "NIS6-014",
+      "kind": "pitfall",
+      "topic": "Privacy & Security",
+      "stem": "A research team runs an automated tool that scrubs all PHI from the DICOM headers of a set of head MRIs and abdominal ultrasounds. Which PHI concern remains?",
+      "options": [
+        "None, since automated scrubbing of header metadata fully de-identifies all medical images",
+        "Only the scanner serial number, which header scrubbing cannot reach",
+        "Burned-in PHI on ultrasound images and facial contours reconstructable from MRI",
+        "Only the private vendor tags, since standard tags never contain PHI"
+      ],
+      "answer": 2,
+      "explain": "PHI in metadata can usually be removed automatically, but burned-in PHI, as on ultrasound images, must also be removed to fully de-identify. Because a face can be reconstructed from head CT or MRI, imaging that includes the face is itself considered PHI.",
+      "ref": "s6-4-deid-images"
+    },
+    {
+      "id": "NIS6-015",
+      "kind": "concept",
+      "topic": "Privacy & Security",
+      "stem": "Why do de-identification tools designed for encounter or progress notes generally perform less well on radiology reports?",
+      "options": [
+        "Radiology reports contain far more PHI than other medical notes",
+        "PHI appears less frequently in radiology reports than in other medical text",
+        "Radiology reports are stored only as DICOM objects inside the PACS archive",
+        "Report text is encrypted by the RIS and cannot be parsed"
+      ],
+      "answer": 1,
+      "explain": "PHI does not occur in radiology reports in the same form or with the same consistency as in other notes, and it appears less frequently, so general medical-text tools do not work as well. De-identifying report text often requires manual review or specialized algorithms.",
+      "ref": "s6-4-deid-report"
+    },
+    {
+      "id": "NIS6-016",
+      "kind": "management",
+      "topic": "Privacy & Security",
+      "stem": "A ransomware attack encrypts a hospital’s PACS, RIS, and EMR, and standard downtime procedures prove insufficient. What may be necessary to maintain business continuity?",
+      "options": [
+        "Immediate resumption of reading from the encrypted primary archive",
+        "Suspension of all imaging services until every affected system is fully restored",
+        "Payment of the ransom as the standard first step of disaster recovery",
+        "A long-term paper-based workflow while systems are isolated and data recovered"
+      ],
+      "answer": 3,
+      "explain": "Ransomware can be catastrophic, and typical downtime procedures may not suffice. A long-term analog (e.g., paper-based) workflow may be needed while compromised systems are isolated and data recovery is attempted; recovered data must later be reconciled with data collected after the attack.",
+      "ref": "s6-4-cybersecurity"
+    },
+    {
+      "id": "NIS6-017",
+      "kind": "scenario",
+      "topic": "Post-Processing",
+      "stem": "To compare serial chest CTs acquired at different degrees of lung expansion, the 3-D lab aligns the follow-up scan to the baseline by locally warping the image. Which technique is this?",
+      "options": [
+        "Rigid registration with scaling",
+        "Elastic deformation",
+        "Affine registration",
+        "Segmentation"
+      ],
+      "answer": 1,
+      "explain": "Elastic deformation is a type of image registration that locally warps an image to align it with a reference, accommodating changes such as patient position, lung expansion, or soft tissue shape. Rigid registration uses translation and scaling, affine adds shearing, and segmentation isolates a region of interest rather than aligning image sets.",
+      "ref": "s6-5"
+    },
+    {
+      "id": "NIS6-018",
+      "kind": "concept",
+      "topic": "Post-Processing",
+      "stem": "Which post-processing task is most likely to require additional thin-client software or a dedicated 3-D lab rather than standard PACS tools?",
+      "options": [
+        "Curved planar reformats",
+        "Multiplanar reformats",
+        "Maximum intensity projections",
+        "Basic volume rendering"
+      ],
+      "answer": 0,
+      "explain": "Simple 3-D post-processing such as MPRs, MIPs, and volume rendering can be done on most modern PACS. More elaborate analysis, such as curved planar reformats, functional analysis, and cinematic rendering, may need additional thin-client software and a dedicated team such as a 3-D lab.",
+      "ref": "s6-5"
+    },
+    {
+      "id": "NIS6-019",
+      "kind": "pitfall",
+      "topic": "Artificial Intelligence",
+      "stem": "A team reports excellent accuracy for a supervised fracture-detection model, but some of the test images were also used for training. What is the main concern?",
+      "options": [
+        "The model has effectively become unsupervised",
+        "The model will be undertrained on those cases",
+        "The model can no longer use labeled data",
+        "Model performance is artificially exaggerated"
+      ],
+      "answer": 3,
+      "explain": "Supervised learning trains on labeled data and evaluates the model on a different test set. The test set must not overlap the training data, or model performance will be artificially exaggerated.",
+      "ref": "s6-6-supervised"
+    },
+    {
+      "id": "NIS6-020",
+      "kind": "scenario",
+      "topic": "Artificial Intelligence",
+      "stem": "A model trained at Hospital A performs very well on Hospital A’s images but poorly on images from Hospital B. Which training pitfall does this illustrate?",
+      "options": [
+        "Data drift",
+        "Automation bias",
+        "Overfitting",
+        "Embedding"
+      ],
+      "answer": 2,
+      "explain": "Overfitting means the model performs very well on data similar to its training data, such as data from the training organization, but not as well on data that differ, such as data from another organization. Data drift is a gradual performance decline after deployment as incoming data change over time.",
+      "ref": "s6-6-training"
+    },
+    {
+      "id": "NIS6-021",
+      "kind": "concept",
+      "topic": "Artificial Intelligence",
+      "stem": "Why might a deep learning model trained on chest radiographs miss subtle findings unless it is given enough training examples?",
+      "options": [
+        "Histogram equalization removes all low-contrast pixels before training begins",
+        "Convolutional neural networks cannot process grayscale chest radiographs at all",
+        "Pre-processing often downsamples images, sometimes by 10x, reducing resolution",
+        "Hidden layers discard the output layer’s predictions before inference"
+      ],
+      "answer": 2,
+      "explain": "Image data are pre-processed before training or inference, which may include rescaling, cropping, denoising, histogram equalization, and often downsampling by as much as 10x. This loss of resolution may reduce the conspicuity of subtle findings unless sufficient training examples are provided.",
+      "ref": "s6-6-deep-learning"
+    },
+    {
+      "id": "NIS6-022",
+      "kind": "scenario",
+      "topic": "Artificial Intelligence",
+      "stem": "Two years after deployment, an intracranial hemorrhage detection algorithm’s accuracy has gradually declined as scanner protocols and patient mix changed. What is this phenomenon called?",
+      "options": [
+        "Overfitting",
+        "Automation bias",
+        "Sampling bias",
+        "Data drift"
+      ],
+      "answer": 3,
+      "explain": "Data drift is degradation of model performance over time due to gradual changes in the data the model processes, which is why deployed models should be monitored. Automation bias refers to assuming the computer is always more correct than the radiologist.",
+      "ref": "s6-6-deployment"
+    },
+    {
+      "id": "NIS6-023",
+      "kind": "scenario",
+      "topic": "Artificial Intelligence",
+      "stem": "An algorithm predicts better health for patients who use fewer healthcare resources, overlooking that their low use reflects poor access to care. Underrepresented populations are adversely affected. Which type of bias is this?",
+      "options": [
+        "Social bias",
+        "Sampling bias",
+        "Automation bias",
+        "Hindsight bias"
+      ],
+      "answer": 0,
+      "explain": "Social bias can exacerbate health disparities by adversely affecting underrepresented populations; the guide uses this exact example of low resource use reflecting access to care rather than health. Sampling bias, a form of statistical bias, occurs when the training data do not represent the patients to whom the model will be applied.",
+      "ref": "s6-6-bias"
+    },
+    {
+      "id": "NIS6-024",
+      "kind": "concept",
+      "topic": "Artificial Intelligence",
+      "stem": "In natural language processing of radiology reports, what is the process of converting words and phrases into numeric representations for input into deep learning models called?",
+      "options": [
+        "Segmentation",
+        "Embedding",
+        "Registration",
+        "Downsampling"
+      ],
+      "answer": 1,
+      "explain": "Text is pre-processed by removing stop words and punctuation, converting to lower case, and tokenizing; words and phrases are converted to numeric representations for deep learning input through embedding. Segmentation and registration are image post-processing techniques.",
+      "ref": "s6-6-nlp"
+    }
+  ]
+}

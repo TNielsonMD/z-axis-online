@@ -1,0 +1,6 @@
+[
+  { "file": "PHY26-p1", "pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.pdf", "page": 8, "figure": "Transducer selection slide", "panels": "photograph only", "crop": [0.272, 0.368, 0.724, 0.970], "note": "curvilinear C5-1, linear L12-3 and phased C8-5 probes in their holders" },
+  { "file": "PHY26-p2", "pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.pdf", "page": 22, "figure": "Optimizing Focus slide", "panels": "a and b", "crop": [0.012, 0.312, 0.700, 0.742], "note": "kidney with focal zone at 0-3 cm versus 4-9 cm" },
+  { "file": "PHY26-p3", "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf", "page": 8, "figure": "Figure 6", "panels": "b and c", "crop": [0.110, 0.258, 0.590, 0.456], "note": "side lobe mislocation diagram and side lobe artifact in gallbladder" },
+  { "file": "PHY26-p4", "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf", "page": 5, "figure": "Figure 2", "panels": "b and c", "crop": [0.385, 0.392, 0.885, 0.632], "note": "phantom at 1450 m/s imaged with assumed 1540 and matched speed of sound" }
+]

@@ -1,0 +1,185 @@
+{
+ "slot": "PL62",
+ "questions": [
+  {
+   "id": "PHY28-001",
+   "kind": "calculation",
+   "topic": "Axial resolution",
+   "stem": "A linear array transmits a 2-cycle pulse at 7.5 MHz into soft tissue (c = 1540 m/s). What is the best achievable axial resolution?",
+   "options": [
+    "0.10 mm",
+    "0.21 mm",
+    "0.41 mm",
+    "0.82 mm"
+   ],
+   "answer": 1,
+   "explain": "λ = 1.54/7.5 ≈ 0.205 mm, so the spatial pulse length is 2 × 0.205 ≈ 0.41 mm. Axial resolution is half the SPL, about 0.21 mm. 0.41 mm is the full pulse length, the most common mistake.",
+   "ref": "s12-3-1-1"
+  },
+  {
+   "id": "PHY28-002",
+   "kind": "scenario",
+   "topic": "Elevational resolution",
+   "stem": "A 6-mm thyroid cyst shows faint internal echoes in the transverse plane. When the probe is rotated 90° and the cyst is placed at the focal depth, the echoes disappear. What is the most likely explanation?",
+   "options": [
+    "Slice-thickness averaging with adjacent tissue",
+    "Range ambiguity from a deep reflector",
+    "Reverberation between probe face and skin",
+    "Posterior acoustic enhancement inside the cyst"
+   ],
+   "answer": 0,
+   "explain": "Elevational resolution (slice thickness) is usually the worst of the three, so a small cyst is averaged with tissue in front of and behind the scan plane. Changing plane and focusing at the cyst removes the false echoes. Range ambiguity and reverberation would not depend on probe rotation in this way, and enhancement occurs behind a cyst, not in it.",
+   "ref": "s12-3-2-1"
+  },
+  {
+   "id": "PHY28-003",
+   "kind": "calculation",
+   "topic": "Temporal resolution",
+   "stem": "A sector scan uses a depth of 10 cm, 200 lines per frame and two transmit focal zones. Ignoring processing time, what is the maximum frame rate?",
+   "options": [
+    "38 frames/s",
+    "77 frames/s",
+    "19 frames/s",
+    "10 frames/s"
+   ],
+   "answer": 2,
+   "explain": "Each line needs 13 µs per cm, about 130 µs at 10 cm. Two focal zones double the lines fired: 400 × 130 µs ≈ 52 ms per frame, or about 19 frames/s. 38 frames/s ignores the second focal zone.",
+   "ref": "s12-3-1-2"
+  },
+  {
+   "id": "PHY28-004",
+   "kind": "scenario",
+   "topic": "Dynamic range",
+   "stem": "An internal jugular vein looks anechoic with a dynamic range of 40 dB. At 68 dB, low-level echoes appear along its wall. Why were they hidden at first?",
+   "options": [
+    "A wider dynamic range raises transmit output and creates new echoes",
+    "A narrow dynamic range displays weak echoes as black, giving high contrast but hiding them",
+    "A wider dynamic range adds reverberation that mimics thrombus",
+    "Dynamic range changes the transmit frequency and thus axial resolution"
+   ],
+   "answer": 1,
+   "explain": "Dynamic range is a display mapping of echo amplitudes onto gray levels; a narrow range is high-contrast and throws away low-level echoes such as fresh thrombus. It does not change output, frequency or reverberation.",
+   "ref": "s12-3-1-3"
+  },
+  {
+   "id": "PHY28-005",
+   "kind": "scenario",
+   "topic": "Side lobes",
+   "stem": "Low-level echoes in the gallbladder have a curved upper margin, do not layer when the patient turns and fade when gain is lowered. Gas-filled duodenum lies alongside. What is the best explanation?",
+   "options": [
+    "True biliary sludge",
+    "Range ambiguity artifact",
+    "Edge shadowing from refraction",
+    "Side-lobe artifact from the adjacent bowel gas"
+   ],
+   "answer": 3,
+   "explain": "Off-axis side lobes strike the strongly reflecting gas, and the scanner places those echoes on the main beam line inside the gallbladder. Pseudo-sludge is curved, does not layer and weakens with lower gain; real sludge layers dependently and persists.",
+   "ref": "s12-3-2-1"
+  },
+  {
+   "id": "PHY28-007",
+   "kind": "scenario",
+   "topic": "Reverberation",
+   "stem": "During a liver biopsy, several bright parallel lines appear at equal intervals deep to the needle shaft, fainter with depth. What produces them?",
+   "options": [
+    "Ring-down from gas trapped in the needle",
+    "Refraction of the beam by the needle shaft",
+    "Repeated reflections between strong parallel reflectors at the needle",
+    "Speed displacement because steel is faster than tissue"
+   ],
+   "answer": 2,
+   "explain": "Each extra round trip between strong parallel reflectors adds the same delay, so copies appear at equal spacing and weaken with each bounce. Ring-down requires gas bubbles, refraction displaces rather than repeats, and a speed error would shift a single echo.",
+   "ref": "s12-3-2-2"
+  },
+  {
+   "id": "PHY28-008",
+   "kind": "concept",
+   "topic": "Ring-down vs comet tail",
+   "stem": "What distinguishes ring-down artifact from comet-tail artifact?",
+   "options": [
+    "Ring-down is increased by spatial compounding",
+    "Ring-down comes from closely spaced calcified reflectors",
+    "Ring-down occurs only on color Doppler",
+    "Ring-down comes from fluid resonating among gas bubbles"
+   ],
+   "answer": 3,
+   "explain": "Ring-down is a long streak produced by fluid trapped among gas bubbles that keeps resonating, so it indicates gas. Comet tail is reverberation between very closely spaced reflectors such as colloid crystals or clips. Compounding weakens both tails rather than increasing them.",
+   "ref": "s12-3-2-2"
+  },
+  {
+   "id": "PHY28-009",
+   "kind": "scenario",
+   "topic": "Mirror image",
+   "stem": "A hemangioma lies in the liver dome. A second, identical lesion is seen beyond the diaphragm in the position of lung, the same distance from the diaphragm. What is this?",
+   "options": [
+    "Refraction ghosting",
+    "Grating-lobe artifact",
+    "Range ambiguity",
+    "Mirror-image artifact"
+   ],
+   "answer": 3,
+   "explain": "Sound reflects off the strong curved diaphragm, reaches the lesion and returns by the same path; the longer travel time places a copy beyond the reflector, symmetric with the real lesion. Ghosting duplicates side by side through a refracting layer, and range ambiguity puts deep echoes too shallow.",
+   "ref": "s12-3-2-2"
+  },
+  {
+   "id": "PHY28-010",
+   "kind": "calculation",
+   "topic": "Speed of sound error",
+   "stem": "A 5-cm layer of subcutaneous fat (speed about 1450 m/s) lies over the kidney. Compared with its true position, where is the kidney displayed?",
+   "options": [
+    "About 3 mm deeper",
+    "About 3 mm shallower",
+    "About 6 mm deeper",
+    "At its true depth, because TGC corrects for fat"
+   ],
+   "answer": 0,
+   "explain": "Echoes take longer through slow fat, so the scanner, assuming 1540 m/s, draws deeper structures too deep by 5 cm × (1540/1450 − 1) ≈ 0.31 cm. Faster tissue would make them appear shallower. TGC corrects amplitude, not timing.",
+   "ref": "s12-3-2-2"
+  },
+  {
+   "id": "PHY28-011",
+   "kind": "calculation",
+   "topic": "Range ambiguity",
+   "stem": "A scanner fires pulses at a PRF of 5 kHz. A strong reflector lies at 20 cm. If its echo arrives after the next pulse, at what depth is it displayed?",
+   "options": [
+    "15.4 cm",
+    "20 cm",
+    "35.4 cm",
+    "4.6 cm"
+   ],
+   "answer": 3,
+   "explain": "The listening time at 5 kHz covers 77,000/5000 = 15.4 cm. An echo from 20 cm arrives after the next pulse and is timed from it, so it is drawn at 20 − 15.4 = 4.6 cm. Increasing the depth setting lowers the PRF and removes it.",
+   "ref": "s12-3-2-2"
+  },
+  {
+   "id": "PHY28-012",
+   "kind": "scenario",
+   "topic": "Acoustic shadowing",
+   "stem": "A 3-mm echogenic focus in the gallbladder casts no definite shadow. Which change is most likely to show a shadow if it is a stone?",
+   "options": [
+    "Turn spatial compounding on and raise the gain",
+    "Focus at the echogenic focus and turn spatial compounding off",
+    "Switch to a lower-frequency curved transducer",
+    "Increase frame averaging and lower the depth"
+   ],
+   "answer": 1,
+   "explain": "A stone narrower than the beam shadows only weakly; narrowing the beam at the stone (focal zone there, highest usable frequency) helps, and compounding must be off because it views around the stone and fills the shadow in. A lower frequency widens the beam, and gain or frame averaging does not change attenuation behind the focus.",
+   "ref": "s12-3-2-2"
+  },
+  {
+   "id": "PHY28-013",
+   "kind": "pitfall",
+   "topic": "Posterior enhancement",
+   "stem": "A breast mass that looks solid shows posterior acoustic enhancement. What can be concluded?",
+   "options": [
+    "It must be a simple cyst",
+    "Its speed of sound is lower than 1540 m/s",
+    "Its acoustic impedance equals that of fat",
+    "It attenuates sound less than the surrounding tissue"
+   ],
+   "answer": 3,
+   "explain": "Enhancement occurs because TGC over-amplifies tissue behind a structure that attenuates less than expected. Homogeneous low-attenuation solid lesions also enhance, so enhancement alone does not prove fluid. It is not a speed-of-sound effect.",
+   "ref": "s12-3-2-2"
+  }
+ ]
+}

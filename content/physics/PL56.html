@@ -1,0 +1,99 @@
+<!--title: Echogenicity, scattering, speckle and attenuation-->
+<section><h2 id="s12-1-6-1">Echogenicity</h2>
+<p>Lesson 55 dealt with echoes from boundaries. Most of an ultrasound image is scatter from tissue microstructure (cells, septa, lipid droplets, small vessels), which gives organs their texture and, with absorption, drains energy from the beam. This lesson covers the words for brightness, the origin of speckle, and attenuation, which is where the arithmetic is.</p>
+<p><strong>Echogenicity</strong> is brightness relative to a reference, usually the surrounding tissue or a comparison organ at the same depth.</p>
+<ul>
+<li><strong>Hyperechoic</strong> means brighter than the reference: fibrous or fat-laden tissue, calcification, gas.</li>
+<li><strong>Hypoechoic</strong> means darker but still containing echoes: many solid masses, lymph nodes, complex fluid.</li>
+<li><strong>Isoechoic</strong> means equally bright, so the lesion is seen only by its rim, its mass effect or the vessels it displaces.</li>
+<li><strong>Anechoic</strong> means no echoes. Simple fluid is anechoic because it contains no scatterers.</li>
+</ul>
+<p>Brightness depends on the number of scatterers, their size relative to the wavelength and their impedance contrast. It also depends on gain, frequency and dynamic range, which is why comparisons are made within one image at matched depth. In steatosis, lipid droplets raise backscatter (<a class="xref" href="#x-phy25-p1">Figure 56.1</a>), and the liver becomes hyperechoic to the right renal cortex. The hepatorenal index expresses this as a brightness ratio.</p>
+
+<figure class="fig" id="x-phy25-p1"><img src="/api/img?k=phys/PHY25-p1.webp" width="784" height="391" alt="Two liver ultrasound images obtained with the same convex probe at 3 MHz: a normal liver of medium gray echogenicity and a steatotic liver that is uniformly brighter"><figcaption><b class="cap-label">Figure 56.1.</b> <span class="cap-p"><strong>Echogenicity follows backscatter.</strong> With the same scanner and 3 MHz probe, the steatotic liver (right) is brighter than the normal liver (left) because lipid droplets add scattering interfaces. <span class="cap-src">Source: Fetzer DT et al, RadioGraphics 2023, Figure 6.</span></span></figcaption></figure>
+</section>
+
+<section><h2 id="s12-1-6-2">Scatterer size and frequency</h2>
+<p>How a structure returns sound depends on its size relative to the wavelength (λ). A structure much larger than λ gives specular reflection (Lesson 55). One of comparable size gives complex, direction-dependent scatter, which is the source of much of the parenchymal echo. One much smaller gives weak Rayleigh scatter in all directions.</p>
+<p>Tissue backscatter grows with frequency, between the first and the fourth power depending on scatterer size. Echo strength also scales with the impedance contrast of the scatterers and with their number in each resolution cell. A higher frequency therefore brightens parenchyma and fine detail, but it also raises attenuation and darkens the deep image.</p>
+<p class="callout"><strong>What they ask.</strong> Switching to a higher frequency makes the near field brighter and the deep field darker, and one answer explains both findings: backscatter and attenuation both increase with frequency. Speed and impedance do not depend on frequency, so an option saying either one changed is wrong.</p>
+
+<h3 id="s12-1-6-3">Rayleigh scattering by blood</h3>
+<p>A red cell is about 7–8 µm across, which is some 40 times smaller than the 0.3 mm wavelength at 5 MHz, and its impedance is close to that of plasma. In this <strong>Rayleigh</strong> regime, scattered intensity rises with the <strong>fourth power of frequency</strong> and with the sixth power of the scatterer's diameter. Doubling the frequency gives 16 times more blood echo, which is +12 dB.</p>
+<p>Blood echoes are still far weaker than tissue echoes. Flowing blood therefore looks anechoic on B-mode, yet Doppler detects those echoes (Lesson 60). In slow flow the red cells aggregate into larger rouleaux that scatter more, and that produces swirling “smoke”.</p>
+</section>
+
+<section><h2 id="s12-1-6-4">Interference</h2>
+<p>Overlapping waves add their pressures point by point. Two equal waves that arrive <strong>in phase</strong> interfere <strong>constructively</strong>. The amplitude doubles, and because intensity goes as amplitude squared, the intensity is four times higher (+6 dB), not twice. Two waves that are half a cycle <strong>out of phase</strong> cancel (<a class="xref" href="#x-phy25-d3">Figure 56.2</a>).</p>
+<p>For echoes, the phase depends on the path. Two scatterers a quarter wavelength apart in depth differ by half a wavelength over the round trip, so their echoes cancel. At 5 MHz a quarter wavelength is under 0.1 mm, so tiny shifts flip the result. Interference also shapes the beam and its side lobes and grating lobes (Lesson 58).</p>
+
+<h3 id="s12-1-6-5">Speckle</h3>
+<p>Each <strong>resolution cell</strong> (pulse length × beam width × slice thickness) holds many scatterers that the scanner cannot resolve. Their echoes arrive with effectively random phases. Where they reinforce, the image shows a bright grain, and where they cancel, a dark one. This granular texture is <strong>speckle</strong>.</p>
+<ul>
+<li>Speckle is an interference pattern and <strong>not anatomy</strong>. The grains do not map one to one onto structures, so the fine grain of a thyroid is not its follicles.</li>
+<li>Grain size follows the resolution cell, so speckle is elongated laterally and coarser beyond the focus, and a higher frequency gives finer speckle.</li>
+<li>It is deterministic and moves with the tissue, which is how speckle tracking measures myocardial strain. It is not random electronic noise.</li>
+<li>It degrades <strong>contrast resolution</strong>. A subtle lesion has to stand out against grain-to-grain fluctuations about half as large as the mean echo amplitude.</li>
+</ul>
+
+<figure class="fig" id="x-phy25-d3"><img src="/physics/img/PHY25-d3.svg" width="880" height="470" alt="Two echo waveforms in phase add to a wave of double amplitude; two waves half a cycle apart cancel to a flat line; below, tissue full of random point scatterers with a red resolution cell, an arrow, and the resulting granular speckle pattern"><figcaption><b class="cap-label">Figure 56.2.</b> <span class="cap-p"><strong>Interference and speckle.</strong> (a) Echoes in phase add. (b) Echoes half a cycle apart cancel. (c) Echoes from the many unresolved scatterers in each resolution cell add with random phases and give the bright and dark grains of speckle.</span></figcaption></figure>
+
+<p>Averaging images that have different speckle patterns reduces speckle, and spatial compounding, frequency compounding, tissue harmonic imaging and post-processing filters all work this way (<a class="xref" href="#x-phy25-p2">Figure 56.3</a>; Lessons 60 and 61). Averaging N independent patterns cuts the fluctuation by about √N, at the cost of some blur and, for compounding, frame rate. A speed-of-sound mismatch, as in fatty liver, makes speckle coarser.</p>
+
+<figure class="fig" id="x-phy25-p2"><img src="/api/img?k=phys/PHY25-p2.webp" width="1000" height="536" alt="Two transverse ultrasound images of liver and gallbladder, the left with coarse granular texture and the right smoother after speckle reduction, each with magnified yellow-boxed insets"><figcaption><b class="cap-label">Figure 56.3.</b> <span class="cap-p"><strong>Speckle reduction.</strong> The same scan without (a) and with (b) a speckle-reduction filter, which smooths the granular liver texture in the insets. The filter changes how the interference pattern is displayed and adds no tissue information. <span class="cap-src">Source: Baad M et al, RadioGraphics 2017, Figure 5.</span></span></figcaption></figure>
+
+</section>
+
+<section><h2 id="s12-1-6-6">Attenuation</h2>
+<p><strong>Attenuation</strong> is the loss of beam intensity with distance. Three processes cause it.</p>
+<ul>
+<li><strong>Absorption</strong> is the conversion of sound to heat by viscous friction and molecular relaxation. It dominates in soft tissue, and it is the source of heating and of the thermal index (Lesson 63).</li>
+<li><strong>Scattering</strong> sends sound out of the beam. Only the backscattered part forms the image.</li>
+<li><strong>Reflection</strong> occurs at larger interfaces.</li>
+</ul>
+<p>Beam divergence also lowers intensity, although it spreads the energy and does not remove it. Absorption and scattering both rise with frequency, so attenuation in soft tissue rises nearly in proportion to frequency. Watery fluids (urine, bile, cyst fluid, blood) attenuate least. Fat attenuates more than liver, and collagen-rich tissue, tendon and many scirrhous tumors attenuate more still. Bone and aerated lung attenuate most.</p>
+<p>Time-gain compensation (Lesson 59) assumes an average loss, so a structure that departs from the average shows up in the tissue behind it (<a class="xref" href="#x-phy25-p3">Figure 56.4</a>). Tissue behind a <strong>low-attenuation</strong> structure is too bright, which is <strong>posterior acoustic enhancement</strong>. Tissue behind a <strong>highly attenuating or reflecting</strong> structure is dark, which is <strong>acoustic shadowing</strong>.</p>
+
+<figure class="fig" id="x-phy25-p3"><img src="/api/img?k=phys/PHY25-p3.webp" width="1000" height="536" alt="Left: transverse ultrasound of a fluid-filled gallbladder with a bright band of tissue deep to it marked by an arrow. Right: a gallbladder containing a bright round stone with a dark shadow deep to it marked by an arrow"><figcaption><b class="cap-label">Figure 56.4.</b> <span class="cap-p"><strong>Attenuation differences you can see.</strong> (b) Bile attenuates less than liver, so the tissue deep to the gallbladder is brighter (arrow): posterior enhancement. (c) A gallstone reflects and absorbs the beam and leaves a clean shadow (arrow). <span class="cap-src">Source: Baad M et al, RadioGraphics 2017, Figure 14.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Posterior enhancement means the structure attenuates <em>less</em> than its surroundings. It is not a speed effect, because a speed change would shift the apparent depth of the back wall instead. It does not prove fluid either, because a homogeneous low-attenuation solid mass can also enhance.</p>
+
+<h3 id="s12-1-6-7">Attenuation coefficients</h3>
+<p>Intensity falls exponentially with distance, I = I<sub>0</sub>e<sup>−μx</sup>, as it does for x-rays (Lesson 4). In decibels the loss is linear, 4.34 μx. The <strong>attenuation coefficient</strong> is the loss per centimeter in dB/cm, and because it scales with frequency it is tabulated per megahertz:</p>
+<p><strong>Loss (dB) ≈ α<sub>0</sub> (dB/cm/MHz) × f (MHz) × path (cm)</strong></p>
+<p>For soft tissue α<sub>0</sub> ≈ 0.5 dB/cm/MHz one way (range about 0.3–0.8). An echo travels down and back, so the loss is <strong>about 1 dB per cm of depth per MHz</strong>. Water is about 0.002 dB/cm at 1 MHz and rises with f<sup>2</sup>, cortical bone is about 13–26 dB/cm/MHz and lung is about 40 dB/cm/MHz. The tissue table in Lesson 54 lists the rest. Three worked examples follow (<a class="xref" href="#x-phy25-d4">Figure 56.5</a>).</p>
+<ul>
+<li>At 5 MHz with a reflector 3 cm deep, the path is 6 cm and the loss is 0.5 × 5 × 6 = <strong>15 dB</strong>, which leaves about 1/30 of the intensity.</li>
+<li>At 5 MHz the one-way loss is 2.5 dB/cm, so the intensity halves (−3 dB) every 1.2 cm.</li>
+<li>With a 60 dB budget, the depth you can reach is about 60/f cm: 20 cm at 3 MHz, 12 cm at 5 MHz and 6 cm at 10 MHz.</li>
+</ul>
+
+<figure class="fig" id="x-phy25-d4"><img src="/physics/img/PHY25-d4.svg" width="880" height="420" alt="Left: exponential fall of intensity with depth for a 5 MHz beam, with 50, 25 and 12.5 percent marked at 1.2, 2.4 and 3.6 cm. Right: straight lines of round-trip loss in decibels against depth for 3, 5 and 10 MHz reaching 60 dB at 20, 12 and 6 cm"><figcaption><b class="cap-label">Figure 56.5.</b> <span class="cap-p"><strong>Attenuation with depth and frequency.</strong> (a) At 5 MHz, intensity halves every 1.2 cm one way. (b) The round-trip loss in decibels is a straight line against depth, and its slope is proportional to frequency.</span></figcaption></figure>
+
+<p>This is the central trade-off of probe choice. A higher frequency means a shorter wavelength and finer resolution, but less penetration. Use the highest frequency that reaches the target: 2–5 MHz for the abdomen and pregnancy, and 10 MHz or more for thyroid, breast, testis and tendon.</p>
+<p class="callout"><strong>What they ask.</strong> Soft tissue attenuates about 0.5 dB/cm/MHz one way, which is 1 dB/cm/MHz for the round trip. Doubling the frequency doubles the decibel loss at a given depth. In a calculation the echo's path is twice the depth of the reflector, and the one-way answer will be among the options.</p>
+<p>Fatty liver absorbs and scatters more, so its far field darkens despite time-gain compensation (<a class="xref" href="#x-phy25-p4">Figure 56.6</a>). Add the raised backscatter from the start of this lesson and you have the exam's steatotic liver: brighter than the kidney, with a poorly seen deep liver and diaphragm, explained by higher backscatter and higher attenuation.</p>
+
+<figure class="fig" id="x-phy25-p4"><img src="/api/img?k=phys/PHY25-p4.webp" width="784" height="391" alt="Two liver images obtained with a 7 MHz linear probe: a normal liver evenly gray from near to far field, and a steatotic liver that becomes progressively darker with depth"><figcaption><b class="cap-label">Figure 56.6.</b> <span class="cap-p"><strong>Increased attenuation in steatosis.</strong> With standard compensation the normal liver (left) is uniform with depth. The fatty liver (right) attenuates more than the scanner assumes, so its deep parenchyma darkens (7 MHz linear probe). <span class="cap-src">Source: Fetzer DT et al, RadioGraphics 2023, Figure 7.</span></span></figcaption></figure>
+
+<p class="lowyield"><strong>Low-yield, read once.</strong> Attenuation is now measured as a number. Vendor attenuation tools report dB/cm/MHz: in published examples normal livers measured 0.51–0.56 and livers with 16–17% MRI fat fraction measured 0.71–0.85, with vendor-specific cutoffs. The controlled attenuation parameter on transient elastography devices measures the same effect at 3.5 MHz in dB/m, and about 248 dB/m is the published threshold for any steatosis. Combined attenuation-and-backscatter models report an ultrasound-derived fat fraction. None of this was in the 2018 curriculum.</p>
+</section>
+
+<section><h2 id="pl56-key">If you remember nothing else</h2>
+<ul>
+<li>Echogenicity terms are relative to a reference at the same depth, and anechoic means no scatterers, as in simple fluid.</li>
+<li>Backscatter and attenuation both rise with frequency, so a higher frequency brightens the near field and darkens the deep field.</li>
+<li>Red cells are Rayleigh scatterers, and their scattered intensity rises with the fourth power of frequency.</li>
+<li>Two equal echoes in phase give four times the intensity (+6 dB), and half a cycle out of phase they cancel.</li>
+<li>Speckle is an interference pattern from unresolved scatterers, sized by the resolution cell, and it is not anatomy.</li>
+<li>Soft tissue attenuates about 0.5 dB/cm/MHz one way and 1 dB/cm/MHz round trip, so 5 MHz to 3 cm and back loses 15 dB.</li>
+<li>A structure that attenuates less than its surroundings gives posterior enhancement, and one that attenuates or reflects strongly gives a shadow.</li>
+<li>Steatosis raises both backscatter and attenuation, which gives a bright liver with a dark far field.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl56-refs">Sources</h2>
+<ol>
+<li>Fetzer DT, Pierce TT, Robbin ML, et al. US quantification of liver fat: past, present, and future. RadioGraphics 2023;43(7):e220178. doi:10.1148/rg.220178</li>
+<li>Baad M, Lu ZF, Reiser I, Paushter D. Clinical significance of US artifacts. RadioGraphics 2017;37(5):1408–1423. doi:10.1148/rg.2017160175</li>
+<li>Karlas T, Petroff D, Sasso M, et al. Individual patient data meta-analysis of controlled attenuation parameter (CAP) technology for assessing steatosis. J Hepatol 2017;66(5):1022–1030. doi:10.1016/j.jhep.2016.12.022</li>
+</ol></section>

@@ -1,0 +1,75 @@
+<!--title: The gamma camera: crystal, positioning and energy window-->
+<section><h2 id="s14-1">The gamma camera</h2>
+<p>The scintillation camera, also called the Anger camera or gamma camera, is the detector behind every planar nuclear medicine study and every SPECT scan. This lesson follows one gamma ray from the crystal to a pixel. Collimators and acquisition follow in Lesson 80, and processing and quality control in Lesson 81. Nearly every exam question on the camera is a trade-off: collimator resolution against sensitivity, energy window against scatter, matrix size against noise.</p>
+
+<h3 id="s14-1-6-1">What it is used for</h3>
+<p>A gamma camera records a two-dimensional projection of where a radiopharmaceutical has gone. Planar studies include bone, thyroid, lung ventilation and perfusion, renal, hepatobiliary, gastric emptying, gated blood pool (MUGA) and lymphoscintigraphy, plus Ga-67, In-111 leukocyte and I-131 whole-body imaging. Rotating the same heads around the patient gives SPECT (Lesson 84).</p>
+<p>The camera works best between about 100 and 200 keV. Below that range, photons are lost to attenuation and scatter in the patient. Above it, the thin crystal lets many photons pass through, and the collimator septa have to be thick. Tc-99m at 140 keV sits in the middle, which is one reason it accounts for most studies. I-131 at 364 keV and the 69–83 keV x-rays of Tl-201 can be imaged, but less well.</p>
+</section>
+
+<section><h2 id="s14-1-6-2">Inside the camera head</h2>
+<p>From the patient outward, the head contains a lead collimator, a single large crystal of sodium iodide doped with thallium, NaI(Tl), a light guide, an array of photomultiplier tubes (PMTs), and electronics that compute each event's position and energy (<a class="xref" href="#x-phy36-d1">Figure 79.1</a>). Each gamma ray absorbed in the crystal makes one flash of blue light, and the PMTs closest to the flash give the largest signals.</p>
+
+<figure class="fig" id="x-phy36-d1"><img src="/physics/img/PHY36-d1.svg" width="880" height="560" alt="Cross-section of an Anger camera head showing a patient source below a parallel-hole collimator, the NaI crystal, light guide and a row of photomultiplier tubes with signal heights, feeding position and energy circuits, a pulse-height window, corrections and the image matrix"><figcaption><b class="cap-label">Figure 79.1.</b> <span class="cap-p"><strong>An Anger camera, one event at a time.</strong> Photon 1 travels along a hole, is absorbed in the crystal and spreads its light over several PMTs. The weighted centroid of their signals gives X and Y, and their sum (Z) gives the energy. Photon 2 arrives obliquely and is stopped by a septum. Photon 3 scattered in the patient and enters a hole that points at the wrong place, and it is rejected only if its energy falls below the window.</span></figcaption></figure>
+
+<h3 id="s14-1-6-2-1">The crystal</h3>
+<p>NaI(Tl) is used for three reasons. It is dense (3.67 g/cm³). It contains iodine (Z = 53, effective Z about 51), so photoelectric absorption is strong at 140 keV. It is also bright, giving about 38–41 light photons per keV, so one 140 keV photon produces roughly 5,500 photons of light.</p>
+<p>Thickness is the main design trade-off, and it is the part that gets asked. A 9.5 mm (3/8 inch) crystal interacts with about 92% of 140 keV photons but only about 37% of 364 keV photons. A 15.9 mm (5/8 inch) crystal raises those figures to about 98% and 53%. The thicker crystal catches more high-energy photons, but the light spreads wider before it reaches the PMTs, so intrinsic resolution worsens slightly. General-purpose cameras use 9.5 mm, so for I-131 most photons pass straight through the crystal.</p>
+<p>NaI has two weaknesses. It is hygroscopic: water turns it yellow and opaque, so it is sealed in an aluminum can with a glass exit window. It also cracks with mechanical or thermal shock, and a crack leaves a cold line on flood images that no correction can fix.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The light is emitted at about 415 nm. The 230 ns decay time is slow by PET standards but adequate here. A large-field rectangular head is roughly 40 × 54 cm and has several dozen PMTs.</p>
+
+<h3 id="s14-1-6-2-2">Anger positioning</h3>
+<p>Anger's idea was to locate each flash by weighting every tube's signal by that tube's position. If tube <em>i</em> sits at x<sub>i</sub> and gives signal S<sub>i</sub>, then:</p>
+<p>X = Σ x<sub>i</sub>S<sub>i</sub> ÷ Σ S<sub>i</sub>, Y = Σ y<sub>i</sub>S<sub>i</sub> ÷ Σ S<sub>i</sub>, Z = Σ S<sub>i</sub></p>
+<p>The position is the signal-weighted centroid of the tubes. Dividing by Z makes the position independent of how bright the flash was, so a bright flash and a dim flash at the same spot give the same X and Y. Z itself is proportional to the energy deposited, and it is the signal that the pulse-height analyzer examines.</p>
+<p><strong>Intrinsic resolution</strong> is the blur of the detector alone. It is about 3.5–4 mm full width at half maximum (FWHM) at 140 keV, and it is set mainly by light statistics: fewer light photons give a noisier centroid. It is therefore worse for the 70 keV x-rays of Tl-201, and slightly worse with thicker crystals. At high energy the collimator, not the crystal, limits resolution.</p>
+<p class="callout"><strong>What they ask.</strong> The division by Z is there to make position independent of flash brightness, not to correct for attenuation or to measure energy. Z itself is the energy signal. Intrinsic resolution gets worse whenever less light is produced.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Modern “digital” heads digitize every PMT and compute the centroid in software. Solid-state designs, meaning CZT detectors and silicon photomultipliers in place of PMTs, have spread, especially in dedicated cardiac cameras. They are covered with the other detectors in Lesson 88.</p>
+
+<h3 id="s14-1-6-2-3">Energy discrimination</h3>
+<p>A photon that Compton-scatters in the patient changes direction, so if it is counted it is placed in the wrong pixel. The collimator does not catch it, because the collimator judges only whether a photon is traveling along a hole. What identifies a scattered photon is that it has lost energy: E′ = E ÷ [1 + (E/511)(1 − cos θ)], the Compton formula from Lesson 3. The <strong>pulse-height analyzer (PHA)</strong> accepts only events whose Z falls in a window around the photopeak. The window is typically 20% wide and centered on 140 keV, which makes it 126–154 keV.</p>
+<p>The detector cannot reject scatter perfectly, because its own energy resolution is about 9–10% FWHM at 140 keV (about 13–14 keV), so the photopeak is broad (<a class="xref" href="#x-phy36-d2">Figure 79.2</a>). The numbers for 140 keV are worth knowing. A photon scattered through 45° keeps 130 keV and is accepted. One scattered through 90° keeps 110 keV and is rejected. Backscatter at 180° leaves 90 keV. With a 20% window, single scatter through up to about 53° is still accepted (ignoring detector blur). A 15% window cuts that to about 45°, at the cost of counts.</p>
+
+<figure class="fig" id="x-phy36-d2"><img src="/physics/img/PHY36-d2.svg" width="860" height="440" alt="Energy spectrum of Tc-99m recorded by a NaI camera with a patient in place, showing a broad photopeak at 140 keV, a scatter component overlapping its lower side, small lead x-ray peaks near 75 to 85 keV, and the 126 to 154 keV acceptance window shaded"><figcaption><b class="cap-label">Figure 79.2.</b> <span class="cap-p"><strong>The Tc-99m spectrum with a patient in the beam.</strong> The unscattered photopeak (dotted) has a FWHM of about 14 keV, which is 10%. Patient scatter (dashed) piles up just below it and partly inside the 20% window, so some scatter is always accepted. Lead K x-rays from the collimator appear near 75–85 keV.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> A photon scattered through a small angle keeps enough energy to pass the window, so if it then travels down a hole it is recorded at the wrong location. The window removes only large-angle scatter, and narrowing it costs counts.</p>
+<p>Radionuclides with several useful photons are imaged with several windows summed: Ga-67 at 93, 185 and 300 keV, and In-111 at 171 and 245 keV. Separate windows also allow dual-isotope studies, and an adjacent lower window can be used for scatter correction.</p>
+<p>The window must sit on the peak. If the photopeak drifts, or the camera has been peaked for the wrong radionuclide, the window samples the side of the peak. Counts and contrast fall and scatter rises (<a class="xref" href="#x-phy36-p1">Figure 79.3</a>). The classic error is to peak on a Co-57 flood source (122 keV) and then image Tc-99m (140 keV) without re-peaking. Peaking is done daily, for each radionuclide that will be imaged.</p>
+
+<figure class="fig" id="x-phy36-p1"><img src="/api/img?k=phys/PHY36-p1.webp" width="1000" height="498" alt="Two sets of Tl-201 myocardial perfusion slices from the same camera, the left set grainy and low in contrast from an off-peak window, the right set clearer after correct peaking"><figcaption><b class="cap-label">Figure 79.3.</b> <span class="cap-p"><strong>Off-peak acquisition.</strong> Tl-201 slices acquired with the window off the photopeak (a) are noisy, blurred and low in contrast. Repeated with correct peaking (b), the myocardium is well defined. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, Off-Peak Artifact slide.</span></span></figcaption></figure>
+
+<h3 id="s14-1-6-2-4">Camera corrections</h3>
+<p>An uncorrected Anger camera is neither linear nor uniform. Events are pulled toward the centers of the PMTs, light collection varies across the crystal, and PMT gains drift. Three corrections are applied to every event, and the order is testable:</p>
+<ol>
+<li><strong>Energy correction.</strong> Because light collection varies, the photopeak lands at slightly different Z values across the field. A stored map shifts the window (or rescales Z) region by region, so that the window sits on the peak everywhere.</li>
+<li><strong>Linearity (spatial) correction.</strong> A lead mask with a precise pattern of holes or slits is imaged. The measured displacement of each point gives a map that moves events back to their true positions, which removes the “tube pattern” and wavy lines.</li>
+<li><strong>Uniformity correction.</strong> A very high-count flood measures the small sensitivity differences that remain, and per-pixel factors flatten them. These maps are radionuclide-specific: a Tc-99m map does not fit Tl-201 or I-131.</li>
+</ol>
+<p>Uniformity correction should be a fine adjustment. Using it to hide a failing tube or a cracked crystal leaves the fault in place, and large correction factors add noise. If the daily flood shows a round cold area over one PMT, the tube is repaired before patients are imaged. Acquiring a new map to flatten the flood is the wrong answer, however far behind the schedule is.</p>
+<p class="callout"><strong>What they ask.</strong> The order is energy, then linearity, then uniformity. Uniformity correction is the last and finest step, and it is never the fix for a hardware fault.</p>
+</section>
+
+<section><h2 id="s14-1-6-3">Why there is a collimator</h2>
+<p>Gamma rays cannot be focused, so the camera has no lens. Instead, a slab of lead or tungsten with holes in it passes only the photons traveling along the holes. The cost is severe. A parallel-hole low-energy high-resolution (LEHR) collimator passes roughly one or two of every 10,000 photons emitted by a source in front of it. In any other modality that would be a fault report, and here it is the design. It is why nuclear medicine images are count-limited, and why the collimator dominates both the sensitivity and the resolution of the camera. The designs are in Lesson 80.</p>
+</section>
+
+<section><h2 id="pl79-key">If you remember nothing else</h2>
+<ul>
+<li>The gamma camera works best between about 100 and 200 keV.</li>
+<li>NaI(Tl) is hygroscopic and cracks with mechanical or thermal shock.</li>
+<li>A 9.5 mm NaI(Tl) crystal interacts with about 92% of 140 keV photons but only about 37% of 364 keV photons, and a thicker crystal gains high-energy efficiency at a slight cost in intrinsic resolution.</li>
+<li>Anger logic divides the position-weighted PMT signals by Z so that position does not depend on brightness, and Z is the energy signal.</li>
+<li>Energy resolution is about 9–10% FWHM at 140 keV, and a 20% window (126–154 keV) still accepts photons scattered through up to about 53° and records them in the wrong place.</li>
+<li>The camera is peaked daily for each radionuclide, and peaking on Co-57 (122 keV) before imaging Tc-99m lowers counts and contrast and admits more scatter.</li>
+<li>Corrections are applied in the order energy, linearity, uniformity, and the uniformity map is radionuclide-specific and must not be used to hide a hardware fault.</li>
+<li>A parallel-hole LEHR collimator passes roughly one or two of every 10,000 photons, which is why nuclear medicine images are count-limited.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl79-refs">Sources</h2>
+<ol>
+<li>Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012.</li>
+<li>Zatcepin A, Ziegler SI. Detectors in positron emission tomography. Z Med Phys 2023;33(1):4–12. doi:10.1016/j.zemedi.2022.08.004</li>
+<li>Berger MJ, Hubbell JH, Seltzer SM, et al. XCOM: Photon Cross Sections Database (NIST Standard Reference Database 8). National Institute of Standards and Technology. https://physics.nist.gov/xcom</li>
+<li>Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39(4):1017–1018 (full online presentation). doi:10.1148/rg.2019180022</li>
+<li>American College of Radiology. Nuclear Medicine Quality Control Manual. Reston, VA: ACR; 2024. https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Quality-Control-Manuals/Nuclear-Medicine-Quality-Control-Manual.pdf</li>
+</ol></section>

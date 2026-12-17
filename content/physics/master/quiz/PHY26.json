@@ -1,0 +1,365 @@
+{
+ "slot": "PHY26",
+ "questions": [
+  {
+   "id": "PHY26-001",
+   "kind": "calculation",
+   "topic": "Element thickness and resonance",
+   "stem": "A manufacturer wants a PZT element that resonates at 8 MHz. Sound travels at about 4000 m/s in PZT. How thick should the element be?",
+   "options": [
+    "0.10 mm",
+    "0.125 mm",
+    "0.25 mm",
+    "0.50 mm"
+   ],
+   "answer": 2,
+   "explain": "The element resonates when its thickness is half a wavelength in the element material. λ in PZT = 4000 m/s ÷ 8 MHz = 0.5 mm, so t = 0.25 mm. Using the full wavelength gives 0.50 mm, a quarter wavelength gives 0.125 mm, and half the wavelength in tissue (0.19 mm ÷ 2) gives about 0.10 mm.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-002",
+   "kind": "concept",
+   "topic": "Matching layer",
+   "stem": "Which description fits the matching layer on the face of a transducer?",
+   "options": [
+    "Half a wavelength thick, with the same impedance as soft tissue",
+    "A quarter wavelength thick, with impedance higher than PZT",
+    "A quarter wavelength thick, with impedance between PZT and soft tissue",
+    "A full wavelength thick, made of tungsten-loaded epoxy"
+   ],
+   "answer": 2,
+   "explain": "A matching layer is λ/4 thick and has an impedance between that of the element (about 30 MRayl) and tissue (about 1.6 MRayl), ideally their geometric mean. Tungsten-loaded epoxy is the backing material behind the element, not the face layer.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-003",
+   "kind": "calculation",
+   "topic": "Impedance mismatch",
+   "stem": "PZT has an acoustic impedance of about 30 MRayl and soft tissue about 1.6 MRayl. Without a matching layer, roughly what fraction of the incident intensity would reflect at a PZT–tissue interface?",
+   "options": [
+    "5%",
+    "19%",
+    "50%",
+    "81%"
+   ],
+   "answer": 3,
+   "explain": "R = [(Z2 − Z1)/(Z2 + Z1)]² = (28.4/31.6)² ≈ 0.81, so about 81% reflects. 19% is the fraction transmitted, not reflected. That mismatch is why a matching layer is needed.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-004",
+   "kind": "calculation",
+   "topic": "Matching layer impedance",
+   "stem": "For a single matching layer between PZT (30 MRayl) and soft tissue (1.6 MRayl), which impedance is closest to ideal?",
+   "options": [
+    "About 7 MRayl",
+    "About 1.6 MRayl",
+    "About 16 MRayl",
+    "About 32 MRayl"
+   ],
+   "answer": 0,
+   "explain": "The ideal single layer has the geometric mean impedance: √(30 × 1.6) = √48 ≈ 7 MRayl. The arithmetic mean (about 16 MRayl) is the common error; matching tissue exactly (1.6 MRayl) leaves the large mismatch at the PZT side.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-005",
+   "kind": "scenario",
+   "topic": "Damping",
+   "stem": "An engineer increases the backing (damping) material behind the elements of a broadband imaging probe. What is the main result?",
+   "options": [
+    "Higher sensitivity, a narrower bandwidth and a longer pulse",
+    "A longer pulse with a higher Q",
+    "A shorter pulse, wider bandwidth and better axial resolution",
+    "A longer near field and less beam divergence"
+   ],
+   "answer": 2,
+   "explain": "Damping stops ringing sooner, so the pulse has fewer cycles; a short pulse has a broad spectrum (low Q) and improves axial resolution. The cost is sensitivity, since energy is absorbed in the backing. Near-field length depends on aperture and wavelength, not on damping.",
+   "ref": "s12-1-7-2"
+  },
+  {
+   "id": "PHY26-006",
+   "kind": "calculation",
+   "topic": "Transmit focusing delays",
+   "stem": "A linear array focuses its transmit beam at 40 mm. Relative to the central element, when does an element 10 mm off center fire? (c = 1.54 mm/µs)",
+   "options": [
+    "About 0.8 µs before the central element",
+    "About 0.8 µs after the central element",
+    "About 8 µs before the central element",
+    "At the same time; focusing happens only on receive"
+   ],
+   "answer": 0,
+   "explain": "The off-center element is √(40² + 10²) − 40 ≈ 1.2 mm farther from the focus, which takes 1.2 ÷ 1.54 ≈ 0.8 µs. It must fire that much earlier so its wavelet reaches the focus with the central one; outer elements fire first. Transmit focusing uses delays too, not just receive.",
+   "ref": "s12-1-9-2"
+  },
+  {
+   "id": "PHY26-007",
+   "kind": "concept",
+   "topic": "Resonance versus broadband transducers",
+   "stem": "Compared with a broadband imaging probe, a dedicated continuous-wave Doppler transducer typically has:",
+   "options": [
+    "Little damping, a narrow bandwidth and a high Q",
+    "Heavy damping, a wide bandwidth and a low Q",
+    "A thicker matching layer and a shorter pulse",
+    "More elements and a wider steering range"
+   ],
+   "answer": 0,
+   "explain": "Continuous-wave Doppler needs a single, efficient frequency, so the element is left largely undamped and rings at resonance: narrow bandwidth, high Q. Imaging probes are heavily damped for short pulses, which gives the opposite.",
+   "ref": "s12-1-7-3"
+  },
+  {
+   "id": "PHY26-008",
+   "kind": "pitfall",
+   "topic": "Piezoelectric materials",
+   "stem": "Why must a PZT ultrasound probe never be sterilized in an autoclave?",
+   "options": [
+    "Steam raises the acoustic impedance of the lens",
+    "Heat turns PZT into a high-Q, narrowband material",
+    "Heat thickens the element and halves its frequency",
+    "Heat depoles PZT, erasing what makes it piezoelectric"
+   ],
+   "answer": 3,
+   "explain": "PZT becomes piezoelectric only after poling, in which it is cooled from above its Curie temperature in a strong electric field. Heating past that temperature erases the alignment completely, and the soft PZT used in imaging already depoles partly at autoclave temperatures, so the element loses sensitivity. The other options describe effects that do not occur.",
+   "ref": "s12-1-7-1"
+  },
+  {
+   "id": "PHY26-009",
+   "kind": "scenario",
+   "topic": "Intracavitary transducers",
+   "stem": "Between patients, how should an endovaginal probe that was used with a probe cover be reprocessed?",
+   "options": [
+    "No cleaning is needed if the cover was intact",
+    "A low-level disinfectant wipe of the handle only",
+    "Cleaning followed by high-level disinfection",
+    "Steam sterilization in an autoclave"
+   ],
+   "answer": 2,
+   "explain": "Endocavitary probes contact mucous membranes, so they are semicritical devices that need cleaning and high-level disinfection after every patient; covers can leak, so an intact-looking cover is not enough. Autoclave heat would depole the elements and damage the probe.",
+   "ref": "s12-1-7-8"
+  },
+  {
+   "id": "PHY26-010",
+   "kind": "scenario",
+   "topic": "Phased arrays",
+   "stem": "A resident must image the heart of an adult through a narrow intercostal window. Which probe is best suited?",
+   "options": [
+    "A 12-MHz linear array",
+    "A phased array with a small footprint",
+    "A 1–5 MHz curvilinear array with a wide convex face",
+    "A high-frequency intravascular catheter"
+   ],
+   "answer": 1,
+   "explain": "A phased array fits its small face between the ribs and steers a sector of about 90° from that point, at frequencies low enough to reach the heart. A wide convex face cannot sit between the ribs, and a 12-MHz linear array lacks penetration and makes a rectangle only as wide as its face.",
+   "ref": "s12-1-7-5"
+  },
+  {
+   "id": "PHY26-011",
+   "kind": "concept",
+   "topic": "Linear and curvilinear arrays",
+   "stem": "What is the main image-format trade-off of a curvilinear array compared with a linear array?",
+   "options": [
+    "Its scan lines diverge, so lateral line spacing coarsens with depth",
+    "It must be steered electronically for every line",
+    "It cannot use transmit focusing",
+    "Its field of view is limited to the width of the footprint"
+   ],
+   "answer": 0,
+   "explain": "On a convex face each line leaves perpendicular to the surface, so the lines fan out: a wide deep field from a modest footprint, but wider spacing between lines at depth. A field no wider than the footprint describes the linear array, and steering every line describes the phased array.",
+   "ref": "s12-1-7-4"
+  },
+  {
+   "id": "PHY26-012",
+   "kind": "scenario",
+   "topic": "1.5D arrays and elevational focusing",
+   "stem": "Faint echoes fill a small anechoic breast cyst because the slice is thick at that depth. Which transducer design most directly reduces this artifact?",
+   "options": [
+    "A phased array with a wider sector",
+    "A 1.5D array with electronic elevational focusing",
+    "A probe with heavier backing",
+    "A lower-frequency curvilinear array"
+   ],
+   "answer": 1,
+   "explain": "Volume averaging across a thick slice is a problem of elevational resolution, which a 1D array fixes with its lens. A 1.5D array has several rows in elevation that can be focused electronically, keeping the slice thin over more depths. Heavier backing improves axial, not elevational, resolution.",
+   "ref": "s12-1-7-7"
+  },
+  {
+   "id": "PHY26-013",
+   "kind": "calculation",
+   "topic": "Near-field length",
+   "stem": "An unfocused disk transducer 10 mm in diameter operates at 3 MHz in soft tissue (c = 1540 m/s). About how long is its near field?",
+   "options": [
+    "About 16 mm",
+    "About 24 mm",
+    "About 49 mm",
+    "About 97 mm"
+   ],
+   "answer": 2,
+   "explain": "λ = 1.54 mm/µs ÷ 3 MHz ≈ 0.51 mm. N = D²/4λ = 100/(4 × 0.51) ≈ 49 mm (equivalently r²/λ = 25/0.51). Dividing by 2λ instead of 4λ gives about 97 mm, and using r² with 2λ gives about 24 mm.",
+   "ref": "s12-1-8-1"
+  },
+  {
+   "id": "PHY26-014",
+   "kind": "scenario",
+   "topic": "Near and far fields",
+   "stem": "With the aperture unchanged, a transducer's frequency is increased from 2.5 to 5 MHz. What happens to its beam?",
+   "options": [
+    "The near field halves and far-field divergence increases",
+    "The near field doubles and far-field divergence decreases",
+    "The near field quadruples and divergence is unchanged",
+    "Neither changes, because both depend only on aperture"
+   ],
+   "answer": 1,
+   "explain": "N = D²/4λ, and doubling frequency halves λ, so N doubles. Divergence follows sin θ = 1.22λ/D, so halving λ roughly halves the divergence angle. Quadrupling the near field would require doubling the aperture.",
+   "ref": "s12-1-8-1"
+  },
+  {
+   "id": "PHY26-015",
+   "kind": "calculation",
+   "topic": "Focused beam width",
+   "stem": "A 10-MHz linear array (λ = 0.15 mm) uses a 15-mm active aperture focused at 30 mm. Using beam width ≈ λ × F/D, about how wide is the beam at the focus?",
+   "options": [
+    "0.08 mm",
+    "0.15 mm",
+    "0.31 mm",
+    "0.62 mm"
+   ],
+   "answer": 2,
+   "explain": "F/D = 30/15 = 2, so the width is about 0.15 × 2 ≈ 0.31 mm. Forgetting the F-number gives 0.15 mm; multiplying by (F/D)² gives 0.62 mm.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-016",
+   "kind": "scenario",
+   "topic": "Focal depth and F-number",
+   "stem": "Keeping the same aperture, the sonographer moves the transmit focus from 4 cm to 8 cm. How does the focused beam change?",
+   "options": [
+    "Narrower waist and shorter focal zone",
+    "Wider waist and longer focal zone",
+    "Wider waist and shorter focal zone",
+    "Same waist width and longer focal zone"
+   ],
+   "answer": 1,
+   "explain": "Doubling the focal length doubles the F-number. Beam width at focus scales with F/D, so it widens; focal-zone length scales with (F/D)², so it lengthens about fourfold. Weak focusing trades sharpness for depth of field.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-017",
+   "kind": "pitfall",
+   "topic": "Focusing limits",
+   "stem": "Which statement about focusing an ultrasound transducer is correct?",
+   "options": [
+    "Focusing narrows the beam everywhere, including beyond the focus",
+    "A lens can focus a transducer at any depth, even beyond its near field",
+    "Focusing lengthens the focal zone and slows divergence",
+    "A transducer cannot be focused beyond the end of its natural near field"
+   ],
+   "answer": 3,
+   "explain": "Focusing pulls the narrowest point of the beam closer than the natural near-field length; it cannot place it beyond N. A focused beam is narrow only over its focal zone and diverges faster beyond it, so the other statements are wrong.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-018",
+   "kind": "scenario",
+   "topic": "Focus and shadowing",
+   "stem": "A 3-mm gallbladder stone shows no acoustic shadow. The transmit focal zone is set 4 cm shallower than the stone. What is the best first adjustment?",
+   "options": [
+    "Move the focal zone to the depth of the stone",
+    "Increase the overall gain",
+    "Switch to a lower frequency",
+    "Add spatial compounding"
+   ],
+   "answer": 0,
+   "explain": "Where the beam is wider than the stone, sound passes around it and fills in the shadow. Placing the focus at the stone narrows the beam there so the stone blocks most of it. Gain, a lower frequency (which widens the beam) and compounding do not narrow the beam at the stone.",
+   "ref": "s12-1-8-2"
+  },
+  {
+   "id": "PHY26-019",
+   "kind": "concept",
+   "topic": "Side lobes and apodization",
+   "stem": "Which design feature lowers side lobes but does not change grating lobes?",
+   "options": [
+    "Apodization of the outer elements",
+    "A finer element pitch",
+    "Heavier backing material",
+    "A thicker matching layer"
+   ],
+   "answer": 0,
+   "explain": "Apodization drives and weights the outer elements less, which suppresses side lobes at the cost of a slightly wider main lobe. Grating lobes depend on element pitch relative to wavelength, which apodization leaves unchanged; a finer pitch is what removes them.",
+   "ref": "s12-1-8-3"
+  },
+  {
+   "id": "PHY26-020",
+   "kind": "calculation",
+   "topic": "Grating lobes",
+   "stem": "A linear array has an element pitch of 0.4 mm and transmits at 5 MHz (λ ≈ 0.31 mm) with no steering. At about what angle does the first grating lobe appear?",
+   "options": [
+    "About 18°",
+    "About 30°",
+    "About 50°",
+    "No grating lobe forms at this pitch"
+   ],
+   "answer": 2,
+   "explain": "sin θg = λ/d = 0.31/0.4 ≈ 0.77, so θg ≈ 50°. A grating lobe exists because the pitch is larger than λ/2 (and here larger than λ). Pitch of λ/2 or less would prevent grating lobes at any steering angle.",
+   "ref": "s12-1-8-3"
+  },
+  {
+   "id": "PHY26-021",
+   "kind": "scenario",
+   "topic": "Grating lobes",
+   "stem": "A phased array that is free of grating lobes at its design frequency develops ghost echoes off to the side when run at a higher frequency with wide steering. Why?",
+   "options": [
+    "Higher frequency lengthens the pulse",
+    "The element pitch is now large compared with the shorter wavelength",
+    "Apodization is switched off at higher frequencies",
+    "Side lobes always grow with frequency"
+   ],
+   "answer": 1,
+   "explain": "Grating-lobe position follows sin θg = sin θs − λ/d. At a higher frequency λ shrinks, so λ/d falls and the grating lobe moves into the field, especially when steered. The pitch that was about λ/2 at the design frequency is no longer fine enough.",
+   "ref": "s12-1-8-3"
+  },
+  {
+   "id": "PHY26-022",
+   "kind": "calculation",
+   "topic": "Beam steering",
+   "stem": "A phased array with 0.3-mm element pitch steers its beam 30° from straight ahead. What time delay is needed between neighbouring elements? (c = 1.54 mm/µs)",
+   "options": [
+    "About 49 ns",
+    "About 195 ns",
+    "About 970 ns",
+    "About 97 ns"
+   ],
+   "answer": 3,
+   "explain": "Δt = d sin θ/c = (0.3 mm × 0.5)/1.54 mm/µs ≈ 0.097 µs = 97 ns. Forgetting the sin 30° factor gives about 195 ns; a decimal slip gives 970 ns.",
+   "ref": "s12-1-9-3"
+  },
+  {
+   "id": "PHY26-023",
+   "kind": "concept",
+   "topic": "Dynamic receive focusing",
+   "stem": "Which statement compares dynamic receive focusing with multiple transmit focal zones correctly?",
+   "options": [
+    "Both reduce frame rate in proportion to the number of focal depths",
+    "Neither affects lateral resolution, only axial resolution",
+    "Dynamic receive focusing reduces frame rate, while extra transmit zones do not",
+    "Extra transmit zones reduce frame rate, while dynamic receive focusing does not"
+   ],
+   "answer": 3,
+   "explain": "Each transmit pulse can be focused at only one depth, so extra transmit zones need extra pulses per line and lower the frame rate. On receive, the delays are updated continuously as echoes arrive from one pulse, so focusing follows depth at no time cost. Both improve lateral, not axial, resolution.",
+   "ref": "s12-1-9-2"
+  },
+  {
+   "id": "PHY26-024",
+   "kind": "scenario",
+   "topic": "Phase aberration",
+   "stem": "In a patient with a very thick subcutaneous fat layer, point-like echoes look smeared sideways despite correct focal-zone placement. Which adjustment addresses the cause?",
+   "options": [
+    "Raise the assumed speed of sound above 1540 m/s",
+    "Lower the assumed speed of sound toward that of fat",
+    "Increase the overall gain",
+    "Add more transmit focal zones"
+   ],
+   "answer": 1,
+   "explain": "Beamforming delays assume 1540 m/s; fat carries sound at about 1450 m/s, so the wavelets arrive out of step and the focus smears (phase aberration). Setting a lower assumed speed restores coherent focusing. Gain and extra focal zones do not fix the timing error.",
+   "ref": "s12-1-9-2"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+  "slot": "MK12",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 27-year-old woman has 2 years of back pain, generalized bone pain and polyarthralgia. Radiographs of the pelvis also showed multiple lytic lesions. A lateral skull radiograph is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5495117/poljradiol-82-333-g004.webp",
+        "crop": [
+          0.315,
+          0.485,
+          0.995,
+          0.985
+        ],
+        "alt": "Lateral radiograph of the skull"
+      },
+      "options": [
+        "Primary hyperparathyroidism",
+        "Multiple myeloma",
+        "Paget disease of bone",
+        "Fibrous dysplasia",
+        "Senile osteoporosis"
+      ],
+      "answer": 0,
+      "explain": "Innumerable tiny lucencies with a granular calvarium and loss of definition of the inner table give the salt-and-pepper (pepper-pot) skull of trabecular resorption in hyperparathyroidism; the pelvic lytic lesions would be brown tumors. Myeloma is the main mimic, but it produces discrete, larger punched-out lesions on a background of otherwise normal calvarial texture.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old man has 1 year of low back pain, generalized weakness and recurrent nephrolithiasis, with abnormal renal function tests. A frontal pelvic radiograph is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5495117/poljradiol-82-333-g013.webp",
+        "crop": [
+          0,
+          0,
+          0.72,
+          1
+        ],
+        "alt": "Frontal radiograph of the pelvis"
+      },
+      "options": [
+        "Renal osteodystrophy",
+        "Senile osteoporosis",
+        "Paget disease of bone",
+        "Osteoblastic metastases",
+        "Ankylosing spondylitis"
+      ],
+      "answer": 0,
+      "explain": "Diffusely increased bone density with pseudofractures of the superior pubic rami and widened, irregular sacroiliac joints (subchondral resorption) combines the sclerosis and hyperparathyroid resorption of secondary hyperparathyroidism with the softening of osteomalacia, which is renal osteodystrophy. Ankylosing spondylitis can mimic the sacroiliac changes but does not cause diffuse sclerosis or pseudofractures.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 19-year-old woman has back and hip pain thought clinically to be inflammatory. Sacroiliac joint MRI was unremarkable. A frontal pelvic radiograph is shown. What do the arrows indicate?",
+      "image": {
+        "src": "5495117/poljradiol-82-333-g007.webp",
+        "crop": [
+          0.02,
+          0.03,
+          0.49,
+          0.97
+        ],
+        "alt": "Frontal radiograph of the pelvis"
+      },
+      "options": [
+        "Pseudofractures (Looser zones)",
+        "Subchondral resorption",
+        "Brown tumors",
+        "Bone islands",
+        "Healed traumatic fractures"
+      ],
+      "answer": 0,
+      "explain": "Lucent bands running perpendicular to the cortex at the medial femoral necks and superior pubic ramus, on a background of hazy, fuzzy bone density, are pseudofractures (Looser zones), the hallmark of osteomalacia; low vitamin D, calcium and phosphate confirm it. Other classic sites are the lateral scapular borders and the ribs. Brown tumors are well-defined lytic lesions of hyperparathyroidism, not linear cortical lucencies.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 61-year-old man has 4 years of stiffness of all four limbs. Pelvic and spine radiographs show diffusely increased bone density with ossification of the sacrotuberous ligaments and the posterior longitudinal ligament. A forearm radiograph is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5495117/poljradiol-82-333-g008.webp",
+        "crop": [
+          0.7,
+          0.02,
+          0.97,
+          0.98
+        ],
+        "alt": "Frontal radiograph of the right forearm"
+      },
+      "options": [
+        "Skeletal fluorosis",
+        "Diffuse idiopathic skeletal hyperostosis",
+        "Ankylosing spondylitis",
+        "Renal osteodystrophy",
+        "Melorheostosis"
+      ],
+      "answer": 0,
+      "explain": "Ossification of the interosseous membrane (arrow), together with diffuse osteosclerosis and ossified ligaments, tendon attachments and posterior longitudinal ligament, is characteristic of skeletal fluorosis. DISH also ossifies ligaments and entheses but bone density is normal, which is the key distinguishing point; renal osteodystrophy causes sclerosis without widespread ligamentous ossification.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 67-year-old man has multiple joint pains and right hip pain; pelvic radiographs show advanced osteoarthritis of the right hip. A lateral lumbar spine radiograph is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5495117/poljradiol-82-333-g009.webp",
+        "crop": [
+          0.235,
+          0.03,
+          0.395,
+          0.97
+        ],
+        "alt": "Lateral radiograph of the lumbar spine"
+      },
+      "options": [
+        "Alkaptonuria (ochronosis)",
+        "Ankylosing spondylitis",
+        "Diffuse idiopathic skeletal hyperostosis",
+        "Renal osteodystrophy",
+        "Scheuermann disease"
+      ],
+      "answer": 0,
+      "explain": "Calcification of the intervertebral discs at multiple levels (arrows) with diffuse disc space narrowing and osteopenia, plus premature large-joint osteoarthritis, is the classic picture of ochronotic arthropathy in alkaptonuria. DISH produces flowing anterior ossification with preserved disc spaces, and ankylosing spondylitis produces thin marginal syndesmophytes rather than dense disc calcification.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 28-year-old man has chronic mid and low back pain. MRI showed only mild degenerative change. A coned lateral radiograph of the thoracolumbar junction is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5495117/poljradiol-82-333-g012.webp",
+        "crop": [
+          0.565,
+          0,
+          0.98,
+          0.99
+        ],
+        "alt": "Coned lateral radiograph of the thoracolumbar junction"
+      },
+      "options": [
+        "Scheuermann disease",
+        "Osteoporotic compression fractures",
+        "Ankylosing spondylitis",
+        "Alkaptonuria (ochronosis)",
+        "Diffuse idiopathic skeletal hyperostosis"
+      ],
+      "answer": 0,
+      "explain": "In a young adult, anterior wedging of several contiguous vertebrae at the thoracolumbar junction with endplate irregularity and disc space narrowing, causing kyphosis, indicates Scheuermann disease. Osteoporotic compression fractures occur in older patients with low bone density and lack the multilevel endplate irregularity of a growth disorder.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 57-year-old HLA-B27-positive man is referred with presumed ankylosing spondylitis. Radiographs show flowing ossification along the anterior aspect of at least four contiguous vertebral bodies with preserved disc spaces, and CT shows bridging ossification at the sacroiliac joints without erosions or joint space narrowing. Bone density is normal. What is the most likely diagnosis?",
+      "options": [
+        "Diffuse idiopathic skeletal hyperostosis",
+        "Ankylosing spondylitis",
+        "Skeletal fluorosis",
+        "Psoriatic spondyloarthritis",
+        "Alkaptonuria"
+      ],
+      "answer": 0,
+      "explain": "Flowing anterior ossification over four or more contiguous vertebrae with preserved discs, no sacroiliac erosion, sclerosis or narrowing, and no facet ankylosis is DISH, which can mimic spondyloarthritis clinically and on a quick read of SI joint CT. Ankylosing spondylitis has thin marginal syndesmophytes, erosive sacroiliitis and facet ankylosis, and normal bone density helps exclude fluorosis.",
+      "ref": "s12"
+    },
+    {
+      "kind": "management",
+      "stem": "A 45-year-old woman has hypercalcemia and an elevated PTH level. Which radiograph is most sensitive for detecting subperiosteal bone resorption?",
+      "options": [
+        "Posteroanterior radiographs of both hands",
+        "Lateral radiograph of the skull",
+        "Frontal radiograph of the pelvis",
+        "Lateral radiograph of the lumbar spine",
+        "Frontal radiograph of the chest"
+      ],
+      "answer": 0,
+      "explain": "Hand radiographs are the most sensitive way to detect subperiosteal resorption, classically along the radial aspects of the middle phalanges, giving a frayed, lace-like outer cortex. Skull, pelvic and chest films may show salt-and-pepper calvarium, sacroiliac subchondral resorption or distal clavicle resorption, but these are usually later or less conspicuous findings.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 2-year-old child with poor nutrition has bowed legs and delayed walking. Which radiographic finding at the knees is most characteristic of rickets?",
+      "options": [
+        "Widened physes with frayed, splayed metaphyses",
+        "Dense metaphyseal band with a lucent band beneath it",
+        "Periosteal elevation with subperiosteal hemorrhage",
+        "Diffuse osteosclerosis with bone-in-bone appearance",
+        "Sharply defined metaphyseal corner fractures"
+      ],
+      "answer": 0,
+      "explain": "Rickets is a failure of mineralization at the growth plate, producing widened, bulky physes with irregular, frayed and cupped or splayed metaphyses, and later bowing. A dense metaphyseal line with a subjacent lucent band and subperiosteal hemorrhage suggest scurvy, and classic metaphyseal corner fractures raise concern for nonaccidental trauma.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old woman has 2 years of bone pain and weakness. Radiographs show diffuse osteopenia and multiple insufficiency fractures of the femoral neck and metacarpal bases. Labs show severe hypophosphatemia with renal phosphate wasting. What is the most likely underlying cause?",
+      "options": [
+        "Phosphaturic mesenchymal tumor",
+        "Parathyroid adenoma",
+        "Dietary vitamin D deficiency",
+        "Multiple myeloma",
+        "Chronic kidney disease"
+      ],
+      "answer": 0,
+      "explain": "Severe hypophosphatemia from renal phosphate wasting with osteomalacic insufficiency fractures in an adult suggests tumor-induced (oncogenic) osteomalacia, caused by a small, often occult phosphaturic mesenchymal tumor that should be sought with further imaging; resection cures it. Dietary vitamin D deficiency also causes osteomalacia but without isolated renal phosphate wasting, and a parathyroid adenoma causes hypercalcemia.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 40-year-old woman with hypercalcemia has several well-defined lytic lesions in the pelvis and femur, along with subperiosteal resorption of the medial proximal femoral cortex and subchondral resorption at the sacroiliac joints. What do the lytic lesions most likely represent?",
+      "options": [
+        "Brown tumors",
+        "Multiple myeloma",
+        "Lytic metastases",
+        "Langerhans cell histiocytosis",
+        "Intraosseous ganglion cysts"
+      ],
+      "answer": 0,
+      "explain": "In the setting of hyperparathyroid resorption (subperiosteal, subchondral, trabecular), well-defined lytic lesions are brown tumors, collections of osteoclasts and fibrous tissue that regress after parathyroidectomy. They can mimic myeloma or metastases, which is why recognizing the accompanying resorption patterns and checking PTH matters.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 48-year-old woman has diffuse bone pain and generalized osteopenia on radiographs, and both osteomalacia and osteoporosis are being considered. Which feature defines osteomalacia and distinguishes it from osteoporosis?",
+      "options": [
+        "Defective mineralization of osteoid",
+        "Reduced bone mass with normal mineralization",
+        "Thinned cortices",
+        "Vertebral compression deformities",
+        "Increased radiolucency of bone"
+      ],
+      "answer": 0,
+      "explain": "Osteomalacia (and rickets in children) is a defect in mineralization of normally formed osteoid, which softens bone and produces fuzzy bone texture, pseudofractures and bowing. Osteoporosis is reduced bone mass with normal mineralization; thinned cortices, increased lucency and vertebral compression deformities can occur in both and do not separate them.",
+      "ref": "s12"
+    }
+  ]
+}

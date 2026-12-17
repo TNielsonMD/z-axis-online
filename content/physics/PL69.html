@@ -1,0 +1,103 @@
+<!--title: MRI: spatial encoding, scan time and k-space-->
+<section><h2 id="s13-1-8">Spatial localization: three jobs for the gradients</h2>
+<p>Lessons 64–68 covered where the MR signal comes from and how a sequence gives it contrast. This one covers how the scanner works out where each piece of signal came from and how long that takes.</p>
+<p>A receive coil detects the whole excited volume at once, so position has to be written into the signal itself. A gradient coil adds a field that changes linearly along one axis, which makes frequency depend on position: f(x) = (γ/2π)(B<sub>0</sub> + G·x), with γ/2π = 42.58 MHz/T for hydrogen. A 10 mT/m gradient spreads frequencies by 426 Hz per millimeter. Every sequence uses gradients for three jobs: selecting a slice, encoding phase along one in-plane axis, and encoding frequency along the other. Any physical gradient (x, y or z) can do any job, and combining them gives oblique planes.</p>
+
+<h3 id="s13-1-8-1">Slice selection</h3>
+<p>The slice-select gradient is on during the RF pulse. The pulse contains a narrow band of frequencies, its bandwidth Δf, and only protons whose Larmor frequency falls inside that band are tipped (<a class="xref" href="#x-phy31-d1">Figure 69.1</a>).</p>
+<p><strong>slice thickness = Δf<sub>RF</sub> ÷ [(γ/2π) × G<sub>slice</sub>]</strong></p>
+<p>A 1.28-kHz pulse with a 10 mT/m gradient (426 Hz/mm) excites 1280 ÷ 426 = 3.0 mm. To get 1.5 mm you double the gradient or halve the RF bandwidth, and a narrower bandwidth means a longer pulse. The slice's position is set by the pulse's center frequency: shifting it 4.26 kHz moves the slice 1 cm along a 10 mT/m gradient.</p>
+<figure class="fig" id="x-phy31-d1"><img src="/physics/img/PHY31-d1.svg" width="880" height="480" alt="Two graphs of precession frequency against position along the slice-select axis. Left: one RF band crossed by a shallow and a steep gradient line, the steep line giving a thinner slice. Right: one gradient line crossed by a wide band at the center frequency and a narrow band at an offset frequency, giving a thinner slice at a new position"><figcaption><b class="cap-label">Figure 69.1.</b> <span class="cap-p"><strong>Slice selection.</strong> A steeper gradient (a) or a narrower RF band (b) gives a thinner slice, and shifting the band's center frequency moves it.</span></figcaption></figure>
+<p>No real pulse has a perfectly square spectrum, so the slice profile has tails that tip neighboring tissue (cross-talk, Lesson 73). After excitation, a short gradient lobe of opposite polarity rephases the spins across the slice. Without it the slice dephases and loses signal.</p>
+<p class="callout"><strong>What they ask.</strong> A thinner slice needs a stronger slice-select gradient or a narrower RF bandwidth. The slice location is set by the RF center frequency. SNR is proportional to slice thickness.</p>
+
+<h3 id="s13-1-8-2">Phase encoding</h3>
+<p>Between excitation and readout, a brief phase-encoding gradient makes protons precess at rates that depend on position. When it switches off they share one frequency again but keep a phase offset proportional to position. One echo cannot separate many positions by phase, so the measurement is repeated with a different gradient amplitude each time. In conventional spin echo and gradient echo each TR gives one step, so a 256-row matrix needs 256 TRs per average. The phase direction therefore governs scan time.</p>
+<p>Successive steps are a full TR apart, so anything that moves between them (breathing, pulsating vessels, CSF) is mis-encoded and ghosts along the phase direction. Anatomy outside the phase FOV wraps into the image (Lesson 74 covers both). Choosing the phase direction decides where ghosts and wrap fall and, since a shorter dimension needs fewer steps, how long the scan takes.</p>
+
+<h3 id="s13-1-8-3">Frequency encoding</h3>
+<p>The readout gradient is on while the echo is sampled, so position along that axis is written as frequency. One echo contains every column, and its Fourier transform sorts them. More readout samples cost no extra TRs, only a longer readout and possibly a longer minimum TE. A prephasing lobe of half the readout area comes first, so that the echo peaks mid-readout. Total bandwidth = (γ/2π) × G<sub>read</sub> × FOV, and pixel size is FOV ÷ matrix (240 mm ÷ 256 = 0.94 mm).</p>
+<p>Anything else that shifts frequency is drawn in the wrong column along the readout: fat's 3.5 ppm chemical shift (about 220 Hz at 1.5 T, 440 Hz at 3 T) and susceptibility near metal or air. The size of that shift in pixels depends on the receive bandwidth (Lesson 70).</p>
+<p class="callout"><strong>What they ask.</strong> Motion ghosts and wrap run along the phase-encoding direction. Chemical shift and susceptibility displacement run along the frequency-encoding direction. Swapping the two directions rotates the artifacts.</p>
+
+<h3 id="s13-1-8-4">Multislice acquisition</h3>
+<p>A spin echo with TR 500 ms and TE 15 ms spends most of each TR waiting for T1 recovery. Multislice imaging fills that dead time by exciting the other slices in turn, each at its own RF frequency, before slice 1 is due again. Slices per TR ≈ TR ÷ time per slice (roughly TE plus readout and overhead), so at 25 ms per slice a TR of 500 ms allows about 20.</p>
+<p>Up to that limit extra slices are free, and beyond it a second pass doubles the time. Short-TR T1-weighted series can therefore run out of slices, and lengthening TR to fit more quietly reduces the T1 weighting. Interleaved order (odd slices, then even) limits cross-talk.</p>
+
+<h3 id="s13-1-8-5">2D and 3D acquisitions</h3>
+<p>A 3D acquisition excites a slab and phase-encodes a second time along it, in steps (k<sub>z</sub>) called partitions. Time is multiplied by the number of partitions, so 3D needs a short TR: spoiled gradient echo (liver dynamics, MP-RAGE) or fast spin echo with long variable-flip-angle echo trains.</p>
+<p>In return you get contiguous thin slices with no gap or cross-talk, and isotropic voxels (for example 1 mm<sup>3</sup>) that reformat in any plane. SNR is also higher, because every excitation contributes to every partition: the gain is √N<sub>z</sub> over a 2D slice of the same thickness and TR. The costs are time, motion anywhere corrupting the whole volume, and wrap in the slice direction from the slab edges, which oversampling the partitions removes at a proportional cost in time.</p>
+</section>
+
+<section><h2 id="s13-1-9">Reading a timing diagram</h2>
+<p>A timing diagram has one line each for RF, slice select, phase encode, the readout gradient, and the signal with its sampling (ADC) window (<a class="xref" href="#x-phy31-d2">Figure 69.2</a>). Slice select is on during every RF pulse. Phase encoding is drawn as a ladder, one rung per TR, or per echo in fast spin echo. TE runs from the center of the excitation to the echo peak, and TR from one excitation to the next.</p>
+<p>The area under a lobe (amplitude × duration) sets the phase it imparts, so matched lobes cancel. In spin echo the readout prephaser has the <em>same</em> sign as the readout, because the 180° pulse between them inverts the phase. In gradient echo the prephaser is negative and the echo is formed purely by gradient reversal. Fast spin echo repeats 180° pulses, each followed by its own phase step and a rewinder. Echo-planar imaging shows an oscillating readout with small phase “blips” (Lesson 68), and diffusion adds large matched gradients around the 180° pulse (Lesson 72).</p>
+<figure class="fig" id="x-phy31-d2"><img src="/physics/img/PHY31-d2.svg" width="880" height="540" alt="Spin-echo timing diagram with rows for RF, slice-select, phase-encode and readout gradients and signal, showing 90 and 180 degree pulses, a slice rephasing lobe, a phase-encoding ladder, a readout prephasing lobe and readout gradient centered on the spin echo, and brackets for TE/2, TE and TR"><figcaption><b class="cap-label">Figure 69.2.</b> <span class="cap-p"><strong>Spin-echo timing diagram.</strong> The echo forms at TE, twice the 90°–180° interval, while the ADC samples.</span></figcaption></figure>
+</section>
+
+<section><h2 id="s13-1-10">What sets the acquisition time</h2>
+<p>For a 2D Cartesian sequence:</p>
+<p><strong>Acquisition time = TR × N<sub>phase</sub> × NEX ÷ (ETL × R)</strong></p>
+<p>NEX (or NSA) is the number of signal averages, ETL is the fast spin-echo echo-train length (1 for conventional sequences) and R is the parallel imaging factor. For 3D, multiply by the number of partitions N<sub>z</sub>. The frequency matrix, the number of 2D slices (within the TR limit), the slice thickness and the receive bandwidth do not appear. A question that hands you a frequency matrix is checking whether you will use it.</p>
+<p>A T1 spin echo with TR 500 ms, 256 phase steps and NEX 1 takes 0.5 s × 256 = 128 s. A T2 fast spin echo with TR 4000 ms, 256 steps, NEX 2 and ETL 16 takes 4 × 256 × 2 ÷ 16 = 128 s, or 64 s with R = 2. A 3D gradient echo with TR 5 ms and 256 × 128 steps takes 164 s, or 41 s with R = 2 in each phase direction (R = 4).</p>
+<p>Every shortcut costs something (<a class="xref" href="#x-phy31-t1">Table 69.1</a>). At fixed voxel size, SNR scales with the square root of the total sampling time.</p>
+<figure class="tbl" id="x-phy31-t1"><figcaption><b class="cap-label">Table 69.1.</b> <span class="cap-title">What each change does to time and SNR (other factors fixed)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Change</th><th>Scan time</th><th>SNR</th><th>Other effect</th></tr></thead>
+<tbody>
+<tr><td>Double TR</td><td>× 2</td><td>Higher</td><td>Less T1 weighting; more slices fit</td></tr>
+<tr><td>Double phase steps, same FOV</td><td>× 2</td><td>÷ √2</td><td>Finer phase resolution</td></tr>
+<tr><td>Double NEX</td><td>× 2</td><td>× √2</td><td>Motion ghosts averaged</td></tr>
+<tr><td>Double ETL</td><td>÷ 2</td><td>About the same</td><td>More blurring and SAR</td></tr>
+<tr><td>Parallel imaging, factor R</td><td>÷ R</td><td>÷ (g√R)</td><td>Unfolding artifacts at high R</td></tr>
+<tr><td>Partial Fourier (about 60% of lines)</td><td>About × 0.6</td><td>Lower</td><td>Uses k-space symmetry</td></tr>
+<tr><td>Double receive bandwidth</td><td>No direct change</td><td>÷ √2</td><td>Half the chemical shift</td></tr>
+<tr><td>Double frequency matrix</td><td>No change</td><td>÷ √2</td><td>Longer readout and minimum TE (same total bandwidth)</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> Learn the formula and what is missing from it. SNR rises only as √NEX, so doubling NEX doubles the time for √2 more SNR, and doubling the SNR by averaging alone takes four times the scan.</p>
+</section>
+
+<section><h2 id="s13-1-11">k-space and Fourier reconstruction</h2>
+<p>Each digitized sample measures how strongly the object contains one spatial frequency, a stripe pattern of a given spacing and orientation. The samples are stored in k-space, and a 2D inverse Fourier transform turns the full matrix into the image. k-space has a worse reputation than it deserves: five facts answer nearly every question.</p>
+
+<h3 id="s13-1-11-1">What k-space controls</h3>
+<p>k is spatial frequency in cycles per meter, and it is set by the area under the gradient waveform. The readout gradient sweeps one row (k<sub>x</sub>) per echo, and the phase step picks the row (k<sub>y</sub>) (<a class="xref" href="#x-phy31-d3">Figure 69.3</a>).</p>
+<p><strong>Center versus periphery.</strong> The center (low spatial frequencies) holds most of the signal and sets contrast and SNR. The periphery holds edges and fine detail. The center alone gives correct contrast but a blurred image, and the periphery alone gives an edge map.</p>
+<p><strong>Spacing sets the FOV.</strong> The rule is Δk = 1/FOV. Skipping every other line doubles Δk, halves the FOV and wraps the anatomy, while the pixel size stays the same (<a class="xref" href="#x-phy31-p1">Figure 69.4</a>).</p>
+<p><strong>Extent sets resolution.</strong> Sampling to ±k<sub>max</sub> gives pixels of 1/(2k<sub>max</sub>) = FOV/N. A 256-mm FOV has Δk = 3.9 cycles/m, and 256 lines reach ±500 cycles/m, giving 1-mm pixels. Truncating the extent blurs the image and rings at sharp edges.</p>
+<p><strong>Every point affects every pixel.</strong> One bad point (a spike) becomes stripes across the image (Lesson 74). Contrast is set by <em>when</em> the center was acquired: the effective TE of fast spin echo, or peak arterial gadolinium in contrast-enhanced MRA.</p>
+<p><strong>Symmetry.</strong> Ideal data are conjugate-symmetric about the center, so a little over half can stand in for the whole (partial Fourier).</p>
+<figure class="fig" id="x-phy31-d3"><img src="/physics/img/PHY31-d3.svg" width="880" height="470" alt="Left: a square k-space grid of horizontal phase-encoding lines with a shaded central disc labeled contrast and signal and a periphery labeled edges and detail, line spacing marked delta k equals one over FOV. Right: four small panels showing linear Cartesian lines, an echo-planar zigzag, radial spokes and a spiral trajectory"><figcaption><b class="cap-label">Figure 69.3.</b> <span class="cap-p"><strong>k-space and trajectories.</strong> (a) Each line is one readout. (b) Cartesian filling takes one line per TR, echo-planar imaging zigzags through every line after one excitation, and radial and spiral paths cross the center on every shot.</span></figcaption></figure>
+<figure class="fig" id="x-phy31-p1"><img src="/api/img?k=phys/PHY31-p1.webp" width="1000" height="840" alt="Abdominal k-space data fully sampled beside an axial T2-weighted image of the kidneys, and below it the same k-space with every other line removed beside a half-height image with wraparound"><figcaption><b class="cap-label">Figure 69.4.</b> <span class="cap-p"><strong>Line spacing and FOV.</strong> Removing every other line halves the phase FOV and folds the anatomy. Parallel imaging starts from aliased data like this and unfolds it with coil sensitivity information. <span class="cap-src">Source: Huang SY et al, RadioGraphics 2015, Figure 19.</span></span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> Expect a question that removes part of k-space and asks what the image looks like. The center alone gives correct contrast but a blurred image, the periphery alone gives an edge map, and keeping only every other line gives half the FOV with wrap.</p>
+
+<h3 id="s13-1-11-2">Ways of filling k-space</h3>
+<p>Linear order, one line per TR from top to bottom, is the default, and it reaches the center in the middle of the scan. <strong>Centric and elliptic-centric order</strong> acquire the center first. Contrast-enhanced MRA uses them so that contrast is fixed as the bolus peaks, which avoids venous contamination. Sampling the center while gadolinium is still rising causes ringing at vessel edges.</p>
+<p><strong>Radial and PROPELLER (BLADE)</strong> acquisitions cross the center on every shot, so motion is averaged rather than ghosted along one axis. Radial “stack-of-stars” allows free-breathing 3D liver imaging. <strong>Spiral</strong> filling is efficient but blurs with off-resonance.</p>
+<p><strong>Echo trains</strong> fill several lines per excitation. Fast spin echo fills ETL lines per TR, with the echoes nearest the chosen TE at the center. Echo-planar imaging fills all of k-space after one excitation (or a few, in multishot), and its long readout brings susceptibility distortion along the phase direction.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Partial Fourier in the phase direction saves time (single-shot fast spin echo such as HASTE), whereas fractional echo in the readout saves no lines but shortens TE and TR. View sharing (keyhole) samples the center often and the periphery rarely, borrowing peripheral data from neighboring frames, as in time-resolved MRA (TWIST, TRICKS). Undersampled data can be completed in reconstruction by parallel imaging (SENSE in image space, GRAPPA in k-space), compressed sensing (pseudo-random undersampling with iterative reconstruction) or deep-learning reconstruction, which postdates the 2018 curriculum.</p>
+</section>
+
+<section><h2 id="s13-1-12">The hardware behind it</h2>
+<p>The magnet, gradients, shims, RF transmitter and RF receiver with its coils sit inside a copper or aluminum Faraday cage that keeps outside radio signals out. The cage does nothing to contain the static field. Lesson 70 covers each component.</p>
+</section>
+
+<section><h2 id="pl69-key">If you remember nothing else</h2>
+<ul>
+<li>Slice thickness equals the RF bandwidth divided by (γ/2π) × G, and the RF center frequency sets the slice position.</li>
+<li>Phase encoding takes one step per TR (per echo in fast spin echo), so it sets the scan time and carries motion ghosts and wrap.</li>
+<li>Chemical shift and susceptibility displace signal along the frequency-encoding direction.</li>
+<li>Scan time is TR × N<sub>phase</sub> × NEX ÷ (ETL × R), multiplied by N<sub>z</sub> in 3D, and SNR rises only as √NEX.</li>
+<li>The center of k-space sets contrast and SNR, the periphery sets detail, Δk = 1/FOV, and the extent sets the pixel size.</li>
+<li>Centric ordering times the contrast to the bolus, and radial and PROPELLER acquisitions resist motion.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl69-refs">Sources</h2>
+<ol>
+<li>National Institute of Standards and Technology. CODATA 2022 recommended values: proton gyromagnetic ratio over 2π. https://physics.nist.gov/cgi-bin/cuu/Value?gammapbar</li>
+<li>Huang SY, Seethamraju RT, Patel P, Hahn PF, Kirsch JE, Guimaraes AR. Body MR imaging: artifacts, k-space, and solutions. RadioGraphics 2015;35(5):1439–1460. doi:10.1148/rg.2015140289</li>
+<li>Primrose CW, Hecht EM, Roditi G, et al. MR angiography series: fundamentals of contrast-enhanced MR angiography. RadioGraphics 2021;41:E138–E139 (online presentation). doi:10.1148/rg.2021200215</li>
+<li>Pruessmann KP, Weiger M, Scheidegger MB, Boesiger P. SENSE: sensitivity encoding for fast MRI. Magn Reson Med 1999;42(5):952–962.</li>
+<li>Griswold MA, Jakob PM, Heidemann RM, et al. Generalized autocalibrating partially parallel acquisitions (GRAPPA). Magn Reson Med 2002;47(6):1202–1210.</li>
+<li>Lustig M, Donoho D, Pauly JM. Sparse MRI: the application of compressed sensing for rapid MR imaging. Magn Reson Med 2007;58(6):1182–1195.</li>
+</ol></section>

@@ -1,0 +1,170 @@
+{
+ "slot": "PL60",
+ "questions": [
+  {
+   "id": "PHY27-005",
+   "kind": "scenario",
+   "topic": "Transmit Focal Zones",
+   "stem": "During a fetal cardiac sweep the frame rate is 12 frames/s with three transmit focal zones, 14 cm depth and a wide sector. Which single change raises the frame rate the most?",
+   "options": [
+    "Switch to a higher-frequency transducer",
+    "Increase the overall gain",
+    "Reduce the depth from 14 to 12 cm",
+    "Use one transmit focal zone instead of three"
+   ],
+   "answer": 3,
+   "explain": "Each transmit focal zone needs its own pulse on every line, so going from three zones to one triples frame rate. Reducing depth from 14 to 12 cm raises it only by 14/12, about 17%. Transducer frequency and receiver gain do not enter the frame-rate equation.",
+   "ref": "s12-2-5-2"
+  },
+  {
+   "id": "PHY27-009",
+   "kind": "pitfall",
+   "topic": "Pre- and Post-Processing",
+   "stem": "After an image is frozen, the radiologist wants to change its appearance. Which adjustment still acts on the frozen image?",
+   "options": [
+    "TGC",
+    "Write zoom",
+    "Gray map",
+    "Persistence"
+   ],
+   "answer": 2,
+   "explain": "Gray maps are post-processing: they act on stored data, as do read zoom and measurements. TGC, write zoom and persistence are pre-processing applied during acquisition, so they cannot alter an image already in memory.",
+   "ref": "s12-2-6-1"
+  },
+  {
+   "id": "PHY27-010",
+   "kind": "calculation",
+   "topic": "Measurements",
+   "stem": "A 4.0-cm layer of subcutaneous fat (speed of sound 1450 m/s) is measured with calipers on a scanner that assumes 1540 m/s. What thickness is displayed?",
+   "options": [
+    "3.8 cm",
+    "4.0 cm",
+    "4.2 cm",
+    "4.6 cm"
+   ],
+   "answer": 2,
+   "explain": "Sound is slower in fat, so echoes return late and the scanner places them too deep: displayed = 4.0 × 1540/1450 ≈ 4.2 cm, about 6% too thick. Choosing 3.8 cm inverts the ratio.",
+   "ref": "s12-2-6-3"
+  },
+  {
+   "id": "PHY27-011",
+   "kind": "calculation",
+   "topic": "Doppler Equation",
+   "stem": "A 3-MHz pulsed Doppler beam is aligned with flow (θ = 0°) in a vessel where blood moves at 77 cm/s toward the transducer. What is the Doppler shift?",
+   "options": [
+    "1.5 kHz",
+    "3.0 kHz",
+    "6.0 kHz",
+    "300 Hz"
+   ],
+   "answer": 1,
+   "explain": "Δf = 2 f0 v cos θ/c = 2 × 3,000,000 × 0.77 × 1/1540 = 3,000 Hz. Omitting the factor 2 for the round trip gives 1.5 kHz. The shift is positive because flow is toward the transducer.",
+   "ref": "s12-2-7-1"
+  },
+  {
+   "id": "PHY27-012",
+   "kind": "concept",
+   "topic": "Insonation Angle",
+   "stem": "Why should the insonation angle be kept at or below about 60° for Doppler velocity measurement?",
+   "options": [
+    "Above 60° the Doppler shift exceeds the Nyquist limit",
+    "Above 60° the thermal index rises sharply",
+    "Above 60° flow appears reversed on the color bar",
+    "Near 90° small errors in the angle cursor cause large velocity errors"
+   ],
+   "answer": 3,
+   "explain": "The scanner divides by cos θ, which changes rapidly near 90°: a 5° cursor error gives about 5% error at 30°, 15% at 60° and 33% at 75°. Larger angles actually reduce the Doppler shift, making aliasing less likely, not more.",
+   "ref": "s12-2-7-1"
+  },
+  {
+   "id": "PHY27-013",
+   "kind": "concept",
+   "topic": "Spectral Analysis",
+   "stem": "On a spectral Doppler display, what does the brightness of a pixel at a given velocity represent?",
+   "options": [
+    "The signal power, roughly how many cells move at that velocity",
+    "The peak velocity at that moment",
+    "The angle between beam and flow",
+    "The depth of the sample volume"
+   ],
+   "answer": 0,
+   "explain": "Velocity is on the vertical axis and time on the horizontal; brightness encodes the strength of the signal at each velocity, which reflects how many scatterers move at that speed. Peak velocity is read from the top of the envelope, not from brightness.",
+   "ref": "s12-2-7-2"
+  },
+  {
+   "id": "PHY27-014",
+   "kind": "scenario",
+   "topic": "Wall Filter",
+   "stem": "Spectral Doppler of a renal transplant artery shows no diastolic flow, but color Doppler in the same vessel shows slow flow throughout diastole. Which spectral setting most likely explains the discrepancy?",
+   "options": [
+    "Wall filter set too high",
+    "Velocity scale set too low",
+    "Sample volume too large",
+    "Doppler gain too high"
+   ],
+   "answer": 0,
+   "explain": "The wall filter removes low Doppler shifts; set too high, it erases slow diastolic flow and mimics absent diastolic flow and high resistance. A low scale causes aliasing, a large gate broadens the spectrum, and high gain adds noise and mirroring rather than removing diastole.",
+   "ref": "s12-2-7-2"
+  },
+  {
+   "id": "PHY27-015",
+   "kind": "calculation",
+   "topic": "Flow Dynamics",
+   "stem": "Flow is maintained through a stenosis that narrows the arterial diameter by 50%. If the velocity just proximal to it is 60 cm/s, what is the expected velocity in the stenosis?",
+   "options": [
+    "120 cm/s",
+    "180 cm/s",
+    "240 cm/s",
+    "480 cm/s"
+   ],
+   "answer": 2,
+   "explain": "By continuity Q = A × v. Halving the diameter leaves one-quarter of the area, so velocity rises fourfold: 4 × 60 = 240 cm/s. Doubling (120 cm/s) wrongly scales velocity with diameter instead of area.",
+   "ref": "s12-2-7-3"
+  },
+  {
+   "id": "PHY27-016",
+   "kind": "scenario",
+   "topic": "Continuous Wave Doppler",
+   "stem": "In echocardiography, pulsed Doppler of a severe aortic stenosis jet aliases at every scale setting. Which mode can measure the peak velocity, and what does it give up?",
+   "options": [
+    "Power Doppler, giving up flow direction",
+    "Color Doppler, giving up frame rate",
+    "Higher-frequency pulsed Doppler, giving up penetration",
+    "Continuous-wave Doppler, giving up range resolution"
+   ],
+   "answer": 3,
+   "explain": "CW Doppler transmits and receives continuously, so its signal is not sampled and cannot alias; the price is that it cannot tell at what depth along the beam the flow lies. A higher frequency would increase the shift and worsen aliasing; power Doppler does not measure velocity.",
+   "ref": "s12-2-7-4"
+  },
+  {
+   "id": "PHY27-017",
+   "kind": "calculation",
+   "topic": "Nyquist Limit",
+   "stem": "Pulsed Doppler at 3 MHz uses a PRF of 6 kHz with the beam aligned to flow (θ = 0°). What is the highest velocity measurable without aliasing?",
+   "options": [
+    "0.39 m/s",
+    "0.77 m/s",
+    "1.54 m/s",
+    "3.08 m/s"
+   ],
+   "answer": 1,
+   "explain": "The Nyquist limit is PRF/2 = 3 kHz. v max = c × PRF/(4 f0 cos θ) = 1540 × 6,000/(4 × 3,000,000) = 0.77 m/s. Using the full PRF instead of PRF/2 gives 1.54 m/s.",
+   "ref": "s12-2-7-5"
+  },
+  {
+   "id": "PHY27-018",
+   "kind": "pitfall",
+   "topic": "Aliasing",
+   "stem": "Spectral Doppler of a stenotic internal carotid artery shows aliasing. Which adjustment makes the aliasing worse?",
+   "options": [
+    "Raising the velocity scale (PRF)",
+    "Moving the baseline down",
+    "Changing to a higher Doppler transmit frequency",
+    "Switching to a lower-frequency transducer"
+   ],
+   "answer": 2,
+   "explain": "The Doppler shift is proportional to transmit frequency, so a higher frequency produces larger shifts that exceed PRF/2 more easily. Raising the scale, shifting the baseline and lowering the frequency all reduce or hide aliasing.",
+   "ref": "s12-2-7-5"
+  }
+ ]
+}

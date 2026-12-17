@@ -1,0 +1,365 @@
+{
+  "slot": "PHY37",
+  "questions": [
+    {
+      "id": "PHY37-001",
+      "kind": "calculation",
+      "topic": "Random coincidences",
+      "stem": "At a given FDG activity a PET scanner records 200 kcps of trues and 40 kcps of randoms. If the activity in the field of view were doubled and dead time ignored, what would the two rates become?",
+      "options": [
+        "400 kcps trues and 80 kcps randoms",
+        "800 kcps trues and 160 kcps randoms",
+        "400 kcps trues and 160 kcps randoms",
+        "400 kcps trues and 40 kcps randoms"
+      ],
+      "answer": 2,
+      "explain": "Trues scale with activity, so they double to 400 kcps. Randoms equal 2τ·S1·S2 and each singles rate doubles, so randoms quadruple to 160 kcps. Doubling both rates is the common error; it ignores the product of two singles rates.",
+      "ref": "s14-1-7-3-2"
+    },
+    {
+      "id": "PHY37-002",
+      "kind": "calculation",
+      "topic": "Coincidence timing window",
+      "stem": "A software upgrade narrows the coincidence timing window from 6 ns to 4 ns while singles rates stay the same. How does the randoms rate change?",
+      "options": [
+        "Unchanged, because randoms depend only on activity",
+        "Falls to about four-ninths of its former value",
+        "Rises, because fewer singles find a partner",
+        "Falls to about two-thirds of its former value"
+      ],
+      "answer": 3,
+      "explain": "The randoms rate R = 2τ·S1·S2 is directly proportional to the window, so 4/6 leaves two-thirds. Four-ninths would follow only if the rate depended on the square of the window; it is the singles rates, not τ, that enter as a product.",
+      "ref": "s14-1-7-3-2"
+    },
+    {
+      "id": "PHY37-003",
+      "kind": "calculation",
+      "topic": "Time-of-flight",
+      "stem": "A PET/CT has a coincidence timing resolution of 400 ps. Over roughly what length along the line of response can time-of-flight place each annihilation?",
+      "options": [
+        "About 6 cm",
+        "About 1.2 cm",
+        "About 12 cm",
+        "About 0.6 mm"
+      ],
+      "answer": 0,
+      "explain": "Δx = c·Δt/2 = (30 cm/ns × 0.4 ns)/2 = 6 cm. Forgetting the factor of 2 gives 12 cm. Even 6 cm is far coarser than the detector resolution, which is why TOF reduces noise rather than sharpening the image.",
+      "ref": "s14-1-7-3-3"
+    },
+    {
+      "id": "PHY37-004",
+      "kind": "scenario",
+      "topic": "Time-of-flight",
+      "stem": "A department replaces a non-TOF BGO scanner with an LSO time-of-flight scanner of similar crystal size. Which improvement should radiologists expect?",
+      "options": [
+        "Intrinsic spatial resolution improving from about 4 mm to about 1 mm",
+        "Higher signal-to-noise ratio, with the largest gain in heavy patients",
+        "Attenuation correction no longer being needed",
+        "Elimination of random coincidences"
+      ],
+      "answer": 1,
+      "explain": "TOF narrows each event to a few centimetres along its line, which cuts noise propagation; the gain grows with patient diameter. Spatial resolution is still set by crystal size, positron range and non-collinearity. Attenuation and randoms still need correction.",
+      "ref": "s14-1-7-3-3"
+    },
+    {
+      "id": "PHY37-005",
+      "kind": "calculation",
+      "topic": "Matrix size",
+      "stem": "A whole-body PET is reconstructed over a 70 cm field of view. The matrix is changed from 128 × 128 to 256 × 256 with the same slice thickness. What happens?",
+      "options": [
+        "Pixels shrink from about 2.7 mm to about 1.4 mm and noise falls",
+        "Pixels grow from about 2.7 mm to about 5.5 mm and SUVmax falls",
+        "Pixel size is unchanged; the display is only interpolated",
+        "Pixels shrink from about 5.5 mm to about 2.7 mm and pixel noise rises"
+      ],
+      "answer": 3,
+      "explain": "Pixel size is FOV divided by matrix: 700/128 ≈ 5.5 mm and 700/256 ≈ 2.7 mm. Each smaller pixel holds fewer counts, so pixel noise rises (and SUVmax, a single voxel, tends to rise). Smaller pixels never reduce noise by themselves.",
+      "ref": "s14-1-10-4"
+    },
+    {
+      "id": "PHY37-006",
+      "kind": "calculation",
+      "topic": "Detector materials",
+      "stem": "A PET crystal interacts with 70% of incident 511 keV photons. Ignoring other losses, what fraction of annihilation pairs striking two such crystals is recorded as a coincidence?",
+      "options": [
+        "35%",
+        "70%",
+        "49%",
+        "84%"
+      ],
+      "answer": 2,
+      "explain": "Both photons must be detected, so the pair efficiency is 0.70 × 0.70 = 0.49. Using 70% forgets that coincidence needs two detections; 35% halves instead of squaring.",
+      "ref": "s14-1-7-1"
+    },
+    {
+      "id": "PHY37-007",
+      "kind": "concept",
+      "topic": "Detector materials",
+      "stem": "Why has LSO/LYSO largely replaced BGO in clinical PET scanners?",
+      "options": [
+        "It is faster and brighter, allowing narrow timing windows and TOF",
+        "It stops 511 keV photons more efficiently than BGO does",
+        "It has no intrinsic radioactivity, so its background is lower",
+        "Its longer decay time allows a wider coincidence window"
+      ],
+      "answer": 0,
+      "explain": "LSO/LYSO decays in about 40 ns (BGO 300 ns) and gives about three times as much light (26–34 versus about 9 photons/keV), which permits narrow timing windows, low dead time and time-of-flight. BGO actually stops 511 keV photons slightly better (μ about 0.96 versus 0.82–0.87 cm⁻¹). LSO contains radioactive Lu-176, and its decay time is shorter, not longer.",
+      "ref": "s14-1-7-1"
+    },
+    {
+      "id": "PHY37-008",
+      "kind": "concept",
+      "topic": "2D and 3D acquisition",
+      "stem": "Compared with 2D acquisition using interplane septa, 3D acquisition without septa:",
+      "options": [
+        "Lowers sensitivity but reduces scatter",
+        "Raises sensitivity and lowers the scatter fraction",
+        "Changes neither sensitivity nor scatter, only axial resolution",
+        "Raises sensitivity several-fold but increases scatter and randoms"
+      ],
+      "answer": 3,
+      "explain": "Removing septa accepts oblique lines between all rings, multiplying sensitivity roughly five-fold, but it also admits more scattered photons and more singles, hence more randoms. Model-based scatter correction and fast crystals made 3D the standard.",
+      "ref": "s14-1-7-2"
+    },
+    {
+      "id": "PHY37-009",
+      "kind": "calculation",
+      "topic": "Spatial resolution",
+      "stem": "Non-collinearity blur in PET is about 0.0022 × the detector ring diameter. What is its contribution for a 90 cm ring?",
+      "options": [
+        "About 0.2 mm",
+        "About 2 mm",
+        "About 4 mm",
+        "About 20 mm"
+      ],
+      "answer": 1,
+      "explain": "0.0022 × 900 mm ≈ 2.0 mm FWHM. The blur grows with ring size, which is one reason small-diameter scanners achieve finer resolution. It is independent of the radionuclide and of TOF.",
+      "ref": "s14-1-10-3"
+    },
+    {
+      "id": "PHY37-010",
+      "kind": "pitfall",
+      "topic": "Scatter coincidences",
+      "stem": "A 511 keV annihilation photon Compton-scatters through 30° in the patient before reaching a detector. Why is this event usually accepted as a valid coincidence?",
+      "options": [
+        "Scattered photons arrive earlier and therefore always fall inside the timing window",
+        "It keeps about 250 keV, and scatter is removed later by the delayed window",
+        "It keeps about 450 keV, too close to 511 keV for the energy window to reject",
+        "Scattered photons are counted by crystals that ignore energy"
+      ],
+      "answer": 2,
+      "explain": "E′ = 511/[1 + (1 − cos 30°)] ≈ 450 keV, inside typical energy windows; an energy resolution of about 10% cannot separate it from unscattered photons. The delayed window measures randoms, not scatter; scatter is removed by modelling.",
+      "ref": "s14-1-7-3-2"
+    },
+    {
+      "id": "PHY37-011",
+      "kind": "concept",
+      "topic": "Randoms correction",
+      "stem": "How is the random-coincidence contribution usually measured for correction in clinical PET?",
+      "options": [
+        "By acquiring a second, low-dose CT",
+        "By counting coincidences in a timing window delayed by tens of nanoseconds",
+        "By lowering the energy window to accept more photons",
+        "By measuring the energy spectrum of each single"
+      ],
+      "answer": 1,
+      "explain": "Singles paired with a deliberate delay cannot come from the same annihilation, so the delayed channel counts only randoms, at the same rate as randoms in the prompt window. That estimate is subtracted or included in the reconstruction model.",
+      "ref": "s14-1-7-3-2"
+    },
+    {
+      "id": "PHY37-012",
+      "kind": "scenario",
+      "topic": "List-mode data",
+      "stem": "A cardiac FDG PET was acquired in list mode with the ECG trigger times recorded, but only a static image was reconstructed. The cardiologist now asks for ejection fraction. What is required?",
+      "options": [
+        "Reinject and rescan, because gating must be chosen before acquisition",
+        "Apply a smoothing filter to the static image and measure volumes",
+        "Calculate it from the attenuation-correction CT",
+        "Re-sort the stored events into ECG bins and reconstruct the gated frames"
+      ],
+      "answer": 3,
+      "explain": "List mode stores each event with its time and crystal pair, so the same acquisition can be sorted into ECG bins afterward. No new injection is needed. A static image averages all phases and cannot give volumes over the cycle.",
+      "ref": "s14-1-7-3-1"
+    },
+    {
+      "id": "PHY37-013",
+      "kind": "calculation",
+      "topic": "Respiratory gating",
+      "stem": "A respiratory-gated PET divides the data into 6 equal bins and reconstructs only one of them. Compared with the ungated image from the same scan, noise in that bin rises by about:",
+      "options": [
+        "√6 ≈ 2.4 times",
+        "6 times",
+        "1.2 times",
+        "Not at all, because gating removes motion"
+      ],
+      "answer": 0,
+      "explain": "One bin contains one-sixth of the counts, and noise scales as 1/√counts, so noise rises by √6 ≈ 2.4. Six times would apply to variance, not noise. Reducing blur does not add counts.",
+      "ref": "s14-1-8"
+    },
+    {
+      "id": "PHY37-014",
+      "kind": "pitfall",
+      "topic": "Respiratory motion",
+      "stem": "A 9 mm nodule at the lung base moves 1.5 cm with breathing. On an ungated FDG PET, how does it appear compared with a gated image?",
+      "options": [
+        "Smaller apparent volume and higher SUVmax",
+        "Same SUVmax, because attenuation correction compensates for motion",
+        "Larger apparent volume and lower SUVmax",
+        "Replaced by a ring artifact"
+      ],
+      "answer": 2,
+      "explain": "Motion smears the same activity over a larger volume, lowering the peak concentration. This underestimates SUVmax and can hide small lesions near the diaphragm. Attenuation correction does not remove motion blur.",
+      "ref": "s14-1-8"
+    },
+    {
+      "id": "PHY37-015",
+      "kind": "calculation",
+      "topic": "Attenuation correction",
+      "stem": "A line of response crosses 24 cm of soft tissue (μ at 511 keV ≈ 0.096 cm⁻¹). What attenuation correction factor applies to activity anywhere on that line?",
+      "options": [
+        "About 2.3",
+        "About 18",
+        "It depends on how deep the activity lies",
+        "About 10"
+      ],
+      "answer": 3,
+      "explain": "Transmission is e^(−0.096 × 24) = e^(−2.3) ≈ 0.10, so the correction factor is about 10. In PET the two path lengths always add to the full thickness, so depth does not matter. 2.3 is the exponent, not the factor; 18 is the value for 30 cm.",
+      "ref": "s14-1-9"
+    },
+    {
+      "id": "PHY37-016",
+      "kind": "scenario",
+      "topic": "Attenuation correction",
+      "stem": "Two identical small sources lie on the same line of response through a 30 cm patient, one 3 cm and the other 15 cm beneath the skin. On a PET acquisition without attenuation correction, how do their counts along that line compare?",
+      "options": [
+        "The 3 cm source gives far more counts",
+        "They are equal, because the two photons together always cross the full 30 cm",
+        "The 15 cm source gives more counts",
+        "They differ by the inverse square of depth"
+      ],
+      "answer": 1,
+      "explain": "The probability that both photons escape is e^(−μa) × e^(−μ(D − a)) = e^(−μD), independent of depth a. This is why PET attenuation correction is exact along each line, unlike single-photon imaging.",
+      "ref": "s14-1-9"
+    },
+    {
+      "id": "PHY37-017",
+      "kind": "concept",
+      "topic": "CT-based attenuation correction",
+      "stem": "Why do PET/CT scanners use a bilinear (two-slope) transform to convert CT numbers to μ at 511 keV?",
+      "options": [
+        "Bone's CT number partly reflects photoelectric absorption, which is negligible at 511 keV",
+        "Lung attenuates relatively more at 511 keV than at CT energies",
+        "CT numbers above 0 HU are clipped by the scanner",
+        "511 keV photons undergo pair production in bone"
+      ],
+      "answer": 0,
+      "explain": "At CT energies calcium adds photoelectric attenuation, so bone's CT number overstates its 511 keV attenuation, which is almost purely Compton; the slope above 0 HU is therefore about half. Pair production needs more than 1.022 MeV.",
+      "ref": "s14-1-9-1"
+    },
+    {
+      "id": "PHY37-018",
+      "kind": "scenario",
+      "topic": "CT-based attenuation correction",
+      "stem": "FDG PET/CT shows intense uptake surrounding a hip prosthesis on attenuation-corrected images but only a small focus on the non-attenuation-corrected images. Most of the apparent uptake is due to:",
+      "options": [
+        "Random coincidences from bladder activity",
+        "Undercorrection because metal is invisible on CT",
+        "Overcorrection from high CT numbers and bright streaks around the metal",
+        "Long positron range in metal"
+      ],
+      "answer": 2,
+      "explain": "Bright streaks and blooming raise CT numbers near the implant, the μ map is overestimated, and PET is overcorrected. Uptake present on the NAC image is more likely real; the rest is artifact.",
+      "ref": "s14-1-9-1"
+    },
+    {
+      "id": "PHY37-019",
+      "kind": "scenario",
+      "topic": "CT-based attenuation correction",
+      "stem": "Coronal FDG PET/CT shows a curved band of absent activity along the liver dome. The CT was obtained at deep inspiration, the PET during quiet breathing. What is the cause?",
+      "options": [
+        "Overestimated scatter correction",
+        "Respiratory mismatch: liver activity was corrected with lung attenuation values",
+        "Truncation of the CT field of view",
+        "A failed detector block"
+      ],
+      "answer": 1,
+      "explain": "With the diaphragm lower on CT than its average position during PET, voxels containing liver on PET are assigned low lung μ and are undercorrected, producing a cold band. Shallow breathing or averaged CT prevents it.",
+      "ref": "s14-1-9-1"
+    },
+    {
+      "id": "PHY37-020",
+      "kind": "scenario",
+      "topic": "Truncation",
+      "stem": "In a large patient scanned with arms down, PET shows abnormal activity at the lateral body margins, and the CT shows bright edges where the body leaves the 50 cm scan field. What is the best fix?",
+      "options": [
+        "Reconstruct the CT over an extended (about 70 cm) field of view",
+        "Widen the coincidence timing window",
+        "Reconstruct the PET with filtered back projection",
+        "Use a smaller PET matrix"
+      ],
+      "answer": 0,
+      "explain": "Tissue outside the CT field has no attenuation data and the truncated edge is too bright, so PET is undercorrected outside and overcorrected at the edge. Extended-field CT reconstruction (and arms up) restores the μ map; the other changes leave the map wrong.",
+      "ref": "s14-1-9-1"
+    },
+    {
+      "id": "PHY37-021",
+      "kind": "scenario",
+      "topic": "Chang correction",
+      "stem": "A department uses Chang's calculated attenuation correction for brain SPECT and proposes the same method for myocardial perfusion SPECT. Why is it inadequate there?",
+      "options": [
+        "It requires a CT scan, which is unavailable for cardiac studies",
+        "It applies only to 511 keV photons",
+        "It cannot be used with rotating-camera data",
+        "It assumes uniform μ, but the thorax mixes lung, soft tissue and bone"
+      ],
+      "answer": 3,
+      "explain": "Chang's method uses only the body contour and one μ value. That is acceptable in the fairly uniform head but not in the chest, so cardiac SPECT uses a measured (CT) attenuation map.",
+      "ref": "s14-1-9-2"
+    },
+    {
+      "id": "PHY37-022",
+      "kind": "scenario",
+      "topic": "Filtered back projection",
+      "stem": "A low-count PET image shows alternating bright and dark lines radiating from the bladder and extending beyond the body outline, with some negative pixel values. Which reconstruction most likely produced it?",
+      "options": [
+        "OSEM with PSF modelling",
+        "Penalized-likelihood reconstruction",
+        "Filtered back projection",
+        "MLEM stopped after 2 iterations"
+      ],
+      "answer": 2,
+      "explain": "FBP assumes complete, noise-free data; with noisy data and a hot bladder it produces streaks with negative values. EM-based methods keep pixels non-negative and do not streak like this.",
+      "ref": "s14-1-10-1"
+    },
+    {
+      "id": "PHY37-023",
+      "kind": "pitfall",
+      "topic": "Iterative reconstruction",
+      "stem": "Between a patient's baseline and follow-up FDG scans, the site changes OSEM from 2 to 6 iterations with the same subsets and post-filter. What happens to a 7 mm lesion with no biological change?",
+      "options": [
+        "Its SUVmax rises and image noise rises",
+        "Its SUVmax falls and noise falls",
+        "Nothing, because OSEM always runs to convergence",
+        "Its SUVmax is unchanged but attenuation correction is lost"
+      ],
+      "answer": 0,
+      "explain": "Clinical OSEM is stopped early; further updates recover more contrast in small lesions and also amplify noise, so SUVmax rises. Comparing SUVs across scans requires the same reconstruction settings.",
+      "ref": "s14-1-10-2"
+    },
+    {
+      "id": "PHY37-024",
+      "kind": "scenario",
+      "topic": "Positron range",
+      "stem": "The same PET scanner images a patient with F-18 FDG and, on another day, with Rb-82 for myocardial perfusion. Why are the Rb-82 images inherently blurrier?",
+      "options": [
+        "Rb-82 emits annihilation photons above 511 keV",
+        "Rb-82 positrons travel farther before they annihilate",
+        "Rb-82 has a longer half-life",
+        "Non-collinearity is larger for Rb-82"
+      ],
+      "answer": 1,
+      "explain": "Positron range depends on the positron's energy: mean ranges in water are 0.6 mm for F-18 and 7.1 mm for Rb-82. All annihilation photons are 511 keV, Rb-82's half-life is far shorter than F-18's, and non-collinearity depends on ring diameter, not the radionuclide.",
+      "ref": "s14-1-10-3"
+    }
+  ]
+}

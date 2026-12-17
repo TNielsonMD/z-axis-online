@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 450" width="780" height="450" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="92.0" y1="370.0" x2="610.0" y2="370.0" stroke="#374151" stroke-width="2"/>
+<line x1="92.0" y1="370.0" x2="92.0" y2="30.0" stroke="#374151" stroke-width="2"/>
+<line x1="92.0" y1="370.0" x2="92.0" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="92.0" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">0</text>
+<line x1="156.8" y1="370.0" x2="156.8" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="156.8" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">10</text>
+<line x1="221.5" y1="370.0" x2="221.5" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="221.5" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">20</text>
+<line x1="286.2" y1="370.0" x2="286.2" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="286.2" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">30</text>
+<line x1="351.0" y1="370.0" x2="351.0" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="351.0" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">40</text>
+<line x1="415.8" y1="370.0" x2="415.8" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="415.8" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">50</text>
+<line x1="480.5" y1="370.0" x2="480.5" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="480.5" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">60</text>
+<line x1="545.2" y1="370.0" x2="545.2" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="545.2" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">70</text>
+<line x1="610.0" y1="370.0" x2="610.0" y2="376.0" stroke="#374151" stroke-width="2"/>
+<text x="610.0" y="394.0" font-size="14" text-anchor="middle" fill="#1f2937">80</text>
+<line x1="86.0" y1="370.0" x2="92.0" y2="370.0" stroke="#374151" stroke-width="2"/>
+<text x="82.0" y="375.0" font-size="14" text-anchor="end" fill="#1f2937">0</text>
+<line x1="86.0" y1="308.2" x2="92.0" y2="308.2" stroke="#374151" stroke-width="2"/>
+<text x="82.0" y="313.2" font-size="14" text-anchor="end" fill="#1f2937">100</text>
+<line x1="92.0" y1="308.2" x2="610.0" y2="308.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="86.0" y1="246.4" x2="92.0" y2="246.4" stroke="#374151" stroke-width="2"/>
+<text x="82.0" y="251.4" font-size="14" text-anchor="end" fill="#1f2937">200</text>
+<line x1="92.0" y1="246.4" x2="610.0" y2="246.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="86.0" y1="184.5" x2="92.0" y2="184.5" stroke="#374151" stroke-width="2"/>
+<text x="82.0" y="189.5" font-size="14" text-anchor="end" fill="#1f2937">300</text>
+<line x1="92.0" y1="184.5" x2="610.0" y2="184.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="86.0" y1="122.7" x2="92.0" y2="122.7" stroke="#374151" stroke-width="2"/>
+<text x="82.0" y="127.7" font-size="14" text-anchor="end" fill="#1f2937">400</text>
+<line x1="92.0" y1="122.7" x2="610.0" y2="122.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="86.0" y1="60.9" x2="92.0" y2="60.9" stroke="#374151" stroke-width="2"/>
+<text x="82.0" y="65.9" font-size="14" text-anchor="end" fill="#1f2937">500</text>
+<line x1="92.0" y1="60.9" x2="610.0" y2="60.9" stroke="#e5e7eb" stroke-width="1"/>
+<text x="351.0" y="422.0" font-size="15" text-anchor="middle" fill="#1f2937">Age at exposure (years)</text>
+<text x="22.0" y="200.0" font-size="14" text-anchor="middle" fill="#1f2937" transform="rotate(-90 22 200.0)">Excess cancers per 100,000 people given 10 mGy</text>
+<polyline points="92.0,59.7 124.4,146.2 156.8,196.9 189.1,233.4 221.5,260.0 286.2,298.3 351.0,309.4 415.8,318.9 480.5,329.3 545.2,341.8 610.0,355.0" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="92.0" cy="59.7" r="3.5" fill="#dc2626"/>
+<circle cx="124.4" cy="146.2" r="3.5" fill="#dc2626"/>
+<circle cx="156.8" cy="196.9" r="3.5" fill="#dc2626"/>
+<circle cx="189.1" cy="233.4" r="3.5" fill="#dc2626"/>
+<circle cx="221.5" cy="260.0" r="3.5" fill="#dc2626"/>
+<circle cx="286.2" cy="298.3" r="3.5" fill="#dc2626"/>
+<circle cx="351.0" cy="309.4" r="3.5" fill="#dc2626"/>
+<circle cx="415.8" cy="318.9" r="3.5" fill="#dc2626"/>
+<circle cx="480.5" cy="329.3" r="3.5" fill="#dc2626"/>
+<circle cx="545.2" cy="341.8" r="3.5" fill="#dc2626"/>
+<circle cx="610.0" cy="355.0" r="3.5" fill="#dc2626"/>
+<polyline points="92.0,187.6 124.4,239.6 156.8,266.1 189.1,285.3 221.5,299.5 286.2,320.5 351.0,323.0 415.8,326.8 480.5,334.1 545.2,345.1 610.0,357.1" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="92.0" cy="187.6" r="3.5" fill="#2563eb"/>
+<circle cx="124.4" cy="239.6" r="3.5" fill="#2563eb"/>
+<circle cx="156.8" cy="266.1" r="3.5" fill="#2563eb"/>
+<circle cx="189.1" cy="285.3" r="3.5" fill="#2563eb"/>
+<circle cx="221.5" cy="299.5" r="3.5" fill="#2563eb"/>
+<circle cx="286.2" cy="320.5" r="3.5" fill="#2563eb"/>
+<circle cx="351.0" cy="323.0" r="3.5" fill="#2563eb"/>
+<circle cx="415.8" cy="326.8" r="3.5" fill="#2563eb"/>
+<circle cx="480.5" cy="334.1" r="3.5" fill="#2563eb"/>
+<circle cx="545.2" cy="345.1" r="3.5" fill="#2563eb"/>
+<circle cx="610.0" cy="357.1" r="3.5" fill="#2563eb"/>
+<polyline points="92.0,292.1 124.4,309.3 156.8,323.0 189.1,333.7 221.5,341.9 286.2,353.6 351.0,361.0 415.8,365.5 480.5,368.0 545.2,369.3 610.0,369.8" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="7 4" stroke-linejoin="round"/>
+<circle cx="92.0" cy="292.1" r="3.5" fill="#7c3aed"/>
+<circle cx="124.4" cy="309.3" r="3.5" fill="#7c3aed"/>
+<circle cx="156.8" cy="323.0" r="3.5" fill="#7c3aed"/>
+<circle cx="189.1" cy="333.7" r="3.5" fill="#7c3aed"/>
+<circle cx="221.5" cy="341.9" r="3.5" fill="#7c3aed"/>
+<circle cx="286.2" cy="353.6" r="3.5" fill="#7c3aed"/>
+<circle cx="351.0" cy="361.0" r="3.5" fill="#7c3aed"/>
+<circle cx="415.8" cy="365.5" r="3.5" fill="#7c3aed"/>
+<circle cx="480.5" cy="368.0" r="3.5" fill="#7c3aed"/>
+<circle cx="545.2" cy="369.3" r="3.5" fill="#7c3aed"/>
+<circle cx="610.0" cy="369.8" r="3.5" fill="#7c3aed"/>
+<text x="630.0" y="60.0" font-size="14" text-anchor="start" fill="#dc2626" font-weight="600">All cancers,</text>
+<text x="630.0" y="78.0" font-size="14" text-anchor="start" fill="#dc2626" font-weight="600">female</text>
+<text x="630.0" y="112.0" font-size="14" text-anchor="start" fill="#2563eb" font-weight="600">All cancers,</text>
+<text x="630.0" y="130.0" font-size="14" text-anchor="start" fill="#2563eb" font-weight="600">male</text>
+<text x="630.0" y="164.0" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="600">Breast cancer,</text>
+<text x="630.0" y="182.0" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="600">female</text>
+<text x="229.5" y="331.9" font-size="13" text-anchor="start" fill="#7c3aed">age 20: 45</text>
+<text x="357.0" y="351.0" font-size="13" text-anchor="start" fill="#7c3aed">age 40: 15</text>
+<text x="102.0" y="63.7" font-size="13" text-anchor="start" fill="#dc2626">502</text>
+<text x="102.0" y="191.6" font-size="13" text-anchor="start" fill="#2563eb">295</text>
+<text x="630.0" y="236.0" font-size="13" text-anchor="start" fill="#374151">EPA 2011 (BEIR VII</text>
+<text x="630.0" y="252.0" font-size="13" text-anchor="start" fill="#374151">models), Tables</text>
+<text x="630.0" y="268.0" font-size="13" text-anchor="start" fill="#374151">3-12a and 3-12b</text>
+</svg>

@@ -1,0 +1,105 @@
+<!--title: MRI sequences: spin echo, inversion recovery, GRE types-->
+<section><h2 id="s13-1">Pulse sequences: timing decides contrast</h2>
+<p>A pulse sequence is a timed recipe of RF pulses and gradients, and its timing decides whether T1, T2, T2* or proton density dominates the image. The exam gives you TR, TE, TI or a flip angle and asks what the image will look like, or it shows an appearance and asks which setting caused it. Every sequence makes two choices: how the echo is formed (a 180° pulse or a gradient reversal), which decides whether the signal decays with T2 or T2*, and how many echoes follow each excitation, which decides speed.</p>
+
+<h3 id="s13-1-7-1">TR, TE, flip angle and TI</h3>
+<p><strong>Repetition time (TR)</strong> is the interval between successive excitations of the same slice. It sets how much longitudinal magnetization (Mz) regrows between excitations, so it controls <strong>T1 weighting</strong>: a TR far longer than every T1 erases T1 differences, and a TR near the tissues' T1 values maximizes them. <strong>Echo time (TE)</strong> is the interval from excitation to the peak of the echo (strictly, to the acquisition of the center of k-space). Transverse magnetization decays during TE, so TE controls <strong>T2 weighting</strong> in spin echo and <strong>T2* weighting</strong> in gradient echo.</p>
+<p><strong>Flip angle (α)</strong> is the angle by which the excitation pulse tips the magnetization: 90° in spin echo, and smaller in gradient echo so that some Mz survives a very short TR. <strong>Inversion time (TI)</strong>, used only in inversion recovery, is the delay from a 180° inversion pulse to the excitation, and it nulls a tissue chosen by its T1.</p>
+<p>For a spin echo with TR well above TE, the signal is approximately S ∝ PD × (1 − e<sup>−TR/T1</sup>) × e<sup>−TE/T2</sup>, where PD is proton density. The middle factor is the T1 term, set by TR, and the last is the T2 term, set by TE.</p>
+</section>
+
+<section><h2 id="s13-1-7-2">Spin echo</h2>
+<p>A 90° pulse tips the magnetization into the transverse plane. Spins in slightly different local fields fan out, so the free induction decay (FID) vanishes with T2*. At time TE/2 a 180° pulse flips the fan over. Spins that were ahead are now behind by exactly the same phase, and because each still precesses at its own frequency, they catch up together at time TE and form the <strong>spin echo</strong> (<a class="xref" href="#x-phy30-d1">Figure 67.1</a>). The refocusing undoes dephasing from static field differences (magnet inhomogeneity, susceptibility and chemical shift) but not the random spin–spin interactions, so the echo amplitude falls on the true T2 curve.</p>
+
+<figure class="fig" id="x-phy30-d1"><img src="/physics/img/PHY30-d1.svg" width="860" height="584" alt="Timing diagrams comparing a spin echo, formed by a 90 degree and a 180 degree pulse with the echo on the T2 envelope, and a gradient echo, formed by a reversed readout gradient with the echo on the faster T2-star curve"><figcaption><b class="cap-label">Figure 67.1.</b> <span class="cap-p"><strong>How the two basic echoes form.</strong> (a) The 180° pulse at TE/2 reverses static dephasing, so the spin echo reaches the T2 envelope. (b) A gradient reversal undoes only the gradient's own dephasing, so the gradient echo sits on the T2* curve. Times are schematic.</span></figcaption></figure>
+
+<p>Conventional spin echo acquires one phase-encoding line per TR, so scan time is TR × phase-encoding steps × averages (Lesson 69). With 256 lines and one average, a T1-weighted scan at TR 500 ms takes about 2 minutes, but a T2-weighted scan at TR 4000 ms takes 17 minutes. Nobody has 17 minutes, which is why T2-weighted imaging moved to fast spin echo (Lesson 68).</p>
+
+<h3 id="s13-1-7-2-1">How TR and TE shape the signal</h3>
+<p><a class="xref" href="#x-phy30-d2">Figure 67.2</a> separates the two settings. At a short TR, fat (T1 about 260 ms at 1.5 T) has nearly recovered, white matter (about 780 ms) is halfway and CSF (about 4000 ms) has barely started. At a long TR all of them approach M0. The CSF T1 and T2 of about 4 and 2 seconds are approximate modern measurements, and some older textbook tables list much shorter values. After a long TR the echo decays with T2: at a short TE the curves have not separated, and at a long TE long-T2 CSF stays bright while short-T2 tissues fade.</p>
+
+<figure class="fig" id="x-phy30-d2"><img src="/physics/img/PHY30-d2.svg" width="880" height="420" alt="Two graphs: longitudinal recovery versus TR for fat, white matter, gray matter and CSF, and echo signal versus TE at TR 4000 ms, with shaded windows for T1-weighted, proton density and T2-weighted choices"><figcaption><b class="cap-label">Figure 67.2.</b> <span class="cap-p"><strong>Choosing TR and TE in spin echo.</strong> The curves use approximate 1.5 T values of T1/T2 (fat 260/80 ms, white matter 780/90, gray matter 920/100, CSF 4000/2000) and equal proton density. (a) A short TR (yellow) spreads the tissues by T1. (b) After a long TR, a short TE (yellow) leaves mainly proton density differences and a long TE (blue) spreads them by T2. CSF crosses the brain curves near TE 45 ms.</span></figcaption></figure>
+
+<p>With these values and equal proton density, white matter at TR 500/TE 15 gives a relative signal of about 0.40 and CSF about 0.12, so white matter is about 3.4 times brighter. At TR 4000/TE 100 the ranking reverses: white matter gives about 0.33 and CSF about 0.60. Near the crossover (TE 30–50 ms) CSF and brain have similar signal, so TE should be clearly short or clearly long.</p>
+<p class="callout"><strong>What they ask.</strong> In spin echo, short TR with short TE is T1-weighted, long TR with long TE is T2-weighted, and long TR with short TE is proton density–weighted. Short TR with long TE gives poor signal and mixed contrast and is not used.</p>
+
+<h3 id="s13-1-7-2-2">T1, proton density and T2 contrast</h3>
+<p><a class="xref" href="#x-phy30-t1">Table 67.1</a> lists the classic weightings. On <strong>T1-weighted</strong> images, short-T1 materials are bright (fat, gadolinium, methemoglobin, melanin, protein-rich fluid) and water and edema are dark. On <strong>T2-weighted</strong> images, long-T2 fluid, edema and most tumors are bright. <strong>Proton density–weighted</strong> images minimize both relaxation effects and give the highest SNR, which makes them a musculoskeletal workhorse for menisci, ligaments and cartilage. A knee series at TR 3500 ms and TE 15 ms is a typical one.</p>
+<p>At 3 T, T1 values lengthen by roughly 15–30% while T2 changes little, so a T1-weighted TR chosen for 1.5 T yields less T1 contrast at 3 T and is usually adjusted.</p>
+
+<figure class="tbl" id="x-phy30-t1"><figcaption><b class="cap-label">Table 67.1.</b> <span class="cap-title">Spin-echo weightings at 1.5 T (typical settings)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Weighting</th><th>TR</th><th>TE</th><th>Bright</th><th>Dark</th></tr></thead>
+<tbody>
+<tr><td>T1</td><td>Short, about 400–700 ms</td><td>Short, about 10–20 ms</td><td>Fat, gadolinium, methemoglobin, melanin, proteinaceous fluid</td><td>Fluid, CSF, edema</td></tr>
+<tr><td>Proton density</td><td>Long, about 2000–4000 ms</td><td>Short, about 10–30 ms</td><td>Tissues with more mobile protons; highest SNR</td><td>Cortical bone, tendons, air</td></tr>
+<tr><td>T2</td><td>Long, about 2000–4000 ms</td><td>Long, about 80–120 ms</td><td>Fluid, CSF, edema, most tumors</td><td>Fibrosis, hemosiderin, calcification, flowing blood</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Ranges are representative, not prescriptive; protocols vary by vendor and body part.</p></div>
+</figure>
+</section>
+
+<section><h2 id="s13-1-7-3">Inversion recovery</h2>
+<p>An inversion-recovery (IR) sequence puts a 180° pulse in front of an ordinary spin-echo or fast spin-echo readout. The inversion turns +M0 into −M0, and each tissue then regrows along Mz(TI) = M0(1 − 2e<sup>−TI/T1</sup>), passing through zero on its way back. If the 90° excitation is applied at the moment a tissue crosses zero, that tissue has no longitudinal magnetization to tip and contributes no signal (<a class="xref" href="#x-phy30-d3">Figure 67.3</a>).</p>
+<p>With full recovery between repetitions (TR ≫ T1), the null point is <strong>TI = T1 × ln 2 ≈ 0.69 T1</strong>. With a finite TR, Mz has not fully recovered before the next inversion and the null comes earlier: TI = T1 × ln[2/(1 + e<sup>−TR/T1</sup>)]. A shorter TR therefore needs a shorter TI.</p>
+
+<figure class="fig" id="x-phy30-d3"><img src="/physics/img/PHY30-d3.svg" width="860" height="430" alt="Graph of longitudinal magnetization recovering from minus M0 after an inversion pulse for fat, white matter and CSF, with the fat null at about 180 milliseconds and the CSF null at about 2770 milliseconds marked"><figcaption><b class="cap-label">Figure 67.3.</b> <span class="cap-p"><strong>Inversion recovery and the null point.</strong> Each tissue recovers with its own T1, and exciting as it crosses zero removes its signal: fat for STIR, CSF for FLAIR. The curves assume TR ≫ T1.</span></figcaption></figure>
+
+<p>Most scanners display <strong>magnitude</strong> IR images, which discard the sign of Mz, so a tissue with strongly negative Mz at the time of excitation appears bright, not dark. Phase-sensitive reconstruction keeps the sign, as in cardiac late gadolinium enhancement, where TI nulls normal myocardium (Lesson 72).</p>
+
+<h3 id="s13-1-7-3-1">STIR</h3>
+<p>STIR uses a short TI to null fat. With a fat T1 of about 260 ms at 1.5 T, TI ≈ 0.69 × 260 ≈ 180 ms, and published protocols use about 160–180 ms at 1.5 T. T1 lengthens with field strength (fat is about 380 ms at 3 T), so the STIR TI is longer at 3 T, about 205–225 ms.</p>
+<p>At this short TI the other tissues still have negative Mz, so on a magnitude image a longer T1 means a brighter tissue, and a long TE adds T2 brightness. The two effects add, which makes edema, fluid and marrow lesions very bright against dark fat.</p>
+<p>STIR suppresses fat by its T1, not by its resonance frequency. It therefore works uniformly across large fields of view, at low field strength and next to metal. Metal shifts the local resonance frequency, so frequency-selective fat saturation fails there (<a class="xref" href="#x-phy30-p1">Figure 67.4</a>). Its costs are lower SNR, longer scans and higher SAR from the extra 180° pulse. It is also <strong>not specific for fat</strong>: anything with a T1 near fat's is nulled, including gadolinium-enhancing tissue and, in principle, other short-T1 material such as methemoglobin in subacute hemorrhage or proteinaceous fluid.</p>
+
+<figure class="fig" id="x-phy30-p1"><img src="/api/img?k=phys/PHY30-p1.webp" width="1000" height="288" alt="Three axial liver MR images: a single-shot T2-weighted image, a fat-saturated T2-weighted image with patchy fat suppression, and a STIR image with uniform fat suppression and visible metastases"><figcaption><b class="cap-label">Figure 67.4.</b> <span class="cap-p"><strong>STIR compared with spectral fat saturation.</strong> Small liver metastases (yellow arrows) are hard to see on single-shot T2 (left). Frequency-selective fat saturation (middle) leaves unsuppressed fat at the periphery (blue arrows). STIR (right) suppresses fat evenly but looks grainier because of its lower SNR. <span class="cap-src">Source: Shetty AS et al, RadioGraphics 2024, online presentation, STIR slide.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Do not use STIR after gadolinium, because enhancing tissue has a shortened T1 close to fat's and will be suppressed. STIR is the fat-suppression choice near metal and at low field because it does not depend on the fat–water frequency difference.</p>
+
+<h3 id="s13-1-7-3-2">FLAIR</h3>
+<p>FLAIR uses a long TI to null free water, typically with a long-TE fast spin-echo readout, and produces a T2-weighted image in which CSF is dark. Because the T1 of CSF is several seconds, TR must be very long. With a CSF T1 of about 4000 ms, the null is at about 2770 ms when TR ≫ T1, but at a TR of 9000 ms it is TI = 4000 × ln[2/(1 + e<sup>−2.25</sup>)] ≈ 2400 ms. Clinical FLAIR at 1.5 T typically uses a TI of about 2000–2500 ms and a TR near 9000–10,000 ms.</p>
+<p>With CSF dark, periventricular and cortical lesions such as multiple sclerosis plaques stand out. Sulcal hyperintensity suggests subarachnoid hemorrhage or meningitis, but it has three mimics. The first is incomplete nulling from CSF inflow and pulsation in the basal cisterns and posterior fossa (3D FLAIR reduces the inflow artifact). The second is supplemental oxygen: dissolved oxygen shortens the T1 of CSF, so the chosen TI no longer nulls it. The third is gadolinium in the CSF.</p>
+<p class="callout"><strong>What they ask.</strong> If TR is shortened on a FLAIR, TI must be shortened too. Sulcal hyperintensity in a patient breathing 100% oxygen, with hemorrhage and infection excluded, is incomplete CSF nulling.</p>
+</section>
+
+<section><h2 id="s13-1-7-4">Gradient echo</h2>
+<p>A gradient-echo (GRE) sequence has no 180° pulse. After a single excitation of flip angle α, the readout gradient is switched on with negative polarity to dephase the spins deliberately and is then reversed. When the positive lobe has undone the negative one, the spins rephase and an echo forms (panel b of <a class="xref" href="#x-phy30-d1">Figure 67.1</a>). The reversal cancels only the dephasing caused by the gradient itself. Dephasing from field inhomogeneity, tissue susceptibility differences and chemical shift remains, so the echo decays with <strong>T2*</strong>, not T2. Without a refocusing pulse, TE can be 1–5 ms and TR a few milliseconds.</p>
+
+<h3 id="s13-1-7-4-1">Spoiled and steady-state GRE</h3>
+<p>When TR is shorter than T2, transverse magnetization remains when the next pulse arrives. What happens to it defines the GRE families (<a class="xref" href="#x-phy30-t2">Table 67.2</a>). The table includes the vendor names, because each manufacturer gave the same sequence its own acronym without consulting anyone who has to memorize them.</p>
+<p><strong>Spoiled GRE</strong> removes the residual transverse magnetization at the end of each TR (Lesson 68 explains how). Only Mz carries over, which gives clean T1 weighting, or PD or T2* weighting. It is used for breath-hold T1 imaging, in-phase and opposed-phase imaging, dynamic contrast-enhanced imaging and MRA.</p>
+<p><strong>Unspoiled steady-state GRE</strong> rewinds the phase-encoding gradient so that the leftover transverse magnetization rejoins later echoes. Long-T2 fluid becomes brighter, and the contrast mixes T1 and T2.</p>
+<p><strong>Balanced steady-state free precession (bSSFP)</strong> balances the gradients on all axes within each TR. Its contrast depends on T2/T1, which is high for fluid, blood and fat, and it gives high SNR for a very fast scan. It needs a good shim and a short TR, and off-resonant regions show dark bands.</p>
+
+<figure class="tbl" id="x-phy30-t2"><figcaption><b class="cap-label">Table 67.2.</b> <span class="cap-title">Gradient-echo families and common vendor names</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Family</th><th>Siemens</th><th>GE</th><th>Philips</th><th>Contrast and typical use</th></tr></thead>
+<tbody>
+<tr><td>Spoiled GRE</td><td>FLASH</td><td>SPGR</td><td>T1-FFE</td><td>T1 or T2*; IP/OP, hemorrhage, MRA</td></tr>
+<tr><td>Fast 3D spoiled T1</td><td>VIBE</td><td>LAVA</td><td>THRIVE</td><td>Breath-hold dynamic contrast-enhanced body imaging</td></tr>
+<tr><td>Unspoiled steady state</td><td>FISP</td><td>GRASS</td><td>FFE</td><td>Mixed T1/T2; brighter fluid</td></tr>
+<tr><td>Balanced SSFP</td><td>TrueFISP</td><td>FIESTA</td><td>Balanced FFE</td><td>T2/T1; cardiac cine, fetal, bright-blood body imaging</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> A cardiac cine with bright blood and fluid, high SNR and dark curved bands where the field is poorly shimmed is balanced SSFP.</p>
+</section>
+
+<section><h2 id="pl67-key">If you remember nothing else</h2>
+<ul>
+<li>In spin echo, short TR with short TE is T1-weighted, long TR with long TE is T2-weighted, and long TR with short TE is proton density–weighted.</li>
+<li>The 180° pulse refocuses static field dephasing, so spin echoes follow T2, whereas gradient echoes have no 180° pulse and follow T2*.</li>
+<li>Inversion recovery nulls a tissue when TI = 0.69 × T1 (TR ≫ T1), and a shorter TR moves the null earlier.</li>
+<li>STIR nulls fat (TI about 160–180 ms at 1.5 T, about 205–225 ms at 3 T) and works near metal, but it has low SNR and must not be used after gadolinium.</li>
+<li>FLAIR nulls CSF (TI about 2000–2500 ms at 1.5 T), and sulcal hyperintensity has three mimics: CSF inflow, supplemental oxygen and gadolinium.</li>
+<li>Spoiled GRE removes residual transverse magnetization for clean T1 or T2* contrast, and bSSFP gives T2/T1 contrast with bright fluid and banding.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl67-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapters 12 and 13 (Magnetic resonance imaging).</li>
+<li>Bitar R, Leung G, Perng R, et al. MR pulse sequences: what every radiologist wants to know but is afraid to ask. RadioGraphics 2006;26(2):513–537. doi:10.1148/rg.262055063</li>
+<li>Stanisz GJ, Odrobina EE, Pun J, et al. T1, T2 relaxation and magnetization transfer in tissue at 3T. Magn Reson Med 2005;54(3):507–512. doi:10.1002/mrm.20605</li>
+<li>de Bazelaire CMJ, Duhamel GD, Rofsky NM, Alsop DC. MR imaging relaxation times of abdominal and pelvic tissues measured in vivo at 3.0 T: preliminary results. Radiology 2004;230(3):652–659. doi:10.1148/radiol.2303021331</li>
+<li>Shetty AS, Nigogosyan Z, Stephen V, et al. Body MRI pulse sequences: atlas and user guide. RadioGraphics 2024;44(1):e230085 and online presentation. doi:10.1148/rg.230085</li>
+<li>Del Grande F, Santini F, Herzka DA, et al. Fat-suppression techniques for 3-T MR imaging of the musculoskeletal system. RadioGraphics 2014;34(1):217–233. doi:10.1148/rg.341135130</li>
+<li>Lee EM, Ibrahim EH, Dudek N, et al. Improving MR image quality in patients with metallic implants. RadioGraphics 2021;41(4):E126–E137. doi:10.1148/rg.2021200092</li>
+<li>Shetty AS, Sipe AL, Zulfiqar M, et al. In-phase and opposed-phase imaging: applications of chemical shift and magnetic susceptibility in the chest and abdomen. RadioGraphics 2019;39(1):115–135. doi:10.1148/rg.2019180043</li>
+</ol></section>

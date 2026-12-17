@@ -1,0 +1,111 @@
+{
+  "slot": "MK01",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man is injured in a motorcycle crash. On the AP pelvic radiograph, the line running from the medial iliac wing along the superior pubic ramus to the symphysis is interrupted above the right acetabulum. Which acetabular component is most likely fractured?",
+      "options": ["Anterior column", "Posterior column", "Posterior wall", "Acetabular roof", "Ischial tuberosity"],
+      "answer": 0,
+      "explain": "The described line is the iliopectineal (iliopubic) line, which outlines the anterior column; anterior column fractures typically break it. The ilioischial line, running from the medial iliac wing down the medial ischium to the tuberosity, outlines the posterior column and is disrupted by posterior column fractures. Tracing both lines on every trauma film helps localize acetabular fractures before CT.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 24-year-old woman is brought in after a high-speed motor vehicle collision. An AP pelvic radiograph is shown. Which mechanism of injury does this pattern indicate?",
+      "image": { "src": "8801847/SMJ-62-333-g003.webp", "crop": null, "alt": "Frontal radiograph of the pelvis" },
+      "options": ["Lateral compression", "Anteroposterior compression", "Vertical shear", "Isolated low-energy ramus fracture", "Straddle injury"],
+      "answer": 0,
+      "explain": "Pubic rami fractures (white arrows) with an ipsilateral sacral ala impaction fracture, seen as disrupted sacral arcuate lines (black arrows), reflect a laterally directed force rotating the hemipelvis inward: lateral compression. Anteroposterior compression would instead widen the symphysis and sacroiliac joint (open book), and vertical shear displaces the hemipelvis cranially. Always trace the sacral arcuate lines, because the posterior injury is easy to miss.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 45-year-old man fell from a ladder onto his right side. An AP pelvic radiograph is shown. Disruption of the line indicated by the arrows means which part of the acetabulum is fractured?",
+      "image": { "src": "8801847/SMJ-62-333-g006.webp", "crop": null, "alt": "Frontal radiograph of the pelvis" },
+      "options": ["Posterior column", "Anterior column", "Anterior wall", "Iliac wing", "Acetabular roof"],
+      "answer": 0,
+      "explain": "The arrows mark a break in the right ilioischial line, which runs along the medial ischium to the ischial tuberosity and outlines the posterior column, so a posterior column fracture is suggested (one of the five elementary Judet-Letournel patterns). An anterior column fracture disrupts the iliopectineal line instead. CT is then used to characterize the fracture fully.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 82-year-old woman fell at home and cannot bear weight on her right leg. A cropped AP pelvic radiograph of the right hip is shown; the curved black lines trace a reference arc. What is the most likely diagnosis?",
+      "image": { "src": "8801847/SMJ-62-333-g007.webp", "crop": [0, 0.4, 0.5, 0.85], "alt": "Frontal radiograph of the right hip" },
+      "options": ["Femoral neck fracture", "Posterior hip dislocation", "Acetabular posterior wall fracture", "Superior pubic ramus fracture", "Slipped capital femoral epiphysis"],
+      "answer": 0,
+      "explain": "The traced Shenton arc (inferior border of the superior pubic ramus continuing smoothly into the inferomedial femoral neck) is broken because the femoral neck is fractured and displaced. Other clues to femoral neck fracture are hazy sclerosis from impaction, angulated trabeculae and asymmetry of the head-neck contour; nondisplaced fractures can be very subtle. A posterior dislocation also breaks the Shenton arc but leaves the femoral head out of the acetabulum.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 15-year-old soccer player felt a pop in his right groin while kicking a ball. A radiograph shows a small bone fragment displaced from the anterior inferior iliac spine. Which tendon caused this avulsion?",
+      "options": ["Rectus femoris", "Sartorius", "Hamstring", "Iliopsoas", "Gluteus medius"],
+      "answer": 0,
+      "explain": "Pelvic avulsion fractures occur in adolescents at predictable apophyses: the anterior inferior iliac spine is the origin of the rectus femoris, the anterior superior iliac spine of the sartorius, the ischial tuberosity of the hamstrings, the lesser trochanter is the insertion of the iliopsoas, and the greater trochanter of the gluteus medius and minimus. Sartorius is the tempting answer but avulses the ASIS, which sits above and lateral to the AIIS.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 78-year-old woman on long-term corticosteroids for polymyalgia rheumatica has had low back and buttock pain for 3 weeks without a fall. An AP pelvic radiograph is shown. What is the most likely diagnosis?",
+      "image": { "src": "8801847/SMJ-62-333-g009.webp", "crop": null, "alt": "Frontal radiograph of the pelvis" },
+      "options": ["Sacral insufficiency fractures", "Bilateral sacroiliitis", "Sacral metastases", "Paget disease of the sacrum", "Sacral chordoma"],
+      "answer": 0,
+      "explain": "Disruption of both sacral arcuate lines (arrows) without significant trauma in an older patient with osteoporosis risk indicates sacral insufficiency fractures, which run vertically through the sacral ala parallel to the sacroiliac joints. A transverse component produces the H (Honda) sign, often best seen on bone scintigraphy. Sacroiliitis affects the joint margins rather than the arcuate lines of the ala.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 13-year-old obese boy has had a limp and anterior right knee pain for 4 weeks. A frontal radiograph of the right hip is shown with a line drawn along the superolateral femoral neck. What is the most likely diagnosis?",
+      "image": { "src": "8801847/SMJ-62-333-g010.webp", "crop": [0.73, 0, 1, 1], "alt": "Frontal radiograph of the right hip with a drawn line" },
+      "options": ["Slipped capital femoral epiphysis", "Legg-Calve-Perthes disease", "Developmental dysplasia of the hip", "Septic arthritis of the hip", "Cam-type femoroacetabular impingement"],
+      "answer": 0,
+      "explain": "The line of Klein drawn along the superior femoral neck fails to cross the lateral femoral head epiphysis (Trethowan sign), indicating posteromedial slippage of the epiphysis. Slipped capital femoral epiphysis typically affects obese adolescent boys, often presents with knee pain, and is confirmed on a frog-leg lateral view, which shows the slip and physeal widening better. Perthes disease affects younger children (4–8 years) and flattens the head without displacing it from the neck.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 12-year-old boy is diagnosed with slipped capital femoral epiphysis. How is this injury classified in the Salter-Harris system?",
+      "options": ["Type I", "Type II", "Type III", "Type IV", "Type V"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "Slipped capital femoral epiphysis is a Salter-Harris type I injury: the slip occurs through the physis alone, without a metaphyseal or epiphyseal fracture fragment, and the femoral head displaces posteromedially. Type II, the most common Salter-Harris fracture overall, includes a metaphyseal fragment, which is not part of a typical slip. Avascular necrosis of the femoral head is an important complication.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 3-year-old girl has a painless limp and limited abduction of the left hip. An AP pelvic radiograph is shown with horizontal and vertical reference lines drawn. What is the most likely diagnosis?",
+      "image": { "src": "8801847/SMJ-62-333-g011.webp", "crop": null, "alt": "Frontal radiograph of a child's pelvis with reference lines drawn" },
+      "options": ["Developmental dysplasia of the hip", "Slipped capital femoral epiphysis", "Legg-Calve-Perthes disease", "Septic arthritis of the hip", "Proximal femoral fracture"],
+      "answer": 0,
+      "explain": "Hilgenreiner's line (horizontal, through the triradiate cartilages) and Perkin's line (vertical, at the lateral acetabular roof) divide each hip into quadrants; the normal femoral head ossification center lies in the inferomedial quadrant. Here the left epiphysis lies superolateral, indicating a dislocated dysplastic hip, often with a broken Shenton line and delayed ossification. In infants, ultrasound is used before the femoral head ossifies.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 30-year-old woman has groin pain with hip flexion and internal rotation. A frontal radiograph of the right hip is shown with the anterior acetabular rim traced in white and the posterior rim in black. What does this finding indicate?",
+      "image": { "src": "8801847/SMJ-62-333-g014.webp", "crop": [0.56, 0, 1, 1], "alt": "Frontal radiograph of the right hip with the acetabular rims traced" },
+      "options": ["Acetabular retroversion", "Cam deformity of the femoral head-neck junction", "Protrusio acetabuli", "Acetabular dysplasia", "Posterior wall fracture"],
+      "answer": 0,
+      "explain": "Normally the posterior rim runs lateral to the anterior rim and the two never cross. Here the posterior wall projects medial to the anterior wall superiorly and then crosses it (crossover or figure-of-eight sign), indicating acetabular retroversion, a cause of pincer-type femoroacetabular impingement. A cam deformity is a femoral abnormality (pistol-grip bump at the anterolateral head-neck junction), not an acetabular rim sign.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 5-year-old boy has fever and refuses to bear weight on his left leg. An AP pelvic radiograph is shown. What do the arrows indicate?",
+      "image": { "src": "8801847/SMJ-62-333-g017.webp", "crop": [0, 0, 0.56, 1], "alt": "Frontal radiograph of a child's pelvis" },
+      "options": ["Displaced gluteal fat stripe from a joint effusion", "Soft-tissue gas from necrotizing infection", "Periosteal reaction of the femoral neck", "Slipped femoral capital epiphysis", "Normal iliopsoas fat stripe"],
+      "answer": 0,
+      "explain": "The gluteal fat stripe along the superior femoral neck is bulging away from the bone, a radiographic sign of hip joint effusion; in a febrile child this raises concern for septic arthritis, which may also show periarticular osteopenia and later subchondral destruction. Effusions efface or displace the gluteal and iliopsoas fat stripes, so comparison with the normal side helps. Radiographs are insensitive, and ultrasound or MRI confirms the effusion.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 60-year-old woman has bilateral hip pain and reduced range of motion. An AP pelvic radiograph is shown. With which condition is this finding classically associated?",
+      "image": { "src": "8801847/SMJ-62-333-g020.webp", "crop": null, "alt": "Frontal radiograph of the pelvis" },
+      "options": ["Rheumatoid arthritis", "Hypothyroidism", "Achondroplasia", "Down syndrome", "Cerebral palsy"],
+      "answer": 0,
+      "explain": "Both femoral heads and medial acetabular walls project medial to the ilioischial lines (arrows): protrusio acetabuli. Secondary causes include rheumatoid arthritis, Paget disease, psoriatic arthritis, ankylosing spondylitis, Marfan syndrome and trauma. Coxa profunda is the milder pincer morphology in which only the acetabular floor reaches the ilioischial line while the femoral head stays lateral to it. Hypothyroidism is a risk factor for slipped capital femoral epiphysis, not protrusio.",
+      "ref": "s20"
+    }
+  ]
+}

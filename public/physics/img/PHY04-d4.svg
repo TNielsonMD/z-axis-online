@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">A. Line-focus principle</text>
+<polygon points="230,70 400,70 400,216.7 261.2,216.7" fill="#d1d5db" stroke="#374151" stroke-width="2"/>
+<line x1="230" y1="70" x2="261.2" y2="216.7" stroke="#4b5563" stroke-width="5"/>
+<text x="330.0" y="60.0" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="600">Anode</text>
+<line x1="70" y1="100" x2="227.4" y2="100" stroke="#7c3aed" stroke-width="2.2"/>
+<polygon points="235.4,100 225.4,95 225.4,105" fill="#7c3aed"/>
+<line x1="70" y1="140" x2="235.9" y2="140" stroke="#7c3aed" stroke-width="2.2"/>
+<polygon points="243.9,140 233.9,135 233.9,145" fill="#7c3aed"/>
+<line x1="70" y1="180" x2="244.4" y2="180" stroke="#7c3aed" stroke-width="2.2"/>
+<polygon points="252.4,180 242.4,175 242.4,185" fill="#7c3aed"/>
+<text x="40.0" y="90.0" font-size="14" text-anchor="start" fill="#7c3aed" font-weight="600">Electrons</text>
+<line x1="230.0" y1="70.0" x2="230.0" y2="318" stroke="#374151" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="261.2" y1="216.7" x2="261.2" y2="318" stroke="#374151" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="246" y1="232" x2="246" y2="290" stroke="#2563eb" stroke-width="2.2"/>
+<polygon points="246,298 241,287 251,287" fill="#2563eb"/>
+<text x="272.0" y="272.0" font-size="13" text-anchor="start" fill="#2563eb" font-weight="600">X-rays toward the patient</text>
+<path d="M230,312 L230,322 L261.2,322 L261.2,312" fill="none" stroke="#dc2626" stroke-width="2"/>
+<text x="245.6" y="344.0" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="600">Effective focal spot = L × sin θ</text>
+<text x="300.0" y="96.0" font-size="13" text-anchor="start" fill="#1f2937">Actual focal spot</text>
+<text x="300.0" y="113.0" font-size="13" text-anchor="start" fill="#1f2937">length L</text>
+<line x1="261.2" y1="216.7" x2="261.2" y2="116.7" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M261.2,121.7 A95,95 0 0 0 241.4,123.8" fill="none" stroke="#dc2626" stroke-width="2"/>
+<text x="273.2" y="161.7" font-size="13" text-anchor="start" fill="#dc2626" font-weight="600">θ (anode angle)</text>
+<text x="24.0" y="392.0" font-size="14" text-anchor="start" fill="#1f2937" font-weight="600">Example: θ = 12°, L = 5 mm</text>
+<text x="24.0" y="412.0" font-size="14" text-anchor="start" fill="#1f2937">effective = 5 × sin 12° = 5 × 0.21 ≈ 1.0 mm</text>
+<text x="24.0" y="440.0" font-size="14" text-anchor="start" fill="#1f2937">Smaller θ: smaller effective spot (sharper),</text>
+<text x="24.0" y="460.0" font-size="14" text-anchor="start" fill="#1f2937">but narrower coverage and a stronger heel effect.</text>
+<text x="460.0" y="30.0" font-size="15" text-anchor="start" fill="#1f2937" font-weight="700">B. Heel effect</text>
+<polygon points="633.6,50.0 760,50.0 760,130.0 662.7,130.0" fill="#d1d5db" stroke="#374151" stroke-width="2"/>
+<line x1="633.6" y1="50.0" x2="662.7" y2="130.0" stroke="#4b5563" stroke-width="4"/>
+<text x="715.0" y="72.0" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="600">Anode</text>
+<line x1="520" y1="95" x2="640" y2="95" stroke="#7c3aed" stroke-width="2.2"/>
+<polygon points="648,95 638,90 638,100" fill="#7c3aed"/>
+<text x="468.0" y="84.0" font-size="13" text-anchor="start" fill="#7c3aed" font-weight="600">Cathode</text>
+<polygon points="650,95 579.0,290 721.0,290" fill="#dbeafe" fill-opacity="0.8" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="650" y1="95" x2="650" y2="290" stroke="#374151" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="569.0" y1="290" x2="731.0" y2="290" stroke="#374151" stroke-width="3"/>
+<text x="735.0" y="295.0" font-size="13" text-anchor="start" fill="#1f2937">Detector</text>
+<text x="862.0" y="178.0" font-size="13" text-anchor="end" fill="#1f2937">Rays toward the anode</text>
+<text x="862.0" y="196.0" font-size="13" text-anchor="end" fill="#1f2937">cross more tungsten</text>
+<text x="862.0" y="214.0" font-size="13" text-anchor="end" fill="#1f2937">on the way out, so</text>
+<text x="862.0" y="232.0" font-size="13" text-anchor="end" fill="#1f2937">the beam is weaker</text>
+<text x="862.0" y="250.0" font-size="13" text-anchor="end" fill="#1f2937">(and slightly harder)</text>
+<text x="862.0" y="268.0" font-size="13" text-anchor="end" fill="#1f2937">on the anode side</text>
+<line x1="579.0" y1="408" x2="727.0" y2="408" stroke="#374151" stroke-width="2"/>
+<line x1="579.0" y1="316" x2="579.0" y2="408" stroke="#374151" stroke-width="2"/>
+<path d="M579.0,330.6 L600.3,325.4 L621.6,322.9 L638.6,322.0 L657.1,324.6 L675.6,329.7 L689.7,337.5 L702.5,349.5 L712.5,365.0 L721.0,386.5" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text x="569.0" y="365.0" font-size="13" text-anchor="middle" fill="#1f2937" transform="rotate(-90 569.0 365.0)">Intensity</text>
+<text x="549.0" y="428.0" font-size="13" text-anchor="start" fill="#1f2937" font-weight="600">Cathode side</text>
+<text x="751.0" y="446.0" font-size="13" text-anchor="end" fill="#1f2937" font-weight="600">Anode side</text>
+<text x="460.0" y="476.0" font-size="13" text-anchor="start" fill="#1f2937">Stronger with a small anode angle, a short SID and a</text>
+<text x="460.0" y="494.0" font-size="13" text-anchor="start" fill="#1f2937">large field. Put the thicker anatomy on the cathode side.</text>
+</svg>

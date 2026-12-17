@@ -1,0 +1,170 @@
+{
+ "slot": "PL06",
+ "questions": [
+  {
+   "id": "PHY03-006",
+   "kind": "calculation",
+   "topic": "Roentgen",
+   "stem": "A survey meter calibrated in exposure reads 50 mR/h beside a patient. Approximately what air kerma rate is this?",
+   "options": [
+    "0.044 mGy/h",
+    "0.44 mGy/h",
+    "4.4 mGy/h",
+    "50 mGy/h"
+   ],
+   "answer": 1,
+   "explain": "1 R corresponds to 8.76 mGy of air kerma, so 1 mR is 8.76 μGy and 50 mR/h is about 438 μGy/h, or 0.44 mGy/h. The other options are factor-of-10 errors or ignore the conversion entirely.",
+   "ref": "s3-3-2"
+  },
+  {
+   "id": "PHY03-007",
+   "kind": "regulation",
+   "topic": "Roentgen",
+   "stem": "The FDA limits the entrance air kerma rate of a fluoroscope in normal mode to 88 mGy/min. Which traditional value does this replace?",
+   "options": [
+    "1 R/min",
+    "5 R/min",
+    "10 R/min",
+    "20 R/min"
+   ],
+   "answer": 2,
+   "explain": "10 R/min × 8.76 mGy/R ≈ 88 mGy/min. 20 R/min (176 mGy/min) is the high-level control limit, and 1 and 5 R/min do not match 88 mGy/min.",
+   "ref": "s3-3-2"
+  },
+  {
+   "id": "PHY03-008",
+   "kind": "concept",
+   "topic": "Exposure",
+   "stem": "Which statement about the quantity exposure is correct?",
+   "options": [
+    "It is defined only for x- and γ-rays ionizing air, and its SI unit is the C/kg",
+    "It can be stated for any tissue, and its SI unit is the gray",
+    "It applies to neutrons as well as photons, and its unit is the roentgen",
+    "It measures energy absorbed per kilogram of patient, and its unit is the rad"
+   ],
+   "answer": 0,
+   "explain": "Exposure is ion charge per mass of air produced by photons; its SI unit is the coulomb per kilogram and its traditional unit the roentgen. Kerma and absorbed dose, not exposure, apply to other materials and are measured in grays.",
+   "ref": "s3-3"
+  },
+  {
+   "id": "PHY03-009",
+   "kind": "concept",
+   "topic": "KERMA",
+   "stem": "Which quantity counts the kinetic energy handed to charged particles at the point where photons interact, whether or not that energy is deposited there?",
+   "options": [
+    "Exposure",
+    "Kerma",
+    "Absorbed dose",
+    "Equivalent dose"
+   ],
+   "answer": 1,
+   "explain": "Kerma is the initial kinetic energy of charged particles released per unit mass at the interaction site. Absorbed dose counts energy deposited where the electrons slow down; exposure counts ion charge in air; equivalent dose adds radiation weighting.",
+   "ref": "s3-4"
+  },
+  {
+   "id": "PHY03-010",
+   "kind": "scenario",
+   "topic": "KERMA",
+   "stem": "In a 6 MV radiation therapy beam, how do collision kerma and absorbed dose compare at the skin surface?",
+   "options": [
+    "They are equal because charged-particle equilibrium holds at the surface",
+    "Dose exceeds kerma because backscattered electrons add energy",
+    "Kerma is zero at the surface because no electrons have been released",
+    "Dose is much lower than kerma because electrons released there deposit their energy deeper"
+   ],
+   "answer": 3,
+   "explain": "Megavoltage photons release electrons that travel centimetres forward, so the surface receives little dose while kerma is at its highest (build-up and skin sparing). Equilibrium is reached only near dmax; kerma is not zero, because photons interact at every depth.",
+   "ref": "s3-4-1"
+  },
+  {
+   "id": "PHY03-011",
+   "kind": "concept",
+   "topic": "KERMA",
+   "stem": "Why can absorbed dose in soft tissue be taken as equal to collision kerma for a 70 kV diagnostic beam?",
+   "options": [
+    "The secondary electrons have ranges well under 1 mm, so charged-particle equilibrium holds",
+    "Most of the electron energy is lost as bremsstrahlung, which balances the kerma",
+    "Kerma is defined only for air, so the two cannot differ in tissue",
+    "The radiation weighting factor for x-rays is 1"
+   ],
+   "answer": 0,
+   "explain": "Diagnostic-energy electrons stop very close to where they are released, so energy in equals energy out of any small volume and dose equals collision kerma. Radiative losses are negligible at these energies, kerma applies to any material, and wR concerns equivalent dose, not this relationship.",
+   "ref": "s3-4-1"
+  },
+  {
+   "id": "PHY03-012",
+   "kind": "scenario",
+   "topic": "KERMA",
+   "stem": "A kerma-area product meter at the collimator reads 20 Gy·cm² at the end of a fluoroscopic procedure. Ignoring air attenuation and scatter, what is the kerma-area product at the patient's entrance surface, which is farther from the focal spot?",
+   "options": [
+    "5 Gy·cm², because kerma falls with the square of distance",
+    "20 Gy·cm², because the area grows as the kerma falls",
+    "80 Gy·cm², because the field is larger at the patient",
+    "It cannot be known without the source-to-skin distance"
+   ],
+   "answer": 1,
+   "explain": "Air kerma falls as 1/d² while beam area grows as d², so their product is the same at any plane across the beam. Applying only one of the two changes gives the 5 or 80 Gy·cm² distractors; the distance is not needed.",
+   "ref": "s3-4"
+  },
+  {
+   "id": "PHY03-013",
+   "kind": "calculation",
+   "topic": "Absorbed dose",
+   "stem": "The air kerma at a point in a 60 keV beam is 10 mGy. The ratio of mass energy-absorption coefficients of skeletal muscle to air is 1.07. Assuming charged-particle equilibrium, what is the absorbed dose to muscle at that point?",
+   "options": [
+    "8.8 mGy",
+    "10.0 mGy",
+    "10.7 mGy",
+    "46 mGy"
+   ],
+   "answer": 2,
+   "explain": "Dose to the medium = air kerma × (μen/ρ)muscle ÷ (μen/ρ)air = 10 × 1.07 = 10.7 mGy. 8.8 mGy applies the 0.876 factor that converts roentgens, not air kerma; 46 mGy uses the cortical bone ratio at 60 keV.",
+   "ref": "s3-5-1-air-to-tissue"
+  },
+  {
+   "id": "PHY03-014",
+   "kind": "scenario",
+   "topic": "Absorbed dose",
+   "stem": "A low-energy (about 30 keV) beam delivers the same air kerma to a region containing several tissues. Which receives the highest absorbed dose per kilogram?",
+   "options": [
+    "Lung, because its low density lets photons interact more often",
+    "Fat, because its low atomic number favours photoelectric absorption",
+    "Skeletal muscle, because it is mostly water",
+    "Cortical bone, because its higher atomic number boosts photoelectric absorption"
+   ],
+   "answer": 3,
+   "explain": "At 30 keV the energy-absorption coefficient of cortical bone is about seven times that of air, against about 1.05 for muscle, because photoelectric absorption rises steeply with atomic number. Fat has a low atomic number, so it absorbs less, not more; low density reduces energy deposited per volume, not per kilogram.",
+   "ref": "s3-5-1-air-to-tissue"
+  },
+  {
+   "id": "PHY03-015",
+   "kind": "calculation",
+   "topic": "Rad",
+   "stem": "An outside dosimetry report lists a peak skin dose of 600 rad after a long embolization. What is this in SI units?",
+   "options": [
+    "0.6 Gy",
+    "6 Gy",
+    "60 Gy",
+    "6 Sv"
+   ],
+   "answer": 1,
+   "explain": "1 Gy = 100 rad, so 600 rad = 6 Gy. 0.6 and 60 Gy are decimal slips. Skin dose for a tissue reaction is an absorbed dose in Gy, not a weighted quantity in Sv.",
+   "ref": "s3-5-2"
+  },
+  {
+   "id": "PHY03-016",
+   "kind": "pitfall",
+   "topic": "Absorbed dose",
+   "stem": "After a long interventional procedure, a physicist is asked to estimate the risk of skin injury. Which quantity should the estimate use?",
+   "options": [
+    "Absorbed dose to the skin, in Gy",
+    "Effective dose to the patient, in mSv",
+    "Equivalent dose to the skin weighted by wR, in mSv",
+    "Exposure at the image receptor, in C/kg"
+   ],
+   "answer": 0,
+   "explain": "Tissue reactions such as erythema and desquamation have thresholds in Gy of absorbed dose to the tissue. Effective dose describes stochastic risk to a reference person, ICRP 147 advises against equivalent dose for tissue reactions, and receptor exposure says nothing about skin dose.",
+   "ref": "s3-5"
+  }
+ ]
+}

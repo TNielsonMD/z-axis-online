@@ -1,0 +1,102 @@
+{
+  "slot": "NU03",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old woman has a well-differentiated pancreatic neuroendocrine tumor with liver metastases. Her oncologist asks which receptor is targeted by both Ga-68 DOTATATE PET and Lu-177 DOTATATE therapy. Which receptor subtype is the principal target?",
+      "options": ["Somatostatin receptor subtype 2", "Somatostatin receptor subtype 5", "Norepinephrine transporter", "Glucagon-like peptide-1 receptor", "Prostate-specific membrane antigen"],
+      "answer": 0,
+      "explain": "Most well-differentiated gastroenteropancreatic NETs (up to about 90%) express somatostatin receptors, predominantly SSTR2, and octreotide-derived analogs such as DOTATATE bind SSTR2 with the highest affinity. Native somatostatin binds all five subtypes but is too short-lived to be useful, which is why stable SSTR2-avid analogs were developed. The norepinephrine transporter is the target of MIBG, a different theranostic pair used mainly for pheochromocytoma, paraganglioma, and neuroblastoma.",
+      "ref": "ack"
+    },
+    {
+      "kind": "management",
+      "stem": "A 62-year-old man has biopsy-proven, well-differentiated metastatic small-bowel neuroendocrine tumor that is progressing on long-acting octreotide. Peptide receptor radionuclide therapy is being considered. What is the next best step before treatment?",
+      "options": ["Ga-68 DOTATATE PET/CT", "F-18 FDG PET/CT", "I-123 MIBG scintigraphy", "Tc-99m sestamibi SPECT/CT", "F-18 fluciclovine PET/CT"],
+      "answer": 0,
+      "explain": "Theranostics depends on showing that the tumor expresses the target before giving the matched therapeutic agent: SSTR imaging with Ga-68 DOTATATE (or DOTATOC) confirms SSTR-positive disease and therefore eligibility for Lu-177 DOTATATE. Patient selection for PRRT is one of the core indications for SSTR PET, along with localizing the primary, staging, and follow-up. FDG PET reflects glucose metabolism, not receptor status, and so cannot establish eligibility for SSTR-targeted therapy.",
+      "ref": "ack"
+    },
+    {
+      "kind": "management",
+      "stem": "A 59-year-old woman has inoperable, metastatic, well-differentiated midgut neuroendocrine tumor with progression despite standard-dose long-acting octreotide. Ga-68 DOTATATE PET/CT shows intense uptake in all known lesions. Which treatment is best supported by randomized evidence for this patient?",
+      "options": ["Lu-177 DOTATATE", "I-131 MIBG", "High-dose long-acting octreotide alone", "Ra-223 dichloride", "Lu-177 PSMA-617"],
+      "answer": 0,
+      "explain": "In patients with progressive, SSTR-positive, metastatic or inoperable midgut NET on a somatostatin analog, Lu-177 DOTATATE plus octreotide markedly reduced the risk of progression or death compared with high-dose octreotide in a phase 3 randomized trial, and it is FDA approved for SSTR-positive GEP-NETs. Escalating octreotide alone was the inferior comparator arm. Ra-223 targets bone mineral in prostate cancer bone metastases, and Lu-177 PSMA-617 targets PSMA in castration-resistant prostate cancer.",
+      "ref": "ack"
+    },
+    {
+      "kind": "physics",
+      "stem": "A resident asks how Lu-177 DOTATATE kills tumor cells after it binds to somatostatin receptors on a neuroendocrine tumor. Which emission is chiefly responsible for the therapeutic effect?",
+      "options": ["Beta-minus particles", "Alpha particles", "Positrons", "Auger electrons", "Gamma photons"],
+      "answer": 0,
+      "explain": "Lu-177 DOTATATE is an SSTR2 agonist that is internalized into tumor cells, and its beta-minus emissions generate free radicals that damage the target cell and neighboring cells. Because beta particles travel micrometers to millimeters, they produce a cross-fire effect, which helps treat heterogeneous tumor but also irradiates adjacent normal tissue. Alpha emitters such as Pb-212 and At-211 are being developed as next-generation agents, but Lu-177 is not an alpha emitter.",
+      "ref": "ack"
+    },
+    {
+      "kind": "physics",
+      "stem": "A tumor board is discussing replacing a beta emitter with an alpha emitter on the same SSTR-targeting peptide. Compared with beta particles from Lu-177 or Y-90, which property best describes alpha particles?",
+      "options": ["Higher LET with a shorter tissue range", "Lower LET with a longer tissue range", "Higher LET with a longer tissue range", "Lower LET with a shorter tissue range"],
+      "answer": 0,
+      "explain": "Alpha particles are densely ionizing (high linear energy transfer) and travel only nanometers to micrometers, depositing a large dose within a single cell, particularly its nucleus, with little cross-fire to normal tissue. Beta emitters such as Lu-177 and Y-90 have lower LET and a path length of micrometers to millimeters, so they irradiate neighboring cells (cross-fire). The common error is to assume that the more energetic particle must travel farther.",
+      "ref": "ack"
+    },
+    {
+      "kind": "management",
+      "stem": "A 66-year-old man is scheduled for his first cycle of Lu-177 DOTATATE for metastatic pancreatic neuroendocrine tumor. Which agent is co-infused to limit the dose-limiting toxicity to the kidneys?",
+      "options": ["Amino acid solution (lysine and arginine)", "Potassium iodide", "Intravenous furosemide", "N-acetylcysteine", "Sodium bicarbonate"],
+      "answer": 0,
+      "explain": "Radiolabeled somatostatin analogs are filtered by the glomerulus and reabsorbed in the proximal tubules, so the kidneys are a critical organ; a co-infused positively charged amino acid solution competitively reduces tubular reabsorption. With amino acid renal protection, renal toxicity was not seen in the pivotal randomized trial. Potassium iodide blocks thyroid uptake of free radioiodine (for example with I-131 MIBG) and has no role in protecting the kidneys during PRRT.",
+      "ref": "ack"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old woman completed four cycles of Lu-177 DOTATATE for metastatic midgut neuroendocrine tumor. Which category of serious (grade 3 or 4) toxicity is most important to monitor for with blood tests during and after treatment?",
+      "options": ["Hematologic toxicity such as thrombocytopenia", "Interstitial pneumonitis", "Hypothyroidism", "Xerostomia", "Peripheral neuropathy"],
+      "answer": 0,
+      "explain": "Nausea and vomiting are the most frequent acute side effects of PRRT, but the clinically important serious toxicities are hematologic, including thrombocytopenia and lymphopenia, because the bone marrow is irradiated by circulating activity. Blood counts are therefore checked before each cycle and during follow-up. Xerostomia is the characteristic toxicity of PSMA-targeted radioligand therapy because of salivary gland uptake, not of SSTR-targeted therapy.",
+      "ref": "ack"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 48-year-old man has a poorly differentiated, high-grade (grade 3) pancreatic neuroendocrine neoplasm with liver metastases. His family asks whether he can receive Lu-177 DOTATATE. Which statement best reflects the limitation of PRRT in this setting?",
+      "options": ["High-grade tumors often lack SSTR2 expression", "High-grade tumors excrete the tracer too quickly", "Liver metastases cannot be treated with PRRT", "Pancreatic primaries do not express somatostatin receptors", "PRRT is reserved for functioning tumors"],
+      "answer": 0,
+      "explain": "Advanced, poorly differentiated (grade 3) NETs often lose SSTR2 expression and respond poorly to Lu-177 or Y-90 labeled DOTATATE or DOTATOC, so receptor status on SSTR PET must be confirmed rather than assumed. Well-differentiated pancreatic NETs commonly express SSTR2, and Lu-177 DOTATATE is approved for SSTR-positive foregut, midgut, and hindgut GEP-NETs whether or not they are functioning. Liver metastases are a common and appropriate target of PRRT when they are SSTR positive.",
+      "ref": "ack"
+    },
+    {
+      "kind": "physics",
+      "stem": "A referring physician asks why Ga-68 DOTATATE PET/CT has replaced In-111 pentetreotide scintigraphy for imaging neuroendocrine tumors. Which is the main technical advantage of the Ga-68 agent?",
+      "options": ["Higher spatial resolution with faster acquisition", "Longer physical half-life allowing delayed imaging", "Direct imaging of glucose metabolism", "No physiologic uptake in the liver or spleen", "Lower affinity for SSTR2 reducing background"],
+      "answer": 0,
+      "explain": "Ga-68 is a positron emitter, so SSTR imaging becomes PET/CT, which gives superior spatial resolution and allows the whole body to be imaged in a single short session soon after injection. In-111 pentetreotide is a SPECT agent that requires imaging over a longer period with lower resolution. Ga-68 actually has a short half-life (about 68 minutes), and DOTATATE has higher, not lower, SSTR2 affinity than older analogs.",
+      "ref": "ack"
+    },
+    {
+      "kind": "physics",
+      "stem": "In a theranostic radiopharmaceutical such as Ga-68 DOTATATE or Lu-177 DOTATATE, what is the role of the DOTA component?",
+      "options": ["Chelator that binds the radiometal to the peptide", "Peptide that binds the somatostatin receptor", "Positron-emitting radionuclide", "Amino acid that protects the kidneys", "Antagonist that blocks receptor internalization"],
+      "answer": 0,
+      "explain": "These agents have three parts: a targeting peptide (octreotide or octreotate, which has higher SSTR2 affinity), a chelator (DOTA, or DTPA in the older In-111 agent), and a radiometal. Because the chelator can hold either a diagnostic isotope (Ga-68, In-111) or a therapeutic isotope (Lu-177, Y-90), the same targeting molecule can be used for imaging and for therapy, which is the core of the theranostic pair. The peptide, not DOTA, is what binds the receptor.",
+      "ref": "ack"
+    },
+    {
+      "kind": "management",
+      "stem": "A 71-year-old man has metastatic castration-resistant prostate cancer that progressed after second-generation hormonal therapy and docetaxel. A PSMA PET/CT shows PSMA-avid bone and nodal metastases. Which radioligand therapy applies the same theranostic principle used for neuroendocrine tumors?",
+      "options": ["Lu-177 PSMA-617", "Lu-177 DOTATATE", "I-131 MIBG", "Sm-153 EDTMP", "Y-90 resin microspheres"],
+      "answer": 0,
+      "explain": "Theranostics selects patients by imaging the target and then treats with the matched therapeutic agent; for PSMA-positive mCRPC that has progressed on hormonal therapy and taxane chemotherapy, Lu-177 PSMA-617 is the therapeutic partner of PSMA PET. Lu-177 DOTATATE would only be appropriate for SSTR-positive disease. Sm-153 EDTMP is a bone-seeking palliative agent that does not target PSMA and does not treat nodal disease.",
+      "ref": "ack"
+    },
+    {
+      "kind": "concept",
+      "fixed": true,
+      "stem": "A 64-year-old woman with SSTR-positive progressive metastatic midgut neuroendocrine tumor is starting Lu-177 DOTATATE. Which schedule reflects the standard treatment course?",
+      "options": ["Two cycles 4 weeks apart", "Four cycles every 8 weeks", "Six cycles every 3 weeks", "Monthly cycles indefinitely until progression"],
+      "answer": 1,
+      "explain": "The standard regimen is four cycles given every 8 weeks (7.4 GBq or 200 mCi per cycle, 29.6 GBq cumulative), usually with long-acting octreotide and amino acid renal protection. The fixed number of cycles limits cumulative marrow and kidney dose. Indefinite cycling until progression describes maintenance somatostatin analog therapy, not PRRT.",
+      "ref": "ack"
+    }
+  ]
+}

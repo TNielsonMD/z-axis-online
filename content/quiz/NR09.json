@@ -1,0 +1,90 @@
+{
+  "slot": "NR09",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 47-year-old woman has had persistent vomiting for 4 weeks after bariatric surgery and now has confusion, unsteady gait and nystagmus. Coronal FLAIR MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "4433303/rb-48-02-0121-g01.webp", "crop": [0, 0, 0.535, 0.49], "alt": "Coronal FLAIR MRI of the brain" },
+      "options": ["Wernicke encephalopathy", "Osmotic demyelination syndrome", "Hepatic encephalopathy", "Methanol intoxication", "Wilson disease"],
+      "answer": 0,
+      "explain": "Symmetric FLAIR hyperintensity of the paramedian (medial) thalami and the periaqueductal midbrain after prolonged vomiting is characteristic of Wernicke encephalopathy from thiamine deficiency. Other typical sites are the mammillary bodies, hypothalamus, tectal plate, floor of the fourth ventricle and paravermian cerebellum, and the mammillary bodies may enhance. Alcoholism is the classic cause, but any nutritional deficit lasting more than 2–3 weeks, including after gastric surgery or with hyperemesis gravidarum, can cause it.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 69-year-old woman with chronic hepatitis C cirrhosis has fluctuating confusion and mild parkinsonism. Axial non-contrast T1-weighted MRI is shown. Deposition of which substance best explains the finding?",
+      "image": { "src": "4433303/rb-48-02-0121-g02.webp", "crop": [0.52, 0.505, 1, 1], "alt": "Axial non-contrast T1-weighted MRI of the brain" },
+      "options": ["Manganese", "Copper", "Iron", "Calcium", "Methemoglobin"],
+      "answer": 0,
+      "explain": "Bilateral symmetric T1 hyperintensity of the globus pallidus in chronic liver disease reflects deposition of paramagnetic manganese, which is normally cleared through the bile and accumulates when hepatic function or portosystemic shunting impairs that clearance. The substantia nigra, subthalamic region and anterior pituitary can also be bright on T1. Copper deposition in Wilson disease mainly causes T2 changes in the putamen; pallidal T1 brightness appears in Wilson disease only when liver failure has developed.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 49-year-old man with chronic alcohol use develops dysarthria, dysphagia and quadriparesis several days after hospital admission for confusion. Sagittal T2-weighted MRI is shown. Which preceding event is most likely responsible?",
+      "image": { "src": "4433303/rb-48-02-0121-g03.webp", "crop": [0.458, 0, 1, 1], "alt": "Sagittal T2-weighted MRI of the brain" },
+      "options": ["Rapid correction of hyponatremia", "Prolonged hypoglycemia", "Ingestion of contaminated homemade liquor", "Cocaine use", "Prolonged vomiting with thiamine deficiency"],
+      "answer": 0,
+      "explain": "A T2-hyperintense lesion in the central pons that spares the periphery is the typical appearance of osmotic demyelination syndrome (central pontine myelinolysis), most often caused by overly rapid correction of hyponatremia. Alcoholism, diuretic use, burns and severe liver disease are risk factors, and extrapontine lesions can involve the basal ganglia, thalami and cerebral white matter. Thiamine deficiency affects the medial thalami, mammillary bodies and periaqueductal gray rather than the central pons.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 25-year-old woman is brought in after drinking an unknown liquid in a suicide attempt. She has blurred vision, a severe anion-gap metabolic acidosis and decreased consciousness. Axial T2-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "4433303/rb-48-02-0121-g04.webp", "crop": [0, 0, 0.343, 0.562], "alt": "Axial T2-weighted MRI of the brain" },
+      "options": ["Methanol intoxication", "Wilson disease", "Wernicke encephalopathy", "Osmotic demyelination syndrome", "Hepatic encephalopathy"],
+      "answer": 0,
+      "explain": "Bilateral symmetric putaminal T2 hyperintensity, reflecting putaminal necrosis, in a patient with visual loss and metabolic acidosis after an ingestion is typical of methanol poisoning; its metabolite formic acid damages the optic nerves and putamina. Hemorrhage, cerebral edema and subcortical white matter lesions can accompany severe cases. Wilson disease can also affect the putamina but is a chronic process in a young patient with liver disease, not an acute toxic presentation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 21-year-old man develops sudden left-sided weakness a few hours after using cocaine. Axial FLAIR MRI is shown. Click the abnormality.",
+      "image": { "src": "4433303/rb-48-02-0121-g06.webp", "crop": [0, 0, 0.51, 0.49], "alt": "Axial FLAIR MRI of the brain" },
+      "spot": [0.27, 0.22, 0.52, 0.58],
+      "explain": "There is an infarct in the right striatum (caudate head and putamen) and anterior limb of the internal capsule, with a small focus of hemorrhagic transformation in the putamen. Cocaine most often injures the brain through vascular complications such as vasospasm and vasculitis, causing ischemic lesions in the basal ganglia region. Diffusion restriction confirms that the lesion is acute.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 60-year-old man who had a partial gastrectomy years ago has progressive numbness of the feet, loss of vibration and position sense, and macrocytic anemia. Axial T2-weighted MRI of the thoracic spinal cord is shown. What is the most likely diagnosis?",
+      "image": { "src": "4433303/rb-48-02-0121-g07.webp", "crop": [0.25, 0.67, 0.8, 1], "alt": "Axial T2-weighted MRI of the thoracic spine" },
+      "options": ["Vitamin B12 deficiency", "Multiple sclerosis", "Spinal cord infarction", "Wernicke encephalopathy", "Osmotic demyelination syndrome"],
+      "answer": 0,
+      "explain": "Symmetric T2 hyperintensity of the dorsal (posterior) columns, often extending over many cervical and thoracic segments, is the classic appearance of subacute combined degeneration from vitamin B12 deficiency; the lateral columns may also be involved. Gastric surgery causes malabsorption of B12, and macrocytic anemia supports the diagnosis, confirmed by B12, homocysteine and methylmalonic acid levels. MS plaques are usually short, peripheral and asymmetric rather than symmetric and continuous along the dorsal columns.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "Single-voxel proton MR spectroscopy of the putamen is performed at an echo time of 135 ms in a patient with suspected methanol poisoning. How does lactate appear on this spectrum?",
+      "options": ["Inverted doublet at 1.3 ppm", "Upright doublet at 1.3 ppm", "Inverted peak at 2.0 ppm", "Upright peak at 3.2 ppm", "Upright peak at 3.6 ppm"],
+      "answer": 0,
+      "explain": "Lactate resonates at 1.3 ppm as a doublet, and because of J-coupling it is inverted below the baseline at an intermediate echo time of about 135–144 ms and upright at short and long echo times. Inverting it helps separate lactate from lipid at a similar position. N-acetylaspartate is at 2.0 ppm and is reduced in methanol poisoning because of neuronal and axonal damage.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 20-year-old woman has tremor, dysarthria and elevated liver enzymes. MRI shows symmetric T2 hyperintensity of the putamina, most marked laterally, and T2 hyperintensity of the midbrain tegmentum with normal signal in the red nuclei. Which sign describes the midbrain finding?",
+      "options": ["Face of the giant panda sign", "Hot cross bun sign", "Hummingbird sign", "Eye of the tiger sign", "Hockey stick sign"],
+      "answer": 0,
+      "explain": "In Wilson disease, tegmental T2 hyperintensity with preserved signal in the red nuclei and low signal in the superior colliculi produces the face of the giant panda sign; symmetric putaminal involvement, especially laterally, is the most common finding. The hot cross bun sign is in the pons in multiple system atrophy, the hummingbird sign is midbrain atrophy in progressive supranuclear palsy, and the eye of the tiger is in the globus pallidus in pantothenate kinase-associated neurodegeneration.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 58-year-old man on long-term hemodialysis for chronic renal failure has myoclonus and parkinsonism. He has no liver disease or portosystemic shunt. T1-weighted MRI shows bilateral symmetric hyperintensity of the globus pallidus. What is the most likely explanation?",
+      "options": ["Manganese accumulation related to dialysis", "Copper accumulation from Wilson disease", "Subacute hemorrhage in the globus pallidus", "Carbon monoxide poisoning", "Wernicke encephalopathy"],
+      "answer": 0,
+      "explain": "Pallidal T1 hyperintensity is not specific to liver disease: manganese also accumulates in the basal ganglia in patients on prolonged dialysis, with parenteral nutrition, and with portosystemic shunts, and causes parkinsonism and myoclonus. The globus pallidus is favored because of its abundant transferrin receptors. Symmetric bilateral pallidal hemorrhage would be unusual, and Wernicke encephalopathy affects the medial thalami and mammillary bodies.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man with a history of heavy cocaine use has a brain MRI. Which mechanism is most frequently responsible for cocaine-related brain lesions?",
+      "options": ["Vasospasm and vasculitis causing ischemia", "Direct toxic demyelination of the corpus callosum", "Thiamine depletion", "Osmotic injury from sodium shifts", "Manganese deposition in the basal ganglia"],
+      "answer": 0,
+      "explain": "Cocaine injures the brain mainly through vascular effects, vasospasm and vasculitis, which cause ischemic infarcts, often in the basal ganglia, and in chronic users multiple small asymptomatic white matter lesions and atrophy. A toxic leukoencephalopathy with vacuolar myelin damage can occur but is far less common than the vascular complications.",
+      "ref": "s7"
+    }
+  ]
+}

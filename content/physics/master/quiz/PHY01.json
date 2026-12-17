@@ -1,0 +1,365 @@
+{
+  "slot": "PHY01",
+  "questions": [
+    {
+      "id": "PHY01-001",
+      "kind": "calculation",
+      "topic": "Characteristic Radiation",
+      "stem": "A K-shell vacancy in tungsten (K binding energy 69.5 keV) is filled by an electron from the L3 subshell (binding energy 10.2 keV). What is the energy of the emitted photon?",
+      "options": [
+        "59.3 keV",
+        "79.7 keV",
+        "69.5 keV",
+        "10.2 keV"
+      ],
+      "answer": 0,
+      "explain": "The characteristic x-ray carries the difference between the two binding energies: 69.5 − 10.2 = 59.3 keV (Kα1). Adding the energies (79.7 keV) has no physical meaning, and 69.5 keV is the energy needed to create the vacancy, not the energy released when it is filled.",
+      "ref": "s1-1-2-characteristic"
+    },
+    {
+      "id": "PHY01-002",
+      "kind": "scenario",
+      "topic": "Characteristic Radiation",
+      "stem": "A technologist images a hand at 65 kVp on a tube with a tungsten target. Which statement about the tungsten K characteristic x-rays is correct?",
+      "options": [
+        "They make up most of the photons in the beam",
+        "They appear at 65 keV, the peak of the spectrum",
+        "They are absent from the beam at this setting",
+        "They appear but at lower energy than at 80 kVp"
+      ],
+      "answer": 2,
+      "explain": "To produce K characteristic x-rays the incoming electron must exceed the tungsten K-shell binding energy of 69.5 keV. At 65 kVp no electron has that much energy, so the K lines cannot appear. Characteristic energies never shift with kVp; they either appear at fixed energies or not at all.",
+      "ref": "s1-1-2-characteristic"
+    },
+    {
+      "id": "PHY01-003",
+      "kind": "pitfall",
+      "topic": "Characteristic Radiation",
+      "stem": "A tungsten-target tube is raised from 80 to 120 kVp. What happens to the energy of the Kα characteristic x-rays?",
+      "options": [
+        "It rises in proportion to the kVp",
+        "It stays at about 59 keV",
+        "It rises by the 40 keV added",
+        "It falls because of beam hardening"
+      ],
+      "answer": 1,
+      "explain": "Characteristic x-ray energy is fixed by the difference between the K and L binding energies of tungsten, about 59 keV, and does not depend on kVp. Raising kVp increases how many characteristic photons are produced, not their energy.",
+      "ref": "s1-1-2-characteristic"
+    },
+    {
+      "id": "PHY01-004",
+      "kind": "concept",
+      "topic": "Auger Electrons",
+      "stem": "A diagnostic x-ray photon is absorbed by the photoelectric effect in an oxygen atom of soft tissue, leaving a K-shell vacancy. How is the vacancy energy most likely released?",
+      "options": [
+        "As a K characteristic x-ray that leaves the patient",
+        "As a 511 keV annihilation photon",
+        "As a gamma ray from the oxygen nucleus",
+        "As an Auger electron absorbed locally"
+      ],
+      "answer": 3,
+      "explain": "The K fluorescence yield of light elements such as carbon and oxygen is below 0.01, so almost every vacancy ends in Auger electron emission rather than a characteristic x-ray. The Auger electron deposits its energy within nanometres to micrometres. Gamma rays come from the nucleus, and annihilation needs a positron.",
+      "ref": "s1-1-2-auger"
+    },
+    {
+      "id": "PHY01-005",
+      "kind": "calculation",
+      "topic": "Auger Electrons",
+      "stem": "In iodine, a K vacancy (binding energy 33.2 keV) is filled by an L3 electron (4.6 keV). The released energy ejects another L3 electron (4.6 keV) as an Auger electron. What is the Auger electron's kinetic energy?",
+      "options": [
+        "24.0 keV",
+        "28.6 keV",
+        "33.2 keV",
+        "37.8 keV"
+      ],
+      "answer": 0,
+      "explain": "The transition releases 33.2 − 4.6 = 28.6 keV. The Auger electron must spend its own binding energy (4.6 keV) to escape, leaving 28.6 − 4.6 = 24.0 keV of kinetic energy. 28.6 keV would be the energy of the competing Kα x-ray.",
+      "ref": "s1-1-2-auger"
+    },
+    {
+      "id": "PHY01-006",
+      "kind": "calculation",
+      "topic": "Nucleus",
+      "stem": "Technetium-99 has atomic number 43. How many neutrons does its nucleus contain?",
+      "options": [
+        "43",
+        "99",
+        "56",
+        "142"
+      ],
+      "answer": 2,
+      "explain": "The mass number A equals protons plus neutrons, so N = A − Z = 99 − 43 = 56. 43 is the number of protons (and of electrons in the neutral atom), and 142 is A + Z, which has no meaning.",
+      "ref": "s1-1-1-nucleus"
+    },
+    {
+      "id": "PHY01-007",
+      "kind": "concept",
+      "topic": "Isotopes and Isomers",
+      "stem": "Which pair of nuclides are isomers?",
+      "options": [
+        "Tc-99m and Tc-99",
+        "Mo-99 and Tc-99",
+        "I-123 and I-131",
+        "C-13 and N-14"
+      ],
+      "answer": 0,
+      "explain": "Isomers have the same Z and A but different nuclear energy states, like metastable Tc-99m and ground-state Tc-99. Mo-99 and Tc-99 share A (isobars), I-123 and I-131 share Z (isotopes), and C-13 and N-14 each have 7 neutrons (isotones).",
+      "ref": "s1-1-3-iso"
+    },
+    {
+      "id": "PHY01-008",
+      "kind": "scenario",
+      "topic": "Isotopes and Isomers",
+      "stem": "A thyroid uptake study can be done with I-123 or I-131, and the gland concentrates both in the same way. Why?",
+      "options": [
+        "Both are isobars with the same mass number",
+        "Both have the same atomic number and so the same chemistry",
+        "Both decay by the same mode",
+        "Both emit gamma rays of the same energy"
+      ],
+      "answer": 1,
+      "explain": "I-123 and I-131 are isotopes of iodine: same Z, so same electrons and same chemistry, and the thyroid handles them like stable I-127. They differ in neutron number, mass number, decay mode (I-123 by electron capture, I-131 by β− decay) and photon energy.",
+      "ref": "s1-1-3-iso"
+    },
+    {
+      "id": "PHY01-009",
+      "kind": "calculation",
+      "topic": "Nuclear Binding Energy",
+      "stem": "The mass defect of carbon-12 is 0.0989 u. Using 1 u = 931.5 MeV, what is its binding energy per nucleon?",
+      "options": [
+        "92 MeV",
+        "7.7 MeV",
+        "0.099 MeV",
+        "1.1 MeV"
+      ],
+      "answer": 1,
+      "explain": "Total binding energy = 0.0989 × 931.5 ≈ 92 MeV. Dividing by the 12 nucleons gives about 7.7 MeV per nucleon, consistent with the binding energy curve. 92 MeV is the total for the nucleus, not per nucleon.",
+      "ref": "s1-1-3-mass-defect"
+    },
+    {
+      "id": "PHY01-010",
+      "kind": "scenario",
+      "topic": "Nuclear Structure",
+      "stem": "A new PET radionuclide is made by bombarding a stable target with protons in a cyclotron, producing a nuclide with too few neutrons for stability. By which process will it most likely decay?",
+      "options": [
+        "β− decay",
+        "Alpha decay",
+        "Isomeric transition",
+        "β+ decay or electron capture"
+      ],
+      "answer": 3,
+      "explain": "Adding protons makes a proton-rich nuclide that lies below the band of stability. It moves toward stability by converting a proton into a neutron, through β+ decay or electron capture. β− decay is the route for neutron-rich reactor products, and alpha decay is typical of nuclei heavier than lead.",
+      "ref": "s1-1-3-composition"
+    },
+    {
+      "id": "PHY01-011",
+      "kind": "calculation",
+      "topic": "Overview of Radioactive Decay",
+      "stem": "I-131 (Z = 53) decays by β− emission. What are the atomic number and mass number of the daughter?",
+      "options": [
+        "Z = 54, A = 131",
+        "Z = 52, A = 131",
+        "Z = 53, A = 130",
+        "Z = 51, A = 127"
+      ],
+      "answer": 0,
+      "explain": "In β− decay a neutron becomes a proton, so Z rises by 1 and A is unchanged: Z = 54, A = 131 (xenon-131). Z − 1 with A unchanged describes β+ decay or electron capture, and Z − 2 with A − 4 describes alpha decay.",
+      "ref": "s1-1-3-decay"
+    },
+    {
+      "id": "PHY01-012",
+      "kind": "scenario",
+      "topic": "Overview of Radioactive Decay",
+      "stem": "A proton-rich nuclide has 0.8 MeV of energy available for its transformation. By which process can it decay?",
+      "options": [
+        "β+ decay only",
+        "Either β+ decay or electron capture",
+        "Electron capture only",
+        "β− decay"
+      ],
+      "answer": 2,
+      "explain": "β+ decay requires at least 1.022 MeV, twice the electron rest energy, so with 0.8 MeV available only electron capture is possible. β− decay is for neutron-rich nuclides.",
+      "ref": "s1-1-3-decay"
+    },
+    {
+      "id": "PHY01-013",
+      "kind": "pitfall",
+      "topic": "Overview of Radioactive Decay",
+      "stem": "Most of the photons used to image thallium-201 myocardial perfusion are which of the following?",
+      "options": [
+        "135 and 167 keV gamma rays from the thallium nucleus",
+        "511 keV annihilation photons",
+        "69–83 keV mercury x-rays after electron capture",
+        "Bremsstrahlung from emitted β particles"
+      ],
+      "answer": 2,
+      "explain": "Tl-201 decays by electron capture to mercury, and the inner-shell vacancy produces mercury characteristic x-rays of 69–83 keV, which are the main imaging photons. Its gamma rays are much less abundant. Tl-201 emits no positrons and no β particles.",
+      "ref": "s1-1-3-decay"
+    },
+    {
+      "id": "PHY01-014",
+      "kind": "pitfall",
+      "topic": "Origin of X-rays and Gamma Rays",
+      "stem": "What distinguishes a gamma ray from an x-ray?",
+      "options": [
+        "Gamma rays always have more energy than x-rays",
+        "Gamma rays come from the nucleus; x-rays from electron processes",
+        "Gamma rays have rest mass; x-rays do not",
+        "Gamma rays travel faster than x-rays"
+      ],
+      "answer": 1,
+      "explain": "The two are named by origin: gamma rays are emitted by an excited nucleus, x-rays by electrons (bremsstrahlung and shell transitions). Their energies overlap, so energy cannot tell them apart. Both have zero rest mass and travel at c.",
+      "ref": "s1-2-1-origin"
+    },
+    {
+      "id": "PHY01-015",
+      "kind": "calculation",
+      "topic": "Photon Energy",
+      "stem": "What is the wavelength of a 124 keV photon?",
+      "options": [
+        "10 nm",
+        "0.1 nm",
+        "1 nm",
+        "0.01 nm"
+      ],
+      "answer": 3,
+      "explain": "Using E (keV) = 1.24/λ (nm), λ = 1.24/124 = 0.01 nm. The other options misplace the decimal point; longer wavelengths correspond to lower energies.",
+      "ref": "s1-2-1-properties"
+    },
+    {
+      "id": "PHY01-016",
+      "kind": "calculation",
+      "topic": "Photon Energy",
+      "stem": "A 3 T MR scanner transmits RF at 128 MHz. Using h = 4.1 × 10⁻¹⁵ eV·s, what is the energy of each RF photon?",
+      "options": [
+        "About 5 × 10⁻⁷ eV",
+        "About 5 × 10⁻⁴ eV",
+        "About 0.5 eV",
+        "About 13.6 eV"
+      ],
+      "answer": 0,
+      "explain": "E = hf = 4.1 × 10⁻¹⁵ eV·s × 1.28 × 10⁸ Hz ≈ 5 × 10⁻⁷ eV, tens of millions of times below the 10–15 eV needed for ionization. That is why MRI is non-ionizing: the hazard is RF heating, not ionization.",
+      "ref": "s1-2-1-properties"
+    },
+    {
+      "id": "PHY01-017",
+      "kind": "pitfall",
+      "topic": "Non-ionizing Radiation",
+      "stem": "Which modality forms images with electromagnetic radiation that is non-ionizing?",
+      "options": [
+        "Ultrasound",
+        "MRI",
+        "Mammography",
+        "SPECT"
+      ],
+      "answer": 1,
+      "explain": "MRI uses radiofrequency EM radiation, far below the ionizing threshold. Ultrasound is non-ionizing but is a mechanical pressure wave, not EM radiation. Mammography and SPECT use x-rays and gamma rays, which are ionizing.",
+      "ref": "s1-2-2-nonionizing"
+    },
+    {
+      "id": "PHY01-018",
+      "kind": "calculation",
+      "topic": "Ionizing Radiation",
+      "stem": "A 70 keV photon is completely absorbed in air. About how many ion pairs are produced, given an average of 34 eV per ion pair?",
+      "options": [
+        "About 70",
+        "About 210",
+        "About 2,100",
+        "About 5,100"
+      ],
+      "answer": 2,
+      "explain": "Number of ion pairs = 70,000 eV ÷ 34 eV ≈ 2,060, about 2,100. The W-value (33.97 eV) exceeds the ionization energy because much of the energy goes into excitation rather than ionization.",
+      "ref": "s1-2-2-ionizing"
+    },
+    {
+      "id": "PHY01-019",
+      "kind": "calculation",
+      "topic": "Electrons and Positrons",
+      "stem": "Y-90 microspheres emit β⁻ particles with a maximum energy of 2.28 MeV. Using the rule of about 0.5 cm of soft tissue per MeV, how far do the most energetic of these particles travel?",
+      "options": [
+        "About 0.1 mm",
+        "About 1 mm",
+        "About 10 cm",
+        "About 1 cm"
+      ],
+      "answer": 3,
+      "explain": "2.28 MeV × 0.5 cm/MeV ≈ 1.1 cm, so Y-90 treats tissue within about a centimetre of each sphere and spares structures farther away. 0.1 mm is the scale of a 5 MeV alpha particle, 1 mm that of a few-hundred-keV electron, and 10 cm that of a therapeutic proton beam.",
+      "ref": "s1-3-1"
+    },
+    {
+      "id": "PHY01-020",
+      "kind": "scenario",
+      "topic": "Why Particles Do Not Image",
+      "stem": "A day after Lu-177 therapy, a survey meter held 1 m from the patient reads well above background. Which emission is it detecting?",
+      "options": [
+        "113 and 208 keV gamma rays",
+        "β⁻ particles leaving the tumor",
+        "Antineutrinos from β⁻ decay",
+        "Auger electrons from the daughter"
+      ],
+      "answer": 0,
+      "explain": "Lu-177's β⁻ particles (Emax 0.50 MeV) and Auger electrons stop within millimetres of where they are emitted, so none leave the patient. Antineutrinos pass through everything without interacting, including the detector. Only the 113 and 208 keV gamma rays reach a meter 1 m away, which is why they set the precautions for family members.",
+      "ref": "s1-3-3-imaging"
+    },
+    {
+      "id": "PHY01-021",
+      "kind": "scenario",
+      "topic": "Electrons and Positrons",
+      "stem": "Cardiac PET images made with Rb-82 are blurrier than those made with F-18 on the same scanner. What property of the radionuclides mainly explains this?",
+      "options": [
+        "Rb-82 annihilation photons have higher energy",
+        "Rb-82 positrons travel farther before annihilating",
+        "Rb-82 emits fewer neutrinos",
+        "F-18 annihilation photons travel faster"
+      ],
+      "answer": 1,
+      "explain": "Rb-82 emits much more energetic positrons, with a mean range in water of about 7.1 mm versus 0.6 mm for F-18, so annihilation occurs farther from the decaying nucleus. Annihilation photons are always 511 keV and travel at c, whatever the parent nuclide.",
+      "ref": "s1-3-1"
+    },
+    {
+      "id": "PHY01-022",
+      "kind": "concept",
+      "topic": "Alpha Particles",
+      "stem": "Which statement about alpha particles is correct?",
+      "options": [
+        "They penetrate several centimetres of tissue",
+        "They carry an electric charge of −2",
+        "A 5 MeV alpha stops within 0.04 mm of water",
+        "Their radiation weighting factor is 1"
+      ],
+      "answer": 2,
+      "explain": "A 5 MeV alpha particle travels only about 0.04 mm in water and cannot cross the dead outer layer of skin, so it is dangerous mainly when the emitter is inside the body. Its charge is +2 and ICRP 103 gives it a radiation weighting factor of 20.",
+      "ref": "s1-3-2-alpha"
+    },
+    {
+      "id": "PHY01-023",
+      "kind": "concept",
+      "topic": "Neutrinos and Antineutrinos",
+      "stem": "Why do β particles from a given radionuclide have a continuous range of energies rather than a single energy?",
+      "options": [
+        "The β particles lose energy to bremsstrahlung inside the nucleus",
+        "The nucleus has many closely spaced excited states",
+        "Shielding by orbital electrons slows them by varying amounts",
+        "A neutrino or antineutrino shares the decay energy"
+      ],
+      "answer": 3,
+      "explain": "Each β decay divides its energy between the β particle and a neutrino (β+) or antineutrino (β−), in varying proportions, so the β energies range from zero to Emax with a mean near one-third of Emax. The neutrino's share is carried out of the body and deposits no dose.",
+      "ref": "s1-3-3-neutrinos"
+    },
+    {
+      "id": "PHY01-024",
+      "kind": "concept",
+      "topic": "Characteristic Radiation",
+      "stem": "A molybdenum filter is used with a molybdenum-target mammography tube. Why does the filter transmit the 17.5 and 19.6 keV characteristic x-rays well?",
+      "options": [
+        "Their energies lie just below molybdenum's 20.0 keV K-edge",
+        "Molybdenum has a low density",
+        "The characteristic x-rays are emitted at a different angle",
+        "Characteristic x-rays do not undergo photoelectric absorption"
+      ],
+      "answer": 0,
+      "explain": "A characteristic photon always has less energy than the K-edge of its own element, so it falls just below the jump in photoelectric absorption and passes the filter easily. Bremsstrahlung above 20.0 keV is strongly absorbed. Characteristic photons interact like any other photon of the same energy.",
+      "ref": "s1-1-2-characteristic"
+    }
+  ]
+}

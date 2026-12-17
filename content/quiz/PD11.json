@@ -1,0 +1,101 @@
+{
+  "slot": "PD11",
+  "questions": [
+    {
+      "kind": "physics",
+      "stem": "A 9-year-old boy is referred for retrograde urethrography to evaluate a suspected urethral stricture. Where should the Foley catheter balloon be positioned to seal the urethra during contrast injection?",
+      "options": ["Navicular fossa", "Bladder neck", "Membranous urethra", "Prostatic urethra", "Bulbar urethra"],
+      "answer": 0,
+      "explain": "For retrograde urethrography the Foley catheter (one size larger than age-appropriate) is placed with its balloon in the navicular fossa and gently inflated with just enough air to stop leakage, so the entire urethra distends behind it. Advancing the balloon into the bulbar or posterior urethra would hide the segments distal to it and risk injury from overinflation; placing it in the bladder converts the study to a cystogram.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 12-year-old boy has retrograde urethrography for suspected urethral fistula. The technologist proposes using a testicular protection capsule to reduce gonadal dose. What is the main reason the recommendations advise against it?",
+      "options": ["It can obscure relevant urethral anatomy", "It increases scatter dose to the bladder", "It prevents lateral projections", "It interferes with balloon inflation", "It raises automatic exposure settings"],
+      "answer": 0,
+      "explain": "Testicular capsules lie directly over the bulbar and penile urethra and can hide the very abnormality being sought, such as a stricture, fistula, or extravasation, so they should be avoided. Dose is instead limited with careful, intermittent fluoroscopy and last-image hold, using spot films when an abnormality needs documentation. Both frontal and lateral or oblique projections are still required.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 6-year-old boy is 3 weeks out from urethral reconstruction and still has a surgically placed urethral catheter. The urologist wants to see the repair before removing the catheter. Which study is most appropriate?",
+      "options": ["Pericatheter retrograde urethrography", "Voiding cystourethrography after catheter removal", "Retrograde urethrography with a balloon in the fossa", "Static fluid MR urography", "Contrast-enhanced CT cystography"],
+      "answer": 0,
+      "explain": "With a urethral catheter in place, a small feeding tube can be placed alongside it and contrast injected to outline the urethra around the catheter (retrograde pericatheter urethrography), showing leaks or narrowing before the catheter is removed. Removing the catheter first for a voiding study risks losing access across a fresh repair before a problem is known.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 14-year-old boy has a straddle injury after falling onto a bicycle frame and now has blood at the urethral meatus and cannot void. Which imaging study best evaluates the urethra?",
+      "options": ["Retrograde urethrography", "Voiding cystourethrography", "Renal and bladder ultrasound", "Contrast-enhanced CT of the pelvis", "Pelvic MRI"],
+      "answer": 0,
+      "explain": "Post-traumatic urethral injury (rupture or discontinuity) is a typical indication for retrograde urethrography, which outlines the urethra and shows extravasation without passing a catheter through a possibly torn urethra into the bladder. Voiding cystourethrography requires bladder catheterization or a suprapubic route and the patient cannot void. CT and ultrasound do not show the urethral lumen.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 2-year-old boy has a urethral stricture after hypospadias repair and has a suprapubic catheter. The surgeon needs to know the exact length of the narrowed segment. Which approach is best?",
+      "options": ["Simultaneous retrograde and antegrade urethrography", "Retrograde urethrography alone", "Voiding cystourethrography alone", "Transperineal grayscale ultrasound alone", "Pelvic MRI with T2-weighted imaging"],
+      "answer": 0,
+      "explain": "A stricture filled from only one direction may show where narrowing begins but not where it ends. With a suprapubic catheter, contrast can be given into the bladder (antegrade) while the urethra is filled from below (retrograde), outlining both ends and defining the stricture length. Either study alone may underestimate or misplace the abnormal segment.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A newborn has ambiguous external genitalia noted at delivery. Genetic and endocrine testing are under way. What is the first-line imaging study?",
+      "options": ["Pelvic and adrenal ultrasound", "Pelvic MRI", "Fluoroscopic genitography", "Contrast-enhanced CT of the abdomen and pelvis", "Voiding cystourethrography"],
+      "answer": 0,
+      "explain": "Ultrasound is the first imaging step in all age groups with a suspected disorder of sex development. Using transabdominal and transperineal approaches, it can show whether a uterus and vagina are present, find and characterize gonads, look for associated urinary tract malformations, and assess the adrenal glands. MRI and genitography are complementary tools only when ultrasound is insufficient.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 4-day-old with ambiguous genitalia has pelvic ultrasound. Why is the uterus easier to identify now than it would be at age 2 years?",
+      "options": ["Residual maternal hormone stimulation enlarges it", "The neonatal bladder is always distended", "Pelvic fat is greater in the neonate", "Neonatal endometrium contains blood products", "The uterus lies in the abdomen at birth"],
+      "answer": 0,
+      "explain": "In the first months after birth the uterus is relatively prominent because of prior stimulation by maternal hormones, so its presence or absence is easiest to establish in the neonatal period. Later in infancy and childhood it becomes small and harder to see. Establishing whether a uterus is present is one of the most useful answers imaging can give in these patients.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "An 11-year-old with a disorder of sex development has nonpalpable gonads. Pelvic and inguinal ultrasound do not show gonadal tissue. What is the next best imaging study?",
+      "options": ["High-resolution pelvic MRI", "Fluoroscopic genitography", "Contrast-enhanced CT of the pelvis", "Repeat ultrasound in 6 months", "Tc-99m pertechnetate scintigraphy"],
+      "answer": 0,
+      "explain": "When ultrasound is insufficient, especially for gonads in an unusual position or markedly hypodysplastic gonads in an older child, high-resolution pelvic MRI is the recommended problem-solving tool. Genitography outlines tubular structures such as the vagina or a urogenital sinus but does not show gonads. CT adds radiation without better soft-tissue contrast.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 3-year-old with congenital adrenal hyperplasia is planned for genital reconstruction. The surgeon needs detailed anatomy of the vaginal confluence and any fistula to the urethra. Which study is recommended as a complementary tool?",
+      "options": ["Fluoroscopic genitography", "Tc-99m MAG3 renography", "Contrast-enhanced CT", "Grayscale scrotal ultrasound", "Diffusion-weighted brain MRI"],
+      "answer": 0,
+      "explain": "Fluoroscopic genitography, filling the common channel and its tributaries with contrast, remains recommended for detailed anatomy of the inner genitalia, particularly vaginal malformations with possible fistula. It can use the same catheters placed for ultrasound genitography. CT and renography do not show the lumen of the urogenital sinus.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 13-year-old boy has 3 hours of sudden severe left scrotal pain with vomiting. The left testis is high riding and the cremasteric reflex is absent. What is the next best step?",
+      "options": ["Immediate surgical exploration", "Emergency scrotal color Doppler ultrasound", "Scrotal MRI with diffusion-weighted imaging", "Tc-99m pertechnetate scrotal scintigraphy", "Antibiotics and reassessment in 24 hours"],
+      "answer": 0,
+      "explain": "When the clinical picture is highly suspicious (short symptom duration, typical age, and typical findings such as nausea, high testicular position, and absent cremasteric reflex), immediate surgical exploration is advocated; imaging should not delay treatment because spermatogenesis is damaged within hours. Ultrasound is reserved for equivocal cases, and scintigraphy or MRI would cause unacceptable delay.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 9-year-old boy has 30 hours of moderate scrotal pain with a normal cremasteric reflex, and emergency ultrasound is performed. Which combination of findings allows testicular torsion to be excluded?",
+      "options": ["Straight, non-thickened cord and symmetric testicular flow", "Detectable flow in the affected testis alone", "Normal testicular size with a small hydrocele", "Increased epididymal flow with a normal-sized testis", "Normal echotexture with absent flow on spectral Doppler"],
+      "answer": 0,
+      "explain": "Torsion can be excluded only when the spermatic cord is normal (homogeneous, linear, not thickened, with no whirlpool sign) and both testes are symmetric in parenchyma and perfusion. Detecting some flow alone is a trap, because partial torsion or spontaneous detorsion can preserve flow. Any doubtful result should still go to immediate surgical exploration.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 5-day-old boy has firm, non-translucent swelling of both hemiscrota with bluish discoloration. Ultrasound shows findings of torsion on both sides. What is the most appropriate management?",
+      "options": ["Emergency surgical exploration", "Elective orchiectomy at 6 weeks", "Repeat ultrasound in 48 hours", "Scrotal MRI before any surgery", "Observation with analgesia"],
+      "answer": 0,
+      "explain": "Most neonatal torsions are extravaginal and the testis is rarely salvageable, so a unilateral necrotic testis can be removed electively with contralateral orchidopexy. Bilateral involvement is the exception: immediate exploration is justified because of the risk of complete anorchia. Emergency surgery is also performed when ultrasound suggests possibly viable tissue on the affected side.",
+      "ref": "s5"
+    }
+  ]
+}

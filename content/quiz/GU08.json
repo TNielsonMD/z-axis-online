@@ -1,0 +1,145 @@
+{
+  "slot": "GU08",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 54-year-old woman undergoes non-contrast CT for renal colic. A homogeneous, smoothly marginated 2.2 cm left adrenal nodule measures 6 HU. She has no history of malignancy. What is the most likely diagnosis?",
+      "options": [
+        "Lipid-rich adrenal adenoma",
+        "Adrenal metastasis",
+        "Pheochromocytoma",
+        "Adrenocortical carcinoma",
+        "Subacute adrenal hemorrhage"
+      ],
+      "answer": 0,
+      "explain": "An adrenal nodule measuring 10 HU or less on unenhanced CT can be called a lipid-rich adenoma with very high specificity, because the intracytoplasmic lipid in adenoma cells lowers its attenuation. No further imaging is needed for this diagnosis. Metastases, pheochromocytomas and carcinomas are lipid-poor and almost always measure above 10 HU, and acute or subacute hemorrhage is hyperattenuating (roughly 50–90 HU).",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 2.5 cm right adrenal nodule is evaluated with adrenal-protocol CT. It measures 30 HU unenhanced, 90 HU at 70 seconds, and 45 HU at 15 minutes. What is the best interpretation?",
+      "options": [
+        "Absolute washout 75%; consistent with adenoma",
+        "Absolute washout 50%; indeterminate",
+        "Absolute washout 75%; indeterminate",
+        "Absolute washout 60%; indeterminate",
+        "Absolute washout 25%; suspicious for metastasis"
+      ],
+      "answer": 0,
+      "explain": "Absolute percentage washout = (enhanced − delayed) / (enhanced − unenhanced) × 100 = (90 − 45) / (90 − 30) = 75%. An absolute washout greater than 60% classifies the lesion as a (lipid-poor) adenoma. A common error is to divide by the enhanced value alone, which gives the relative washout (50% here); use the absolute formula whenever an unenhanced phase is available.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 3 cm adrenal nodule is found on a portal venous phase CT with no unenhanced images. It measures 100 HU. A 15-minute delayed scan is added and the nodule measures 70 HU. What is the best interpretation?",
+      "options": [
+        "Relative washout 30%; does not meet adenoma criteria",
+        "Relative washout 30%; consistent with adenoma",
+        "Relative washout 70%; consistent with adenoma",
+        "Absolute washout 30%; consistent with adenoma",
+        "Relative washout 43%; consistent with adenoma"
+      ],
+      "answer": 0,
+      "explain": "Without an unenhanced phase, only the relative percentage washout can be calculated: (enhanced − delayed) / enhanced × 100 = (100 − 70) / 100 = 30%. A relative washout above 50% indicates adenoma; 30% does not, so the nodule remains indeterminate and needs further work-up. Using the delayed attenuation as the numerator (giving 70%) is a common calculation error.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 1.8 cm adrenal nodule measures 22 HU on unenhanced CT. On dual gradient-echo MRI it loses signal on the opposed-phase images compared with the in-phase images. What is the physical basis of this signal loss?",
+      "options": [
+        "Cancellation of fat and water signal within the same voxel",
+        "Susceptibility artifact from hemosiderin",
+        "Saturation of signal from macroscopic fat",
+        "T2 shine-through from intralesional fluid",
+        "Magnetization transfer from intracellular protein"
+      ],
+      "answer": 0,
+      "explain": "On opposed-phase images, water and fat protons in the same voxel precess out of phase, so their signals cancel; a nodule containing intracytoplasmic (microscopic) lipid therefore drops in signal relative to in-phase images, diagnosing an adenoma. Chemical shift MRI is more sensitive than unenhanced CT for this lipid and can characterize many nodules in the 10–30 HU range as adenomas. Frequency-selective fat saturation, by contrast, suppresses macroscopic fat such as in a myelolipoma.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 61-year-old man has a 6 cm right adrenal mass on CT. It is heterogeneous and contains several regions measuring −60 to −90 HU interspersed with soft-tissue attenuation. What is the most likely diagnosis?",
+      "options": [
+        "Myelolipoma",
+        "Lipid-rich adenoma",
+        "Adrenocortical carcinoma",
+        "Adrenal cyst",
+        "Pheochromocytoma"
+      ],
+      "answer": 0,
+      "explain": "Regions measuring below −20 HU indicate macroscopic fat, and myelolipoma (mature fat plus hematopoietic tissue) is the adrenal lesion that most commonly contains large amounts of it, so the diagnosis can be made on imaging regardless of size and no further imaging is required. A lipid-rich adenoma has only intracytoplasmic lipid, which lowers the overall attenuation below 10 HU but does not create frankly negative fat-density regions. Rarely, adrenocortical carcinoma or pheochromocytoma can contain fat, but they lack these large mature fat components.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 72-year-old man on warfarin for atrial fibrillation has a new 3 cm round right adrenal mass with surrounding fat stranding. It measures 65 HU unenhanced and 67 HU after intravenous contrast. What is the most likely diagnosis?",
+      "options": [
+        "Adrenal hemorrhage",
+        "Lipid-poor adenoma",
+        "Adrenal metastasis",
+        "Pheochromocytoma",
+        "Adrenal cyst"
+      ],
+      "answer": 0,
+      "explain": "Adrenal hemorrhage is typically 50–90 HU on unenhanced CT, does not enhance, often has adjacent inflammatory stranding, and occurs with anticoagulation or trauma. It shrinks over time, sometimes leaving a calcified organized hematoma. A lipid-poor adenoma or metastasis would enhance, and a cyst would measure near water (−10 to 20 HU).",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 66-year-old man has a new 2 cm left adrenal nodule that loses signal on opposed-phase MRI. Which known primary malignancy should most make you hesitate before calling it an adenoma?",
+      "options": [
+        "Clear cell renal cell carcinoma",
+        "Colorectal adenocarcinoma",
+        "Squamous cell lung carcinoma",
+        "Pancreatic adenocarcinoma",
+        "Urothelial carcinoma"
+      ],
+      "answer": 0,
+      "explain": "Metastases from clear cell renal cell carcinoma (and hepatocellular carcinoma) can contain intracytoplasmic lipid and so can lose signal on chemical shift MRI or even meet washout criteria, mimicking an adenoma. Interval growth is the main clue that such a nodule is malignant. The other primaries listed do not contain intracellular lipid and their metastases do not drop signal on opposed-phase imaging.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 47-year-old woman with no history of cancer has an incidental 5.5 cm heterogeneous left adrenal mass with irregular margins and central low attenuation. Plasma metanephrines are normal. What is the most appropriate next step?",
+      "options": [
+        "Surgical resection",
+        "Percutaneous adrenal biopsy",
+        "Repeat CT in 12 months",
+        "Chemical shift MRI",
+        "No further evaluation"
+      ],
+      "answer": 0,
+      "explain": "An adrenal mass larger than 4 cm in a patient without a known malignancy should be considered for resection, because the risk of adrenocortical carcinoma rises steeply with size; irregular margins and central necrosis further raise suspicion. Pheochromocytoma must be excluded biochemically before any intervention, which has been done here. Biopsy adds little, as masses over 4 cm are generally resected without a tissue diagnosis and biopsy cannot reliably separate adenoma from carcinoma.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 39-year-old woman with episodic headaches, palpitations and sweating has a 3 cm right adrenal nodule that measures 38 HU unenhanced, enhances avidly, and shows absolute washout of 68%. It is bright on T2-weighted MRI. What is the next best step?",
+      "options": [
+        "Plasma or urine metanephrines",
+        "No further evaluation",
+        "CT-guided adrenal biopsy",
+        "Repeat adrenal CT in 12 months",
+        "Adrenal venous sampling"
+      ],
+      "answer": 0,
+      "explain": "Pheochromocytomas often enhance avidly, are frequently T2 hyperintense, and can wash out like an adenoma, so a washout value above 60% does not exclude them; the symptoms here demand biochemical testing with metanephrines. Calling this an adenoma and stopping is the trap. Biopsy before excluding pheochromocytoma is contraindicated because it can provoke a hypertensive crisis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "In which patient is percutaneous biopsy of an indeterminate adrenal nodule most appropriate after biochemical exclusion of pheochromocytoma?",
+      "options": [
+        "Known lung cancer with a new 2.5 cm nodule failing washout criteria",
+        "No cancer history with an 8 HU 2 cm nodule",
+        "No cancer history with a 6 cm heterogeneous mass",
+        "Hypertension with a 1 cm nodule and low renin",
+        "Anticoagulation with a nonenhancing 60 HU mass"
+      ],
+      "answer": 0,
+      "explain": "Adrenal biopsy is reserved for cases where imaging cannot make the diagnosis, chiefly in patients with a known cancer to confirm or exclude metastasis, because the result changes staging and treatment. A sub-10 HU nodule is a lipid-rich adenoma and a nonenhancing hyperdense mass is a hematoma, so neither needs tissue. A large mass without a cancer history is usually resected rather than biopsied.",
+      "ref": "s5"
+    }
+  ]
+}

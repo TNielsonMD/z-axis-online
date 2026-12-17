@@ -1,0 +1,65 @@
+{
+ "slot": "PL05",
+ "questions": [
+  {
+   "id": "PHY03-001",
+   "kind": "calculation",
+   "topic": "Curie and becquerel",
+   "stem": "A bone scan is ordered with 25 mCi of Tc-99m MDP. The dose calibrator displays activity in MBq. Which reading matches the order?",
+   "options": [
+    "92.5 MBq",
+    "675 MBq",
+    "925 MBq",
+    "2,500 MBq"
+   ],
+   "answer": 2,
+   "explain": "1 mCi = 37 MBq, so 25 mCi × 37 = 925 MBq. 92.5 MBq is a factor-of-10 slip, 675 MBq comes from multiplying by 27 (the reverse factor), and 2,500 MBq treats the conversion as 100.",
+   "ref": "s3-2-3"
+  },
+  {
+   "id": "PHY03-002",
+   "kind": "calculation",
+   "topic": "Curie and becquerel",
+   "stem": "A PET center gives 370 MBq of F-18 FDG to an adult. What is this dosage in traditional units?",
+   "options": [
+    "10 mCi",
+    "3.7 mCi",
+    "13.7 Ci",
+    "37 mCi"
+   ],
+   "answer": 0,
+   "explain": "mCi = MBq ÷ 37, so 370 ÷ 37 = 10 mCi. 3.7 and 37 mCi come from moving the decimal point instead of dividing by 37, and 13.7 Ci comes from multiplying by 37 instead of dividing.",
+   "ref": "s3-2-3"
+  },
+  {
+   "id": "PHY03-003",
+   "kind": "scenario",
+   "topic": "Dosage",
+   "stem": "A Tc-99m syringe is calibrated at 20 mCi (740 MBq) at 08:00. The prescribed dosage is 15 mCi. The patient arrives at 13:00 and no other instruction has been given by the authorized user. Which statement is correct?",
+   "options": [
+    "It holds about 15 mCi, exactly the prescribed dosage, and can be given",
+    "It holds about 17 mCi, within 20% of the prescription, and can be given",
+    "Dosage tolerances apply only to therapy, so it can be given",
+    "It holds about 11 mCi, below the 12 mCi lower bound, so it should not be given"
+   ],
+   "answer": 3,
+   "explain": "After 5 hours the fraction left is 2^(−5/6.01) ≈ 0.56, so 20 × 0.56 ≈ 11.2 mCi. Under 10 CFR 35.63 a dosage more than 20% from the prescribed 15 mCi (outside 12–18 mCi) may not be used unless the authorized user directs otherwise. The rule covers diagnostic dosages too.",
+   "ref": "s3-2-1"
+  },
+  {
+   "id": "PHY03-004",
+   "kind": "concept",
+   "topic": "Dosage",
+   "stem": "In NRC 10 CFR Part 35, the word \"dosage\" refers to which quantity?",
+   "options": [
+    "The activity of radioactive material given to a patient, in MBq or mCi",
+    "The absorbed dose to the critical organ, in mGy or rad",
+    "The effective dose to the patient, in mSv or rem",
+    "The exposure rate at 1 m from the patient, in mR/h"
+   ],
+   "answer": 0,
+   "explain": "Part 35 uses dosage for administered activity, as in prescribed dosage and unit dosage. Organ dose, effective dose and exposure rate are radiation dose or field quantities, not dosages.",
+   "ref": "s3-2-1"
+  }
+ ]
+}

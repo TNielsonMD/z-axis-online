@@ -1,0 +1,209 @@
+<section><h2 id="s8-3">8.3 Image Characteristics and Artifacts</h2>
+<p>This chapter finishes projection radiography. Chapter 14 built the system and Chapter 15 showed how to use it; here we ask what limits the picture, what goes wrong with it, what it costs in dose and who checks it. Nearly every exam question on this material is a trade: the knob that sharpens the image usually adds noise or dose somewhere else.</p>
+
+<section><h3 id="s8-3-1">8.3.1 Image Quality Characteristics</h3>
+<p>A radiograph is described by its <strong>sharpness</strong>, its <strong>contrast sensitivity</strong> and its <strong>noise</strong>, plus time, because anything that moves is smeared. Chapter 6 defined the formal metrics (MTF, DQE); here we apply them.</p>
+
+<h4 id="s8-3-1-1">High-contrast spatial resolution</h4>
+<p>Three blurs act at once: focal spot, detector and motion. They add roughly in quadrature (total ≈ √(sum of squares)), so the largest dominates and shrinking a small one buys almost nothing.</p>
+
+<h4 id="s8-3-1-1-1">Focal spot size and geometric blur</h4>
+<p>A real focal spot has width, so each object edge casts a partial shadow, the <strong>penumbra</strong> (<a class="xref" href="#x-phy16-d1">Figure 16.1</a>). By similar triangles its width at the detector is U = f × OID/SOD = f × (M − 1), where f is the effective focal spot size, OID the object-to-image distance, SOD the source-to-object distance and M the magnification. With a 1.2 mm spot, 100 cm SID and a structure 10 cm above the detector (SOD 90 cm), U = 1.2 × 10/90 ≈ 0.13 mm; the 0.6 mm small spot halves it. Move the structure to 25 cm from the detector (SOD 75 cm) and the large-spot blur rises to 1.2 × 25/75 = 0.4 mm.</p>
+<p>The small spot is not free: it concentrates heat, so the tube accepts less mA and the exposure must be longer, which invites motion. Use it for thin, still, detailed anatomy; use the large spot when output and short times matter.</p>
+<figure class="fig" id="x-phy16-d1"><img src="/physics/img/PHY16-d1.svg" width="780" height="540" alt="Diagram of rays from the two edges of a focal spot passing the edges of an object and forming an umbra and penumbra on the detector, with SID, SOD and OID marked"><figcaption><b class="cap-label">Figure 16.1.</b> <span class="cap-p"><strong>Where geometric blur comes from.</strong> Rays from opposite edges of the focal spot pass each object edge at different angles, so the edge becomes a ramp of width U. The ramp grows with focal spot size and with OID/SOD.</span></figcaption></figure>
+
+<h4 id="s8-3-1-1-2">Detector blur</h4>
+<p>The detector samples on a grid of pitch p, and the highest frequency it records without aliasing is the <strong>Nyquist frequency</strong>, 1/(2p): 2.5 lp/mm for 200 µm elements, about 3.6 lp/mm for 139 µm (<a class="xref" href="#ref-2">2</a>). The conversion layer adds spread. Light diverges in an indirect scintillator; needle-structured cesium iodide channels it better than powdered gadolinium oxysulfide. A thicker phosphor absorbs more x-rays (less noise) but blurs more. Direct selenium drifts charge straight down a field, so its blur is close to the element size; CR adds laser scatter in the plate. More dose lowers noise but never raises limiting resolution (<a class="xref" href="#ref-2">2</a>).</p>
+
+<h4 id="s8-3-1-1-3">Magnification</h4>
+<p>M = SID/SOD. Magnifying enlarges the object relative to the detector elements, so detector blur measured in the object shrinks as 1/M, while focal blur grows with (M − 1). <a class="xref" href="#x-phy16-d2">Figure 16.2</a> shows the result: with a 0.3 mm spot, modest magnification sharpens the image; with a 1.2 mm spot, any magnification makes it worse. At 1.5× a 0.3 mm spot gives 0.15 mm of blur at the detector, a 1.2 mm spot 0.6 mm, which is why a neonatal airway magnification view needs the smallest spot.</p>
+<figure class="fig" id="x-phy16-d2"><img src="/physics/img/PHY16-d2.svg" width="760" height="470" alt="Graph of total blur in the object plane against magnification from 1 to 2 for focal spots of 0.3 and 1.2 millimetres, with a dashed curve for detector blur alone"><figcaption><b class="cap-label">Figure 16.2.</b> <span class="cap-p"><strong>Magnification helps only with a small focal spot.</strong> The 0.3 mm spot (blue) reaches a shallow minimum near M ≈ 1.4; the 1.2 mm spot (red) worsens steadily. Illustrative values, blurs added in quadrature.</span></figcaption></figure>
+<p>Unequal magnification of structures at different depths is distortion. On a portable AP chest at 100 cm with the heart centre 15 cm from the detector, M ≈ 1.18; on a PA chest at 180 cm with the heart 8 cm away, M ≈ 1.05. Lengthening the SID lowers magnification and focal blur; under AEC it needs more mAs, but the skin is farther from the source, so entrance air kerma falls slightly and noise is unchanged.</p>
+<p class="callout"><strong>Exam point.</strong> Focal spot blur = f × OID/SOD. A small focal spot, the part against the detector and a long SID all sharpen the image; magnification views need the small (about 0.3 mm) spot.</p>
+
+<h4 id="s8-3-1-2">Low-contrast resolution and contrast sensitivity</h4>
+<p>Seeing a faint lesion depends on its contrast-to-noise ratio (CNR) and its size, not on pixel size. A larger lesion integrates more photons, so it can be seen at lower contrast; small, faint objects disappear first as dose falls (contrast-detail analysis and the Rose model, Chapters 6 and 8). Anything that lowers contrast (high kV, scatter) or raises noise (low detector dose) costs low-contrast detectability.</p>
+<h4 id="s8-3-1-2-1">Subject and image contrast</h4>
+<p><strong>Subject contrast</strong> is the difference in transmission between a structure and its surroundings, set by thickness, density, atomic number and beam energy. Lower kV raises photoelectric absorption, which rises steeply with atomic number, so bone, calcium and iodine stand out; higher kV flattens contrast but lowers patient dose for the same detector signal. <strong>Image contrast</strong> in a digital system is set mainly by the processing look-up table, so brightness no longer reveals exposure (<a class="xref" href="#ref-2">2</a>). Windowing can stretch contrast but not CNR, because it scales signal and noise together.</p>
+<h4 id="s8-3-1-2-2">Collimation and scatter</h4>
+<p>Scatter reduces contrast by the factor 1/(1 + SPR), where SPR is the scatter-to-primary ratio. If an abdomen without a grid has SPR 3, contrast falls to 25%; a grid that brings SPR to 0.5 restores 67%. Scatter also adds noise without signal, so it lowers CNR even after the display restores contrast. It grows with irradiated volume, so tight collimation is the cheapest control and also lowers dose. Grids are covered in Chapter 15. Software scatter correction ("virtual grid") restores contrast in processing, but the scatter's noise stays.</p>
+
+<h4 id="s8-3-1-3">Image noise and SNR</h4>
+<p>Photons arrive by Poisson statistics: N counts have a standard deviation of √N, so SNR = √N. Because N is proportional to detector air kerma, <strong>SNR ∝ √(detector air kerma)</strong>. Doubling mAs raises SNR by √2 (41%); halving noise takes four times the dose. A detector with higher DQE reaches the same SNR with less dose (<a class="xref" href="#ref-2">2</a>).</p>
+
+<h4 id="s8-3-1-3-1">Receptor dose, exposure index and deviation index</h4>
+<p>Every digital system reports an <strong>exposure index (EI)</strong>, an estimate of detector air kerma in the region of interest. IEC 62494-1 defines EI = 100 × K, with K in µGy in a standard beam (RQA5, about 70 kV with 21 mm added aluminium) (<a class="xref" href="#ref-5">5</a>, <a class="xref" href="#ref-3">3</a>). EI 250 means about 2.5 µGy, and EI doubles when exposure doubles. Legacy vendor indices differ: the Fuji S number falls as exposure rises; the Carestream EI rises by 300 per doubling.</p>
+<p>Each view has a site-chosen target, EI<sub>T</sub>, and the <strong>deviation index</strong> is DI = 10 × log<sub>10</sub>(EI/EI<sub>T</sub>) (<a class="xref" href="#ref-3">3</a>). With EI<sub>T</sub> = 300, EI 600 gives DI = +3.0 (double); EI 240 gives DI ≈ −1.0 (20% under). TG-116 advises repeating below −3, consulting the radiologist before repeating between −1 and −3, and repeating overexposed images (above +1) only if anatomy is saturated (<a class="xref" href="#x-phy16-d4">Figure 16.3</a>). Real DIs scatter widely: TG-232 found standard deviations of 1.3–3.6 and advised site-specific limits (<a class="xref" href="#ref-4">4</a>).</p>
+<figure class="fig" id="x-phy16-d4"><img src="/physics/img/PHY16-d4.svg" width="840" height="390" alt="Scale of deviation index from minus 4 to plus 4 with colored action bands, the matching exposure ratio and relative quantum noise for each step"><figcaption><b class="cap-label">Figure 16.3.</b> <span class="cap-p"><strong>Reading the deviation index.</strong> One DI unit is about a 26% change in detector exposure, three units a factor of two. Underexposure shows as noise; overexposure looks good and must be caught by the number. Bands from AAPM TG-116 (<a class="xref" href="#ref-3">3</a>).</span></figcaption></figure>
+<p class="callout"><strong>Exam point.</strong> EI ∝ detector air kerma; DI = 10 log<sub>10</sub>(EI/EI<sub>T</sub>). DI +1 ≈ 26% over, +3 = double, −3 = half. Overexposed digital images look better, so dose creep is invisible without the index.</p>
+
+<h4 id="s8-3-1-3-2">Structured, electronic, anatomical and quantum noise</h4>
+<ul>
+<li><strong>Quantum noise</strong> (mottle) dominates a well-exposed image; only more photons reduce it.</li>
+<li><strong>Electronic noise</strong> (amplifiers, dark current) is independent of exposure, so it matters at very low detector doses, as in neonates.</li>
+<li><strong>Structured noise</strong> is a fixed pattern (gain differences, phosphor grain). Flat-field correction removes most of it; because it scales with signal, it can limit high-exposure images.</li>
+<li><strong>Anatomical noise</strong> is overlapping normal anatomy. It often limits nodule detection more than quantum noise, and dose does nothing for it.</li>
+</ul>
+
+<h4 id="s8-3-1-4">Technique selection and image quality</h4>
+<p>mAs controls noise only; kV controls contrast, penetration and dose together; geometry controls sharpness; collimation and grids control scatter (<a class="xref" href="#x-phy16-t1">Table 16.1</a>).</p>
+<figure class="tbl" id="x-phy16-t1"><figcaption><b class="cap-label">Table 16.1.</b> <span class="cap-title">Effect of raising each factor, others fixed</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Change</th><th>Contrast</th><th>Noise</th><th>Sharpness</th><th>Patient dose</th></tr></thead>
+<tbody>
+<tr><td>mAs (manual)</td><td>Same</td><td>Lower</td><td>Motion risk if time rises</td><td>Up in proportion</td></tr>
+<tr><td>kV, AEC on</td><td>Lower</td><td>About same</td><td>Shorter time</td><td>Lower</td></tr>
+<tr><td>SID, AEC on</td><td>Same</td><td>Same</td><td>Better</td><td>Slightly lower</td></tr>
+<tr><td>Small focal spot</td><td>Same</td><td>Same</td><td>Better</td><td>Same</td></tr>
+<tr><td>Grid, AEC on</td><td>Higher</td><td>CNR higher</td><td>Same</td><td>Up by Bucky factor (3–6)</td></tr>
+<tr><td>Tighter collimation</td><td>Higher</td><td>CNR higher</td><td>Same</td><td>Lower</td></tr>
+</tbody></table></div>
+</figure>
+
+<h4 id="s8-3-1-5">Temporal resolution: exposure time</h4>
+<p>Motion blur is the distance a structure travels during the exposure (times M at the detector). At 10 mm/s, a 50 ms exposure smears 0.5 mm; 10 ms smears 0.1 mm. Short times need high mA, hence the large focal spot: the two routes to sharpness compete. Under AEC, anything that lengthens exposure (thick patient, grid, long SID, low kV) widens the window for motion.</p>
+
+<h4 id="s8-3-1-6">Inherent trade-offs between dose and image quality</h4>
+<p>Since SNR² ∝ dose, halving noise costs four times the dose. The aim is an image adequate for the question at the lowest reasonable dose. Digital radiography hides overexposure, so technique can drift upward unseen (<strong>dose creep</strong>), and the DQE gain over film can be spent on lower dose or on lower noise; only technique charts, EI targets and audits (section 8.4) make it the former. Since the 2018 curriculum, practice has moved on: AAPM reports on exposure indices (TG-232, 2018) and reject analysis (TG-305, 2023), the end of routine gonadal shielding, and wider use of software scatter correction and AI-based noise reduction, which make the same noise-for-dose bargain with new tools.</p>
+</section>
+
+<section><h3 id="s8-3-2">8.3.2 Planar Radiography Artifacts and Image Degradation</h3>
+<h4 id="s8-3-2-1">Anatomical superposition</h4>
+<p>A radiograph collapses three dimensions into one plane: a nodule hides behind a rib, crossing vessels mimic a nodule. The cures are geometric: a second view at 90°, obliques, dual-energy subtraction or tomosynthesis. More mAs does not help.</p>
+<h4 id="s8-3-2-2">Patient motion</h4>
+<p>Motion blurs edges along its direction and can double contours. Prevent it with breathing instructions, immobilization and the shortest practical exposure. It is a leading reason for rejected images.</p>
+
+<h4 id="s8-3-2-3">Grid alignment, focal distance and cutoff</h4>
+<p>A focused grid's strips point at a line at its focal distance. Geometry errors make primary rays strike the strips, called <strong>grid cutoff</strong>, each with a pattern (<a class="xref" href="#x-phy16-d3">Figure 16.4</a>):</p>
+<ul>
+<li><strong>Upside down</strong>: only a central band is exposed.</li>
+<li><strong>Off-focus</strong> (wrong SID, centred): loss increases symmetrically toward both edges.</li>
+<li><strong>Lateral decentering or off-level</strong>: uniform loss, easy to miss.</li>
+<li><strong>Decentered and off-focus</strong>: loss on one side.</li>
+</ul>
+<p>Lateral decentering removes about r × c/f<sub>0</sub> of the primary (grid ratio r, decentering c, focal distance f<sub>0</sub>). A 10:1 grid focused at 100 cm and decentered 2 cm loses about 20%: under AEC about 25% more dose, in a manual portable exam a noisier image. High-ratio grids are the most sensitive, so bedside work uses low ratios.</p>
+<figure class="fig" id="x-phy16-d3"><img src="/physics/img/PHY16-d3.svg" width="840" height="580" alt="Six panels: geometry of a focused grid and five profiles of transmitted primary radiation for correct alignment, upside-down grid, off-focus, decentered or off-level, and decentered plus off-focus"><figcaption><b class="cap-label">Figure 16.4.</b> <span class="cap-p"><strong>Grid cutoff patterns.</strong> Symmetric edge loss means wrong distance; uniform loss, decentering or tilt; one-sided loss, both; a central band only, an upside-down grid.</span></figcaption></figure>
+<p>A stationary grid also images its strips; if their frequency is near or above the detector's Nyquist frequency they alias into a moiré pattern. Use a moving grid or a grid frequency matched to the grid-line suppression software (Chapter 7).</p>
+
+<h4 id="s8-3-2-4">Field uniformity and the heel effect</h4>
+<p>X-rays leaving toward the anode side cross more anode material, so intensity falls from cathode to anode: the <strong>heel effect</strong>, stronger with a small anode angle, short SID and large field. Put thicker anatomy under the cathode: for an upright chest the anode points up toward the apices. The effective focal spot is also smaller on the anode side. A DR flat-field calibration builds the heel gradient into its gain map, so uniformity is best at the calibration SID.</p>
+
+<h4 id="s8-3-2-5">Image processing</h4>
+<p>CR and DR share processing steps (Chapter 7), and their failures: raw radiation or a prosthesis counted as anatomy maps the image too light or dark and corrupts the EI; heavy range compression flattens real detail to mid-gray; strong edge enhancement puts a dark halo beside metal that mimics loosening. Reprocessing the same data usually fixes these; repeating the exposure only adds dose (<a class="xref" href="#ref-1">1</a>).</p>
+</section>
+
+<section><h3 id="s8-3-3">8.3.3 Computed Radiography (CR)</h3>
+<p>A CR plate (europium-doped barium fluorohalide) stores a latent image that a reader releases with a scanning laser, collects as light and then erases with bright light (Chapter 14). Each step can fail.</p>
+<h4 id="s8-3-3-1">Acquisition artifacts</h4>
+<p><strong>Double exposure</strong> superimposes two images, and rescaling can hide the excess signal. A <strong>fogged plate</strong>, exposed to scatter or background while stored, has lower contrast and more noise; idle plates should be erased before use. The latent image also fades, so late reading adds noise.</p>
+<h4 id="s8-3-3-2">Hardware artifacts</h4>
+<p>Dust blocks light and gives white specks. Repeated bending cracks the phosphor near the edges, leaving lines that recur on every image from that plate. Incomplete erasure leaves a ghost of the previous exam. Dirt on the light guide draws a straight line along the direction of plate travel; laser or scanning-mirror faults displace or drop whole scan lines.</p>
+<h4 id="s8-3-3-3">Software artifacts</h4>
+<p>Off-centre or angled collimation, several exposures on one plate or a large area of raw radiation can fool exposure-field recognition. The image is mis-scaled and the EI wrong although the exposure was correct; re-identify the field and reprocess.</p>
+</section>
+
+<section><h3 id="s8-3-4">8.3.4 Digital Radiography (DR)</h3>
+<p>A flat panel is read row by row, then corrected with an offset (dark) image, a gain (flat-field) map and a defect map. DR-specific artifacts come from that chain (<a class="xref" href="#ref-1">1</a>).</p>
+<h4 id="s8-3-4-1">Readout errors</h4>
+<p>Readout faults appear as straight lines or bands along readout rows. A power interruption or lost wireless link can leave a partial image; electromagnetic interference adds regular line patterns. Dropped wireless panels may show dropout along readout lines or rounded areas where the scintillator has separated (<a class="xref" href="#x-phy16-p1">Figure 16.5</a>). Recalibration fixes gain shifts but not broken electronics (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy16-p1"><img src="/api/img?k=phys/PHY16-p1.webp" width="643" height="492" alt="Portable chest radiograph from a damaged wireless detector with a large smooth white defect at the upper left and thin straight lines across the chest"><figcaption><b class="cap-label">Figure 16.5.</b> <span class="cap-p"><strong>A dropped wireless detector.</strong> The rounded white defect (horizontal arrow) suggests scintillator separation; straight lines along the readout direction (vertical arrow) point to damaged circuitry. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 2.</span></span></figcaption></figure>
+<h4 id="s8-3-4-2">Detector defects</h4>
+<p><strong>Dead pixels and lines</strong> are mapped and filled by interpolation from neighbours, which works for isolated pixels but not for clusters or long lines. An uncorrected defect stays at the same detector position whatever the anatomy. Panels built from several tiles can show seams, and separation between scintillator and array can produce faint blobs that return months after a calibration.</p>
+<p><strong>Backscatter</strong> from the housing and electronics behind the panel can project their shadow onto the image (<a class="xref" href="#x-phy16-p2">Figure 16.6</a>), mainly with large patients, wide fields and free-detector work. Collimate tightly or put lead behind the detector (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy16-p2"><img src="/api/img?k=phys/PHY16-p2.webp" width="960" height="561" alt="Portable hip radiograph showing faint shadows of circuit boards, next to a direct image of the detector electronics with matching features outlined in yellow"><figcaption><b class="cap-label">Figure 16.6.</b> <span class="cap-p"><strong>Backscatter shows the detector's own electronics.</strong> Left: faint rectangles over a portable hip image. Right: the detector exposed upside down shows the circuit boards that cast them. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 5.</span></span></figcaption></figure>
+<p><strong>Saturation.</strong> Above its maximum signal a panel clips, and that limit can be lower than for CR: one vendor quoted about 90 µGy for a flat panel versus about 440 µGy for a CR plate (<a class="xref" href="#ref-1">1</a>). Clipped regions are featureless and processing cannot rescue them (<a class="xref" href="#x-phy16-p3">Figure 16.7</a>). <strong>Lag</strong> from a heavy previous exposure can leave a faint ghost on the next image.</p>
+<figure class="fig" id="x-phy16-p3"><img src="/api/img?k=phys/PHY16-p3.webp" width="1000" height="435" alt="Two portable abdominal radiographs: one with the lower pelvis and femurs lost to uniform dark saturation, and one with a featureless dark region at the right hemidiaphragm"><figcaption><b class="cap-label">Figure 16.7.</b> <span class="cap-p"><strong>Detector saturation.</strong> Left: about twice the intended manual technique erased the femurs. Right: 40% too much clipped the region at the diaphragm (arrow). <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 6.</span></span></figcaption></figure>
+<h4 id="s8-3-4-3">Processing and uniformity correction</h4>
+<p>Anything present during calibration is built into the correction maps and then appears, inverted, on every later image: a pillow edge left in the beam, lead debris near the tube port (Chapter 4), residual signal from the previous exposure. Skipping the offset calibration after a battery change can print an inverted ghost of the previous patient and laterality marker (Chapter 7). Check a flat-field image after every calibration, in every detector configuration (<a class="xref" href="#ref-1">1</a>). Faint stripes confined to raw-radiation areas reflect the limits of the correction at very high exposure and do not justify a repeat.</p>
+</section>
+</section>
+
+<section><h2 id="s8-4">8.4 Safety, Quality Management, and Regulatory Issues</h2>
+<p>Dose in radiography is small per exam but very common, so habits matter.</p>
+<section><h3 id="s8-4-1">8.4.1 Factors Affecting Patient Dose</h3>
+<h4 id="s8-4-1-1">Patient habitus</h4>
+<p>Thickness drives dose. Soft tissue has a half-value layer of a few centimetres, so every few extra centimetres roughly doubles the entrance air kerma needed for the same detector signal. Large patients also make more scatter and risk saturation with manual technique; children need tight collimation because a generous field covers most of the trunk.</p>
+<h4 id="s8-4-1-2">Patient shielding</h4>
+<p>Routine gonadal and fetal shielding is no longer recommended (AAPM 2019; NCRP Statement No. 13, 2021). The doses it saves are negligible, it does not stop internal scatter, and a misplaced shield hides anatomy or, over the AEC sensor, raises the exposure (<a class="xref" href="#ref-11">11</a>, <a class="xref" href="#ref-12">12</a>). This reverses teaching current in 2018; some states still mention shielding, so check local rules.</p>
+<h4 id="s8-4-1-3">Appropriate use of AEC</h4>
+<p>The AEC stops the exposure when its sensors reach a preset air kerma (Chapter 14). Choose sensors under the anatomy of interest: a sensor under lung or air ends the exposure early (noisy image); one under bone, metal or a shield keeps it running. The AEC fixes detector exposure, not patient dose: higher kV means fewer mAs and lower dose. The federal backup limit is 600 mAs (or 60 kWs) above 50 kV (<a class="xref" href="#ref-13">13</a>). Keep the sensors fully covered by the irradiated body part, and centre the part over them; a field collimated off the sensor lets it see too little radiation, so the beam runs long. Without AEC (most portable and free-detector work), dose depends on measured thickness, the correct SID and a good technique chart; overestimating size by one step can double the exposure and saturate the panel (<a class="xref" href="#ref-1">1</a>).</p>
+</section>
+
+<section><h3 id="s8-4-2">8.4.2 Radiation Dose and Dose Indicators</h3>
+<h4 id="s8-4-2-1">Entrance skin air kerma</h4>
+<p><strong>Incident air kerma</strong> is measured free in air at the skin entrance point. <strong>Entrance skin air kerma (ESAK)</strong> adds radiation scattered back out of the patient: ESAK = incident air kerma × backscatter factor (BSF). The BSF grows with beam HVL and field size; in diagnostic and interventional radiology it is typically 1.2–1.6, and about 1.35 is a common single value for radiography (<a class="xref" href="#ref-16">16</a>). Example: a tube gives 0.05 mGy/mAs at 100 cm. An AP abdomen at 20 mAs with the skin 73 cm from the focus: incident air kerma = 0.05 × 20 × (100/73)² ≈ 1.9 mGy; with a backscatter factor of 1.35, ESAK ≈ 2.5 mGy. ESAK predicts skin dose, which matters for tissue reactions in fluoroscopy; in radiography it is far below any threshold and says nothing about deeper organs.</p>
+<h4 id="s8-4-2-2">Kerma-area product</h4>
+<p>KAP is air kerma times beam area (Gy·cm²), measured by a chamber on the collimator. Kerma falls as 1/d² while area grows as d², so KAP is the same at any distance. In the example, 1.0 mGy over a 35 × 43 cm field at 100 cm (1,505 cm²) gives about 1.5 Gy·cm², as does 1.9 mGy over the roughly 800 cm² field at the skin. Collimating each side to three-quarters cuts KAP by 44%. KAP tracks stochastic risk better than ESAK because it reflects how much tissue is irradiated.</p>
+<h4 id="s8-4-2-3">Effective dose</h4>
+<p>Effective dose (Chapter 3) weights organ doses by tissue sensitivity, for a reference population rather than an individual. Common radiographs range from about 0.001 mSv (extremity) to 1.5 mSv (lumbar spine) (<a class="xref" href="#ref-9">9</a>); a PA chest equals a few days of US natural background (about 3 mSv a year; Chapter 11).</p>
+<h4 id="s8-4-2-4">Exposure index and deviation index as dose indicators</h4>
+<p>EI and DI describe <strong>detector</strong> exposure, not patient dose: a large patient needs far more entrance kerma for the same EI. They remain the best routine flag for technique errors, but they depend on correct field recognition and drift with beam quality (<a class="xref" href="#ref-3">3</a>, <a class="xref" href="#ref-4">4</a>).</p>
+<h4 id="s8-4-2-5">Dose reference levels</h4>
+<p>A <strong>diagnostic reference level (DRL)</strong> is the 75th percentile of facility median doses for a standard exam; the <strong>achievable dose</strong> is the 50th percentile. They trigger review and are never limits or applied to one patient. US radiography DRLs, in incident air kerma on phantoms, date from 1998–2002 surveys, so current doses are probably lower (<a class="xref" href="#ref-8">8</a>).</p>
+<h4 id="s8-4-2-6">Typical values</h4>
+<figure class="tbl" id="x-phy16-t2"><figcaption><b class="cap-label">Table 16.2.</b> <span class="cap-title">Typical doses in radiography</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Exam</th><th>Adult effective dose (mSv)</th><th>Conceptus dose (mGy)</th><th>US DRL (mGy)</th></tr></thead>
+<tbody>
+<tr><td>Extremity</td><td>0.001</td><td>&lt; 0.001</td><td>–</td></tr>
+<tr><td>Chest PA</td><td>0.02</td><td>–</td><td>0.15</td></tr>
+<tr><td>Chest PA and lateral</td><td>0.1</td><td>0.0005–0.01</td><td>–</td></tr>
+<tr><td>Cervical spine</td><td>0.2</td><td>&lt; 0.001</td><td>–</td></tr>
+<tr><td>Lumbar spine</td><td>1.5</td><td>1.0–10</td><td>4.2 (AP)</td></tr>
+<tr><td>Abdomen (AP)</td><td>0.7</td><td>0.1–3.0</td><td>3.4</td></tr>
+<tr><td>Pelvis</td><td>0.6</td><td>–</td><td>–</td></tr>
+<tr><td>Child chest</td><td>About 0.01–0.02</td><td>–</td><td>0.12 grid; 0.06 no grid</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Effective doses: <a class="xref" href="#ref-9">9</a>; child chest median per exam: <a class="xref" href="#ref-15">15</a>. Conceptus doses: <a class="xref" href="#ref-10">10</a>. DRLs (incident air kerma, phantom): <a class="xref" href="#ref-8">8</a>.</p></div>
+</figure>
+<p><a class="xref" href="#x-phy16-t2">Table 16.2</a> carries three lessons. An abdomen or lumbar spine study costs roughly 35–75 times a PA chest. A child's chest radiograph is of the same order as an adult's, but children's organs are more sensitive, so collimation and size-based technique matter most for them (<a class="xref" href="#ref-15">15</a>). And even direct abdominal or lumbar views keep the conceptus far below the 50 mGy under which no deterministic effect is expected (Chapter 13). Radiographs that do not include the abdomen or pelvis (chest, extremities, head and neck) need no pregnancy screening under the ACR–SPR practice parameter (<a class="xref" href="#ref-17">17</a>).</p>
+<p class="callout"><strong>Exam point.</strong> Extremity 0.001 mSv, PA chest 0.02, PA and lateral chest 0.1, abdomen 0.7, lumbar spine 1.5 mSv. Collimation cuts scatter and KAP together; KAP is independent of distance.</p>
+</section>
+
+<section><h3 id="s8-4-3">8.4.3 Quality Assurance and Quality Control Program</h3>
+<p>Digital systems drift rather than fail, so QC watches data continuously (<a class="xref" href="#ref-6">6</a>).</p>
+<h4 id="s8-4-3-1">Repeat/reject analysis</h4>
+<p>The reject rate is rejected images over all acquisitions, sorted by reason, room, exam and technologist. TG-151 suggested a target of 8% (investigate above 10% or below 5%), and 5% (upper 7%) for pediatric clinics (<a class="xref" href="#ref-7">7</a>). Very low rates suggest unrecorded rejects or poor images being accepted. TG-305 (2023) standardized the data fields and reasons so reject rates can be compared across vendors (<a class="xref" href="#ref-7">7</a>).</p>
+<h4 id="s8-4-3-2">EI/DI analysis</h4>
+<p>EIs from all units are reviewed by exam, room and technologist: a shifted mean DI points to a technique or calibration change, a wide spread to inconsistent practice. The physicist checks that indicated EI matches measured detector air kerma (<a class="xref" href="#ref-4">4</a>, <a class="xref" href="#ref-6">6</a>).</p>
+<h4 id="s8-4-3-3">State and federal requirements</h4>
+<p>The FDA regulates manufacturers: for example, minimum HVL 2.9 mm Al at 80 kV (units made since June 2006), reproducibility CV ≤ 0.05, light and x-ray field edges within 2% of SID, positive beam limitation within 3% of SID in either dimension (4% summed), AEC backup 600 mAs, and at least 30 cm source-to-skin distance for mobile units (<a class="xref" href="#ref-13">13</a>, <a class="xref" href="#ref-14">14</a>). States regulate users: equipment registration, operator credentials, shielding review, and inspections and physicist surveys at state-set intervals. No federal rule requires accreditation of general radiography; mammography needs it under MQSA, and Medicare requires it for outpatient CT, MRI, nuclear medicine and PET billed under the physician fee schedule (MIPPA), but not for radiographs.</p>
+<h4 id="s8-4-3-4">Oversight of physicist and technologist QA/QC</h4>
+<p>The <strong>medical physicist</strong> does acceptance and periodic testing (output, beam quality, collimation, AEC, detector response, EI accuracy, artifacts), helps set technique charts and EI targets, and reviews QC data. <strong>QC technologists</strong> clean detectors, run calibrations and flat-field checks and collect reject and EI data. The <strong>supervising radiologist</strong> sets image-quality expectations and makes sure problems are fixed (<a class="xref" href="#ref-6">6</a>).</p>
+</section>
+</section>
+
+<section><h2 id="phy16-key">Key Points</h2>
+<ul>
+<li>Focal spot blur = f × OID/SOD; reduce it with a small spot, the part against the detector and a long SID.</li>
+<li>Magnification shrinks detector blur relative to the object but grows focal blur; magnification views need a spot of about 0.3 mm.</li>
+<li>Detector resolution is limited by pitch (Nyquist = 1/(2p)) and conversion-layer spread, not by dose.</li>
+<li>Scatter cuts contrast by 1/(1 + SPR) and adds noise; collimate first, then grid.</li>
+<li>SNR ∝ √(detector air kerma): halving noise costs four times the dose.</li>
+<li>EI = 100 × detector air kerma (µGy); DI = 10 log<sub>10</sub>(EI/EI<sub>T</sub>); +3 = double, −3 = half. EI is not patient dose.</li>
+<li>Grid cutoff: symmetric edge loss = wrong SID; uniform = decentering or tilt; central band = upside down.</li>
+<li>Heel effect: thicker anatomy under the cathode.</li>
+<li>CR artifacts: double exposure, fog, dust, cracks, incomplete erasure, field-recognition errors. DR: readout lines, dead pixels, backscatter, saturation, calibration ghosts.</li>
+<li>ESAK = incident air kerma × backscatter factor; KAP is independent of distance.</li>
+<li>DRL = 75th percentile; triggers review, not a limit.</li>
+<li>No routine gonadal or fetal shielding (AAPM 2019, NCRP 2021); reject-rate target about 8%.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy16-refs">References</h2><ol>
+<li id="ref-1">Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li id="ref-2">Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li id="ref-3">Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. doi:10.1118/1.3121505</li>
+<li id="ref-4">Dave JK, Jones AK, Fisher R, et al. Current state of practice regarding digital radiography exposure indicators and deviation indices: report of AAPM Imaging Physics Committee Task Group 232. Med Phys 2018;45(11). doi:10.1002/mp.13212</li>
+<li id="ref-5">International Electrotechnical Commission. IEC 62494-1:2008, Medical electrical equipment – Exposure index of digital X-ray imaging systems – Part 1: Definitions and requirements for general radiography. https://webstore.iec.ch/en/publication/7107</li>
+<li id="ref-6">Jones AK, Heintz P, Geiser W, et al. Ongoing quality control in digital radiography: report of AAPM Imaging Physics Committee Task Group 151. Med Phys 2015;42(11):6658–6670. doi:10.1118/1.4932623</li>
+<li id="ref-7">Little K, Reiser I, Apgar B, et al. AAPM task group report 305: guidance for standardization of vendor-neutral reject analysis in radiography. J Appl Clin Med Phys 2023;24(5):e13938. doi:10.1002/acm2.13938</li>
+<li id="ref-8">American College of Radiology, American Association of Physicists in Medicine, Society for Pediatric Radiology. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-Ray Imaging (revised 2023). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li id="ref-9">Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li id="ref-10">American College of Obstetricians and Gynecologists. Committee Opinion No. 723: Guidelines for diagnostic imaging during pregnancy and lactation. Obstet Gynecol 2017;130(4):e210–e216. doi:10.1097/AOG.0000000000002355</li>
+<li id="ref-11">American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (approved April 2019; PS 8-A). https://www.aapm.org/org/policies/details.asp?id=2552</li>
+<li id="ref-12">National Council on Radiation Protection and Measurements. NCRP Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography (2021). https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+<li id="ref-13">U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment. https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li id="ref-14">U.S. Food and Drug Administration. 21 CFR 1020.30, Diagnostic x-ray systems and their major components. https://www.ecfr.gov/current/title-21/section-1020.30</li>
+<li id="ref-15">Afroz S, Østerås BH, Thevathas US, Dohlen G, et al. Use of ionizing radiation in a Norwegian cohort of children with congenital heart disease: imaging frequency and radiation dose for the HARMONIC study. Pediatr Radiol 2023;53(12):2502–2514. doi:10.1007/s00247-023-05774-8</li>
+<li id="ref-16">International Commission on Radiological Protection. ICRP Publication 117: Radiological protection in fluoroscopically guided procedures performed outside the imaging department. Ann ICRP 2010;40(6). Backscatter factor summarized at https://icrpaedia.org/Backscatter_factor</li>
+<li id="ref-17">American College of Radiology, Society for Pediatric Radiology. ACR–SPR Practice Parameter for Imaging Pregnant or Potentially Pregnant Patients with Ionizing Radiation (revised 2023). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=23</li>
+</ol></section>

@@ -1,0 +1,107 @@
+{
+  "slot": "MK13",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "An 80-year-old woman has worsening back pain after a minor fall at home. A lateral lumbar spine radiograph is shown. What is the most likely diagnosis?",
+      "image": { "src": "9185849/bjro.20210053.g001.webp", "crop": [0, 0, 0.94, 1], "alt": "Lateral radiograph of the lumbar spine" },
+      "options": ["Osteoporotic vertebral compression fractures", "Scheuermann disease", "Cupid's bow deformity", "Schmorl nodes", "Ankylosing spondylitis"],
+      "answer": 0,
+      "explain": "Diffuse osteopenia with loss of vertebral body height at several levels, including a severe anterior wedge fracture at the thoracolumbar junction and endplate compressions lower down, in an elderly woman after trivial trauma indicates osteoporotic insufficiency fractures. Scheuermann disease is a developmental kyphosis of adolescents with multilevel wedging and endplate irregularity, and Cupid's bow and Schmorl nodes are mild-fracture mimics rather than true height loss.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 79-year-old woman has chest radiographs for a cough. There is no pneumonia. The thoracic spine on the lateral view is shown. What is the most appropriate action?",
+      "image": { "src": "9185849/bjro.20210053.g002.webp", "crop": null, "alt": "Lateral radiograph of the thoracic spine" },
+      "options": ["Report vertebral fractures explicitly, with grade, in the impression", "Describe mild vertebral wedging in the findings only", "Omit the spine because it is unrelated to the indication", "Recommend a bone scan to confirm the fractures", "Recommend CT of the spine to assess stability"],
+      "answer": 0,
+      "explain": "Several thoracic vertebrae show endplate depression and height loss, consistent with osteoporotic fractures found opportunistically. These should be called fractures, graded with the Genant semiquantitative method and placed in the impression so the referring physician starts osteoporosis evaluation and treatment. Vague terms such as wedging or endplate concavity buried in the findings are a common reason these fractures go untreated.",
+      "ref": "s9"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 67-year-old woman has 2 weeks of new back pain after lifting a box. Sagittal STIR MRI of the thoracolumbar spine is shown. Click the abnormality.",
+      "image": { "src": "9185849/bjro.20210053.g003.webp", "crop": null, "alt": "Sagittal STIR MRI of the thoracolumbar spine" },
+      "spot": [0.4, 0.035, 0.62, 0.13],
+      "explain": "The uppermost vertebral body in the field shows diffuse high STIR signal with mild loss of height: bone marrow edema from an acute osteoporotic compression fracture. STIR suppresses marrow fat over a large field, so edema stands out; a chronic, healed fracture would have no edema and normal marrow signal.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "An 83-year-old woman has CT of the abdomen for abdominal pain. A sagittal reformat is shown. Using the Genant semiquantitative method, what grade is the most severely deformed vertebral body?",
+      "image": { "src": "9185849/bjro.20210053.g004.webp", "crop": null, "alt": "Sagittal reformatted CT of the thoracolumbar spine in bone window" },
+      "options": ["Grade 0.5 (borderline)", "Grade 1 (mild)", "Grade 2 (moderate)", "Grade 3 (severe)"],
+      "answer": 3,
+      "fixed": true,
+      "explain": "The most deformed vertebra (at the thoracolumbar junction) is flattened and sclerotic, having lost well over 40% of its height, which is a Genant grade 3 (severe) fracture. Grade 2 is 25-40% height loss and grade 1 is about 20-25%; neighboring levels here show milder grade 1-2 fractures.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old man with newly diagnosed non-small cell lung cancer has a staging contrast-enhanced CT of the chest. A sagittal reformat is shown. What is the most likely cause of the mid-thoracic vertebral abnormality?",
+      "image": { "src": "9185849/bjro.20210053.g006.webp", "crop": null, "alt": "Sagittal reformatted contrast-enhanced CT of the chest" },
+      "options": ["Pathologic fractures from metastases", "Osteoporotic insufficiency fractures", "Paget disease of bone", "Vertebral hemangiomas", "Scheuermann disease"],
+      "answer": 0,
+      "explain": "Two adjacent mid-thoracic vertebral bodies are sclerotic and wedge-compressed in a patient with lung cancer, which indicates pathologic fractures through metastatic disease. Osteoporotic fractures do not cause diffuse sclerotic replacement of the body (only a thin band of impaction sclerosis), and Paget disease enlarges the vertebra with a thick cortex rather than collapsing it.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 74-year-old woman's lateral spine radiograph shows that the T8 vertebral body has lost about 30% of its anterior height compared with adjacent levels. What is the Genant semiquantitative grade?",
+      "options": ["Grade 0.5 (borderline)", "Grade 1 (mild)", "Grade 2 (moderate)", "Grade 3 (severe)"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Genant grade 2 (moderate) is 25-40% loss of height (and 20-40% loss of area). Grade 1 (mild) is about 20-25% height loss and grade 3 (severe) is 40% or more. Using these grades in the report, instead of terms such as wedging, makes it clear that a fracture is present.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 60-year-old woman has a lateral lumbar radiograph for back pain. The inferior endplates of L3 and L4 show a smooth, symmetric, posteriorly located concavity with normal anterior and posterior heights. What is the best interpretation?",
+      "options": ["Cupid's bow developmental variant", "Mild osteoporotic endplate fracture", "Schmorl node", "Pathologic fracture", "H-shaped vertebra of sickle cell disease"],
+      "answer": 0,
+      "explain": "Cupid's bow is a normal developmental, smooth paired concavity of the inferior endplates of lower lumbar vertebrae and should not be called a fracture. Mild fractures are commonly overcalled because of mimics such as Cupid's bow, physiologic wedging, short vertebral height, Scheuermann disease and Schmorl nodes; a Schmorl node is a focal intravertebral disc herniation, not a smooth arc.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 71-year-old woman with a history of breast cancer has an acute vertebral compression fracture. Which MRI finding most favors a benign osteoporotic fracture over a pathologic fracture?",
+      "options": ["Linear band of low T1 signal with preserved fatty marrow elsewhere", "Diffuse low T1 signal replacing the entire vertebral body", "High STIR signal in the vertebral body", "Loss of vertebral body height", "Involvement of a thoracic vertebra"],
+      "answer": 0,
+      "explain": "Osteoporotic fractures typically show a linear, band-like low T1 signal near the fractured endplate with the remaining marrow fat preserved. Malignancy or infection produces diffuse, nonlinear replacement of the normal marrow. High STIR signal only means the fracture is recent and occurs in both benign and malignant fractures.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 76-year-old woman with osteopenia has severe back pain after a minor fall. Thoracolumbar radiographs are normal. Which study best confirms an acute vertebral fracture and shows its age?",
+      "options": ["MRI with STIR imaging", "Non-contrast CT of the spine", "Tc-99m MDP bone scan", "Dual-energy X-ray absorptiometry", "Repeat radiographs in 1 year"],
+      "answer": 0,
+      "explain": "Many fractures are radiographically occult, so normal films should not end the workup in a symptomatic patient. MRI is highly sensitive, shows marrow edema on STIR in a recent fracture (absent in an old one), and can identify other causes of pain such as infection or tumor. CT gives excellent bony detail but cannot date a fracture and may miss a nondisplaced fracture in very osteopenic bone, and a bone scan is nonspecific.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old woman has CT of the abdomen and pelvis for suspected renal colic. When reviewing this study, which images are most important for detecting an incidental osteoporotic vertebral fracture?",
+      "options": ["Sagittal bone-window reformats", "Axial soft-tissue window images", "Coronal maximum intensity projections", "Axial bone-window images only", "Delayed excretory-phase images"],
+      "answer": 0,
+      "explain": "Sagittal reformats show vertebral body height and endplate shape directly and are the key images for opportunistic detection; without them many fractures are invisible even to experienced readers. Height loss is hard to appreciate on axial images. The lateral CT scout view is another quick and accurate place to look.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A radiologist interpreting a CT pulmonary angiogram finds large bilateral pulmonary emboli, dictates the report, and does not mention a moderate T12 compression fracture that is clearly visible on the sagittal images. Which perceptual error best explains the miss?",
+      "options": ["Satisfaction of search", "Inattentional blindness", "Anchoring bias", "Framing bias", "Availability bias"],
+      "answer": 0,
+      "explain": "Satisfaction of search is the reduced detection of further abnormalities after one significant finding has been identified, here the pulmonary emboli. Inattentional blindness is failing to notice an unexpected finding while concentrating on a different task, even when no other abnormality has been found. A systematic review of the spine on every study counters both.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old woman with osteoporosis and treated breast cancer has a Tc-99m MDP bone scan that shows linear foci of increased uptake at two thoracic vertebral levels. What is the best interpretation?",
+      "options": ["Nonspecific; correlate with radiographs, CT or MRI", "Diagnostic of vertebral metastases", "Excludes a recent vertebral fracture", "Diagnostic of degenerative disc disease", "Diagnostic of vertebral osteomyelitis"],
+      "answer": 0,
+      "explain": "Bone scans are sensitive but poorly specific: fractures (usually showing linear uptake, which can persist for up to about 2 years), degenerative change, infection and metastases all cause increased uptake. In a patient with both osteoporosis and cancer, the foci must be correlated with anatomic imaging, CT or MRI, before they are attributed to metastases.",
+      "ref": "s8"
+    }
+  ]
+}

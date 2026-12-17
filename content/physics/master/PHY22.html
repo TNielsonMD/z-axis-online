@@ -1,0 +1,229 @@
+<section><h2 id="s11-1">11.1 Underlying Technology and Physics Principles</h2>
+<p>A CT scanner records x-ray transmission from every angle around the patient and computes a map of linear attenuation coefficients. This chapter covers the hardware, scan modes, dose and noise settings, and reconstruction. Protocols and tube current modulation in practice are Chapter 23; dose indices, artifacts and quality control are Chapter 24.</p>
+
+<section><h3 id="s11-1-1">11.1.1 System Components</h3>
+<p>Tube, filters, collimators and detectors rotate together.</p>
+
+<h4 id="s11-1-1-1">11.1.1.1 Gantry/Beam Geometry</h4>
+<p>Scanner geometry evolved through five "generations" (<a class="xref" href="#x-phy22-t1">Table 22.1</a>) (<a class="xref" href="#ref-5">5</a>, <a class="xref" href="#ref-6">6</a>). Every clinical scanner today is <strong>third generation, rotate–rotate</strong>: a fan beam spanning the patient strikes a curved detector arc opposite the tube, and both rotate together (<a class="xref" href="#x-phy22-d1">Figure 22.1</a>a). <strong>Slip rings</strong> carry power and data across the rotating joint, so the gantry spins continuously; that is what makes helical scanning possible. The fastest gantries now turn in 0.23–0.25 s (<a class="xref" href="#ref-8">8</a>, <a class="xref" href="#ref-16">16</a>).</p>
+<p>The focal spot sits roughly 0.5–0.6 m from the <strong>isocenter</strong> (the center of rotation) and about 1 m from the detector (570 and 1040 mm on one scanner) (<a class="xref" href="#ref-9">9</a>), so detector element sizes are quoted as their projected width at isocenter (for example 0.625 mm). The circle sampled at every angle is the <strong>scan field of view</strong> (SFOV), about 50 cm for body scanning.</p>
+<figure class="fig" id="x-phy22-d1"><img src="/physics/img/PHY22-d1.svg" width="880" height="480" alt="Left: transaxial view of a third-generation scanner with x-ray tube, bow-tie filter, fan beam, scan field of view circle around a patient at isocenter and a curved detector arc. Right: side view along z with collimator jaws, a beam whose penumbra falls on inactive elements outside eight active detector rows, and the N times T beam width at isocenter"><figcaption><b class="cap-label">Figure 22.1.</b> <span class="cap-p"><strong>Beam geometry.</strong> (a) The bow-tie-shaped fan beam spans the scan field of view; the detector arc turns with the tube. (b) Along z the collimator sets the beam width N × T at isocenter, opened slightly so the penumbra misses the active rows (overbeaming).</span></figcaption></figure>
+<figure class="tbl" id="x-phy22-t1"><figcaption><b class="cap-label">Table 22.1.</b> <span class="cap-title">CT generations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Generation</th><th>Motion and beam</th><th>Detectors</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>1st</td><td>Translate–rotate, pencil beam</td><td>One or two</td><td>Minutes per slice</td></tr>
+<tr><td>2nd</td><td>Translate–rotate, narrow fan</td><td>Small linear array</td><td>Faster, still translating</td></tr>
+<tr><td>3rd</td><td>Rotate–rotate, fan or cone</td><td>Arc moving with tube</td><td>All modern scanners; bad element gives a ring</td></tr>
+<tr><td>4th</td><td>Rotate–stationary</td><td>Fixed 360° ring</td><td>No longer built</td></tr>
+<tr><td>5th</td><td>Electron beam swept over target rings, no moving parts</td><td>Stationary arcs</td><td>Fast cardiac imaging; obsolete</td></tr>
+</tbody></table></div>
+</figure>
+
+<h4 id="s11-1-1-2">11.1.1.2 X-Ray Tube and Flying Focal Spot</h4>
+<p>The CT tube is a rotating-anode tungsten tube (Chapter 4) built for long high-power exposures, with generators up to about 120 kW per tube (<a class="xref" href="#ref-8">8</a>) and large anode heat capacity. The maximum mA is lower at low kV: one scanner allowed 800 mA at 120 kV but only 633 mA at 100 and 80 kV, so low-kV scans of large patients can run out of tube current (<a class="xref" href="#ref-3">3</a>).</p>
+<p>A <strong>fixed focal spot</strong> stays at one place on the anode track. A <strong>flying focal spot</strong> is deflected electromagnetically between two positions on alternate readings, so each detector element sees the patient from two source positions. An in-plane flying spot doubles the rays per view and improves in-plane resolution. A z-flying spot shifts by half a row: 32 rows of 0.6 mm yield 64 overlapping slices per rotation, with sharper slice profiles and fewer "windmill" artifacts (<a class="xref" href="#ref-7">7</a>). So a "128-slice" scanner may have 64 physical rows.</p>
+
+<h4 id="s11-1-1-3">11.1.1.3 Filtration and Bow-Tie Filters</h4>
+<p><strong>Flat filtration</strong> (aluminum, sometimes copper) removes soft photons that would only dose the skin; CT beams are heavily filtered. A <strong>tin prefilter</strong> on some scanners hardens the beam further: at 100 kV it raises mean energy from 66.4 to 78.7 keV, improving dose efficiency for noncontrast lung and sinus CT (<a class="xref" href="#ref-3">3</a>).</p>
+<p>The <strong>bow-tie filter</strong> is thin in the middle and thick at the edges, matching a patient who is thick in the middle and thin at the edges. It lowers peripheral and skin dose, evens the flux reaching the detectors so all channels stay within their dynamic range, and reduces scatter and beam hardening differences.</p>
+<p>The filter assumes a centered patient. A patient lying too low or too high puts thick anatomy under the filter's thick edge and thin anatomy under its center, raising both noise and surface dose (<a class="xref" href="#ref-1">1</a>).</p>
+
+<h4 id="s11-1-1-4">11.1.1.4 Collimation</h4>
+<p><strong>Prepatient collimator</strong> jaws set the beam width along z, written <strong>N × T</strong>: N data channels of width T at isocenter. 64 × 0.625 mm is a 40 mm beam; 320 × 0.5 mm covers 160 mm (<a class="xref" href="#ref-2">2</a>). In multidetector CT the detector rows, not the collimator, define slice thickness.</p>
+<p>A finite focal spot gives the beam edge a <strong>penumbra</strong> (<a class="xref" href="#x-phy22-d1">Figure 22.1</a>b). If it fell on the outer rows they would get less signal than inner rows, so the jaws open a little wider than N × T. This <strong>overbeaming</strong> irradiates tissue that never reaches an active row. Its width is roughly fixed, so it wastes more of a narrow beam: if the penumbra adds 3 mm, a 4 × 1 mm beam is 4/7 ≈ 57% efficient along z and a 40 mm beam 40/43 ≈ 93%.</p>
+<p><strong>Overranging</strong> is a separate, helical-only waste: reconstructing the first and last images needs data beyond the planned range, a fraction of a rotation or more at each end, growing with beam width and pitch. It matters most for short scans with wide beams and high pitch (pediatric, cardiac). <strong>Adaptive collimation</strong>, jaws that track the start and end of the helix, blocks most of it.</p>
+<p><strong>Postpatient collimation</strong> is the detector's antiscatter grid, two-dimensional on wide-cone scanners.</p>
+
+<h4 id="s11-1-1-5">11.1.1.5 Detector Types and Configuration</h4>
+<p>Conventional detectors are <strong>energy-integrating</strong> solid-state elements: a ceramic scintillator (such as gadolinium oxysulfide or a garnet) converts x-rays to light, read by a photodiode. It must absorb nearly every photon and emit light fast with little afterglow, because each element is read thousands of times a second. Early scanners used xenon gas chambers with much lower absorption. Overall efficiency is absorption efficiency × geometric efficiency (the active fraction of the face not lost to septa). Integration weights photons by energy, so low-energy photons, which carry most contrast, count least, and electronic noise adds to every reading.</p>
+<p><strong>Photon-counting detectors</strong>, newer than the curriculum, use a direct-conversion semiconductor (cadmium telluride or silicon) that turns each photon into a pulse, counted and sorted into energy bins. Elements can be smaller (0.2 mm sections in one ultra-high-resolution mode) (<a class="xref" href="#ref-17">17</a>), a threshold rejects electronic noise, equal photon weighting raises iodine contrast-to-noise ratio, and every scan is spectral. The FDA cleared the first system (Siemens NAEOTOM Alpha, CdTe) in September 2021 and a second vendor's (GE HealthCare Photonova Spectra, deep silicon) in March 2026 (<a class="xref" href="#ref-11">11</a>, <a class="xref" href="#ref-12">12</a>).</p>
+<p><strong>Configuration</strong> is how rows are read: individually or electronically binned, so one array may offer 64 × 0.625 mm or 32 × 1.25 mm (11.1.4.6).</p>
+</section>
+
+<section><h3 id="s11-1-2">11.1.2 System Types</h3>
+<p>Three designs: multidetector, dual source and cone beam.</p>
+
+<h4 id="s11-1-2-1">11.1.2.1 Multi-Detector Channel</h4>
+<p>Multidetector CT (MDCT) adds rows along z so one rotation acquires many slices. Growth from 4 rows (1998) to 64 and then 256–320 rows made CT a volume technique: a 160 mm beam images the whole heart or brain in one rotation without table motion (<a class="xref" href="#ref-2">2</a>). Wide beams are cones, needing cone-beam reconstruction and bringing more scatter.</p>
+
+<h4 id="s11-1-2-2">11.1.2.2 Dual Source</h4>
+<p>Two tube–detector pairs mounted about 90° apart each collect 180° of data in a quarter turn, so temporal resolution is about a quarter of the rotation time: 66 ms at 0.25 s (<a class="xref" href="#ref-8">8</a>). The second detector is smaller, limiting its field of view. Dual source also allows high-pitch helical scanning (pitch above 3), which covers the whole heart in about 300 ms, within one heartbeat (<a class="xref" href="#ref-2">2</a>), and dual-energy imaging (11.1.3.7).</p>
+
+<h4 id="s11-1-2-3">11.1.2.3 Flat-Panel Cone-Beam CT</h4>
+<p>Cone-beam CT uses a flat panel (Chapter 19) on a C-arm, dental or ENT unit, or radiotherapy linac. One slow rotation gives an isotropic volume with fine spatial resolution, but scatter and the panel's limited dynamic range make low-contrast resolution poor and CT numbers unreliable.</p>
+</section>
+
+<section><h3 id="s11-1-3">11.1.3 Acquisition Modes</h3>
+<p>Table and tube motion set speed and dose.</p>
+
+<h4 id="s11-1-3-1">11.1.3.1 Localizer Radiograph (Scout, Topogram)</h4>
+<p>The localizer is a line-scan projection radiograph: the tube is parked above, below or beside the patient while the table moves. It sets the scan range and feeds the patient's size and attenuation to the <strong>tube current modulation</strong> software (Chapter 23). Its dose is small compared with the scan's.</p>
+<p>Because the beam diverges, a frontal localizer magnifies whatever lies nearer the tube. With the tube under the table (PA) and the patient below isocenter, the patient looks wider than reality, so modulation picks more mA: more dose, less noise. With the tube above (AP) the same patient looks smaller and gets too little mA. A PA localizer also spares the breasts and thyroid.</p>
+<p class="callout"><strong>Exam point.</strong> Vertical miscentering on the localizer distorts apparent patient size, so modulated mA, dose and noise change although no protocol setting was touched.</p>
+
+<h4 id="s11-1-3-2">11.1.3.2 Axial/Sequential</h4>
+<p>In axial (step-and-shoot) mode the table is still during each rotation, then moves one beam width. Each slab has a complete 360° data set, so no helical interpolation is needed. Uses: head CT with gantry tilt to spare the orbits, spaced high-resolution chest images, prospective cardiac CT and single-rotation wide-detector scans. It is slower.</p>
+
+<h4 id="s11-1-3-3">11.1.3.3 Helical/Spiral</h4>
+<p>The gantry rotates continuously while the table moves, so the tube traces a helix (<a class="xref" href="#x-phy22-d2">Figure 22.3</a>). Coverage is fast and images can be placed at any z. No plane is sampled over a full circle, so data are interpolated along z (11.1.5.5), and overranging adds dose at the ends.</p>
+
+<h4 id="s11-1-3-4">11.1.3.4 Cardiac/Respiratory Gated</h4>
+<p>A single-source scanner needs about half a rotation of data per image, so its temporal resolution is about half the rotation time. Cardiac modes, from highest to lowest dose (<a class="xref" href="#ref-2">2</a>):</p>
+<ul>
+<li><strong>Retrospective gating:</strong> low-pitch helix (about 0.2–0.4), tube on throughout, images sorted to any phase. ECG-based modulation lowers current to about 20% (some systems 4%) outside the chosen phase, saving up to about half the dose.</li>
+<li><strong>Prospective triggering:</strong> axial, tube on only in a chosen window (often 70–75% of the R–R interval); dose can be more than 70% lower than with retrospective gating, depending on the study. Extra "padding" adds phases and dose. Needs a slow, regular rhythm.</li>
+<li><strong>High-pitch prospective helical</strong> (dual source): the heart in one beat, often below 1 mSv in average-size patients, but only with a slow, regular rhythm (about 60 beats per minute or less).</li>
+</ul>
+<p><strong>Respiratory gating</strong> (belt or optical marker) mainly serves 4D CT for radiotherapy planning, sorting data into breathing phases.</p>
+
+<h4 id="s11-1-3-5">11.1.3.5 Dynamic Scan Modes</h4>
+<p>Dynamic modes rescan the same anatomy to follow contrast, mainly for perfusion. <strong>Cine</strong> repeats axial rotations at one table position, limited to the detector width; <strong>shuttle</strong>, <strong>jog</strong> or adaptive 4D spiral modes move the table back and forth to cover more. Repeated exposure makes CTDI<sub>vol</sub> high: AAPM's suggested notification value for brain perfusion is 600 mGy (<a class="xref" href="#ref-13">13</a>).</p>
+
+<h4 id="s11-1-3-6">11.1.3.6 CT Fluoroscopy</h4>
+<p>For needle guidance the tube rotates continuously at a fixed table position under foot-pedal control, and images update several times a second from the most recent views. Low mA limits dose rate, but skin dose builds with beam-on time and the operator's hand is near the beam: use intermittent scans and needle holders.</p>
+
+<h4 id="s11-1-3-7">11.1.3.7 Dual Source and Dual Energy</h4>
+<p>Photoelectric absorption depends strongly on energy and atomic number, Compton scattering mostly on electron density, so attenuation measured with two spectra separates materials such as iodine, calcium and water and yields virtual monoenergetic, iodine and virtual noncontrast images (Chapter 23). Two spectra come from dual-source (one tube at low kV, one at high kV, often tin filtered), rapid kV switching in one tube, a dual-layer detector (top layer absorbs softer photons), a split gold–tin filter, two sequential scans, or photon-counting energy bins.</p>
+</section>
+
+<section><h3 id="s11-1-4">11.1.4 Image Acquisition Parameters</h3>
+<p><a class="xref" href="#x-phy22-t2">Table 22.2</a> summarizes this section. Two rules underlie it: CTDI<sub>vol</sub> is proportional to the number of photons, and quantum noise to 1/√photons. Halving noise costs four times the dose (<a class="xref" href="#ref-2">2</a>).</p>
+
+<h4 id="s11-1-4-1">11.1.4.1 Tube Voltage (kV)</h4>
+<p>Raising kV increases photon number and energy, and output rises roughly as kV² (some estimates nearer kV<sup>2.5</sup>). At fixed mAs, 120 → 100 kV cuts CTDI<sub>vol</sub> by about a third and 120 → 80 kV by roughly 55–65% (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-3">3</a>). Most scanners offer about 70 or 80 to 140 kV; some reach 150 kV.</p>
+<p>Lower kV moves the spectrum toward the iodine K-edge (33.2 keV), so iodine attenuates more: about 25% more at 100 kV and 70% more at 80 kV than at 120 kV in one phantom study (<a class="xref" href="#ref-3">3</a>). Fat and soft tissue, dominated by Compton scattering, change little. The costs are noise from fewer penetrating photons (worst in large patients), beam hardening and metal artifact. So: low kV for contrast-enhanced and high-contrast tasks in small and average patients; 120–140 kV for very large patients. With a fixed noise target, lowering kV alone can paradoxically raise dose, because modulation adds mA to restore the noise (<a class="xref" href="#ref-1">1</a>).</p>
+<p>kV also changes CT numbers of high-Z materials. A renal cyst read about 18 HU at 120 kV and nearly 60 HU at 80 kV (<a class="xref" href="#x-phy22-p1">Figure 22.2</a>) (<a class="xref" href="#ref-1">1</a>): HU thresholds learned at 120 kV do not transfer.</p>
+<figure class="fig" id="x-phy22-p1"><img src="/api/img?k=phys/PHY22-p1.webp" width="1000" height="447" alt="Two axial contrast-enhanced CT images of the left kidney with a region of interest in the same cyst, reading about 18 HU at 120 kV on the left and about 57 HU at 80 kV on the right"><figcaption><b class="cap-label">Figure 22.2.</b> <span class="cap-p"><strong>kV changes CT numbers.</strong> One simple renal cyst at 120 kV (left, about 18 HU) and later at 80 kV (right, about 57 HU, with higher noise). Brighter iodine-enhanced parenchyma at low kV makes a nonenhancing lesion look enhanced. <span class="cap-src">Source: Kaza RK et al, RadioGraphics 2014, Figure 9.</span></span></figcaption></figure>
+
+<h4 id="s11-1-4-2">11.1.4.2 Tube Current (mA)</h4>
+<p>mA sets photons per second without changing the spectrum. CTDI<sub>vol</sub> ∝ mA and noise ∝ 1/√mA: halving mA halves dose and raises noise about 41%. Contrast and spatial resolution are unchanged. Modulation normally chooses mA view by view (Chapter 23).</p>
+
+<h4 id="s11-1-4-3">11.1.4.3 Rotation Time</h4>
+<p>Rotation time (typically 0.23–1.0 s) is the time per 360°. At fixed mA, dose is proportional to it: 0.5 → 0.35 s cuts mAs per rotation by 30%, raising noise unless mA rises. Shorter rotation improves temporal resolution and, with pitch, sets table speed = pitch × N × T ÷ rotation time.</p>
+
+<h4 id="s11-1-4-4">11.1.4.4 mAs and Effective mAs</h4>
+<p>mAs per rotation = mA × rotation time. Siemens and Philips display <strong>effective mAs</strong> = mAs ÷ pitch, which is proportional to CTDI<sub>vol</sub> at a given kV (<a class="xref" href="#ref-2">2</a>). Example: 200 mA, 0.5 s, pitch 1.25 gives 100 mAs and 80 effective mAs. Drop the pitch to 0.8 at the same mA and effective mAs becomes 125: 56% more dose.</p>
+<p>On effective-mAs scanners the user fixes effective mAs, so raising pitch makes the scanner raise mA: dose and noise stay the same. On scanners that display mA (GE, Canon), raising pitch at fixed mA lowers dose and raises noise (<a class="xref" href="#ref-2">2</a>).</p>
+
+<h4 id="s11-1-4-5">11.1.4.5 Pitch</h4>
+<p>Pitch = table travel per rotation ÷ total nominal beam width N × T, the definition AAPM accepts (<a class="xref" href="#ref-4">4</a>). With a 40 mm beam and 55 mm per rotation, pitch = 1.375. Below 1, rotations overlap; at 1 they are contiguous; above 1, gaps at any one tube angle are filled by interpolation (<a class="xref" href="#x-phy22-d2">Figure 22.3</a>). Single-source scanners allow up to about 1.5.</p>
+<figure class="fig" id="x-phy22-d2"><img src="/physics/img/PHY22-d2.svg" width="880" height="500" alt="Three rows comparing pitch 0.5, 1.0 and 1.5 for a 40 mm beam: sinusoidal tube paths whose period equals the table feed, overlapping, contiguous and gapped beam footprints along z, and a box of formulas for pitch, scan time, CTDIvol and effective mAs"><figcaption><b class="cap-label">Figure 22.3.</b> <span class="cap-p"><strong>Pitch.</strong> Feeds of 20, 40 and 60 mm per rotation with a 40 mm beam give pitch 0.5, 1.0 and 1.5. To cover 160 mm the beam center travels 120 mm: 6, 3 and 2 rotations, ignoring overranging.</span></figcaption></figure>
+<p>At fixed mA and rotation time:</p>
+<ul>
+<li><strong>Dose:</strong> CTDI<sub>vol</sub> = CTDI<sub>w</sub>/pitch (<a class="xref" href="#ref-4">4</a>). Pitch 1.0 → 1.25 cuts CTDI<sub>vol</sub> by 20% (1/1.25 = 0.8), not 25%.</li>
+<li><strong>Noise:</strong> fewer photons per slab, so noise rises.</li>
+<li><strong>Time:</strong> scan length ÷ (pitch × N × T) × rotation time. A 40 cm chest at 40 mm, pitch 1.375 and 0.5 s: 400/55 ≈ 7.3 rotations, about 3.6 s plus overranging.</li>
+</ul>
+<p class="callout"><strong>Exam point.</strong> CTDI<sub>vol</sub> ∝ mAs/pitch (effective mAs). At fixed mA, doubling pitch halves dose and scan time and raises noise by √2; if the scanner holds effective mAs, pitch changes leave dose unchanged.</p>
+
+<h4 id="s11-1-4-6">11.1.4.6 Detector Configuration and Beam Width</h4>
+<p>N × T fixes two things at acquisition. T is the thinnest slice ever obtainable: 32 × 1.25 mm data cannot give 0.625 mm images, while 64 × 0.625 mm data can be reconstructed at 0.625, 1.25 or 5 mm. N × T is also the beam width: wider beams cover faster and waste less to overbeaming, but add scatter, cone-beam artifact and helical overranging.</p>
+
+<h4 id="s11-1-4-7">11.1.4.7 Scan and Display FOV</h4>
+<p>The <strong>SFOV</strong> is the region with complete projection data, set at acquisition; it selects the bow-tie and detector channels. Anatomy outside it (arms, an off-center patient) is <strong>truncated</strong>, causing bright edge streaks and wrong HU (Chapter 24); extended-FOV reconstructions estimate the missing data, but edge CT numbers are approximate.</p>
+<p>The <strong>display field of view</strong> (DFOV) is the region mapped into the matrix, usually 512 × 512, chosen at reconstruction within the SFOV. Pixel size = DFOV ÷ matrix (11.1.5.8); DFOV does not change dose.</p>
+
+<h4 id="s11-1-4-8">11.1.4.8 Image Quality Targets (Noise Index, Reference mAs)</h4>
+<p>With tube current modulation the user prescribes an image quality target and the scanner computes mA from the localizer (Chapter 23). Targets differ by vendor (<a class="xref" href="#ref-1">1</a>):</p>
+<ul>
+<li><strong>Noise index</strong> (GE) or <strong>standard deviation</strong> (Canon): approximately the desired HU standard deviation in the first reconstructed series. Higher index, lower dose.</li>
+<li><strong>Quality reference mAs</strong> (Siemens): effective mAs for a reference patient (80 kg adult, 20 kg child); larger patients get more, smaller less, and noise varies with size. Philips uses a reference-image index.</li>
+</ul>
+<p>Because dose ∝ 1/noise², dose ∝ 1/NI²: doubling the noise index quarters dose, unless mA hits its limits (<a class="xref" href="#ref-1">1</a>). The index refers to the first reconstructed thickness, and noise ∝ 1/√thickness, so NI 15 at 5 mm matches about 15 × √(5/0.625) ≈ 42 at 0.625 mm. Entering 15 against a 0.625 mm series would demand eight times the dose. Reference-mAs systems are independent of thickness.</p>
+<figure class="tbl" id="x-phy22-t2"><figcaption><b class="cap-label">Table 22.2.</b> <span class="cap-title">Effect of increasing each parameter, all else fixed</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Increase</th><th>CTDI<sub>vol</sub></th><th>Noise</th><th>Other</th></tr></thead>
+<tbody>
+<tr><td>kV</td><td>Up, about kV²</td><td>Down</td><td>Iodine and bone contrast and HU fall</td></tr>
+<tr><td>mA</td><td>Up, proportional</td><td>Down, 1/√mA</td><td>Contrast and resolution unchanged</td></tr>
+<tr><td>Rotation time (fixed mA)</td><td>Up, proportional</td><td>Down</td><td>Worse temporal resolution</td></tr>
+<tr><td>Pitch (fixed mA)</td><td>Down, 1/pitch</td><td>Up</td><td>Faster scan</td></tr>
+<tr><td>Pitch (effective mAs held)</td><td>Unchanged</td><td>Unchanged</td><td>mA rises automatically</td></tr>
+<tr><td>Beam width N × T</td><td>Slightly down</td><td>Little change</td><td>More scatter, cone-beam artifact</td></tr>
+<tr><td>Slice thickness</td><td>None</td><td>Down, 1/√thickness</td><td>More partial volume</td></tr>
+<tr><td>Kernel sharpness</td><td>None</td><td>Up</td><td>Better spatial resolution</td></tr>
+<tr><td>DFOV (fixed matrix)</td><td>None</td><td>Slightly down</td><td>Larger pixels</td></tr>
+<tr><td>IR strength</td><td>None</td><td>Down</td><td>Smoother texture</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h3 id="s11-1-5">11.1.5 Image Reconstruction</h3>
+<p>Raw data become calibrated attenuation values.</p>
+
+<h4 id="s11-1-5-1">11.1.5.1 Sinogram and Reconstructions</h4>
+<p>Each reading, corrected by an air calibration giving the unattenuated intensity I<sub>0</sub>, becomes a line integral p = ln(I<sub>0</sub>/I) = Σμ<sub>i</sub>Δx (Chapter 2). A rotation yields a thousand or more views. Stacked by angle and detector position they form the <strong>sinogram</strong> (<a class="xref" href="#x-phy22-d3">Figure 22.4</a>): a point at isocenter is a straight line, a point at radius r traces s = r cos(θ − φ), a sine curve. A channel that misreads at every angle draws a vertical line in the sinogram and a ring in the image.</p>
+<p>These <strong>raw data</strong> stay on the scanner for a limited time; from them new reconstructions (thickness, interval, kernel, DFOV, IR) can be made without rescanning.</p>
+<figure class="fig" id="x-phy22-d3"><img src="/physics/img/PHY22-d3.svg" width="880" height="470" alt="Left: a circular object with one point at the center and one off center, parallel rays and a detector. Middle: sinogram with a straight vertical line for the central point, a sine curve for the off-center point and a dashed vertical line for a dead channel. Right: a star of back-projected lines through a point and a ramp-filtered projection profile with a central spike and negative side lobes"><figcaption><b class="cap-label">Figure 22.4.</b> <span class="cap-p"><strong>From projections to image.</strong> (a) Each reading is a line integral of μ. (b) In the sinogram a central point is a line, an off-center point a sinusoid, a dead channel a vertical line. (c) Unfiltered back projection blurs a point into a 1/r star; ramp filtering adds negative lobes that cancel it.</span></figcaption></figure>
+
+<h4 id="s11-1-5-2">11.1.5.2 Filtered-Back Projection</h4>
+<p><strong>Back projection</strong> smears each projection back along its rays and sums all angles. Alone it turns a point into a star fading as 1/r. Filtering each projection first, with a kernel whose frequency response rises linearly (the ramp), adds negative side lobes that cancel the tails (<a class="xref" href="#x-phy22-d3">Figure 22.4</a>c) (<a class="xref" href="#ref-5">5</a>).</p>
+<p>Filtered back projection (FBP) is fast, linear and predictable. But it assumes noise-free data, a point source and point detectors (<a class="xref" href="#ref-1">1</a>), and the ramp amplifies high-frequency noise, so low-dose FBP images are grainy and streaky where few photons arrive.</p>
+
+<h4 id="s11-1-5-3">11.1.5.3 Iterative Reconstruction: Statistical and Model-Based</h4>
+<p>Iterative reconstruction (IR) starts from an initial image, forward-projects it to simulate a sinogram, compares that with the measured one, updates the image and repeats (<a class="xref" href="#x-phy22-d4">Figure 22.5</a>) (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-3">3</a>). <strong>Statistical</strong> modeling weights each ray by its photon count, so noisy rays through shoulders or hips count less, and a regularization term suppresses fluctuations unlikely to be anatomy. <strong>Model-based</strong> IR also models focal spot size, detector cells, spectrum and geometry, improving resolution and reducing streaks and beam hardening.</p>
+<figure class="fig" id="x-phy22-d4"><img src="/physics/img/PHY22-d4.svg" width="880" height="450" alt="Flowchart of iterative reconstruction: an FBP start image feeds a current image estimate, which is forward projected, compared with the measured sinogram using photon-count weighting, and updated with a noise penalty, looping until a stop criterion gives the final image"><figcaption><b class="cap-label">Figure 22.5.</b> <span class="cap-p"><strong>The iterative loop.</strong> Hybrid methods model noise with simplified geometry; model-based methods add a full acquisition model at greater computing cost.</span></figcaption></figure>
+<p><strong>Hybrid</strong> IR (ASIR, iDose, SAFIRE, AIDR 3D) is fast, set by a blend or level, and typically permits 30–50% dose reduction at similar noise. <strong>Model-based</strong> IR (Veo, IMR, FIRST) permits more, about 60–70% for some abdominal tasks, but early versions took up to an hour per series (<a class="xref" href="#ref-1">1</a>).</p>
+<p>IR is nonlinear. The noise power spectrum shifts to lower frequencies, giving a smooth, "plastic" look at high strength (<a class="xref" href="#x-phy22-p2">Figure 22.6</a>). Resolution depends on contrast and dose. Most important, lower standard deviation does not guarantee detection of subtle low-contrast lesions such as liver metastases, so dose cuts justified by noise alone can miss them (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-3">3</a>). Emphysema scores also shift with IR (<a class="xref" href="#ref-2">2</a>).</p>
+<p><strong>Deep-learning reconstruction</strong>, first FDA cleared in 2019 (GE in April, Canon in June) and now offered by all major vendors, uses a neural network trained on high-quality images to denoise low-dose data, usually with a more FBP-like texture (<a class="xref" href="#ref-14">14</a>, <a class="xref" href="#ref-18">18</a>). Judge it, too, by task performance, not noise alone.</p>
+<figure class="fig" id="x-phy22-p2"><img src="/api/img?k=phys/PHY22-p2.webp" width="1000" height="798" alt="Four versions of the same low-dose axial image through the spleen and left kidney: grainy FBP, smoother 50% and 100% hybrid IR, and a very smooth model-based image on which two small splenic lesions are marked by arrows"><figcaption><b class="cap-label">Figure 22.6.</b> <span class="cap-p"><strong>One acquisition, four reconstructions.</strong> A 2.5 mGy scan reconstructed with FBP (a), 50% and 100% hybrid IR (b, c) and model-based IR (d). Noise falls and texture smooths; two small splenic lesions (arrows) are clearest on d. Dose is identical. <span class="cap-src">Source: Kaza RK et al, RadioGraphics 2014, Figure 14.</span></span></figcaption></figure>
+
+<h4 id="s11-1-5-4">11.1.5.4 Reconstruction Filters/Convolution Kernels</h4>
+<p>Vendors roll off the ramp at high frequencies, and the roll-off's shape is the <strong>kernel</strong>. A <strong>smooth</strong> (soft-tissue) kernel suppresses high frequencies: low noise, softer edges, best for low-contrast work in liver, brain and mediastinum. A <strong>sharp</strong> (bone, lung) kernel keeps or boosts them: fine detail in bone and lung, but several times more noise and bright–dark overshoot at stents and calcium (<a class="xref" href="#ref-2">2</a>). Smoother but blurrier images from the same scan mean a kernel change, not an mA change.</p>
+<p class="callout"><strong>Exam point.</strong> Reconstruction choices (kernel, thickness, interval, DFOV, IR) change noise and resolution, not dose; the one catch is that a noise-index target is tied to the first series' thickness (11.1.4.8). Acquisition choices (kV, mA, rotation time, pitch, beam width, scan length) change dose.</p>
+
+<h4 id="s11-1-5-5">11.1.5.5 Helical Reconstruction and Interpolation</h4>
+<p>Helical data have no complete plane, so the scanner interpolates between measurements on either side of the desired z. <strong>360° linear interpolation</strong> uses data one rotation apart; <strong>180°</strong> interpolation uses opposing rays half a rotation apart, giving a thinner slice profile with slightly more noise (<a class="xref" href="#ref-6">6</a>). MDCT uses weighted filtering across rows.</p>
+
+<h4 id="s11-1-5-6">11.1.5.6 CT Number/Hounsfield Unit</h4>
+<p>Each voxel's μ is rescaled relative to water:</p>
+<p>HU = 1000 × (μ − μ<sub>water</sub>)/(μ<sub>water</sub> − μ<sub>air</sub>)</p>
+<p>Water is 0 and air −1000 HU by definition. Since μ<sub>air</sub> ≈ 0, 1 HU is 0.1% of μ<sub>water</sub> and a 1% change in attenuation is 10 HU. At 60 keV μ<sub>water</sub> = 0.206 cm<sup>−1</sup> (<a class="xref" href="#ref-10">10</a>); a tissue with μ = 0.212 cm<sup>−1</sup> is 1000 × 0.006/0.206 ≈ +29 HU. Images are typically stored as 12-bit values, −1024 to +3071 HU.</p>
+<p>HU is not a fixed tissue property. It shifts with effective energy (kV and filtration), patient size through beam hardening, position in the field and scanner model; high-Z materials shift most (<a class="xref" href="#x-phy22-p1">Figure 22.2</a>), water-like tissue least. Scanners are calibrated with air scans and a water phantom, technologists check water daily, and ACR accreditation requires water within ±7 HU (<a class="xref" href="#ref-15">15</a>). Tissue values are in Chapter 23.</p>
+
+<h4 id="s11-1-5-7">11.1.5.7 Reconstruction Thickness and Interval</h4>
+<p><strong>Thickness</strong> is the width of tissue averaged into each image (the slice sensitivity profile's full width at half maximum). Noise ∝ 1/√thickness: 1.25 → 5 mm halves noise, 0.625 → 5 mm cuts it by √8 ≈ 2.8 (<a class="xref" href="#x-phy22-p3">Figure 22.7</a>) (<a class="xref" href="#ref-2">2</a>). The cost is <strong>partial volume averaging</strong>: small structures are diluted and z-resolution worsens.</p>
+<p><strong>Interval</strong> is the spacing between image centers. Smaller than the thickness gives <strong>overlap</strong> (1.25 mm images every 0.625 mm), improving reformats and small-lesion capture at no dose cost but with more images. Larger than the thickness leaves <strong>gaps</strong>. Interval never changes dose.</p>
+<figure class="fig" id="x-phy22-p3"><img src="/api/img?k=phys/PHY22-p3.webp" width="1000" height="373" alt="Two axial contrast-enhanced abdominal CT images at the level of the kidneys from the same acquisition, the left grainy at 0.625 mm thickness and the right much smoother at 5 mm"><figcaption><b class="cap-label">Figure 22.7.</b> <span class="cap-p"><strong>Thickness trades noise for partial volume.</strong> One acquisition reconstructed at 0.625 mm (left) and 5 mm (right): about √8 less noise, same dose. <span class="cap-src">Source: Kaza RK et al, RadioGraphics 2014, Figure 3.</span></span></figcaption></figure>
+
+<h4 id="s11-1-5-8">11.1.5.8 Reconstruction Field of View</h4>
+<p>The reconstruction FOV and matrix set pixel size, and the FOV can be centered anywhere in the SFOV. With 512 × 512: 50 cm gives 0.98 mm pixels and a Nyquist limit of 1/(2 × 0.98) ≈ 0.5 line pairs/mm; 25 cm gives 0.49 mm; a 10 cm targeted view of a temporal bone gives 0.20 mm. Shrinking the FOV helps only while the pixel, not the focal spot, detector or kernel, limits resolution.</p>
+<p>A <strong>targeted reconstruction</strong> from raw data makes genuinely smaller pixels and can use a sharp kernel; <strong>zooming</strong> a finished image only interpolates existing pixels. Neither changes dose.</p>
+</section>
+</section>
+
+<section><h2 id="phy22-key">Key Points</h2>
+<ul>
+<li>Modern CT is third generation (rotate–rotate) on slip rings; a bad detector element makes a ring.</li>
+<li>A z-flying focal spot doubles z sampling: 32 × 0.6 mm rows give 64 slices.</li>
+<li>The bow-tie lowers peripheral dose and evens detector flux only if the patient is centered.</li>
+<li>Beam width = N × T. Overbeaming wastes most with narrow beams; overranging with short, high-pitch helical scans.</li>
+<li>Dual source: quarter-rotation temporal resolution (66 ms at 0.25 s) and pitch above 3.</li>
+<li>CTDI<sub>vol</sub> ∝ mA × rotation time ÷ pitch and about kV²; noise ∝ 1/√dose.</li>
+<li>Low kV raises iodine CNR and HU (K-edge 33.2 keV) but adds noise in large patients.</li>
+<li>Effective mAs = mAs ÷ pitch; if it is held constant, pitch does not change dose.</li>
+<li>FBP is fast and linear; IR lowers noise but alters texture, and low-contrast detection lags the noise drop.</li>
+<li>HU = 1000 × (μ − μ<sub>water</sub>)/μ<sub>water</sub>; 1 HU = 0.1% of μ<sub>water</sub>; ACR water ±7 HU.</li>
+<li>Thickness, interval, kernel and FOV do not change dose (except thickness via a noise index); noise ∝ 1/√thickness; pixel = FOV ÷ matrix.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy22-refs">References</h2><ol>
+<li id="ref-1">Kaza RK, Platt JF, Goodsitt MM, et al. Emerging techniques for dose optimization in abdominal CT. RadioGraphics 2014;34(1):4–17. doi:10.1148/rg.341135038</li>
+<li id="ref-2">Litmanovich DE, Tack DM, Shahrzad M, Bankier AA. Dose reduction in cardiothoracic CT: review of currently available methods. RadioGraphics 2014;34(6):1469–1489. doi:10.1148/rg.346140084</li>
+<li id="ref-3">Nagayama Y, Oda S, Nakaura T, et al. Radiation dose reduction at pediatric CT: use of low tube voltage and iterative reconstruction. RadioGraphics 2018;38(5):1421–1440. doi:10.1148/rg.2018180041</li>
+<li id="ref-4">American Association of Physicists in Medicine. The measurement, reporting, and management of radiation dose in CT. AAPM Report No. 96. College Park, MD: AAPM; 2008. https://www.aapm.org/pubs/reports/RPT_96.pdf</li>
+<li id="ref-5">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 10 (Computed tomography).</li>
+<li id="ref-6">Dance DR, Christofides S, Maidment ADA, McLean ID, Ng KH, eds. Diagnostic Radiology Physics: A Handbook for Teachers and Students. Vienna: International Atomic Energy Agency; 2014. Chapter 11 (Geleijns J, Computed tomography). https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf</li>
+<li id="ref-7">Flohr TG, Stierstorfer K, Ulzheimer S, Bruder H, Primak AN, McCollough CH. Image reconstruction and image quality evaluation for a 64-slice CT scanner with z-flying focal spot. Med Phys 2005;32(8):2536–2547.</li>
+<li id="ref-8">Siemens Healthineers. SOMATOM Force dual source CT: product specifications (rotation time 0.25 s, temporal resolution 66 ms, generator 2 × 120 kW). https://www.siemens-healthineers.com/en-us/computed-tomography/dual-source-ct/somatom-force</li>
+<li id="ref-9">Philips. Incisive CT Plus product data (focus–isocenter 570 mm, focus–detector 1040 mm). https://www.philips.com/c-dam/b2bhc/br/marketing/incisive_ct_plus.pdf</li>
+<li id="ref-10">Hubbell JH, Seltzer SM. Tables of X-ray mass attenuation coefficients and mass energy-absorption coefficients (NIST Standard Reference Database 126): water, liquid. https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html</li>
+<li id="ref-11">U.S. Food and Drug Administration. FDA clears first major imaging device advancement for computed tomography in nearly a decade (photon-counting CT). News release, 30 September 2021. https://www.fda.gov/news-events/press-announcements/fda-clears-first-major-imaging-device-advancement-computed-tomography-nearly-decade</li>
+<li id="ref-12">GE HealthCare. GE HealthCare's Photonova Spectra photon-counting CT receives FDA clearance. Press release, 23 March 2026. https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcares-photonova-spectra-photon-counting-ct-receives-fda-clearance</li>
+<li id="ref-13">American Association of Physicists in Medicine. AAPM recommendations regarding notification and alert values for CT scanners: guidelines for use of the NEMA XR 25 CT dose-check standard, version 1.0. 27 April 2011. https://www.aapm.org/pubs/CTProtocols/documents/NotificationLevelsStatement.pdf</li>
+<li id="ref-14">Canon Medical Systems USA. Canon Medical receives FDA clearance for deep learning reconstruction technology (AiCE). Press release, 18 June 2019. https://us.medical.canon/news/press-releases/2019/06/18/3187</li>
+<li id="ref-15">American College of Radiology. Phantom testing: CT (CT number accuracy, water −7 to +7 HU). ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056197-phantom-testing-ct</li>
+<li id="ref-16">GE HealthCare. GE Healthcare introduces modular, scalable CT platform to minimize technology obsolescence (Revolution Apex, 0.23 s rotation). Press release, November 2021. https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-introduces-modular-scalable-ct-platform-to-minimize-technology-obsolescence</li>
+<li id="ref-17">Siemens Healthineers. NAEOTOM Alpha photon-counting CT: product specifications (120 × 0.2 mm ultra-high-resolution collimation). https://www.siemens-healthineers.com/computed-tomography/naeotom/naeotom-alpha</li>
+<li id="ref-18">GE Healthcare. GE Healthcare announces the first U.S. FDA 510(k) cleared deep learning based CT image reconstruction technology. Press release, 18 April 2019. https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-announces-first-510k-cleared-deep-learning-based-ct-image-reconstruction-technology</li>
+</ol></section>

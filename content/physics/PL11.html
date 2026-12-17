@@ -1,0 +1,101 @@
+<!--title: Generators, kV, mAs and automatic exposure control-->
+<section><h2 id="s4-5">Generators</h2>
+<p>The generator steps the mains voltage up to tens of kilovolts, rectifies it, times the exposure and supplies the filament current that sets the tube current (Lesson 9). The exam asks about its <strong>ripple</strong>, not its circuit: the drop from peak to lowest voltage during the exposure, as a percentage of the peak.</p>
+<p>A <strong>single-phase</strong> generator has 100% ripple, so for much of each half-cycle the tube makes few x-rays, and soft ones. A <strong>three-phase</strong> generator gives six pulses per cycle (ideal ripple about 13%) or twelve (about 3–4%), and a high-frequency generator has a ripple of a few percent or less (<a class="xref" href="#x-phy05-d1">Figure 11.1</a>).</p>
+
+<figure class="fig" id="x-phy05-d1"><img src="/physics/img/PHY05-d1.svg" width="860" height="560" alt="Four voltage-versus-time traces over one mains cycle comparing single-phase, six-pulse, twelve-pulse and high-frequency generators"><figcaption><b class="cap-label">Figure 11.1.</b> <span class="cap-p"><strong>Tube voltage waveforms.</strong> The lower the ripple, the more of the exposure is spent near the selected kVp.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> For the same kVp and mAs, a low-ripple generator gives more photons and a harder beam than a single-phase one, so it needs less mAs for the same detector signal. One mAs is the same charge on any generator.</p>
+
+<h3 id="s4-5-1">High-frequency generators</h3>
+<p>Almost every generator sold today, from dental units to CT, is a <strong>high-frequency (inverter) generator</strong>. It chops the rectified mains into an alternating waveform at kilohertz frequencies before a transformer, which is still needed, steps it up. The transformer core needed for a given power shrinks as the frequency rises, so a kilohertz transformer fits in a mobile cart or the head of a dental unit.</p>
+<p>The generator also measures kV and mA during the exposure and corrects them in a closed feedback loop. Output is therefore accurate, reproducible and linear, and exposures of a few milliseconds are possible, which pulsed fluoroscopy and fast kV switching for dual-energy CT rely on.</p>
+<p>Generator capacity is stated as power in kilowatts: P (kW) = kV × mA / 1000. An 80 kW generator can deliver 800 mA at 100 kV for a short exposure, but only 640 mA at 125 kV. Power and the focal-spot rating (Lesson 9) set the shortest exposure time for a given mAs.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Heat-unit formulas use a waveform factor of 1.0 for single-phase units and about 1.35–1.41 for three-phase and high-frequency units. Older <strong>capacitor-discharge</strong> mobile units let the kV fall during the exposure, by about 1 kV per mAs from a 1 µF bank.</p>
+</section>
+
+<section><h2 id="s4-6">Technique factors</h2>
+<p>The <strong>technique factors</strong> are tube voltage (kV), tube current (mA) and exposure time (s). The product mA × s is the <strong>mAs</strong>, the total charge that crossed the tube. The kV changes both the number and the energy of the photons, while mA and time change only the number (<a class="xref" href="#x-phy05-d2">Figure 11.2</a>). <a class="xref" href="#x-phy05-t1">Table 11.1</a> gives the direction of each effect, and Lesson 12 explains its last two rows.</p>
+
+<figure class="fig" id="x-phy05-d2"><img src="/physics/img/PHY05-d2.svg" width="900" height="400" alt="Three panels of tungsten x-ray spectra showing the effect of raising kV, doubling mAs and adding copper filtration"><figcaption><b class="cap-label">Figure 11.2.</b> <span class="cap-p"><strong>What each control does to the spectrum.</strong> (a) Raising the kV moves the maximum energy up and raises the whole curve; the tungsten K x-rays appear only when the kV exceeds the 69.5 keV K-edge. (b) Doubling the mAs doubles the height at every energy. (c) Copper removes mostly low-energy photons: output falls, mean energy and HVL rise, and the maximum energy is unchanged.</span></figcaption></figure>
+
+<figure class="tbl" id="x-phy05-t1"><figcaption><b class="cap-label">Table 11.1.</b> <span class="cap-title">What each change does, all else held constant</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Change</th><th>Beam quantity (output)</th><th>Beam quality (HVL, mean energy)</th><th>Subject contrast</th><th>Image noise at the detector</th><th>Patient dose</th></tr></thead>
+<tbody>
+<tr><td>Double mA or time (mAs)</td><td>×2</td><td>No change</td><td>No change</td><td>Falls by √2</td><td>×2</td></tr>
+<tr><td>Raise kV (fixed mAs)</td><td>Rises ≈ kV²</td><td>Higher</td><td>Lower</td><td>Falls (many more photons reach the detector)</td><td>Rises</td></tr>
+<tr><td>Raise kV 15%, halve mAs</td><td>Lower at entrance</td><td>Higher</td><td>Lower</td><td>Similar detector exposure</td><td>Falls</td></tr>
+<tr><td>Add filtration (fixed mAs)</td><td>Lower</td><td>Higher</td><td>Slightly lower</td><td>Rises unless mAs is raised</td><td>Skin dose falls for the same detector signal</td></tr>
+<tr><td>Collimate to a smaller field</td><td>Entrance kerma unchanged; KAP falls with area</td><td>No change</td><td>Higher (less scatter)</td><td>About the same</td><td>Falls (less tissue irradiated)</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Projection imaging, fixed geometry. With AEC on, the mAs changes to hold detector exposure, so differences appear as dose rather than noise.</p></div>
+</figure>
+
+<h3 id="s4-6-1">Tube voltage (kV)</h3>
+<p>The tube voltage sets the maximum photon energy: a 100 kV beam contains photons up to 100 keV and none above it. The output at the tube rises roughly as the square of the kV, so going from 80 to 100 kV at the same mAs multiplies the entrance air kerma by about (100/80)² ≈ 1.6.</p>
+<p>The effect at the detector is much larger, because higher-energy photons also penetrate the patient better. This is the <strong>15% rule</strong>: raising the kV by about 15% roughly doubles the exposure at the receptor, so the mAs can be halved. Change an abdomen from 80 kV and 20 mAs to 92 kV and 10 mAs and the detector signal stays about the same. The entrance air kerma, which scales as kV² × mAs, falls to (92/80)² × 0.5 ≈ 0.66 of its old value, a one-third reduction.</p>
+<p>The price is contrast. As the energy rises, the photoelectric effect, which depends strongly on atomic number, gives way to Compton scattering (Lesson 3), so the differences between bone, soft tissue and iodine shrink and more scatter reaches the detector. Processing can restore the displayed contrast but not the lost contrast-to-noise ratio.</p>
+<p>The kV is therefore chosen for the task. It is low for extremities and mammography, around 70–80 kV for iodine studies (which puts much of the spectrum just above the iodine K-edge at 33.2 keV), and above 100 kV for barium and chest work, where contrast is already high and penetration matters more.</p>
+<p>CT follows the same logic. With other factors fixed, a 15% cut in tube voltage lowers the dose by about 35%, against 15% for the same cut in mAs, and iodine enhancement rises substantially at lower kV. Noise rises too, and is offset by more mAs or by iterative or deep-learning reconstruction. <strong>Automatic kV selection</strong> uses the localizer to pick the kV and mA that meet the image-quality target at the lowest CTDI<sub>vol</sub>, and it favors low kV for angiography and small patients (<a class="xref" href="#x-phy05-p1">Figure 11.3</a>).</p>
+
+<figure class="fig" id="x-phy05-p1"><img src="/api/img?k=phys/PHY05-p1.webp" width="1000" height="409" alt="Two axial CT pulmonary angiograms acquired at 100 kV and 80 kV showing pulmonary emboli"><figcaption><b class="cap-label">Figure 11.3.</b> <span class="cap-p"><strong>Automatic kV selection in CT pulmonary angiography.</strong> The scanner chose 100 kV for a larger patient (left, CTDI<sub>vol</sub> 7 mGy) and 80 kV for a smaller one (right, CTDI<sub>vol</sub> 3.7 mGy). The emboli (arrows) stand out because lower kV raises iodine attenuation. <span class="cap-src">Source: Kalra MK et al, RadioGraphics 2015, Figure 4 (panels b and c).</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> kV changes quantity and quality; mAs changes quantity only. The maximum photon energy in keV equals the kVp. Raising the kV and cutting the mAs to match lowers patient dose but also lowers subject contrast.</p>
+
+<h3 id="s4-6-2">Tube current (mA)</h3>
+<p>The tube current is the flow of electrons from filament to target, set by the filament temperature (Lesson 9). Output and dose are proportional to mA, while the spectral shape, the HVL and the maximum energy do not change. Two spectra with the same end points and characteristic peaks, one twice as high at every energy, differ only in mAs.</p>
+<p>The reason to raise the mAs is noise. Relative quantum noise falls as 1/√N, where N is the number of detected photons (Lesson 14). Doubling the mAs cuts the relative noise by √2, which is about 29%. Halving the noise takes four times the mAs and four times the dose: 20 mAs instead of 5.</p>
+<p>The limits on mA are thermal, and small focal spots are rated for much lower mA than large ones. In CT the quantity that tracks dose is the <strong>effective mAs</strong>, which is mA × rotation time ÷ pitch, and CTDI<sub>vol</sub> changes in proportion to it. Some vendors keep it constant when the pitch changes; others leave the mA alone, so dose falls as pitch rises.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> One mA is 6.2 × 10<sup>15</sup> electrons per second. FDA standards require linearity (air kerma per mAs at adjacent mA settings differing by no more than 0.10 times their sum), reproducibility (a coefficient of variation of 0.05 or less), and kV, mA and time within the manufacturer's stated accuracy.</p>
+
+<h3 id="s4-6-3">Exposure time</h3>
+<p>At a fixed mAs, time trades against mA, and the image noise and dose are the same either way. Time is chosen for <strong>motion</strong>. Blur grows with exposure time, so chest, pediatric and portable studies use the shortest practical time and the highest available mA.</p>
+<p>The exam version is a division, mAs over mA. A lateral lumbar spine needs 80 mAs. At 800 mA on the large focal spot that takes 100 ms. On the small focal spot, rated at, say, 200 mA, it takes 400 ms, and the small spot can then lose more to motion than it gains in geometric sharpness.</p>
+<p>In fluoroscopy, time appears as the <strong>pulse width</strong> of each frame (short pulses freeze motion) and as the <strong>pulse rate</strong>. At a constant dose per pulse, halving the rate from 15 to 7.5 pulses per second roughly halves the dose rate (Lesson 42).</p>
+
+<h3 id="s4-6-4">Automatic exposure control (AEC)</h3>
+<p>A radiographic <strong>AEC</strong> ends the exposure when the detector has received enough radiation. Thin ionization chambers, usually three (left, center and right), sit between the grid and the receptor (<a class="xref" href="#x-phy05-d3">Figure 11.4</a>). Their charge is integrated and compared with a reference level, and when the two match the generator cuts the beam. The technologist still sets the kV; the AEC decides only the mAs.</p>
+<p>The reference is calibrated, for each receptor and kV, to a target air kerma at the detector and so to a target exposure index (Lesson 33). It includes <strong>kV compensation</strong>, because chamber response varies with energy. Density buttons step it up or down.</p>
+
+<figure class="fig" id="x-phy05-d3"><img src="/physics/img/PHY05-d3.svg" width="880" height="500" alt="Block diagram of a radiographic automatic exposure control from x-ray tube through patient, grid and three ion chambers to integrator, comparator and generator"><figcaption><b class="cap-label">Figure 11.4.</b> <span class="cap-p"><strong>Radiographic AEC.</strong> The selected chambers sit behind the grid, and a backup timer stops a runaway exposure.</span></figcaption></figure>
+
+<h4 id="s4-6-4-limits">Regulatory limits</h4>
+<p>The FDA requires a backup that ends any AEC exposure at no more than 600 mAs (or 60 kWs) at 51 kV and above, or 2000 mAs below 51 kV. The unit must show a visible signal when the backup has ended an exposure and must need a manual reset. The minimum exposure time must be no longer than 1/60 s or the time needed to deliver 5 mAs, whichever is greater.</p>
+
+<h4 id="s4-6-4-pitfalls">Pitfalls</h4>
+<p>The AEC responds only to the tissue over the selected cells, and almost every AEC error follows from that. A chamber under dense bone, metal hardware, a pacemaker or a contrast-filled bowel loop receives little radiation and keeps the exposure running, so the dose rises. A chamber under lung, or outside the patient, ends it too early, and the image is underexposed and noisy. For a PA chest the lateral cells sit under the lungs, which is why the center cell over the mediastinum is usually turned off.</p>
+<p>Collimating so tightly that the selected chamber is partly outside the field also makes the exposure run long, possibly to the backup limit. So does a lead shield over a selected chamber, which is one reason the AAPM (2019) and the NCRP (Statement 13, 2021) no longer recommend routine gonadal and fetal shielding.</p>
+<p>Overexposure does not show on the image. A digital detector has a wide, linear dynamic range, so an overexposed image still looks good once it is processed, and a miscalibrated AEC can raise dose for months unless someone watches the exposure index.</p>
+
+<p class="callout"><strong>What they ask.</strong> The AEC controls the mAs and not the beam quality, so “the AEC raises the kV” is a standard wrong answer. Anything dense over a selected cell (bone, metal, a gonadal shield) increases patient dose, and lung or air over it causes underexposure.</p>
+
+<h4 id="s4-6-4-fluoro-ct">Fluoroscopy and CT</h4>
+<p>Fluoroscopes use <strong>automatic exposure rate control</strong> (AERC), which adjusts kV, mA, pulse width and copper filtration along programmed curves to keep the detector dose per frame constant (Lesson 40). Thick patients and steep oblique projections drive the skin dose rate up.</p>
+<p>CT replaced the fixed mAs with <strong>tube current modulation</strong>. From the localizer radiographs the scanner estimates attenuation along the patient and varies the mA along the z-axis (more through the shoulders and pelvis, less through the lungs) and with gantry angle (more for lateral views through the wide dimension, less for AP views). The user sets an image-quality target, such as a noise index or a reference mAs, matched to the clinical question (<a class="xref" href="#x-phy05-p2">Figure 11.5</a>).</p>
+<p>A patient who is off isocenter is magnified or shrunk on the localizer, so the scanner sets the wrong current. A patient who appears wider than they are gets a higher mA and more dose, with no gain in image quality.</p>
+
+<figure class="fig" id="x-phy05-p2"><img src="/api/img?k=phys/PHY05-p2.webp" width="679" height="597" alt="Coronal low-dose noncontrast CT of the abdomen showing a small left lower-pole renal calculus"><figcaption><b class="cap-label">Figure 11.5.</b> <span class="cap-p"><strong>Setting the target to suit the task.</strong> Noncontrast CT for flank pain at a noise index of 35, where the routine abdominal setting was 12–18. The image is grainy, but the high-contrast 4-mm calculus (arrow) is obvious. <span class="cap-src">Source: Kalra MK et al, RadioGraphics 2015, Figure 3.</span></span></figcaption></figure>
+</section>
+
+<section><h2 id="pl11-key">If you remember nothing else</h2>
+<ul>
+<li>A single-phase generator has 100% ripple, and lower ripple gives more output and a harder beam per mAs.</li>
+<li>Generator power in kW is kV × mA / 1000.</li>
+<li>The mAs changes quantity only: dose is proportional to mAs and relative noise falls as 1/√mAs, so halving the noise costs four times the dose.</li>
+<li>The kV changes quantity and quality: output rises roughly as kV², and raising the kV by 15% lets the mAs be halved, which lowers both dose and contrast.</li>
+<li>Lower kV raises iodine contrast, and in CT a 15% cut in kV lowers the dose by about 35% at fixed mAs.</li>
+<li>The AEC controls mAs and not kV: dense material over a selected cell raises the dose, and lung or air over it causes underexposure.</li>
+<li>The AEC backup limit is 600 mAs (60 kWs) at 51 kV and above.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl11-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li>AAPM Diagnostic Radiology Residents Physics Curriculum, December 2018 (Module 2, soft-tissue HVL); Lawrence Berkeley National Laboratory. X-ray Data Booklet, Table 1-1, Electron binding energies. https://xdb.lbl.gov/Section1/Table_1-1b.htm</li>
+<li>Kalra MK, Sodickson AD, Mayo-Smith WW. CT radiation: key concepts for gentle and wise use. RadioGraphics 2015;35(6):1706–1721. doi:10.1148/rg.2015150118</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment (AEC, linearity, reproducibility, beam limitation, field alignment, positive beam limitation). https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30, Diagnostic x-ray systems and their major components (paragraph (h)(3), technique-factor accuracy; paragraph (m), beam quality). https://www.ecfr.gov/current/title-21/section-1020.30</li>
+<li>American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (approved April 2019). https://www.aapm.org/org/policies/details.asp?id=2552; National Council on Radiation Protection and Measurements. Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography (2021). https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li>Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. https://pmc.ncbi.nlm.nih.gov/articles/PMC3908678</li>
+</ol></section>

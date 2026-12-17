@@ -1,0 +1,140 @@
+{
+ "slot": "PL67",
+ "questions": [
+  {
+   "id": "PHY30-001",
+   "kind": "calculation",
+   "topic": "STIR inversion time",
+   "stem": "At 1.5 T, fat has a T1 of about 260 ms. A STIR sequence is run with a TR much longer than the T1 of fat. Which inversion time nulls the fat signal?",
+   "options": [
+    "About 90 ms",
+    "About 130 ms",
+    "About 180 ms",
+    "About 260 ms"
+   ],
+   "answer": 2,
+   "explain": "With full recovery between repetitions, a tissue is nulled when TI = T1 × ln 2 ≈ 0.69 × 260 ≈ 180 ms. 260 ms is the T1 itself, by which time fat has already recovered to positive Mz; 130 and 90 ms come from using half or a third of T1 instead of 0.69.",
+   "ref": "s13-1-7-3-1"
+  },
+  {
+   "id": "PHY30-005",
+   "kind": "calculation",
+   "topic": "Conventional SE scan time",
+   "stem": "A conventional spin-echo sequence uses TR 2000 ms, 192 phase-encoding steps and 2 signal averages. How long does it take?",
+   "options": [
+    "About 3.2 minutes",
+    "About 6.4 minutes",
+    "About 12.8 minutes",
+    "About 25.6 minutes"
+   ],
+   "answer": 2,
+   "explain": "Conventional spin echo acquires one phase-encoding line per TR: 2 s × 192 × 2 = 768 s = 12.8 minutes. 6.4 minutes omits the second average and 25.6 minutes doubles it again. Long scan times like this are why T2-weighted imaging moved to fast spin echo.",
+   "ref": "s13-1-7-2"
+  },
+  {
+   "id": "PHY30-006",
+   "kind": "pitfall",
+   "topic": "FLAIR and finite TR",
+   "stem": "To shorten a FLAIR scan, the TR is reduced from 15,000 ms to 9000 ms. CSF T1 is about 4000 ms. What must happen to the inversion time to keep CSF nulled?",
+   "options": [
+    "It must be shortened",
+    "It must be lengthened",
+    "It can stay the same",
+    "It must be set to 0.69 × the new TR"
+   ],
+   "answer": 0,
+   "explain": "With a shorter TR, CSF has not fully recovered before the next inversion, so after inversion it starts from a smaller negative value and reaches zero sooner: TI = T1 × ln[2/(1 + e^(−TR/T1))], about 2400 ms at TR 9000 versus about 2770 ms when TR ≫ T1. Keeping the old TI would leave CSF with positive signal. The null point depends on CSF T1, not on 0.69 × TR.",
+   "ref": "s13-1-7-3"
+  },
+  {
+   "id": "PHY30-007",
+   "kind": "scenario",
+   "topic": "SE weighting",
+   "stem": "A knee spin-echo series is acquired with TR 3500 ms and TE 15 ms. Which weighting does it have?",
+   "options": [
+    "T1-weighted",
+    "T2-weighted",
+    "Proton density–weighted",
+    "T2*-weighted"
+   ],
+   "answer": 2,
+   "explain": "A long TR removes most T1 differences and a short TE removes most T2 differences, leaving proton density weighting, the high-SNR musculoskeletal workhorse. T1 weighting needs a short TR; T2 weighting needs a long TE; T2* weighting needs a gradient echo.",
+   "ref": "s13-1-7-2-2"
+  },
+  {
+   "id": "PHY30-008",
+   "kind": "pitfall",
+   "topic": "STIR after gadolinium",
+   "stem": "An enhancing soft-tissue mass is clearly seen on post-gadolinium fat-saturated T1 images but nearly disappears on a STIR series acquired afterward. What is the best explanation?",
+   "options": [
+    "Gadolinium shortened the mass's T1 toward fat's, so STIR nulled it",
+    "Gadolinium lengthened the mass's T2, so the long TE removed it",
+    "STIR depends on the fat–water frequency shift, which gadolinium alters",
+    "The STIR inversion pulse destroyed the gadolinium chelate"
+   ],
+   "answer": 0,
+   "explain": "STIR nulls anything whose T1 is near fat's, not fat specifically. Gadolinium shortens T1, so enhancing tissue can fall near the fat null point and lose signal. STIR is based on T1, not frequency, and RF pulses do not affect the chelate; STIR should not be used after contrast.",
+   "ref": "s13-1-7-3-1"
+  },
+  {
+   "id": "PHY30-009",
+   "kind": "scenario",
+   "topic": "Fat suppression near metal",
+   "stem": "A patient with a total hip arthroplasty needs fluid-sensitive, fat-suppressed images of the periprosthetic soft tissues. Which technique gives the most reliable fat suppression near the implant?",
+   "options": [
+    "Frequency-selective fat saturation",
+    "Spectral fat saturation with a higher receiver bandwidth",
+    "Spoiled gradient echo at the opposed-phase TE",
+    "STIR"
+   ],
+   "answer": 3,
+   "explain": "Metal shifts the local resonance frequency, so frequency-selective methods fail to suppress fat and may suppress water; a wider bandwidth does not fix that. STIR nulls fat by its T1, independent of frequency, so it stays uniform near metal. Gradient echo adds T2* signal loss near the implant.",
+   "ref": "s13-1-7-3-1"
+  },
+  {
+   "id": "PHY30-010",
+   "kind": "scenario",
+   "topic": "FLAIR mimics",
+   "stem": "An intubated ICU patient breathing 100% oxygen has diffuse sulcal hyperintensity on brain FLAIR. CT and CSF analysis show no hemorrhage or infection. What is the most likely cause?",
+   "options": [
+    "Incomplete CSF nulling caused by supplemental oxygen",
+    "Gadolinium that leaked into CSF from a prior scan",
+    "Subarachnoid hemorrhage below the CT detection limit",
+    "Susceptibility artifact from the endotracheal tube"
+   ],
+   "answer": 0,
+   "explain": "High inspired oxygen shortens CSF T1 so the chosen TI no longer nulls it, producing sulcal hyperintensity that mimics hemorrhage or meningitis. No contrast was described, and blood and infection were excluded. FLAIR is a spin-echo-based sequence, so a remote tube does not cause sulcal signal.",
+   "ref": "s13-1-7-3-2"
+  },
+  {
+   "id": "PHY30-013",
+   "kind": "concept",
+   "topic": "Spin echo refocusing",
+   "stem": "Why does the amplitude of a spin echo follow T2 rather than T2*?",
+   "options": [
+    "The 90° pulse removes field inhomogeneity before it acts",
+    "The 180° pulse reverses dephasing from static field differences",
+    "Spin–spin interactions are refocused by the 180° pulse",
+    "The readout gradient cancels susceptibility differences"
+   ],
+   "answer": 1,
+   "explain": "After the 180° pulse, spins in higher and lower static fields swap phase positions and come back into phase at TE, so static inhomogeneity, susceptibility and chemical shift dephasing are undone. Random spin–spin interactions are not reversible, which is the T2 decay that remains. A readout gradient reversal refocuses only its own dephasing.",
+   "ref": "s13-1-7-2"
+  },
+  {
+   "id": "PHY30-019",
+   "kind": "scenario",
+   "topic": "Balanced SSFP",
+   "stem": "A cardiac cine series shows bright blood and fluid with high SNR, but dark curved bands appear where the field is poorly shimmed. Which sequence is this?",
+   "options": [
+    "Spoiled gradient echo",
+    "Single-shot fast spin echo",
+    "Balanced steady-state free precession",
+    "Spin-echo EPI"
+   ],
+   "answer": 2,
+   "explain": "bSSFP has T2/T1 contrast, which makes blood and fluid bright with high SNR, and it shows dark banding where the field is off-resonance; it needs a short TR and a good shim. Spoiled GRE gives T1 contrast, and single-shot FSE and EPI do not produce banding.",
+   "ref": "s13-1-7-4-1"
+  }
+ ]
+}

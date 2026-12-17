@@ -1,0 +1,108 @@
+{
+  "slot": "TH07",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 32-year-old cyclist is struck by a car traveling at high speed. Sagittal-oblique reformatted CT angiography of the thoracic aorta is shown. What does the arrow indicate?",
+      "image": { "src": "6223169/bjr.20180130.g003.webp", "crop": [0, 0, 0.33, 1], "alt": "Sagittal-oblique reformatted CT angiogram of the thoracic aorta" },
+      "options": ["Intimal flap", "Ductus diverticulum", "Cardiac pulsation artifact", "Aortic spindle", "Left subclavian artery origin"],
+      "answer": 0,
+      "explain": "A thin, sharply marginated linear filling defect in the lumen at the aortic isthmus is an intimal flap, the minimal form of traumatic aortic injury. Pulsation artifact usually affects the aortic root and ascending aorta and has blurred margins without periaortic hematoma. A ductus diverticulum is a smooth outward bulge of the contour, not a defect inside the lumen.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A restrained passenger is injured in a high-speed motor vehicle collision. Sagittal CT angiography shows the lesion marked by the arrow at the aortic isthmus, with no contrast extravasation. Using an imaging-based grading of blunt thoracic aortic injury (intimal tear, large intimal flap, pseudoaneurysm, rupture), which grade is this?",
+      "image": { "src": "6223169/bjr.20180130.g006.webp", "crop": [0, 0, 0.49, 1], "alt": "Sagittal reformatted CT angiogram of the thoracic and abdominal aorta" },
+      "options": ["Grade 1", "Grade 2", "Grade 3", "Grade 4"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "A focal outpouching of contrast beyond the expected aortic contour at the isthmus is a pseudoaneurysm. Here the intima and media are disrupted and only the adventitia contains the blood, which is grade 3 and carries a risk of rupture if untreated. Grade 4 (rupture) requires a full-thickness tear with free contrast extravasation, which is absent here.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 30-year-old cyclist is hit by a car. CT angiography shows no mediastinal or periaortic hematoma. A sagittal-oblique reformat of the aortic arch is shown. What is the most likely diagnosis?",
+      "image": { "src": "6223169/bjr.20180130.g015.webp", "crop": null, "alt": "Sagittal-oblique reformatted CT angiogram of the aortic arch" },
+      "options": ["Ductus diverticulum", "Traumatic pseudoaneurysm", "Intimal flap", "Contained aortic rupture", "Penetrating atherosclerotic ulcer"],
+      "answer": 0,
+      "explain": "A smooth bulge along the inferior (lesser) curvature at the isthmus that meets the aorta at obtuse angles, with no periaortic hematoma, is a ductus diverticulum, a remnant of the ductus arteriosus. A traumatic pseudoaneurysm occurs at the same site but usually has irregular margins and acute angles, often with an intimal flap or surrounding hematoma. Because the absence of mediastinal blood does not completely exclude injury, the contour must still be examined carefully.",
+      "ref": "s13"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 65-year-old man has chest pain. He was in a high-speed motor vehicle collision 30 years ago and had no imaging at the time. Sagittal-oblique CT angiography of the aortic arch is shown. What is the most likely diagnosis?",
+      "image": { "src": "6223169/bjr.20180130.g007.webp", "crop": null, "alt": "Sagittal-oblique reformatted CT angiogram of the aortic arch" },
+      "options": ["Chronic post-traumatic pseudoaneurysm", "Acute traumatic pseudoaneurysm", "Ductus diverticulum", "Aortic spindle", "Acute type B aortic dissection"],
+      "answer": 0,
+      "explain": "A large saccular outpouching at the isthmus with dense peripheral (rim) calcification indicates a chronic pseudoaneurysm from an untreated or missed aortic injury. Chronic pseudoaneurysms often contain thrombus. The rim calcification points to chronicity and argues against an acute pseudoaneurysm. The lesion is far too large and saccular to be a ductus diverticulum.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 60-year-old man is injured in a high-speed collision. Axial CT angiography shows the finding marked by the arrows around the aortic arch; no intimal flap is obvious on the axial images. What is the next best step?",
+      "image": { "src": "6223169/bjr.20180130.g010.webp", "crop": [0, 0, 0.655, 1], "alt": "Axial contrast-enhanced CT angiogram of the chest at the level of the aortic arch" },
+      "options": ["Review sagittal-oblique multiplanar reformats of the aorta", "Report as negative for aortic injury", "Obtain a supine chest radiograph", "Repeat CT angiography in 6 weeks", "Obtain non-contrast CT of the chest"],
+      "answer": 0,
+      "explain": "The arrows mark periaortic hematoma, which blurs the fat plane and abuts the aorta. It is the key indirect sign of aortic injury and must prompt a careful search for direct signs. Subtle flaps and small pseudoaneurysms are often clearer on sagittal-oblique (left anterior oblique) reformats than on axial images, as in this patient, whose reformat showed a flap and small pseudoaneurysm. Calling the study negative because the axial images look clean is the error to avoid.",
+      "ref": "s9"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 40-year-old man fell from a height. CT angiography was abnormal, and he was taken for thoracic aortography before endovascular repair. Click the abnormality.",
+      "image": { "src": "6223169/bjr.20180130.g013.webp", "crop": [0, 0, 0.497, 1], "alt": "Digital subtraction thoracic aortogram" },
+      "spot": [0.5, 0.25, 0.67, 0.45],
+      "explain": "The contrast-filled outpouching from the proximal descending aorta just beyond the arch is a pseudoaneurysm at the aortic isthmus, the classic site of blunt aortic injury. Today angiography is mainly used during endovascular stent-graft placement, as here, rather than for diagnosis, because CT angiography has replaced it as the diagnostic test.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 45-year-old man is brought in after a high-speed motor vehicle collision. A supine portable chest radiograph is obtained during the primary survey. What do the arrowheads indicate?",
+      "image": { "src": "6223169/bjr.20180130.g001.webp", "crop": null, "alt": "Supine anteroposterior chest radiograph" },
+      "options": ["Apical extrapleural (pleural) cap", "Apical pneumothorax", "Superior sulcus tumor", "Normal clavicular companion shadow", "Right upper lobe collapse"],
+      "answer": 0,
+      "explain": "Soft-tissue density capping the lung apex is an apical cap, here blood tracking from the mediastinum into the extrapleural space. It is one of the radiographic signs that can suggest aortic injury, along with a widened mediastinum, an abnormal aortic contour and rightward deviation of the trachea or nasogastric tube. A companion shadow is a thin stripe parallel to the clavicle, not a cap of density over the apex.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old unrestrained driver has a high-speed frontal deceleration injury. At which location is a blunt thoracic aortic injury most likely to be found?",
+      "options": ["Aortic isthmus just distal to the left subclavian artery", "Aortic root at the sinotubular junction", "Mid ascending aorta", "Descending aorta at the diaphragmatic hiatus", "Origin of the brachiocephalic artery"],
+      "answer": 0,
+      "explain": "Most blunt aortic injuries occur at the isthmus, just beyond the left subclavian artery. The ligamentum arteriosum tethers the aorta there, so deceleration concentrates shear forces at that point. The aortic root and ascending aorta can be injured (for example by the water-hammer mechanism), but this is much less common among survivors who reach imaging.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 38-year-old woman has trauma CT angiography after a fall. A curvilinear low-attenuation line is seen in the aortic root and proximal ascending aorta. Its margins are blurred, and there is no periaortic or mediastinal hematoma. The isthmus is normal. What is the next best step?",
+      "options": ["ECG-gated CT angiography of the thoracic aorta", "Emergent thoracic endovascular aortic repair", "Emergent open surgical repair", "Discharge without further evaluation", "Follow-up chest radiograph in 24 hours"],
+      "answer": 0,
+      "explain": "Cardiac motion on non-gated trauma CT commonly causes a pseudo-flap in the aortic root and ascending aorta. The clues are blurred rather than sharp margins and no periaortic hematoma. When doubt remains, ECG-gated CT angiography resolves it. Treating a likely artifact with endovascular repair would be a serious error.",
+      "ref": "s13"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 33-year-old man has CT angiography after a motorcycle crash. Just distal to the isthmus, the proximal descending aorta shows a smooth, circumferential fusiform dilatation. There is no intimal flap and no periaortic hematoma. What is the most likely explanation?",
+      "options": ["Aortic spindle", "Traumatic pseudoaneurysm", "Ductus diverticulum", "Intramural hematoma", "Contained rupture"],
+      "answer": 0,
+      "explain": "The aortic spindle is a normal smooth, fusiform widening of the descending aorta just beyond the isthmus, thought to be a fetal remnant. It is distinguished from injury by its smooth margins and the absence of periaortic hematoma. A ductus diverticulum is a focal bulge on the inferior (lesser) curvature at the isthmus, not a circumferential fusiform widening.",
+      "ref": "s13"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 41-year-old man is ejected from a vehicle. Trauma CT shows several fractures. Which fracture should most increase suspicion for a coexisting blunt thoracic aortic injury?",
+      "options": ["Left first rib fracture", "Right tenth rib fracture", "Left distal radius fracture", "L4 transverse process fracture", "Right nasal bone fracture"],
+      "answer": 0,
+      "explain": "Fractures that take great force, including first or second rib, scapula, sternum and upper thoracic vertebral fractures, indicate high-energy trauma and should prompt careful assessment of the thoracic aorta. Lower rib, lumbar transverse process and distal extremity fractures are common in lower-energy mechanisms and do not carry the same association.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old woman with a nasogastric tube is in a high-speed collision. Which supine chest radiograph finding most suggests a mediastinal hematoma from aortic injury?",
+      "options": ["Deviation of the nasogastric tube to the right", "Deviation of the nasogastric tube to the left", "Elevation of the right hemidiaphragm", "Bilateral symmetric apical lung lucency", "Right paratracheal stripe of 2 mm"],
+      "answer": 0,
+      "explain": "Mediastinal hematoma around the aortic arch pushes the esophagus, and so the nasogastric tube, toward the right, together with mediastinal widening, an abnormal aortic contour and an apical cap. However, a supine AP radiograph is limited, and the chest radiograph can be normal in a minority of patients with aortic injury. Imaging should therefore go straight to CT angiography when the mechanism warrants it.",
+      "ref": "s6"
+    }
+  ]
+}

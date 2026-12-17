@@ -1,0 +1,365 @@
+{
+  "slot": "PHY24",
+  "questions": [
+    {
+      "id": "PHY24-001",
+      "kind": "calculation",
+      "topic": "CTDIvol",
+      "stem": "A physicist measures CTDI100 in the 32 cm body phantom: 10 mGy at the center and 16 mGy averaged over the peripheral holes. The clinical helical protocol uses the same settings at a pitch of 1.4. What CTDIvol should the console display?",
+      "options": [
+        "13 mGy",
+        "14 mGy",
+        "10 mGy",
+        "19.6 mGy"
+      ],
+      "answer": 2,
+      "explain": "CTDIw = ⅓(10) + ⅔(16) = 3.3 + 10.7 = 14 mGy, and CTDIvol = CTDIw / pitch = 14 / 1.4 = 10 mGy. 14 mGy forgets the pitch, 19.6 mGy multiplies by pitch instead of dividing, and 13 mGy is a simple unweighted average.",
+      "ref": "s11-4-1-1"
+    },
+    {
+      "id": "PHY24-002",
+      "kind": "regulation",
+      "topic": "Quality Control",
+      "stem": "Under the ACR CT quality control program, which test does the technologist perform every day?",
+      "options": [
+        "A water phantom scan checking CT number, noise and artifacts",
+        "A CTDIvol measurement with a pencil chamber in the body phantom",
+        "High-contrast resolution with the bar-pattern module",
+        "A review of all clinical protocols against reference levels"
+      ],
+      "answer": 0,
+      "explain": "The ACR manual assigns technologists a daily water phantom scan for water CT number, standard deviation (noise) and artifacts, plus monthly visual and display checks. Dosimetry, spatial resolution testing and protocol review belong to the annual medical physicist survey.",
+      "ref": "s11-4-4"
+    },
+    {
+      "id": "PHY24-003",
+      "kind": "calculation",
+      "topic": "Effective Dose",
+      "stem": "An abdomen–pelvis CT has a total DLP of 700 mGy·cm. Using the AAPM Report 96 adult k-factor, what is the approximate effective dose?",
+      "options": [
+        "1.5 mSv",
+        "9.8 mSv",
+        "105 mSv",
+        "10.5 mSv"
+      ],
+      "answer": 3,
+      "explain": "E ≈ k × DLP = 0.015 × 700 = 10.5 mSv. 1.5 mSv uses the head factor (0.0021), 9.8 mSv uses the chest factor (0.014), and 105 mSv misplaces the decimal.",
+      "ref": "s11-4-1-5"
+    },
+    {
+      "id": "PHY24-004",
+      "kind": "scenario",
+      "topic": "DLP",
+      "stem": "A technologist extends a chest CT from 30 cm to 45 cm to include the upper abdomen, with no other change. What happens to the dose indices?",
+      "options": [
+        "CTDIvol rises 50%; DLP is unchanged",
+        "CTDIvol is unchanged; DLP rises 50%",
+        "Both CTDIvol and DLP rise 50%",
+        "CTDIvol falls and DLP is unchanged"
+      ],
+      "answer": 1,
+      "explain": "CTDIvol is the dose index per unit length and does not depend on scan length. DLP = CTDIvol × length, so it rises in proportion to length, here by 50%.",
+      "ref": "s11-4-1-2"
+    },
+    {
+      "id": "PHY24-005",
+      "kind": "calculation",
+      "topic": "SSDE",
+      "stem": "A child with an effective diameter of 16 cm undergoes abdominal CT with a displayed CTDIvol of 5 mGy referenced to the 32 cm phantom. Using the AAPM Report 204 factor for 16 cm (2.06), what is the SSDE?",
+      "options": [
+        "2.4 mGy",
+        "5.0 mGy",
+        "10.3 mGy",
+        "7.5 mGy"
+      ],
+      "answer": 2,
+      "explain": "SSDE = f × CTDIvol(32 cm) = 2.06 × 5 = 10.3 mGy. Small patients absorb more dose than the 32 cm phantom for the same output, so f is above 1; dividing by f (2.4 mGy) is the common error.",
+      "ref": "s11-4-1-4"
+    },
+    {
+      "id": "PHY24-006",
+      "kind": "concept",
+      "topic": "Diagnostic Reference Levels",
+      "stem": "A practice finds that its median CTDIvol for routine adult abdomen–pelvis CT is above the national diagnostic reference level. What is the correct interpretation?",
+      "options": [
+        "The protocol should be reviewed for possible optimization; the DRL is not a dose limit",
+        "The scanner fails accreditation and must stop scanning",
+        "Each patient above the DRL must be reported to the state",
+        "The DRL is the median of facility doses, so half of all sites exceed it"
+      ],
+      "answer": 0,
+      "explain": "A DRL is the 75th percentile of facility median doses and acts as a trigger for protocol review, not a limit for a scanner or an individual patient. The median is the achievable dose, not the DRL.",
+      "ref": "s11-4-2"
+    },
+    {
+      "id": "PHY24-007",
+      "kind": "pitfall",
+      "topic": "CTDI Phantom Size",
+      "stem": "Two scanners run identical pediatric abdominal techniques. One displays CTDIvol 8 mGy and the other 4 mGy. What is the most likely explanation?",
+      "options": [
+        "One scanner has a failing x-ray tube",
+        "One uses tube current modulation and the other does not",
+        "The second scanner uses a higher pitch",
+        "They report CTDIvol for different phantoms, 16 cm and 32 cm"
+      ],
+      "answer": 3,
+      "explain": "The same technique gives roughly twice the CTDIvol in the 16 cm phantom as in the 32 cm phantom, and vendors differ in which phantom they use for pediatric body scans. Always check the reference phantom before comparing.",
+      "ref": "s11-4-1-1"
+    },
+    {
+      "id": "PHY24-008",
+      "kind": "calculation",
+      "topic": "Noise",
+      "stem": "A body protocol at 200 mAs gives image noise of 8 HU. If the mAs is reduced to 50 with everything else unchanged, what noise is expected?",
+      "options": [
+        "32 HU",
+        "16 HU",
+        "4 HU",
+        "11 HU"
+      ],
+      "answer": 1,
+      "explain": "Noise is proportional to 1/√mAs. Cutting mAs by a factor of 4 raises noise by √4 = 2, from 8 to 16 HU. 32 HU assumes noise scales linearly with mAs; 11 HU is the √2 change expected from halving mAs.",
+      "ref": "s11-3-2"
+    },
+    {
+      "id": "PHY24-009",
+      "kind": "calculation",
+      "topic": "Slice Thickness and Noise",
+      "stem": "A radiologist wants 1.25 mm reconstructions instead of 5 mm from a new acquisition, with the same noise as the 5 mm images. By what factor must the mAs be increased?",
+      "options": [
+        "2",
+        "√2",
+        "4",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "Noise varies as 1/√(slice thickness × mAs). Thinning slices by 4× raises noise by 2; restoring it requires 4× the photons, so 4× the mAs. A factor of 2 would leave noise √2 higher than before.",
+      "ref": "s11-3-2"
+    },
+    {
+      "id": "PHY24-010",
+      "kind": "calculation",
+      "topic": "CNR",
+      "stem": "A hypodense liver lesion is 30 HU below the parenchyma and image noise is 12 HU. If the dose is halved, what is the approximate new contrast-to-noise ratio?",
+      "options": [
+        "1.25",
+        "1.8",
+        "2.5",
+        "3.5"
+      ],
+      "answer": 1,
+      "explain": "Initial CNR = 30/12 = 2.5. Halving dose raises noise by √2 to about 17 HU, so CNR ≈ 30/17 ≈ 1.8. 1.25 assumes noise doubles; contrast does not change with mAs.",
+      "ref": "s11-3-2"
+    },
+    {
+      "id": "PHY24-011",
+      "kind": "calculation",
+      "topic": "Pixel Size",
+      "stem": "A sinus CT is reconstructed with a 36 cm display field of view and a 512 × 512 matrix. What is the pixel size?",
+      "options": [
+        "0.35 mm",
+        "0.70 mm",
+        "1.0 mm",
+        "1.4 mm"
+      ],
+      "answer": 1,
+      "explain": "Pixel size = display FOV / matrix = 360 mm / 512 ≈ 0.70 mm. A smaller field of view (for example 18 cm) would halve it, without changing dose.",
+      "ref": "s11-3-1-spatial"
+    },
+    {
+      "id": "PHY24-012",
+      "kind": "calculation",
+      "topic": "Window and Level",
+      "stem": "A study is displayed with window width 350 HU and window level 50 HU. What is the lowest CT number shown as pure white?",
+      "options": [
+        "+225 HU",
+        "+400 HU",
+        "+50 HU",
+        "+175 HU"
+      ],
+      "answer": 0,
+      "explain": "The displayed range is L − W/2 to L + W/2, here −125 to +225 HU. Anything at or above +225 HU is white; +50 HU is mid-gray at the level.",
+      "ref": "s11-3-4-1"
+    },
+    {
+      "id": "PHY24-013",
+      "kind": "scenario",
+      "topic": "Ring Artifact",
+      "stem": "Axial head CT images on a third-generation scanner show a faint circle centered on the isocenter at the same radius on every slice. What is the best first action?",
+      "options": [
+        "Increase the pitch",
+        "Switch to a sharper kernel",
+        "Ask the patient to hold still",
+        "Run a detector air calibration"
+      ],
+      "answer": 3,
+      "explain": "A ring centered on isocenter in rotate–rotate geometry means one detector element is miscalibrated or failing, so its error falls on a circle. Air calibration (or service) corrects it; motion and kernel choice do not cause rings.",
+      "ref": "s11-3-3-2"
+    },
+    {
+      "id": "PHY24-014",
+      "kind": "scenario",
+      "topic": "Windmill Artifact",
+      "stem": "A helical CT acquired at high pitch shows regularly spaced streaks radiating from dense foci, and the spoke pattern rotates on consecutive images. Which change most directly reduces it?",
+      "options": [
+        "Widen the display window",
+        "Increase the display field of view",
+        "Lower the pitch",
+        "Use a smoother kernel on the same data"
+      ],
+      "answer": 2,
+      "explain": "This is the windmill artifact from undersampling along z in multidetector helical scanning. Lower pitch, a z-flying focal spot or axial acquisition increase z sampling; display changes do not fix sampling errors.",
+      "ref": "s11-3-3-2"
+    },
+    {
+      "id": "PHY24-015",
+      "kind": "scenario",
+      "topic": "Metal Artifact",
+      "stem": "A pelvic CT in a patient with a hip prosthesis shows severe streaks across the bladder. Which change is most likely to reduce them?",
+      "options": [
+        "Lower the tube voltage to 80 kV",
+        "Reconstruct with the metal artifact reduction algorithm",
+        "Increase the display field of view",
+        "Use wider detector channels"
+      ],
+      "answer": 1,
+      "explain": "Metal streaks come from photon starvation, beam hardening, scatter and edge effects. MAR algorithms correct the corrupted projections; higher, not lower, kV and thinner channels also help. Display FOV does not change the projection data.",
+      "ref": "s11-3-3-1"
+    },
+    {
+      "id": "PHY24-016",
+      "kind": "scenario",
+      "topic": "Truncation",
+      "stem": "An obese patient is scanned with arms at the sides. The images show a bright crescent and unreliable CT numbers along the lateral edges. Using the existing raw data, what is the best option?",
+      "options": [
+        "Increase the display FOV from 40 to 50 cm",
+        "Apply a sharper reconstruction kernel",
+        "Widen the window",
+        "Use the extended-FOV reconstruction"
+      ],
+      "answer": 3,
+      "explain": "Tissue outside the 50 cm scan field attenuates some projections but is not reconstructed, causing truncation artifact. Extended-FOV reconstruction estimates the missing data; changing the display FOV within the scan field does not help. Arms up and centering prevent it next time.",
+      "ref": "s11-3-3-1"
+    },
+    {
+      "id": "PHY24-017",
+      "kind": "scenario",
+      "topic": "Beam Hardening",
+      "stem": "A noncontrast head CT shows a dark horizontal band across the posterior fossa between the petrous bones. Which adjustment moves the artifact out of the posterior fossa?",
+      "options": [
+        "Angle the gantry or flex the neck so the scan plane avoids the petrous bones",
+        "Reduce tube current to lower noise",
+        "Use a thicker reconstruction",
+        "Lower the kV to 80"
+      ],
+      "answer": 0,
+      "explain": "The band is beam hardening: rays crossing both dense petrous bones are hardened most. Because the streaks follow the scan plane, gantry tilt or neck flexion moves them away. Higher, not lower, kV is the voltage remedy for beam hardening.",
+      "ref": "s11-3-3-1"
+    },
+    {
+      "id": "PHY24-018",
+      "kind": "scenario",
+      "topic": "Blooming",
+      "stem": "On coronary CT angiography a heavily calcified segment appears to occlude most of the lumen. Which display change best shows the true size of the calcification?",
+      "options": [
+        "Narrow the window to increase contrast",
+        "Widen the window and raise the level",
+        "Switch to a smoother kernel",
+        "Reconstruct thicker sections"
+      ],
+      "answer": 1,
+      "explain": "Calcium saturated by a narrow window appears larger than it is (blooming). A wider, higher window, sharper kernel and thinner sections reduce it; a smoother kernel and thick sections make blooming worse.",
+      "ref": "s11-3-4-1"
+    },
+    {
+      "id": "PHY24-019",
+      "kind": "pitfall",
+      "topic": "Effective Dose",
+      "stem": "A 35-year-old woman asks about her abdomen–pelvis CT, which had an estimated effective dose of 9 mSv. Which statement is most appropriate?",
+      "options": [
+        "Each of her organs received a dose of about 9 mGy",
+        "Her SSDE should be multiplied by a k-factor instead",
+        "It is a reference-person estimate, about 3 years of background",
+        "Her lifetime cancer risk follows precisely from this number"
+      ],
+      "answer": 2,
+      "explain": "Effective dose describes a reference person averaged over age and sex, with uncertainty around ±40% even for a standard patient, so it is not her personal risk. It is useful as an order of magnitude: 9 mSv is about three years of U.S. natural background (about 3.1 mSv a year). Organ doses vary widely and k-factors apply to DLP, not SSDE.",
+      "ref": "s11-4-1-5"
+    },
+    {
+      "id": "PHY24-020",
+      "kind": "regulation",
+      "topic": "ACR Accreditation",
+      "stem": "During ACR accreditation testing, a scanner's adult head protocol measures CTDIvol 78 mGy in the 16 cm phantom. What is the result?",
+      "options": [
+        "It fails accreditation because it exceeds 75 mGy",
+        "It must be reported to the FDA as an overexposure",
+        "It passes, and no review is expected below 80 mGy",
+        "It passes, but exceeding 75 mGy calls for physicist review"
+      ],
+      "answer": 3,
+      "explain": "For adult head the ACR reference level is 75 mGy and the pass/fail value is 80 mGy. 78 mGy passes, but because it is above the reference level the ACR expects the protocol to be reviewed with a medical physicist.",
+      "ref": "s11-4-6-1"
+    },
+    {
+      "id": "PHY24-021",
+      "kind": "regulation",
+      "topic": "Dose Check",
+      "stem": "Before a repeat CT perfusion acquisition, the scanner warns that the accumulated CTDIvol at the scan location will exceed 1000 mGy. What does NEMA XR 25 Dose Check require to continue?",
+      "options": [
+        "The operator enters a name, and the event is logged",
+        "The operator clicks to confirm, and nothing is recorded",
+        "A medical physicist must approve the scan on site",
+        "The scanner blocks any further scanning at that location"
+      ],
+      "answer": 0,
+      "explain": "An alert value applies to cumulative CTDIvol at a location; the suggested 1000 mGy is about half the dose for transient erythema. The operator may proceed after entering a name (optionally a password), and the event is logged. A simple confirmation is the behavior of a per-series notification value, and Dose Check never blocks the scan or requires a physicist.",
+      "ref": "s11-4-5"
+    },
+    {
+      "id": "PHY24-022",
+      "kind": "regulation",
+      "topic": "The Joint Commission",
+      "stem": "Under Joint Commission requirements, the annual physicist evaluation of a CT scanner must verify that measured CTDIvol agrees with the displayed value within what tolerance?",
+      "options": [
+        "5%",
+        "10%",
+        "20%",
+        "50%"
+      ],
+      "answer": 2,
+      "explain": "TJC requires the physicist to measure CTDIvol at least annually for adult brain, adult abdomen, pediatric brain and pediatric abdomen protocols and verify each is within 20% of the displayed value. TJC also requires a dose index to be recorded for every CT exam.",
+      "ref": "s11-4-6-2"
+    },
+    {
+      "id": "PHY24-023",
+      "kind": "calculation",
+      "topic": "Temporal Resolution",
+      "stem": "A dual-source scanner rotates in 0.30 s and uses data from a quarter rotation of each tube for cardiac imaging. What is its approximate temporal resolution?",
+      "options": [
+        "300 ms",
+        "150 ms",
+        "38 ms",
+        "75 ms"
+      ],
+      "answer": 3,
+      "explain": "A dual-source scanner needs about a quarter rotation: 0.30 s / 4 ≈ 75 ms. A single-source scanner needs a little over half a rotation, about 150 ms. 300 ms is the full rotation time.",
+      "ref": "s11-3-1-temporal"
+    },
+    {
+      "id": "PHY24-024",
+      "kind": "scenario",
+      "topic": "Multi-planar Reconstruction",
+      "stem": "Coronal reformats built from 5 mm contiguous axial images show jagged, step-like edges along the diaphragm. What is the best fix?",
+      "options": [
+        "Build the reformats from thin, overlapping axial reconstructions",
+        "Increase the tube current and rescan",
+        "Narrow the window width",
+        "Increase the pitch"
+      ],
+      "answer": 0,
+      "explain": "Stair-step artifact comes from thick, non-overlapping source images. Thin sections with an interval about half the thickness give near-isotropic voxels and smooth reformats from the same raw data, without rescanning.",
+      "ref": "s11-3-4-2"
+    }
+  ]
+}

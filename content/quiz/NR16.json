@@ -1,0 +1,131 @@
+{
+  "slot": "NR16",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 71-year-old woman has progressive bilateral leg pain and heaviness when walking that improve when she sits down. Axial T2-weighted MRI at L4–5 is shown. What is the most likely cause of the canal narrowing?",
+      "image": { "src": "7966535/zj49990926960006.webp", "crop": [0, 0, 0.375, 0.465], "alt": "Axial T2-weighted MRI of the lumbar spine" },
+      "options": ["Facet joint synovial cysts", "Sequestered disk fragments", "Epidural abscess", "Nerve sheath tumors", "Epidural hematoma"],
+      "answer": 0,
+      "explain": "Round, T2-hyperintense lesions with dark walls arising posterolaterally from degenerated facet joints and compressing the thecal sac are synovial cysts, typically at L4–5 and associated with facet arthropathy. They can cause neurogenic claudication or radicular symptoms depending on their size and location. Sequestered disk fragments sit anterior or anterolateral in the canal near the disk and are usually T2 hypointense rather than cystic.",
+      "ref": "s6"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 71-year-old woman has neurogenic claudication. Sagittal T2-weighted MRI of the lumbar spine is shown. Click the lesion responsible for the canal stenosis.",
+      "image": { "src": "7966535/zj49990926960006.webp", "crop": [0.757, 0, 1, 0.465], "alt": "Sagittal T2-weighted MRI of the lumbar spine" },
+      "spot": [0.4, 0.55, 0.68, 0.72],
+      "explain": "A rounded cystic lesion in the posterior epidural space at L4–5 indents the thecal sac from behind: a facet synovial cyst. Its posterior position, next to the facet joint rather than the disk, is the key to distinguishing it from a disk extrusion. Synovial cysts communicate with the facet joint, which is why they can be treated percutaneously through the joint.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old man with chronic axial low back pain undergoes an image-guided right L4–5 facet procedure with the patient prone. Axial CT after contrast injection through the needle is shown (patient's right is on the image right). Which finding is shown?",
+      "image": { "src": "7966535/zj49990926960003.webp", "crop": [0.51, 0, 1, 1], "alt": "Axial CT of the lumbar spine during a needle procedure, patient prone" },
+      "options": ["Intra-articular contrast with epidural extension", "Intravascular contrast opacifying the epidural veins", "Intradiscal contrast within the nucleus", "Intrathecal contrast layering in the thecal sac", "Contrast confined to the paraspinal muscle"],
+      "answer": 0,
+      "explain": "Contrast outlines the right L4–5 facet joint, confirming intra-articular needle placement, and with continued injection it has extended into the posterior epidural space. Facet joints communicate with the epidural space and with synovial cysts, which is the basis for rupturing a synovial cyst by forceful intra-articular injection. Intrathecal contrast would layer dependently within the thecal sac rather than forming a focal posterior collection next to the joint.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 62-year-old woman with facet-mediated low back pain undergoes a percutaneous lumbar procedure under fluoroscopy. A frontal projection is shown. At which anatomic landmark are the cannula tips positioned?",
+      "image": { "src": "7966535/zj49990926960004.webp", "crop": [0, 0, 0.33, 0.545], "alt": "Frontal fluoroscopic image of the lumbar spine with needles in place, patient prone" },
+      "options": ["Junction of the superior articular and transverse processes", "Center of the pedicle", "Posterior intervertebral disk margin", "Tip of the spinous process", "Inferior aspect of the neural foramen"],
+      "answer": 0,
+      "explain": "For lumbar medial branch blocks and radiofrequency ablation, the needle tip is placed at the junction of the superior articular process and the transverse process (the base of the superior articular process), where the medial branch runs toward the mamilloaccessory ligament. This is the same target used for the diagnostic block, so a positive block can be followed by ablation at the same site. The foramen is avoided because the ventral ramus and nerve root lie there.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 54-year-old woman with prior cervical disk replacements has chronic nonradicular neck pain. Needles are placed under fluoroscopy at the midpoint of the lateral margins of the articular pillars, and a tiny volume of lidocaine is injected at each level. Frontal projection is shown. Which nerve structure is being targeted?",
+      "image": { "src": "7966535/zj49990926960001.webp", "crop": [0, 0, 0.49, 1], "alt": "Frontal fluoroscopic image of the cervical spine with needles in place, patient prone" },
+      "options": ["Medial branches of the dorsal rami", "Cervical dorsal root ganglia", "Ventral rami of the cervical nerves", "Sinuvertebral nerves", "Cervical sympathetic chain"],
+      "answer": 0,
+      "explain": "In the cervical spine the medial branch of the dorsal ramus wraps around the waist of the articular pillar, so the target for a medial branch block is the midpoint of the lateral margin of the pillar. A small volume of anesthetic keeps the block selective, and the patient is reassessed about 20 minutes later. The ventral ramus and dorsal root ganglion lie more anteriorly in the foramen, and the sinuvertebral nerve supplies the disk rather than the facet.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 66-year-old man has a large left L4–5 facet synovial cyst causing radicular pain and neurogenic claudication. A planning CT for percutaneous cyst rupture is shown. Large overhanging osteophytes prevent a safe needle path into the left facet joint. What is the best next step?",
+      "image": { "src": "7966535/zj49990926960005.webp", "crop": [0.51, 0, 1, 0.49], "alt": "Axial CT of the lumbar spine with a skin marker grid, patient prone" },
+      "options": ["Direct cyst puncture via a CT-guided sublaminar approach", "Fluoroscopic transforaminal epidural steroid injection", "Medial branch radiofrequency ablation at L4–5", "CT-guided L4–5 intradiscal steroid injection", "Repeat MRI in 6 months"],
+      "answer": 0,
+      "explain": "When osteophytes block access to the joint, the cyst can be punctured directly through a sublaminar approach under CT guidance, followed by rapid injection until epidural spread of contrast confirms rupture. CT is preferred over fluoroscopy for these procedures because of the accompanying severe facet osteoarthritis. Medial branch ablation treats facet-mediated axial pain but does nothing to decompress the cyst causing radicular symptoms.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 49-year-old woman has chronic nonradicular neck pain with tenderness over the upper cervical facets. Under fluoroscopy, a 22-gauge spinal needle has been advanced into the right C2–3 facet joint (lateral projection shown). What should be done before the steroid and anesthetic are injected?",
+      "image": { "src": "7966535/zj49990926960002.webp", "crop": [0, 0, 0.325, 1], "alt": "Lateral fluoroscopic image of the cervical spine with a needle in place" },
+      "options": ["Inject a small test volume of contrast", "Advance the needle to the anterior joint margin", "Inject a large air bolus to distend the joint", "Obtain an MRI to confirm needle position", "Perform sensory stimulation at 50 Hz"],
+      "answer": 0,
+      "explain": "A small test volume of contrast (about 0.2 mL) confirms intra-articular placement and excludes vascular uptake before steroid is injected, which matters in the cervical spine because of the vertebral artery and the risk of embolic injury. An iodinated contrast agent approved for intrathecal use, such as iohexol, is chosen as a safety precaution. Sensory and motor stimulation is part of radiofrequency ablation, not intra-articular injection.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A patient's pain is localized to the right L4–5 facet joint. Why must a diagnostic block target more than one medial branch to anesthetize this single joint?",
+      "options": ["Each facet joint is innervated from two spinal levels", "The joint capsule receives sympathetic innervation", "Medial branches cross the midline to the opposite side", "The ventral ramus supplies the anterior capsule", "The sinuvertebral nerve supplies the joint capsule"],
+      "answer": 0,
+      "explain": "Each facet joint receives innervation from at least two spinal levels: the medial branch at the level of the joint and a branch from the adjacent level. Blocking or ablating a single joint therefore requires treating two medial branches. This overlapping supply also explains why facet pain maps overlap several dermatomes and why multiple joints, often bilateral, are commonly involved.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man has chronic low back pain radiating to the right buttock and posterolateral thigh, but not below the knee. Which clinical feature most suggests that the facet joints are the pain generator?",
+      "options": ["Pain worse with extension and eased by flexion", "Pain worse with sitting and eased by standing", "Pain with straight leg raising below 45 degrees", "Dermatomal numbness of the lateral foot", "Pain worse with coughing and sneezing"],
+      "answer": 0,
+      "explain": "Facet syndrome typically produces axial low back pain with nondermatomal referral to the buttock or posterolateral thigh that worsens with extension (which loads the facets) and improves with flexion; it is often worse after immobility and better with movement. A positive straight leg raise, dermatomal sensory loss, and pain with coughing or sneezing point to nerve root irritation from disk herniation instead. Sitting intolerance is more typical of discogenic pain.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 67-year-old woman with chronic axial low back pain has severe bilateral L4–5 and L5–S1 facet arthropathy on MRI. What is the most appropriate way to interpret this finding?",
+      "options": ["It does not reliably predict which joints cause pain", "It confirms the facets as the pain generator", "Its severity predicts the severity of her pain", "It excludes a discogenic cause of pain", "It indicates immediate need for facet fusion"],
+      "answer": 0,
+      "explain": "Facet degeneration is very common with age, and the severity of imaging findings correlates poorly with the presence or severity of symptoms, so arthropathy alone does not identify the pain source. Imaging is most valuable for excluding other causes such as infection, tumor, compression fracture, disk disease, or a synovial cyst that would need a different treatment. The facet joint is best confirmed as the pain generator with image-guided diagnostic medial branch blocks.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 55-year-old man has 6 months of nonradicular axial low back pain despite physical therapy and analgesics. MRI shows only degenerative facet changes. Which test is best supported for confirming the facet joints as the pain source before ablation?",
+      "options": ["Diagnostic medial branch blocks", "Provocative lumbar discography", "Technetium-99m bone scan", "Flexion-extension radiographs", "Selective nerve root block"],
+      "answer": 0,
+      "explain": "Image-guided diagnostic medial branch blocks have the strongest evidence for isolating the facet joint as a pain generator, and response to them predicts treatment outcome. Because false-positive blocks occur, comparative or placebo-controlled blocks are advocated by some before ablation. Discography evaluates discogenic pain, and a selective nerve root block evaluates radicular pain.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 59-year-old woman with chronic facet-mediated low back pain receives fluoroscopically guided L3 and L4 medial branch blocks. Which response best supports proceeding to medial branch radiofrequency ablation?",
+      "options": ["At least 50% pain relief after the block", "Reproduction of her pain during needle placement", "Pain relief that begins 2 weeks after the block", "Any improvement in pain after the block", "Relief limited to radiating leg symptoms"],
+      "answer": 0,
+      "explain": "Radiofrequency ablation of the medial branches is considered when the patient reports at least 50% pain relief after anesthetic medial branch blocks, assessed shortly after the block when the anesthetic is active. Delayed relief weeks later does not reflect the anesthetic effect. Relief of leg symptoms alone suggests a radicular source rather than facet-mediated pain.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man with prior posterior lumbar fusion with pedicle screws and bone graft has persistent axial pain localized to the facet joint adjacent to the fusion. Medial branch access is blocked by the hardware and graft. Which image-guided treatment is most appropriate?",
+      "options": ["Intra-articular facet steroid injection", "Medial branch radiofrequency ablation", "Percutaneous transfacet allograft fixation", "Interlaminar epidural blood patch", "Vertebral augmentation"],
+      "answer": 0,
+      "explain": "Intra-articular facet steroid injection is a reasonable option in patients with prior posterior fusion when hardware or bone graft limits access to both medial branches that supply the joint. It is otherwise generally reserved for patients who cannot have or refuse radiofrequency ablation and who obtain sustained relief. Percutaneous facet fixation is an emerging procedure with insufficient outcome data.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A steroid is being chosen for a cervical medial branch radiofrequency ablation. Why do many operators prefer dexamethasone in the cervical and thoracic spine?",
+      "options": ["It is nonparticulate, lowering embolic risk", "It has the longest duration of action", "It is the only steroid compatible with lidocaine", "It does not affect blood glucose levels", "It improves the conduction of radiofrequency energy"],
+      "answer": 0,
+      "explain": "Particulate steroids such as methylprednisolone and triamcinolone can cause embolic infarction if inadvertently injected into an artery, a particular concern in the cervical spine near the vertebral and radicular arteries. Dexamethasone is nonparticulate, so it is favored in the cervical and thoracic regions. All steroids, including dexamethasone, raise blood glucose, so the total annual steroid dose matters especially in insulin-dependent diabetics.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 70-year-old man has chronic axial low back pain. Which finding on lumbar spine CT is a sign of facet joint degeneration?",
+      "options": ["Gas within the facet joint", "Bilateral pars interarticularis defects", "Posterior vertebral body scalloping", "Smooth expansion of the neural foramen", "Separated fragment at a vertebral body corner"],
+      "answer": 0,
+      "explain": "CT is more sensitive than radiographs for facet degeneration and shows osteophytes, hypertrophy of the articular processes, joint space narrowing from cartilage thinning, capsular calcification, and intra-articular gas (vacuum phenomenon). Pars defects indicate spondylolysis, and a separated corner fragment is a limbus vertebra, neither of which is facet arthropathy. On radiographs the facets are best seen on oblique projections, which avoid superimposed structures.",
+      "ref": "s2"
+    }
+  ]
+}

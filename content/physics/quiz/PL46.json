@@ -1,0 +1,125 @@
+{
+ "slot": "PL46",
+ "questions": [
+  {
+   "id": "PHY21-009",
+   "kind": "regulation",
+   "topic": "Dose Rate Limits",
+   "stem": "Under the FDA standard, what is the maximum air kerma rate allowed in normal fluoroscopy on a unit with automatic exposure rate control?",
+   "options": [
+    "44 mGy/min",
+    "176 mGy/min",
+    "10 mGy/min",
+    "88 mGy/min"
+   ],
+   "answer": 3,
+   "explain": "21 CFR 1020.32 limits normal-mode fluoroscopy with AERC to 88 mGy/min (10 R/min). 176 mGy/min applies only with high-level control, 44 mGy/min to units without AERC, and 10 is the limit in R/min, not mGy/min.",
+   "ref": "s10-4-4-1"
+  },
+  {
+   "id": "PHY21-010",
+   "kind": "pitfall",
+   "topic": "Dose Rate Limits",
+   "stem": "During an annual survey the physicist measures 400 mGy/min at the compliance point during a recorded DSA run. What is the correct conclusion?",
+   "options": [
+    "The unit violates the 88 mGy/min normal-mode limit",
+    "The run is acceptable only if a continuous audible signal sounded",
+    "Recorded acquisitions are exempt from the fluoroscopic rate limits",
+    "The unit violates the 176 mGy/min high-level limit"
+   ],
+   "answer": 2,
+   "explain": "The FDA air kerma rate limits apply to fluoroscopy, not to images recorded for later viewing such as cine and DSA, which are exempt. Comparing the run with 88 or 176 mGy/min misapplies those limits; the continuous audible signal belongs to high-level fluoroscopy.",
+   "ref": "s10-4-4-1"
+  },
+  {
+   "id": "PHY21-011",
+   "kind": "regulation",
+   "topic": "Audible Alarms",
+   "stem": "During a long ERCP on a fluoroscope built in 2015, an audible signal sounds briefly. What does it indicate?",
+   "options": [
+    "The air kerma rate has exceeded 88 mGy/min",
+    "Another 5 minutes of fluoroscopy beam-on time has accumulated",
+    "The reference air kerma has reached 3 Gy",
+    "High-level control has been activated"
+   ],
+   "answer": 1,
+   "explain": "Fluoroscopes built since June 2006 must display fluoroscopy time and sound a signal after each 5 minutes of beam-on time; it is a reminder, not a dose limit. The unit cannot exceed 88 mGy/min in normal mode, the 3 Gy notification is a staff protocol, and high-level control sounds continuously while active.",
+   "ref": "s10-4-4-2"
+  },
+  {
+   "id": "PHY21-012",
+   "kind": "pitfall",
+   "topic": "Beam-On Time",
+   "stem": "A hospital's quality program flags high-dose interventional cases using fluoroscopy time alone. What is the main weakness of this approach?",
+   "options": [
+    "Fluoroscopy time is no longer displayed on modern equipment",
+    "It counts acquisition frames twice and so overstates dose",
+    "It depends on distance from the source, as air kerma does",
+    "It ignores dose rate, patient size, magnification and acquisition runs"
+   ],
+   "answer": 3,
+   "explain": "Fluoroscopy time is easy to record but is the poorest dose predictor: the same minutes can deliver very different doses, and acquisition runs, often the larger share, are not counted at all. The FDA requires the time display, and time has no distance dependence.",
+   "ref": "s10-4-5-5"
+  },
+  {
+   "id": "PHY21-013",
+   "kind": "concept",
+   "topic": "Interventional Reference Point",
+   "stem": "For an isocentric C-arm, where is the reference air kerma (Ka,r) shown on the console defined?",
+   "options": [
+    "At the isocentre, the point the C-arm rotates about",
+    "15 cm from the isocentre toward the x-ray tube",
+    "30 cm from the image receptor input surface",
+    "1 cm above the tabletop on the central ray"
+   ],
+   "answer": 1,
+   "explain": "The interventional reference point lies on the central ray 15 cm from the isocentre toward the source, approximating the entrance skin of an average patient. 30 cm from the receptor and 1 cm above the tabletop are compliance points for measuring the maximum air kerma rate, not the IRP.",
+   "ref": "s10-4-4-4"
+  },
+  {
+   "id": "PHY21-015",
+   "kind": "calculation",
+   "topic": "Kerma-Area Product",
+   "stem": "A procedure ends with a KAP of 200 Gy·cm². Assume a single fixed projection with a 10 × 10 cm field at the skin and ignore table attenuation and backscatter. What is the skin air kerma?",
+   "options": [
+    "0.2 Gy",
+    "1.0 Gy",
+    "20 Gy",
+    "2.0 Gy"
+   ],
+   "answer": 3,
+   "explain": "KAP is air kerma × field area, so air kerma = 200 Gy·cm² ÷ 100 cm² = 2.0 Gy. The same KAP through a 20 × 20 cm field would give only 0.5 Gy, which is why KAP alone says nothing about peak skin dose. 0.2 and 20 Gy are factor-of-ten slips.",
+   "ref": "s10-4-5-3"
+  },
+  {
+   "id": "PHY21-016",
+   "kind": "concept",
+   "topic": "Kerma-Area Product",
+   "stem": "Which displayed metric best tracks the total radiation energy delivered to the patient, and so the stochastic risk and the scatter reaching staff?",
+   "options": [
+    "Reference air kerma (Ka,r)",
+    "Fluoroscopy time",
+    "Kerma-area product (KAP)",
+    "Peak skin dose"
+   ],
+   "answer": 2,
+   "explain": "KAP integrates air kerma over the field area, so it scales with the energy entering the patient and correlates with effective dose and staff scatter. Ka,r and peak skin dose are skin-injury indicators, and fluoroscopy time ignores dose rate and runs.",
+   "ref": "s10-4-5-3"
+  },
+  {
+   "id": "PHY21-017",
+   "kind": "calculation",
+   "topic": "Entrance Air Kerma",
+   "stem": "At the end of a single-projection procedure Ka,r is 2.0 Gy, and the skin lies exactly at the reference point. Table and pad transmit 80% of the beam, the backscatter factor is 1.3 and the air-to-tissue factor is 1.06. What is the estimated skin dose?",
+   "options": [
+    "2.0 Gy",
+    "1.6 Gy",
+    "2.2 Gy",
+    "2.8 Gy"
+   ],
+   "answer": 2,
+   "explain": "Skin dose = 2.0 × 0.8 × 1.3 × 1.06 ≈ 2.2 Gy. 1.6 Gy applies only the table loss; 2.8 Gy adds backscatter and the tissue factor but forgets the table; 2.0 Gy treats Ka,r as skin dose.",
+   "ref": "s10-4-5-2"
+  }
+ ]
+}

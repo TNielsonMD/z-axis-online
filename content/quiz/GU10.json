@@ -1,0 +1,89 @@
+{
+  "slot": "GU10",
+  "questions": [
+    {
+      "kind": "hotspot",
+      "stem": "A 74-year-old man with a long smoking history presents with painless gross hematuria. Contrast-enhanced axial CT of the abdomen is shown. Click the abnormality.",
+      "image": { "src": "7545735/rb-53-05-0345-g02.webp", "crop": [0, 0, 0.335, 1], "alt": "Axial contrast-enhanced CT of the abdomen" },
+      "spot": [0.21, 0.46, 0.39, 0.68],
+      "explain": "The right kidney contains an ill-defined, hypoattenuating infiltrative lesion centered on the mid-kidney collecting system, compared with the normally enhancing left kidney with contrast in its pelvis. Urothelial carcinoma of the renal pelvis tends to infiltrate from the collecting system into the parenchyma while preserving the kidney's overall shape, unlike renal cell carcinoma, which usually arises in the cortex and bulges the contour. Biopsy in this case confirmed invasive urothelial carcinoma.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old man has painless gross hematuria. Transabdominal ultrasound of the distended bladder is obtained during a procedure; the arrow marks a needle placed next to an irregular soft-tissue lesion projecting from the bladder wall. What is the most likely diagnosis of the lesion?",
+      "image": { "src": "7545735/rb-53-05-0345-g01.webp", "crop": [0, 0, 0.335, 1], "alt": "Transabdominal ultrasound of the urinary bladder" },
+      "options": ["Urothelial carcinoma", "Bladder calculus", "Ureterocele", "Bladder diverticulum", "Normal ureteral jet"],
+      "answer": 0,
+      "explain": "An irregular, fixed, vegetating soft-tissue lesion arising from the bladder wall in an older patient with painless hematuria is urothelial carcinoma until proven otherwise; ultrasound-guided biopsy here confirmed invasive urothelial carcinoma. A calculus would be echogenic with posterior acoustic shadowing and would move with position, and a ureterocele is a thin-walled cystic outpouching at the ureteral orifice. Ultrasound offers real-time, radiation-free guidance that lets the operator aim at the solid part of the lesion.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old woman has right flank pain and hydronephrosis. Antegrade pyelography through a nephrostomy is shown. What does the arrow indicate?",
+      "image": { "src": "7545735/rb-53-05-0345-g04.webp", "crop": [0, 0, 0.3, 1], "alt": "Antegrade pyelogram of the right kidney, frontal fluoroscopic image" },
+      "options": ["Irregular stenosis of the proximal ureter", "Obstructing ureteral calculus", "Normal ureteropelvic junction", "Retrocaval course of the ureter", "Ureteral peristaltic contraction"],
+      "answer": 0,
+      "explain": "The arrow marks a short segment of narrowing of the proximal ureter with irregular walls and upstream dilation of the renal pelvis and calyces. An irregular ureteral stricture raises concern for urothelial carcinoma, but it is not specific, so tissue is needed. A calculus would appear as a smooth filling defect, often with a meniscus, rather than mural irregularity, and a peristaltic contraction would not be fixed or cause proximal dilation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "Same patient: coronal contrast-enhanced CT maximum-intensity projection obtained before percutaneous biopsy of the right ureteral lesion. Which device is shown?",
+      "image": { "src": "7545735/rb-53-05-0345-g04.webp", "crop": [0.305, 0, 0.618, 1], "alt": "Coronal contrast-enhanced CT of the abdomen and pelvis, maximum-intensity projection" },
+      "options": ["Double-J ureteral stent", "Nephroureteral catheter with external drainage", "Percutaneous nephrostomy tube", "Inferior vena cava filter", "Ventriculoperitoneal shunt catheter"],
+      "answer": 0,
+      "explain": "The tube curls in the renal pelvis and again in the bladder with no external component, the configuration of an internal double-J ureteral stent. Before a percutaneous ureteral biopsy, a double-J stent (placed percutaneously if not already present) maintains drainage and protects the ureter during needle passage. A nephrostomy tube would exit through the flank skin and would not reach the bladder.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 66-year-old man has right hydronephrosis from a distal ureteral obstruction. Ureteroscopic biopsy was unsuccessful. Through a percutaneous antegrade approach, a hydrophilic guidewire has been passed across the obstruction into the bladder, as shown. What is the next best step to obtain a tissue diagnosis?",
+      "image": { "src": "7545735/rb-53-05-0345-g03.webp", "crop": [0, 0, 0.33, 1], "alt": "Antegrade fluoroscopic study of the right ureter" },
+      "options": ["Fluoroscopy-guided forceps biopsy through a sheath over the wire", "Remove the wire and repeat CT urography in 3 months", "Urine cytology alone", "Ultrasound-guided transabdominal biopsy of the kidney", "Balloon dilation of the stricture without biopsy"],
+      "answer": 0,
+      "explain": "Once the lesion has been crossed, a sheath can be advanced over the guidewire to the stenosis and forceps used to sample it under fluoroscopy, while the wire stays in place to preserve access for stenting or drainage. This technique, borrowed from biliary interventions, provides histology when ureteroscopy fails. Dilating without sampling or delaying with repeat imaging leaves a possible malignancy undiagnosed, and cytology alone has limited sensitivity, especially for low-grade tumors.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man has a 1.5 cm filling defect in the left renal pelvis on CT urography. He is otherwise healthy and has no contraindication to anesthesia. What is the most appropriate method of obtaining tissue?",
+      "options": ["Ureteroscopic biopsy", "CT-guided percutaneous biopsy", "Ultrasound-guided percutaneous biopsy", "Fluoroscopy-guided forceps biopsy", "Diagnostic nephroureterectomy without biopsy"],
+      "answer": 0,
+      "explain": "Ureteroscopy is the standard approach for sampling upper urinary tract lesions because it allows direct visualization of endoluminal tumors. Percutaneous image-guided biopsy is reserved for selected cases: lesions that cannot be reached ureteroscopically, predominantly exophytic non-endoluminal tumors, inconclusive prior samples, or patients too high-risk for ureteroscopy. Tissue matters because grade and stage determine whether kidney-sparing endoscopic treatment is an option.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 71-year-old man who underwent cystectomy with an ileal conduit has a new enhancing soft-tissue mass in the mid left ureter. Retrograde ureteroscopic access through the conduit fails. Clinical suspicion for malignancy is high. What is the most appropriate next step to obtain tissue?",
+      "options": ["CT-guided percutaneous biopsy", "Repeat CT in 6 months", "Urine cytology from the conduit", "Left nephroureterectomy without tissue diagnosis", "Retrograde pyelography through the conduit"],
+      "answer": 0,
+      "explain": "CT-guided percutaneous biopsy is a useful alternative for ureteral and collecting system lesions in challenging situations, including ileal conduit diversions, unfavorable anatomy, failed ureteroscopic access, or a non-diagnostic ureteroscopic biopsy with high suspicion. CT shows the lesion and surrounding bowel and vessels clearly, which ultrasound may not. Waiting or relying on cytology delays the diagnosis of a likely recurrence.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "Before a CT-guided coaxial needle biopsy of a suspected urothelial tumor in the renal collecting system, intravenous contrast is given and the planning scan is timed to a delayed phase. What is the main purpose of this timing?",
+      "options": ["Opacify the collecting system to outline the lesion", "Maximize arterial enhancement of the tumor", "Show peak corticomedullary differentiation", "Reduce streak artifact from the needle", "Lower the radiation dose of the planning scan"],
+      "answer": 0,
+      "explain": "In the excretory (delayed) phase, contrast fills the calyces, pelvis and ureter, so an urothelial lesion stands out as a filling defect or wall thickening against dense urine and the needle can be aimed at it precisely. Urothelial tumors are relatively hypovascular, so an arterial or corticomedullary phase adds little for targeting. Timing does not reduce needle artifact or dose.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 58-year-old woman has an irregular proximal ureteral stricture with focal ureteral wall thickening on CT, highly suspicious for urothelial carcinoma. Percutaneous CT-guided biopsy is performed. Which lesion can mimic urothelial carcinoma in this setting and is a reason to obtain tissue before radical surgery?",
+      "options": ["Inflammatory pseudotumor of the ureter", "Ureteral duplication", "Retrocaval ureter", "Ureteropelvic junction obstruction from a crossing vessel", "Simple renal cyst"],
+      "answer": 0,
+      "explain": "Inflammatory pseudotumor can produce irregular ureteral narrowing and wall thickening that is indistinguishable from urothelial carcinoma on imaging; in such a case the biopsy spared the patient a nephroureterectomy. Retrocaval ureter and a crossing vessel cause smooth extrinsic narrowing in a characteristic location, not mural irregularity. This is why histologic confirmation is sought before radical surgery.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 68-year-old woman with a normal contralateral kidney is diagnosed with urothelial carcinoma of the renal pelvis. What is the gold-standard treatment?",
+      "options": ["Radical nephroureterectomy", "Partial nephrectomy", "Percutaneous thermal ablation", "Intravesical BCG therapy", "External beam radiation alone"],
+      "answer": 0,
+      "explain": "Radical surgery (nephroureterectomy with removal of the ipsilateral ureter and a bladder cuff) remains the gold standard for upper tract urothelial carcinoma. Endoscopic kidney-sparing treatment can give good results in carefully selected low-risk tumors, even when the other kidney is normal, which is why an adequate tissue sample for grading is so important. Partial nephrectomy, the approach for small renal cell carcinomas, leaves the ureter behind at risk for downstream recurrence.",
+      "ref": "s1"
+    }
+  ]
+}

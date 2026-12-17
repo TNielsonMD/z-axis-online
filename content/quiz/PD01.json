@@ -1,0 +1,255 @@
+{
+  "slot": "PD01",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 10-day-old boy has intermittent bilious vomiting. A frontal abdominal radiograph is shown. Which finding is present?",
+      "image": {
+        "src": "4176790/WJR-6-730-g001.webp",
+        "crop": null,
+        "alt": "Frontal abdominal radiograph of an infant"
+      },
+      "options": [
+        "Small bowel on the right and colon on the left",
+        "Double bubble with no distal bowel gas",
+        "Pneumatosis intestinalis",
+        "Pneumoperitoneum",
+        "Portal venous gas"
+      ],
+      "answer": 0,
+      "explain": "The small bowel loops lie predominantly in the right abdomen and the colon on the left, the malposition seen in nonrotation, which should raise concern for malrotation. Radiographs are usually normal in malrotation and can never exclude it, but findings such as this malposition, a double bubble or pneumatosis may prompt urgent surgical evaluation. There is no gas outside the bowel to suggest perforation.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 5-day-old boy has new bilious vomiting and irritability after feeding well since birth. A frontal image from an upper GI series is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "4176790/WJR-6-730-g002.webp",
+        "crop": null,
+        "alt": "Frontal fluoroscopic image from an upper gastrointestinal contrast study"
+      },
+      "options": [
+        "Intestinal malrotation",
+        "Duodenal atresia",
+        "Hypertrophic pyloric stenosis",
+        "Annular pancreas",
+        "Jejunal atresia"
+      ],
+      "answer": 0,
+      "explain": "The duodenum fails to cross the spine, and the duodenojejunal junction (asterisk) lies to the right of the vertebral column instead of to the left of the left pedicle, the key upper GI sign of malrotation. In a neonate with bilious vomiting this must be treated as possible midgut volvulus. Duodenal atresia would show an abrupt complete obstruction with a markedly dilated bulb (double bubble) rather than contrast passing into right-sided small bowel, and pyloric stenosis causes nonbilious vomiting.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 14-year-old girl has recurrent episodes of crampy abdominal pain and occasional vomiting. Axial contrast-enhanced CT at the level of the kidneys is shown. What does the arrow indicate?",
+      "image": {
+        "src": "4176790/WJR-6-730-g003.webp",
+        "crop": [
+          0,
+          0,
+          0.497,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the upper abdomen"
+      },
+      "options": [
+        "Duodenojejunal junction in the right abdomen",
+        "Normal third portion of the duodenum",
+        "Ileocolic intussusception",
+        "Duodenal duplication cyst",
+        "Choledochal cyst"
+      ],
+      "answer": 0,
+      "explain": "The bowel loop at the arrow is the duodenojejunal junction lying in the right hemiabdomen, so the duodenum does not cross from right to left behind the superior mesenteric artery, indicating malrotation. On CT, an abnormal position of the third portion of the duodenum (not passing between the aorta and the SMA) is a highly accurate sign of malrotation. An intussusception would show a target or bowel-within-bowel configuration.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "In the same 14-year-old girl, a more caudal axial CT image is shown. Which finding does the arrow indicate?",
+      "image": {
+        "src": "4176790/WJR-6-730-g003.webp",
+        "crop": [
+          0.503,
+          0,
+          1,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the mid abdomen"
+      },
+      "options": [
+        "Superior mesenteric artery to the right of the vein",
+        "Normal superior mesenteric vessel relationship",
+        "Superior mesenteric vein thrombosis",
+        "Whirlpool sign of the mesentery",
+        "Retroaortic left renal vein"
+      ],
+      "answer": 0,
+      "explain": "The superior mesenteric artery lies to the right of the superior mesenteric vein, an inversion of the normal relationship in which the SMV lies to the right of the SMA. Inversion supports malrotation, but the vessel relationship varies in normal children and is less accurate than the position of the third portion of the duodenum, so a normal relationship does not exclude malrotation. A whirlpool sign would show the mesentery and SMV wrapping around the SMA.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 12-year-old girl has intermittent abdominal pain. Coronal contrast-enhanced CT is shown; the arrows mark the terminal ileum and cecum. What is the most likely diagnosis?",
+      "image": {
+        "src": "4176790/WJR-6-730-g004.webp",
+        "crop": null,
+        "alt": "Coronal contrast-enhanced CT of the abdomen"
+      },
+      "options": [
+        "Intestinal malrotation",
+        "Situs inversus totalis",
+        "Cecal volvulus",
+        "Left paraduodenal hernia",
+        "Normal mobile cecum"
+      ],
+      "answer": 0,
+      "explain": "The cecum and terminal ileum lie in the left hemiabdomen while the liver is normally on the right, so this is malposition of the cecum from malrotation, not situs inversus. Cecal position is abnormal in most but not all surgically proven malrotations, so a normally placed cecum does not exclude the diagnosis. A mobile cecum can shift but does not lie in the left abdomen, and cecal volvulus would produce a markedly dilated, displaced cecum.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 2-month-old girl undergoes an upper GI series, shown in frontal projection; the arrow marks the duodenojejunal junction. Her rotational anomaly is part of a broader syndrome. Which associated condition is the main threat to life and determines the timing of any Ladd procedure?",
+      "image": {
+        "src": "4176790/WJR-6-730-g005.webp",
+        "crop": null,
+        "alt": "Frontal fluoroscopic image from an upper gastrointestinal contrast study in an infant"
+      },
+      "options": [
+        "Complex congenital heart disease",
+        "Hirschsprung disease",
+        "Cystic fibrosis",
+        "Esophageal atresia",
+        "Duodenal atresia"
+      ],
+      "answer": 0,
+      "explain": "A right-sided stomach, midline liver and an abnormally placed duodenojejunal junction indicate heterotaxy, in which rotational anomalies are common and often accompany life-threatening congenital heart disease. Whether to perform a prophylactic Ladd procedure in heterotaxy is debated, because volvulus seems uncommon in this group; if surgery is done, it should wait until the heart disease is well controlled.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 4-day-old girl has sudden bilious vomiting. Why is this presentation treated as a surgical emergency until proven otherwise?",
+      "options": [
+        "Midgut volvulus can twist the SMA and infarct the bowel",
+        "It usually indicates hypertrophic pyloric stenosis",
+        "Bilious vomiting implies esophageal perforation",
+        "It indicates obstruction proximal to the ampulla of Vater",
+        "Aspiration of bile causes chemical pneumonitis"
+      ],
+      "answer": 0,
+      "explain": "Bilious vomiting indicates obstruction distal to the ampulla of Vater, and the diagnosis that cannot be missed is malrotation with midgut volvulus. The small bowel twists around its narrow, foreshortened mesenteric pedicle containing the SMA, and delay leads to bowel necrosis, death or intestinal failure with lifelong parenteral nutrition. Pyloric stenosis causes nonbilious vomiting because the obstruction is proximal to the ampulla.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 3-week-old boy has bilious vomiting, a distended and tender abdomen, bloody stools, hypotension and metabolic acidosis. What is the next best step?",
+      "options": [
+        "Emergency surgical exploration",
+        "Upper GI series",
+        "Graded-compression ultrasound",
+        "Contrast enema",
+        "Contrast-enhanced CT"
+      ],
+      "answer": 0,
+      "explain": "When the history, examination and laboratory results strongly indicate an ischemic process, the infant should go to surgery without the delay of imaging, because every minute of volvulus increases bowel loss. Imaging such as an upper GI series is appropriate for a stable infant with bilious vomiting in whom the diagnosis is uncertain.",
+      "ref": "s10"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A stable 2-week-old with one episode of bilious vomiting has a soft abdomen. The abdominal radiograph shows a normal bowel gas pattern. What is the most appropriate interpretation?",
+      "options": [
+        "Malrotation is not excluded and further imaging is needed",
+        "Malrotation is excluded",
+        "Midgut volvulus is excluded but malrotation is not",
+        "The vomiting is most likely from gastroesophageal reflux",
+        "Only a contrast enema is now needed"
+      ],
+      "answer": 0,
+      "explain": "The most common radiographic appearance in malrotation is a normal bowel gas pattern, so a normal film can neither exclude malrotation nor volvulus, and a stable infant with bilious vomiting still needs an upper GI series (or experienced ultrasound). Relying on a normal radiograph is a classic cause of dangerous delay.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "On a frontal image from a well-positioned upper GI series in an infant, where should the normal duodenojejunal junction lie?",
+      "options": [
+        "Left of the left vertebral pedicle at the level of the duodenal bulb",
+        "Over the midline spinous processes",
+        "Right of the right vertebral pedicle",
+        "Below the level of the duodenal bulb at L4",
+        "Anterior to the spine on the lateral view only"
+      ],
+      "answer": 0,
+      "explain": "The normal duodenum sweeps across the spine so that the duodenojejunal junction lies to the left of the left pedicle at about the height of the duodenal bulb. A junction that is low, midline or right-sided, or jejunum lying in the right abdomen, indicates malrotation. The position can be falsely abnormal when distended bowel or an indwelling tube displaces it, so technique matters.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 6-day-old girl has bilious vomiting. On the upper GI series, the duodenum fails to cross the midline and the proximal jejunum descends in a spiral course in the right abdomen. What is the most likely diagnosis?",
+      "options": [
+        "Malrotation with midgut volvulus",
+        "Duodenal web",
+        "Annular pancreas",
+        "Jejunal duplication cyst",
+        "Superior mesenteric artery syndrome"
+      ],
+      "answer": 0,
+      "explain": "A spiral or corkscrew course of the distal duodenum and proximal jejunum, with an abnormally positioned duodenojejunal junction, is the upper GI sign of midgut volvulus complicating malrotation and calls for emergency surgery. A duodenal web or annular pancreas causes obstruction at the second portion of the duodenum without a twisted, right-sided jejunum.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 1-month-old boy with bilious vomiting has a Doppler ultrasound in which the superior mesenteric vein and mesentery wrap clockwise around the superior mesenteric artery in the transverse plane. What does this finding indicate?",
+      "options": [
+        "Midgut volvulus",
+        "Normal mesenteric anatomy",
+        "Ileocolic intussusception",
+        "Superior mesenteric vein thrombosis",
+        "Hypertrophic pyloric stenosis"
+      ],
+      "answer": 0,
+      "explain": "The whirlpool sign, the mesentery and SMV twisting around the SMA, indicates midgut volvulus and should prompt urgent surgical exploration. Intussusception gives a target or pseudokidney appearance in the right abdomen rather than vessels spiraling around the SMA. The whirlpool sign can also be seen on CT and MRI.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "An experienced pediatric sonographer evaluates a 3-month-old for possible malrotation. Which ultrasound finding most reliably indicates normal intestinal rotation?",
+      "options": [
+        "Third portion of the duodenum between the aorta and the SMA",
+        "SMV lying to the right of the SMA",
+        "Normal-caliber, nondilated duodenal bulb",
+        "Cecum seen in the right lower quadrant",
+        "Normal gastric emptying on real-time imaging"
+      ],
+      "answer": 0,
+      "explain": "A retromesenteric third portion of the duodenum, demonstrated with graded compression crossing between the aorta and the SMA, strongly supports normal rotation. The SMA-SMV relationship varies in normal children, so a normal relationship does not exclude malrotation, and the cecum is normally placed in up to a fifth of patients with malrotation. Even a retromesenteric duodenum has rare reported exceptions, and the technique depends on operator experience.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 2-year-old with intermittent bilious vomiting has a contrast enema showing the cecum in the right lower quadrant. How should this result be interpreted?",
+      "options": [
+        "It does not exclude malrotation",
+        "It excludes malrotation",
+        "It excludes midgut volvulus but not malrotation",
+        "It confirms a broad mesenteric base",
+        "It indicates nonrotation"
+      ],
+      "answer": 0,
+      "explain": "Up to about 20% of patients with malrotation have a normally positioned cecum, and no cecal finding can reliably exclude the anomaly, so a contrast enema is rarely used alone; the upper GI series, which shows the duodenojejunal junction, remains the reference examination. A cecum in the left abdomen, by contrast, supports malrotation.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "During an upper GI series for suspected malrotation in an infant, contrast has been given with the infant lying left side down. What is the best next maneuver to show the course of the duodenum and the duodenojejunal junction?",
+      "options": [
+        "Turn right side down, then quickly supine for a frontal image",
+        "Keep left side down and obtain delayed images",
+        "Turn prone and obtain an overhead image after 1 hour",
+        "Give a large bolus via nasogastric tube with the infant upright",
+        "Turn supine immediately before the duodenum fills"
+      ],
+      "answer": 0,
+      "explain": "Placing the infant right side down lets contrast leave the stomach and fill the duodenum, and the infant is then turned rapidly to a true unrotated supine position to capture the first pass of contrast through the C-loop and the duodenojejunal junction on a frontal image. Rotation of the patient, distended bowel or indwelling tubes can displace the junction and produce false-positive or false-negative studies.",
+      "ref": "s6"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  { "file": "PHY27-p1", "pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.pdf", "page": 27, "figure": "Optimizing TGC slide", "panels": "a, b and c", "crop": [0.010, 0.246, 0.765, 0.568], "note": "liver with deep TGC too low, overcorrected, and optimized" },
+  { "file": "PHY27-p2", "pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.pdf", "page": 19, "figure": "Frequency and Tissue Harmonic Imaging slide", "panels": "a and b", "crop": [0.243, 0.285, 0.934, 0.677], "note": "renal cyst with THI off (side-lobe echoes in cyst) and on (cleared cyst)" },
+  { "file": "PHY27-p3", "pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.pdf", "page": 32, "figure": "Spatial Compounding slide", "panels": "a and b", "crop": [0.545, 0.110, 0.999, 0.405], "note": "liver hemangioma with spatial compounding off and on" }
+]

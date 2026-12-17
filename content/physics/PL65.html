@@ -1,0 +1,93 @@
+<!--title: Net magnetization, RF excitation and T2 decay-->
+<section><h2 id="s13-1-4">Net magnetization</h2>
+<p>Lesson 64 ended with a small surplus of protons in the low-energy state, all precessing at the Larmor frequency. This lesson adds them into one magnetization vector, tips it with an RF pulse, and follows the signal as it decays. The exam asks which component of the magnetization produces the signal, what a given flip angle leaves in each direction, how SNR and SAR change with field strength, and how much signal is left after one, two or three T2.</p>
+
+<h3 id="s13-1-4-1">Equilibrium magnetization</h3>
+<p>MR physics follows the vector sum of all the moments in a unit volume, the <strong>net magnetization</strong> M. At equilibrium the precession phases are random, so the transverse components cancel, and the population excess adds up along B<sub>0</sub>. The result is <strong>M<sub>0</sub></strong>, pointing along z. M<sub>0</sub> is proportional to proton density and to B<sub>0</sub>, and inversely proportional to temperature. It is static and minute beside B<sub>0</sub>, so it cannot be measured until it is tipped.</p>
+
+<h3 id="s13-1-4-2">Longitudinal magnetization</h3>
+<p>The component along B<sub>0</sub> is the <strong>longitudinal magnetization</strong> M<sub>z</sub>. It equals M<sub>0</sub> at rest, zero after a 90° pulse and −M<sub>0</sub> after a 180° pulse, and it then regrows by T1 relaxation. M<sub>z</sub> is never measured directly, but whatever has recovered when the next pulse arrives sets the signal that pulse can produce. That is the origin of T1 weighting.</p>
+
+<h3 id="s13-1-4-3">Transverse magnetization</h3>
+<p>The component perpendicular to B<sub>0</sub> is the <strong>transverse magnetization</strong> M<sub>xy</sub>. It exists only while the spins precess <em>in phase</em>. It rotates at f<sub>0</sub>, and by Faraday's law it induces an oscillating voltage in the receive coil. M<sub>xy</sub> is the only thing the scanner measures, and it decays by T2 and T2* processes.</p>
+<p class="callout"><strong>What they ask.</strong> Only phase-coherent transverse magnetization rotating at f<sub>0</sub> induces a voltage in the coil. M<sub>0</sub> and M<sub>z</sub> lie along B<sub>0</sub> and are effectively static, and B<sub>0</sub> itself is constant, so none of them produces a signal.</p>
+
+<h3 id="s13-1-4-4">Proton density</h3>
+<p><strong>Proton density</strong> (PD) is the number of hydrogen nuclei per unit volume that are mobile enough to give usable signal. It sets M<sub>0</sub>, which is the ceiling on any voxel's signal. Cortical bone, tendon, calcification and air have few such protons and are dark on conventional sequences. Soft tissues differ only modestly: white matter has roughly 70% and gray matter roughly 80% of the proton density of CSF.</p>
+
+<h3 id="s13-1-4-5">What field strength buys and what it costs</h3>
+<p>M<sub>0</sub> rises in proportion to B<sub>0</sub>. The induced voltage also depends on how fast M rotates, so the raw signal grows about as B<sub>0</sub><sup>2</sup>. Noise at clinical fields comes mainly from the patient and grows about as B<sub>0</sub>. The net result is that <strong>SNR rises roughly in proportion to B<sub>0</sub></strong>, so it is about twice as high at 3 T as at 1.5 T. SNR grows only as the square root of the number of averages, so that doubling could instead be spent on a scan four times shorter.</p>
+<p>The gain has costs (<a class="xref" href="#x-phy29-t3">Table 65.1</a>). Chemical shift and susceptibility effects are larger, T1 is longer, and SAR is four times as high. At 128 MHz the RF wavelength in tissue is also comparable to the size of the abdomen, which causes dielectric shading (Lessons 74 and 75). Practice has also moved the other way: high-performance 0.55 T systems offer lower SAR, less device heating and smaller metal and air artifacts, and deep-learning reconstruction recovers part of the SNR.</p>
+
+<figure class="tbl" id="x-phy29-t3"><figcaption><b class="cap-label">Table 65.1.</b> <span class="cap-title">What changes from 1.5 T to 3 T</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>Scaling</th><th>1.5 T → 3 T</th></tr></thead>
+<tbody>
+<tr><td>Larmor frequency</td><td>∝ B<sub>0</sub></td><td>64 → 128 MHz</td></tr>
+<tr><td>Population excess, M<sub>0</sub></td><td>∝ B<sub>0</sub></td><td>×2</td></tr>
+<tr><td>SNR (same sequence)</td><td>≈ ∝ B<sub>0</sub></td><td>About ×2</td></tr>
+<tr><td>Fat–water shift</td><td>∝ B<sub>0</sub></td><td>About 224 → 447 Hz</td></tr>
+<tr><td>Susceptibility field offsets</td><td>∝ B<sub>0</sub></td><td>×2</td></tr>
+<tr><td>Tissue T1</td><td>Lengthens</td><td>Typically about 15–40% longer</td></tr>
+<tr><td>Tissue T2</td><td>Little change</td><td>Similar or slightly shorter</td></tr>
+<tr><td>SAR (same flip angles)</td><td>∝ B<sub>0</sub><sup>2</sup></td><td>×4</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> A sequence copied unchanged from 1.5 T to 3 T has about twice the SNR and four times the SAR, which is why 3 T protocols need a longer TR, fewer slices or lower refocusing angles. If the 1.5 T SNR was good enough, the number of averages and the scan time can be cut to one quarter, not one half.</p>
+</section>
+
+<section><h2 id="s13-1-5">Excitation</h2>
+<h3 id="s13-1-5-1">The RF field</h3>
+<p>To tip M, a transmit coil produces <strong>B<sub>1</sub></strong>, a weak field perpendicular to B<sub>0</sub> that rotates at f<sub>0</sub>. Picture it in the <strong>rotating frame</strong>, a viewpoint that spins about z at the Larmor frequency, like watching a carousel from a seat on it instead of from the ground. In that frame precession disappears, B<sub>0</sub> effectively vanishes, and B<sub>1</sub> looks stationary along x′. M simply rotates about B<sub>1</sub>, away from z (<a class="xref" href="#x-phy29-d2">Figure 65.1</a>). Off resonance, the frame and the RF drift apart and the tipping fails.</p>
+<p>B<sub>1</sub> is small. A 1 ms rectangular 90° pulse needs about 5.9 μT, which is about 1/250,000 of 1.5 T. Deposited power goes as B<sub>1</sub><sup>2</sup>, which is why RF heating is tracked as SAR and B<sub>1</sub><sup>+rms</sup> (Lesson 75).</p>
+
+<h3 id="s13-1-5-2">Flip angle</h3>
+<p>The <strong>flip angle</strong> θ is how far M is tipped from z. For a rectangular pulse θ = γB<sub>1</sub>τ, so it is proportional to RF amplitude × duration. Immediately afterward M<sub>z</sub> = M<sub>0</sub> cos θ and M<sub>xy</sub> = M<sub>0</sub> sin θ. Three cases cover nearly every question.</p>
+<p>A <strong>90° pulse</strong> converts all of M<sub>z</sub> into M<sub>xy</sub>, which gives the maximum signal and leaves nothing longitudinally. A <strong>180° pulse</strong> inverts M<sub>z</sub> to −M<sub>0</sub> and makes no signal. Given after excitation, it refocuses the spins into a spin echo. Given first, it is the inversion pulse of STIR and FLAIR (Lesson 67). <strong>Small angles</strong> keep most of M<sub>z</sub>: a 30° pulse gives M<sub>xy</sub> = 0.50 M<sub>0</sub> yet leaves M<sub>z</sub> = 0.87 M<sub>0</sub>, which lets gradient-echo sequences repeat every few milliseconds.</p>
+<p>To double θ you either double B<sub>1</sub>, which takes four times the power, or double the duration. A 180° pulse as long as a 90° pulse therefore deposits four times the energy, which is why sequences with many refocusing pulses dominate SAR budgets.</p>
+
+<figure class="fig" id="x-phy29-d2"><img src="/physics/img/PHY29-d2.svg" width="880" height="440" alt="Three rotating-frame diagrams with B1 along x prime, showing magnetization tipped 30, 90 and 180 degrees from the z axis, with its longitudinal and transverse components drawn and their values listed below"><figcaption><b class="cap-label">Figure 65.1.</b> <span class="cap-p"><strong>Flip angle in the rotating frame.</strong> B<sub>1</sub> points out of the page along x′ and rotates M away from z by θ. The longitudinal part (green) is M<sub>0</sub> cos θ, and the measurable transverse part (red) is M<sub>0</sub> sin θ.</span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> M<sub>xy</sub> = M<sub>0</sub> sin θ and M<sub>z</sub> = M<sub>0</sub> cos θ, and neither is linear in the angle: 30° gives half the signal and keeps 87% of M<sub>z</sub>. At a fixed duration, a 180° pulse needs twice the B<sub>1</sub> of a 90° pulse and deposits four times the energy.</p>
+
+<h3 id="s13-1-5-3">Free-induction decay</h3>
+<p>When the RF stops, M<sub>xy</sub> keeps precessing and induces a sinusoidal voltage that dies away as the spins lose phase. This is the <strong>free-induction decay</strong> (FID): “free” because no RF is being applied, and “induction” because Faraday induction is what detects it (<a class="xref" href="#x-phy29-d3">Figure 65.2</a>). Its envelope falls as e<sup>−t/T2*</sup>, not with T2, because the FID loses signal both to the spin-spin dephasing described below and to static field inhomogeneity (Lesson 66).</p>
+<p>Imaging rarely samples the FID itself, because spatial encoding takes time. Instead the signal is recreated later as an <strong>echo</strong>, either by a 180° pulse (spin echo) or by a gradient reversal (gradient echo), both covered in Lesson 67.</p>
+
+<figure class="fig" id="x-phy29-d3"><img src="/physics/img/PHY29-d3.svg" width="880" height="440" alt="Timing plot with a 90 degree RF pulse at time zero and a 180 degree pulse at 30 milliseconds; an oscillating signal decays quickly along a red T2-star envelope, then regrows into an echo at 60 milliseconds whose peak touches a slower dashed blue T2 envelope"><figcaption><b class="cap-label">Figure 65.2.</b> <span class="cap-p"><strong>FID, T2* and T2.</strong> The FID (violet, drawn far slower than the true 64 MHz) decays along the T2* envelope (red). A 180° pulse at TE/2 reverses the static dephasing, and the spins regroup into a spin echo at TE whose height lies on the slower T2 curve (blue). Here T2 = 80 ms and T2* = 20 ms.</span></figcaption></figure>
+</section>
+
+<section><h2 id="s13-1-6">What sets the signal</h2>
+<p>Three tissue properties set the brightness of each voxel: proton density, T1 and T2 (T2* in gradient echo). TR, TE, flip angle and inversion time decide which of them dominates. For a 90° spin echo, S ∝ PD × (1 − e<sup>−TR/T1</sup>) × e<sup>−TE/T2</sup> (Lesson 67). The rest of this lesson covers proton density and T2, and Lesson 66 covers T2* and T1.</p>
+
+<h3 id="s13-1-6-1">Proton-density weighting</h3>
+<p>With a long TR, which removes T1 effects, and a short TE, which removes T2 effects, the signal is proportional to mobile proton density. PD-weighted images have high SNR but modest contrast, and they are used for cartilage, menisci and ligaments.</p>
+
+<h3 id="s13-1-6-2">T2 relaxation</h3>
+<p><strong>T2 relaxation</strong>, also called transverse or spin-spin relaxation, is the irreversible loss of phase coherence, and with it the loss of M<sub>xy</sub>.</p>
+
+<h4 id="s13-1-6-2-1">Spin-spin interactions</h4>
+<p>Neighboring protons are small magnets. As molecules move, each proton feels a slightly different and constantly changing local field, and it drifts out of phase with the others. The process is random, so no refocusing pulse undoes it.</p>
+<p>Free water tumbles so fast that the local fields average out, so its T2 is long. In large molecules, bound water and solids, slow motion lets the local fields persist, so T2 is short. Anything that relaxes M<sub>z</sub> also destroys phase, which means T2 never exceeds T1.</p>
+
+<h4 id="s13-1-6-2-2">Transverse decay</h4>
+<p>The decay is exponential: M<sub>xy</sub>(t) = M<sub>0</sub> e<sup>−t/T2</sup>. <strong>T2 is the time for M<sub>xy</sub> to fall to 37%</strong>. After 2 T2, 14% remains, and after 3 T2 only 5% does. At TE = 100 ms (<a class="xref" href="#x-phy29-d4">Figure 65.3</a>b), CSF (T2 ≈ 2000 ms) keeps e<sup>−0.05</sup> = 95% of its transverse magnetization, fat (T2 ≈ 70 ms) keeps 24% and liver (T2 ≈ 46 ms) keeps 11%. A long TE therefore makes fluid bright and short-T2 tissue dark, and that is T2 weighting.</p>
+
+<figure class="fig" id="x-phy29-d4"><img src="/physics/img/PHY29-d4.svg" width="880" height="440" alt="Two graphs: longitudinal recovery curves for fat, liver and CSF over 5000 milliseconds with values at TR 500 milliseconds marked, and transverse decay curves for CSF, fat and liver over 300 milliseconds with values at TE 100 milliseconds marked"><figcaption><b class="cap-label">Figure 65.3.</b> <span class="cap-p"><strong>T1 recovery and T2 decay.</strong> (a) At TR = 500 ms fat has recovered 85% of M<sub>z</sub>, liver 58% and CSF 12%, so short T1 is bright on T1-weighted images (Lesson 66). (b) At TE = 100 ms CSF retains 95% of M<sub>xy</sub>, fat 24% and liver 11%, so long T2 is bright on T2-weighted images. Note the different time scales.</span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> T2 is the time for the transverse magnetization to fall to 37%, not to half. For a calculation, divide TE by T2: one T2 leaves 37%, two leave 14% and three leave 5%.</p>
+</section>
+
+<section><h2 id="pl65-key">If you remember nothing else</h2>
+<ul>
+<li>Only phase-coherent transverse magnetization rotating at f<sub>0</sub> induces a signal in the coil; M<sub>0</sub> and M<sub>z</sub> are never measured directly.</li>
+<li>M<sub>0</sub> is proportional to proton density and to B<sub>0</sub>, and proton density is the ceiling on a voxel's signal.</li>
+<li>SNR rises roughly in proportion to B<sub>0</sub> and SAR as B<sub>0</sub><sup>2</sup>, so 3 T gives about twice the SNR and four times the SAR of 1.5 T.</li>
+<li>The flip angle θ = γB<sub>1</sub>τ leaves M<sub>xy</sub> = M<sub>0</sub> sin θ and M<sub>z</sub> = M<sub>0</sub> cos θ, and doubling B<sub>1</sub> doubles θ and quadruples the RF power.</li>
+<li>The FID decays with T2*, and imaging brings the signal back as a spin echo or a gradient echo.</li>
+<li>T2 is the irreversible loss of phase coherence: 37% of M<sub>xy</sub> remains after one T2, 14% after two and 5% after three.</li>
+<li>Free water has a long T2, bound water and solids have a short T2, and T2 never exceeds T1.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl65-refs">Sources</h2>
+<ol>
+<li>Lu H, Nagae-Poetscher LM, Golay X, Lin D, Pomper M, van Zijl PCM. Routine clinical brain MRI sequences for use at 3.0 Tesla. J Magn Reson Imaging 2005;22(1):13–22. doi:10.1002/jmri.20356</li>
+<li>Campbell-Washburn AE, Ramasawmy R, Restivo MC, et al. Opportunities in interventional and diagnostic imaging by using high-performance low-field-strength MRI. Radiology 2019;293(2):384–393. doi:10.1148/radiol.2019190452</li>
+</ol></section>

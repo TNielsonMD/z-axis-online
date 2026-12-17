@@ -1,0 +1,365 @@
+{
+ "slot": "PHY31",
+ "questions": [
+  {
+   "id": "PHY31-001",
+   "kind": "calculation",
+   "topic": "Slice thickness",
+   "stem": "An RF pulse with a bandwidth of 1.28 kHz is applied with a 10 mT/m slice-select gradient (γ/2π = 42.58 MHz/T). What slice thickness is excited?",
+   "options": [
+    "0.3 mm",
+    "1.5 mm",
+    "3.0 mm",
+    "6.0 mm"
+   ],
+   "answer": 2,
+   "explain": "The gradient spreads frequencies by 42.58 MHz/T × 0.010 T/m ≈ 426 Hz/mm, so a 1280-Hz band covers 1280 ÷ 426 = 3.0 mm. 1.5 mm would need a 20 mT/m gradient or half the bandwidth; 6.0 mm would need twice the bandwidth or half the gradient.",
+   "ref": "s13-1-8-1"
+  },
+  {
+   "id": "PHY31-002",
+   "kind": "scenario",
+   "topic": "Thinner slices",
+   "stem": "A technologist must halve the slice thickness of a 2D sequence but cannot lengthen the RF pulse. Which change achieves it?",
+   "options": [
+    "Double the receive bandwidth",
+    "Halve the number of phase-encoding steps",
+    "Double the readout gradient amplitude",
+    "Double the slice-select gradient amplitude"
+   ],
+   "answer": 3,
+   "explain": "Slice thickness = RF bandwidth ÷ [(γ/2π) × slice-select gradient]. With the pulse, and so its bandwidth, fixed, doubling the slice-select gradient halves the slice. Receive bandwidth and the readout gradient act along the frequency-encoding axis, and phase steps set in-plane resolution and time.",
+   "ref": "s13-1-8-1"
+  },
+  {
+   "id": "PHY31-003",
+   "kind": "scenario",
+   "topic": "Motion ghosts and phase encoding",
+   "stem": "On a free-breathing axial T2-weighted abdominal image with anterior–posterior phase encoding, repeated faint copies of the anterior abdominal wall lie across the liver. Why are the copies spread along the anterior–posterior axis?",
+   "options": [
+    "Breathing moves tissue between phase-encoding steps, which are a full TR apart",
+    "Fat precesses at a lower frequency than water, so it is displaced along this axis",
+    "The receive bandwidth is too narrow, so each readout lasts long enough to blur motion",
+    "The slice profile has tails that excite tissue in the adjacent slices"
+   ],
+   "answer": 0,
+   "explain": "Successive phase-encoding steps are separated by a TR, so motion between them is mis-encoded and ghosts along the phase direction, here anterior–posterior. Readout lasts milliseconds, so motion rarely ghosts along frequency. Chemical shift and narrow bandwidth displace fat along the readout, and cross-talk alters signal rather than creating ghosts.",
+   "ref": "s13-1-8-2"
+  },
+  {
+   "id": "PHY31-004",
+   "kind": "pitfall",
+   "topic": "Direction of chemical shift",
+   "stem": "At 3 T, a dark band lies on one side of the kidney and a bright band on the other at its interface with perirenal fat. Along which direction does this misregistration occur?",
+   "options": [
+    "Phase-encoding direction",
+    "Slice-select direction",
+    "Frequency-encoding (readout) direction",
+    "Equally in all directions"
+   ],
+   "answer": 2,
+   "explain": "Fat's 3.5 ppm frequency offset (about 440 Hz at 3 T) is interpreted by the readout gradient as a position shift, so fat is drawn displaced along the frequency-encoding direction; swapping the phase and frequency directions rotates the bands. Conventional phase encoding does not shift fat relative to water, and the effect is not isotropic.",
+   "ref": "s13-1-8-3"
+  },
+  {
+   "id": "PHY31-005",
+   "kind": "scenario",
+   "topic": "Slices per TR",
+   "stem": "A 2D T1-weighted spin echo uses TR 500 ms, and each slice occupies about 25 ms of the TR. The protocol is changed from 20 to 30 slices. What is the consequence?",
+   "options": [
+    "All 30 slices fit within the same TR, so scan time is unchanged",
+    "Slice thickness must be halved so that the extra slices can fit",
+    "A second pass doubles the time, unless TR is lengthened, weakening T1 weighting",
+    "The number of phase-encoding steps must be halved to keep the time"
+   ],
+   "answer": 2,
+   "explain": "Slices per TR ≈ 500 ÷ 25 = 20. More slices need a second pass, doubling time, or a longer TR, which reduces T1 weighting. Below the limit extra slices are free; slice thickness and phase steps do not set the limit.",
+   "ref": "s13-1-8-4"
+  },
+  {
+   "id": "PHY31-006",
+   "kind": "concept",
+   "topic": "3D acquisition",
+   "stem": "Compared with 2D multislice imaging, what is the main advantage of a 3D acquisition?",
+   "options": [
+    "Shorter scan time for the same TR and in-plane matrix, because only one slab is excited",
+    "Thin contiguous slices and higher SNR, because every excitation contributes to all partitions",
+    "Immunity to wraparound in the slice direction, because the slab edges are not phase-encoded",
+    "Less motion sensitivity, because each slice is acquired separately and completely"
+   ],
+   "answer": 1,
+   "explain": "3D imaging phase-encodes along the slab, so every excitation contributes signal to every partition (an SNR gain of √Nz) and slices are contiguous without cross-talk. Time is multiplied by the number of partitions, slab edges can wrap in the slice direction, and motion anywhere corrupts the whole volume.",
+   "ref": "s13-1-8-5"
+  },
+  {
+   "id": "PHY31-007",
+   "kind": "calculation",
+   "topic": "Fast spin-echo scan time",
+   "stem": "A T2-weighted fast spin echo uses TR 3000 ms, 256 phase-encoding steps, 320 frequency samples, NEX 2 and an echo-train length of 16. What is the acquisition time?",
+   "options": [
+    "48 s",
+    "120 s",
+    "25.6 min",
+    "96 s"
+   ],
+   "answer": 3,
+   "explain": "Time = TR × phase steps × NEX ÷ ETL = 3 s × 256 × 2 ÷ 16 = 96 s. The frequency samples do not affect time; using 320 in place of 256 gives the 120-s distractor. Ignoring the echo train gives 1536 s (25.6 min).",
+   "ref": "s13-1-10"
+  },
+  {
+   "id": "PHY31-008",
+   "kind": "calculation",
+   "topic": "Averaging and SNR",
+   "stem": "A radiologist wants to double the SNR of a sequence using signal averaging alone. By what factor does the scan time increase?",
+   "options": [
+    "1.4",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "SNR rises as √NEX while time rises in proportion to NEX. Doubling SNR needs four times the NEX and so four times the time. Doubling NEX gains only √2 (about 1.4×) in SNR.",
+   "ref": "s13-1-10"
+  },
+  {
+   "id": "PHY31-009",
+   "kind": "concept",
+   "topic": "k-space center",
+   "stem": "An image is reconstructed from only the central 32 of 256 phase-encoding lines, with the outer lines set to zero. How will it look?",
+   "options": [
+    "Correct overall contrast but blurred",
+    "Sharp edges with almost no contrast",
+    "Wrapped, with half the field of view",
+    "Unchanged, because every line carries all the information"
+   ],
+   "answer": 0,
+   "explain": "The center of k-space holds most of the signal and sets contrast; the periphery holds edges and fine detail. Keeping only the center preserves contrast but discards high spatial frequencies, so the image is blurred and may ring at edges. An edge-map look comes from keeping only the periphery, and wrap comes from wider line spacing.",
+   "ref": "s13-1-11-1"
+  },
+  {
+   "id": "PHY31-010",
+   "kind": "scenario",
+   "topic": "Line spacing and FOV",
+   "stem": "To save time, every other phase-encoding line is skipped while the outermost line (k max) is kept, and no parallel imaging reconstruction is applied. What happens to the image?",
+   "options": [
+    "Pixel size doubles in the phase direction and the field of view is unchanged",
+    "SNR doubles because fewer, stronger phase-encoding lines are acquired",
+    "Contrast changes because the center of k-space is no longer sampled",
+    "The phase field of view halves and anatomy wraps; pixel size is unchanged"
+   ],
+   "answer": 3,
+   "explain": "Line spacing sets the field of view (Δk = 1/FOV): doubling Δk halves the FOV, so anatomy outside it folds in. The extent of k-space (±k max) sets pixel size, which is unchanged. Fewer samples lower SNR, and the center is still sampled.",
+   "ref": "s13-1-11-1"
+  },
+  {
+   "id": "PHY31-011",
+   "kind": "calculation",
+   "topic": "k-space extent and spacing",
+   "stem": "Phase-encoding lines span −500 to +500 cycles/m with a spacing of 3.9 cycles/m. What are the pixel size and field of view in that direction?",
+   "options": [
+    "1 mm pixels, 256-mm FOV",
+    "2 mm pixels, 128-mm FOV",
+    "0.5 mm pixels, 256-mm FOV",
+    "1 mm pixels, 512-mm FOV"
+   ],
+   "answer": 0,
+   "explain": "Pixel size = 1/(2 k max) = 1/1000 m = 1 mm. FOV = 1/Δk = 1/3.9 m ≈ 0.256 m. Equivalently, about 256 lines of 1 mm each.",
+   "ref": "s13-1-11-1"
+  },
+  {
+   "id": "PHY31-012",
+   "kind": "scenario",
+   "topic": "Centric ordering in CE-MRA",
+   "stem": "A contrast-enhanced renal MR angiogram with linear k-space ordering is started as the bolus reaches the aorta. The renal veins are strongly enhanced and the arteries relatively faint. Which change most directly corrects the timing?",
+   "options": [
+    "Increase the receive bandwidth so that the readout is shorter",
+    "Increase the number of signal averages to raise arterial SNR",
+    "Use a thicker 3D slab so that more of the arterial tree is covered",
+    "Use centric ordering so the k-space center is sampled at the arterial peak"
+   ],
+   "answer": 3,
+   "explain": "Image contrast is set by when the center of k-space is acquired. With linear ordering the center falls mid-scan, after the veins fill. Centric or elliptic-centric ordering samples the center first, as the arterial bolus peaks. Bandwidth, averaging and slab thickness do not move the moment of central sampling.",
+   "ref": "s13-1-11-2"
+  },
+  {
+   "id": "PHY31-013",
+   "kind": "scenario",
+   "topic": "Motion-robust k-space trajectories",
+   "stem": "A confused patient keeps moving during axial T2-weighted brain imaging, and ghosts run across the image along the phase direction. Which k-space strategy best reduces the artifact?",
+   "options": [
+    "Elliptic-centric ordering",
+    "PROPELLER (BLADE) acquisition",
+    "Fractional echo",
+    "A larger phase-encoding matrix"
+   ],
+   "answer": 1,
+   "explain": "PROPELLER (BLADE) acquires rotating blades that each cross the center, so motion is averaged rather than ghosted along one axis. Elliptic-centric ordering is for timing contrast, fractional echo shortens TE, and a larger phase matrix lengthens the scan.",
+   "ref": "s13-1-11-2"
+  },
+  {
+   "id": "PHY31-014",
+   "kind": "concept",
+   "topic": "Permanent magnets",
+   "stem": "Which description fits an open permanent-magnet MR scanner?",
+   "options": [
+    "Needs liquid helium, but no electrical power, to maintain its field",
+    "Its field can be switched off within seconds in an emergency",
+    "Very heavy, needs no cryogens or power for the field, up to about 0.5 T",
+    "Typically operates at 3 T, with a large fringe field around it"
+   ],
+   "answer": 2,
+   "explain": "Permanent magnets use magnetized blocks: no cryogens or power to hold the field, a small fringe field, low field strength (up to about 0.5 T) and great weight; the field cannot be switched off. Resistive magnets can be switched off, and superconducting magnets need liquid helium.",
+   "ref": "s13-1-12-1"
+  },
+  {
+   "id": "PHY31-015",
+   "kind": "calculation",
+   "topic": "Fringe field fall-off",
+   "stem": "Well away from an unshielded magnet, the fringe field is 1.6 mT at 4 m from isocenter. Treating the magnet as a dipole, estimate the field at 8 m in the same direction.",
+   "options": [
+    "0.8 mT",
+    "0.4 mT",
+    "0.2 mT",
+    "0.1 mT"
+   ],
+   "answer": 2,
+   "explain": "A dipole field falls as 1/r³, so doubling the distance divides it by 8: 1.6 ÷ 8 = 0.2 mT. 0.8 mT assumes a 1/r fall-off and 0.4 mT a 1/r² fall-off.",
+   "ref": "s13-1-12-1"
+  },
+  {
+   "id": "PHY31-016",
+   "kind": "regulation",
+   "topic": "Fringe field hazard line",
+   "stem": "Under current IEC and ACR practice, which fringe-field contour defines the static-field hazard area that must be controlled as Zone III when it extends outside the scan room?",
+   "options": [
+    "0.9 mT (9 G)",
+    "0.5 mT (5 G)",
+    "1.5 mT (15 G)",
+    "20 mT (200 G)"
+   ],
+   "answer": 0,
+   "explain": "Current IEC and ACR practice uses 0.9 mT (9 G) to define the static-field hazard area. The 0.5 mT (5 G) line is the traditional pacemaker and public limit, still found in the 2018 curriculum and older exam material.",
+   "ref": "s13-1-12-1"
+  },
+  {
+   "id": "PHY31-017",
+   "kind": "scenario",
+   "topic": "Fringe field shielding",
+   "stem": "When a new 1.5-T scanner is sited, its 0.5 mT contour would extend into a public corridor. Which measure reduces the static fringe field there?",
+   "options": [
+    "Steel plates in the wall (passive shielding)",
+    "Thicker copper RF shielding in the walls",
+    "Keeping the scan room door closed",
+    "Lowering the receiver gain"
+   ],
+   "answer": 0,
+   "explain": "Steel gives the flux a return path and reduces the external static field, as do the active shielding windings built into modern magnets. The copper Faraday cage blocks radio-frequency noise but does nothing to B0, and the door and receiver gain do not affect the static field.",
+   "ref": "s13-1-12-1"
+  },
+  {
+   "id": "PHY31-018",
+   "kind": "calculation",
+   "topic": "Gradient rise time",
+   "stem": "A gradient system reaches 40 mT/m with a slew rate of 200 T/m/s. How long does the gradient take to ramp from zero to full amplitude?",
+   "options": [
+    "0.02 ms",
+    "2 ms",
+    "8 ms",
+    "0.2 ms"
+   ],
+   "answer": 3,
+   "explain": "Rise time = amplitude ÷ slew rate = 0.040 T/m ÷ 200 T/m/s = 0.0002 s = 0.2 ms. The other values come from slipping a factor of 10 or dividing the wrong way.",
+   "ref": "s13-1-12-2"
+  },
+  {
+   "id": "PHY31-019",
+   "kind": "calculation",
+   "topic": "Flip angle and RF power",
+   "stem": "A rectangular 90° pulse uses B1 = 5.9 μT for 1 ms. A 180° pulse of the same 1-ms duration is needed. What B1 is required, and how does its RF power compare with the 90° pulse?",
+   "options": [
+    "5.9 μT; twice the power",
+    "11.8 μT; twice the power",
+    "23.6 μT; four times the power",
+    "11.8 μT; four times the power"
+   ],
+   "answer": 3,
+   "explain": "Flip angle = γ × B1 × duration, so doubling the angle at the same duration doubles B1 to 11.8 μT. Deposited power scales with B1², so it rises fourfold. Doubling the duration instead would keep B1 at 5.9 μT.",
+   "ref": "s13-1-12-3"
+  },
+  {
+   "id": "PHY31-020",
+   "kind": "calculation",
+   "topic": "Receive bandwidth and chemical shift",
+   "stem": "At 3 T, fat and water differ by about 440 Hz. A sequence samples 256 points with a receive bandwidth of ±16 kHz, and the bandwidth is then doubled to ±32 kHz. What are the new chemical shift and the change in SNR?",
+   "options": [
+    "1.8 pixels; SNR falls by about 29%",
+    "1.8 pixels; SNR rises by about 41%",
+    "7 pixels; SNR falls by about 29%",
+    "3.5 pixels; SNR unchanged"
+   ],
+   "answer": 0,
+   "explain": "At ±16 kHz (32 kHz total) the bandwidth per pixel is 32,000 ÷ 256 = 125 Hz, so fat shifts 440 ÷ 125 = 3.5 pixels. Doubling to 250 Hz/pixel halves the shift to about 1.8 pixels, and because SNR ∝ 1/√BW it falls by √2, about 29%.",
+   "ref": "s13-1-12-4"
+  },
+  {
+   "id": "PHY31-021",
+   "kind": "calculation",
+   "topic": "Parallel imaging SNR",
+   "stem": "A breath-hold sequence is accelerated with parallel imaging (R = 2) using a coil whose g-factor in the liver is 1.2. What fraction of the original SNR remains there?",
+   "options": [
+    "0.42",
+    "0.59",
+    "0.71",
+    "0.83"
+   ],
+   "answer": 1,
+   "explain": "SNR = SNR0 ÷ (g√R) = 1 ÷ (1.2 × 1.41) = 0.59. 0.71 ignores the g-factor, 0.83 includes only g, and 0.42 divides by R rather than √R.",
+   "ref": "s13-1-12-4"
+  },
+  {
+   "id": "PHY31-022",
+   "kind": "scenario",
+   "topic": "Transmit-receive coils and implants",
+   "stem": "A patient's implant labeling permits brain MRI only with a transmit-receive head coil. Why does the coil type matter?",
+   "options": [
+    "It confines B1 to the head, so an implant elsewhere is not in the RF field",
+    "A transmit-receive coil deposits no RF energy in the patient's head",
+    "A receive-only head coil is used with a stronger static magnetic field",
+    "A transmit-receive coil removes the need to detune any receive coil"
+   ],
+   "answer": 0,
+   "explain": "With a receive-only coil the body coil transmits, exposing everything inside it, including an implant in the chest or abdomen, to B1. A local transmit-receive coil keeps B1 within the coil. It still deposits RF energy in the head, and B0 is unchanged. Receive-only head arrays can look identical, so the coil type must be confirmed.",
+   "ref": "s13-1-12-5"
+  },
+  {
+   "id": "PHY31-023",
+   "kind": "concept",
+   "topic": "Intensity correction",
+   "stem": "A lumbar spine image from a posterior phased-array coil shows bright posterior soft tissue and a noisier anterior abdomen. A surface-coil intensity correction is applied. Which statement is correct?",
+   "options": [
+    "The correction raises SNR in the anterior abdomen to match the posterior soft tissue",
+    "The correction evens the brightness but cannot add SNR at depth, where noise looks grainier",
+    "The correction converts the array's sensitivity into that of a uniform volume coil",
+    "The correction works by narrowing the receive bandwidth for the deeper tissue"
+   ],
+   "answer": 1,
+   "explain": "Intensity correction scales signal and noise together. It flattens the brightness profile but cannot create SNR far from the elements, so deep regions look noisier. It changes neither the coil nor the bandwidth, and it alters signal values used in quantitative and dynamic series.",
+   "ref": "s13-1-12-5"
+  },
+  {
+   "id": "PHY31-024",
+   "kind": "scenario",
+   "topic": "Coil element failure",
+   "stem": "On a knee examination with an 8-element array, both fat and water signal are lost in the same anterior region on every image, with and without fat suppression. What is the most likely cause?",
+   "options": [
+    "Fat-saturation failure from poor shimming",
+    "3-T dielectric (standing-wave) shading",
+    "A failed coil element or connection",
+    "Chemical shift misregistration"
+   ],
+   "answer": 2,
+   "explain": "A failed element removes all the signal it would have received, fat and water alike, in its region. Fat-saturation failure leaves fat bright and is absent without fat suppression. Dielectric shading is a transmit effect in large bodies at 3 T, and chemical shift displaces fat rather than removing signal.",
+   "ref": "s13-1-12-5"
+  }
+ ]
+}

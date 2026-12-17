@@ -1,0 +1,7447 @@
+{
+ "book": "ABR Core Physics, following the AAPM Diagnostic Radiology Residents Physics Curriculum (Dec 2018)",
+ "chapters": [
+  {
+   "slot": "PHY01",
+   "num": 1,
+   "title": "The Atom, Electromagnetic Radiation and Particulate Radiation",
+   "module": 1,
+   "moduleTitle": "Basic Science: Structure of the Atom, EM Radiation and Particulate Radiation",
+   "sections": [
+    {
+     "id": "1.1",
+     "title": "Structure of the Atom"
+    },
+    {
+     "id": "1.2",
+     "title": "Electromagnetic (EM) Radiation"
+    },
+    {
+     "id": "1.3",
+     "title": "Particulate Radiation"
+    }
+   ],
+   "guideLines": [
+    118,
+    361
+   ],
+   "topics": [
+    {
+     "id": "1.1.1",
+     "title": "Composition",
+     "score": 3.0
+    },
+    {
+     "id": "1.1.1.1",
+     "title": "Electrons",
+     "score": 3.0
+    },
+    {
+     "id": "1.1.1.2",
+     "title": "Nucleus",
+     "score": 3.0
+    },
+    {
+     "id": "1.1.2",
+     "title": "Electronic Structure",
+     "score": 2.3
+    },
+    {
+     "id": "1.1.2.1",
+     "title": "Electron Orbits",
+     "score": 1.9
+    },
+    {
+     "id": "1.1.2.2",
+     "title": "Orbital Nomenclature",
+     "score": 1.6
+    },
+    {
+     "id": "1.1.2.3",
+     "title": "Binding Energy",
+     "score": 2.7
+    },
+    {
+     "id": "1.1.2.4",
+     "title": "Electron Transitions",
+     "score": 2.9
+    },
+    {
+     "id": "1.1.2.5",
+     "title": "Characteristic Radiation",
+     "score": 2.4
+    },
+    {
+     "id": "1.1.2.6",
+     "title": "Auger Electrons",
+     "score": 1.4
+    },
+    {
+     "id": "1.1.3",
+     "title": "Nuclear Structure",
+     "score": 2.9
+    },
+    {
+     "id": "1.1.3.1",
+     "title": "Composition",
+     "score": 2.4
+    },
+    {
+     "id": "1.1.3.2",
+     "title": "Nuclear Force",
+     "score": 1.0
+    },
+    {
+     "id": "1.1.3.3",
+     "title": "Mass Defect",
+     "score": 1.3
+    },
+    {
+     "id": "1.1.3.4",
+     "title": "Binding Energy",
+     "score": 2.9
+    },
+    {
+     "id": "1.1.3.5",
+     "title": "Overview of Radioactive Decay",
+     "score": 2.9
+    },
+    {
+     "id": "1.1.3.6",
+     "title": "Isotopes and Isomers",
+     "score": 2.7
+    },
+    {
+     "id": "1.2",
+     "title": "Electromagnetic (EM) Radiation",
+     "score": 3.0
+    },
+    {
+     "id": "1.2.1",
+     "title": "The Photon",
+     "score": 3.0
+    },
+    {
+     "id": "1.2.1.1",
+     "title": "Electromagnetic Quanta",
+     "score": 2.0
+    },
+    {
+     "id": "1.2.1.2",
+     "title": "Origin of X-rays, Gamma Radiation, and Annihilation Radiation",
+     "score": 3.0
+    },
+    {
+     "id": "1.2.1.3",
+     "title": "Properties of Photons",
+     "score": 3.0
+    },
+    {
+     "id": "1.2.1.3.1",
+     "title": "Energy Mass Equivalence",
+     "score": 2.1
+    },
+    {
+     "id": "1.2.1.3.2",
+     "title": "Speed",
+     "score": 2.1
+    },
+    {
+     "id": "1.2.1.3.3",
+     "title": "Energy",
+     "score": 3.0
+    },
+    {
+     "id": "1.2.2",
+     "title": "Electromagnetic Spectrum",
+     "score": 2.7
+    },
+    {
+     "id": "1.2.2.1",
+     "title": "Electric and Magnetic Components",
+     "score": 2.3
+    },
+    {
+     "id": "1.2.2.2",
+     "title": "Ionizing, e.g., X-rays, Gamma Rays",
+     "score": 3.0
+    },
+    {
+     "id": "1.2.2.3",
+     "title": "Non-Ionizing, e.g., RF (MRI), Visible Light",
+     "score": 2.9
+    },
+    {
+     "id": "1.3",
+     "title": "Particulate Radiation",
+     "score": 2.9
+    },
+    {
+     "id": "1.3.1",
+     "title": "Electrons and Positrons",
+     "score": 2.9
+    },
+    {
+     "id": "1.3.2",
+     "title": "Heavy Charged Particles",
+     "score": 1.4
+    },
+    {
+     "id": "1.3.2.1",
+     "title": "Protons",
+     "score": 1.1
+    },
+    {
+     "id": "1.3.2.2",
+     "title": "Alpha Particles",
+     "score": 1.7
+    },
+    {
+     "id": "1.3.3",
+     "title": "Uncharged Particles",
+     "score": 1.0
+    },
+    {
+     "id": "1.3.3.1",
+     "title": "Neutrons",
+     "score": 1.6
+    },
+    {
+     "id": "1.3.3.2",
+     "title": "Neutrinos and Antineutrino",
+     "score": 1.0
+    }
+   ],
+   "papers": []
+  },
+  {
+   "slot": "PHY02",
+   "num": 2,
+   "title": "How Radiation Interacts with Matter",
+   "module": 2,
+   "moduleTitle": "Interactions of Ionizing Radiation with Matter",
+   "sections": [
+    {
+     "id": "2.1",
+     "title": "Charged Particle Interactions"
+    },
+    {
+     "id": "2.2",
+     "title": "Photon Interactions"
+    },
+    {
+     "id": "2.3",
+     "title": "Photon Attenuation"
+    }
+   ],
+   "guideLines": [
+    362,
+    587
+   ],
+   "topics": [
+    {
+     "id": "2.1",
+     "title": "Charged Particle Interactions",
+     "score": 2.7
+    },
+    {
+     "id": "2.1.1",
+     "title": "Ionization and Secondary Ionization",
+     "score": 2.9
+    },
+    {
+     "id": "2.1.1.1",
+     "title": "Specific Ionization",
+     "score": 1.6
+    },
+    {
+     "id": "2.1.1.2",
+     "title": "Linear Energy Transfer (LET)",
+     "score": 2.7
+    },
+    {
+     "id": "2.1.1.3",
+     "title": "Range",
+     "score": 2.4
+    },
+    {
+     "id": "2.1.2",
+     "title": "Excitation",
+     "score": 2.1
+    },
+    {
+     "id": "2.1.3",
+     "title": "Bremsstrahlung",
+     "score": 3.0
+    },
+    {
+     "id": "2.1.4",
+     "title": "Positron Annihilation",
+     "score": 3.0
+    },
+    {
+     "id": "2.2.1",
+     "title": "Coherent Scattering",
+     "score": 1.4
+    },
+    {
+     "id": "2.2.2",
+     "title": "Photoelectric Effect",
+     "score": 3.0
+    },
+    {
+     "id": "2.2.3",
+     "title": "Compton Scattering",
+     "score": 3.0
+    },
+    {
+     "id": "2.3",
+     "title": "Photon Attenuation",
+     "score": 3.0
+    },
+    {
+     "id": "2.3.1",
+     "title": "Linear and Mass Attenuation",
+     "score": 3.0
+    },
+    {
+     "id": "2.3.2",
+     "title": "Mono-energetic and Poly-energetic Photon Spectra",
+     "score": 3.0
+    },
+    {
+     "id": "2.3.3",
+     "title": "Half-value Layer (HVL)",
+     "score": 3.0
+    },
+    {
+     "id": "2.3.3.1",
+     "title": "Effective Energy",
+     "score": 2.7
+    },
+    {
+     "id": "2.3.3.2",
+     "title": "Beam Hardening",
+     "score": 2.7
+    },
+    {
+     "id": "2.3.4",
+     "title": "Interactions in Materials of Clinical Interest",
+     "score": 2.9
+    },
+    {
+     "id": "2.3.4.1",
+     "title": "Tissues",
+     "score": 3.0
+    },
+    {
+     "id": "2.3.4.2",
+     "title": "Radiographic Contrast Agents",
+     "score": 3.0
+    },
+    {
+     "id": "2.3.4.3",
+     "title": "Detectors",
+     "score": 2.1
+    },
+    {
+     "id": "2.3.4.4",
+     "title": "Shielding materials",
+     "score": 2.3
+    }
+   ],
+   "papers": [
+    {
+     "key": "rajiah",
+     "text": "articles/rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.txt",
+     "pdf": "rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY03",
+   "num": 3,
+   "title": "Radiation Quantities and Units",
+   "module": 3,
+   "moduleTitle": "Radiation Units",
+   "sections": [
+    {
+     "id": "3.1",
+     "title": "System of Units"
+    },
+    {
+     "id": "3.2",
+     "title": "Radioactivity"
+    },
+    {
+     "id": "3.3",
+     "title": "Exposure"
+    },
+    {
+     "id": "3.4",
+     "title": "Kinetic Energy Released in Matter (KERMA)"
+    },
+    {
+     "id": "3.5",
+     "title": "Absorbed Dose"
+    },
+    {
+     "id": "3.6",
+     "title": "Equivalent Dose"
+    },
+    {
+     "id": "3.7",
+     "title": "Effective Dose"
+    }
+   ],
+   "guideLines": [
+    588,
+    739
+   ],
+   "topics": [
+    {
+     "id": "3.1",
+     "title": "System of Units",
+     "score": 3.0
+    },
+    {
+     "id": "3.1.1",
+     "title": "SI",
+     "score": 3.0
+    },
+    {
+     "id": "3.1.1.1",
+     "title": "Prefixes: Nano- to Tera-",
+     "score": 3.0
+    },
+    {
+     "id": "3.1.2",
+     "title": "Traditional",
+     "score": 2.8
+    },
+    {
+     "id": "3.2",
+     "title": "Radioactivity",
+     "score": 3.0
+    },
+    {
+     "id": "3.2.1",
+     "title": "Dosage",
+     "score": 3.0
+    },
+    {
+     "id": "3.2.2",
+     "title": "SI – Becquerel (Bq)",
+     "score": 3.0
+    },
+    {
+     "id": "3.2.3",
+     "title": "Traditional – Curie (Ci)",
+     "score": 3.0
+    },
+    {
+     "id": "3.3",
+     "title": "Exposure",
+     "score": 2.8
+    },
+    {
+     "id": "3.3.1",
+     "title": "Coulomb/kilogram",
+     "score": 2.0
+    },
+    {
+     "id": "3.3.2",
+     "title": "Roentgen (R)",
+     "score": 2.8
+    },
+    {
+     "id": "3.4",
+     "title": "Kinetic Energy Released in Matter (KERMA)",
+     "score": 2.8
+    },
+    {
+     "id": "3.4.1",
+     "title": "Gray (Gy)",
+     "score": 3.0
+    },
+    {
+     "id": "3.5",
+     "title": "Absorbed Dose",
+     "score": 3.0
+    },
+    {
+     "id": "3.5.1",
+     "title": "Gray (Gy)",
+     "score": 3.0
+    },
+    {
+     "id": "3.5.2",
+     "title": "Rad",
+     "score": 2.0
+    },
+    {
+     "id": "3.6",
+     "title": "Equivalent Dose",
+     "score": 3.0
+    },
+    {
+     "id": "3.6.1",
+     "title": "Radiation Weighting Factors",
+     "score": 2.8
+    },
+    {
+     "id": "3.6.2",
+     "title": "Sievert (Sv)",
+     "score": 3.0
+    },
+    {
+     "id": "3.6.3",
+     "title": "Rem",
+     "score": 2.5
+    },
+    {
+     "id": "3.7",
+     "title": "Effective Dose",
+     "score": 3.0
+    },
+    {
+     "id": "3.7.1",
+     "title": "Tissue Weighting Factors",
+     "score": 3.0
+    },
+    {
+     "id": "3.7.2",
+     "title": "Sievert (Sv)",
+     "score": 3.0
+    },
+    {
+     "id": "3.7.3",
+     "title": "Rem",
+     "score": 2.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "verdun",
+     "text": "articles/verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.txt",
+     "pdf": "verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY04",
+   "num": 4,
+   "title": "X-Ray Production and the X-Ray Tube",
+   "module": 4,
+   "moduleTitle": "X-Ray Production",
+   "sections": [
+    {
+     "id": "4.1",
+     "title": "Bremsstrahlung"
+    },
+    {
+     "id": "4.2",
+     "title": "Characteristic Radiation"
+    },
+    {
+     "id": "4.3",
+     "title": "Production of X-rays"
+    },
+    {
+     "id": "4.4",
+     "title": "X-ray Tube"
+    }
+   ],
+   "guideLines": [
+    740,
+    911
+   ],
+   "topics": [
+    {
+     "id": "4.1",
+     "title": "Bremsstrahlung",
+     "score": 3.0
+    },
+    {
+     "id": "4.2",
+     "title": "Characteristic Radiation",
+     "score": 2.5
+    },
+    {
+     "id": "4.3",
+     "title": "Production of X-rays",
+     "score": 3.0
+    },
+    {
+     "id": "4.3.1",
+     "title": "X-ray Intensity and Dose",
+     "score": 3.0
+    },
+    {
+     "id": "4.3.2",
+     "title": "Electron Energy",
+     "score": 2.5
+    },
+    {
+     "id": "4.3.3",
+     "title": "Target Material",
+     "score": 3.0
+    },
+    {
+     "id": "4.3.4",
+     "title": "Filtration",
+     "score": 3.0
+    },
+    {
+     "id": "4.3.5",
+     "title": "Spectrum and Beam Quality",
+     "score": 3.0
+    },
+    {
+     "id": "4.4",
+     "title": "X-ray Tube",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.1",
+     "title": "Cathode",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.1.1",
+     "title": "Filament",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.1.2",
+     "title": "Focusing Cup",
+     "score": 1.5
+    },
+    {
+     "id": "4.4.1.3",
+     "title": "Filament Current and Tube Current",
+     "score": 2.8
+    },
+    {
+     "id": "4.4.2",
+     "title": "Anode",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.2.1",
+     "title": "Composition",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.2.2",
+     "title": "Configurations (e.g., Angulation, Stationary vs. Rotating)",
+     "score": 1.8
+    },
+    {
+     "id": "4.4.2.3",
+     "title": "Line-focus Principle",
+     "score": 2.8
+    },
+    {
+     "id": "4.4.2.4",
+     "title": "Focal Spot",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.2.5",
+     "title": "Heel Effect",
+     "score": 2.8
+    },
+    {
+     "id": "4.4.2.6",
+     "title": "Off-focus Radiation",
+     "score": 1.5
+    },
+    {
+     "id": "4.4.2.7",
+     "title": "Tube Heating and Cooling",
+     "score": 1.8
+    },
+    {
+     "id": "4.4.3",
+     "title": "Applications",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.3.1",
+     "title": "Mammography",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.3.2",
+     "title": "Radiography and Fluoroscopy (R&F)",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.3.3",
+     "title": "CT",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.3.4",
+     "title": "Interventional Fluoroscopy",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.3.5",
+     "title": "Mobile X-ray",
+     "score": 3.0
+    },
+    {
+     "id": "4.4.3.6",
+     "title": "Dental",
+     "score": 2.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "tirada19",
+     "text": "articles/tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.txt",
+     "pdf": "tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "walz",
+     "text": "articles/walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.txt",
+     "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY05",
+   "num": 5,
+   "title": "Generators, Technique Factors and Beam Modification",
+   "module": 4,
+   "moduleTitle": "X-Ray Production",
+   "sections": [
+    {
+     "id": "4.5",
+     "title": "Generators"
+    },
+    {
+     "id": "4.6",
+     "title": "Technique Factors"
+    },
+    {
+     "id": "4.7",
+     "title": "X-ray Beam Modification"
+    }
+   ],
+   "guideLines": [
+    740,
+    911
+   ],
+   "topics": [
+    {
+     "id": "4.5",
+     "title": "Generators",
+     "score": 2.0
+    },
+    {
+     "id": "4.5.1",
+     "title": "High-frequency",
+     "score": 2.0
+    },
+    {
+     "id": "4.6",
+     "title": "Technique Factors",
+     "score": 3.0
+    },
+    {
+     "id": "4.6.1",
+     "title": "Tube Voltage (kV)",
+     "score": 3.0
+    },
+    {
+     "id": "4.6.2",
+     "title": "Tube Current (mA)",
+     "score": 3.0
+    },
+    {
+     "id": "4.6.3",
+     "title": "Exposure Time",
+     "score": 3.0
+    },
+    {
+     "id": "4.6.4",
+     "title": "Automatic Exposure Control (AEC)",
+     "score": 3.0
+    },
+    {
+     "id": "4.6.5",
+     "title": "Technique Charts",
+     "score": 2.8
+    },
+    {
+     "id": "4.7",
+     "title": "X-ray Beam Modification",
+     "score": 3.0
+    },
+    {
+     "id": "4.7.1",
+     "title": "Beam Filtration",
+     "score": 3.0
+    },
+    {
+     "id": "4.7.1.1",
+     "title": "Inherent",
+     "score": 3.0
+    },
+    {
+     "id": "4.7.1.2",
+     "title": "Added (Al, Cu, Mo, Rh, Ag, other)",
+     "score": 3.0
+    },
+    {
+     "id": "4.7.1.3",
+     "title": "Minimum HVL",
+     "score": 3.0
+    },
+    {
+     "id": "4.7.1.4",
+     "title": "Shaped Filters",
+     "score": 1.5
+    },
+    {
+     "id": "4.7.2",
+     "title": "Collimators",
+     "score": 3.0
+    },
+    {
+     "id": "4.7.2.1",
+     "title": "Field Size Limitation",
+     "score": 1.0
+    },
+    {
+     "id": "4.7.2.2",
+     "title": "Light Field and X-ray Field Alignment",
+     "score": 1.0
+    },
+    {
+     "id": "4.7.2.3",
+     "title": "Influence on Image Quality and Dose",
+     "score": 3.0
+    },
+    {
+     "id": "4.7.2.4",
+     "title": "Beam Shaping in IR",
+     "score": 2.7
+    }
+   ],
+   "papers": [
+    {
+     "key": "kalra",
+     "text": "articles/kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.txt",
+     "pdf": "kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "korner",
+     "text": "articles/korner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.txt",
+     "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY06",
+   "num": 6,
+   "title": "Statistics and Image Quality Metrics",
+   "module": 5,
+   "moduleTitle": "General Imaging and Informatics Concepts",
+   "sections": [
+    {
+     "id": "5.1",
+     "title": "Introductory Statistics"
+    },
+    {
+     "id": "5.2",
+     "title": "Basic Hypothesis Testing and Regression"
+    },
+    {
+     "id": "5.3",
+     "title": "Imaging System Properties and Image Quality Metrics"
+    }
+   ],
+   "guideLines": [
+    912,
+    1246
+   ],
+   "topics": [
+    {
+     "id": "5.1",
+     "title": "Introductory Statistics",
+     "score": 3.0
+    },
+    {
+     "id": "5.1.1",
+     "title": "Systematic and Random Error",
+     "score": 3.0
+    },
+    {
+     "id": "5.1.2",
+     "title": "Precision, Accuracy, and Reproducibility",
+     "score": 3.0
+    },
+    {
+     "id": "5.1.3",
+     "title": "Statistical Distributions: Poisson and Normal",
+     "score": 2.7
+    },
+    {
+     "id": "5.1.4",
+     "title": "Central Tendency: Mean, Median, and Mode",
+     "score": 2.8
+    },
+    {
+     "id": "5.1.5",
+     "title": "Dispersion: Standard Deviation, Variance, Range, and Percentiles",
+     "score": 2.8
+    },
+    {
+     "id": "5.1.6",
+     "title": "Correlation: Pearson Correlation",
+     "score": 2.0
+    },
+    {
+     "id": "5.1.7",
+     "title": "Confidence Intervals and Standard Error",
+     "score": 1.8
+    },
+    {
+     "id": "5.1.8",
+     "title": "Propagation of Error (Addition and Subtraction)",
+     "score": 2.2
+    },
+    {
+     "id": "5.2",
+     "title": "Basic Hypothesis Testing and Regression",
+     "score": 1.3
+    },
+    {
+     "id": "5.3",
+     "title": "Imaging System Properties and Image Quality Metrics",
+     "score": 2.5
+    },
+    {
+     "id": "5.3.1",
+     "title": "Image Domains",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.1.1",
+     "title": "Spatial",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.1.2",
+     "title": "Frequency",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.1.3",
+     "title": "Temporal",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.2",
+     "title": "Contrast (Physical vs. Image vs. Display)",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.3",
+     "title": "Spatial Resolution",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.3.1",
+     "title": "Point and Line Spread Functions",
+     "score": 2.2
+    },
+    {
+     "id": "5.3.3.2",
+     "title": "Full Width at Half Maximum (FWHM)",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.3.3",
+     "title": "Modulation Transfer Function (MTF)",
+     "score": 2.7
+    },
+    {
+     "id": "5.3.4",
+     "title": "Noise",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.4.1",
+     "title": "Quantum Mottle",
+     "score": 3.0
+    },
+    {
+     "id": "5.3.4.2",
+     "title": "Other Sources",
+     "score": 2.2
+    },
+    {
+     "id": "5.3.4.3",
+     "title": "Noise Frequency",
+     "score": 1.7
+    },
+    {
+     "id": "5.3.5",
+     "title": "Dynamic Range and Latitude",
+     "score": 2.8
+    },
+    {
+     "id": "5.3.6",
+     "title": "Contrast-to-Noise Ratio (CNR), Signal-to-Noise Ratio (SNR), Detective Quantum Efficiency (DQE)",
+     "score": 2.8
+    },
+    {
+     "id": "5.3.7",
+     "title": "Temporal Resolution",
+     "score": 3.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "korner",
+     "text": "articles/korner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.txt",
+     "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY07",
+   "num": 7,
+   "title": "Image Representation and Image Processing",
+   "module": 5,
+   "moduleTitle": "General Imaging and Informatics Concepts",
+   "sections": [
+    {
+     "id": "5.4",
+     "title": "Image Representations"
+    },
+    {
+     "id": "5.5",
+     "title": "Image Processing"
+    }
+   ],
+   "guideLines": [
+    912,
+    1246
+   ],
+   "topics": [
+    {
+     "id": "5.4",
+     "title": "Image Representations",
+     "score": 2.8
+    },
+    {
+     "id": "5.4.1",
+     "title": "Pixels, Bytes, Field-of-View, and the Image Matrix",
+     "score": 3.0
+    },
+    {
+     "id": "5.4.2",
+     "title": "Grayscale and Color Images",
+     "score": 3.0
+    },
+    {
+     "id": "5.4.3",
+     "title": "Spatial Frequency and Frequency Space",
+     "score": 3.0
+    },
+    {
+     "id": "5.4.3.1",
+     "title": "Aliasing: Temporal, Spatial, and Bit-Depth",
+     "score": 3.0
+    },
+    {
+     "id": "5.4.3.2",
+     "title": "Nyquist Limit",
+     "score": 2.8
+    },
+    {
+     "id": "5.4.4",
+     "title": "Axial, Multi-planar, and Curvilinear Reconstructions",
+     "score": 2.5
+    },
+    {
+     "id": "5.4.5",
+     "title": "Maximum and Minimum Intensity Projections",
+     "score": 2.5
+    },
+    {
+     "id": "5.4.6",
+     "title": "Surface and Volume Rendering",
+     "score": 2.0
+    },
+    {
+     "id": "5.4.7",
+     "title": "Multi-Modal Imaging",
+     "score": 2.3
+    },
+    {
+     "id": "5.4.8",
+     "title": "Time-Resolved Imaging",
+     "score": 2.7
+    },
+    {
+     "id": "5.4.9",
+     "title": "Quantitative Imaging and Representation of Physical Data",
+     "score": 2.5
+    },
+    {
+     "id": "5.4.9.1",
+     "title": "Overlays, Color Maps, and Vectors",
+     "score": 2.2
+    },
+    {
+     "id": "5.5",
+     "title": "Image Processing",
+     "score": 3.0
+    },
+    {
+     "id": "5.5.1",
+     "title": "Non-Uniformity and Defect Correction",
+     "score": 2.8
+    },
+    {
+     "id": "5.5.2",
+     "title": "Image Subtraction and Noise",
+     "score": 3.0
+    },
+    {
+     "id": "5.5.3",
+     "title": "Segmentation and the Region-of-Interest",
+     "score": 3.0
+    },
+    {
+     "id": "5.5.3.1",
+     "title": "Automated vs. Semi-automated vs. Manual",
+     "score": 1.2
+    },
+    {
+     "id": "5.5.4",
+     "title": "Look-up Tables (LUT)",
+     "score": 2.7
+    },
+    {
+     "id": "5.5.4.1",
+     "title": "Window and Level",
+     "score": 3.0
+    },
+    {
+     "id": "5.5.4.2",
+     "title": "Nonlinear Tables and Characteristic Curves",
+     "score": 1.7
+    },
+    {
+     "id": "5.5.4.3",
+     "title": "Histogram and Equalization",
+     "score": 2.5
+    },
+    {
+     "id": "5.5.4.3.1",
+     "title": "Value of Interest",
+     "score": 2.2
+    },
+    {
+     "id": "5.5.4.3.2",
+     "title": "Anatomical",
+     "score": 2.2
+    },
+    {
+     "id": "5.5.5",
+     "title": "Frequency Processing",
+     "score": 2.3
+    },
+    {
+     "id": "5.5.5.1",
+     "title": "Edge Enhancement",
+     "score": 2.5
+    },
+    {
+     "id": "5.5.5.1.1",
+     "title": "Un-sharp Masking",
+     "score": 2.7
+    },
+    {
+     "id": "5.5.5.2",
+     "title": "Smoothing",
+     "score": 2.7
+    },
+    {
+     "id": "5.5.6",
+     "title": "Digital Magnification (Zoom)",
+     "score": 2.7
+    },
+    {
+     "id": "5.5.7",
+     "title": "Quantitative Analysis",
+     "score": 2.8
+    },
+    {
+     "id": "5.5.7.1",
+     "title": "Object Size Measurement",
+     "score": 2.7
+    },
+    {
+     "id": "5.5.7.2",
+     "title": "Shape and Texture",
+     "score": 1.5
+    },
+    {
+     "id": "5.5.7.3",
+     "title": "Motion and Flow",
+     "score": 1.3
+    },
+    {
+     "id": "5.5.8",
+     "title": "Reconstruction",
+     "score": 2.5
+    },
+    {
+     "id": "5.5.8.1",
+     "title": "Simple Back-Projection",
+     "score": 1.5
+    },
+    {
+     "id": "5.5.8.2",
+     "title": "Filtered Back-Projection",
+     "score": 2.5
+    },
+    {
+     "id": "5.5.8.3",
+     "title": "Iterative Reconstruction Methods",
+     "score": 2.8
+    },
+    {
+     "id": "5.5.8.4",
+     "title": "Sinogram",
+     "score": 2.3
+    },
+    {
+     "id": "5.5.9",
+     "title": "Computer-Aided Detection and Diagnosis, Machine Learning, and Deep Learning (Artificial Intelligence)",
+     "score": 2.3
+    }
+   ],
+   "papers": [
+    {
+     "key": "korner",
+     "text": "articles/korner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.txt",
+     "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "walz",
+     "text": "articles/walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.txt",
+     "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "primrose",
+     "text": "articles/primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography - slides.txt",
+     "pdf": "primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography - slides.pdf",
+     "summary_pdf": "primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography.pdf",
+     "kind": "slide presentation"
+    }
+   ]
+  },
+  {
+   "slot": "PHY08",
+   "num": 8,
+   "title": "Displays, Perception and Imaging Informatics",
+   "module": 5,
+   "moduleTitle": "General Imaging and Informatics Concepts",
+   "sections": [
+    {
+     "id": "5.6",
+     "title": "Display Characteristics and Viewing Conditions"
+    },
+    {
+     "id": "5.7",
+     "title": "The Human Visual System, Perception, and Observer Studies"
+    },
+    {
+     "id": "5.8",
+     "title": "Informatics"
+    }
+   ],
+   "guideLines": [
+    912,
+    1246
+   ],
+   "topics": [
+    {
+     "id": "5.6",
+     "title": "Display Characteristics and Viewing Conditions",
+     "score": 3.0
+    },
+    {
+     "id": "5.6.1",
+     "title": "Technologies",
+     "score": 2.2
+    },
+    {
+     "id": "5.6.1.1",
+     "title": "Grayscale and Color",
+     "score": 2.7
+    },
+    {
+     "id": "5.6.2",
+     "title": "Characteristics",
+     "score": 2.7
+    },
+    {
+     "id": "5.6.2.1",
+     "title": "Luminance",
+     "score": 3.0
+    },
+    {
+     "id": "5.6.2.2",
+     "title": "Pixel Pitch and Matrix Size",
+     "score": 2.8
+    },
+    {
+     "id": "5.6.2.3",
+     "title": "Quality Control",
+     "score": 2.5
+    },
+    {
+     "id": "5.6.2.3.1",
+     "title": "Grayscale Standard Display Function and Just Noticeable Differences",
+     "score": 2.8
+    },
+    {
+     "id": "5.6.3",
+     "title": "Viewing Conditions",
+     "score": 2.5
+    },
+    {
+     "id": "5.6.3.1",
+     "title": "Viewing Distance",
+     "score": 2.5
+    },
+    {
+     "id": "5.6.3.2",
+     "title": "Viewing Angle",
+     "score": 2.5
+    },
+    {
+     "id": "5.6.3.3",
+     "title": "Ambient Lighting and Illuminance",
+     "score": 2.5
+    },
+    {
+     "id": "5.7",
+     "title": "The Human Visual System, Perception, and Observer Studies",
+     "score": 2.3
+    },
+    {
+     "id": "5.7.1",
+     "title": "Visual Acuity, Contrast Sensitivity, and Conspicuity",
+     "score": 2.3
+    },
+    {
+     "id": "5.7.2",
+     "title": "Metrics of Observer Performance",
+     "score": 1.8
+    },
+    {
+     "id": "5.7.2.1",
+     "title": "Predictive Values",
+     "score": 2.2
+    },
+    {
+     "id": "5.7.2.2",
+     "title": "Sensitivity, Specificity, and Accuracy",
+     "score": 2.7
+    },
+    {
+     "id": "5.7.2.3",
+     "title": "Contrast-Detail",
+     "score": 2.8
+    },
+    {
+     "id": "5.7.2.4",
+     "title": "Receiver Operating Characteristic (ROC) Analysis",
+     "score": 2.8
+    },
+    {
+     "id": "5.8",
+     "title": "Informatics",
+     "score": 3.0
+    },
+    {
+     "id": "5.8.1",
+     "title": "Basic Computer Terminology",
+     "score": 2.8
+    },
+    {
+     "id": "5.8.2",
+     "title": "Importance of Standards and Conformance",
+     "score": 2.2
+    },
+    {
+     "id": "5.8.3",
+     "title": "Integrating Healthcare Enterprise (IHE), Health Level 7 (HL7), and DICOM",
+     "score": 2.7
+    },
+    {
+     "id": "5.8.3.1",
+     "title": "Modality Work List",
+     "score": 1.8
+    },
+    {
+     "id": "5.8.3.2",
+     "title": "Components and Terminology of DICOM",
+     "score": 2.8
+    },
+    {
+     "id": "5.8.4",
+     "title": "Picture Archiving and Communication System (PACS), Radiology Information System (RIS), and Hospital Information System (HIS)",
+     "score": 2.7
+    },
+    {
+     "id": "5.8.5",
+     "title": "Electronic Medical Record (EMR)",
+     "score": 2.3
+    },
+    {
+     "id": "5.8.6",
+     "title": "Networks and Data (Image) Exchange",
+     "score": 2.2
+    },
+    {
+     "id": "5.8.6.1",
+     "title": "Bandwidth and Communication Concepts",
+     "score": 1.5
+    },
+    {
+     "id": "5.8.7",
+     "title": "Storage",
+     "score": 2.3
+    },
+    {
+     "id": "5.8.7.1",
+     "title": "Storage Requirements and Disaster Recovery",
+     "score": 2.0
+    },
+    {
+     "id": "5.8.7.2",
+     "title": "Lossy vs. Lossless Data Compression",
+     "score": 2.7
+    },
+    {
+     "id": "5.8.8",
+     "title": "Security and Privacy",
+     "score": 2.0
+    },
+    {
+     "id": "5.8.8.1",
+     "title": "Anonymization, Encryption, and Firewalls",
+     "score": 1.8
+    },
+    {
+     "id": "5.8.8.2",
+     "title": "Research, Health Insurance Portability and Accountability Act (HIPAA), and Institutional Review Boards (IRB)",
+     "score": 2.3
+    }
+   ],
+   "papers": [
+    {
+     "key": "litmanovich",
+     "text": "articles/litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.txt",
+     "pdf": "litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY09",
+   "num": 9,
+   "title": "Radiobiology: From Molecules to Tissue Reactions",
+   "module": 6,
+   "moduleTitle": "Biological Effects of Ionizing Radiation",
+   "sections": [
+    {
+     "id": "6.1",
+     "title": "Principles"
+    },
+    {
+     "id": "6.2",
+     "title": "Molecular Effects of Radiation"
+    },
+    {
+     "id": "6.3",
+     "title": "Cellular Effects of Radiation"
+    },
+    {
+     "id": "6.4",
+     "title": "Systemic Effects of Radiation"
+    },
+    {
+     "id": "6.5",
+     "title": "Tissue Reactions (Deterministic) Effects"
+    }
+   ],
+   "guideLines": [
+    1247,
+    1496
+   ],
+   "topics": [
+    {
+     "id": "6.1.1",
+     "title": "Linear Energy Transfer (LET)",
+     "score": 2.0
+    },
+    {
+     "id": "6.1.2",
+     "title": "Relative Biological Effectiveness (RBE)",
+     "score": 2.3
+    },
+    {
+     "id": "6.1.2.1",
+     "title": "Radiation Weighting Factors",
+     "score": 3.0
+    },
+    {
+     "id": "6.1.3",
+     "title": "Tissue Weighting Factors",
+     "score": 3.0
+    },
+    {
+     "id": "6.2",
+     "title": "Molecular Effects of Radiation",
+     "score": 2.7
+    },
+    {
+     "id": "6.2.1",
+     "title": "Direct vs. Indirect Effects",
+     "score": 2.7
+    },
+    {
+     "id": "6.2.2",
+     "title": "Effects of Radiation on DNA",
+     "score": 2.3
+    },
+    {
+     "id": "6.3",
+     "title": "Cellular Effects of Radiation",
+     "score": 2.3
+    },
+    {
+     "id": "6.3.1",
+     "title": "Law of Bergonié and Tribondeau",
+     "score": 2.7
+    },
+    {
+     "id": "6.3.2",
+     "title": "Radiosensitivity of Different Cell Types",
+     "score": 2.7
+    },
+    {
+     "id": "6.3.3",
+     "title": "Cell Cycle Radiosensitivity",
+     "score": 1.7
+    },
+    {
+     "id": "6.3.4",
+     "title": "Cell Damage, Survival, Repair, and Death",
+     "score": 2.3
+    },
+    {
+     "id": "6.4",
+     "title": "Systemic Effects of Radiation",
+     "score": 2.7
+    },
+    {
+     "id": "6.4.1",
+     "title": "Tissue and Organs",
+     "score": 2.7
+    },
+    {
+     "id": "6.4.2",
+     "title": "Whole Body",
+     "score": 3.0
+    },
+    {
+     "id": "6.4.3",
+     "title": "Population (Age and Gender)",
+     "score": 3.0
+    },
+    {
+     "id": "6.5",
+     "title": "Tissue Reactions (Deterministic) Effects",
+     "score": 3.0
+    },
+    {
+     "id": "6.5.1",
+     "title": "Acute Radiation Syndromes",
+     "score": 2.3
+    },
+    {
+     "id": "6.5.1.1",
+     "title": "Sequence of Events",
+     "score": 2.0
+    },
+    {
+     "id": "6.5.1.2",
+     "title": "Hematopoietic",
+     "score": 2.3
+    },
+    {
+     "id": "6.5.1.3",
+     "title": "Gastrointestinal",
+     "score": 2.3
+    },
+    {
+     "id": "6.5.1.4",
+     "title": "Neurovascular",
+     "score": 2.3
+    },
+    {
+     "id": "6.5.1.5",
+     "title": "LD50/60",
+     "score": 2.3
+    },
+    {
+     "id": "6.5.1.6",
+     "title": "Monitoring and Intervention",
+     "score": 2.3
+    },
+    {
+     "id": "6.5.2",
+     "title": "Skin Effects",
+     "score": 3.0
+    },
+    {
+     "id": "6.5.3",
+     "title": "Lens Effects",
+     "score": 3.0
+    },
+    {
+     "id": "6.5.4",
+     "title": "Reproductive Impact",
+     "score": 2.7
+    }
+   ],
+   "papers": [
+    {
+     "key": "kalra",
+     "text": "articles/kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.txt",
+     "pdf": "kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "verdun",
+     "text": "articles/verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.txt",
+     "pdf": "verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY10",
+   "num": 10,
+   "title": "Stochastic Effects, Teratogenesis and Radiation Risk",
+   "module": 6,
+   "moduleTitle": "Biological Effects of Ionizing Radiation",
+   "sections": [
+    {
+     "id": "6.6",
+     "title": "Stochastic Radiation Effects"
+    },
+    {
+     "id": "6.7",
+     "title": "Teratogenesis"
+    },
+    {
+     "id": "6.8",
+     "title": "Radiation Risk"
+    },
+    {
+     "id": "6.9",
+     "title": "Information Sources"
+    }
+   ],
+   "guideLines": [
+    1247,
+    1496
+   ],
+   "topics": [
+    {
+     "id": "6.6",
+     "title": "Stochastic Radiation Effects",
+     "score": 3.0
+    },
+    {
+     "id": "6.6.1",
+     "title": "Radiation Epidemiological Studies",
+     "score": 2.3
+    },
+    {
+     "id": "6.6.2",
+     "title": "Carcinogenesis",
+     "score": 2.7
+    },
+    {
+     "id": "6.6.2.1",
+     "title": "Radiation-Induced Cancers",
+     "score": 3.0
+    },
+    {
+     "id": "6.6.2.1.1",
+     "title": "Leukemia",
+     "score": 3.0
+    },
+    {
+     "id": "6.6.2.1.2",
+     "title": "Solid Tumors",
+     "score": 3.0
+    },
+    {
+     "id": "6.6.2.2",
+     "title": "Spontaneous Rate (Natural Incidence)",
+     "score": 3.0
+    },
+    {
+     "id": "6.6.2.3",
+     "title": "Latency",
+     "score": 3.0
+    },
+    {
+     "id": "6.6.3",
+     "title": "Mutagenesis",
+     "score": 2.3
+    },
+    {
+     "id": "6.7",
+     "title": "Teratogenesis",
+     "score": 2.7
+    },
+    {
+     "id": "6.7.1.1",
+     "title": "Developmental Effects",
+     "score": 3.0
+    },
+    {
+     "id": "6.7.1.2",
+     "title": "Childhood Leukemia",
+     "score": 2.7
+    },
+    {
+     "id": "6.7.1.3",
+     "title": "Gestational Sensitivity",
+     "score": 2.7
+    },
+    {
+     "id": "6.8",
+     "title": "Radiation Risk",
+     "score": 3.0
+    },
+    {
+     "id": "6.8.1",
+     "title": "Benefit vs. Risk in Radiology",
+     "score": 3.0
+    },
+    {
+     "id": "6.8.2",
+     "title": "Definition and Communication of Risk (e.g., relative, absolute, etc.)",
+     "score": 2.3
+    },
+    {
+     "id": "6.8.3",
+     "title": "Dose-Response Models",
+     "score": 3.0
+    },
+    {
+     "id": "6.8.3.1",
+     "title": "Linear, No-Threshold (LNT)",
+     "score": 3.0
+    },
+    {
+     "id": "6.8.3.2",
+     "title": "Linear-Quadratic",
+     "score": 2.7
+    },
+    {
+     "id": "6.8.3.3",
+     "title": "Radiation Hormesis/Adaptive Response",
+     "score": 2.0
+    },
+    {
+     "id": "6.8.3.4",
+     "title": "Bystander Effect",
+     "score": 2.3
+    },
+    {
+     "id": "6.9",
+     "title": "Information Sources",
+     "score": 2.3
+    },
+    {
+     "id": "6.9.1.1",
+     "title": "Biological Effects of Ionizing Radiation Reports (e.g., BEIR VII)",
+     "score": 2.3
+    },
+    {
+     "id": "6.9.1.2",
+     "title": "International Council on Radiation Protection (ICRP)",
+     "score": 2.3
+    },
+    {
+     "id": "6.9.1.3",
+     "title": "National Council on Radiation Protection (e.g., NCRP 116, 168)",
+     "score": 2.3
+    },
+    {
+     "id": "6.9.1.4",
+     "title": "United Nations Scientific Committee on the Effects of Atomic Radiation Reports (UNSCEAR)",
+     "score": 2.3
+    },
+    {
+     "id": "6.9.1.5",
+     "title": "Nuclear Regulatory Commission (NRC)",
+     "score": 2.3
+    },
+    {
+     "id": "6.9.1.6",
+     "title": "National Cancer Institute (NCI) Common Toxicity Criteria for Dermatology/Skin",
+     "score": 2.3
+    },
+    {
+     "id": "6.9.1.7",
+     "title": "American College of Radiology (ACR) Appropriateness Criteria for Medical Procedures",
+     "score": 2.7
+    }
+   ],
+   "papers": [
+    {
+     "key": "verdun",
+     "text": "articles/verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.txt",
+     "pdf": "verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "tirada15",
+     "text": "articles/tirada-et-al-2015-imaging-pregnant-and-lactating-patients.txt",
+     "pdf": "tirada-et-al-2015-imaging-pregnant-and-lactating-patients.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "nagayama",
+     "text": "articles/nagayama-et-al-2018-radiation-dose-reduction-at-pediatric-ct-use-of-low-tube-voltage-and-iterative-reconstruction.txt",
+     "pdf": "nagayama-et-al-2018-radiation-dose-reduction-at-pediatric-ct-use-of-low-tube-voltage-and-iterative-reconstruction.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY11",
+   "num": 11,
+   "title": "Population Exposure, Occupational Dose and Dose Limits",
+   "module": 7,
+   "moduleTitle": "Radiation Protection and Associated Regulations",
+   "sections": [
+    {
+     "id": "7.1",
+     "title": "National Council on Radiation Protection (NCRP) 160"
+    },
+    {
+     "id": "7.2",
+     "title": "Medical Sources: Occupational Doses"
+    },
+    {
+     "id": "7.3",
+     "title": "Monitoring Patient Dose"
+    },
+    {
+     "id": "7.4",
+     "title": "Dose limits"
+    }
+   ],
+   "guideLines": [
+    1497,
+    1862
+   ],
+   "topics": [
+    {
+     "id": "7.1",
+     "title": "National Council on Radiation Protection (NCRP) 160",
+     "score": 3.0
+    },
+    {
+     "id": "7.1.1",
+     "title": "Natural Background",
+     "score": 3.0
+    },
+    {
+     "id": "7.1.2",
+     "title": "Medical Dose to Patients",
+     "score": 3.0
+    },
+    {
+     "id": "7.1.3",
+     "title": "Consumer Products and Activities",
+     "score": 1.0
+    },
+    {
+     "id": "7.1.4",
+     "title": "Industrial, Security, Medical, Educational, and Research",
+     "score": 1.0
+    },
+    {
+     "id": "7.1.5",
+     "title": "Occupational",
+     "score": 2.3
+    },
+    {
+     "id": "7.2",
+     "title": "Medical Sources: Occupational Doses",
+     "score": 3.0
+    },
+    {
+     "id": "7.2.1",
+     "title": "Projection Radiography",
+     "score": 2.7
+    },
+    {
+     "id": "7.2.2",
+     "title": "Mammography",
+     "score": 2.7
+    },
+    {
+     "id": "7.2.3",
+     "title": "Fluoroscopy",
+     "score": 3.0
+    },
+    {
+     "id": "7.2.4",
+     "title": "Interventional Radiology and Diagnostic Angiography",
+     "score": 3.0
+    },
+    {
+     "id": "7.2.5",
+     "title": "CT",
+     "score": 3.0
+    },
+    {
+     "id": "7.2.6",
+     "title": "Sealed Source Radioactive Material",
+     "score": 2.7
+    },
+    {
+     "id": "7.2.7",
+     "title": "Unsealed Source Radioactive Material",
+     "score": 2.7
+    },
+    {
+     "id": "7.3",
+     "title": "Monitoring Patient Dose",
+     "score": 3.0
+    },
+    {
+     "id": "7.3.1",
+     "title": "Diagnostic Reference Levels (DRL) and “Trigger” Levels",
+     "score": 3.0
+    },
+    {
+     "id": "7.3.2",
+     "title": "Joint Commission Sentinel Events",
+     "score": 3.0
+    },
+    {
+     "id": "7.3.3",
+     "title": "Nuclear Regulatory Commission (NRC) Medical Event",
+     "score": 3.0
+    },
+    {
+     "id": "7.3.4",
+     "title": "Patient Dose Tracking",
+     "score": 3.0
+    },
+    {
+     "id": "7.4",
+     "title": "Dose limits",
+     "score": 3.0
+    },
+    {
+     "id": "7.4.1",
+     "title": "Occupational Dose Limits",
+     "score": 3.0
+    },
+    {
+     "id": "7.4.1.1",
+     "title": "Effective Dose",
+     "score": 3.0
+    },
+    {
+     "id": "7.4.1.2",
+     "title": "Specific Organ",
+     "score": 2.3
+    },
+    {
+     "id": "7.4.1.3",
+     "title": "Pregnant Workers",
+     "score": 3.0
+    },
+    {
+     "id": "7.4.1.4",
+     "title": "Limit to Minors",
+     "score": 1.0
+    },
+    {
+     "id": "7.4.2",
+     "title": "Members of the Public",
+     "score": 3.0
+    },
+    {
+     "id": "7.4.2.1",
+     "title": "General",
+     "score": 3.0
+    },
+    {
+     "id": "7.4.2.2",
+     "title": "Caregivers",
+     "score": 2.7
+    }
+   ],
+   "papers": [
+    {
+     "key": "verdun",
+     "text": "articles/verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.txt",
+     "pdf": "verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "kalra",
+     "text": "articles/kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.txt",
+     "pdf": "kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "litmanovich",
+     "text": "articles/litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.txt",
+     "pdf": "litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY12",
+   "num": 12,
+   "title": "Radiation Detectors, Protection Principles and Regulators",
+   "module": 7,
+   "moduleTitle": "Radiation Protection and Associated Regulations",
+   "sections": [
+    {
+     "id": "7.5",
+     "title": "Radiation Detectors"
+    },
+    {
+     "id": "7.6",
+     "title": "Principles of Radiation Protection"
+    },
+    {
+     "id": "7.7",
+     "title": "Advisory Bodies"
+    },
+    {
+     "id": "7.8",
+     "title": "Regulatory Agencies"
+    }
+   ],
+   "guideLines": [
+    1497,
+    1862
+   ],
+   "topics": [
+    {
+     "id": "7.5",
+     "title": "Radiation Detectors",
+     "score": 3.0
+    },
+    {
+     "id": "7.5.1",
+     "title": "Personnel Dosimeters",
+     "score": 3.0
+    },
+    {
+     "id": "7.5.1.1",
+     "title": "Thermoluminescent Dosimeters (TLDs)",
+     "score": 2.3
+    },
+    {
+     "id": "7.5.1.2",
+     "title": "Optically Stimulated Luminescent (OSL) Dosimeters",
+     "score": 3.0
+    },
+    {
+     "id": "7.5.1.3",
+     "title": "Direct-Ion Storage Dosimeters",
+     "score": 1.0
+    },
+    {
+     "id": "7.5.1.4",
+     "title": "Real-Time Dosimeters",
+     "score": 1.3
+    },
+    {
+     "id": "7.5.1.5",
+     "title": "Applications: Appropriate Use and Wearing",
+     "score": 3.0
+    },
+    {
+     "id": "7.5.1.6",
+     "title": "Limitations and Challenges in Use",
+     "score": 2.3
+    },
+    {
+     "id": "7.5.2",
+     "title": "Area Monitors",
+     "score": 2.0
+    },
+    {
+     "id": "7.5.2.1",
+     "title": "Dosimeters",
+     "score": 1.7
+    },
+    {
+     "id": "7.5.2.2",
+     "title": "Ion Chambers",
+     "score": 3.0
+    },
+    {
+     "id": "7.5.2.3",
+     "title": "Geiger–Müeller (GM)",
+     "score": 3.0
+    },
+    {
+     "id": "7.5.2.4",
+     "title": "Scintillators",
+     "score": 3.0
+    },
+    {
+     "id": "7.6",
+     "title": "Principles of Radiation Protection",
+     "score": 3.0
+    },
+    {
+     "id": "7.6.1",
+     "title": "Time",
+     "score": 3.0
+    },
+    {
+     "id": "7.6.2",
+     "title": "Distance",
+     "score": 3.0
+    },
+    {
+     "id": "7.6.3",
+     "title": "Shielding (Personal)",
+     "score": 3.0
+    },
+    {
+     "id": "7.6.4",
+     "title": "Shielding (Structural)",
+     "score": 1.0
+    },
+    {
+     "id": "7.6.4.1",
+     "title": "Uncontrolled vs. Controlled",
+     "score": 1.7
+    },
+    {
+     "id": "7.6.5",
+     "title": "Contamination Control",
+     "score": 3.0
+    },
+    {
+     "id": "7.6.6",
+     "title": "As Low as Reasonably Achievable (ALARA)",
+     "score": 3.0
+    },
+    {
+     "id": "7.6.7",
+     "title": "Procedure Appropriateness (Justification)",
+     "score": 2.7
+    },
+    {
+     "id": "7.7",
+     "title": "Advisory Bodies",
+     "score": 1.7
+    },
+    {
+     "id": "7.7.1",
+     "title": "International Commission on Radiological Protection (ICRP)",
+     "score": 1.7
+    },
+    {
+     "id": "7.7.2",
+     "title": "National Council on Radiation Protection and Measurements (NCRP)",
+     "score": 1.7
+    },
+    {
+     "id": "7.7.3",
+     "title": "Conference of Radiation Control Program Directors (CRCPD)",
+     "score": 1.3
+    },
+    {
+     "id": "7.7.4",
+     "title": "International Atomic Energy Agency (IAEA)",
+     "score": 1.3
+    },
+    {
+     "id": "7.7.5",
+     "title": "American College of Radiology (ACR)",
+     "score": 2.0
+    },
+    {
+     "id": "7.7.6",
+     "title": "National Electrical Manufacturers Association (NEMA) (Medical Imaging and Technology Alliance or MITA)",
+     "score": 1.7
+    },
+    {
+     "id": "7.7.7",
+     "title": "International Commission on Radiation Units",
+     "score": 1.3
+    },
+    {
+     "id": "7.8",
+     "title": "Regulatory Agencies",
+     "score": 2.3
+    },
+    {
+     "id": "7.8.1",
+     "title": "U.S. Nuclear Regulatory Commission and Agreement States",
+     "score": 2.3
+    },
+    {
+     "id": "7.8.1.1",
+     "title": "10 CFR Parts 19, 20, 30, 32, 35, 110",
+     "score": 2.3
+    },
+    {
+     "id": "7.8.1.2",
+     "title": "The Joint Commission (TJC)",
+     "score": 2.3
+    },
+    {
+     "id": "7.8.1.3",
+     "title": "Guidance Documents (NUREG 1556, Vols. 9 & 11)",
+     "score": 1.7
+    },
+    {
+     "id": "7.8.1.4",
+     "title": "Regulatory Guides",
+     "score": 1.0
+    },
+    {
+     "id": "7.8.2",
+     "title": "States: For Machine-Produced Sources",
+     "score": 1.0
+    },
+    {
+     "id": "7.8.2.1",
+     "title": "Suggested State Regulations",
+     "score": 1.0
+    },
+    {
+     "id": "7.8.3",
+     "title": "U.S. Food and Drug Administration (FDA)",
+     "score": 1.7
+    },
+    {
+     "id": "7.8.4",
+     "title": "U.S. Office of Human Research Protections (OHRP)",
+     "score": 1.3
+    },
+    {
+     "id": "7.8.5",
+     "title": "U.S. Department of Transportation (DOT)",
+     "score": 2.0
+    },
+    {
+     "id": "7.8.6",
+     "title": "U.S. Department of Labor (OSHA)",
+     "score": 1.0
+    },
+    {
+     "id": "7.8.7",
+     "title": "International Electro-Technical Commission (IEC)",
+     "score": 1.3
+    }
+   ],
+   "papers": []
+  },
+  {
+   "slot": "PHY13",
+   "num": 13,
+   "title": "Radioactive Materials Safety, Fetal Dose and Emergencies",
+   "module": 7,
+   "moduleTitle": "Radiation Protection and Associated Regulations",
+   "sections": [
+    {
+     "id": "7.9",
+     "title": "Radiation Safety with Radioactive Materials"
+    },
+    {
+     "id": "7.10",
+     "title": "Estimating Effective Fetal Dose (Procedure-Specific Doses)"
+    },
+    {
+     "id": "7.11",
+     "title": "Radiological Emergencies"
+    }
+   ],
+   "guideLines": [
+    1497,
+    1862
+   ],
+   "topics": [
+    {
+     "id": "7.9",
+     "title": "Radiation Safety with Radioactive Materials",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.1",
+     "title": "Surveys",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.1.1",
+     "title": "Area",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.1.2",
+     "title": "Wipe Test",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.1.3",
+     "title": "Spills",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.2",
+     "title": "Ordering, Receiving, and Unpacking Radioactive Materials",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.3",
+     "title": "Contamination Control",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.4",
+     "title": "Radioactive Waste Management",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.5.1",
+     "title": "Diagnostic Authorized User (10 CFR 35.200 and 35.100, or Equivalent Agreement State Regulations)",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.5.2",
+     "title": "Therapeutic Authorized User (10 CFR 35.300 and 35.1000, or Equivalent Agreement State Regulations)",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.5.3",
+     "title": "Radiation Safety Officer",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.6",
+     "title": "Medical Events",
+     "score": 3.0
+    },
+    {
+     "id": "7.9.6.1",
+     "title": "Reportable",
+     "score": 2.3
+    },
+    {
+     "id": "7.9.6.2",
+     "title": "Person or Agency to Receive Report",
+     "score": 1.7
+    },
+    {
+     "id": "7.9.7",
+     "title": "Special Considerations",
+     "score": 1.3
+    },
+    {
+     "id": "7.9.7.1",
+     "title": "Pregnant Patients",
+     "score": 2.7
+    },
+    {
+     "id": "7.9.7.2",
+     "title": "Breast-Feeding Patients",
+     "score": 2.7
+    },
+    {
+     "id": "7.9.7.3",
+     "title": "Caregivers",
+     "score": 2.7
+    },
+    {
+     "id": "7.9.7.4",
+     "title": "Patient Release",
+     "score": 2.7
+    },
+    {
+     "id": "7.9.7.5",
+     "title": "Written Instructions",
+     "score": 2.7
+    },
+    {
+     "id": "7.10",
+     "title": "Estimating Effective Fetal Dose (Procedure-Specific Doses)",
+     "score": 2.7
+    },
+    {
+     "id": "7.10.1",
+     "title": "Radiography",
+     "score": 2.0
+    },
+    {
+     "id": "7.10.2",
+     "title": "Mammography",
+     "score": 2.0
+    },
+    {
+     "id": "7.10.3",
+     "title": "Fluoroscopy",
+     "score": 2.0
+    },
+    {
+     "id": "7.10.4",
+     "title": "Computed Tomography",
+     "score": 2.7
+    },
+    {
+     "id": "7.10.5",
+     "title": "Nuclear Medicine",
+     "score": 2.7
+    },
+    {
+     "id": "7.11",
+     "title": "Radiological Emergencies",
+     "score": 1.7
+    },
+    {
+     "id": "7.11.1",
+     "title": "Triage: Evaluation, Dispensation, and Initial Treatment",
+     "score": 1.7
+    }
+   ],
+   "papers": [
+    {
+     "key": "tirada15",
+     "text": "articles/tirada-et-al-2015-imaging-pregnant-and-lactating-patients.txt",
+     "pdf": "tirada-et-al-2015-imaging-pregnant-and-lactating-patients.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY14",
+   "num": 14,
+   "title": "Radiography: Geometry, Components and Detectors",
+   "module": 8,
+   "moduleTitle": "General Radiography: Projection Imaging Concepts and Detectors",
+   "sections": [
+    {
+     "id": "8.1",
+     "title": "Underlying Technology and Physics Principles"
+    }
+   ],
+   "guideLines": [
+    1863,
+    2328
+   ],
+   "topics": [
+    {
+     "id": "8.1.1",
+     "title": "Geometry",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.1.1",
+     "title": "Inverse-Square Law",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.1.2",
+     "title": "Beam Divergence and Radiation Field Size (Field of View)",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.1.3",
+     "title": "System Geometry",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.1.3.1",
+     "title": "Source-to-Image Distance (SID)",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.1.3.2",
+     "title": "Source-to-Object Distance (SOD)",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.1.3.3",
+     "title": "Object-to-Image Distance (OID)",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.1.3.4",
+     "title": "Geometric Magnification",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.2",
+     "title": "Primary System Components",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.2.1",
+     "title": "X-ray Tube and Generator",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.2.2",
+     "title": "Filtration (Inherent, Added, and Compensation)",
+     "score": 2.8
+    },
+    {
+     "id": "8.1.2.3",
+     "title": "Collimator Assembly (Collimator and Light Field)",
+     "score": 2.8
+    },
+    {
+     "id": "8.1.2.4",
+     "title": "Anti-Scatter Grid and Bucky",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.2.5",
+     "title": "Automatic Exposure Control (AEC)",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.2.6",
+     "title": "Detector",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.2.7",
+     "title": "Control Console",
+     "score": 2.2
+    },
+    {
+     "id": "8.1.3",
+     "title": "Radiographic Detectors",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.3.1",
+     "title": "Detector Characteristics",
+     "score": 2.6
+    },
+    {
+     "id": "8.1.3.1.1",
+     "title": "Dynamic Range",
+     "score": 2.6
+    },
+    {
+     "id": "8.1.3.1.2",
+     "title": "Quantum Mottle, Electronic Noise, and Saturation",
+     "score": 2.4
+    },
+    {
+     "id": "8.1.3.1.3",
+     "title": "Detection Efficiency (Sensitivity)",
+     "score": 1.4
+    },
+    {
+     "id": "8.1.3.2",
+     "title": "Computed Radiography (CR, PSP-Photostimulable Phosphor)",
+     "score": 2.4
+    },
+    {
+     "id": "8.1.3.2.1",
+     "title": "Primary Components – Imaging Plate and Plate Reader",
+     "score": 2.4
+    },
+    {
+     "id": "8.1.3.2.2",
+     "title": "Storage Phosphors and Latent Image Formation",
+     "score": 2.2
+    },
+    {
+     "id": "8.1.3.2.3",
+     "title": "Signal Readout and Image Formation",
+     "score": 2.2
+    },
+    {
+     "id": "8.1.3.2.4",
+     "title": "Pre-Processing (Gain, Uniformity Correction, etc.)",
+     "score": 2.0
+    },
+    {
+     "id": "8.1.3.2.5",
+     "title": "Post-Processing (Histogram Equalization, etc.)",
+     "score": 2.0
+    },
+    {
+     "id": "8.1.3.3",
+     "title": "Indirect and Direct Digital Detectors",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.3.3.1",
+     "title": "Primary Components",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.3.3.2",
+     "title": "Detector Element Size",
+     "score": 3.0
+    },
+    {
+     "id": "8.1.3.3.3",
+     "title": "Charge Conversion (Photon to Electrical Signal)",
+     "score": 1.4
+    },
+    {
+     "id": "8.1.3.3.4",
+     "title": "Charge Collection (Charge-Coupled Devices (CCD) and Thin-Film Transistors (TFT))",
+     "score": 1.0
+    },
+    {
+     "id": "8.1.3.3.5",
+     "title": "Signal Readout and Image Formation",
+     "score": 1.4
+    },
+    {
+     "id": "8.1.3.3.6",
+     "title": "Pre-Processing (Gain, Bad Pixel Correction, etc.)",
+     "score": 1.8
+    },
+    {
+     "id": "8.1.3.3.7",
+     "title": "Post-Processing (Histogram Equalization, etc.)",
+     "score": 1.6
+    },
+    {
+     "id": "8.1.3.4",
+     "title": "Pediatric vs. Adult",
+     "score": 2.2
+    },
+    {
+     "id": "8.1.3.5",
+     "title": "Strengths and Weaknesses of Each Detector Type",
+     "score": 3.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "korner",
+     "text": "articles/korner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.txt",
+     "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "walz",
+     "text": "articles/walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.txt",
+     "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY15",
+   "num": 15,
+   "title": "Radiography: Effective Use",
+   "module": 8,
+   "moduleTitle": "General Radiography: Projection Imaging Concepts and Detectors",
+   "sections": [
+    {
+     "id": "8.2",
+     "title": "Effective Use"
+    }
+   ],
+   "guideLines": [
+    1863,
+    2328
+   ],
+   "topics": [
+    {
+     "id": "8.2.1",
+     "title": "Applications",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.1.1",
+     "title": "Head/Neck",
+     "score": 2.6
+    },
+    {
+     "id": "8.2.1.2",
+     "title": "Chest",
+     "score": 2.8
+    },
+    {
+     "id": "8.2.1.3",
+     "title": "Abdomen/Pelvis",
+     "score": 2.8
+    },
+    {
+     "id": "8.2.1.4",
+     "title": "Spinal",
+     "score": 2.6
+    },
+    {
+     "id": "8.2.1.5",
+     "title": "Extremities",
+     "score": 2.8
+    },
+    {
+     "id": "8.2.2",
+     "title": "Acquisition Modes",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.2.1",
+     "title": "Stationary vs. Portable",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.2.2",
+     "title": "Table Bucky, Wall Stand, ‘Free Cassette,’ and Table Top",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.2.3",
+     "title": "Manual vs. AEC Technique",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.3",
+     "title": "Scatter and Scatter Reduction",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.3.1",
+     "title": "Scatter-to-Primary Ratio (Patient Size, Field Size, Acquisition Technique)",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.3.2",
+     "title": "Anti-Scatter Grid",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.4",
+     "title": "System Setup and Patient Positioning",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.4.1",
+     "title": "Collimation, Light Field, and Field of View",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.4.2",
+     "title": "Positioning Effects on Dose and Image Quality",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.4.3",
+     "title": "Anti-Scatter Grid",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.4.3.1",
+     "title": "Grid Ratio",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.4.3.2",
+     "title": "Focal Distance and SID",
+     "score": 2.6
+    },
+    {
+     "id": "8.2.4.3.4",
+     "title": "Bucky Factor",
+     "score": 3.0
+    },
+    {
+     "id": "8.2.5",
+     "title": "Technique Selection",
+     "score": 2.8
+    }
+   ],
+   "papers": [
+    {
+     "key": "korner",
+     "text": "articles/korner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.txt",
+     "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "walz",
+     "text": "articles/walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.txt",
+     "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY16",
+   "num": 16,
+   "title": "Radiography: Image Quality, Artifacts and Quality Management",
+   "module": 8,
+   "moduleTitle": "General Radiography: Projection Imaging Concepts and Detectors",
+   "sections": [
+    {
+     "id": "8.3",
+     "title": "Image Characteristics and Artifacts"
+    },
+    {
+     "id": "8.4",
+     "title": "Safety, Quality Management, and Regulatory Issues"
+    }
+   ],
+   "guideLines": [
+    1863,
+    2328
+   ],
+   "topics": [
+    {
+     "id": "8.3.1",
+     "title": "Image Quality Characteristics",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.1.1",
+     "title": "Hi-Contrast Spatial Resolution",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.1.1.1",
+     "title": "Focal Spot Size and Geometric Blur",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.1.1.2",
+     "title": "Detector Blur",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.1.1.3",
+     "title": "Magnification",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.1.2",
+     "title": "Low-Contrast Resolution (LCR) and Contrast Sensitivity",
+     "score": 2.2
+    },
+    {
+     "id": "8.3.1.2.1",
+     "title": "Subject and Image Contrast",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.1.2.2",
+     "title": "Collimation and Scatter",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.1.3",
+     "title": "Image Noise and Signal-to-Noise Ratio (SNR)",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.1.3.1",
+     "title": "Receptor Dose, Exposure Index (EI), and Deviation Index (DI)",
+     "score": 2.4
+    },
+    {
+     "id": "8.3.1.3.2",
+     "title": "Structured, Electronic, Anatomical, and Quantum Noise",
+     "score": 2.2
+    },
+    {
+     "id": "8.3.1.4",
+     "title": "Technique Selection Effect on Image Quality",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.1.5",
+     "title": "Temporal Resolution – Exposure Time",
+     "score": 2.4
+    },
+    {
+     "id": "8.3.1.6",
+     "title": "Inherent Trade-Offs between Radiation Dose and Image Quality",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.2",
+     "title": "Planar Radiography Artifacts and Image Degradation",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.2.1",
+     "title": "Anatomical Superposition",
+     "score": 3.0
+    },
+    {
+     "id": "8.3.2.2",
+     "title": "Patient Motion",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.2.3",
+     "title": "Anti-Scatter Grid – Alignment, Focal Distance, Grid Cutoff",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.2.4",
+     "title": "Field Uniformity and the Heel Effect",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.2.5",
+     "title": "Image Processing",
+     "score": 2.4
+    },
+    {
+     "id": "8.3.3",
+     "title": "Computed Radiography (CR)",
+     "score": 2.2
+    },
+    {
+     "id": "8.3.3.1",
+     "title": "Acquisition Artifacts (e.g., Double Exposure, Fogged Plate)",
+     "score": 2.2
+    },
+    {
+     "id": "8.3.3.2",
+     "title": "Hardware Artifacts (e.g., Debris, Mechanical Stress, Incomplete Erasure)",
+     "score": 2.2
+    },
+    {
+     "id": "8.3.3.3",
+     "title": "Software Artifacts (e.g., Radiation Field Identification and Processing)",
+     "score": 2.0
+    },
+    {
+     "id": "8.3.4",
+     "title": "Digital Radiography (DR)",
+     "score": 2.6
+    },
+    {
+     "id": "8.3.4.1",
+     "title": "Readout Errors (e.g., Power Interruption, Electromagnetic Interference)",
+     "score": 2.4
+    },
+    {
+     "id": "8.3.4.2",
+     "title": "Detector (e.g., Dead Pixels)",
+     "score": 2.8
+    },
+    {
+     "id": "8.3.4.3",
+     "title": "Processing (e.g., Uniformity Correction)",
+     "score": 2.4
+    },
+    {
+     "id": "8.4.1",
+     "title": "Factors Affecting Patient Dose",
+     "score": 2.8
+    },
+    {
+     "id": "8.4.1.1",
+     "title": "Patient Habitus",
+     "score": 2.6
+    },
+    {
+     "id": "8.4.1.2",
+     "title": "Patient Shielding",
+     "score": 1.6
+    },
+    {
+     "id": "8.4.1.3",
+     "title": "Appropriate Use of AEC",
+     "score": 3.0
+    },
+    {
+     "id": "8.4.2",
+     "title": "Radiation Dose and Dose Indicators",
+     "score": 3.0
+    },
+    {
+     "id": "8.4.2.1",
+     "title": "Entrance Skin Air Kerma",
+     "score": 3.0
+    },
+    {
+     "id": "8.4.2.2",
+     "title": "Kerma-Area Product (KAP)",
+     "score": 2.4
+    },
+    {
+     "id": "8.4.2.3",
+     "title": "Effective Dose",
+     "score": 2.8
+    },
+    {
+     "id": "8.4.2.4",
+     "title": "Exposure Index (EI)/Deviation Index (DI)",
+     "score": 2.8
+    },
+    {
+     "id": "8.4.2.5",
+     "title": "Dose Reference Levels",
+     "score": 2.6
+    },
+    {
+     "id": "8.4.2.6",
+     "title": "Typical Values (Adult, Pediatric, and Fetal)",
+     "score": 3.0
+    },
+    {
+     "id": "8.4.3",
+     "title": "Quality Assurance and Quality Control Program",
+     "score": 1.0
+    },
+    {
+     "id": "8.4.3.1",
+     "title": "Repeat/Reject Analysis",
+     "score": 1.4
+    },
+    {
+     "id": "8.4.3.2",
+     "title": "EI/DI Analysis",
+     "score": 1.4
+    },
+    {
+     "id": "8.4.3.3",
+     "title": "State/Federal Regulatory Requirements",
+     "score": 1.2
+    },
+    {
+     "id": "8.4.3.4",
+     "title": "Oversight of Physicists and Technologists QA/QC Activities",
+     "score": 1.3
+    }
+   ],
+   "papers": [
+    {
+     "key": "walz",
+     "text": "articles/walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.txt",
+     "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "korner",
+     "text": "articles/korner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.txt",
+     "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY17",
+   "num": 17,
+   "title": "Mammography: Technology and Physics",
+   "module": 9,
+   "moduleTitle": "Mammography",
+   "sections": [
+    {
+     "id": "9.1",
+     "title": "Underlying Technology and Physics Principles"
+    }
+   ],
+   "guideLines": [
+    2329,
+    2619
+   ],
+   "topics": [
+    {
+     "id": "9.1.1.1",
+     "title": "Full-Field Digital Mammography",
+     "score": 3.0
+    },
+    {
+     "id": "9.1.1.2",
+     "title": "Stereotactic Biopsy System",
+     "score": 2.6
+    },
+    {
+     "id": "9.1.1.3",
+     "title": "Tomosynthesis",
+     "score": 3.0
+    },
+    {
+     "id": "9.1.2.1",
+     "title": "Target Materials",
+     "score": 3.0
+    },
+    {
+     "id": "9.1.2.2",
+     "title": "Filter Materials",
+     "score": 3.0
+    },
+    {
+     "id": "9.1.2.3",
+     "title": "Compression Paddles",
+     "score": 2.9
+    },
+    {
+     "id": "9.1.2.4",
+     "title": "Grid",
+     "score": 3.0
+    },
+    {
+     "id": "9.1.2.5",
+     "title": "Magnification Stand",
+     "score": 2.4
+    },
+    {
+     "id": "9.1.2.6",
+     "title": "Automatic Exposure Control (AEC)",
+     "score": 3.0
+    },
+    {
+     "id": "9.1.2.7",
+     "title": "Collimation",
+     "score": 2.9
+    },
+    {
+     "id": "9.1.2.8",
+     "title": "Detectors",
+     "score": 2.9
+    },
+    {
+     "id": "9.1.3.1",
+     "title": "K-Edge Attenuation",
+     "score": 2.9
+    },
+    {
+     "id": "9.1.3.2",
+     "title": "X-ray Spectrum",
+     "score": 2.7
+    },
+    {
+     "id": "9.1.3.4",
+     "title": "Image Contrast and Attenuation of Breast Tissues and Lesions",
+     "score": 2.7
+    },
+    {
+     "id": "9.1.3.5",
+     "title": "Breast Compression",
+     "score": 3.0
+    },
+    {
+     "id": "9.1.3.6",
+     "title": "Stereotactic Visualization",
+     "score": 2.1
+    },
+    {
+     "id": "9.1.3.7",
+     "title": "Principles of Tomosynthesis",
+     "score": 2.9
+    }
+   ],
+   "papers": [
+    {
+     "key": "tirada19",
+     "text": "articles/tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.txt",
+     "pdf": "tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY18",
+   "num": 18,
+   "title": "Mammography: Effective Use, Artifacts and MQSA",
+   "module": 9,
+   "moduleTitle": "Mammography",
+   "sections": [
+    {
+     "id": "9.2",
+     "title": "Effective Use"
+    },
+    {
+     "id": "9.3",
+     "title": "Image Characteristics and Artifacts"
+    },
+    {
+     "id": "9.4",
+     "title": "Safety, Quality Management, and Regulatory Issues"
+    }
+   ],
+   "guideLines": [
+    2329,
+    2619
+   ],
+   "topics": [
+    {
+     "id": "9.2.1.1",
+     "title": "Benefits and Risks",
+     "score": 3.0
+    },
+    {
+     "id": "9.2.1.2",
+     "title": "Purpose of Screening and Diagnostic Mammography",
+     "score": 3.0
+    },
+    {
+     "id": "9.2.1.3",
+     "title": "Dedicated Equipment Requirements",
+     "score": 3.0
+    },
+    {
+     "id": "9.2.1.4",
+     "title": "Breast Anatomy",
+     "score": 3.0
+    },
+    {
+     "id": "9.2.2.1",
+     "title": "Source-to-Image, Source-to-Object, and Object-to-Detector Distances",
+     "score": 2.7
+    },
+    {
+     "id": "9.2.2.2",
+     "title": "Focal Spot Size",
+     "score": 2.9
+    },
+    {
+     "id": "9.2.2.3",
+     "title": "Collimation",
+     "score": 2.4
+    },
+    {
+     "id": "9.2.2.4",
+     "title": "Chest Wall Coverage",
+     "score": 3.0
+    },
+    {
+     "id": "9.2.2.5",
+     "title": "Heel Effect",
+     "score": 2.4
+    },
+    {
+     "id": "9.2.2.6",
+     "title": "Grid vs. Air Gap",
+     "score": 2.6
+    },
+    {
+     "id": "9.2.2.7",
+     "title": "Magnification",
+     "score": 2.9
+    },
+    {
+     "id": "9.2.2.8",
+     "title": "2D (Mammography) vs. 3D (Tomosynthesis)",
+     "score": 2.7
+    },
+    {
+     "id": "9.2.2.9",
+     "title": "Patient Positioning",
+     "score": 2.4
+    },
+    {
+     "id": "9.2.2.10",
+     "title": "Target/Filter and Acquisition Parameter Selection",
+     "score": 2.9
+    },
+    {
+     "id": "9.2.3.1",
+     "title": "Raw, For-Processing, and For-Display Images",
+     "score": 1.9
+    },
+    {
+     "id": "9.2.3.2",
+     "title": "Computed Aided Detection (CAD)",
+     "score": 2.0
+    },
+    {
+     "id": "9.2.3.3",
+     "title": "Image Compression",
+     "score": 2.0
+    },
+    {
+     "id": "9.2.4",
+     "title": "Workstations, PACS, and Display Requirements",
+     "score": 2.6
+    },
+    {
+     "id": "9.3.1",
+     "title": "Detector-Based (Dead or Unread Lines, Ghosting, etc.)",
+     "score": 2.6
+    },
+    {
+     "id": "9.3.2",
+     "title": "Machine-Based (Grid Lines, etc.)",
+     "score": 2.7
+    },
+    {
+     "id": "9.3.3",
+     "title": "Patient-Related (Motion, Positioning, etc.)",
+     "score": 2.7
+    },
+    {
+     "id": "9.3.4",
+     "title": "Image Processing (Lossy Compression, etc.)",
+     "score": 2.4
+    },
+    {
+     "id": "9.4.1.1",
+     "title": "Entrance Air KERMA",
+     "score": 1.4
+    },
+    {
+     "id": "9.4.1.2",
+     "title": "Average Glandular Dose (AGD)",
+     "score": 2.7
+    },
+    {
+     "id": "9.4.1.3",
+     "title": "Mammography Quality Standards Act (MQSA) Dose Limits",
+     "score": 2.9
+    },
+    {
+     "id": "9.4.2.1",
+     "title": "Half-Value Layer (HVL)",
+     "score": 2.1
+    },
+    {
+     "id": "9.4.2.2",
+     "title": "Automatic Exposure Control (AEC), kV, and Target/Filter",
+     "score": 2.7
+    },
+    {
+     "id": "9.4.2.3",
+     "title": "Breast Thickness and Composition",
+     "score": 2.7
+    },
+    {
+     "id": "9.4.2.4",
+     "title": "2D (Mammography) vs. 3D (Tomosynthesis)",
+     "score": 2.7
+    },
+    {
+     "id": "9.4.3",
+     "title": "Quality Management",
+     "score": 2.4
+    },
+    {
+     "id": "9.4.4",
+     "title": "Accreditation Phantom and Quality Control Program",
+     "score": 2.6
+    },
+    {
+     "id": "9.4.5.1",
+     "title": "MQSA and Accreditation Bodies",
+     "score": 2.4
+    },
+    {
+     "id": "9.4.5.2",
+     "title": "Responsibility of Radiologist, Technologist, and Physicist",
+     "score": 2.7
+    },
+    {
+     "id": "9.4.5.3",
+     "title": "Patient and Occupational Protection",
+     "score": 1.3
+    }
+   ],
+   "papers": [
+    {
+     "key": "tirada19",
+     "text": "articles/tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.txt",
+     "pdf": "tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY19",
+   "num": 19,
+   "title": "Fluoroscopy: Technology and Physics",
+   "module": 10,
+   "moduleTitle": "Fluoroscopy and Interventional Imaging",
+   "sections": [
+    {
+     "id": "10.1",
+     "title": "Underlying Technology and Physics Principles"
+    }
+   ],
+   "guideLines": [
+    2620,
+    3003
+   ],
+   "topics": [
+    {
+     "id": "10.1.1",
+     "title": "System Components",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.1",
+     "title": "Tube",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.2",
+     "title": "Filtration and Half-Value Layer",
+     "score": 2.8
+    },
+    {
+     "id": "10.1.1.3",
+     "title": "Collimation",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.4",
+     "title": "Grids",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.5",
+     "title": "Automatic Exposure Rate Control (AERC)",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.6",
+     "title": "Detector Systems",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.6.1",
+     "title": "Image Intensifier (II)",
+     "score": 2.7
+    },
+    {
+     "id": "10.1.1.6.2",
+     "title": "II Structure",
+     "score": 2.2
+    },
+    {
+     "id": "10.1.1.6.3",
+     "title": "Brightness Gain",
+     "score": 2.2
+    },
+    {
+     "id": "10.1.1.6.4",
+     "title": "Minification (Geometric) Gain",
+     "score": 2.0
+    },
+    {
+     "id": "10.1.1.6.5",
+     "title": "Flux Gain",
+     "score": 2.0
+    },
+    {
+     "id": "10.1.1.6.6",
+     "title": "Field of View (FOV), Electronic Magnification",
+     "score": 2.8
+    },
+    {
+     "id": "10.1.1.6.7",
+     "title": "Flat-panel",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.6.7.2",
+     "title": "Binning, Electronic Magnification",
+     "score": 2.7
+    },
+    {
+     "id": "10.1.1.6.8",
+     "title": "Comparative strengths and weakness of detection acquisition systems",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.1.7",
+     "title": "Dose Monitoring Equipment",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.2",
+     "title": "Geometry",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.2.1",
+     "title": "Source-to-Image Receptor Distance (SID), Source-to-Object Distance (SOD), and Object-to-Image Receptor Distance (OID)",
+     "score": 3.0
+    },
+    {
+     "id": "10.1.2.2",
+     "title": "Focal Spot Size",
+     "score": 2.2
+    },
+    {
+     "id": "10.1.2.3",
+     "title": "Geometric Magnification",
+     "score": 2.8
+    },
+    {
+     "id": "10.1.2.4",
+     "title": "System Configurations",
+     "score": 2.7
+    },
+    {
+     "id": "10.1.2.4.1",
+     "title": "Over (Remote) vs. Under Table Systems",
+     "score": 2.5
+    },
+    {
+     "id": "10.1.2.4.2",
+     "title": "O-Arms",
+     "score": 1.2
+    },
+    {
+     "id": "10.1.2.4.3",
+     "title": "Bi-Plane",
+     "score": 2.3
+    },
+    {
+     "id": "10.1.2.4.4",
+     "title": "C-Arm (Fixed/Mobile)",
+     "score": 3.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "flatpanel",
+     "text": "articles/aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.txt",
+     "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY20",
+   "num": 20,
+   "title": "Fluoroscopy and Interventional Imaging: Effective Use",
+   "module": 10,
+   "moduleTitle": "Fluoroscopy and Interventional Imaging",
+   "sections": [
+    {
+     "id": "10.2",
+     "title": "Effective Use"
+    }
+   ],
+   "guideLines": [
+    2620,
+    3003
+   ],
+   "topics": [
+    {
+     "id": "10.2.1",
+     "title": "Operating Modes",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.1.1",
+     "title": "Continuous Fluoroscopy",
+     "score": 2.2
+    },
+    {
+     "id": "10.2.1.2",
+     "title": "High-Dose Rate Fluoroscopy",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.1.3",
+     "title": "Variable Frame-Rate Pulsed Fluoroscopy",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.1.4",
+     "title": "Digital Spot/Photospot Images",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.1.5",
+     "title": "Digital Cine/Runs",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.1.6",
+     "title": "Digital Subtraction Angiography (DSA)",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.1.7",
+     "title": "Cone-beam CT Imaging (3D Rotational Angiography)",
+     "score": 2.2
+    },
+    {
+     "id": "10.2.1.8",
+     "title": "Road Mapping",
+     "score": 1.8
+    },
+    {
+     "id": "10.2.2",
+     "title": "Image Processing and Storage",
+     "score": 2.8
+    },
+    {
+     "id": "10.2.2.1",
+     "title": "Temporal Recursive Filtering/Frame Averaging",
+     "score": 2.8
+    },
+    {
+     "id": "10.2.2.2",
+     "title": "Last-Image Hold and Last-Series Hold",
+     "score": 2.8
+    },
+    {
+     "id": "10.2.2.3",
+     "title": "Edge Enhancement and Smoothing",
+     "score": 2.2
+    },
+    {
+     "id": "10.2.2.4",
+     "title": "Fluoro Frame Recording",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.2.5",
+     "title": "Fluoro Loop Recording",
+     "score": 2.5
+    },
+    {
+     "id": "10.2.3.1",
+     "title": "Conventional Fluoroscopy",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.3.2",
+     "title": "Interventional Fluoroscopy",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.3.3",
+     "title": "Pediatric Procedures",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.4",
+     "title": "Protocol Optimization",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.4.1",
+     "title": "Acquisition Parameters (e.g., kV, Pulse Rate)",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.4.2",
+     "title": "Contrast Media",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.4.3",
+     "title": "Patient Positioning/Geometry",
+     "score": 2.5
+    },
+    {
+     "id": "10.2.4.4",
+     "title": "Filtration",
+     "score": 2.7
+    },
+    {
+     "id": "10.2.4.5",
+     "title": "Acquisition Mode",
+     "score": 2.8
+    },
+    {
+     "id": "10.2.4.6",
+     "title": "Beam-On Time",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.4.7",
+     "title": "Image Processing",
+     "score": 2.8
+    },
+    {
+     "id": "10.2.4.8",
+     "title": "Electronic Magnification",
+     "score": 3.0
+    },
+    {
+     "id": "10.2.4.9",
+     "title": "Collimation",
+     "score": 3.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "flatpanel",
+     "text": "articles/aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.txt",
+     "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY21",
+   "num": 21,
+   "title": "Fluoroscopy: Image Quality, Dose Management and Safety",
+   "module": 10,
+   "moduleTitle": "Fluoroscopy and Interventional Imaging",
+   "sections": [
+    {
+     "id": "10.3",
+     "title": "Image Characteristics and Artifacts"
+    },
+    {
+     "id": "10.4",
+     "title": "Safety, Quality Management, and Regulatory Issues"
+    }
+   ],
+   "guideLines": [
+    2620,
+    3003
+   ],
+   "topics": [
+    {
+     "id": "10.3.1",
+     "title": "Image Quality",
+     "score": 3.0
+    },
+    {
+     "id": "10.3.1.1",
+     "title": "Low-Contrast Resolution",
+     "score": 2.5
+    },
+    {
+     "id": "10.3.1.2",
+     "title": "Spatial Resolution",
+     "score": 3.0
+    },
+    {
+     "id": "10.3.1.3",
+     "title": "Temporal Resolution",
+     "score": 3.0
+    },
+    {
+     "id": "10.3.1.4",
+     "title": "Noise",
+     "score": 2.7
+    },
+    {
+     "id": "10.3.1.5",
+     "title": "Effect of Ancillary Equipment (e.g., VCR)",
+     "score": 1.3
+    },
+    {
+     "id": "10.3.2",
+     "title": "Artifacts",
+     "score": 2.5
+    },
+    {
+     "id": "10.3.2.1",
+     "title": "Image Intensifier (II) Specific (e.g., Pincushion)",
+     "score": 2.3
+    },
+    {
+     "id": "10.3.2.2",
+     "title": "Flat Panel Specific (e.g., Dead Pixels)",
+     "score": 2.5
+    },
+    {
+     "id": "10.3.2.3",
+     "title": "Common Artifacts (e.g., Lag)",
+     "score": 2.5
+    },
+    {
+     "id": "10.4.1",
+     "title": "Operator Credentialing and Training",
+     "score": 2.3
+    },
+    {
+     "id": "10.4.2",
+     "title": "Quality Control",
+     "score": 1.0
+    },
+    {
+     "id": "10.4.3",
+     "title": "Dose and Dosimetry",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.4",
+     "title": "Federal Regulations",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.4.1",
+     "title": "Dose Rate Limits",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.4.2",
+     "title": "Audible Alarms",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.4.3",
+     "title": "Minimum Source-to-Patient Distance (Cone)",
+     "score": 2.2
+    },
+    {
+     "id": "10.4.4.4",
+     "title": "Interventional Reference Point",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.4.5",
+     "title": "Patient Table and Maximum Half-Value Layer",
+     "score": 1.2
+    },
+    {
+     "id": "10.4.5",
+     "title": "Dose Metrics",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.5.1",
+     "title": "Peak Skin Dose",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.5.2",
+     "title": "Entrance Air Kerma",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.5.3",
+     "title": "Dose-Area-Product (DAP) and KERMA-Area-Product (KAP)",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.5.4",
+     "title": "Cumulative Dose/Air KERMA",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.5.5",
+     "title": "Beam-On Time/Number of Acquisitions",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.6",
+     "title": "Patient Dose Tracking",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.6.1",
+     "title": "The Joint Commission Sentinel Event",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.6.2",
+     "title": "Limitations of Dose Metrics",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.7",
+     "title": "Typical Dose and Dose Rates",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.8",
+     "title": "Dose Dependence on Acquisition Parameters",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.9",
+     "title": "Operator and Staff Dose",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.9.1",
+     "title": "Typical Values",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.9.2",
+     "title": "Optimization",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.10",
+     "title": "Personnel Protection",
+     "score": 3.0
+    },
+    {
+     "id": "10.4.10.1",
+     "title": "Time, Distance, and Shielding",
+     "score": 3.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "flatpanel",
+     "text": "articles/aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.txt",
+     "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "kalra",
+     "text": "articles/kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.txt",
+     "pdf": "kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY22",
+   "num": 22,
+   "title": "CT: Hardware, Acquisition and Reconstruction",
+   "module": 11,
+   "moduleTitle": "Computed Tomography",
+   "sections": [
+    {
+     "id": "11.1",
+     "title": "Underlying Technology and Physics Principles"
+    }
+   ],
+   "guideLines": [
+    3004,
+    3328
+   ],
+   "topics": [
+    {
+     "id": "11.1.1.1",
+     "title": "Gantry/Beam Geometry",
+     "score": 2.5
+    },
+    {
+     "id": "11.1.1.2",
+     "title": "Tube (Fixed and Flying Focal Spot)",
+     "score": 2.1
+    },
+    {
+     "id": "11.1.1.3",
+     "title": "Beam Filtration and Shaping (Bow-Tie) Filters",
+     "score": 2.3
+    },
+    {
+     "id": "11.1.1.4",
+     "title": "Collimation",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.1.5",
+     "title": "Detector Types and Configuration",
+     "score": 2.9
+    },
+    {
+     "id": "11.1.2.1",
+     "title": "Multi-Detector Channel",
+     "score": 2.8
+    },
+    {
+     "id": "11.1.2.2",
+     "title": "Dual Source",
+     "score": 1.8
+    },
+    {
+     "id": "11.1.2.3",
+     "title": "Flat-Panel Cone-Beam (See Also Fluoroscopy)",
+     "score": 1.0
+    },
+    {
+     "id": "11.1.3.1",
+     "title": "Localizer Radiograph (Scout, Surview, Topogram, Scanogram, etc.)",
+     "score": 2.6
+    },
+    {
+     "id": "11.1.3.2",
+     "title": "Axial/Sequential",
+     "score": 2.5
+    },
+    {
+     "id": "11.1.3.3",
+     "title": "Helical/Spiral",
+     "score": 2.6
+    },
+    {
+     "id": "11.1.3.4",
+     "title": "Cardiac/Respiratory Gated",
+     "score": 2.4
+    },
+    {
+     "id": "11.1.3.5",
+     "title": "Dynamic Scan Mode (Shuttle, Jog, Adaptive 4D, etc.)",
+     "score": 1.4
+    },
+    {
+     "id": "11.1.3.6",
+     "title": "CT Fluoroscopy",
+     "score": 1.1
+    },
+    {
+     "id": "11.1.3.7",
+     "title": "Dual Source and Dual Energy",
+     "score": 1.9
+    },
+    {
+     "id": "11.1.4.1",
+     "title": "Tube Voltage (kV)",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.4.2",
+     "title": "Tube Current (mA)",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.4.3",
+     "title": "Rotation Time",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.4.4",
+     "title": "Tube Current-Time Product (mAs) and Effective mAs",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.4.5",
+     "title": "Pitch",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.4.6",
+     "title": "Detector Configuration and Beam Width",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.4.7",
+     "title": "Scan and Display Field of View",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.4.8",
+     "title": "Image Quality Parameters (Noise Index, Reference mAs, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.5.1",
+     "title": "Sinogram and Reconstructions",
+     "score": 2.4
+    },
+    {
+     "id": "11.1.5.2",
+     "title": "Filtered-Back Projection",
+     "score": 2.6
+    },
+    {
+     "id": "11.1.5.3",
+     "title": "Statistical and Model-Based Iterative Reconstruction",
+     "score": 2.6
+    },
+    {
+     "id": "11.1.5.4",
+     "title": "Reconstruction Filters/Convolution Kernels",
+     "score": 2.6
+    },
+    {
+     "id": "11.1.5.5",
+     "title": "Helical Reconstruction and Interpolation",
+     "score": 1.3
+    },
+    {
+     "id": "11.1.5.6",
+     "title": "CT Number/Hounsfield Unit",
+     "score": 3.0
+    },
+    {
+     "id": "11.1.5.7",
+     "title": "Reconstruction Thickness and Interval",
+     "score": 2.9
+    },
+    {
+     "id": "11.1.5.8",
+     "title": "Reconstruction Field of View",
+     "score": 2.6
+    }
+   ],
+   "papers": [
+    {
+     "key": "litmanovich",
+     "text": "articles/litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.txt",
+     "pdf": "litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "kaza",
+     "text": "articles/kaza-et-al-2014-emerging-techniques-for-dose-optimization-in-abdominal-ct.txt",
+     "pdf": "kaza-et-al-2014-emerging-techniques-for-dose-optimization-in-abdominal-ct.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "nagayama",
+     "text": "articles/nagayama-et-al-2018-radiation-dose-reduction-at-pediatric-ct-use-of-low-tube-voltage-and-iterative-reconstruction.txt",
+     "pdf": "nagayama-et-al-2018-radiation-dose-reduction-at-pediatric-ct-use-of-low-tube-voltage-and-iterative-reconstruction.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY23",
+   "num": 23,
+   "title": "CT: Protocols and Effective Use",
+   "module": 11,
+   "moduleTitle": "Computed Tomography",
+   "sections": [
+    {
+     "id": "11.2",
+     "title": "Effective Use"
+    }
+   ],
+   "guideLines": [
+    3004,
+    3328
+   ],
+   "topics": [
+    {
+     "id": "11.2.1.1",
+     "title": "Automatic Tube Current Modulation",
+     "score": 3.0
+    },
+    {
+     "id": "11.2.1.2",
+     "title": "Automatic kV Selection",
+     "score": 3.0
+    },
+    {
+     "id": "11.2.1.3",
+     "title": "Patient Size/Age Technique Adjustments",
+     "score": 2.9
+    },
+    {
+     "id": "11.2.1.4",
+     "title": "Single vs. Multi-Phase Exams",
+     "score": 2.6
+    },
+    {
+     "id": "11.2.1.5",
+     "title": "Perfusion CT",
+     "score": 2.4
+    },
+    {
+     "id": "11.2.1.6",
+     "title": "Cardiac CT",
+     "score": 2.5
+    },
+    {
+     "id": "11.2.1.7",
+     "title": "CT Angiography",
+     "score": 2.4
+    },
+    {
+     "id": "11.2.1.8",
+     "title": "Dual Energy CT",
+     "score": 1.9
+    },
+    {
+     "id": "11.2.2",
+     "title": "Typical Tissue Hounsfield Units and Quantitative Use",
+     "score": 3.0
+    },
+    {
+     "id": "11.2.3.1",
+     "title": "Image Acquisition Parameters",
+     "score": 3.0
+    },
+    {
+     "id": "11.2.3.1.1",
+     "title": "Respiratory/Cardiac Gating",
+     "score": 2.3
+    },
+    {
+     "id": "11.2.3.1.2",
+     "title": "Dual Source/Dual Energy",
+     "score": 2.1
+    },
+    {
+     "id": "11.2.3.1.3",
+     "title": "Number of Phases (e.g., Pre- and Post-contrast)",
+     "score": 2.0
+    },
+    {
+     "id": "11.2.3.2",
+     "title": "Image Reconstruction Parameters",
+     "score": 2.6
+    },
+    {
+     "id": "11.2.3.3",
+     "title": "Patient Size and Centering",
+     "score": 2.8
+    },
+    {
+     "id": "11.2.3.4",
+     "title": "Patient Dose Reduction",
+     "score": 3.0
+    },
+    {
+     "id": "11.2.3.4.1",
+     "title": "Organ Dose Modulation",
+     "score": 1.8
+    },
+    {
+     "id": "11.2.3.4.2",
+     "title": "Patient Shielding",
+     "score": 1.1
+    }
+   ],
+   "papers": [
+    {
+     "key": "rajiah",
+     "text": "articles/rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.txt",
+     "pdf": "rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "parakh",
+     "text": "articles/parakh-et-al-2021-dual-energy-ct-images-pearls-and-pitfalls.txt",
+     "pdf": "parakh-et-al-2021-dual-energy-ct-images-pearls-and-pitfalls.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "gottumukkala",
+     "text": "articles/gottumukkala-et-al-2019-advanced-ct-techniques-for-decreasing-radiation-dose-reducing-sedation-requirements-and.txt",
+     "pdf": "gottumukkala-et-al-2019-advanced-ct-techniques-for-decreasing-radiation-dose-reducing-sedation-requirements-and.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "kaza",
+     "text": "articles/kaza-et-al-2014-emerging-techniques-for-dose-optimization-in-abdominal-ct.txt",
+     "pdf": "kaza-et-al-2014-emerging-techniques-for-dose-optimization-in-abdominal-ct.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "litmanovich",
+     "text": "articles/litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.txt",
+     "pdf": "litmanovich-et-al-2014-dose-reduction-in-cardiothoracic-ct-review-of-currently-available-methods.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY24",
+   "num": 24,
+   "title": "CT: Image Quality, Artifacts, Dose and Quality Management",
+   "module": 11,
+   "moduleTitle": "Computed Tomography",
+   "sections": [
+    {
+     "id": "11.3",
+     "title": "Image Characteristics and Artifacts"
+    },
+    {
+     "id": "11.4",
+     "title": "Safety, Quality Management, and Regulatory Issues"
+    }
+   ],
+   "guideLines": [
+    3004,
+    3328
+   ],
+   "topics": [
+    {
+     "id": "11.3.1",
+     "title": "Spatial, Contrast, and Temporal Resolution",
+     "score": 2.9
+    },
+    {
+     "id": "11.3.2",
+     "title": "Signal-to-Noise Ratio (SNR) and Contrast-to-Noise Ratio (CNR)",
+     "score": 2.4
+    },
+    {
+     "id": "11.3.3",
+     "title": "Artifacts and Mitigation",
+     "score": 3.0
+    },
+    {
+     "id": "11.3.3.1",
+     "title": "Patient-Related (Motion, Metal, etc.)",
+     "score": 2.9
+    },
+    {
+     "id": "11.3.3.2",
+     "title": "Scanner-Related (Ring Artifact, Undersampling, etc.)",
+     "score": 2.9
+    },
+    {
+     "id": "11.3.4",
+     "title": "Image Processing and Image Display",
+     "score": 2.0
+    },
+    {
+     "id": "11.3.4.1",
+     "title": "Window and Level Control",
+     "score": 2.6
+    },
+    {
+     "id": "11.3.4.2",
+     "title": "Multi-planar Reconstruction (MPR)",
+     "score": 2.4
+    },
+    {
+     "id": "11.3.4.3",
+     "title": "Maximum Intensity Projection (MIP)",
+     "score": 2.0
+    },
+    {
+     "id": "11.3.4.4",
+     "title": "3D Volume and Surface Rendering",
+     "score": 1.4
+    },
+    {
+     "id": "11.3.4.5",
+     "title": "Overlays (Dual Energy and Perfusion)",
+     "score": 1.4
+    },
+    {
+     "id": "11.3.4.6",
+     "title": "Virtual Fly Through",
+     "score": 1.0
+    },
+    {
+     "id": "11.4.1",
+     "title": "Dose Descriptors",
+     "score": 3.0
+    },
+    {
+     "id": "11.4.1.1",
+     "title": "Computed Tomography Dose Indices (CTDI, CTDIvol, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "11.4.1.2",
+     "title": "Dose-Length Product (DLP)",
+     "score": 3.0
+    },
+    {
+     "id": "11.4.1.3",
+     "title": "Organ Dose",
+     "score": 1.5
+    },
+    {
+     "id": "11.4.1.4",
+     "title": "Size-Specific Dose Estimate (SSDE)",
+     "score": 2.4
+    },
+    {
+     "id": "11.4.1.5",
+     "title": "Effective Dose and k-factors",
+     "score": 2.6
+    },
+    {
+     "id": "11.4.2",
+     "title": "Typical Dose Values",
+     "score": 3.0
+    },
+    {
+     "id": "11.4.3",
+     "title": "Adult, Pediatric, and Bariatric Protocol Review and Optimization",
+     "score": 2.6
+    },
+    {
+     "id": "11.4.4",
+     "title": "Quality Control/Assurance",
+     "score": 2.0
+    },
+    {
+     "id": "11.4.5",
+     "title": "Dose Monitoring and Reporting",
+     "score": 2.0
+    },
+    {
+     "id": "11.4.6",
+     "title": "Accreditation and Regulatory Requirements",
+     "score": 1.6
+    },
+    {
+     "id": "11.4.6.1",
+     "title": "American College of Radiology (ACR)",
+     "score": 1.6
+    },
+    {
+     "id": "11.4.6.2",
+     "title": "The Joint Commission (TJC)",
+     "score": 1.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "kalra",
+     "text": "articles/kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.txt",
+     "pdf": "kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "triche",
+     "text": "articles/triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.txt",
+     "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf",
+     "summary_pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "parakh",
+     "text": "articles/parakh-et-al-2021-dual-energy-ct-images-pearls-and-pitfalls.txt",
+     "pdf": "parakh-et-al-2021-dual-energy-ct-images-pearls-and-pitfalls.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "nagayama",
+     "text": "articles/nagayama-et-al-2018-radiation-dose-reduction-at-pediatric-ct-use-of-low-tube-voltage-and-iterative-reconstruction.txt",
+     "pdf": "nagayama-et-al-2018-radiation-dose-reduction-at-pediatric-ct-use-of-low-tube-voltage-and-iterative-reconstruction.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "verdun",
+     "text": "articles/verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.txt",
+     "pdf": "verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY25",
+   "num": 25,
+   "title": "Ultrasound: Sound Waves and Their Interactions with Tissue",
+   "module": 12,
+   "moduleTitle": "Ultrasound",
+   "sections": [
+    {
+     "id": "12.1.1",
+     "title": "Basic Sound Wave Concepts"
+    },
+    {
+     "id": "12.1.2",
+     "title": "Sound Wave Properties"
+    },
+    {
+     "id": "12.1.3",
+     "title": "Power and Intensity"
+    },
+    {
+     "id": "12.1.4",
+     "title": "Interactions of Ultrasound Waves with Matter"
+    },
+    {
+     "id": "12.1.5",
+     "title": "Reflection, Refraction, and Transmission"
+    },
+    {
+     "id": "12.1.6",
+     "title": "Scattering, Absorption, and Attenuation"
+    }
+   ],
+   "guideLines": [
+    3329,
+    3712
+   ],
+   "topics": [
+    {
+     "id": "12.1.1",
+     "title": "Basic Sound Wave Concepts",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.1.1",
+     "title": "Sound Wave Propagation",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.1.2",
+     "title": "Definition of Sound and Ultrasound",
+     "score": 2.4
+    },
+    {
+     "id": "12.1.1.3",
+     "title": "Properties of Longitudinal and Transverse Waves",
+     "score": 2.6
+    },
+    {
+     "id": "12.1.2",
+     "title": "Sound Wave Properties",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.2.1",
+     "title": "Wavelength, Frequency, Period, Speed, and Velocity",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.2.2",
+     "title": "Density and Pressure Changes in Materials",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.2.3",
+     "title": "Particle Motion and Particle Velocity",
+     "score": 2.8
+    },
+    {
+     "id": "12.1.2.4",
+     "title": "Compressibility and Elasticity",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.2.5",
+     "title": "Dependence of Sound Speed on Medium and Properties",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.3",
+     "title": "Power and Intensity",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.3.1",
+     "title": "Decibel Scale",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.3.2",
+     "title": "Relationship between Intensity and Pressure",
+     "score": 2.6
+    },
+    {
+     "id": "12.1.4",
+     "title": "Interactions of Ultrasound Waves with Matter",
+     "score": 2.8
+    },
+    {
+     "id": "12.1.4.1",
+     "title": "Acoustic Impedance",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.4.2",
+     "title": "Relationship to Density, Speed, and Compressibility",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.4.3",
+     "title": "Impedance Changes at Tissue Interfaces",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.5",
+     "title": "Reflection, Refraction, and Transmission",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.5.1",
+     "title": "Role of Impedance",
+     "score": 2.8
+    },
+    {
+     "id": "12.1.5.2",
+     "title": "Reflection Coefficient",
+     "score": 1.2
+    },
+    {
+     "id": "12.1.5.3",
+     "title": "Normal and Oblique Incidence",
+     "score": 2.6
+    },
+    {
+     "id": "12.1.5.4",
+     "title": "Specular and Diffuse Reflection",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.5.5",
+     "title": "Transmission",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.6",
+     "title": "Scattering, Absorption, and Attenuation",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.6.1",
+     "title": "Hyperechoic, Hypoechoic, Isoechoic, and Anechoic",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.6.2",
+     "title": "Relationship to Frequency and Scatterer Size",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.6.3",
+     "title": "Rayleigh Scattering (Blood Cells)",
+     "score": 1.6
+    },
+    {
+     "id": "12.1.6.4",
+     "title": "Constructive and Destructive Interference",
+     "score": 2.4
+    },
+    {
+     "id": "12.1.6.5",
+     "title": "Speckle",
+     "score": 2.8
+    },
+    {
+     "id": "12.1.6.6",
+     "title": "Attenuation Causes and its Relationship to Sound Properties",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.6.7",
+     "title": "Attenuation Coefficients",
+     "score": 3.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "baad",
+     "text": "articles/baad-et-al-2017-clinical-significance-of-us-artifacts.txt",
+     "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "fetzer23",
+     "text": "articles/fetzer-et-al-2023-us-quantification-of-liver-fat-past-present-and-future.txt",
+     "pdf": "fetzer-et-al-2023-us-quantification-of-liver-fat-past-present-and-future.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY26",
+   "num": 26,
+   "title": "Ultrasound: Transducers and Beam Formation",
+   "module": 12,
+   "moduleTitle": "Ultrasound",
+   "sections": [
+    {
+     "id": "12.1.7",
+     "title": "Transducer Components and Arrays"
+    },
+    {
+     "id": "12.1.8",
+     "title": "Beam Propagation Patterns"
+    },
+    {
+     "id": "12.1.9",
+     "title": "Transducer Array Beam Formation and Focusing"
+    }
+   ],
+   "guideLines": [
+    3329,
+    3712
+   ],
+   "topics": [
+    {
+     "id": "12.1.7",
+     "title": "Transducer Components and Arrays",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.7.1",
+     "title": "Piezoelectric Materials",
+     "score": 2.6
+    },
+    {
+     "id": "12.1.7.2",
+     "title": "Transducer Construction and Operation",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.7.3",
+     "title": "Resonance and Nonresonance (Multifrequency) Transducers",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.7.4",
+     "title": "Linear and Curvilinear Arrays",
+     "score": 2.8
+    },
+    {
+     "id": "12.1.7.5",
+     "title": "Phased Arrays",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.7.6",
+     "title": "Annular Arrays",
+     "score": 1.2
+    },
+    {
+     "id": "12.1.7.7",
+     "title": "1.5D, 2D, and 3D Arrays",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.7.8",
+     "title": "Intra-Cavitary Transducers",
+     "score": 1.0
+    },
+    {
+     "id": "12.1.7.9",
+     "title": "Intra-Vascular Transducers",
+     "score": 1.0
+    },
+    {
+     "id": "12.1.8",
+     "title": "Beam Propagation Patterns",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.8.1",
+     "title": "Near and Far Fields",
+     "score": 2.6
+    },
+    {
+     "id": "12.1.8.2",
+     "title": "Focused Transducers",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.8.3",
+     "title": "Side and Grating Lobes",
+     "score": 3.0
+    },
+    {
+     "id": "12.1.9",
+     "title": "Transducer Array Beam Formation and Focusing",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.9.1",
+     "title": "Linear and Sector Scanning",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.9.2",
+     "title": "Transmit and Receive Focusing",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.9.3",
+     "title": "Beam Steering",
+     "score": 2.2
+    },
+    {
+     "id": "12.1.9.4",
+     "title": "Beam Shaping",
+     "score": 2.8
+    }
+   ],
+   "papers": [
+    {
+     "key": "yu",
+     "text": "articles/yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.txt",
+     "pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.pdf",
+     "summary_pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "baad",
+     "text": "articles/baad-et-al-2017-clinical-significance-of-us-artifacts.txt",
+     "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY27",
+   "num": 27,
+   "title": "Ultrasound: Effective Use, Doppler and Advanced Techniques",
+   "module": 12,
+   "moduleTitle": "Ultrasound",
+   "sections": [
+    {
+     "id": "12.2",
+     "title": "Effective Use"
+    }
+   ],
+   "guideLines": [
+    3329,
+    3712
+   ],
+   "topics": [
+    {
+     "id": "12.2.1",
+     "title": "Pulse-Echo Imaging",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.1.1",
+     "title": "Pulse-Repetition Period, Frequency, and Duty Cycle",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.1.2",
+     "title": "Field of View and Maximum Depth",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.1.3",
+     "title": "Frame Rate",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.2",
+     "title": "Image Data Acquisition",
+     "score": 2.6
+    },
+    {
+     "id": "12.2.2.1",
+     "title": "Signal Acquisition Process",
+     "score": 1.6
+    },
+    {
+     "id": "12.2.2.2",
+     "title": "Time-Gain (or Depth-Gain) Compensation",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.3",
+     "title": "2D- Image Display and Processing",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.4",
+     "title": "Display Modes",
+     "score": 2.4
+    },
+    {
+     "id": "12.2.4.1",
+     "title": "A-Mode, B-Mode, and M-Mode",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.5",
+     "title": "Image Frame Rate",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.5.1",
+     "title": "Depth Setting",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.5.2",
+     "title": "Transmit Focal Zones",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.5.3",
+     "title": "Sector Size and Line Density",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.6",
+     "title": "Image Processing",
+     "score": 2.2
+    },
+    {
+     "id": "12.2.6.1",
+     "title": "Pre-Processing and Post-Processing",
+     "score": 1.2
+    },
+    {
+     "id": "12.2.6.2",
+     "title": "Noise and Speckle Reduction",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.6.3",
+     "title": "Distance, Area, and Volume Measurements",
+     "score": 2.4
+    },
+    {
+     "id": "12.2.7",
+     "title": "Doppler Ultrasound",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.7.1",
+     "title": "Doppler Theory",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.7.2",
+     "title": "Spectral Analysis",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.7.3",
+     "title": "Flow Dynamics (e.g., Laminar and Plug)",
+     "score": 2.2
+    },
+    {
+     "id": "12.2.7.4",
+     "title": "Continuous Wave (CW) Doppler",
+     "score": 2.6
+    },
+    {
+     "id": "12.2.7.5",
+     "title": "Pulsed Doppler",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.7.6",
+     "title": "Duplex Scanning",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.7.7",
+     "title": "Color Flow Imaging",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.7.8",
+     "title": "Power Doppler",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.8",
+     "title": "Special US Imaging",
+     "score": 2.8
+    },
+    {
+     "id": "12.2.8.1",
+     "title": "Compound Imaging",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.8.2",
+     "title": "Harmonic Imaging",
+     "score": 3.0
+    },
+    {
+     "id": "12.2.8.3",
+     "title": "Three-Dimensional (3D) Imaging",
+     "score": 1.4
+    },
+    {
+     "id": "12.2.8.4",
+     "title": "Time-Dependent Imaging (4D)",
+     "score": 1.2
+    },
+    {
+     "id": "12.2.8.5",
+     "title": "Elastography",
+     "score": 2.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "yu",
+     "text": "articles/yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.txt",
+     "pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents - slides.pdf",
+     "summary_pdf": "yu-et-al-2019-performing-a-basic-us-examination-road-map-for-radiology-residents.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "fetzer22",
+     "text": "articles/fetzer-et-al-2022-artifacts-and-technical-considerations-at-contrast-enhanced-us.txt",
+     "pdf": "fetzer-et-al-2022-artifacts-and-technical-considerations-at-contrast-enhanced-us.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "fetzer23",
+     "text": "articles/fetzer-et-al-2023-us-quantification-of-liver-fat-past-present-and-future.txt",
+     "pdf": "fetzer-et-al-2023-us-quantification-of-liver-fat-past-present-and-future.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY28",
+   "num": 28,
+   "title": "Ultrasound: Artifacts, Bioeffects and Quality Assurance",
+   "module": 12,
+   "moduleTitle": "Ultrasound",
+   "sections": [
+    {
+     "id": "12.3",
+     "title": "Image Characteristics and Artifacts"
+    },
+    {
+     "id": "12.4",
+     "title": "Safety, Quality Management, and Regulatory Issues"
+    }
+   ],
+   "guideLines": [
+    3329,
+    3712
+   ],
+   "topics": [
+    {
+     "id": "12.3.1",
+     "title": "Image Quality Metric",
+     "score": 3.0
+    },
+    {
+     "id": "12.3.1.1",
+     "title": "Spatial Resolution: Axial, Lateral, Elevational",
+     "score": 3.0
+    },
+    {
+     "id": "12.3.1.2",
+     "title": "Temporal Resolution",
+     "score": 3.0
+    },
+    {
+     "id": "12.3.1.3",
+     "title": "Image Contrast, Noise, CNR",
+     "score": 3.0
+    },
+    {
+     "id": "12.3.2",
+     "title": "Image Artifacts",
+     "score": 3.0
+    },
+    {
+     "id": "12.3.2.1",
+     "title": "Transducer (e.g., Grating Lobes, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "12.3.2.2",
+     "title": "Propagation (e.g., Shadowing, Ring Down, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "12.3.2.3",
+     "title": "Doppler (e.g., Twinkle, Flash, Flow Ambiguity, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "12.4.1",
+     "title": "Mechanisms and Limits for Bioeffects",
+     "score": 3.0
+    },
+    {
+     "id": "12.4.1.1",
+     "title": "Heating",
+     "score": 3.0
+    },
+    {
+     "id": "12.4.1.2",
+     "title": "Cavitation",
+     "score": 2.2
+    },
+    {
+     "id": "12.4.1.3",
+     "title": "Thermal Indices (TI)",
+     "score": 2.8
+    },
+    {
+     "id": "12.4.1.4",
+     "title": "Mechanical Index (MI)",
+     "score": 2.8
+    },
+    {
+     "id": "12.4.2",
+     "title": "Acoustic Power",
+     "score": 2.8
+    },
+    {
+     "id": "12.4.3",
+     "title": "Intensity Measures of Ultrasound Energy Deposition",
+     "score": 1.6
+    },
+    {
+     "id": "12.4.3.1",
+     "title": "Spatial Average/Temporal Average Intensity ISATA",
+     "score": 1.2
+    },
+    {
+     "id": "12.4.3.2",
+     "title": "Spatial Peak/Temporal Average Intensity ISPTA",
+     "score": 1.2
+    },
+    {
+     "id": "12.4.3.3",
+     "title": "Spatial Peak/Pulse Average Intensity ISPPA",
+     "score": 1.2
+    },
+    {
+     "id": "12.4.3.4",
+     "title": "Spatial Peak/Temporal Peak Intensity ISPTP",
+     "score": 1.2
+    },
+    {
+     "id": "12.4.4",
+     "title": "Pregnant Patient and Pediatric Protocols",
+     "score": 1.6
+    },
+    {
+     "id": "12.4.4.1",
+     "title": "Acceptable Thermal Index of Bone (TIB) and Thermal Index of Cranial Bone (TIC) limits",
+     "score": 2.6
+    },
+    {
+     "id": "12.4.4.2",
+     "title": "Current Clinical Statements on Ultrasound Safety",
+     "score": 1.6
+    },
+    {
+     "id": "12.4.5",
+     "title": "Ultrasound Quality Control and Quality Assurance",
+     "score": 1.6
+    },
+    {
+     "id": "12.4.6",
+     "title": "Accreditation",
+     "score": 2.0
+    }
+   ],
+   "papers": [
+    {
+     "key": "baad",
+     "text": "articles/baad-et-al-2017-clinical-significance-of-us-artifacts.txt",
+     "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "triche",
+     "text": "articles/triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.txt",
+     "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf",
+     "summary_pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "fetzer22",
+     "text": "articles/fetzer-et-al-2022-artifacts-and-technical-considerations-at-contrast-enhanced-us.txt",
+     "pdf": "fetzer-et-al-2022-artifacts-and-technical-considerations-at-contrast-enhanced-us.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY29",
+   "num": 29,
+   "title": "MRI: Magnetism, Resonance and the MR Signal",
+   "module": 13,
+   "moduleTitle": "Magnetic Resonance Imaging",
+   "sections": [
+    {
+     "id": "13.1.1",
+     "title": "Magnetism and Magnetic Fields"
+    },
+    {
+     "id": "13.1.2",
+     "title": "Magnetic Fields (B)"
+    },
+    {
+     "id": "13.1.3",
+     "title": "Magnetic Moment Interaction with an External Field (B0)"
+    },
+    {
+     "id": "13.1.4",
+     "title": "Net Magnetization Due to B0"
+    },
+    {
+     "id": "13.1.5",
+     "title": "Nuclear Magnetic Resonance and Excitation"
+    },
+    {
+     "id": "13.1.6",
+     "title": "Magnetic Resonance Signal Properties"
+    }
+   ],
+   "guideLines": [
+    3713,
+    4257
+   ],
+   "topics": [
+    {
+     "id": "13.1.1",
+     "title": "Magnetism and Magnetic Fields",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.1.1",
+     "title": "Magnetic Susceptibility (Diamagnetic, Paramagnetic, Ferromagnetic)",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.2",
+     "title": "Magnetic Fields (B)",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.2.1",
+     "title": "Units for Magnetic Field Strength",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.2.2",
+     "title": "Magnetic Dipole",
+     "score": 1.5
+    },
+    {
+     "id": "13.1.2.3",
+     "title": "Magnetic Moment",
+     "score": 1.5
+    },
+    {
+     "id": "13.1.2.4",
+     "title": "Nuclear Magnetism (Protons and Biologically Relevant Nuclei)",
+     "score": 2.2
+    },
+    {
+     "id": "13.1.3",
+     "title": "Magnetic Moment Interaction with an External Field (B0)",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.3.1",
+     "title": "Alignment (Low-Energy and High-Energy States)",
+     "score": 1.4
+    },
+    {
+     "id": "13.1.3.2",
+     "title": "Precession Frequency",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.3.3",
+     "title": "Larmor Equation and Resonance",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.4",
+     "title": "Net Magnetization Due to B0",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.4.1",
+     "title": "Equilibrium Magnetization (M0)",
+     "score": 2.8
+    },
+    {
+     "id": "13.1.4.2",
+     "title": "Longitudinal Magnetization (Mz)",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.4.3",
+     "title": "Transverse Magnetization (Mxy)",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.4.4",
+     "title": "Proton Density (Spin-Density)",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.4.5",
+     "title": "Field Strength Dependence",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.5",
+     "title": "Nuclear Magnetic Resonance and Excitation",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.5.1",
+     "title": "Radiofrequency (RF) Field (B1)",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.5.2",
+     "title": "Flip Angle",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.5.3",
+     "title": "Free-Induction Decay (FID)",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.6",
+     "title": "Magnetic Resonance Signal Properties",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.6.1",
+     "title": "Proton Density (Spin Density)",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.6.2",
+     "title": "(Transverse) Relaxation",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.6.2.1",
+     "title": "Intrinsic Spin-spin Interactions",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.6.2.2",
+     "title": "Transverse Magnetization Decay",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.6.2.3",
+     "title": "Relative Tissue T2 Values (“Long” vs. “Short”)",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.6.3",
+     "title": "T2* Relaxation",
+     "score": 2.8
+    },
+    {
+     "id": "13.1.6.3.1",
+     "title": "Dependence on Field Inhomogeneity",
+     "score": 2.6
+    },
+    {
+     "id": "13.1.6.3.2",
+     "title": "Susceptibility Induced Dephasing (e.g., Tissue-Air Interfaces)",
+     "score": 2.8
+    },
+    {
+     "id": "13.1.6.4",
+     "title": "T1 (Longitudinal) Relaxation",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.6.4.1",
+     "title": "Spin-lattice Interactions",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.6.4.2",
+     "title": "Longitudinal Recovery",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.6.4.3",
+     "title": "Relative Tissue T1 values (“Long” vs. “Short”)",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.6.4.4",
+     "title": "Field-Strength Dependence",
+     "score": 2.7
+    }
+   ],
+   "papers": [
+    {
+     "key": "cassidy",
+     "text": "articles/cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.txt",
+     "pdf": "cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "huang",
+     "text": "articles/huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.txt",
+     "pdf": "huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "shetty18",
+     "text": "articles/shetty-et-al-2018-in-phase-and-opposed-phase-imaging-applications-of-chemical-shift-and-magnetic-susceptibility-in-the.txt",
+     "pdf": "shetty-et-al-2018-in-phase-and-opposed-phase-imaging-applications-of-chemical-shift-and-magnetic-susceptibility-in-the.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY30",
+   "num": 30,
+   "title": "MRI: Pulse Sequences and Contrast Mechanisms",
+   "module": 13,
+   "moduleTitle": "Magnetic Resonance Imaging",
+   "sections": [
+    {
+     "id": "13.1.7",
+     "title": "Pulse Sequences and Contrast Mechanisms"
+    }
+   ],
+   "guideLines": [
+    3713,
+    4257
+   ],
+   "topics": [
+    {
+     "id": "13.1.7",
+     "title": "Pulse Sequences and Contrast Mechanisms",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.7.1",
+     "title": "Pulse Sequence Parameters (TR, TE, Flip Angle, Inversion Time)",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.7.2",
+     "title": "Spin-echo (SE) Pulse Sequence",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.7.2.1",
+     "title": "SE Signal Intensity Dependence on TE and TR",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.7.2.2",
+     "title": "SE Contrast (T1, Proton Density, T2)",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.7.3",
+     "title": "Inversion-Recovery Spin-Echo Pulse Sequence",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.7.3.1",
+     "title": "Short-Tau Inversion-Recovery (STIR)",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.7.3.2",
+     "title": "Fluid-Attenuated Inversion-Recovery (FLAIR)",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.7.4",
+     "title": "Gradient-Echo Pulse Sequence",
+     "score": 2.8
+    },
+    {
+     "id": "13.1.7.4.1",
+     "title": "Types of Gradient-Echo Pulse Sequences (Steady State, Spoiled)",
+     "score": 2.8
+    },
+    {
+     "id": "13.1.7.4.2",
+     "title": "Advantages and Disadvantages",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.7.4.3",
+     "title": "Signal-Intensity and Effect of Flip Angle",
+     "score": 2.5
+    },
+    {
+     "id": "13.1.7.4.4",
+     "title": "Spoiling (RF and Gradient)",
+     "score": 2.3
+    },
+    {
+     "id": "13.1.7.4.5",
+     "title": "Gradient Echo Contrast (T2*/T1, T2*, and T1 Weighting)",
+     "score": 2.6
+    },
+    {
+     "id": "13.1.7.5",
+     "title": "Echo-planar (EPI)",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.7.5.1",
+     "title": "Single-Shot Method",
+     "score": 2.5
+    },
+    {
+     "id": "13.1.7.5.2",
+     "title": "Multi-Shot Method",
+     "score": 2.5
+    },
+    {
+     "id": "13.1.7.5.3",
+     "title": "T2* Contrast",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.7.6",
+     "title": "Fast or Turbo Spin-Echo",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.7.6.1",
+     "title": "Echo Train Length and Spacing",
+     "score": 2.5
+    },
+    {
+     "id": "13.1.7.6.2",
+     "title": "Effective TE",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.7.6.3",
+     "title": "Contrast (T2 and T1 Weighting)",
+     "score": 2.9
+    }
+   ],
+   "papers": [
+    {
+     "key": "shetty23",
+     "text": "articles/shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.txt",
+     "pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.pdf",
+     "summary_pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "shetty18",
+     "text": "articles/shetty-et-al-2018-in-phase-and-opposed-phase-imaging-applications-of-chemical-shift-and-magnetic-susceptibility-in-the.txt",
+     "pdf": "shetty-et-al-2018-in-phase-and-opposed-phase-imaging-applications-of-chemical-shift-and-magnetic-susceptibility-in-the.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "cassidy",
+     "text": "articles/cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.txt",
+     "pdf": "cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "lee",
+     "text": "articles/lee-et-al-2021-improving-mr-image-quality-in-patients-with-metallic-implants.txt",
+     "pdf": "lee-et-al-2021-improving-mr-image-quality-in-patients-with-metallic-implants.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY31",
+   "num": 31,
+   "title": "MRI: Spatial Localization, k-Space and Instrumentation",
+   "module": 13,
+   "moduleTitle": "Magnetic Resonance Imaging",
+   "sections": [
+    {
+     "id": "13.1.8",
+     "title": "Spatial Localization"
+    },
+    {
+     "id": "13.1.9",
+     "title": "Pulse Sequence Timing Diagrams"
+    },
+    {
+     "id": "13.1.10",
+     "title": "Factors that Affect Acquisition Time"
+    },
+    {
+     "id": "13.1.11",
+     "title": "Two-Dimensional Fourier Transform (2DFT) Image Reconstruction"
+    },
+    {
+     "id": "13.1.12",
+     "title": "MR Instrumentation"
+    }
+   ],
+   "guideLines": [
+    3713,
+    4257
+   ],
+   "topics": [
+    {
+     "id": "13.1.8",
+     "title": "Spatial Localization",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.8.1",
+     "title": "Slice Selection",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.8.2",
+     "title": "Phase Encoding",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.8.3",
+     "title": "Frequency Encoding",
+     "score": 2.8
+    },
+    {
+     "id": "13.1.8.4",
+     "title": "Multi-Slice Acquisition",
+     "score": 2.1
+    },
+    {
+     "id": "13.1.8.5",
+     "title": "2D and 3D Acquisitions",
+     "score": 2.8
+    },
+    {
+     "id": "13.1.9",
+     "title": "Pulse Sequence Timing Diagrams",
+     "score": 2.4
+    },
+    {
+     "id": "13.1.10",
+     "title": "Factors that Affect Acquisition Time",
+     "score": 2.9
+    },
+    {
+     "id": "13.1.11",
+     "title": "Two-Dimensional Fourier Transform (2DFT) Image Reconstruction",
+     "score": 1.9
+    },
+    {
+     "id": "13.1.11.1",
+     "title": "k-Space Description",
+     "score": 3.0
+    },
+    {
+     "id": "13.1.11.2",
+     "title": "Methods of “Filling k-Space”",
+     "score": 1.9
+    },
+    {
+     "id": "13.1.12",
+     "title": "MR Instrumentation",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.12.1",
+     "title": "Static Magnetic Field (B0) Systems",
+     "score": 2.4
+    },
+    {
+     "id": "13.1.12.1.1",
+     "title": "Types of Magnets",
+     "score": 1.7
+    },
+    {
+     "id": "13.1.12.1.2",
+     "title": "Fringe Field",
+     "score": 2.4
+    },
+    {
+     "id": "13.1.12.1.3",
+     "title": "Main Magnetic Field Shielding (Fringe Field Reduction)",
+     "score": 1.7
+    },
+    {
+     "id": "13.1.12.2",
+     "title": "Gradient Field Subsystem",
+     "score": 1.9
+    },
+    {
+     "id": "13.1.12.2.1",
+     "title": "Gradient Coil Geometry (X,Y, and Z)",
+     "score": 2.0
+    },
+    {
+     "id": "13.1.12.2.2",
+     "title": "Gradient Strength (mT/m)",
+     "score": 2.5
+    },
+    {
+     "id": "13.1.12.2.3",
+     "title": "Slew-Rate: Specification (mT/m/s), Eddy Currents, and Effects on Gradient Performance",
+     "score": 1.9
+    },
+    {
+     "id": "13.1.12.2.4",
+     "title": "Shim Coils",
+     "score": 1.8
+    },
+    {
+     "id": "13.1.12.3",
+     "title": "RF Transmitter (B1) Subsystem",
+     "score": 1.8
+    },
+    {
+     "id": "13.1.12.3.1",
+     "title": "RF-pulse Bandwidth",
+     "score": 2.6
+    },
+    {
+     "id": "13.1.12.3.2",
+     "title": "Control of Flip Angle",
+     "score": 2.0
+    },
+    {
+     "id": "13.1.12.3.3",
+     "title": "Multi-Transmit Benefits",
+     "score": 1.8
+    },
+    {
+     "id": "13.1.12.4",
+     "title": "RF Receiver Subsystem",
+     "score": 2.0
+    },
+    {
+     "id": "13.1.12.4.1",
+     "title": "Receive Bandwidth",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.12.4.2",
+     "title": "Parallel (and Phased-Array) Receive Channels",
+     "score": 2.5
+    },
+    {
+     "id": "13.1.12.5",
+     "title": "RF Coils",
+     "score": 2.6
+    },
+    {
+     "id": "13.1.12.5.1",
+     "title": "Transmit-and-Receive vs. Receive-Only Coils",
+     "score": 2.7
+    },
+    {
+     "id": "13.1.12.5.2",
+     "title": "Surface Coils and Phased-Array Coils",
+     "score": 2.5
+    },
+    {
+     "id": "13.1.12.5.2.1.1",
+     "title": "Impact on SNR and Uniformity",
+     "score": 2.8
+    }
+   ],
+   "papers": [
+    {
+     "key": "huang",
+     "text": "articles/huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.txt",
+     "pdf": "huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "kwok",
+     "text": "articles/kwok-2022-basic-principles-of-and-practical-guide-to-clinical-mri-radiofrequency-coils.txt",
+     "pdf": "kwok-2022-basic-principles-of-and-practical-guide-to-clinical-mri-radiofrequency-coils.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "primrose",
+     "text": "articles/primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography - slides.txt",
+     "pdf": "primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography - slides.pdf",
+     "summary_pdf": "primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography.pdf",
+     "kind": "slide presentation"
+    }
+   ]
+  },
+  {
+   "slot": "PHY32",
+   "num": 32,
+   "title": "MRI: Effective Use and Advanced Techniques",
+   "module": 13,
+   "moduleTitle": "Magnetic Resonance Imaging",
+   "sections": [
+    {
+     "id": "13.2",
+     "title": "Effective Use"
+    }
+   ],
+   "guideLines": [
+    3713,
+    4257
+   ],
+   "topics": [
+    {
+     "id": "13.2.1",
+     "title": "Paramagnetic and Other Contrast Agents",
+     "score": 2.5
+    },
+    {
+     "id": "13.2.2",
+     "title": "Suppression Methods and Effects",
+     "score": 2.5
+    },
+    {
+     "id": "13.2.2.1",
+     "title": "Spatial",
+     "score": 2.7
+    },
+    {
+     "id": "13.2.2.2",
+     "title": "Chemical (e.g., Fat, Silicone)",
+     "score": 2.8
+    },
+    {
+     "id": "13.2.2.2.1",
+     "title": "Hybrid Sequences (SPIR, SPAIR)",
+     "score": 1.9
+    },
+    {
+     "id": "13.2.2.3",
+     "title": "Inversion Recovery",
+     "score": 3.0
+    },
+    {
+     "id": "13.2.2.4",
+     "title": "Dixon Method and Opposed Phase",
+     "score": 2.5
+    },
+    {
+     "id": "13.2.3",
+     "title": "Special Acquisition Techniques",
+     "score": 2.6
+    },
+    {
+     "id": "13.2.3.1",
+     "title": "Angiography",
+     "score": 2.8
+    },
+    {
+     "id": "13.2.3.1.1",
+     "title": "Effect of Blood Flow on Signal Intensity",
+     "score": 2.8
+    },
+    {
+     "id": "13.2.3.1.2",
+     "title": "Time-of-Flight (2D and 3D) Techniques",
+     "score": 2.9
+    },
+    {
+     "id": "13.2.3.1.3",
+     "title": "Phase-Contrast Techniques",
+     "score": 2.7
+    },
+    {
+     "id": "13.2.3.1.4",
+     "title": "Flow Compensation vs. Spatial Saturation",
+     "score": 1.6
+    },
+    {
+     "id": "13.2.3.1.5",
+     "title": "Contrast Enhanced MRA",
+     "score": 2.3
+    },
+    {
+     "id": "13.2.3.1.6",
+     "title": "Magnetization Transfer",
+     "score": 1.9
+    },
+    {
+     "id": "13.2.3.2",
+     "title": "Diffusion and Perfusion",
+     "score": 2.7
+    },
+    {
+     "id": "13.2.3.2.1",
+     "title": "Diffusion-Weighted Imaging (DWI)",
+     "score": 2.6
+    },
+    {
+     "id": "13.2.3.2.2",
+     "title": "Apparent Diffusion Coefficient (ADC)",
+     "score": 2.3
+    },
+    {
+     "id": "13.2.3.2.3",
+     "title": "Diffusion-Tensor Imaging (DTI)",
+     "score": 2.2
+    },
+    {
+     "id": "13.2.3.2.4",
+     "title": "Dynamic Susceptibility Contrast Perfusion (T2*)",
+     "score": 2.2
+    },
+    {
+     "id": "13.2.3.3",
+     "title": "Parallel Imaging MRI (Acceleration and SNR)",
+     "score": 2.3
+    },
+    {
+     "id": "13.2.3.4",
+     "title": "Cardiac Imaging",
+     "score": 2.0
+    },
+    {
+     "id": "13.2.3.5",
+     "title": "Susceptibility Weighted Imaging (SWI)",
+     "score": 2.2
+    },
+    {
+     "id": "13.2.3.6",
+     "title": "Breast MRI",
+     "score": 2.3
+    }
+   ],
+   "papers": [
+    {
+     "key": "navot",
+     "text": "articles/navot-et-al-2021-mr-angiography-series-fundamentals-of-non-contrast-enhanced-mr-angiography - slides.txt",
+     "pdf": "navot-et-al-2021-mr-angiography-series-fundamentals-of-non-contrast-enhanced-mr-angiography - slides.pdf",
+     "summary_pdf": "navot-et-al-2021-mr-angiography-series-fundamentals-of-non-contrast-enhanced-mr-angiography.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "primrose",
+     "text": "articles/primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography - slides.txt",
+     "pdf": "primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography - slides.pdf",
+     "summary_pdf": "primrose-et-al-2021-mr-angiography-series-fundamentals-of-contrast-enhanced-mr-angiography.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "wymer",
+     "text": "articles/wymer-et-al-2020-phase-contrast-mri-physics-techniques-and-clinical-applications.txt",
+     "pdf": "wymer-et-al-2020-phase-contrast-mri-physics-techniques-and-clinical-applications.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "guglielmo",
+     "text": "articles/guglielmo-et-al-2019-liver-mr-elastography-technique-and-image-interpretation-pearls-and-pitfalls.txt",
+     "pdf": "guglielmo-et-al-2019-liver-mr-elastography-technique-and-image-interpretation-pearls-and-pitfalls.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "cassidy",
+     "text": "articles/cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.txt",
+     "pdf": "cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "shetty23",
+     "text": "articles/shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.txt",
+     "pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.pdf",
+     "summary_pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide.pdf",
+     "kind": "slide presentation"
+    }
+   ]
+  },
+  {
+   "slot": "PHY33",
+   "num": 33,
+   "title": "MRI: Image Characteristics and Artifacts",
+   "module": 13,
+   "moduleTitle": "Magnetic Resonance Imaging",
+   "sections": [
+    {
+     "id": "13.3",
+     "title": "Image Characteristics and Artifacts"
+    }
+   ],
+   "guideLines": [
+    3713,
+    4257
+   ],
+   "topics": [
+    {
+     "id": "13.3.1",
+     "title": "Factors Affecting Spatial Resolution",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.1.1",
+     "title": "Field-of-View (FOV)",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.1.2",
+     "title": "Receiver (Sampling) Bandwidth",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.1.3",
+     "title": "Slice Thickness",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.1.4",
+     "title": "Image Matrix Dimensions",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.2",
+     "title": "Factors Affecting Signal-to-Noise Ratio (SNR)",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.2.1",
+     "title": "Voxel Size",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.2.2",
+     "title": "Signal Averages",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.2.3",
+     "title": "Receiver (Sampling) Bandwidth",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.2.4",
+     "title": "Magnetic Field Strength",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.2.5",
+     "title": "Slice “Cross-talk”",
+     "score": 2.3
+    },
+    {
+     "id": "13.3.2.6",
+     "title": "Reconstruction Algorithms",
+     "score": 2.3
+    },
+    {
+     "id": "13.3.2.7",
+     "title": "RF Coils",
+     "score": 2.4
+    },
+    {
+     "id": "13.3.2.8",
+     "title": "Pulse Sequence Specific Effects",
+     "score": 2.4
+    },
+    {
+     "id": "13.3.2.9",
+     "title": "Parallel Imaging Acceleration Factors",
+     "score": 2.3
+    },
+    {
+     "id": "13.3.2.10",
+     "title": "Saturation and Flow",
+     "score": 2.6
+    },
+    {
+     "id": "13.3.2.11",
+     "title": "3D vs. 2D",
+     "score": 2.5
+    },
+    {
+     "id": "13.3.3",
+     "title": "Tradeoffs among Spatial Resolution, SNR, and Acquisition Time",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.4",
+     "title": "Factors Affecting Image Contrast",
+     "score": 2.9
+    },
+    {
+     "id": "13.3.4.1",
+     "title": "Proton Density, T1, T2",
+     "score": 2.9
+    },
+    {
+     "id": "13.3.4.2",
+     "title": "Susceptibility",
+     "score": 2.8
+    },
+    {
+     "id": "13.3.4.3",
+     "title": "Blood Flow and Blood Products",
+     "score": 2.8
+    },
+    {
+     "id": "13.3.4.4",
+     "title": "Contrast Media",
+     "score": 2.9
+    },
+    {
+     "id": "13.3.5.1",
+     "title": "Patient-Based (Motion, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.5.2",
+     "title": "k-Space (Spike, etc.)",
+     "score": 2.7
+    },
+    {
+     "id": "13.3.5.3",
+     "title": "Equipment-based (Inhomogeneity, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.5.4",
+     "title": "Acquisition Parameter-Based (Gibbs Ringing, etc.)",
+     "score": 3.0
+    },
+    {
+     "id": "13.3.5.5",
+     "title": "High-speed Imaging Artifacts (e.g., Echo-planar Distortion, etc.)",
+     "score": 2.6
+    },
+    {
+     "id": "13.3.5.6",
+     "title": "Parallel Imaging Artifacts",
+     "score": 2.2
+    },
+    {
+     "id": "13.3.5.7",
+     "title": "Flow-Related Artifacts",
+     "score": 2.5
+    }
+   ],
+   "papers": [
+    {
+     "key": "huang",
+     "text": "articles/huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.txt",
+     "pdf": "huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "noda",
+     "text": "articles/noda-et-al-2022-primer-on-commonly-occurring-mri-artifacts-and-how-to-overcome-them - slides.txt",
+     "pdf": "noda-et-al-2022-primer-on-commonly-occurring-mri-artifacts-and-how-to-overcome-them - slides.pdf",
+     "summary_pdf": "noda-et-al-2022-primer-on-commonly-occurring-mri-artifacts-and-how-to-overcome-them.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "lee",
+     "text": "articles/lee-et-al-2021-improving-mr-image-quality-in-patients-with-metallic-implants.txt",
+     "pdf": "lee-et-al-2021-improving-mr-image-quality-in-patients-with-metallic-implants.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "triche",
+     "text": "articles/triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.txt",
+     "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf",
+     "summary_pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "shetty18",
+     "text": "articles/shetty-et-al-2018-in-phase-and-opposed-phase-imaging-applications-of-chemical-shift-and-magnetic-susceptibility-in-the.txt",
+     "pdf": "shetty-et-al-2018-in-phase-and-opposed-phase-imaging-applications-of-chemical-shift-and-magnetic-susceptibility-in-the.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY34",
+   "num": 34,
+   "title": "MRI: Safety, Quality Management and Regulations",
+   "module": 13,
+   "moduleTitle": "Magnetic Resonance Imaging",
+   "sections": [
+    {
+     "id": "13.4",
+     "title": "Safety, Quality Management, and Regulatory Issues"
+    }
+   ],
+   "guideLines": [
+    3713,
+    4257
+   ],
+   "topics": [
+    {
+     "id": "13.4.1",
+     "title": "Safety and Bioeffects",
+     "score": 3.0
+    },
+    {
+     "id": "13.4.1.1",
+     "title": "Static Magnetic Field, Fringe Field, and Spatial Gradients Fields",
+     "score": 3.0
+    },
+    {
+     "id": "13.4.1.1.1",
+     "title": "Projectile Hazards",
+     "score": 3.0
+    },
+    {
+     "id": "13.4.1.1.2",
+     "title": "Effects on Implanted Devices",
+     "score": 3.0
+    },
+    {
+     "id": "13.4.1.1.3",
+     "title": "FDA Limits",
+     "score": 2.7
+    },
+    {
+     "id": "13.4.1.2",
+     "title": "RF Field",
+     "score": 3.0
+    },
+    {
+     "id": "13.4.1.2.1",
+     "title": "Biological Effects (e.g., Tissue Heating and Other)",
+     "score": 3.0
+    },
+    {
+     "id": "13.4.1.2.2",
+     "title": "RF Heating of Conductors and Potential Burns",
+     "score": 3.0
+    },
+    {
+     "id": "13.4.1.2.3",
+     "title": "Specific Absorption Rate (SAR)",
+     "score": 2.8
+    },
+    {
+     "id": "13.4.1.2.4",
+     "title": "Root mean square RF transmit (B1+rms) and Specific Energy Dose (SED)",
+     "score": 1.8
+    },
+    {
+     "id": "13.4.1.2.5",
+     "title": "High Field Strength System Issues",
+     "score": 1.6
+    },
+    {
+     "id": "13.4.1.2.6",
+     "title": "FDA Limits",
+     "score": 2.4
+    },
+    {
+     "id": "13.4.1.2.7",
+     "title": "Reducing RF Heating Effects",
+     "score": 2.7
+    },
+    {
+     "id": "13.4.1.3",
+     "title": "Gradient Field",
+     "score": 2.2
+    },
+    {
+     "id": "13.4.1.3.1",
+     "title": "Biological Effects, Including Peripheral Nerve Stimulation",
+     "score": 2.4
+    },
+    {
+     "id": "13.4.1.3.2",
+     "title": "Sound Pressure Level (“Noise”) Issues",
+     "score": 2.1
+    },
+    {
+     "id": "13.4.1.3.3",
+     "title": "FDA Limits",
+     "score": 2.0
+    },
+    {
+     "id": "13.4.2.1",
+     "title": "Screening Patients and Healthcare Workers",
+     "score": 2.9
+    },
+    {
+     "id": "13.4.2.2",
+     "title": "MR Safety Systems and Superconducting Magnet “Quench” Systems",
+     "score": 2.7
+    },
+    {
+     "id": "13.4.2.3",
+     "title": "Current Risk vs. Benefit Guidance for Pregnant Patients and Staff",
+     "score": 2.5
+    },
+    {
+     "id": "13.4.2.4",
+     "title": "MR Safety Labeling",
+     "score": 2.8
+    },
+    {
+     "id": "13.4.2.5",
+     "title": "ACR, The Joint Commission, and the MR Safety Committee",
+     "score": 2.5
+    },
+    {
+     "id": "13.4.2.6",
+     "title": "Magnet System Siting",
+     "score": 1.8
+    },
+    {
+     "id": "13.4.2.6.1",
+     "title": "Safety Zones",
+     "score": 2.9
+    },
+    {
+     "id": "13.4.2.6.2",
+     "title": "Magnetic Fringe Field and the 0.5 mT (5G) Line",
+     "score": 2.6
+    },
+    {
+     "id": "13.4.2.6.3",
+     "title": "Magnetic and RF Field Shielding",
+     "score": 1.6
+    },
+    {
+     "id": "13.4.2.7",
+     "title": "ACR/TJC Accreditation and Quality Improvement",
+     "score": 2.0
+    },
+    {
+     "id": "13.4.2.7.1",
+     "title": "MR Quality Assurance Committee",
+     "score": 1.4
+    }
+   ],
+   "papers": [
+    {
+     "key": "tsai",
+     "text": "articles/tsai-et-al-2015-a-practical-guide-to-mr-imaging-safety-what-radiologists-need-to-know.txt",
+     "pdf": "tsai-et-al-2015-a-practical-guide-to-mr-imaging-safety-what-radiologists-need-to-know.pdf",
+     "kind": "article"
+    },
+    {
+     "key": "tirada15",
+     "text": "articles/tirada-et-al-2015-imaging-pregnant-and-lactating-patients.txt",
+     "pdf": "tirada-et-al-2015-imaging-pregnant-and-lactating-patients.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY35",
+   "num": 35,
+   "title": "Nuclear Medicine: Decay, Radionuclide Production and Radiopharmaceuticals",
+   "module": 14,
+   "moduleTitle": "Nuclear Medicine",
+   "sections": [
+    {
+     "id": "14.1.1",
+     "title": "Radionuclide Decay"
+    },
+    {
+     "id": "14.1.2",
+     "title": "Radioactivity"
+    },
+    {
+     "id": "14.1.3",
+     "title": "Specific Radioisotope Production"
+    },
+    {
+     "id": "14.1.4",
+     "title": "Radiopharmaceuticals"
+    },
+    {
+     "id": "14.1.5",
+     "title": "Tracer Concept"
+    }
+   ],
+   "guideLines": [
+    4258,
+    4682
+   ],
+   "topics": [
+    {
+     "id": "14.1.1",
+     "title": "Radionuclide Decay",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.1.1",
+     "title": "Nuclear Transformation",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.1.1.1",
+     "title": "N/Z Ratio and Nuclear Stability",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.1.1.2",
+     "title": "Beta (Negative Electron) Decay",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.1.1.3",
+     "title": "Positron (Positive Electron) Decay",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.1.1.4",
+     "title": "Electron Capture",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.1.1.5",
+     "title": "Isomeric Transition",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.1.1.6",
+     "title": "Alpha Decay",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.1.1.7",
+     "title": "Gamma and Internal Conversion",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.1.1.8",
+     "title": "Decay Modes of Commonly Used Radionuclides",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.1.2.1",
+     "title": "Transient and Secular",
+     "score": 2.4
+    },
+    {
+     "id": "14.1.2",
+     "title": "Radioactivity",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.2.1",
+     "title": "Definition of Radioactivity",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.2.2",
+     "title": "Units",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.2.3",
+     "title": "Decay Constant and Decay Rate",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.2.4",
+     "title": "Decay Equation",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.2.5",
+     "title": "Half-life (Physical, Biological and Effective)",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.3",
+     "title": "Specific Radioisotope Production",
+     "score": 1.6
+    },
+    {
+     "id": "14.1.3.1",
+     "title": "Reactor",
+     "score": 1.6
+    },
+    {
+     "id": "14.1.3.1.1",
+     "title": "Fission Products",
+     "score": 1.6
+    },
+    {
+     "id": "14.1.3.1.2",
+     "title": "Neutron-Activation Products",
+     "score": 1.5
+    },
+    {
+     "id": "14.1.3.1.3",
+     "title": "Molybdenum Production Process",
+     "score": 2.6
+    },
+    {
+     "id": "14.1.3.2",
+     "title": "Cyclotron",
+     "score": 2.4
+    },
+    {
+     "id": "14.1.3.2.1",
+     "title": "Principle of Operation",
+     "score": 1.4
+    },
+    {
+     "id": "14.1.3.2.2",
+     "title": "Positron Emitting Isotopes",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.3.3",
+     "title": "Radionuclide Generators",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.3.3.1",
+     "title": "99Mo – 99mTc",
+     "score": 2.6
+    },
+    {
+     "id": "14.1.3.3.2",
+     "title": "Other (e.g.,82Sr – 82Rb PET)",
+     "score": 2.3
+    },
+    {
+     "id": "14.1.3.3.3",
+     "title": "Elution and Quality Control",
+     "score": 2.6
+    },
+    {
+     "id": "14.1.4",
+     "title": "Radiopharmaceuticals",
+     "score": 2.6
+    },
+    {
+     "id": "14.1.4.1",
+     "title": "Preparation",
+     "score": 2.4
+    },
+    {
+     "id": "14.1.4.2",
+     "title": "Diagnostic Reference Levels for Clinical Studies",
+     "score": 2.3
+    },
+    {
+     "id": "14.1.4.3",
+     "title": "Uptake, Distribution, and Clearance Kinetics",
+     "score": 1.6
+    },
+    {
+     "id": "14.1.4.4",
+     "title": "Quality Assurance and Quality Control Procedures",
+     "score": 2.4
+    },
+    {
+     "id": "14.1.4.5",
+     "title": "Specific Activity",
+     "score": 2.6
+    },
+    {
+     "id": "14.1.5",
+     "title": "Tracer Concept",
+     "score": 2.6
+    }
+   ],
+   "papers": [
+    {
+     "key": "tirada15",
+     "text": "articles/tirada-et-al-2015-imaging-pregnant-and-lactating-patients.txt",
+     "pdf": "tirada-et-al-2015-imaging-pregnant-and-lactating-patients.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY36",
+   "num": 36,
+   "title": "Nuclear Medicine: The Scintillation Camera",
+   "module": 14,
+   "moduleTitle": "Nuclear Medicine",
+   "sections": [
+    {
+     "id": "14.1.6",
+     "title": "Scintillation Camera"
+    }
+   ],
+   "guideLines": [
+    4258,
+    4682
+   ],
+   "topics": [
+    {
+     "id": "14.1.6",
+     "title": "Scintillation Camera",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.1",
+     "title": "Clinical Utilization",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.6.2",
+     "title": "Camera Design",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.2.1",
+     "title": "Crystal Parameters",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.2.2",
+     "title": "Spatial Localization, Anger camera principles",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.6.2.3",
+     "title": "Energy Discrimination",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.2.4",
+     "title": "Camera Corrections",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.3",
+     "title": "Collimator Types and Characteristics",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.3.1",
+     "title": "Parallel Hole, Pinhole, and Other Geometries",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.3.2",
+     "title": "Sensitivity",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.3.3",
+     "title": "Resolution",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.3.4",
+     "title": "Energy Specification (e.g., LEHR, ME, HE )",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.4",
+     "title": "Image Acquisition",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.6.4.1",
+     "title": "Static",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.6.4.2",
+     "title": "Dynamic",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.6.4.3",
+     "title": "Gated",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.6.4.4",
+     "title": "List-Mode",
+     "score": 2.3
+    },
+    {
+     "id": "14.1.6.4.5",
+     "title": "Matrix Size (e.g. Zoom)",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.6.4.6",
+     "title": "Count Rate and Administered Activity Considerations",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.5",
+     "title": "Image Processing",
+     "score": 2.6
+    },
+    {
+     "id": "14.1.6.5.1",
+     "title": "Normalization and Subtraction",
+     "score": 2.4
+    },
+    {
+     "id": "14.1.6.5.2",
+     "title": "Region of Interest (ROI)",
+     "score": 2.4
+    },
+    {
+     "id": "14.1.6.5.3",
+     "title": "Time–Activity Curves",
+     "score": 2.6
+    },
+    {
+     "id": "14.1.6.5.4",
+     "title": "Spatial Filtering",
+     "score": 2.4
+    },
+    {
+     "id": "14.1.6.6",
+     "title": "Gamma Camera Quality Control (Extrinsic and Intrinsic)",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.6.1",
+     "title": "Uniformity",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.6.2",
+     "title": "Spatial Resolution",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.6.3",
+     "title": "Energy Resolution",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.6.4",
+     "title": "Spatial Linearity",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.6.5",
+     "title": "Sensitivity",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.6.6",
+     "title": "Count-Rate Performance",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.6.6.7",
+     "title": "Dead-Time",
+     "score": 2.4
+    }
+   ],
+   "papers": [
+    {
+     "key": "triche",
+     "text": "articles/triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.txt",
+     "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf",
+     "summary_pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging.pdf",
+     "kind": "slide presentation"
+    }
+   ]
+  },
+  {
+   "slot": "PHY37",
+   "num": 37,
+   "title": "Nuclear Medicine: PET, Attenuation Correction and Reconstruction",
+   "module": 14,
+   "moduleTitle": "Nuclear Medicine",
+   "sections": [
+    {
+     "id": "14.1.7",
+     "title": "PET Scanners"
+    },
+    {
+     "id": "14.1.8",
+     "title": "Cardiac and Respiratory Gating"
+    },
+    {
+     "id": "14.1.9",
+     "title": "Attenuation Correction"
+    },
+    {
+     "id": "14.1.10",
+     "title": "Image Reconstruction and Filtering"
+    }
+   ],
+   "guideLines": [
+    4258,
+    4682
+   ],
+   "topics": [
+    {
+     "id": "14.1.7",
+     "title": "PET Scanners",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.7.1",
+     "title": "Detector Materials",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.7.2",
+     "title": "Detector Configuration (e.g., Blocks, Rings, 2D/3D, etc.)",
+     "score": 2.5
+    },
+    {
+     "id": "14.1.7.3",
+     "title": "Coincidence Detection",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.7.3.1",
+     "title": "Lines of Response (LOR)",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.7.3.2",
+     "title": "Trues, Scatter, and Random Coincidence Events",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.7.3.3",
+     "title": "Time-of-Flight",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.8",
+     "title": "Cardiac and Respiratory Gating",
+     "score": 2.0
+    },
+    {
+     "id": "14.1.9",
+     "title": "Attenuation Correction",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.9.1",
+     "title": "Computed Tomography",
+     "score": 3.0
+    },
+    {
+     "id": "14.1.9.2",
+     "title": "Mathematical Corrections (e.g., Chang’s Correction)",
+     "score": 2.3
+    },
+    {
+     "id": "14.1.10",
+     "title": "Image Reconstruction and Filtering",
+     "score": 2.9
+    },
+    {
+     "id": "14.1.10.1",
+     "title": "Filtered Back Projection",
+     "score": 1.9
+    },
+    {
+     "id": "14.1.10.2",
+     "title": "Iterative Reconstruction (e.g. MLEM, OSEM)",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.10.3",
+     "title": "Sensitivity and Resolution",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.10.4",
+     "title": "Matrix Size",
+     "score": 2.8
+    },
+    {
+     "id": "14.1.10.5",
+     "title": "Resolution Recovery (PSF Reconstruction)",
+     "score": 1.6
+    }
+   ],
+   "papers": [
+    {
+     "key": "triche",
+     "text": "articles/triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.txt",
+     "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf",
+     "summary_pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging.pdf",
+     "kind": "slide presentation"
+    },
+    {
+     "key": "rajiah",
+     "text": "articles/rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.txt",
+     "pdf": "rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY38",
+   "num": 38,
+   "title": "Nuclear Medicine: Clinical Quantitation, SPECT and PET Use, and Artifacts",
+   "module": 14,
+   "moduleTitle": "Nuclear Medicine",
+   "sections": [
+    {
+     "id": "14.2",
+     "title": "Effective Use"
+    },
+    {
+     "id": "14.3",
+     "title": "Image Characteristics and Artifacts"
+    }
+   ],
+   "guideLines": [
+    4258,
+    4682
+   ],
+   "topics": [
+    {
+     "id": "14.2.1",
+     "title": "Clinical Quantitative Imaging",
+     "score": 2.4
+    },
+    {
+     "id": "14.2.1.1",
+     "title": "Thyroid and Parathyroid",
+     "score": 2.6
+    },
+    {
+     "id": "14.2.1.2",
+     "title": "Renal",
+     "score": 2.6
+    },
+    {
+     "id": "14.2.1.3",
+     "title": "Cardiac (Ejection Fraction, Myocardial Perfusion)",
+     "score": 2.6
+    },
+    {
+     "id": "14.2.1.4",
+     "title": "Ventilation Perfusion (VQ)",
+     "score": 2.6
+    },
+    {
+     "id": "14.2.1.5",
+     "title": "Multi-energy Imaging",
+     "score": 2.3
+    },
+    {
+     "id": "14.2.1.6",
+     "title": "Gall Bladder (Ejection Fraction)",
+     "score": 2.6
+    },
+    {
+     "id": "14.2.1.7",
+     "title": "Gastric Emptying",
+     "score": 2.8
+    },
+    {
+     "id": "14.2.2",
+     "title": "Single Photon Emission Computed Tomography (SPECT) and SPECT/CT",
+     "score": 3.0
+    },
+    {
+     "id": "14.2.2.1",
+     "title": "Clinical Utilization",
+     "score": 2.9
+    },
+    {
+     "id": "14.2.2.2",
+     "title": "Mechanisms of Operation",
+     "score": 2.8
+    },
+    {
+     "id": "14.2.2.2.1",
+     "title": "Single- and Multi-Head Units",
+     "score": 2.9
+    },
+    {
+     "id": "14.2.2.2.2",
+     "title": "Rotational Arc",
+     "score": 2.3
+    },
+    {
+     "id": "14.2.2.2.2.1",
+     "title": "Continuous Motion",
+     "score": 1.5
+    },
+    {
+     "id": "14.2.2.2.2.2",
+     "title": "Step-and-Shoot",
+     "score": 2.0
+    },
+    {
+     "id": "14.2.2.2.2.3",
+     "title": "Noncircular Orbits",
+     "score": 2.3
+    },
+    {
+     "id": "14.2.2.2.2.4",
+     "title": "Number of Steps (Views and Frames)",
+     "score": 2.8
+    },
+    {
+     "id": "14.2.3",
+     "title": "Positron Emission Tomography (PET) and PET/CT",
+     "score": 2.9
+    },
+    {
+     "id": "14.2.3.1",
+     "title": "Clinical Utilization",
+     "score": 2.6
+    },
+    {
+     "id": "14.2.3.1.1",
+     "title": "Oncology (e.g. FDG)",
+     "score": 2.8
+    },
+    {
+     "id": "14.2.3.1.2",
+     "title": "Neurology (e.g. Florbetapir)",
+     "score": 2.8
+    },
+    {
+     "id": "14.2.3.1.3",
+     "title": "Cardiac (e.g. Rb)",
+     "score": 2.5
+    },
+    {
+     "id": "14.2.3.2",
+     "title": "Attenuation Correction",
+     "score": 2.9
+    },
+    {
+     "id": "14.2.3.3",
+     "title": "Standardized Uptake Value (SUV) and Contributing Factors",
+     "score": 2.9
+    },
+    {
+     "id": "14.3.1",
+     "title": "Spatial Resolution",
+     "score": 2.9
+    },
+    {
+     "id": "14.3.2",
+     "title": "Sensitivity",
+     "score": 2.9
+    },
+    {
+     "id": "14.3.3",
+     "title": "Noise",
+     "score": 2.9
+    },
+    {
+     "id": "14.3.4",
+     "title": "Count Rate and Administered Activity Considerations",
+     "score": 2.9
+    },
+    {
+     "id": "14.3.5",
+     "title": "Artifacts",
+     "score": 2.9
+    },
+    {
+     "id": "14.3.5.1",
+     "title": "NM Instrumentation Sources (e.g., Non-uniformity, Collimator, Improper Energy Peaking, etc.)",
+     "score": 2.8
+    },
+    {
+     "id": "14.3.5.2",
+     "title": "NM Patient Sources (e.g., Attenuation Correction, Motion, Foreign Object, etc.)",
+     "score": 2.8
+    },
+    {
+     "id": "14.3.5.3",
+     "title": "PET Instrument Sources (e.g., Block Loss, Misregistration, etc.)",
+     "score": 2.9
+    },
+    {
+     "id": "14.3.5.4",
+     "title": "PET Patient Sources (e.g., High Serum Glucose, Motion, Attenuation Correction, etc.)",
+     "score": 2.8
+    }
+   ],
+   "papers": [
+    {
+     "key": "triche",
+     "text": "articles/triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.txt",
+     "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf",
+     "summary_pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging.pdf",
+     "kind": "slide presentation"
+    }
+   ]
+  },
+  {
+   "slot": "PHY39",
+   "num": 39,
+   "title": "Nuclear Medicine: Radiation Protection",
+   "module": 14,
+   "moduleTitle": "Nuclear Medicine",
+   "sections": [
+    {
+     "id": "14.4.1",
+     "title": "Radiation Protection"
+    }
+   ],
+   "guideLines": [
+    4258,
+    4682
+   ],
+   "topics": [
+    {
+     "id": "14.4.1",
+     "title": "Radiation Protection",
+     "score": 3.0
+    },
+    {
+     "id": "14.4.1.1",
+     "title": "Facility Design",
+     "score": 1.6
+    },
+    {
+     "id": "14.4.1.1.1",
+     "title": "Transport and Receiving of Radioactive Sources",
+     "score": 2.5
+    },
+    {
+     "id": "14.4.1.1.1.1",
+     "title": "Transportation Index",
+     "score": 2.5
+    },
+    {
+     "id": "14.4.1.1.1.2",
+     "title": "Storage",
+     "score": 2.5
+    },
+    {
+     "id": "14.4.1.1.1.3",
+     "title": "Labeling and Logs",
+     "score": 2.4
+    },
+    {
+     "id": "14.4.1.1.2",
+     "title": "Structural Shielding (No Calculations)",
+     "score": 1.5
+    },
+    {
+     "id": "14.4.1.2",
+     "title": "Occupational Exposure",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.1.2.1",
+     "title": "Protective Measures",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.1.2.2",
+     "title": "Personal Monitoring",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.1.2.3",
+     "title": "Shielding of Radionuclides (Gamma, Betas)",
+     "score": 2.9
+    },
+    {
+     "id": "14.4.1.3",
+     "title": "Exposure from Patients",
+     "score": 2.9
+    },
+    {
+     "id": "14.4.1.3.1",
+     "title": "Release criteria",
+     "score": 3.0
+    },
+    {
+     "id": "14.4.1.4",
+     "title": "Radioactive Material Spills",
+     "score": 2.9
+    },
+    {
+     "id": "14.4.1.5",
+     "title": "Radiopharmacy",
+     "score": 2.4
+    },
+    {
+     "id": "14.4.1.5.1",
+     "title": "Wipe Tests and Daily Surveys",
+     "score": 2.3
+    },
+    {
+     "id": "14.4.1.5.2",
+     "title": "Surface Contamination Doses",
+     "score": 2.3
+    },
+    {
+     "id": "14.4.1.5.3",
+     "title": "Radioactive Waste Records",
+     "score": 2.3
+    },
+    {
+     "id": "14.4.1.6",
+     "title": "Internal Dose Assessment",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.1.6.1",
+     "title": "Effective Half-Life",
+     "score": 2.9
+    },
+    {
+     "id": "14.4.1.6.2",
+     "title": "Medical Internal Radiation Dose (MIRD) Formalism",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.1.7",
+     "title": "Regulatory and Accreditation Requirements",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.1.7.1",
+     "title": "Nuclear Regulatory Commission (NRC)",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.1.7.2",
+     "title": "Agreement States",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.1.7.3",
+     "title": "Other Agencies (EPA, FDA, DOT, etc.)",
+     "score": 2.3
+    },
+    {
+     "id": "14.4.1.8",
+     "title": "Radiation Emergencies and Disaster Plans",
+     "score": 1.8
+    }
+   ],
+   "papers": [
+    {
+     "key": "tirada15",
+     "text": "articles/tirada-et-al-2015-imaging-pregnant-and-lactating-patients.txt",
+     "pdf": "tirada-et-al-2015-imaging-pregnant-and-lactating-patients.pdf",
+     "kind": "article"
+    }
+   ]
+  },
+  {
+   "slot": "PHY40",
+   "num": 40,
+   "title": "Nuclear Medicine: Instruments, Therapy, Counting Statistics and QC",
+   "module": 14,
+   "moduleTitle": "Nuclear Medicine",
+   "sections": [
+    {
+     "id": "14.4.2",
+     "title": "Radiation Detection Instrumentation"
+    },
+    {
+     "id": "14.4.3",
+     "title": "Well Counter Quality Control"
+    },
+    {
+     "id": "14.4.4",
+     "title": "Solid State Detectors"
+    },
+    {
+     "id": "14.4.5",
+     "title": "Nuclear Medicine Therapy"
+    },
+    {
+     "id": "14.4.6",
+     "title": "Factors Affecting Public, Staff, and Unintended Patient Dose (See also"
+    },
+    {
+     "id": "14.4.7",
+     "title": "Counting Statistics"
+    },
+    {
+     "id": "14.4.8",
+     "title": "Quality Assurance and Quality Control"
+    }
+   ],
+   "guideLines": [
+    4258,
+    4682
+   ],
+   "topics": [
+    {
+     "id": "14.4.2",
+     "title": "Radiation Detection Instrumentation",
+     "score": 2.9
+    },
+    {
+     "id": "14.4.2.1",
+     "title": "Gas-Filled Detectors",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.2.1.1",
+     "title": "Mechanisms of Operation",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.2.1.2",
+     "title": "Applications and Limitations",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.2.1.3",
+     "title": "Survey Meters (e.g., GM Counter, Ionization Chamber)",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.2.1.4",
+     "title": "Dose Calibrator",
+     "score": 2.9
+    },
+    {
+     "id": "14.4.2.1.5",
+     "title": "Quality Control",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.2.2",
+     "title": "Scintillation Detectors",
+     "score": 2.9
+    },
+    {
+     "id": "14.4.2.2.1",
+     "title": "Mechanisms of Operation",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.2.2.2",
+     "title": "Applications and Limitations",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.2.2.3",
+     "title": "Pulse-Height Spectroscopy",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.2.2.4",
+     "title": "Thyroid Probe",
+     "score": 1.9
+    },
+    {
+     "id": "14.4.2.3",
+     "title": "Photomultiplier Tube (PMT)",
+     "score": 2.5
+    },
+    {
+     "id": "14.4.2.4",
+     "title": "New Technological Innovations (e.g., Solid State Cameras, Cardiac Gamma Cameras, etc.)",
+     "score": 2.4
+    },
+    {
+     "id": "14.4.3",
+     "title": "Well Counter Quality Control",
+     "score": 2.4
+    },
+    {
+     "id": "14.4.4",
+     "title": "Solid State Detectors",
+     "score": 2.0
+    },
+    {
+     "id": "14.4.5",
+     "title": "Nuclear Medicine Therapy",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.5.1",
+     "title": "Radiopharmaceuticals",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.5.1.1",
+     "title": "I-131 Sodium Iodide",
+     "score": 3.0
+    },
+    {
+     "id": "14.4.5.1.2",
+     "title": "Y-90 Microspheres",
+     "score": 3.0
+    },
+    {
+     "id": "14.4.5.1.3",
+     "title": "Ra-223 Dichloride",
+     "score": 2.4
+    },
+    {
+     "id": "14.4.5.1.4",
+     "title": "Sm-153 EDTMP",
+     "score": 1.4
+    },
+    {
+     "id": "14.4.5.2",
+     "title": "Regulatory Considerations",
+     "score": 2.4
+    },
+    {
+     "id": "14.4.5.3",
+     "title": "Clinical Utilization",
+     "score": 2.5
+    },
+    {
+     "id": "14.4.5.4",
+     "title": "Written Directive",
+     "score": 3.0
+    },
+    {
+     "id": "14.4.5.5",
+     "title": "Patient Safety and Release Considerations (See also Module 7)",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.6",
+     "title": "Factors Affecting Public, Staff, and Unintended Patient Dose (See also Module 7)",
+     "score": 2.6
+    },
+    {
+     "id": "14.4.7.1",
+     "title": "Poisson Distribution",
+     "score": 1.5
+    },
+    {
+     "id": "14.4.7.2",
+     "title": "Propagation of Error (Gross, Net, and Background Counts)",
+     "score": 1.1
+    },
+    {
+     "id": "14.4.7.3",
+     "title": "Uncertainty, Standard deviation and Coefficient of Variation",
+     "score": 1.1
+    },
+    {
+     "id": "14.4.8",
+     "title": "Quality Assurance and Quality Control",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.8.1",
+     "title": "QC Phantoms",
+     "score": 2.1
+    },
+    {
+     "id": "14.4.8.2",
+     "title": "NM Testing (e.g., Center of Rotation, Uniformity, etc.)",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.8.3",
+     "title": "PET Testing (e.g., SUV, Uniformity, etc.)",
+     "score": 2.8
+    },
+    {
+     "id": "14.4.8.4",
+     "title": "CT Registration",
+     "score": 2.5
+    }
+   ],
+   "papers": [
+    {
+     "key": "tirada15",
+     "text": "articles/tirada-et-al-2015-imaging-pregnant-and-lactating-patients.txt",
+     "pdf": "tirada-et-al-2015-imaging-pregnant-and-lactating-patients.pdf",
+     "kind": "article"
+    }
+   ]
+  }
+ ]
+}

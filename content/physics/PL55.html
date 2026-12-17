@@ -1,0 +1,102 @@
+<!--title: Intensity, decibels, impedance and reflection-->
+<section><h2 id="s12-1-3">Power and intensity</h2>
+<p>This lesson covers how strong the wave is and what happens when it meets a boundary, which is where echoes come from. The exam asks for decibel arithmetic, the reflection formula, and the reason ultrasound cannot see through gas or bone.</p>
+<p><strong>Acoustic power</strong> is the energy delivered per second, in watts. Diagnostic probes emit from under a milliwatt to a few hundred milliwatts. <strong>Intensity</strong> is power per unit area, I = P/A, in mW/cm<sup>2</sup> or W/cm<sup>2</sup>. Focusing concentrates the same power into a smaller area, so intensity peaks in the focal zone. If the beam narrows to one-quarter of its area, the intensity is four times as high with no change in power. Pulses are brief and separated by long listening times, so the time-averaged intensity is far below the intensity during the pulse.</p>
+<p>The intensity descriptors and the thermal and mechanical indices (TI and MI) are covered with bioeffects (Lesson 63). For scale, the FDA's global ceiling is a derated I<sub>SPTA</sub> of 720 mW/cm<sup>2</sup>, with MI ≤ 1.9 or derated I<sub>SPPA</sub> ≤ 190 W/cm<sup>2</sup>.</p>
+
+<h3 id="s12-1-3-1">The decibel scale</h3>
+<p>Echoes range from nearly total reflection at a tissue–air boundary to a few hundred-thousandths of the pulse at a liver–kidney boundary. Nobody wants to write that many zeros, so ultrasound expresses ratios in <strong>decibels</strong>:</p>
+<p><strong>dB = 10 log<sub>10</sub>(I<sub>2</sub>/I<sub>1</sub>) = 20 log<sub>10</sub>(p<sub>2</sub>/p<sub>1</sub>)</strong></p>
+<p>A decibel compares two levels and is not an absolute quantity. Positive values are gain and negative values are loss. Losses in series add: 20 dB of attenuation on the way down, 20 dB at a weak reflector and 20 dB on the way back total 60 dB, which is one millionth of the intensity (<a class="xref" href="#x-phy25-t2">Table 55.1</a>).</p>
+
+<figure class="tbl" id="x-phy25-t2"><figcaption><b class="cap-label">Table 55.1.</b> <span class="cap-title">Decibels as intensity and amplitude ratios</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>dB</th><th>Intensity ratio</th><th>Amplitude ratio</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>3</td><td>2</td><td>1.41</td><td>Half-intensity depth (−3 dB)</td></tr>
+<tr><td>6</td><td>4</td><td>2</td><td>Doubled pressure</td></tr>
+<tr><td>10</td><td>10</td><td>3.16</td><td>Round trip to 1 cm at 10 MHz</td></tr>
+<tr><td>20</td><td>100</td><td>10</td><td>Fat–liver echo (≈ −20 dB)</td></tr>
+<tr><td>30</td><td>1000</td><td>31.6</td><td>Crossing a tissue–air boundary</td></tr>
+<tr><td>60</td><td>10<sup>6</sup></td><td>1000</td><td>Example echo budget</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Negative values are the reciprocals: −3 dB is half of the intensity and −20 dB is 1/100 of it.</p></div>
+</figure>
+
+<h3 id="s12-1-3-2">Intensity and pressure</h3>
+<p>Intensity is proportional to the <strong>square</strong> of the pressure amplitude. For a plane sinusoidal wave of peak pressure p in a medium of impedance Z, <strong>I = p<sup>2</sup>/(2Z)</strong>. A 1 MPa wave in soft tissue works out to about 3 × 10<sup>5</sup> W/m<sup>2</sup>, which is about 30 W/cm<sup>2</sup> during the pulse. Doubling the pressure quadruples the intensity, which is +6 dB.</p>
+<p>The square is the reason the decibel formula uses 10 log for intensity and 20 log for pressure or voltage. An echo that is 20 dB weaker has 1/100 of the intensity but 1/10 of the pressure amplitude.</p>
+<p>Cavitation and the MI follow peak pressure, while heating and the TI follow power and intensity.</p>
+<p class="callout"><strong>What they ask.</strong> For intensity, 3 dB is a factor of 2, 10 dB is a factor of 10 and 20 dB is a factor of 100. For amplitude, 6 dB is a factor of 2 and 20 dB is a factor of 10. Check which one the stem asks for, because the answer for the other will be among the options.</p>
+</section>
+
+<section><h2 id="s12-1-4">Acoustic impedance</h2>
+<p>In tissue a pulse is reflected at boundaries, refracted when it crosses them obliquely, scattered by small structures and absorbed as heat. All of these start with acoustic impedance.</p>
+
+<h3 id="s12-1-4-1">Definition</h3>
+<p><strong>Acoustic impedance</strong> (Z) is the pressure needed to produce a given particle velocity, Z = p/u. For a plane wave it equals density times speed, <strong>Z = ρc</strong>. The unit is the rayl (kg·m<sup>−2</sup>·s<sup>−1</sup>), and 1 MRayl = 10<sup>6</sup> rayl. For soft tissue, 1050 × 1540 ≈ 1.6 MRayl. Impedance is a property of the material and does not depend on frequency. Soft tissues span about 1.3 MRayl (fat) to 1.7 MRayl (muscle), air is about 4000 times lower, and bone is about 4–5 times higher. The tissue table in Lesson 54 lists the values.</p>
+
+<h3 id="s12-1-4-2">Density, stiffness and compressibility</h3>
+<p>Substituting the speed formula from Lesson 54 gives <strong>Z = √(ρB) = √(ρ/κ)</strong>. Impedance rises with both density and stiffness and falls with compressibility. Speed is different, because there density and stiffness pull in opposite directions. Bone is dense and stiff and has a high impedance. Air is light and compressible and has almost none.</p>
+<p>Two tissues with equal speeds of sound but different densities still differ in impedance, and it is the impedance difference that makes an echo. A material twice as dense as its neighbor at the same speed has twice the impedance, and the boundary between them reflects.</p>
+
+<h3 id="s12-1-4-3">At tissue interfaces</h3>
+<p>Wherever impedance changes, an echo arises. Between soft tissues the changes are small, so each boundary reflects a little and transmits nearly everything, which lets the beam image layer after layer. At a boundary between soft tissue and bone or gas the change is huge: most of the energy reflects and little reaches beyond it (<a class="xref" href="#x-phy25-t3">Table 55.2</a>). That is why ultrasound images soft tissue well but cannot see through bowel gas, aerated lung or the adult skull.</p>
+
+<figure class="tbl" id="x-phy25-t3"><figcaption><b class="cap-label">Table 55.2.</b> <span class="cap-title">How much reflects at normal incidence</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Interface (Z in MRayl)</th><th>Reflected, R</th><th>Echo level</th><th>Transmitted</th></tr></thead>
+<tbody>
+<tr><td>Liver → kidney (1.65 → 1.63)</td><td>0.004%</td><td>−44 dB</td><td>≈ 100%</td></tr>
+<tr><td>Gel → soft tissue (1.48 → 1.63)</td><td>0.23%</td><td>−26 dB</td><td>99.8%</td></tr>
+<tr><td>Fat → liver (1.34 → 1.65)</td><td>1.1%</td><td>−20 dB</td><td>98.9%</td></tr>
+<tr><td>Fat → muscle (1.34 → 1.71)</td><td>1.5%</td><td>−18 dB</td><td>98.5%</td></tr>
+<tr><td>Soft tissue → bone (1.63 → 7.8)</td><td>43%</td><td>−3.7 dB</td><td>57%</td></tr>
+<tr><td>Soft tissue → lung (1.63 → 0.18)</td><td>64%</td><td>−1.9 dB</td><td>36%</td></tr>
+<tr><td>Soft tissue → air (1.63 → 0.0004)</td><td>99.9%</td><td>≈ 0 dB</td><td>0.1%</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Calculated with the impedances in Lesson 54, taking gel as water, kidney as 1.63 MRayl and bone as 7.8 MRayl.</p></div>
+</figure>
+</section>
+
+<section><h2 id="s12-1-5">Reflection, refraction and transmission</h2>
+<p>At a boundary, part of the pulse returns and part continues, and at an oblique angle the part that continues changes direction (<a class="xref" href="#x-phy25-d2">Figure 55.1</a>). Two different mismatches are at work, and the exam likes to swap them. The impedance mismatch sets <em>how much</em> sound reflects. The speed mismatch sets <em>how much</em> the transmitted beam bends. Equal impedances give no echo even if the speeds differ, and equal speeds give no refraction even if the impedances differ.</p>
+<p>Coupling gel matters because a film of air between the probe and the skin would reflect 99.9% of the pulse. Matching layers on the transducer bridge the gap between the piezoelectric ceramic (roughly 30 MRayl) and skin (Lesson 57).</p>
+
+<h3 id="s12-1-5-2">Reflection coefficient</h3>
+<p>At normal incidence, the fraction of the intensity that reflects is the <strong>intensity reflection coefficient</strong>:</p>
+<p><strong>R = [(Z<sub>2</sub> − Z<sub>1</sub>)/(Z<sub>2</sub> + Z<sub>1</sub>)]<sup>2</sup></strong></p>
+<p>The fraction transmitted is T = 1 − R. For fat to muscle, (1.71 − 1.34)/(1.71 + 1.34) = 0.12, and squaring it gives 1.5% reflected. The value before squaring is the pressure reflection coefficient, r, and it will be offered as a wrong answer, so remember to square. Swapping the two media leaves R unchanged but flips the sign of r, so an echo from a lower-impedance medium (tissue to gas) is phase-inverted but equally strong.</p>
+<p class="callout"><strong>What they ask.</strong> Echo strength depends on the impedance <em>difference</em>. Soft-tissue boundaries reflect about 1% or less, bone about 40% and gas over 99%. That is why you need gel, and why gas and bone cast shadows.</p>
+
+<h3 id="s12-1-5-3">Normal and oblique incidence</h3>
+<p>At <strong>normal incidence</strong>, meaning a beam perpendicular to the boundary, the echo returns along the beam and the transmitted wave continues straight. At <strong>oblique incidence</strong> two things change.</p>
+<p>First, the echo leaves at an angle equal to the angle of incidence, as light does from a mirror, so a large smooth reflector hit obliquely sends its echo away from the probe. The diaphragm, vessel walls and needles are brightest at 90°. A tendon scanned obliquely looks falsely hypoechoic, which is called <strong>anisotropy</strong>, and it mimics a tear until the beam is made perpendicular to the fibers.</p>
+<p>Second, if the two speeds differ, the transmitted beam <strong>refracts</strong> according to <strong>Snell's law</strong>, sin θ<sub>t</sub>/sin θ<sub>i</sub> = c<sub>2</sub>/c<sub>1</sub>. The beam bends away from the perpendicular when it enters a faster medium and toward the perpendicular when it enters a slower one. From fat (1450 m/s) into muscle (1580 m/s) at 30°, the beam continues at sin<sup>−1</sup>(0.5 × 1580/1450) ≈ 33°. The scanner assumes straight paths, so a target 5 cm beyond that boundary is drawn about 2.6 mm from its true position. Beyond the <strong>critical angle</strong> (sin θ<sub>c</sub> = c<sub>1</sub>/c<sub>2</sub>, about 67° in this example) nothing is transmitted. Refraction causes misregistration, duplicated images through the rectus muscles and edge shadows beside cysts (Lesson 62).</p>
+
+<figure class="fig" id="x-phy25-d2"><img src="/physics/img/PHY25-d2.svg" width="880" height="470" alt="Left: an incident ray strikes a flat interface, a reflected ray leaves at the same angle on the other side of the normal, and a transmitted ray bends away from the normal into the faster second medium. Right: specular reflection from a smooth surface, diffuse reflection from a rough surface, and scattering from small particles in all directions"><figcaption><b class="cap-label">Figure 55.1.</b> <span class="cap-p"><strong>What happens at a boundary.</strong> (a) The reflection angle equals the incidence angle, and the transmitted beam refracts by the ratio of the speeds. The dashed blue line is the path it would take without refraction. (b) Smooth surfaces much larger than λ reflect like mirrors, rough surfaces reflect diffusely, and structures at or below λ scatter in all directions.</span></figcaption></figure>
+
+<h3 id="s12-1-5-4">Specular and diffuse reflection</h3>
+<p><strong>Specular reflection</strong> comes from smooth interfaces much larger than the wavelength: the diaphragm, organ capsules, vessel walls, a needle shaft. It is strong, mirror-like and dependent on angle. <strong>Diffuse reflection</strong> comes from surfaces whose roughness is comparable to the wavelength. The sound leaves in many directions and each echo is weaker, but some returns whatever the angle, so these boundaries stay visible when the probe is not perpendicular.</p>
+<p>“Smooth” is judged against the wavelength. A surface that is specular at 3 MHz (λ ≈ 0.5 mm) may be diffuse at 15 MHz (λ ≈ 0.1 mm). Structures comparable to the wavelength or smaller, such as red cells, lipid droplets and the microstructure of liver parenchyma, scatter sound and do not mirror it.</p>
+
+<h3 id="s12-1-5-5">Transmission</h3>
+<p>Whatever is not reflected is transmitted, T = 1 − R, and only transmitted energy can image deeper structures. Soft-tissue boundaries pass 98–99%. A tissue–gas boundary passes 0.1%, which is −30 dB, and any deeper echo has to cross it again for another −30 dB, so the region beyond is blank. At bone 57% enters, but bone absorbs most of it within millimeters. Transmission losses add in decibels, as attenuation does. This is the reason for acoustic windows (a full bladder, the liver, an infant's open fontanelle), for avoiding gas and ribs, and for gel.</p>
+<p class="callout"><strong>What they ask.</strong> When part of the probe is not coupled to the skin and that strip of the image is blank, the explanation is the air under the probe. The impedance of air is far below that of skin, so about 99.9% of the sound reflects. The cause is the impedance mismatch, not the speed of sound, and air is slower than tissue anyway.</p>
+<p>Most of the image is not specular echoes. It is <strong>scatter</strong> from tissue microstructure, which is the subject of Lesson 56.</p>
+</section>
+
+<section><h2 id="pl55-key">If you remember nothing else</h2>
+<ul>
+<li>Intensity is power per unit area and is proportional to pressure squared, so focusing raises intensity without raising power.</li>
+<li>Decibels are 10 log of an intensity ratio or 20 log of an amplitude ratio, so −20 dB is 1/100 of the intensity but 1/10 of the amplitude, and losses in decibels add.</li>
+<li>Impedance is Z = ρc = √(ρB), it is about 1.6 MRayl in soft tissue, and it does not depend on frequency.</li>
+<li>Echoes come from impedance differences, with R = [(Z<sub>2</sub> − Z<sub>1</sub>)/(Z<sub>2</sub> + Z<sub>1</sub>)]<sup>2</sup> and T = 1 − R.</li>
+<li>Soft-tissue boundaries reflect about 1% or less, bone reflects 43% and air reflects 99.9%, which is why you need gel.</li>
+<li>Specular reflectors are much larger than the wavelength and are brightest when the beam is perpendicular, which is why a tendon scanned obliquely looks falsely hypoechoic.</li>
+<li>Refraction follows Snell's law and needs both a speed difference and an oblique angle.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl55-refs">Sources</h2>
+<ol>
+<li>U.S. Food and Drug Administration. Marketing clearance of diagnostic ultrasound systems and transducers: guidance for industry and FDA staff. 21 February 2023. https://www.fda.gov/media/71100/download</li>
+<li>Baad M, Lu ZF, Reiser I, Paushter D. Clinical significance of US artifacts. RadioGraphics 2017;37(5):1408–1423. doi:10.1148/rg.2017160175</li>
+</ol></section>

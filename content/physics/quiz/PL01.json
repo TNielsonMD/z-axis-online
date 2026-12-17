@@ -1,0 +1,215 @@
+{
+ "slot": "PL01",
+ "questions": [
+  {
+   "id": "PHY01-001",
+   "kind": "calculation",
+   "topic": "Characteristic Radiation",
+   "stem": "A K-shell vacancy in tungsten (K binding energy 69.5 keV) is filled by an electron from the L3 subshell (binding energy 10.2 keV). What is the energy of the emitted photon?",
+   "options": [
+    "59.3 keV",
+    "79.7 keV",
+    "69.5 keV",
+    "10.2 keV"
+   ],
+   "answer": 0,
+   "explain": "The characteristic x-ray carries the difference between the two binding energies: 69.5 − 10.2 = 59.3 keV (Kα1). Adding the energies (79.7 keV) has no physical meaning, and 69.5 keV is the energy needed to create the vacancy, not the energy released when it is filled.",
+   "ref": "s1-1-2-characteristic"
+  },
+  {
+   "id": "PHY01-002",
+   "kind": "scenario",
+   "topic": "Characteristic Radiation",
+   "stem": "A technologist images a hand at 65 kVp on a tube with a tungsten target. Which statement about the tungsten K characteristic x-rays is correct?",
+   "options": [
+    "They make up most of the photons in the beam",
+    "They appear at 65 keV, the peak of the spectrum",
+    "They are absent from the beam at this setting",
+    "They appear but at lower energy than at 80 kVp"
+   ],
+   "answer": 2,
+   "explain": "To produce K characteristic x-rays the incoming electron must exceed the tungsten K-shell binding energy of 69.5 keV. At 65 kVp no electron has that much energy, so the K lines cannot appear. Characteristic energies never shift with kVp; they either appear at fixed energies or not at all.",
+   "ref": "s1-1-2-characteristic"
+  },
+  {
+   "id": "PHY01-003",
+   "kind": "pitfall",
+   "topic": "Characteristic Radiation",
+   "stem": "A tungsten-target tube is raised from 80 to 120 kVp. What happens to the energy of the Kα characteristic x-rays?",
+   "options": [
+    "It rises in proportion to the kVp",
+    "It stays at about 59 keV",
+    "It rises by the 40 keV added",
+    "It falls because of beam hardening"
+   ],
+   "answer": 1,
+   "explain": "Characteristic x-ray energy is fixed by the difference between the K and L binding energies of tungsten, about 59 keV, and does not depend on kVp. Raising kVp increases how many characteristic photons are produced, not their energy.",
+   "ref": "s1-1-2-characteristic"
+  },
+  {
+   "id": "PHY01-004",
+   "kind": "concept",
+   "topic": "Auger Electrons",
+   "stem": "A diagnostic x-ray photon is absorbed by the photoelectric effect in an oxygen atom of soft tissue, leaving a K-shell vacancy. How is the vacancy energy most likely released?",
+   "options": [
+    "As a K characteristic x-ray that leaves the patient",
+    "As a 511 keV annihilation photon",
+    "As a gamma ray from the oxygen nucleus",
+    "As an Auger electron absorbed locally"
+   ],
+   "answer": 3,
+   "explain": "The K fluorescence yield of light elements such as carbon and oxygen is below 0.01, so almost every vacancy ends in Auger electron emission rather than a characteristic x-ray. The Auger electron deposits its energy within nanometres to micrometres. Gamma rays come from the nucleus, and annihilation needs a positron.",
+   "ref": "s1-1-2-auger"
+  },
+  {
+   "id": "PHY01-005",
+   "kind": "calculation",
+   "topic": "Auger Electrons",
+   "stem": "In iodine, a K vacancy (binding energy 33.2 keV) is filled by an L3 electron (4.6 keV). The released energy ejects another L3 electron (4.6 keV) as an Auger electron. What is the Auger electron's kinetic energy?",
+   "options": [
+    "24.0 keV",
+    "28.6 keV",
+    "33.2 keV",
+    "37.8 keV"
+   ],
+   "answer": 0,
+   "explain": "The transition releases 33.2 − 4.6 = 28.6 keV. The Auger electron must spend its own binding energy (4.6 keV) to escape, leaving 28.6 − 4.6 = 24.0 keV of kinetic energy. 28.6 keV would be the energy of the competing Kα x-ray.",
+   "ref": "s1-1-2-auger"
+  },
+  {
+   "id": "PHY01-006",
+   "kind": "calculation",
+   "topic": "Nucleus",
+   "stem": "Technetium-99 has atomic number 43. How many neutrons does its nucleus contain?",
+   "options": [
+    "43",
+    "99",
+    "56",
+    "142"
+   ],
+   "answer": 2,
+   "explain": "The mass number A equals protons plus neutrons, so N = A − Z = 99 − 43 = 56. 43 is the number of protons (and of electrons in the neutral atom), and 142 is A + Z, which has no meaning.",
+   "ref": "s1-1-1"
+  },
+  {
+   "id": "PHY01-007",
+   "kind": "concept",
+   "topic": "Isotopes and Isomers",
+   "stem": "Which pair of nuclides are isomers?",
+   "options": [
+    "Tc-99m and Tc-99",
+    "Mo-99 and Tc-99",
+    "I-123 and I-131",
+    "C-13 and N-14"
+   ],
+   "answer": 0,
+   "explain": "Isomers have the same Z and A but different nuclear energy states, like metastable Tc-99m and ground-state Tc-99. Mo-99 and Tc-99 share A (isobars), I-123 and I-131 share Z (isotopes), and C-13 and N-14 each have 7 neutrons (isotones).",
+   "ref": "s1-1-3-iso"
+  },
+  {
+   "id": "PHY01-008",
+   "kind": "scenario",
+   "topic": "Isotopes and Isomers",
+   "stem": "A thyroid uptake study can be done with I-123 or I-131, and the gland concentrates both in the same way. Why?",
+   "options": [
+    "Both are isobars with the same mass number",
+    "Both have the same atomic number and so the same chemistry",
+    "Both decay by the same mode",
+    "Both emit gamma rays of the same energy"
+   ],
+   "answer": 1,
+   "explain": "I-123 and I-131 are isotopes of iodine: same Z, so same electrons and same chemistry, and the thyroid handles them like stable I-127. They differ in neutron number, mass number, decay mode (I-123 by electron capture, I-131 by β− decay) and photon energy.",
+   "ref": "s1-1-3-iso"
+  },
+  {
+   "id": "PHY01-009",
+   "kind": "calculation",
+   "topic": "Nuclear Binding Energy",
+   "stem": "The mass defect of carbon-12 is 0.0989 u. Using 1 u = 931.5 MeV, what is its binding energy per nucleon?",
+   "options": [
+    "92 MeV",
+    "7.7 MeV",
+    "0.099 MeV",
+    "1.1 MeV"
+   ],
+   "answer": 1,
+   "explain": "Total binding energy = 0.0989 × 931.5 ≈ 92 MeV. Dividing by the 12 nucleons gives about 7.7 MeV per nucleon, consistent with the binding energy curve. 92 MeV is the total for the nucleus, not per nucleon.",
+   "ref": "s1-1-3-mass-defect"
+  },
+  {
+   "id": "PHY01-010",
+   "kind": "scenario",
+   "topic": "Nuclear Structure",
+   "stem": "A new PET radionuclide is made by bombarding a stable target with protons in a cyclotron, producing a nuclide with too few neutrons for stability. By which process will it most likely decay?",
+   "options": [
+    "β− decay",
+    "Alpha decay",
+    "Isomeric transition",
+    "β+ decay or electron capture"
+   ],
+   "answer": 3,
+   "explain": "Adding protons makes a proton-rich nuclide that lies below the band of stability. It moves toward stability by converting a proton into a neutron, through β+ decay or electron capture. β− decay is the route for neutron-rich reactor products, and alpha decay is typical of nuclei heavier than lead.",
+   "ref": "s1-1-3-composition"
+  },
+  {
+   "id": "PHY01-011",
+   "kind": "calculation",
+   "topic": "Overview of Radioactive Decay",
+   "stem": "I-131 (Z = 53) decays by β− emission. What are the atomic number and mass number of the daughter?",
+   "options": [
+    "Z = 54, A = 131",
+    "Z = 52, A = 131",
+    "Z = 53, A = 130",
+    "Z = 51, A = 127"
+   ],
+   "answer": 0,
+   "explain": "In β− decay a neutron becomes a proton, so Z rises by 1 and A is unchanged: Z = 54, A = 131 (xenon-131). Z − 1 with A unchanged describes β+ decay or electron capture, and Z − 2 with A − 4 describes alpha decay.",
+   "ref": "s1-1-3-decay"
+  },
+  {
+   "id": "PHY01-012",
+   "kind": "scenario",
+   "topic": "Overview of Radioactive Decay",
+   "stem": "A proton-rich nuclide has 0.8 MeV of energy available for its transformation. By which process can it decay?",
+   "options": [
+    "β+ decay only",
+    "Either β+ decay or electron capture",
+    "Electron capture only",
+    "β− decay"
+   ],
+   "answer": 2,
+   "explain": "β+ decay requires at least 1.022 MeV, twice the electron rest energy, so with 0.8 MeV available only electron capture is possible. β− decay is for neutron-rich nuclides.",
+   "ref": "s1-1-3-decay"
+  },
+  {
+   "id": "PHY01-013",
+   "kind": "pitfall",
+   "topic": "Overview of Radioactive Decay",
+   "stem": "Most of the photons used to image thallium-201 myocardial perfusion are which of the following?",
+   "options": [
+    "135 and 167 keV gamma rays from the thallium nucleus",
+    "511 keV annihilation photons",
+    "69–83 keV mercury x-rays after electron capture",
+    "Bremsstrahlung from emitted β particles"
+   ],
+   "answer": 2,
+   "explain": "Tl-201 decays by electron capture to mercury, and the inner-shell vacancy produces mercury characteristic x-rays of 69–83 keV, which are the main imaging photons. Its gamma rays are much less abundant. Tl-201 emits no positrons and no β particles.",
+   "ref": "s1-1-3-decay"
+  },
+  {
+   "id": "PHY01-024",
+   "kind": "concept",
+   "topic": "Characteristic Radiation",
+   "stem": "A molybdenum filter is used with a molybdenum-target mammography tube. Why does the filter transmit the 17.5 and 19.6 keV characteristic x-rays well?",
+   "options": [
+    "Their energies lie just below molybdenum's 20.0 keV K-edge",
+    "Molybdenum has a low density",
+    "The characteristic x-rays are emitted at a different angle",
+    "Characteristic x-rays do not undergo photoelectric absorption"
+   ],
+   "answer": 0,
+   "explain": "A characteristic photon always has less energy than the K-edge of its own element, so it falls just below the jump in photoelectric absorption and passes the filter easily. Bremsstrahlung above 20.0 keV is strongly absorbed. Characteristic photons interact like any other photon of the same energy.",
+   "ref": "s1-1-2-characteristic"
+  }
+ ]
+}

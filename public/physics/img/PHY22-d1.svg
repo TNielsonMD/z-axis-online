@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" font-weight="bold" fill="#1f2937">(a) Transaxial (x–y) view: third generation</text>
+<path d="M 210 64 L 55 355 A 330 330 0 0 0 365 355 Z" fill="#dbeafe" stroke="none"/>
+<line x1="210" y1="64" x2="55" y2="355" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="210" y1="64" x2="365" y2="355" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M 55 355 A 330 330 0 0 0 365 355" fill="none" stroke="#374151" stroke-width="12"/>
+<path d="M 55 355 A 330 330 0 0 0 365 355" fill="none" stroke="#d1fae5" stroke-width="8" stroke-dasharray="6 2"/>
+<rect x="186" y="40" width="48" height="22" rx="4" fill="#374151"/>
+<circle cx="210" cy="64" r="4" fill="#dc2626"/>
+<polygon points="162,84 258,84 258,108 226,97 194,97 162,108" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<circle cx="210" cy="244" r="84" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5"/>
+<ellipse cx="210" cy="250" rx="70" ry="50" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<line x1="202" y1="244" x2="218" y2="244" stroke="#374151" stroke-width="2"/>
+<line x1="210" y1="236" x2="210" y2="252" stroke="#374151" stroke-width="2"/>
+<text x="242" y="48" font-size="14" fill="#1f2937">X-ray tube (focal spot)</text>
+<text x="266" y="102" font-size="14" fill="#1f2937">Bow-tie filter</text>
+<text x="222" y="264" font-size="13" fill="#1f2937">Isocenter</text>
+<text x="210" y="290" font-size="13" fill="#1f2937" text-anchor="middle">Patient</text>
+<line x1="290" y1="222" x2="318" y2="208" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="320" y="206" font-size="14" fill="#7c3aed">Scan FOV</text>
+<text x="96" y="160" font-size="14" fill="#2563eb" text-anchor="end">Fan beam</text>
+<text x="210" y="418" font-size="14" fill="#1f2937" text-anchor="middle">Curved detector array (hundreds of channels)</text>
+<path d="M 52 120 A 190 190 0 0 1 120 64" fill="none" stroke="#059669" stroke-width="2.5"/>
+<polygon points="120,64 108,64 116,74" fill="#059669"/>
+<text x="20" y="450" font-size="13" fill="#1f2937">Tube and detector rotate together around the isocenter</text>
+<line x1="440" y1="20" x2="440" y2="460" stroke="#374151" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="460" y="28" font-size="15" font-weight="bold" fill="#1f2937">(b) Side (z-axis) view: collimation</text>
+<polygon points="650,64 549,384 751,384" fill="#dbeafe" stroke="none"/>
+<polygon points="650,64 551,384 581,384" fill="#fef3c7" stroke="none"/>
+<polygon points="650,64 749,384 719,384" fill="#fef3c7" stroke="none"/>
+<polygon points="646,64 581,384 719,384 654,64" fill="#bfdbfe" stroke="none"/>
+<rect x="470" y="208" width="380" height="62" fill="#fee2e2" fill-opacity="0.7" stroke="#dc2626" stroke-width="1.5"/>
+<text x="480" y="228" font-size="13" fill="#1f2937">Patient</text>
+<line x1="611" y1="240" x2="689" y2="240" stroke="#374151" stroke-width="2"/>
+<line x1="611" y1="233" x2="611" y2="247" stroke="#374151" stroke-width="2"/>
+<line x1="689" y1="233" x2="689" y2="247" stroke="#374151" stroke-width="2"/>
+<text x="716" y="245" font-size="13" fill="#1f2937">N × T at isocenter</text>
+<rect x="580" y="94" width="62" height="12" fill="#374151"/>
+<rect x="658" y="94" width="62" height="12" fill="#374151"/>
+<rect x="642" y="52" width="16" height="12" fill="#374151"/>
+<circle cx="650" cy="64" r="4" fill="#dc2626"/>
+<text x="670" y="58" font-size="14" fill="#1f2937">Focal spot</text>
+<text x="728" y="105" font-size="14" fill="#1f2937">Collimator jaws</text>
+<g stroke="#ffffff" stroke-width="1.5" fill="#059669">
+<rect x="580" y="384" width="17.5" height="16"/><rect x="597.5" y="384" width="17.5" height="16"/><rect x="615" y="384" width="17.5" height="16"/><rect x="632.5" y="384" width="17.5" height="16"/><rect x="650" y="384" width="17.5" height="16"/><rect x="667.5" y="384" width="17.5" height="16"/><rect x="685" y="384" width="17.5" height="16"/><rect x="702.5" y="384" width="17.5" height="16"/>
+</g>
+<rect x="548" y="384" width="32" height="16" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+<rect x="720" y="384" width="32" height="16" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+<text x="650" y="422" font-size="14" fill="#1f2937" text-anchor="middle">Active detector rows: N rows of width T</text>
+<line x1="565" y1="380" x2="540" y2="330" stroke="#d97706" stroke-width="1.5"/>
+<text x="460" y="318" font-size="13" fill="#d97706">Penumbra</text>
+<line x1="735" y1="380" x2="760" y2="330" stroke="#d97706" stroke-width="1.5"/>
+<text x="740" y="318" font-size="13" fill="#d97706">Penumbra</text>
+<text x="460" y="446" font-size="13" fill="#1f2937">Penumbra dose falls outside active rows (overbeaming):</text>
+<text x="460" y="464" font-size="13" fill="#1f2937">a fixed few mm, so wasted fraction is larger for narrow beams</text>
+</svg>

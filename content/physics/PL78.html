@@ -1,0 +1,137 @@
+<!--title: Radionuclide production, generators and quality control-->
+<section><h2 id="s14-1-3">Where radionuclides come from</h2>
+<p>The exam asks which route makes which kind of nuclide, and it asks about generator limits even more. Reactors add neutrons, cyclotrons add protons, and generators separate a daughter from its parent. The route fixes the decay mode and whether the product can be free of stable carrier (<a class="xref" href="#x-phy35-t2">Table 78.1</a>).</p>
+
+<h3 id="s14-1-3-reactor">Reactor products: fission and activation</h3>
+<p>When U-235 absorbs a neutron it splits into two medium-mass fragments and two or three neutrons. The fragments inherit uranium's high N/Z, so they are neutron-rich β<sup>−</sup> emitters: Mo-99, I-131, Xe-133 and Cs-137. Each is a different element from the target, so chemistry separates it with almost no carrier.</p>
+<p>In an <strong>(n,γ) reaction</strong> a stable target absorbs a neutron: Mo-98 → Mo-99, Sm-152 → Sm-153, Lu-176 → Lu-177. The product is the same element as the target, so it cannot be separated chemically, carries stable carrier and has low specific activity. Direct Lu-177 production also makes long-lived Lu-177m (160 d). Indirect routes avoid both problems: Yb-176 → Yb-177 → carrier-free Lu-177, and Te-130 → Te-131 (25 min) → I-131.</p>
+
+<h3 id="s14-1-3-moly">Molybdenum-99</h3>
+<p>Most Mo-99 comes from fission of uranium targets, and production has moved from highly enriched to low-enriched uranium (below 20% U-235) for nonproliferation. Mo-99 loses about 22% of its activity a day, so it cannot be stockpiled, and the whole world depends on a handful of aging research reactors, which is exactly as reassuring as it sounds. Shutdowns in 2009–2010 caused global Tc-99m shortages. The alternatives are neutron capture on Mo-98 (low specific activity, needing different generator designs) and accelerator reactions on Mo-100.</p>
+
+<h3 id="s14-1-3-pet">Cyclotron products</h3>
+<p>Adding a proton makes a nucleus proton-rich, so cyclotron products decay by β<sup>+</sup> or EC, and because the product is a new element it is carrier-free. The reactions to recognize are O-18(p,n)F-18 on O-18-enriched water, N-14(p,α)C-11, O-16(p,α)N-13 and N-14(d,n)O-15. Cyclotrons also make I-123, Tl-201, Ga-67 and In-111.</p>
+<p>Half-life sets the logistics. F-18 (110 min) is shipped regionally, while C-11 (20 min), N-13 (10 min) and O-15 (2 min) need an on-site cyclotron. Rb-82 and Ga-68 come from generators, so a hospital with no cyclotron can still offer Rb-82 perfusion PET, because the 25-day Sr-82 parent can be shipped.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A cyclotron accelerates ions with an alternating radiofrequency voltage each time they cross the gap between two hollow D-shaped electrodes (“dees”), while a strong magnetic field bends them into half-circles of growing radius. Each half-turn takes the same time at nonrelativistic speeds, so a fixed frequency stays in step. Most medical cyclotrons accelerate negative hydrogen ions and strip both electrons with a thin carbon foil at the edge, which leaves protons that the field steers onto the target. About 10–20 MeV suffices for PET nuclides.</p>
+<figure class="tbl" id="x-phy35-t2"><figcaption><b class="cap-label">Table 78.1.</b> <span class="cap-title">How medical radionuclides are made</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Route</th><th>Product</th><th>Decay</th><th>Carrier-free?</th><th>Examples</th></tr></thead>
+<tbody>
+<tr><td>Fission</td><td>Neutron-rich fragment</td><td>β<sup>−</sup></td><td>Yes</td><td>Mo-99, I-131, Xe-133</td></tr>
+<tr><td>(n,γ) activation</td><td>Heavier isotope of target</td><td>β<sup>−</sup></td><td>No</td><td>Sm-153, Lu-177 (direct)</td></tr>
+<tr><td>Cyclotron</td><td>Proton-rich new element</td><td>β<sup>+</sup> or EC</td><td>Yes</td><td>F-18, C-11, I-123, Tl-201, In-111</td></tr>
+<tr><td>Generator</td><td>Daughter of a bound parent</td><td>Varies</td><td>Yes (Tc-99m eluate also holds Tc-99)</td><td>Tc-99m, Rb-82, Ga-68</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s14-1-3-tc">The Mo-99/Tc-99m generator</h3>
+<p>A generator binds a long-lived parent to a column and lets its short-lived daughter, a different element, be washed off on demand, far from any reactor or cyclotron.</p>
+<p>Mo-99, as molybdate (MoO<sub>4</sub><sup>2−</sup>), binds tightly to alumina. Tc-99m, as pertechnetate (TcO<sub>4</sub><sup>−</sup>), washes off with 0.9% saline (<a class="xref" href="#x-phy35-d4">Figure 78.1</a>). In a “dry” generator an evacuated vial pulls saline through the column, and a “wet” one has an attached saline reservoir. The column sits in lead or depleted uranium. Generators arrive weekly and are eluted each morning.</p>
+<p>A day after the last elution, the Tc-99m on the column is about 88% of the Mo-99 activity present. A column holding 37 GBq (1 Ci) of Mo-99 therefore offers about 33 GBq, less what stays on the column. A week later the Mo-99, and the daily yield with it, is down to about 17%.</p>
+<p>Tc-99 from decayed Tc-99m also builds up on the column. Eluate from a generator left unused for days carries more of it, and it competes for the kit's reducing agent and ligand, so some kits require fresh eluate.</p>
+<figure class="fig" id="x-phy35-d4"><img src="/physics/img/PHY35-d4.svg" width="880" height="480" alt="Diagram of a shielded alumina column holding molybdenum-99, with saline drawn through it into an evacuated vial, beside a panel listing the eluate tests"><figcaption><b class="cap-label">Figure 78.1.</b> <span class="cap-p"><strong>The Tc-99m generator.</strong> Molybdate stays on the alumina while pertechnetate washes off into a shielded evacuated vial. Each eluate is tested for Mo-99 and aluminum.</span></figcaption></figure>
+
+<h3 id="s14-1-3-other">Sr-82/Rb-82 and Ge-68/Ga-68 generators</h3>
+<p>The <strong>Sr-82/Rb-82</strong> generator is eluted with saline straight into the patient for myocardial perfusion PET. Secular equilibrium returns within about 10 minutes, so rest and stress studies follow closely. Breakthrough of Sr-82 or its contaminant Sr-85 would irradiate bone, so the eluate is tested daily before the first patient against NRC limits of 0.02 kBq of Sr-82 and 0.2 kBq of Sr-85 per MBq of Rb-82 (0.02 and 0.2 µCi/mCi). The CardioGen-82 label adds alert levels at one tenth of those limits without replacing them, and it retires the generator after 17 L of eluate or 60 days.</p>
+<p>The <strong>Ge-68/Ga-68</strong> generator is eluted with dilute acid to label DOTATATE and PSMA-11 kits. Ga-68 is 50% regrown in 68 minutes and 90% in about 3.7 hours, and kit labels limit Ge-68 breakthrough to 0.001%.</p>
+
+<h3 id="s14-1-3-qc">Eluate quality control</h3>
+<p><strong>Mo-99 breakthrough.</strong> The NRC forbids administering Tc-99m with more than 0.15 kBq of Mo-99 per MBq of Tc-99m (0.15 µCi/mCi) and requires every eluate to be tested. The eluate is assayed in a lead “moly shield” that stops 140 keV photons but passes Mo-99's 740 and 778 keV gamma rays. Mo-99 only raises dose; it does not change where the tracer goes.</p>
+<p class="callout"><strong>What they ask.</strong> The trap in the 0.15 µCi/mCi limit is time. Tc-99m decays about 11 times faster than Mo-99, so the ratio climbs about 3.5-fold in 12 hours. For any later time, decay each nuclide separately: Tc-99m halves every 6 hours, while Mo-99 loses only about 1% per hour. At 06:00 an eluate holds 1,000 mCi of Tc-99m and 60 µCi of Mo-99, which is 0.06 µCi/mCi and a pass. By 18:00 it holds 251 mCi and 53 µCi, which is 0.21 µCi/mCi and over the limit.</p>
+<p>An eluate over a Mo-99 or strontium limit at the time of elution is reported by telephone to the NRC and the distributor within 7 days, and in writing within 30 days.</p>
+<p><strong>Aluminum.</strong> Al<sup>3+</sup> from the column is limited to 10 µg/mL (a USP limit) and is checked with a colorimetric spot test. Excess aluminum clumps particles, so sulfur colloid lodges in the lungs and bone agents can show liver uptake.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A July 2026 NRC proposal would make breakthrough testing performance-based. The numeric limits apply until there is a final rule.</p>
+</section>
+
+<section><h2 id="s14-1-4">Radiopharmaceuticals</h2>
+<p>The radionuclide provides the signal, and the pharmaceutical decides where it goes. A few nuclides are their own tracer: iodide, Tl-201 and Rb-82 as potassium analogs, and Xe-133 gas.</p>
+
+<h3 id="s14-1-4-prep">Preparation</h3>
+<p>Most Tc-99m agents come from <strong>kits</strong>: a sterile vial of freeze-dried ligand with stannous (Sn<sup>2+</sup>) ion, sealed under nitrogen. Pertechnetate holds technetium at +7 and will not bind, and the stannous ion reduces it so that it can. Eluate is added, mixed, heated if required, checked and assayed. Air in the vial oxidizes the tin and leaves free pertechnetate.</p>
+<p>Many US departments receive unit doses from a commercial nuclear pharmacy, which they still measure or decay-correct before use. PET drugs such as FDG are made in automated modules under FDA good manufacturing rules. Labeled white cells require the patient's own blood, so sterile technique and identification are critical.</p>
+
+<h3 id="s14-1-4-drl">Diagnostic reference levels and typical activities</h3>
+<p>A <strong>diagnostic reference level</strong> (DRL) sits at about the 75th percentile of the values used across facilities, and a site that is routinely above it reviews its protocol. A DRL is not a limit, it does not apply to individual patients, and exceeding it is neither a regulatory violation nor a medical event. In nuclear medicine the dose from a given agent is proportional to administered activity, so the reference quantity is the activity (MBq) given to an adult.</p>
+<p>Children get weight-based activities with minimums and maximums from the North American consensus guidelines. For example, body FDG is 2.96–5.2 MBq/kg with a 26 MBq minimum, and Tc-99m MDP is 9.3 MBq/kg with a 37 MBq minimum. Lower activity means more noise unless imaging is longer, and newer detectors permit less activity (Lessons 79 and 82). <a class="xref" href="#x-phy35-t3">Table 78.2</a> gives typical adult values.</p>
+<figure class="tbl" id="x-phy35-t3"><figcaption><b class="cap-label">Table 78.2.</b> <span class="cap-title">Typical adult administered activities and effective doses</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Study</th><th>Activity</th><th>Effective dose (mSv)</th><th>mSv per MBq</th></tr></thead>
+<tbody>
+<tr><td>Tc-99m MDP bone scan</td><td>1,110 MBq (30 mCi)</td><td>6.3</td><td>0.0057</td></tr>
+<tr><td>Tc-99m sestamibi rest–stress</td><td>1,100 MBq</td><td>9.4</td><td>0.0085</td></tr>
+<tr><td>Tl-201 stress–rest</td><td>185 MBq (5 mCi)</td><td>40.7</td><td>0.22</td></tr>
+<tr><td>F-18 FDG (PET only)</td><td>740 MBq (20 mCi)</td><td>14.1</td><td>0.019</td></tr>
+<tr><td>Tc-99m MAA lung perfusion</td><td>185 MBq (5 mCi)</td><td>2.0</td><td>0.011</td></tr>
+<tr><td>Tc-99m MAG3 renal</td><td>370 MBq (10 mCi)</td><td>2.6</td><td>0.0070</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Many centers now give about 370 MBq of FDG (about 7 mSv).</p></div>
+</figure>
+<p>The Tl-201 row is a classic. One sixth of the activity of a Tc-99m perfusion study gives about four times the effective dose, because of thallium's 73-hour half-life and low-energy emissions.</p>
+
+<h3 id="s14-1-4-kinetics">Uptake, distribution and clearance</h3>
+<p>Each agent reaches its target by a physiological mechanism:</p>
+<ul>
+<li><strong>Active transport</strong> carries iodide and pertechnetate through the sodium–iodide symporter, and Tl-201 and Rb-82 through the Na<sup>+</sup>/K<sup>+</sup> pump.</li>
+<li><strong>Metabolic trapping</strong> holds FDG, which enters on glucose transporters and is trapped once phosphorylated.</li>
+<li><strong>Phagocytosis</strong> takes sulfur colloid into liver, spleen and marrow.</li>
+<li><strong>Capillary blockade</strong> traps MAA in pulmonary arterioles.</li>
+<li><strong>Chemisorption</strong> binds MDP to bone hydroxyapatite.</li>
+<li><strong>Compartmental localization</strong> keeps labeled red cells in the blood pool.</li>
+<li><strong>Receptor binding</strong> localizes DOTATATE (somatostatin receptors) and PSMA ligands.</li>
+<li><strong>Excretion</strong> covers filtration (DTPA), tubular secretion (MAG3) and biliary excretion (IDA agents).</li>
+</ul>
+<p>Imaging is timed for the best target-to-background ratio: 2–4 hours after MDP and about 60 minutes after FDG. Disease changes kinetics: renal failure raises background, hyperglycemia competes with FDG, and recent iodinated contrast blocks thyroid uptake. In pregnancy the fetus is irradiated from maternal organs, especially the bladder, so hydration and frequent voiding lower the fetal dose from renally excreted agents such as MAG3 and FDG.</p>
+
+<h3 id="s14-1-4-qc">Purity testing</h3>
+<p>A radiopharmaceutical needs the right nuclide, in the right chemical form, free of toxic chemicals and microbes, with the right particle size (<a class="xref" href="#x-phy35-t4">Table 78.3</a>). <strong>Radiochemical purity</strong> is the fraction of activity in the intended chemical form. Tc-99m kits have two classic impurities: free pertechnetate, and hydrolyzed-reduced technetium (insoluble TcO<sub>2</sub> colloid).</p>
+<p>Thin-layer chromatography separates them. In acetone, free pertechnetate runs with the solvent front while the labeled agent and the colloid stay at the origin. In saline, a soluble agent such as MDP also runs, which leaves only colloid at the origin. The labeled fraction is 100% minus the acetone-front and saline-origin fractions, and most Tc-99m kit labels require at least 90%. With 4% at the acetone front and 3% at the saline origin, the purity is 93% and the kit passes.</p>
+<figure class="tbl" id="x-phy35-t4"><figcaption><b class="cap-label">Table 78.3.</b> <span class="cap-title">Radiopharmaceutical quality control</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Property</th><th>Problem</th><th>Test</th><th>Effect</th></tr></thead>
+<tbody>
+<tr><td>Radionuclidic purity</td><td>Mo-99, Sr-82/85, Ge-68 breakthrough</td><td>Shielded dose calibrator assay</td><td>Extra dose from long-lived contaminant</td></tr>
+<tr><td>Radiochemical purity</td><td>Free TcO<sub>4</sub><sup>−</sup></td><td>Chromatography (acetone)</td><td>Thyroid, salivary and stomach activity</td></tr>
+<tr><td>Radiochemical purity</td><td>Hydrolyzed-reduced Tc</td><td>Chromatography (saline)</td><td>Liver and spleen activity</td></tr>
+<tr><td>Chemical purity</td><td>Al<sup>3+</sup></td><td>Spot test, ≤ 10 µg/mL</td><td>Lung or liver uptake</td></tr>
+<tr><td>Biological</td><td>Microbes, pyrogens</td><td>Sterility, endotoxin tests</td><td>Infection, fever</td></tr>
+<tr><td>Physical</td><td>Particle size (MAA, colloids)</td><td>Microscopy</td><td>Altered distribution</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> Thyroid, salivary glands and stomach mean free pertechnetate, for example after air oxidized the stannous ion. Liver and spleen mean hydrolyzed-reduced technetium. Lung activity on a sulfur colloid study means aluminum.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Short-lived PET drugs cannot wait days for a sterility culture. They are released after rapid tests (appearance, pH, radiochemical purity, residual solvents, endotoxin, filter integrity, half-life), and the sterility test finishes afterward.</p>
+
+<h3 id="s14-1-4-sa">Specific activity</h3>
+<p><strong>Specific activity</strong> is activity per unit mass (Bq/g), or per mole (molar activity). A <strong>carrier-free</strong> sample has the maximum, λN<sub>A</sub>/A (Avogadro's number over mass number, times λ), so specific activity rises as half-life falls. Carrier-free F-18 holds about 3.5 GBq per nanogram, Tc-99m about 0.2 GBq/ng and I-131 about 0.005 GBq/ng. A 740 MBq Tc-99m dose is about 4 ng of technetium. High specific activity matters when receptors could be saturated or the molecule is pharmacologically active (somatostatin analogs, PSMA ligands, MIBG).</p>
+<p class="callout"><strong>What they ask.</strong> Specific activity is inversely proportional to half-life. Products of (n,γ) activation have low specific activity, whereas fission, cyclotron and generator products can be carrier-free.</p>
+</section>
+
+<section><h2 id="s14-1-5">The tracer concept</h2>
+<p>The <strong>tracer principle</strong>, introduced by George de Hevesy, holds that a labeled substance given in a vanishingly small mass follows the natural substance's path without disturbing the process being measured. Micrograms or less of FDG report glucose use without changing blood glucose. Nuclear medicine therefore measures function and causes essentially no pharmacological effects.</p>
+<p>An ideal <strong>diagnostic</strong> agent follows the substance it represents, keeps its label, emits photons of about 100–200 keV (or positrons) and no particles, has a half-life about as long as the study needs, and gives high target-to-background uptake from simple, cheap preparation. An ideal <strong>therapeutic</strong> agent inverts the emission rule. It emits β<sup>−</sup> or α particles that deposit their energy within millimeters or micrometers, has a half-life of days and long tumor retention, and adds a little gamma emission for imaging. <strong>Theranostic</strong> pairs share a targeting molecule: Ga-68 and Lu-177 DOTATATE, PSMA PET agents and Lu-177 PSMA-617, and I-123 and I-131.</p>
+</section>
+
+<section><h2 id="pl78-key">If you remember nothing else</h2>
+<ul>
+<li>Reactors make neutron-rich β<sup>−</sup> emitters, and cyclotrons make proton-rich β<sup>+</sup> or EC emitters.</li>
+<li>Specific activity is inversely proportional to half-life, and (n,γ) activation products have low specific activity.</li>
+<li>The Mo-99 breakthrough limit is 0.15 µCi/mCi, every elution is tested, and the ratio rises with time.</li>
+<li>The Al<sup>3+</sup> limit is 10 µg/mL, and Rb-82 eluate is tested daily against 0.02 µCi/mCi for Sr-82 and 0.2 µCi/mCi for Sr-85.</li>
+<li>Free pertechnetate goes to the thyroid, salivary glands and stomach, and hydrolyzed-reduced technetium goes to the liver and spleen.</li>
+<li>A DRL is an administered activity at about the 75th percentile, and it triggers a review rather than setting a limit.</li>
+<li>Diagnostic agents want 100–200 keV photons and no particles, and therapy agents want β<sup>−</sup> or α particles and long retention.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl78-refs">Sources</h2>
+<ol>
+<li>Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012.</li>
+<li>International Atomic Energy Agency, Nuclear Data Section. LiveChart of Nuclides (ENSDF evaluated nuclear structure and decay data). https://nds.iaea.org/relnsd/vcharthtml/VChartHTML.html</li>
+<li>Bracco Diagnostics. CardioGen-82 (rubidium Rb 82 generator) prescribing information, revised 2026. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019414s038lbl.pdf</li>
+<li>Telix Pharmaceuticals. Illuccix (kit for the preparation of gallium Ga 68 gozetotide injection) prescribing information, 2021. https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/214032s000lbl.pdf</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 35.204, Permissible molybdenum-99, strontium-82, and strontium-85 concentrations. https://www.ecfr.gov/current/title-10/section-35.204</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 35.3204, Report and notification for an eluate exceeding permissible molybdenum-99, strontium-82, and strontium-85 concentrations. https://www.ecfr.gov/current/title-10/section-35.3204</li>
+<li>U.S. Nuclear Regulatory Commission. Reducing barriers to medical use licensing; proposed rule. Fed Regist 2026;91:47042 (27 July 2026). https://www.federalregister.gov/documents/2026/07/27/2026-15080/reducing-barriers-to-medical-use-licensing</li>
+<li>United States Pharmacopeia. Sodium Pertechnetate Tc 99m Injection, official monograph (USP 35–NF 30). Rockville, MD: United States Pharmacopeial Convention.</li>
+<li>U.S. Food and Drug Administration. 21 CFR Part 212, Current good manufacturing practice for positron emission tomography drugs. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-212</li>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Pediatric Radiology. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-Ray Imaging. Revised 2023 (Resolution 22). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li>Alessio AM, Farrell MB, Fahey FH. Role of reference levels in nuclear medicine: a report of the SNMMI Dose Optimization Task Force. J Nucl Med 2015;56(12):1960–1964. doi:10.2967/jnumed.115.160861</li>
+<li>Treves ST, Fahey FH, Ferrer Valencia V, et al. 2024 update of the North American consensus guidelines for pediatric administered radiopharmaceutical activities. J Nucl Med Technol 2025;53(3):193–197. doi:10.2967/jnmt.125.270161</li>
+<li>Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li>Tirada N, Dreizin D, Khati NJ, Akin EA, Zeman RK. Imaging pregnant and lactating patients. RadioGraphics 2015;35(6):1751–1765. doi:10.1148/rg.2015150031</li>
+</ol></section>

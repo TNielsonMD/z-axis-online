@@ -1,0 +1,155 @@
+{
+ "slot": "PL02",
+ "questions": [
+  {
+   "id": "PHY01-014",
+   "kind": "pitfall",
+   "topic": "Origin of X-rays and Gamma Rays",
+   "stem": "What distinguishes a gamma ray from an x-ray?",
+   "options": [
+    "Gamma rays always have more energy than x-rays",
+    "Gamma rays come from the nucleus; x-rays from electron processes",
+    "Gamma rays have rest mass; x-rays do not",
+    "Gamma rays travel faster than x-rays"
+   ],
+   "answer": 1,
+   "explain": "The two are named by origin: gamma rays are emitted by an excited nucleus, x-rays by electrons (bremsstrahlung and shell transitions). Their energies overlap, so energy cannot tell them apart. Both have zero rest mass and travel at c.",
+   "ref": "s1-2-1-origin"
+  },
+  {
+   "id": "PHY01-015",
+   "kind": "calculation",
+   "topic": "Photon Energy",
+   "stem": "What is the wavelength of a 124 keV photon?",
+   "options": [
+    "10 nm",
+    "0.1 nm",
+    "1 nm",
+    "0.01 nm"
+   ],
+   "answer": 3,
+   "explain": "Using E (keV) = 1.24/λ (nm), λ = 1.24/124 = 0.01 nm. The other options misplace the decimal point; longer wavelengths correspond to lower energies.",
+   "ref": "s1-2-1-properties"
+  },
+  {
+   "id": "PHY01-016",
+   "kind": "calculation",
+   "topic": "Photon Energy",
+   "stem": "A 3 T MR scanner transmits RF at 128 MHz. Using h = 4.1 × 10⁻¹⁵ eV·s, what is the energy of each RF photon?",
+   "options": [
+    "About 5 × 10⁻⁷ eV",
+    "About 5 × 10⁻⁴ eV",
+    "About 0.5 eV",
+    "About 13.6 eV"
+   ],
+   "answer": 0,
+   "explain": "E = hf = 4.1 × 10⁻¹⁵ eV·s × 1.28 × 10⁸ Hz ≈ 5 × 10⁻⁷ eV, tens of millions of times below the 10–15 eV needed for ionization. That is why MRI is non-ionizing: the hazard is RF heating, not ionization.",
+   "ref": "s1-2-1-properties"
+  },
+  {
+   "id": "PHY01-017",
+   "kind": "pitfall",
+   "topic": "Non-ionizing Radiation",
+   "stem": "Which modality forms images with electromagnetic radiation that is non-ionizing?",
+   "options": [
+    "Ultrasound",
+    "MRI",
+    "Mammography",
+    "SPECT"
+   ],
+   "answer": 1,
+   "explain": "MRI uses radiofrequency EM radiation, far below the ionizing threshold. Ultrasound is non-ionizing but is a mechanical pressure wave, not EM radiation. Mammography and SPECT use x-rays and gamma rays, which are ionizing.",
+   "ref": "s1-2-2-nonionizing"
+  },
+  {
+   "id": "PHY01-018",
+   "kind": "calculation",
+   "topic": "Ionizing Radiation",
+   "stem": "A 70 keV photon is completely absorbed in air. About how many ion pairs are produced, given an average of 34 eV per ion pair?",
+   "options": [
+    "About 70",
+    "About 210",
+    "About 2,100",
+    "About 5,100"
+   ],
+   "answer": 2,
+   "explain": "Number of ion pairs = 70,000 eV ÷ 34 eV ≈ 2,060, about 2,100. The W-value (33.97 eV) exceeds the ionization energy because much of the energy goes into excitation rather than ionization.",
+   "ref": "s1-2-2-ionizing"
+  },
+  {
+   "id": "PHY01-019",
+   "kind": "calculation",
+   "topic": "Electrons and Positrons",
+   "stem": "Y-90 microspheres emit β⁻ particles with a maximum energy of 2.28 MeV. Using the rule of about 0.5 cm of soft tissue per MeV, how far do the most energetic of these particles travel?",
+   "options": [
+    "About 0.1 mm",
+    "About 1 mm",
+    "About 10 cm",
+    "About 1 cm"
+   ],
+   "answer": 3,
+   "explain": "2.28 MeV × 0.5 cm/MeV ≈ 1.1 cm, so Y-90 treats tissue within about a centimetre of each sphere and spares structures farther away. 0.1 mm is the scale of a 5 MeV alpha particle, 1 mm that of a few-hundred-keV electron, and 10 cm that of a therapeutic proton beam.",
+   "ref": "s1-3-1"
+  },
+  {
+   "id": "PHY01-020",
+   "kind": "scenario",
+   "topic": "Why Particles Do Not Image",
+   "stem": "A day after Lu-177 therapy, a survey meter held 1 m from the patient reads well above background. Which emission is it detecting?",
+   "options": [
+    "113 and 208 keV gamma rays",
+    "β⁻ particles leaving the tumor",
+    "Antineutrinos from β⁻ decay",
+    "Auger electrons from the daughter"
+   ],
+   "answer": 0,
+   "explain": "Lu-177's β⁻ particles (Emax 0.50 MeV) and Auger electrons stop within millimetres of where they are emitted, so none leave the patient. Antineutrinos pass through everything without interacting, including the detector. Only the 113 and 208 keV gamma rays reach a meter 1 m away, which is why they set the precautions for family members.",
+   "ref": "s1-3-3-imaging"
+  },
+  {
+   "id": "PHY01-021",
+   "kind": "scenario",
+   "topic": "Electrons and Positrons",
+   "stem": "Cardiac PET images made with Rb-82 are blurrier than those made with F-18 on the same scanner. What property of the radionuclides mainly explains this?",
+   "options": [
+    "Rb-82 annihilation photons have higher energy",
+    "Rb-82 positrons travel farther before annihilating",
+    "Rb-82 emits fewer neutrinos",
+    "F-18 annihilation photons travel faster"
+   ],
+   "answer": 1,
+   "explain": "Rb-82 emits much more energetic positrons, with a mean range in water of about 7.1 mm versus 0.6 mm for F-18, so annihilation occurs farther from the decaying nucleus. Annihilation photons are always 511 keV and travel at c, whatever the parent nuclide.",
+   "ref": "s1-3-1"
+  },
+  {
+   "id": "PHY01-022",
+   "kind": "concept",
+   "topic": "Alpha Particles",
+   "stem": "Which statement about alpha particles is correct?",
+   "options": [
+    "They penetrate several centimetres of tissue",
+    "They carry an electric charge of −2",
+    "A 5 MeV alpha stops within 0.04 mm of water",
+    "Their radiation weighting factor is 1"
+   ],
+   "answer": 2,
+   "explain": "A 5 MeV alpha particle travels only about 0.04 mm in water and cannot cross the dead outer layer of skin, so it is dangerous mainly when the emitter is inside the body. Its charge is +2 and ICRP 103 gives it a radiation weighting factor of 20.",
+   "ref": "s1-3-2"
+  },
+  {
+   "id": "PHY01-023",
+   "kind": "concept",
+   "topic": "Neutrinos and Antineutrinos",
+   "stem": "Why do β particles from a given radionuclide have a continuous range of energies rather than a single energy?",
+   "options": [
+    "The β particles lose energy to bremsstrahlung inside the nucleus",
+    "The nucleus has many closely spaced excited states",
+    "Shielding by orbital electrons slows them by varying amounts",
+    "A neutrino or antineutrino shares the decay energy"
+   ],
+   "answer": 3,
+   "explain": "Each β decay divides its energy between the β particle and a neutrino (β+) or antineutrino (β−), in varying proportions, so the β energies range from zero to Emax with a mean near one-third of Emax. The neutrino's share is carried out of the body and deposits no dose.",
+   "ref": "s1-3-3"
+  }
+ ]
+}

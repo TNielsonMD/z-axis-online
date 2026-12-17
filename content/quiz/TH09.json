@@ -1,0 +1,106 @@
+{
+  "slot": "TH09",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 2-year-old boy has recurrent right upper lobe pneumonia. Coronal minimum intensity projection (minIP) CT of the airways is shown. What is the most likely diagnosis?",
+      "image": { "src": "3251814/WJR-3-289-g007.webp", "crop": [0.505, 0.5, 1, 1], "alt": "Coronal minimum intensity projection CT of the chest" },
+      "options": ["Tracheal bronchus", "Tracheal diverticulum", "Bronchial atresia", "Tracheal trifurcation", "Congenital tracheal stenosis"],
+      "answer": 0,
+      "explain": "A bronchus to the right upper lobe arises directly from the lateral tracheal wall above the carina (long arrow), the definition of a tracheal bronchus. It is usually right-sided, often incidental, but can cause recurrent infection or atelectasis of the upper lobe it supplies. A tracheal diverticulum is also a tracheal outpouching, but it ends blindly and supplies no lung.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An infant with stridor and wheezing undergoes contrast-enhanced chest CT. The arrow marks an abnormal vessel. What is the most likely diagnosis?",
+      "image": { "src": "3251814/WJR-3-289-g007.webp", "crop": [0.605, 0, 1, 0.5], "alt": "Axial contrast-enhanced chest CT, mediastinal window" },
+      "options": ["Pulmonary artery sling", "Double aortic arch", "Right aortic arch with aberrant left subclavian artery", "Innominate artery compression", "Enlarged main pulmonary artery from left-to-right shunt"],
+      "answer": 0,
+      "explain": "The left pulmonary artery arises from the right pulmonary artery and swings back to the left, passing between the trachea and esophagus: a pulmonary artery sling. It compresses the distal trachea and right main bronchus and frequently coexists with other airway anomalies such as a tracheal bronchus and tracheal stenosis, so the airway should always be reformatted. Aortic rings (double arch, right arch with aberrant subclavian) encircle the trachea and esophagus at the arch level and are formed by the aorta, not the pulmonary artery.",
+      "ref": "s27"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old woman has an incidental abnormality on chest CT. She has no symptoms. Axial mediastinal and lung window images at the same level are shown. What is the most likely diagnosis?",
+      "image": { "src": "3251814/WJR-3-289-g013.webp", "crop": null, "alt": "Axial chest CT, mediastinal and lung windows" },
+      "options": ["Bronchial atresia with mucocele", "Bronchogenic cyst", "Intralobar pulmonary sequestration", "Endobronchial carcinoid tumor", "Pulmonary arteriovenous malformation"],
+      "answer": 0,
+      "explain": "A thin-walled, fluid-attenuation tubular or lobulated lesion near the hilum (mucus-filled bronchus beyond an obliterated segment) with hyperlucent, hypovascular lung peripheral to it is characteristic of bronchial atresia. The distal lung is aerated through collateral pathways and becomes air-trapped. A bronchogenic cyst is usually mediastinal (paratracheal or subcarinal) and is not accompanied by segmental hyperinflation; an obstructing carcinoid would enhance and cause collapse rather than hyperlucency.",
+      "ref": "s22"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 4-month-old boy has tachypnea. Axial chest CT in lung window is shown. What is the most likely diagnosis?",
+      "image": { "src": "3251814/WJR-3-289-g014.webp", "crop": [0.04, 0.1, 0.96, 0.86], "alt": "Axial chest CT, lung window" },
+      "options": ["Type 1 congenital cystic adenomatoid malformation", "Congenital lobar emphysema", "Bronchogenic cyst", "Post-infectious pneumatoceles", "Extralobar pulmonary sequestration"],
+      "answer": 0,
+      "explain": "Large, thin-walled, septated air-filled cysts in one lobe exerting mass effect on adjacent lung are typical of type 1 CCAM (congenital pulmonary airway malformation). Types 2 and 3 contain progressively smaller cysts and more solid tissue. Congenital lobar emphysema produces a hyperexpanded lobe with attenuated but preserved vessels and no septated cysts.",
+      "ref": "s24"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A newborn has severe respiratory distress immediately after delivery with no audible cry, and attempts at tracheal intubation fail; ventilation is achieved only through a tube placed in the esophagus. Axial CT images from superior (A) to inferior (C) are shown. Which Floyd type of tracheal agenesis is this?",
+      "image": { "src": "3251814/WJR-3-289-g001.webp", "crop": null, "alt": "Axial chest CT images, lung window, at three levels" },
+      "options": ["Floyd type I", "Floyd type II", "Floyd type III", "Esophageal atresia with distal tracheoesophageal fistula"],
+      "answer": 2,
+      "explain": "There is no tracheal lumen at any level, only the tube-containing esophagus, and the right and left main bronchi arise separately from the esophagus: Floyd type III. In type II (the most common), the whole trachea is absent but the bronchi join at a carina that communicates with the esophagus; in type I a short distal trachea persists with a fistula to the esophagus. Esophageal atresia with distal fistula has a normal trachea.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A newborn drools excessively and coughs and turns cyanotic with the first feed. A radiograph shows an orogastric tube coiled in a dilated proximal esophageal pouch and gas throughout the bowel. Which anomaly is most likely?",
+      "options": ["Esophageal atresia with distal tracheoesophageal fistula", "Isolated esophageal atresia without fistula", "H-type tracheoesophageal fistula", "Esophageal atresia with proximal fistula", "Esophageal atresia with proximal and distal fistulas"],
+      "answer": 0,
+      "explain": "A blind proximal pouch plus air in the bowel means there is atresia and the stomach is filling with air through a distal fistula from the trachea; this is also by far the most common type (about 85%). Isolated atresia, the next most common, gives a gasless abdomen because air cannot reach the stomach. An H-type fistula has no atresia, so a tube passes into the stomach and the presentation is later, with recurrent aspiration.",
+      "ref": "s13"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 6-month-old has persistent stridor. A routine inspiratory chest CT shows a normal-caliber trachea. Tracheomalacia is still suspected. What imaging adjustment is most likely to demonstrate it?",
+      "options": ["Add dynamic or expiratory imaging", "Repeat inspiratory CT with thinner slices", "Add intravenous contrast", "Reconstruct with a bone kernel", "Perform a prone acquisition"],
+      "answer": 0,
+      "explain": "Tracheomalacia is a dynamic collapse of abnormally soft cartilage, so the trachea can look normal at end inspiration. Expiratory or dynamic (cine) imaging shows excessive anteroposterior narrowing with bowing in of the posterior membranous wall, the expiratory frown shape. Thinner slices or contrast do not unmask a narrowing that is not present during the acquisition.",
+      "ref": "s11"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 58-year-old man has a chest CT for chronic cough. A small, well-defined air collection lies immediately to the right and posterior to the trachea at the thoracic inlet, and thin sections show a narrow connection to the tracheal lumen. What is the most likely diagnosis?",
+      "options": ["Tracheal diverticulum", "Apical pneumothorax", "Pneumomediastinum", "Apical paraseptal bulla", "Zenker diverticulum"],
+      "answer": 0,
+      "explain": "A paratracheal air cyst at the right posterolateral tracheal wall near the cervicothoracic junction, communicating with the lumen, is a tracheal diverticulum, often incidental. It should not be mistaken for pneumomediastinum or an apical pneumothorax. A Zenker diverticulum arises from the pharyngoesophageal junction posteriorly, higher in the neck, and contains fluid or debris rather than connecting to the trachea.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old man has a well-circumscribed, thin-walled, unilocular mass of uniform fluid attenuation in the subcarinal region that mildly narrows the left main bronchus. What is the most likely diagnosis?",
+      "options": ["Bronchogenic cyst", "Lymphoma", "Esophageal leiomyoma", "Bronchial atresia", "Pericardial cyst"],
+      "answer": 0,
+      "explain": "Bronchogenic (foregut duplication) cysts are the most common mediastinal cysts and most lie in the paratracheal or subcarinal region; they appear as thin-walled, unilocular, fluid-attenuation masses and can compress an adjacent airway, causing air trapping. A pericardial cyst usually sits at the cardiophrenic angle, and lymphoma and leiomyoma are solid. Note that a bronchogenic cyst may contain proteinaceous fluid and measure above water attenuation.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 10-year-old girl has had three episodes of left lower lobe pneumonia. CT angiography shows a left lower lobe lesion supplied by a branch from the descending aorta. Which feature defines the sequestration as intralobar rather than extralobar?",
+      "options": ["It lies within the normal lung without its own pleural covering", "It receives systemic arterial supply", "It has no normal bronchial communication", "It is located in a lower lobe", "It contains air-fluid levels"],
+      "answer": 0,
+      "explain": "Both types are lung tissue without a normal bronchial connection and with systemic arterial supply; the distinction is the pleura. Intralobar sequestration is enclosed within the normal visceral pleura of the lobe, whereas extralobar sequestration has its own separate pleural investment. Intralobar sequestration is the more common type and typically presents later in childhood with recurrent lower lobe infection.",
+      "ref": "s25"
+    },
+    {
+      "kind": "physics",
+      "stem": "A child with suspected congenital tracheobronchial branching anomaly undergoes MDCT. Which reconstruction best displays the course and branching of the air-filled central airways in a single image?",
+      "options": ["Minimum intensity projection", "Maximum intensity projection", "Volume rendering of the bones", "Thick-slab average in soft-tissue window", "Curved reformat along the aorta"],
+      "answer": 0,
+      "explain": "Minimum intensity projection displays the lowest-attenuation voxels in a slab, so air in the airways stands out against the lung and mediastinum, making branching anomalies such as a tracheal bronchus easy to see. Maximum intensity projection does the opposite and is used for vessels and nodules. Multiplanar reformats and virtual bronchoscopy complement minIP.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "An infant has biphasic stridor and needs a tracheotomy. CT and endoscopy show a short, circumferential narrowing immediately below the vocal cords, caused by an abnormally shaped cartilage. Which cartilage is responsible?",
+      "options": ["Cricoid", "Thyroid", "Epiglottis", "Arytenoid", "First tracheal ring"],
+      "answer": 0,
+      "explain": "Congenital subglottic stenosis results from incomplete recanalization of the laryngotracheal tube; the cartilaginous form is due to an abnormally shaped, small cricoid ring, the only complete cartilage ring in the airway. It is the most common laryngeal anomaly that requires tracheotomy in infants. A web, by contrast, is a thin membrane, usually at the glottis.",
+      "ref": "s9"
+    }
+  ]
+}

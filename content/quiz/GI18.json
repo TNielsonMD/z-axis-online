@@ -1,0 +1,213 @@
+{
+  "slot": "GI18",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 14-year-old boy has intermittent bilious vomiting. An upper GI barium study is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "4147442/WJR-6-613-g001.webp",
+        "crop": null,
+        "alt": "Frontal upper GI barium study"
+      },
+      "options": [
+        "Midgut malrotation",
+        "Normal duodenojejunal anatomy",
+        "Superior mesenteric artery syndrome",
+        "Annular pancreas",
+        "Duodenal web"
+      ],
+      "answer": 0,
+      "explain": "Normally the duodenojejunal flexure lies to the left of the left vertebral pedicle at the level of the duodenal bulb. Here the duodenum never crosses the midline and the jejunal loops lie in the right abdomen, which is malrotation. The flexure position on the upper GI study is the key finding. A normally positioned cecum does not exclude malrotation, because the cecum is in a normal location in about 20 percent of cases. SMA syndrome causes an abrupt cutoff of the third portion with proximal dilation, not an abnormal flexure position.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 66-year-old woman has an upper GI barium study for vague dyspepsia. What does the arrow indicate?",
+      "image": {
+        "src": "4147442/WJR-6-613-g003.webp",
+        "crop": null,
+        "alt": "Upper GI barium study of the duodenum"
+      },
+      "options": [
+        "Duodenal diverticulum",
+        "Postbulbar ulcer",
+        "Duodenal duplication cyst",
+        "Choledochocele",
+        "Barium in the common bile duct"
+      ],
+      "answer": 0,
+      "explain": "A barium-filled outpouching from the medial wall of the second portion near the ampulla is a duodenal diverticulum. It is a common incidental finding in about 5 percent of upper GI studies. A postbulbar ulcer can also project from the medial wall above the ampulla. An ulcer usually comes with an edematous mound, converging folds, and spasm that indents the opposite lateral wall, which are absent here.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old man has long-standing postprandial fullness and occasional vomiting. An upper GI barium study is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "4147442/WJR-6-613-g005.webp",
+        "crop": [
+          0,
+          0,
+          1,
+          0.497
+        ],
+        "alt": "Upper GI barium study of the stomach and duodenum"
+      },
+      "options": [
+        "Annular pancreas",
+        "Duodenal web",
+        "Superior mesenteric artery syndrome",
+        "Preduodenal portal vein",
+        "Duodenal adenocarcinoma"
+      ],
+      "answer": 0,
+      "explain": "A smooth, tapered, circumferential extrinsic narrowing of the second portion of the duodenum with a dilated proximal duodenum suggests annular pancreas. Pancreatic tissue from abnormal rotation of the ventral anlage partly or completely encircles the descending duodenum. CT confirms pancreatic tissue around the duodenum. A web is a thin transverse filling defect, not a smooth segment of narrowing. Adenocarcinoma produces an irregular annular lesion with mucosal destruction.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 6-year-old boy with polysplenia and congenital heart disease has recurrent vomiting. An upper GI barium study shows the finding indicated by the arrow. What is the next best step?",
+      "image": {
+        "src": "4147442/WJR-6-613-g004.webp",
+        "crop": [
+          0,
+          0,
+          1,
+          0.495
+        ],
+        "alt": "Upper GI barium study of the stomach and duodenum"
+      },
+      "options": [
+        "Contrast-enhanced CT of the abdomen",
+        "Endoscopic biopsy of the duodenum",
+        "Repeat barium study in 6 months",
+        "Hepatobiliary scintigraphy",
+        "Gastric emptying scintigraphy"
+      ],
+      "answer": 0,
+      "explain": "A band-like extrinsic narrowing of the first portion of the duodenum in a child with situs or other anomalies suggests a preduodenal portal vein. The vein runs anterior to the duodenum and pancreatic head instead of behind them. Barium shows only a nonspecific extrinsic impression. Contrast-enhanced CT makes the diagnosis by showing the portal vein in front of the duodenum, which also matters for surgical planning. Endoscopic biopsy samples mucosa and cannot show an extrinsic vascular cause.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 50-year-old man has an upper GI barium study for mild dyspepsia. The arrow indicates the duodenal bulb. What is the most likely diagnosis?",
+      "image": {
+        "src": "4147442/WJR-6-613-g007.webp",
+        "crop": null,
+        "alt": "Upper GI barium study of the duodenum"
+      },
+      "options": [
+        "Brunner gland hyperplasia",
+        "Duodenal adenocarcinoma",
+        "Duodenal diverticulum",
+        "Annular pancreas",
+        "Postbulbar ulcer"
+      ],
+      "answer": 0,
+      "explain": "Multiple small (usually under 5 mm) nodular filling defects clustered in the bulb and proximal duodenum are typical of Brunner gland hyperplasia. It is a common asymptomatic finding, and when extensive it gives a cobblestone or Swiss cheese pattern. The differential includes gastric heterotopia, nodular lymphoid hyperplasia, adenomas in FAP, Peutz-Jeghers hamartomas, carcinoid, and metastases. Adenocarcinoma presents as a single polypoid or annular lesion, usually periampullary, not innumerable tiny nodules in the bulb.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 19-year-old woman has lost 12 kg over 4 months and now has postprandial epigastric pain and bilious vomiting. An upper GI barium study is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "4147442/WJR-6-613-g012.webp",
+        "crop": null,
+        "alt": "Upper GI barium study of the duodenum"
+      },
+      "options": [
+        "Superior mesenteric artery syndrome",
+        "Annular pancreas",
+        "Duodenal web",
+        "Midgut volvulus",
+        "Duodenal duplication cyst"
+      ],
+      "answer": 0,
+      "explain": "Abrupt vertical extrinsic compression of the third portion of the duodenum over the spine, with a dilated proximal duodenum and collapsed distal bowel, is SMA syndrome. Loss of the mesenteric fat pad after debilitating weight loss narrows the aortomesenteric angle, trapping the duodenum between the SMA and the aorta. Annular pancreas narrows the second portion, not the third. Duodenal tuberculosis can produce a similar cutoff at the second and third portion junction, so clinical context matters.",
+      "ref": "s14"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 45-year-old man has epigastric pain. On upper GI barium study, the duodenal bulb is normal, but there is a persistent smooth indentation of the lateral wall of the second portion of the duodenum. What finding should be sought on the opposite (medial) wall?",
+      "options": [
+        "Postbulbar ulcer",
+        "Duodenal web",
+        "Brunner gland nodules",
+        "Annular pancreas",
+        "Preduodenal portal vein"
+      ],
+      "answer": 0,
+      "explain": "Postbulbar ulcers usually lie on the medial wall of the second portion above the ampulla and are easy to miss on barium. Spasm that indents the lateral wall opposite the ulcer is a useful clue that should prompt a careful look at the medial wall. More than 90 percent of duodenal ulcers occur in the bulb, nearly half on the anterior wall. Healed bulbar ulcers can leave a deformed bulb. A web is a thin transverse filling defect, not a unilateral indentation.",
+      "ref": "s13"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 30-year-old woman with long-standing Crohn disease has an upper GI barium study. The antrum and proximal duodenum are narrowed and effaced, so the stomach appears to empty directly into a tube-like duodenum. What is this appearance called?",
+      "options": [
+        "Pseudo-Billroth I appearance",
+        "Frostberg inverted-3 sign",
+        "Swiss cheese pattern",
+        "Windsock sign",
+        "Corkscrew duodenum"
+      ],
+      "answer": 0,
+      "explain": "Advanced contiguous Crohn disease of the antrum and duodenum causes fibrosis and narrowing that effaces the pylorus. The result looks like a surgical gastroduodenostomy, the pseudo-Billroth I appearance. Combined gastric and duodenal involvement is the most common pattern of upper GI Crohn disease. Earlier stages show fold thickening and cobblestoning, and later stages show strictures and a string sign. The windsock sign describes an intraluminal duodenal diverticulum from a stretched web.",
+      "ref": "s13"
+    },
+    {
+      "kind": "management",
+      "stem": "A 48-year-old man with heavy alcohol use has recurrent vomiting. Upper GI barium study shows a nonspecific narrowing of the second portion of the duodenum. CT shows a thickened medial duodenal wall containing small cysts, between the duodenal lumen and the pancreatic head. Which test best characterizes this lesion?",
+      "options": [
+        "Endoscopic ultrasound",
+        "Repeat upper GI barium study",
+        "Hepatobiliary scintigraphy",
+        "Small bowel follow-through",
+        "Catheter angiography"
+      ],
+      "answer": 0,
+      "explain": "Cystic dystrophy of the duodenal wall is associated with groove pancreatitis, a form of chronic pancreatitis in the pancreaticoduodenal groove. Small cysts sit within a thickened duodenal wall between the lumen and the pancreas. Barium shows only nonspecific stenosis, with or without an irregular outline. Endoscopic ultrasound is the modality of choice because it resolves the wall layers and intramural cysts. It also helps separate this condition from pancreatic or duodenal carcinoma.",
+      "ref": "s13"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 62-year-old man is 5 days out from a pancreaticoduodenectomy and has fever and abdominal pain. A contrast study of the upper GI tract is requested to look for an anastomotic leak. Which contrast agent should be used first?",
+      "options": [
+        "Water-soluble iodinated contrast",
+        "High-density barium suspension",
+        "Barium with effervescent granules",
+        "Thin barium mixed with methylcellulose",
+        "No oral contrast; air only"
+      ],
+      "answer": 0,
+      "explain": "Barium is contraindicated when a leak is suspected, after recent surgery, or after acute trauma. Barium in the peritoneal cavity causes a severe inflammatory reaction and persists, so a water-soluble iodinated agent is used instead. Barium gives better mucosal detail and is preferred for routine duodenal evaluation when no perforation is suspected.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 64-year-old man has weight loss and painless jaundice. Upper GI study shows an irregular, ulcerated mass with mucosal destruction along the medial wall of the second portion of the duodenum. What is the most likely diagnosis?",
+      "options": [
+        "Primary duodenal adenocarcinoma",
+        "Duodenal lipoma",
+        "Duodenal leiomyoma",
+        "Brunner gland hyperplasia",
+        "Duodenal lymphoma"
+      ],
+      "answer": 0,
+      "explain": "Duodenal tumors are uncommon, but malignant tumors outnumber benign ones. Primary adenocarcinoma is the most common malignant duodenal tumor, typically in the periampullary region, so obstructive jaundice is a common presentation. It appears as a polypoid filling defect or an irregular annular constricting lesion with mucosal irregularity. Lymphoma is rare in the duodenum and more often causes long-segment narrowing or wall thickening with lymphadenopathy. Lipoma and leiomyoma are smooth submucosal masses.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 4-year-old girl has an upper GI study showing a smooth extrinsic mass effect on the medial aspect of the first and second portions of the duodenum. Ultrasound shows a cystic lesion in the same region. Which ultrasound feature most specifically indicates a duodenal duplication cyst?",
+      "options": [
+        "Gut signature layered wall",
+        "Communication with the bile duct",
+        "Thin wall with posterior enhancement",
+        "Internal color Doppler flow",
+        "Location within the pancreas"
+      ],
+      "answer": 0,
+      "explain": "Duodenal duplications lie along the mesenteric aspect of the first and second portions and cause a nonspecific extrinsic impression on barium. The differential includes choledochal cyst, pancreatic pseudocyst or mass, and a large diverticulum. A multilayered gut signature wall on high-resolution ultrasound is the most specific finding. Communication with the bile duct points instead to a choledochal cyst, and a thin, featureless wall fits any simple cyst.",
+      "ref": "s6"
+    }
+  ]
+}

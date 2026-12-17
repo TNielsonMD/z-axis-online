@@ -1,0 +1,89 @@
+<!--title: T2 tissues, T2*, susceptibility and T1 recovery-->
+<section><h2 id="s13-1-6-2-3">Long and short T2 tissues</h2>
+<p>Lesson 65 left the transverse magnetization decaying with T2. This lesson finishes relaxation: which tissues have a long or a short T2, why the signal usually decays faster than T2 says it should (T2*), and how the longitudinal magnetization recovers (T1). The exam asks which tissues are bright on which weighting, how to shrink the void around metal, what the 63% and 37% rules mean, and what happens to T1 and T2 at 3 T.</p>
+<p><strong>Long T2</strong> tissues are bright on T2-weighted images: CSF, urine, bile, cysts, edema, inflammation and most tumors, all of which are rich in free water. <strong>Short T2</strong> tissues are dark: muscle, liver, fibrous tissue, tendons and ligaments (a few milliseconds or less), cortical bone (under 1 ms) and iron-laden tissue. Fat is intermediate (60–80 ms at 1.5 T), but it stays fairly bright on fast spin-echo T2-weighted images (Lesson 68). The rule underneath the lists is that water lengthens T2, while macromolecules, fibrosis and iron shorten it. The values are in <a class="xref" href="#x-phy29-t4">Table 66.1</a>.</p>
+</section>
+
+<section><h2 id="s13-1-6-3">T2* relaxation</h2>
+<p>Spins also dephase for a duller reason: the field is not perfectly uniform. The decay constant that is actually observed, <strong>T2*</strong>, combines both causes: 1/T2* = 1/T2 + 1/T2′, where T2′ reflects field inhomogeneity within the voxel. The rates add, not the times, so T2* is always shorter than both T2 and T2′. With T2 = 80 ms and T2′ ≈ 27 ms, 1/T2* ≈ 0.0125 + 0.037 = 0.05 ms<sup>−1</sup>, and T2* ≈ 20 ms. These are the values drawn in the FID figure of Lesson 65.</p>
+<p>What separates the two causes is that inhomogeneity is <em>static</em>. Each proton keeps the same wrong frequency, so a 180° pulse reverses its phase error and the spins realign at the echo. The random spin-spin dephasing of T2 cannot be reversed that way. Spin echo therefore shows T2 decay, and gradient echo, which has no refocusing pulse, shows T2*.</p>
+<p class="callout"><strong>What they ask.</strong> T2* ≤ T2 ≤ T1. Spin echo refocuses static inhomogeneity and gradient echo does not, so gradient echo shows susceptibility, iron and blood products best and suffers most near metal and air. In a T2* calculation, add the rates and not the times.</p>
+
+<h3 id="s13-1-6-3-1">Field inhomogeneity and iron</h3>
+<p>Inhomogeneity comes from the magnet itself (corrected by shimming, Lesson 70), from the patient's shape and air spaces, and from microscopic sources in tissue. A field spread ΔB across a voxel spreads the frequencies by (γ/2π)ΔB, and the spins drift apart by Δf × TE cycles. A 1 ppm spread at 1.5 T is 64 Hz, so by TE = 10 ms the extreme spins differ by 0.64 cycle, which is enough to cancel much of the signal. At TE = 5 ms that halves, and at 3 T it doubles. T2* effects therefore grow with <strong>TE</strong>, <strong>field strength</strong> and <strong>voxel size</strong>, the last because a larger voxel spans more of the field variation.</p>
+<p>Short T2* is a marker of iron. Ferritin and hemosiderin create microscopic field gradients, so an iron-loaded liver darkens with each longer echo (<a class="xref" href="#x-phy29-p1">Figure 66.1</a>). R2* = 1/T2* quantifies liver iron, and a myocardial T2* below 20 ms at 1.5 T indicates cardiac iron loading. On dual-echo imaging at 1.5 T, the opposed-phase echo is at 2.3 ms and the in-phase echo at 4.6 ms. Iron makes the liver darker on the later in-phase echo, whereas fat darkens it on the opposed-phase echo (Lesson 71).</p>
+
+<figure class="fig" id="x-phy29-p1"><img src="/api/img?k=phys/PHY29-p1.webp" width="1000" height="1058" alt="Six axial gradient-echo images of the upper abdomen at increasing echo times, in which the liver becomes progressively darker while the spleen and vessels change less"><figcaption><b class="cap-label">Figure 66.1.</b> <span class="cap-p"><strong>T2* decay in an iron-overloaded liver.</strong> Gradient-echo images at 1.5 T with TE 2.3, 4.6, 6.9, 9.2, 11.5 and 13.8 ms (a–f), alternating opposed phase (a, c, e) and in phase (b, d, f). The liver gets darker with each longer TE because excess iron shortens T2*. <span class="cap-src">Source: Cassidy FH et al, RadioGraphics 2009, Figure 22.</span></span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> At 1.5 T, a liver that is darker on the in-phase echo (4.6 ms) than on the opposed-phase echo (2.3 ms) has iron, because the later echo has had more T2* decay. A liver that is darker on the opposed-phase echo has fat.</p>
+
+<h3 id="s13-1-6-3-2">Susceptibility dephasing</h3>
+<p>Where materials of different susceptibility meet, the field bends. Air (about +0.4 ppm) against tissue (about −9 ppm) is a jump of roughly 9 ppm, which explains the signal loss and distortion at the skull base, sinuses, lung bases and gas-filled bowel. Metal causes far larger jumps, and all of these effects scale with B<sub>0</sub>.</p>
+<p>The result is <strong>blooming</strong>, a cheerful name for a void that is larger than the object causing it and that grows with TE. It comes with distortion along the frequency-encoding direction. Near an aortic stent-graft, gradient echo loses signal across a wide area while fast spin echo shows a small void (<a class="xref" href="#x-phy29-p2">Figure 66.2</a>). The remedies follow from the physics: spin echo, a shorter TE, a higher receiver bandwidth, smaller voxels or a lower field (Lesson 74).</p>
+<p>Susceptibility is also used on purpose. Blooming on the longer-TE in-phase echo flags hemosiderin, gas and metal. Paramagnetic deoxyhemoglobin underlies susceptibility-weighted imaging and BOLD fMRI, and gadolinium's susceptibility effect underlies dynamic susceptibility contrast perfusion (Lessons 68 and 72).</p>
+
+<figure class="fig" id="x-phy29-p2"><img src="/api/img?k=phys/PHY29-p2.webp" width="1000" height="347" alt="Two axial abdominal MR images at the level of an aortic stent-graft: a gradient-echo image with a large dark void over the central abdomen, and a fast spin-echo image with a much smaller dark area around the aorta"><figcaption><b class="cap-label">Figure 66.2.</b> <span class="cap-p"><strong>Spin echo resists susceptibility dephasing.</strong> (b) Gradient echo after endovascular aneurysm repair: the metal graft removes the signal across the central abdomen (arrow). (c) T2-weighted fast spin echo at the same level: the refocusing pulses recover the static dephasing, and the void (arrow) is much smaller. <span class="cap-src">Source: Huang SY et al, RadioGraphics 2015, Figure 2.</span></span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> To shrink the void around metal, switch from gradient echo to spin echo or fast spin echo, shorten the TE, raise the receiver bandwidth, use smaller voxels or scan at a lower field. A longer TE, a higher field and larger voxels enlarge the void, and a lower bandwidth worsens the distortion.</p>
+</section>
+
+<section><h2 id="s13-1-6-4">T1 relaxation</h2>
+<p><strong>T1 relaxation</strong>, also called longitudinal or spin-lattice relaxation, is the regrowth of M<sub>z</sub> as excited spins hand their energy back to their surroundings.</p>
+
+<h3 id="s13-1-6-4-1">Spin-lattice interactions</h3>
+<p>To return to the low-energy state, a proton must give a quantum of energy, hf<sub>0</sub>, to its surroundings, which physicists call the “lattice” even when the surroundings are a liver. That transfer needs a fluctuating magnetic field with components <em>at the Larmor frequency</em>, and molecular motion supplies it. How well the motion matches f<sub>0</sub> decides T1 (<a class="xref" href="#x-phy29-d5">Figure 66.3</a>).</p>
+<p><strong>Free water</strong> tumbles far faster than f<sub>0</sub>, so its T1 is long and T1 ≈ T2. <strong>Medium-sized molecules</strong> and water bound to proteins move at rates near f<sub>0</sub>, so the transfer is efficient and T1 is short. Fat is the classic example. <strong>Solids</strong> move too slowly, so T1 lengthens again while T2 keeps falling.</p>
+<p>Paramagnetic ions add a powerful extra route. Water touching a Gd<sup>3+</sup> ion feels its large electron moment and relaxes quickly, so gadolinium shortens T1 (and T2), and enhancing tissue turns bright on T1-weighted images (Lesson 71). Methemoglobin, melanin and manganese act similarly.</p>
+
+<figure class="fig" id="x-phy29-d5"><img src="/physics/img/PHY29-d5.svg" width="860" height="430" alt="Log-log plot of relaxation time against molecular correlation time: T1 falls to a minimum where motion matches the Larmor frequency and then rises, with the 3 tesla curve higher and its minimum shifted left; T2 falls continuously; shaded bands mark free water, fat and bound water, and solids"><figcaption><b class="cap-label">Figure 66.3.</b> <span class="cap-p"><strong>Why tissues differ in T1 and T2.</strong> A qualitative picture from relaxation theory: T1 is shortest when molecular motion is near the Larmor frequency. Free water has long T1 and T2, fat and bound water sit near the T1 minimum, and solids have very short T2. At 3 T (dashed) the minimum shifts to faster motion and rises, so most tissue T1 values lengthen.</span></figcaption></figure>
+
+<h3 id="s13-1-6-4-2">Longitudinal recovery</h3>
+<p>After a 90° pulse, M<sub>z</sub>(t) = M<sub>0</sub>(1 − e<sup>−t/T1</sup>). <strong>T1 is the time to recover 63% of M<sub>0</sub></strong>. Recovery is 86% at 2 T1, 95% at 3 T1 and over 99% at 5 T1. If the next pulse arrives at TR before recovery is complete, each tissue starts with only part of its M<sub>z</sub>. This <strong>partial saturation</strong> is what creates T1 contrast.</p>
+<p>At TR = 500 ms, fat (T1 ≈ 260 ms) has recovered 1 − e<sup>−1.92</sup> = 85%, liver (T1 ≈ 580 ms) 58% and CSF (T1 ≈ 4000 ms) 12%, so fat is bright and CSF is dark. The recovery curves are in the last figure of Lesson 65. With TR = 5000 ms all three would be nearly recovered and the T1 differences would vanish.</p>
+<p>After a 180° inversion the recovery starts from −M<sub>0</sub>: M<sub>z</sub>(t) = M<sub>0</sub>(1 − 2e<sup>−t/T1</sup>). It crosses zero at T1 × ln 2 ≈ 0.69 T1, which for fat at 1.5 T (T1 ≈ 260 ms) is about 180 ms. This is how inversion recovery nulls a chosen tissue (Lesson 67).</p>
+
+<h3 id="s13-1-6-4-3">Long and short T1 tissues</h3>
+<p><strong>Short T1</strong> substances are bright on T1-weighted images: fat, gadolinium-enhanced tissue, methemoglobin (subacute blood), melanin, proteinaceous fluid and manganese. The list is short and worth memorizing. A subacute hematoma, for example, is bright on T1-weighted images because methemoglobin is paramagnetic and shortens T1, whereas the hemosiderin of an old hematoma mainly causes T2* loss.</p>
+<p><strong>Long T1</strong> tissues are dark: CSF, urine, cysts, edema and most tumors. At 1.5 T the order is roughly fat &lt; liver &lt; white matter &lt; muscle ≈ gray matter &lt; blood &lt; CSF (<a class="xref" href="#x-phy29-t4">Table 66.1</a>). Gray matter's longer T1 makes it darker than white matter on T1-weighted brain images. Pathology usually adds water, so most lesions are dark on T1 and bright on T2.</p>
+
+<figure class="tbl" id="x-phy29-t4"><figcaption><b class="cap-label">Table 66.1.</b> <span class="cap-title">Approximate relaxation times (ms)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Tissue</th><th>T1 at 1.5 T</th><th>T1 at 3 T</th><th>T2 at 1.5 T</th><th>T2 at 3 T</th></tr></thead>
+<tbody>
+<tr><td>Fat</td><td>260–340</td><td>380</td><td>60–80</td><td>70</td></tr>
+<tr><td>Liver</td><td>580</td><td>810</td><td>46</td><td>34–42</td></tr>
+<tr><td>White matter</td><td>780–880</td><td>1080</td><td>70–90</td><td>69</td></tr>
+<tr><td>Skeletal muscle</td><td>870–1010</td><td>900–1410</td><td>44</td><td>29–50</td></tr>
+<tr><td>Gray matter</td><td>920–1120</td><td>1820</td><td>95–100</td><td>99</td></tr>
+<tr><td>Blood</td><td>1440</td><td>1930</td><td>290</td><td>275</td></tr>
+<tr><td>CSF</td><td>3500–4500</td><td>3500–4500</td><td>1500–2000+</td><td>1500–2000+</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Values vary with the method of measurement, and the ranges reflect that. Some of the values were measured in vitro, and in vivo 3 T brain values run shorter. The order matters more than the exact numbers.</p></div>
+</figure>
+
+<h3 id="s13-1-6-4-4">What changes with field strength</h3>
+<p>Raising B<sub>0</sub> raises the Larmor frequency, so fewer molecular motions match it, and <strong>T1 lengthens</strong> for most tissues, typically by about 15–40% from 1.5 T to 3 T. <strong>T2 changes little.</strong> At 3 T, T1-weighted spin echo therefore needs a longer TR to keep its contrast, and inversion times must lengthen to null the same tissue. In exchange, the longer background T1 makes gadolinium enhancement, time-of-flight angiography and arterial spin labeling more conspicuous (Lessons 71 and 72).</p>
+<p class="callout"><strong>What they ask.</strong> T1 is 63% recovered and T2 is 37% remaining. Short T1 is bright on T1-weighted images (fat, gadolinium, methemoglobin, melanin, protein), and long T2 is bright on T2-weighted images (water, edema). At higher field T1 lengthens and T2 barely changes.</p>
+</section>
+
+<section><h2 id="pl66-key">If you remember nothing else</h2>
+<ul>
+<li>Free water gives a long T2 and a bright T2-weighted signal, while macromolecules, fibrosis and iron shorten T2.</li>
+<li>The rates add, 1/T2* = 1/T2 + 1/T2′, so T2* ≤ T2 ≤ T1.</li>
+<li>Spin echo refocuses static field inhomogeneity and shows T2, whereas gradient echo does not and shows T2*.</li>
+<li>T2* loss and blooming grow with TE, field strength and voxel size, and spin echo, a short TE and a high bandwidth reduce them.</li>
+<li>Iron shortens T2*, so at 1.5 T an iron-loaded liver is darker on the in-phase echo (4.6 ms) than on the opposed-phase echo (2.3 ms).</li>
+<li>T1 is the time to recover 63% of M<sub>0</sub>, recovery is over 99% at 5 T1, and after an inversion M<sub>z</sub> crosses zero at about 0.69 T1.</li>
+<li>T1 is shortest when molecular motion is near f<sub>0</sub>, which is why fat has a short T1 and free water a long one.</li>
+<li>From 1.5 T to 3 T, T1 lengthens by about 15–40% and T2 changes little.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl66-refs">Sources</h2>
+<ol>
+<li>Cassidy FH, Yokoo T, Aganovic L, et al. Fatty liver disease: MR imaging techniques for the detection and quantification of liver steatosis. RadioGraphics 2009;29(1):231–260. doi:10.1148/rg.291075123</li>
+<li>Anderson LJ, Holden S, Davis B, et al. Cardiovascular T2-star (T2*) magnetic resonance for the early diagnosis of myocardial iron overload. Eur Heart J 2001;22(23):2171–2179. doi:10.1053/euhj.2001.2822</li>
+<li>Shetty AS, Sipe AL, Zulfiqar M, et al. In-phase and opposed-phase imaging: applications of chemical shift and magnetic susceptibility in the chest and abdomen. RadioGraphics 2019;39(1):115–135. doi:10.1148/rg.2019180043</li>
+<li>Huang SY, Seethamraju RT, Patel P, Hahn PF, Kirsch JE, Guimaraes AR. Body MR imaging: artifacts, k-space, and solutions. RadioGraphics 2015;35(5):1439–1460. doi:10.1148/rg.2015140289</li>
+<li>Bloembergen N, Purcell EM, Pound RV. Relaxation effects in nuclear magnetic resonance absorption. Phys Rev 1948;73(7):679–712. doi:10.1103/PhysRev.73.679</li>
+<li>Stanisz GJ, Odrobina EE, Pun J, et al. T1, T2 relaxation and magnetization transfer in tissue at 3T. Magn Reson Med 2005;54(3):507–512. doi:10.1002/mrm.20605</li>
+<li>de Bazelaire CMJ, Duhamel GD, Rofsky NM, Alsop DC. MR imaging relaxation times of abdominal and pelvic tissues measured in vivo at 3.0 T: preliminary results. Radiology 2004;230(3):652–659. doi:10.1148/radiol.2303021331</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 12 (Magnetic Resonance Basics).</li>
+<li>Lu H, Nagae-Poetscher LM, Golay X, Lin D, Pomper M, van Zijl PCM. Routine clinical brain MRI sequences for use at 3.0 Tesla. J Magn Reson Imaging 2005;22(1):13–22. doi:10.1002/jmri.20356</li>
+</ol></section>

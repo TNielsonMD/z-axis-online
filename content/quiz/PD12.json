@@ -1,0 +1,188 @@
+{
+  "slot": "PD12",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 4-year-old boy has a painless limp and a leg-length discrepancy. An AP pelvic radiograph with reference lines is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "7159046/rb-53-01-0063-g01.webp",
+        "crop": [
+          0,
+          0,
+          0.497,
+          0.5
+        ],
+        "alt": "AP radiograph of the pelvis with reference lines"
+      },
+      "options": [
+        "Developmental dysplasia of the hip",
+        "Slipped capital femoral epiphysis",
+        "Transient synovitis of the hip",
+        "Septic arthritis of the hip",
+        "Legg-Calve-Perthes disease"
+      ],
+      "answer": 0,
+      "explain": "Hilgenreiner, Perkin, and Shenton lines are drawn to assess hip symmetry in suspected dysplasia; here the right femoral head lies superolateral with a disrupted Shenton arc and a shallow, steep acetabulum, indicating established dysplasia with subluxation. Untreated dysplasia leads to gait abnormality, limb-length discrepancy, early osteoarthritis, and avascular necrosis. SCFE occurs in adolescents and shows a slipped epiphysis on a widened physis rather than an uncovered head.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 6-week-old girl born in breech position has an asymmetric hip examination, and Graf ultrasound of the left hip is performed. What does the angle labeled alpha measure?",
+      "image": {
+        "src": "7159046/rb-53-01-0063-g02.webp",
+        "crop": null,
+        "alt": "Coronal ultrasound of the infant hip with angle measurements"
+      },
+      "options": [
+        "Inclination of the bony acetabular roof",
+        "Inclination of the cartilaginous acetabular roof",
+        "Femoral neck anteversion",
+        "Femoral head coverage by the labrum",
+        "Acetabular index on the radiograph"
+      ],
+      "answer": 0,
+      "explain": "In the Graf method, used for infants up to about 6 months, the alpha angle is formed by the vertical iliac baseline and the line along the bony acetabular roof, so it quantifies how well the bony acetabulum covers the femoral head; a low alpha angle (below 60 degrees beyond early infancy) indicates dysplasia. The beta angle uses the line through the cartilaginous labrum and describes the cartilaginous roof. The acetabular index is the radiographic counterpart used once the femoral head ossifies.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 9-year-old girl has 5 days of fever, right hip pain, and elevated CRP; radiographs are normal. Coronal fat-suppressed T2-weighted MRI is shown. Click the abnormality.",
+      "image": {
+        "src": "7159046/rb-53-01-0063-g03.webp",
+        "crop": [
+          0,
+          0,
+          0.497,
+          1
+        ],
+        "alt": "Coronal fat-suppressed T2-weighted MRI of the proximal right femur"
+      },
+      "spot": [
+        0.28,
+        0.22,
+        0.52,
+        0.58
+      ],
+      "explain": "Bright marrow signal fills the right femoral neck and proximal metaphysis, with matching low T1 signal, consistent with acute osteomyelitis. MRI detects osteomyelitis within the first days, when radiographs and ultrasound are still normal, and shows the extent into bone, soft tissue, and joint. Look also for subperiosteal or intraosseous abscesses with rim enhancement after contrast.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 7-year-old boy has fever and severe proximal thigh pain with refusal to bear weight. Coronal fat-suppressed T2-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "7159046/rb-53-01-0063-g04.webp",
+        "crop": [
+          0.505,
+          0,
+          1,
+          1
+        ],
+        "alt": "Coronal fat-suppressed T2-weighted MRI of the thigh"
+      },
+      "options": [
+        "Pyomyositis with intramuscular abscess",
+        "Muscle strain with hematoma",
+        "Transient synovitis of the hip",
+        "Iliopsoas bursitis",
+        "Ewing sarcoma with soft-tissue mass"
+      ],
+      "answer": 0,
+      "explain": "Fever with elongated, fluid-signal collections within the thigh muscles (arrows) and surrounding edema indicates bacterial pyomyositis with abscess formation, typically due to Staphylococcus aureus. MRI is the best test for early soft-tissue infection and for concomitant septic arthritis or osteomyelitis. CT cannot reliably separate an abscess from a hematoma, and a strain would not cause fever.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 5-year-old boy had a cold 2 weeks ago and now limps with mild hip pain. He is afebrile, bears weight, and has normal inflammatory markers and radiographs. Hip ultrasound is shown. What is the next best step?",
+      "image": {
+        "src": "7159046/rb-53-01-0063-g06.webp",
+        "crop": null,
+        "alt": "Longitudinal ultrasound of the anterior hip"
+      },
+      "options": [
+        "Conservative treatment and clinical follow-up",
+        "Urgent ultrasound-guided joint aspiration",
+        "Contrast-enhanced MRI of the pelvis",
+        "Three-phase bone scintigraphy",
+        "CT of the hip"
+      ],
+      "answer": 0,
+      "explain": "Anechoic fluid distending the anterior hip joint recess (arrow) in an afebrile child after a viral illness, with normal labs, fits transient synovitis, the most common cause of childhood hip pain. It is a self-limited diagnosis of exclusion, and further imaging is usually unnecessary. Aspiration is reserved for clinical or laboratory suspicion of infection, because ultrasound cannot reliably separate a sterile effusion from a septic one.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An overweight 13-year-old boy has several weeks of hip pain radiating to the knee and a limp. Coronal STIR MRI is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "7159046/rb-53-01-0063-g08.webp",
+        "crop": null,
+        "alt": "Coronal STIR MRI of the pelvis and hips"
+      },
+      "options": [
+        "Slipped capital femoral epiphysis",
+        "Transient synovitis of the hip",
+        "Developmental dysplasia of the hip",
+        "Apophysitis of the anterior inferior iliac spine",
+        "Septic arthritis of the hip"
+      ],
+      "answer": 0,
+      "explain": "An overweight adolescent boy with widening and irregularity of the proximal femoral physis, adjacent marrow edema, and joint effusion has slipped capital femoral epiphysis (epiphysiolysis), a Salter-Harris type I fracture through the growth plate. Transient synovitis peaks at ages 3 to 8 and does not widen the physis. MRI can detect the pre-slip stage before the epiphysis is displaced.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 6-year-old girl has acute hip pain, fever of 39.2 C, refusal to bear weight, and elevated ESR and CRP. Ultrasound shows a hip effusion with fine debris. What is the next best step?",
+      "options": [
+        "Ultrasound-guided joint aspiration",
+        "Repeat ultrasound in one week",
+        "Nonsteroidal anti-inflammatory drugs and observation",
+        "Tc-99m bone scintigraphy",
+        "Frog-leg lateral radiograph"
+      ],
+      "answer": 0,
+      "explain": "Fever, inability to bear weight, and raised inflammatory markers with an effusion require exclusion of septic arthritis, so the joint should be aspirated, ideally under ultrasound guidance. An effusion with debris can also be seen in transient synovitis, so imaging alone cannot make the distinction. Observation would be appropriate only for a well, afebrile child with normal labs.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 12-year-old obese boy is diagnosed with a slipped capital femoral epiphysis on the right. He has no left-sided symptoms. What is the most important additional imaging step?",
+      "options": [
+        "Evaluate the contralateral hip",
+        "Obtain CT of the right hip",
+        "Perform bone scintigraphy",
+        "Obtain an MRI of the lumbar spine",
+        "Repeat right hip radiographs in 6 weeks"
+      ],
+      "answer": 0,
+      "explain": "Slipped capital femoral epiphysis is bilateral in up to half of cases and may be asymptomatic or still in the pre-slip stage on the other side, so both hips should always be assessed. MRI can show early physeal widening and marrow edema before displacement is visible on radiographs. CT and scintigraphy add radiation without addressing this risk.",
+      "ref": "s11"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 4-year-old boy has had fever and a painful limp for 3 days. Pelvic radiographs are normal. Which modality is most sensitive for early osteomyelitis of the proximal femur?",
+      "options": [
+        "MRI",
+        "Repeat radiographs",
+        "Grayscale ultrasound",
+        "Non-contrast CT",
+        "Fluoroscopy"
+      ],
+      "answer": 0,
+      "explain": "Radiographs and ultrasound are insensitive to osteomyelitis during roughly the first 10 days, before bone destruction or periosteal reaction appears. MRI shows marrow edema (low T1, high fluid-sensitive signal) early and maps abscesses, joint involvement, and soft-tissue spread. CT shows cortical destruction and periosteal reaction well but is not sensitive to early marrow changes.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 14-year-old boy treated for slipped capital femoral epiphysis develops increasing hip pain. Which radiographic finding indicates the complication of femoral head avascular necrosis?",
+      "options": [
+        "Subchondral crescent sign",
+        "Widened physis with metaphyseal blanch",
+        "Periosteal reaction along the femoral shaft",
+        "Fragmented anterior inferior iliac spine",
+        "Increased teardrop distance"
+      ],
+      "answer": 0,
+      "explain": "Avascular necrosis complicates a minority of slips and typically involves the anterolateral femoral head; signs include the subchondral crescent sign, juxta-articular sclerosis, cysts, flattening, fragmentation, and collapse. A widened physis is a feature of the slip itself, not of necrosis. Late sequelae of SCFE also include pistol-grip deformity and early osteoarthritis.",
+      "ref": "s11"
+    }
+  ]
+}

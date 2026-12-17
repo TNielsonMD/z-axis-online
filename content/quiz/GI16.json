@@ -1,0 +1,113 @@
+{
+  "slot": "GI16",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 24-year-old man is hemodynamically stable after a motorcycle collision. Portal venous phase CT is shown. What does the arrow indicate?",
+      "image": { "src": "3216201/MJMS-18-1-060-g3-a.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the left upper quadrant" },
+      "options": ["Subcapsular hematoma", "Free perisplenic hemoperitoneum", "Splenic infarct", "Left pleural effusion", "Normal splenic lobulation"],
+      "answer": 0,
+      "explain": "A lentiform low-attenuation collection between the capsule and the enhancing parenchyma that flattens or indents the splenic contour is a subcapsular hematoma. The mass effect on the parenchyma is the key sign. Free perisplenic blood lies around the spleen without deforming its margin. An infarct is a wedge of nonenhancing parenchyma inside the splenic contour, not a collection compressing it.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 30-year-old woman has left upper quadrant pain after a fall from a horse. Contrast-enhanced CT is shown. What does the arrow indicate?",
+      "image": { "src": "3216201/MJMS-18-1-060-g3-b.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the left upper quadrant" },
+      "options": ["Free perisplenic blood", "Subcapsular hematoma", "Active arterial extravasation", "Splenic abscess", "Fluid-filled splenic flexure"],
+      "answer": 0,
+      "explain": "Blood surrounding the spleen that does not flatten or indent the underlying parenchyma is free perisplenic hemoperitoneum. Its presence should prompt a close search for a parenchymal injury, here the heterogeneous low-attenuation area within the spleen. A subcapsular hematoma is lentiform and compresses the splenic margin. Active extravasation would be much denser, near the attenuation of the contrast-filled vessels.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "An 18-year-old man is brought in after a high-speed motor vehicle collision. Coronal reformat of contrast-enhanced CT is shown. What does the arrow indicate?",
+      "image": { "src": "3216201/MJMS-18-1-060-g5.webp", "crop": null, "alt": "Coronal contrast-enhanced CT of the abdomen" },
+      "options": ["Active contrast extravasation", "Calcified splenic granuloma", "Normal splenic hilar vessel", "Accessory spleen", "Retained oral contrast in the colon"],
+      "answer": 0,
+      "explain": "A focal irregular collection that is about as dense as the contrast-filled vessels, sitting within a lacerated, heterogeneous spleen, is active hemorrhage. Extravasated contrast measures roughly 85 to 350 HU, and it significantly predicts failure of nonoperative management. A calcified granuloma would be small, round, sharply marginated, and visible before contrast. A hilar vessel would be tubular and continuous with the splenic artery or vein.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 13-year-old boy has left upper quadrant pain after a fight. Contrast-enhanced CT shows the collection indicated by the arrow, covering about one third of the splenic surface, with no parenchymal laceration. What AAST grade is this injury?",
+      "image": { "src": "3216201/MJMS-18-1-060-g8.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV", "Grade V"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "A subcapsular hematoma covering 10 to 50 percent of the surface area is AAST grade II. Under 10 percent is grade I, and more than 50 percent or an expanding hematoma is grade III. An intraparenchymal hematoma under 5 cm is also grade II, and one 5 cm or larger is grade III. This patient can usually be managed nonoperatively.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 17-year-old boy is injured in a motor vehicle collision. Coronal contrast-enhanced CT shows multiple lacerations and a large nonenhancing portion of the spleen, more than a quarter of its volume, from segmental vascular injury. What AAST grade is this injury?",
+      "image": { "src": "3216201/MJMS-18-1-060-g14.webp", "crop": null, "alt": "Coronal contrast-enhanced CT of the abdomen" },
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV", "Grade V"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "A laceration involving segmental or hilar vessels that devascularizes more than 25 percent of the spleen is grade IV. Grade III is a laceration deeper than 3 cm or one involving trabecular vessels, without major devascularization. Grade V is reserved for a shattered spleen or a hilar vascular injury that devascularizes the whole spleen.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "An 18-year-old man is brought in after his motorcycle hit a truck. Contrast-enhanced CT is shown. What AAST grade is this splenic injury?",
+      "image": { "src": "3216201/MJMS-18-1-060-g15.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV", "Grade V"],
+      "fixed": true,
+      "answer": 4,
+      "explain": "The spleen is fragmented into multiple poorly enhancing pieces with no normal architecture. This is a shattered spleen, AAST grade V. Large-volume hemoperitoneum and a focus of active extravasation (arrow) are also present. Grade IV injuries cause major devascularization but leave recognizable splenic parenchyma rather than a fragmented organ. Patients like this usually need splenectomy.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 43-year-old man has persistent left upper quadrant pain and fever about 1 week after minor blunt trauma to the left flank. Contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "3216201/MJMS-18-1-060-g17.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the abdomen" },
+      "options": ["Splenic abscess", "Splenic pseudocyst", "Simple splenic hematoma", "Splenic lymphoma", "Colonic perforation"],
+      "answer": 0,
+      "explain": "Gas pockets within a low-attenuation collection in the spleen, appearing days after injury, indicate an infected hematoma or abscess. This is a rare delayed complication that may become more common as nonoperative management increases. Delayed complications are those arising 48 hours or more after injury: abscess, pseudocyst, pseudoaneurysm, and delayed rupture. A post-traumatic pseudocyst is a well-defined fluid collection without gas.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A trauma CT of the spleen is performed in the portal venous phase. A focal hyperdense area is seen within perisplenic hematoma. Which attenuation range best indicates active contrast extravasation rather than clotted blood?",
+      "options": ["0–20 HU", "20–40 HU", "45–70 HU", "85–350 HU", "More than 1000 HU"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Actively extravasated contrast measures about 85 to 350 HU, close to the attenuation of enhancing arteries. Clotted blood is denser than free unclotted blood but stays well below this range, about 45 to 70 HU. More than 1000 HU suggests bone or metal, and 0 to 20 HU is simple fluid. Comparing the focus with the aorta on the same phase helps confirm extravasation.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A hemodynamically stable 28-year-old man has blunt splenic trauma. Which CT finding is the strongest predictor that nonoperative management will fail?",
+      "options": ["Active contrast extravasation", "A moderate volume of hemoperitoneum", "A capsular tear less than 1 cm deep", "A small subcapsular hematoma", "Perisplenic fluid without parenchymal injury"],
+      "answer": 0,
+      "explain": "Active contrast extravasation is a significant predictor of nonoperative management failure. Grading systems that add active bleeding and vascular injuries such as pseudoaneurysm and arteriovenous fistula correlate better with the need for intervention. The volume of hemoperitoneum was once thought to predict surgery, but stable patients with large hemoperitoneum are now often managed nonoperatively. Low-grade lacerations and small hematomas usually heal.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man has an isolated splenic laceration after a bicycle fall and is lying supine. Through which route does blood from the injury most directly reach the pelvis?",
+      "options": ["Along the phrenicocolic ligament to the left paracolic gutter", "Through the foramen of Winslow into the lesser sac", "Along the falciform ligament to the anterior abdominal wall", "Through the left anterior pararenal space", "Along the right paracolic gutter from Morison pouch"],
+      "answer": 0,
+      "explain": "In a supine patient, blood from the spleen passes over the phrenicocolic ligament into the left paracolic gutter and down to the pelvis. It can also cross to the right upper quadrant. The anterior pararenal space is retroperitoneal and would not carry intraperitoneal blood from the spleen. Always look in the pelvis and both paracolic gutters for hemoperitoneum in suspected splenic injury.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 21-year-old woman has blunt abdominal trauma. CT shows a single well-defined intraparenchymal splenic hematoma measuring 6 cm, with an intact capsule and no active extravasation. What AAST grade is this injury?",
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV", "Grade V"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "An intraparenchymal hematoma of 5 cm or more, or an expanding one, is grade III. One smaller than 5 cm is grade II. Grade III also includes subcapsular hematoma covering more than 50 percent of the surface, a ruptured hematoma, and a laceration deeper than 3 cm or involving trabecular vessels. Grade IV requires segmental or hilar vascular injury with devascularization of more than 25 percent of the spleen.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 16-year-old boy had a grade III splenic laceration that was managed nonoperatively. He is now asymptomatic with stable hemoglobin at discharge. What is the most appropriate imaging follow-up?",
+      "options": ["No routine follow-up CT", "CT at 48 hours", "CT weekly until healing", "CT at 6 weeks to document healing", "Catheter angiography before discharge"],
+      "answer": 0,
+      "explain": "CT can show healing, with about half of injuries appearing healed by 6 weeks and nearly all by 3 months. Documenting healing has not been shown to change management or outcome, so routine follow-up CT is not recommended in an asymptomatic patient. Imaging is reserved for new symptoms, such as pain, a falling hemoglobin, or fever. These can signal delayed complications such as rupture, pseudoaneurysm, or abscess.",
+      "ref": "s6"
+    }
+  ]
+}

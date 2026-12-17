@@ -1,0 +1,179 @@
+<section><h2 id="s9-1">9.1 Underlying Technology and Physics Principles</h2>
+<p>Mammography must show 0.1–0.3 mm calcium specks and soft-tissue masses that attenuate almost exactly like the tissue around them, at a dose low enough for yearly screening of healthy women. This chapter explains how the hardware (target, filter, paddle, grid, detector) and the physics (K-edges, low-energy contrast, compression, stereo and tomosynthesis geometry) meet that demand. The exam asks about target/filter choices, compression, focal spots and magnification, pixel sizes, and how stereotactic and tomosynthesis systems find depth. Clinical technique, artifacts, dose limits and MQSA quality control are Chapter 18.</p>
+
+<section><h3 id="s9-1-1">9.1.1 Acquisition System</h3>
+<p>Every current breast x-ray system shares one gantry: a tube on a rotating C-arm, a motorized compression paddle, and a breast support housing the grid and detector. What differs is how images are formed: one projection (full-field digital mammography), an angled pair to locate a target (stereotactic biopsy), or a sweep of low-dose projections reconstructed into slices (tomosynthesis).</p>
+
+<h4 id="s9-1-1-1">9.1.1.1 Full-Field Digital Mammography</h4>
+<p>Full-field digital mammography (FFDM) replaces the film cassette with a flat-panel detector covering the whole breast, in sizes of about 18 × 24 and 24 × 30 cm. The first unit was FDA-approved in 2000. In the DMIST screening trial digital and film were equally accurate overall, and digital was better in women under 50 and in dense breasts (<a class="xref" href="#ref-9">9</a>). Screen-film mammography has essentially disappeared from US practice.</p>
+<p>Digital did not win on limiting resolution. MQSA required screen-film systems to resolve at least 11–13 line pairs per millimeter (lp/mm) on a bar pattern (<a class="xref" href="#ref-2">2</a>), whereas a 70 µm pixel has a Nyquist limit of 1/(2 × 0.07 mm) ≈ 7.1 lp/mm and a 100 µm pixel only 5 lp/mm. Digital wins because acquisition and display are separated: the detector is linear over a wide range, so dense and fatty regions both get usable signal, and contrast is set afterward by processing and window/level. Noise, not sharpness, then limits detection, so quantum efficiency and the contrast-to-noise ratio (CNR) matter most.</p>
+<p class="callout"><strong>Exam point.</strong> Digital mammography pixels are about 50–100 µm (general radiography 100–200 µm). Nyquist limit = 1/(2 × pixel). Digital resolves fewer lp/mm than film did; its advantages are dynamic range, CNR and processing.</p>
+
+<h4 id="s9-1-1-2">9.1.1.2 Stereotactic Biopsy System</h4>
+<p>A stereotactic system turns the gantry into a targeting device: the breast is compressed under a paddle with a window, angled views are taken, a computer calculates the lesion's coordinates, and a motorized guide drives a core or vacuum-assisted needle to that point. <strong>Prone tables</strong> place the patient face down with the breast through an opening and the equipment below; she cannot see the procedure, and vasovagal reactions and motion are less common. <strong>Upright add-on units</strong> mount a biopsy stage on a standard mammography unit; they cost less and reach lesions near the chest wall or axilla more easily, but motion is more likely. Many systems now offer tomosynthesis guidance (<a class="xref" href="#s9-1-3-6">Section 9.1.3.6</a>).</p>
+<p>Breast radiography during biopsy or localization is excluded from the FDA definition of mammography, so MQSA does not cover it (<a class="xref" href="#ref-3">3</a>); the ACR offers a separate, voluntary stereotactic biopsy accreditation with physicist, phantom and clinical image review (<a class="xref" href="#ref-10">10</a>).</p>
+
+<h4 id="s9-1-1-3">9.1.1.3 Tomosynthesis</h4>
+<p>Digital breast tomosynthesis (DBT) sweeps the tube through a limited arc while the breast stays compressed, takes 9 to 25 low-dose projections, and reconstructs slices parallel to the detector, usually 1 mm apart (<a class="xref" href="#ref-1">1</a>). The first unit was FDA-approved in 2011; DBT is now routine, and the current MQSA regulations list it as an example of a mammographic modality (<a class="xref" href="#ref-3">3</a>). Vendors differ in arc (about 15° to 50°), projection number, continuous or step-and-shoot motion, scan time (a few seconds to about 25 s) and grid use (<a class="xref" href="#ref-1">1</a>). On one widely used system the tube sweeps 15° (−7.5° to +7.5°) with 15 equal-dose projections, and the grid is retracted (<a class="xref" href="#ref-4">4</a>). DBT can be acquired alone, combined with a 2D view under the same compression, or with a synthesized 2D image computed from the DBT data.</p>
+</section>
+
+<section><h3 id="s9-1-2">9.1.2 System Components</h3>
+<p>From the focal spot down, a unit contains the tube, a beryllium window, a filter, the collimator, the paddle, the breast, the support, a moving grid and the detector (<a class="xref" href="#x-phy17-d1">Figure 17.1</a>). Each is designed for soft photons and fine detail.</p>
+<figure class="fig" id="x-phy17-d1"><img src="/physics/img/PHY17-d1.svg" width="860" height="440" alt="Side views of a mammography unit: tube with cathode toward the chest wall, filter, collimator, paddle, breast, support, grid and detector in contact mode, and the breast raised on a magnification stand with no grid in magnification mode"><figcaption><b class="cap-label">Figure 17.1.</b> <span class="cap-p"><strong>Mammography geometry.</strong> (A) In contact imaging the beam edge runs vertically along the chest wall (half-field geometry), and the breast lies just above the grid and detector. (B) For magnification the breast is raised toward the tube, the grid is removed and the small focal spot is used; the air gap rejects scatter.</span></figcaption></figure>
+
+<h4 id="s9-1-2-1">9.1.2.1 Target Materials</h4>
+<p><strong>Molybdenum</strong> (Mo, Z = 42) emits characteristic K x-rays at 17.5 and 19.6 keV and <strong>rhodium</strong> (Rh, Z = 45) at 20.2 and 22.7 keV (<a class="xref" href="#ref-6">6</a>), both inside the band that gives the best contrast per unit dose, which is why these targets defined film mammography. <strong>Tungsten</strong> (W, Z = 74) has no useful K lines at mammographic kV (its K-edge is 69.5 keV, and its 8–11 keV L lines are absorbed by the filter), but it yields more bremsstrahlung per mA, since yield rises with Z, and tolerates more power. Most current digital and DBT systems use tungsten and let the filter shape the spectrum; the main exception is GE, whose 2D and DBT units keep a dual-track Mo/Rh anode (<a class="xref" href="#ref-1">1</a>).</p>
+<p>Tubes have two focal spots, nominally 0.3 mm for contact views and 0.1 mm for magnification, and a beryllium (Z = 4) window instead of glass, so the filter, not the housing, sets the low-energy cut-off. The cathode faces the chest wall, where the heel effect leaves most intensity for the thickest tissue (Chapter 18). The source-to-image distance (SID) is about 65–70 cm (<a class="xref" href="#ref-7">7</a>).</p>
+
+<h4 id="s9-1-2-2">9.1.2.2 Filter Materials</h4>
+<p>Mammography filters are thin foils chosen for their K-edges: molybdenum (about 30 µm), rhodium (25–50 µm) and silver (about 50 µm), plus about 0.7 mm aluminum for tomosynthesis on some tungsten units (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-4">4</a>). A K-edge filter trims both ends of the spectrum at once: the very soft photons that only add dose, and the harder photons above its edge that flatten contrast (<a class="xref" href="#s9-1-3-1">Section 9.1.3.1</a>). A target is paired with a filter of the same element (Mo/Mo, Rh/Rh), whose edge lies just above the target's own K lines, or of a higher-Z element for a harder window (Mo/Rh, W/Rh, W/Ag). The reverse is never used: a filter of lower Z than the target, such as Mo on a Rh target, has its edge (20.0 keV) below the target's lines (20.2 and 22.7 keV) and would absorb them. The FDA minimum half-value layer (HVL) is kVp/100 mm Al, for example 0.28 mm Al at 28 kVp (<a class="xref" href="#ref-2">2</a>); measured HVLs of 2D tungsten beams are about 0.5–0.6 mm Al (<a class="xref" href="#ref-4">4</a>), and Mo/Mo beams are softer.</p>
+
+<h4 id="s9-1-2-3">9.1.2.3 Compression Paddles</h4>
+<p>The paddle is a rigid, radiolucent plastic plate. MQSA requires power-driven initial compression from hands-free controls on both sides of the patient plus fine manual adjustment from both sides; the device must deliver at least 111 N (25 lb), with a power-drive maximum between 111 and 200 N (25–45 lb) (<a class="xref" href="#ref-2">2</a>). A standard paddle must stay within 1.0 cm of parallel to the support under compression, unless designed to flex or tilt. Paddles come in full-field sizes for each detector, plus spot, magnification and biopsy versions. The chest-wall edge may be turned up for comfort, but it must not extend past the detector's chest-wall edge by more than 1% of SID or appear in the image (<a class="xref" href="#ref-2">2</a>). What compression does physically is in <a class="xref" href="#s9-1-3-5">Section 9.1.3.5</a>.</p>
+
+<h4 id="s9-1-2-4">9.1.2.4 Grid</h4>
+<p>The scatter-to-primary ratio (SPR) of a compressed breast is roughly 0.3–0.5, approaching 1 in thick breasts (<a class="xref" href="#ref-7">7</a>). Scatter adds signal without information, multiplying subject contrast by 1/(1 + SPR): an SPR of 0.5 cuts contrast to two-thirds. Mammography grids are low-ratio, high-transmission designs: linear grids of about 4:1 to 5:1 with roughly 30–50 strips per cm, focused toward the focal spot, or cellular grids that remove scatter in two directions, with carbon-fiber or air interspaces that spare soft primary photons (<a class="xref" href="#ref-7">7</a>). The grid moves during exposure to blur its lines. Its price is dose: the Bucky factor is about 2 to 3 and rises with breast thickness (<a class="xref" href="#ref-7">7</a>). The grid is removed for magnification and on some tomosynthesis systems, where the moving tube would strike the strips at changing angles (<a class="xref" href="#ref-4">4</a>).</p>
+
+<h4 id="s9-1-2-5">9.1.2.5 Magnification Stand</h4>
+<p>A radiolucent platform raises the breast toward the tube, leaving an air gap above the detector (<a class="xref" href="#x-phy17-d1">Figure 17.1</a>B). Units used for problem solving must offer at least one magnification between 1.4 and 2.0 and work with the grid removed (<a class="xref" href="#ref-2">2</a>); 1.5–1.8× is typical. Three things change:</p>
+<ul>
+<li><strong>Finer sampling.</strong> At 1.8× a 70 µm pixel samples the breast every 70/1.8 ≈ 39 µm.</li>
+<li><strong>More focal-spot blur</strong>, f × (M − 1). The 0.1 mm spot at 1.8× gives 0.08 mm; the 0.3 mm spot would give 0.24 mm, larger than the calcifications under study, so the small spot is mandatory. In contact imaging, tissue 2 cm above the detector at 65 cm SID is magnified only 65/63 ≈ 1.03×, and even the large spot blurs it by about 0.01 mm.</li>
+<li><strong>Higher dose, longer exposure.</strong> The breast is closer to the source and the small spot limits tube current, so motion becomes a risk. Removing the grid offsets part of the dose increase; the air gap lets wide-angle scatter miss the detector.</li>
+</ul>
+
+<h4 id="s9-1-2-6">9.1.2.6 Automatic Exposure Control (AEC)</h4>
+<p>Screen-film units used a sensor beneath the receptor that the technologist slid under the densest tissue; MQSA required its positions to be marked on the paddle (<a class="xref" href="#ref-2">2</a>). Digital units use the detector itself: a short pre-exposure is analyzed for the most attenuating region, and the main exposure is set from it. Fully automatic modes also pick target/filter and kV. On one widely used system kV and filter follow the compressed thickness read from the paddle and a pre-pulse sets the mAs; semi-automatic modes let the user fix the filter or kV (<a class="xref" href="#ref-4">4</a>). The unit must display the kV, mAs, target and focal spot actually used (<a class="xref" href="#ref-2">2</a>).</p>
+<p>A <strong>breast implant</strong> looks like extremely dense tissue to the AEC, so implant-included views use a manual or implant-specific technique. A wrong thickness reading or a small breast that misses the sampled region also misleads it. Digital underexposure shows as noise; overexposure is hidden by processing and only raises dose.</p>
+
+<h4 id="s9-1-2-7">9.1.2.7 Collimation</h4>
+<p>The beam is aligned so its edge runs vertically along the detector's chest-wall edge (<a class="xref" href="#x-phy17-d1">Figure 17.1</a>A): the field diverges only toward the nipple, and no tissue at the chest wall is projected off the detector. FDA rules require the x-ray field to reach the chest-wall edge of the receptor and not to extend beyond any edge by more than 2% of SID, and the light field to match it within 2% of SID (<a class="xref" href="#ref-2">2</a>). Field size follows the receptor and paddle in use, with smaller cones for spot views. The breast support acts as the primary barrier, intercepting the beam everywhere except at the chest-wall edge (<a class="xref" href="#ref-11">11</a>).</p>
+
+<h4 id="s9-1-2-8">9.1.2.8 Detectors</h4>
+<ul>
+<li><strong>Direct conversion, amorphous selenium (a-Se).</strong> Charge freed in a biased selenium layer drifts straight to the pixel electrodes, with almost no lateral spread. Selenium's K-edge (12.7 keV) lies just below the mammographic band: from NIST data a 200 µm layer absorbs about 98% of 20 keV photons and 75% at 30 keV (<a class="xref" href="#ref-5">5</a>). Pixels are 50–85 µm, for example 70 µm on one common system, binned to 140 µm for tomosynthesis projections (<a class="xref" href="#ref-4">4</a>).</li>
+<li><strong>Indirect conversion, CsI:Tl on amorphous silicon.</strong> A columnar scintillator converts x-rays to light for photodiodes; the columns limit, but do not abolish, light spread. Pixels are about 100 µm (<a class="xref" href="#ref-1">1</a>).</li>
+</ul>
+<p>Both are read through thin-film transistor arrays and corrected for offset, gain and defective pixels (Chapter 14).</p>
+</section>
+
+<section><h3 id="s9-1-3">9.1.3 Physics Principles</h3>
+<p>Five ideas explain the design above: K-edges, spectrum shaping, tissue contrast, compression and depth from parallax.</p>
+
+<h4 id="s9-1-3-1">9.1.3.1 K-Edge Attenuation</h4>
+<p>Photoelectric absorption falls roughly as 1/E<sup>3</sup> until the photon energy reaches the K-shell binding energy; above it, K electrons can be ejected too, and attenuation jumps five- to sevenfold. Just below the edge the material is relatively transparent; just above, nearly opaque. Edge energy rises with Z: molybdenum 20.0, rhodium 23.2, silver 25.5, iodine 33.2 keV (<a class="xref" href="#ref-6">6</a>).</p>
+<p>From NIST coefficients (<a class="xref" href="#ref-5">5</a>), a 30 µm molybdenum filter transmits about 56% at 17.5 keV and 67% just below 20.0 keV, but 9% just above the edge and 25% at 25 keV. A 50 µm rhodium filter transmits 51% just below 23.2 keV and 2% just above. The filter's K-edge is the top of the energy window (<a class="xref" href="#x-phy17-d2">Figure 17.2</a>).</p>
+<p>The same physics makes a-Se an efficient detector and underlies <strong>contrast-enhanced mammography</strong>, now in routine use: after intravenous iodine, a low-energy image (about 26–32 kV, so nearly all photons lie below the 33.2 keV edge) and a high-energy image (45–49 kV with copper filtration, mostly above the iodine edge) are combined to suppress normal tissue and show iodine uptake (<a class="xref" href="#ref-8">8</a>).</p>
+
+<h4 id="s9-1-3-2">9.1.3.2 X-ray Spectrum</h4>
+<p>The ideal beam would be nearly monoenergetic, around 17–23 keV for an average breast and higher for thick or dense ones. Photons below about 15 keV are mostly absorbed in the first centimeter or two and add dose without reaching the detector; photons above about 25–30 keV show little difference between tissues. Real spectra approach the ideal in two ways (<a class="xref" href="#x-phy17-d2">Figure 17.2</a>): a Mo target puts strong K lines inside the window and the Mo filter removes bremsstrahlung above 20 keV; a W target gives a smooth hump that a Rh or Ag filter cuts off at its edge.</p>
+<figure class="fig" id="x-phy17-d2"><img src="/physics/img/PHY17-d2.svg" width="860" height="440" alt="Two calculated mammography spectra at 28 kV: molybdenum target with molybdenum filter showing characteristic lines at 17.5 and 19.6 keV and a sharp drop at 20 keV, and tungsten target with rhodium filter showing a smooth hump cut off at 23.2 keV, each with the filter transmission curve"><figcaption><b class="cap-label">Figure 17.2.</b> <span class="cap-p"><strong>K-edge filtering shapes the spectrum.</strong> Blue: photons leaving the filter; green dashed: filter transmission, which climbs with energy and collapses at the K-edge. (A) Mo/Mo: the Mo lines sit just below the Mo edge and pass; bremsstrahlung above 20 keV is removed. (B) W/Rh: no useful lines, but the Rh edge at 23.2 keV ends the spectrum higher, suiting thicker breasts.</span></figcaption></figure>
+<p>The knobs act as in any beam (Chapter 4). Raising kV adds output and high-energy photons, but a K-edge filter absorbs much of the added tail, so mean energy rises only modestly: on one tungsten system the HVL went from 0.48 to 0.55 mm Al as W/Rh rose from 25 to 31 kV (<a class="xref" href="#ref-4">4</a>). A higher-Z filter moves the top of the window and hardens the beam more than a few kV would. mAs scales photon number and dose without changing shape.</p>
+
+<h4 id="s9-1-3-3">9.1.3.3 Target/Filter Combinations</h4>
+<p>The choice trades contrast against penetration. Thin or fatty breasts transmit soft photons, so a soft beam gives high contrast at low dose. Thick or dense breasts absorb soft photons almost completely; a soft beam then needs long exposures and high dose, so a higher-Z filter and higher kV are chosen (<a class="xref" href="#x-phy17-t1">Table 17.1</a>).</p>
+<figure class="tbl" id="x-phy17-t1"><figcaption><b class="cap-label">Table 17.1.</b> <span class="cap-title">Mammographic target/filter combinations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Target/filter</th><th>Useful target lines (keV)</th><th>Filter K-edge (keV)</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Mo/Mo (30 µm Mo)</td><td>17.5, 19.6</td><td>20.0</td><td>Thin or fatty breasts; older units</td></tr>
+<tr><td>Mo/Rh (25 µm Rh)</td><td>17.5, 19.6</td><td>23.2</td><td>Average to thicker breasts, Mo-target units</td></tr>
+<tr><td>Rh/Rh (25 µm Rh)</td><td>20.2, 22.7</td><td>23.2</td><td>Thick, dense breasts on dual-track tubes</td></tr>
+<tr><td>W/Rh (50 µm Rh)</td><td>None</td><td>23.2</td><td>Most breasts on tungsten digital units</td></tr>
+<tr><td>W/Ag (50 µm Ag)</td><td>None</td><td>25.5</td><td>Thick or dense breasts, tungsten units</td></tr>
+<tr><td>W/Al (0.7 mm Al)</td><td>None</td><td>None in range</td><td>Tomosynthesis on some units</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Energies from the LBNL X-ray Data Booklet (<a class="xref" href="#ref-6">6</a>); filter thicknesses from vendor descriptions (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-4">4</a>). Pairings vary by manufacturer.</p></div>
+</figure>
+<p>A published evaluation of one tungsten unit shows what an AEC actually picks (<a class="xref" href="#x-phy17-t2">Table 17.2</a>): as thickness rises from 2 to 9 cm it raises kV, switches from Rh to Ag above about 6 cm, and mean glandular dose still climbs more than fourfold. Tomosynthesis uses aluminum and a few more kV.</p>
+<figure class="tbl" id="x-phy17-t2"><figcaption><b class="cap-label">Table 17.2.</b> <span class="cap-title">Fully automatic exposure selections on one tungsten-target system</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Equivalent breast thickness (mm)</th><th>2D: kV, target/filter</th><th>2D dose (mGy)</th><th>DBT: kV, target/filter</th><th>DBT dose (mGy)</th></tr></thead>
+<tbody>
+<tr><td>21</td><td>25, W/Rh</td><td>0.65</td><td>26, W/Al</td><td>0.91</td></tr>
+<tr><td>45</td><td>28, W/Rh</td><td>1.19</td><td>30, W/Al</td><td>1.37</td></tr>
+<tr><td>53</td><td>29, W/Rh</td><td>1.49</td><td>31, W/Al</td><td>1.81</td></tr>
+<tr><td>75</td><td>31, W/Ag</td><td>2.75</td><td>36, W/Al</td><td>3.30</td></tr>
+<tr><td>90</td><td>34, W/Ag</td><td>2.93</td><td>42, W/Al</td><td>4.22</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Selected rows from the NHS Breast Screening Programme evaluation of the Hologic Selenia Dimensions (2014): PMMA phantoms, AutoFilter mode, mean glandular dose including the pre-exposure pulse (<a class="xref" href="#ref-4">4</a>). Other vendors choose differently; dosimetry and limits are in Chapter 18.</p></div>
+</figure>
+<p class="callout"><strong>Exam point.</strong> Thicker or denser breast → higher-Z filter or target and higher kV (Mo/Mo → Mo/Rh → Rh/Rh, or W/Rh → W/Ag). The filter's K-edge sets the top of the window; a same-element filter passes the target's own K lines.</p>
+
+<h4 id="s9-1-3-4">9.1.3.4 Image Contrast: How Breast Tissues and Lesions Attenuate</h4>
+<p>The breast is adipose tissue mixed with fibroglandular tissue (glands, ducts and stroma). Fibroglandular tissue is denser and richer in oxygen than fat, so it attenuates more, much like water. Invasive carcinoma attenuates only slightly more than fibroglandular tissue, and the difference narrows at higher energy (<a class="xref" href="#ref-12">12</a>): a mass in dense tissue has very low subject contrast, and the soft spectrum exists to make the most of it. Calcifications are the opposite. Calcium (Z = 20) absorbs strongly by the photoelectric effect, so a tiny speck has high contrast, and size and noise are the limits.</p>
+<p>Subject contrast of an object of thickness x replacing background is C = 1 − e<sup>−Δμx</sup>, where Δμ is the difference in linear attenuation coefficients (<a class="xref" href="#x-phy17-t3">Table 17.3</a>).</p>
+<figure class="tbl" id="x-phy17-t3"><figcaption><b class="cap-label">Table 17.3.</b> <span class="cap-title">Linear attenuation and subject contrast at 20 and 30 keV</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>20 keV</th><th>30 keV</th></tr></thead>
+<tbody>
+<tr><td>μ, adipose tissue (cm<sup>−1</sup>)</td><td>0.54</td><td>0.29</td></tr>
+<tr><td>μ, water, close to fibroglandular tissue (cm<sup>−1</sup>)</td><td>0.81</td><td>0.38</td></tr>
+<tr><td>μ, hydroxyapatite (cm<sup>−1</sup>)</td><td>20.7</td><td>6.6</td></tr>
+<tr><td>Contrast, 1 cm fibroglandular tissue replacing fat</td><td>24%</td><td>8%</td></tr>
+<tr><td>Contrast, 0.2 mm hydroxyapatite speck in fibroglandular tissue</td><td>33%</td><td>12%</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Calculated from NIST coefficients (<a class="xref" href="#ref-5">5</a>): ICRU-44 adipose tissue at 0.95 g/cm<sup>3</sup>, water, and hydroxyapatite (3.16 g/cm<sup>3</sup>) by the mixture rule. Primary-beam contrast without scatter or blur; real calcifications are less dense and blurred.</p></div>
+</figure>
+<p>Moving from 20 to 30 keV cuts soft-tissue contrast about threefold: high subject contrast is the reason for low kV. But a beam too soft for a thick breast is not better, because almost nothing reaches the detector, noise limits detection, and dose is high. The best energy maximizes CNR for a given glandular dose, and it rises with thickness and density. Processing can restore displayed contrast lost to a harder beam; it cannot restore CNR. Scatter and blur subtract further.</p>
+
+<h4 id="s9-1-3-5">9.1.3.5 Breast Compression</h4>
+<p>Firm compression is the most effective technical step in mammography:</p>
+<ul>
+<li><strong>Lower dose.</strong> Mixed breast tissue at 20 keV has μ ≈ 0.70 cm<sup>−1</sup> (NIST ICRU-44 breast) (<a class="xref" href="#ref-5">5</a>), so each centimeter removed roughly halves the entrance air kerma needed at the same beam quality (e<sup>0.70</sup> ≈ 2.0). Going from 6 to 4.5 cm saves about e<sup>1.05</sup> ≈ 2.9×; beam hardening makes the real gain somewhat smaller.</li>
+<li><strong>Less scatter</strong>, because less tissue is irradiated, so contrast improves.</li>
+<li><strong>Less overlap</strong>: spreading tissue separates structures that would superimpose.</li>
+<li><strong>Less blur</strong>: immobilization and shorter exposures reduce motion, and tissue held closer to the detector has less focal-spot blur.</li>
+<li><strong>More uniform thickness</strong>, so dense and thin regions both fall within the exposure range.</li>
+</ul>
+<p>Inadequate compression therefore raises dose, scatter and motion and lowers contrast. Spot compression applies the same physics to a small area.</p>
+
+<h4 id="s9-1-3-6">9.1.3.6 Stereotactic Visualization</h4>
+<p>One projection gives x and y but not depth. Stereotaxis recovers depth from parallax: when the tube swings to either side, an object high above the detector shifts more than one close to it (<a class="xref" href="#x-phy17-d3">Figure 17.3</a>). A 0° scout confirms the target lies in the paddle window, then a stereo pair is taken at +15° and −15°. The radiologist marks the same lesion on both, and the computer calculates x, y and z, so at least three images are needed to localize. Further pairs confirm the needle tip before and after firing; a specimen radiograph confirms calcifications were sampled, and a clip is left.</p>
+<figure class="fig" id="x-phy17-d3"><img src="/physics/img/PHY17-d3.svg" width="860" height="420" alt="Diagram of a compressed breast with a lesion at height z above the detector, imaged from tubes at minus and plus 15 degrees, with the two shadows separated by a parallax shift, and the two stereo images with the lesion on opposite sides of a reference line"><figcaption><b class="cap-label">Figure 17.3.</b> <span class="cap-p"><strong>Stereotactic localization.</strong> (A) Rays from the two tube positions cross at the lesion and reach the detector at different points; the separation Δx grows with height z. (B) In simplest form z = Δx/(2 tan 15°) ≈ 1.87Δx, so a 10.7 mm shift places the lesion 20 mm above the detector. Because z comes from a difference, marking errors are nearly doubled in depth.</span></figcaption></figure>
+<p>Depth is the least precise coordinate: misplacing a mark by 0.5 mm on one image moves z by about 0.9 mm, and marking different calcifications of a cluster on the two images gives a wrong depth. Motion after the stereo pair shifts the target. The <strong>stroke margin</strong>, the distance between the fired needle tip and the detector-side skin, must be positive, or the needle passes through the breast toward the support, a problem in thin breasts. With tomosynthesis guidance, depth comes from the slice where the target is sharpest, and lesions seen only on DBT, such as architectural distortion, can be sampled.</p>
+
+<h4 id="s9-1-3-7">9.1.3.7 Principles of Tomosynthesis</h4>
+<p>In a single projection every structure along a ray is summed, so overlapping glandular tissue can hide a cancer or mimic one. In DBT each projection sees the breast from a slightly different angle, and an object's shadow shifts by an amount proportional to its height. Shift the projections so objects at one height line up and add them: that plane is reinforced, while objects at other heights spread out and fade (<a class="xref" href="#x-phy17-d4">Figure 17.4</a>). Repeating this for every height gives the slice stack; real systems use filtered back projection or iterative reconstruction, as in CT (Chapter 22) (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy17-d4"><img src="/physics/img/PHY17-d4.svg" width="860" height="450" alt="Diagram of three tube positions over a compressed breast with an upper and a lower object, and a shift-and-add diagram in which the upper object aligns into one sharp point while the lower object spreads into three faint copies"><figcaption><b class="cap-label">Figure 17.4.</b> <span class="cap-p"><strong>How tomosynthesis forms a slice.</strong> (A) As the tube moves, the higher object's shadow moves farther than the lower one's. (B) Shifting each projection so the upper object lines up and summing makes it sharp at full contrast, while the lower object becomes faint copies, one per projection.</span></figcaption></figure>
+<p>Because the arc is limited (15–50°, not CT's 180° or more), in-plane (x–y) resolution is close to 2D mammography but depth (z) resolution is poor: objects remain partly visible over several millimeters of slices. The geometry sets three trade-offs (<a class="xref" href="#ref-1">1</a>):</p>
+<ul>
+<li><strong>Arc width.</strong> A wider sweep shifts shadows more per millimeter of height, giving thinner effective slices and better depth separation of masses and distortion; a narrow sweep favors calcification sharpness and speed.</li>
+<li><strong>Number of projections.</strong> More projections reduce out-of-plane ripple, but total dose is fixed near that of a 2D view, so each projection is noisier.</li>
+<li><strong>Tube motion.</strong> Continuous motion is fast but smears the focal spot; step-and-shoot avoids that but lengthens the scan and invites patient motion.</li>
+</ul>
+<p>Slices are about 1 mm apart, so their number tracks compressed thickness in millimeters; thicker slabs can show calcification distribution. A dense object's out-of-plane trail displays the limited-angle physics directly (<a class="xref" href="#x-phy17-p1">Figure 17.5</a>): near the object it is a blur, farther away it separates into as many ripples as there were projections (<a class="xref" href="#ref-1">1</a>).</p>
+<figure class="fig" id="x-phy17-p1"><img src="/api/img?k=phys/PHY17-p1.webp" width="961" height="439" alt="Two tomosynthesis slices around a metallic biopsy clip: on a nearby slice the clip appears widened with dark undershoot, on a distant slice it appears as a faint vertical train of small ripples"><figcaption><b class="cap-label">Figure 17.5.</b> <span class="cap-p"><strong>Out-of-plane trail of a biopsy clip in DBT.</strong> Left: a slice near the clip shows it widened and blurred. Right: a slice farther away shows a train of faint ripples, one from each projection. Artifacts are covered in Chapter 18. <span class="cap-src">Source: Tirada N et al, RadioGraphics 2019, Figure 4b and 4c.</span></span></figcaption></figure>
+<p>In one evaluation DBT gave about 20% more mean glandular dose than a 2D view of the standard breast (1.81 vs 1.49 mGy at 53 mm) (<a class="xref" href="#ref-4">4</a>). Combined 2D plus DBT roughly doubles the dose of 2D alone; a synthesized 2D image removes the extra exposure (<a class="xref" href="#ref-1">1</a>). Motion is harder to see in DBT because every slice already contains deliberate blur; a 2D view or the projection cine helps.</p>
+<p class="callout"><strong>Exam point.</strong> DBT reduces superimposition, not dose. Wider arc → better depth separation; more projections → less ripple but noisier projections; in-plane resolution stays close to 2D.</p>
+</section>
+</section>
+
+<section><h2 id="phy17-key">Key Points</h2>
+<ul>
+<li>Mammography uses a soft spectrum (about 15–25 keV for an average breast) because soft-tissue contrast falls steeply with energy.</li>
+<li>K lines: Mo 17.5, 19.6 keV; Rh 20.2, 22.7 keV. K-edges: Mo 20.0, Rh 23.2, Ag 25.5, I 33.2, Se 12.7 keV.</li>
+<li>A K-edge filter passes photons just below its edge and absorbs those above; the edge is the top of the window.</li>
+<li>Thicker or denser breast → higher-Z filter or target and higher kV. Most units now use W targets; DBT often uses W/Al.</li>
+<li>Focal spots 0.3 mm (contact) and 0.1 mm (magnification); beryllium window; cathode toward the chest wall.</li>
+<li>Magnification 1.4–2.0 (typically 1.5–1.8), no grid, small spot; blur = f × (M − 1); more dose and time.</li>
+<li>Grids about 4–5:1, moving; Bucky factor about 2–3.</li>
+<li>Compression ≥ 111 N (25 lb), power drive maximum 111–200 N; it lowers dose, scatter, overlap and blur.</li>
+<li>X-ray field reaches the chest-wall edge and may not exceed any receptor edge by more than 2% of SID.</li>
+<li>a-Se direct detectors (50–85 µm) and CsI indirect (about 100 µm); 70 µm pixels → Nyquist about 7 lp/mm.</li>
+<li>Stereotaxis: scout plus ±15° pair; z = Δx/(2 tan 15°); depth is least precise. Biopsy imaging is outside MQSA.</li>
+<li>DBT: 9–25 projections over 15–50°, 1 mm slices; wider arc improves depth; ripples equal the number of projections.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy17-refs">References</h2><ol>
+<li id="ref-1">Tirada N, Li G, Dreizin D, Robinson L, Khorjekar G, Dromi S, Ernst T. Digital breast tomosynthesis: physics, artifacts, and quality control considerations. RadioGraphics 2019;39(2):413–426. doi:10.1148/rg.2019180046</li>
+<li id="ref-2">U.S. Food and Drug Administration. 21 CFR 900.12, Quality standards (equipment, compression, AEC, magnification, alignment, HVL and screen-film system resolution). https://www.ecfr.gov/current/title-21/section-900.12</li>
+<li id="ref-3">U.S. Food and Drug Administration. 21 CFR 900.2, Definitions (mammography; mammographic modality). https://www.ecfr.gov/current/title-21/section-900.2</li>
+<li id="ref-4">Strudley CJ, Looney P, Young KC. Technical evaluation of Hologic Selenia Dimensions digital breast tomosynthesis system. NHSBSP Equipment Report 1307, version 2. London: Public Health England; 2014. https://assets.publishing.service.gov.uk/media/60db2099e90e07717d1cb17b/nhsbsp-equipment-report-1307v2.pdf_uploaded_070316.pdf</li>
+<li id="ref-5">Hubbell JH, Seltzer SM. Tables of X-ray mass attenuation coefficients and mass energy-absorption coefficients (NIST Standard Reference Database 126): molybdenum, rhodium, silver, selenium, calcium, phosphorus, oxygen, water, adipose tissue and breast tissue (ICRU-44). https://physics.nist.gov/PhysRefData/XrayMassCoef/</li>
+<li id="ref-6">Thompson AC, et al. X-Ray Data Booklet, Tables 1-1 (electron binding energies) and 1-2 (photon energies of principal K lines). Lawrence Berkeley National Laboratory. https://xdb.lbl.gov/</li>
+<li id="ref-7">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 8, Mammography.</li>
+<li id="ref-8">Jochelson MS, Lobbes MBI. Contrast-enhanced mammography: state of the art. Radiology 2021;299(1):36–48. doi:10.1148/radiol.2021201948</li>
+<li id="ref-9">Pisano ED, Gatsonis C, Hendrick E, et al. Diagnostic performance of digital versus film mammography for breast-cancer screening. N Engl J Med 2005;353(17):1773–1783. doi:10.1056/NEJMoa052911</li>
+<li id="ref-10">American College of Radiology. Stereotactic Breast Biopsy Accreditation: testing overview. https://accreditationsupport.acr.org/support/solutions/articles/11000067063-testing-overview-stereotactic-breast-biopsy</li>
+<li id="ref-11">U.S. Food and Drug Administration. 21 CFR 1020.31(m), Primary protective barrier for mammography x-ray systems. https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li id="ref-12">Johns PC, Yaffe MJ. X-ray characterisation of normal and neoplastic breast tissues. Phys Med Biol 1987;32(6):675–695. doi:10.1088/0031-9155/32/6/002</li>
+</ol></section>

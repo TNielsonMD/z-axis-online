@@ -1,0 +1,117 @@
+<!--title: Flat panels, dose meters and fluoroscopic geometry-->
+<section><h2 id="s10-1-1-6-7">Flat-panel detectors</h2>
+<p>A flat panel replaces the image intensifier's phosphor, electron optics and camera with one solid-state array that reads out a digital image directly. Most questions compare it with the image intensifier (II).</p>
+
+<h3 id="s10-1-1-6-7-1">Detector technology</h3>
+<p>This is the indirect-conversion detector of digital radiography (Lesson 30), built to read out at 30 frames per second or more. Needle-form, thallium-doped cesium iodide (CsI) converts x-rays to light. Under it, each detector element (del) has an amorphous-silicon (a-Si) photodiode that stores the light as charge and a thin-film transistor switch. Fluoroscopic dels are about 140–200 µm, on arrays from 25 × 25 to 40 × 40 cm.</p>
+<p>The transistor and conductor lines occupy part of each del. The fraction left for the photodiode is the <strong>fill factor</strong>, and it falls as dels shrink (<a class="xref" href="#x-phy19-p3">Figure 41.1</a>), so much smaller dels would collect fewer photons and look noisier.</p>
+
+<figure class="fig" id="x-phy19-p3"><img src="/api/img?k=phys/PHY19-p3.webp" width="679" height="499" alt="Micrograph of one 143 micrometre flat-panel detector element showing the photodiode area, a switching transistor in one corner, and driving, data and bias lines along its edges"><figcaption><b class="cap-label">Figure 41.1.</b> <span class="cap-p"><strong>One detector element.</strong> Only the outlined photodiode of this 143 µm del collects light. <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 11.</span></span></figcaption></figure>
+
+<p>The panel's weak point is <strong>electronic (read) noise</strong>, which is added to every frame. It is negligible at acquisition doses but not at fluoroscopic ones, so an a-Si panel needs more receptor air kerma than an II for the same perceived noise. An AAPM task group put the factor at 2–4 and urged heavy spectral filtration. Over a whole case panels often still come out ahead, because their CsI can be thicker without blurring and they avoid the II's steep magnification penalty.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Newer CMOS panels, now on some mobile C-arms, have finer pitch and less read noise. One comparison found 151 µm against 194 µm pixels, two to three times less electronic noise and much less lag.</p>
+
+<h3 id="s10-1-1-6-7-2">Binning and electronic magnification</h3>
+<p>Limiting resolution is the Nyquist frequency, 1/(2p) for a pitch p: 2.5 lp/mm for 200 µm dels and 3.3 lp/mm for 150 µm. A 40 × 40 cm panel of 200 µm dels has 4 million elements, which at 2 bytes each and 30 frames per second is 240 MB/s, so for large fields most panels <strong>bin</strong> 2 × 2 dels into one pixel. Binning gives a quarter of the data and less noise per pixel, but 400 µm pixels and half the resolution, 1.25 lp/mm. The same arithmetic for 150 µm dels gives 300 µm pixels and about 1.7 lp/mm.</p>
+<p>Electronic magnification on a flat panel is just collimation to the central region, displayed across the whole monitor. The dels do not change, so zoom adds real resolution only where it ends binning. No minification gain is lost either, so physics does not demand more dose. Vendors still raise receptor air kerma as the field shrinks, because magnified noise is more visible, but typically as 1/FOV rather than 1/FOV². Halving the field roughly doubles the dose rate on a flat panel and quadruples it on an II.</p>
+<p class="callout"><strong>What they ask.</strong> On a flat panel, zoom adds resolution only if it ends binning, and the dose rate rises roughly as 1/FOV by vendor choice. Going from 30 to 20 cm is about 1.5× on a panel; the 2.25× square law is image-intensifier behavior.</p>
+
+<h3 id="s10-1-1-6-8">Image intensifier against flat panel</h3>
+<p>The II's problems come from its curved input, electron optics and analog video chain, and the flat panel's from its pixels and electronics (<a class="xref" href="#x-phy19-t1">Table 41.1</a>). <strong>Pincushion distortion</strong> comes from the curved input, and <strong>S distortion</strong> from magnetic fields (the Earth's or an MRI fringe field) deflecting the electrons inside the tube (<a class="xref" href="#x-phy19-p1">Figure 41.2</a>). <strong>Vignetting</strong> is a darker periphery, and <strong>veiling glare</strong> is a haze that lowers contrast next to bright, lightly attenuated regions (<a class="xref" href="#x-phy19-p2">Figure 41.3</a>). A flat panel has no curved input, electron optics or video chain, so it has none of these, and its dynamic range is about 60 times wider. Its own faults are dead dels, which software fills in by interpolation, and ghosting. Lesson 45 shows how the artifacts look clinically.</p>
+
+<figure class="tbl" id="x-phy19-t1"><figcaption><b class="cap-label">Table 41.1.</b> <span class="cap-title">Image intensifier against flat panel</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Property</th><th>Image intensifier + video</th><th>Flat panel</th></tr></thead>
+<tbody>
+<tr><td>Geometric distortion</td><td>Pincushion (curved input); S distortion (Earth's field, MRI fringe fields); worst at edges and large fields</td><td>None</td></tr>
+<tr><td>Uniformity</td><td>Vignetting: darker periphery</td><td>Uniform after gain calibration</td></tr>
+<tr><td>Dynamic range</td><td>Narrow; saturation and veiling glare</td><td>About 60 times wider</td></tr>
+<tr><td>Resolution vs field</td><td>Improves as field shrinks; video-limited</td><td>Fixed by pitch; halves when binned</td></tr>
+<tr><td>Dose vs field</td><td>≈ ∝ 1/FOV²</td><td>Vendor-set, ≈ ∝ 1/FOV</td></tr>
+<tr><td>Lowest dose rates</td><td>No read noise</td><td>Read noise needs more dose (less with CMOS)</td></tr>
+<tr><td>Typical faults</td><td>Falling conversion factor, defocus, blooming</td><td>Dead dels (interpolated), ghosting, temperature and shock sensitivity</td></tr>
+<tr><td>Size, cost</td><td>Bulky, round field; cheaper</td><td>Thin, rectangular, suits cone-beam CT; dearer</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Both show lag from phosphor afterglow and recursive filtering.</p></div>
+</figure>
+
+<figure class="fig" id="x-phy19-p1"><img src="/api/img?k=phys/PHY19-p1.webp" width="1000" height="452" alt="Two images of the same uniform wire mesh: on the image intensifier the lines curve near the edges and the periphery is darker; on the flat panel the lines are straight and brightness is even"><figcaption><b class="cap-label">Figure 41.2.</b> <span class="cap-p"><strong>Distortion and vignetting.</strong> The same wire mesh shows bowed lines and a darker periphery on an II (left), and straight lines on an even background on a flat panel (right). <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 7.</span></span></figcaption></figure>
+
+<figure class="fig" id="x-phy19-p2"><img src="/api/img?k=phys/PHY19-p2.webp" width="1000" height="701" alt="Two left coronary angiograms: the image-intensifier image looks washed out with low vessel contrast in its brighter areas, while the flat-panel image shows the vessels clearly"><figcaption><b class="cap-label">Figure 41.3.</b> <span class="cap-p"><strong>Veiling glare.</strong> On the II (left), bright, lightly attenuated regions saturate the chain and a haze lowers nearby contrast. The flat panel (right) keeps the vessels visible. <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 10.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Pincushion, S distortion, vignetting and veiling glare are image-intensifier artifacts and are absent on flat panels. Dead dels and the read-noise penalty at very low dose rates belong to flat panels. Lag can occur with both.</p>
+</section>
+
+<section><h2 id="s10-1-1-7">Dose monitoring</h2>
+<p>A fluoroscope offers three dose indicators. <strong>Fluoroscopy time</strong> comes with an audible signal after every 5 minutes. It is the weakest indicator, because it ignores dose rate, magnification, patient size and acquisition runs, which is nearly everything else that determines dose.</p>
+<p><strong>Kerma-area product (KAP, P<sub>KA</sub>)</strong> is measured by a large transparent ionization chamber at the collimator exit, or calculated from technique and blade positions. Air kerma falls as 1/d² while field area grows as d², so KAP is the same at any distance. It tracks the total radiation into the patient and therefore stochastic risk, and its unit is Gy·cm².</p>
+<p><strong>Reference air kerma (K<sub>a,r</sub>)</strong> is the cumulative air kerma at the interventional reference point (IRP), which for a C-arm lies on the beam axis 15 cm from the isocenter toward the tube (<a class="xref" href="#x-phy19-d4">Figure 41.4</a>a). It tracks skin dose.</p>
+<p>A short calculation shows why you need both. With K<sub>a,r</sub> = 50 mGy and a 10 × 10 cm field at the IRP, KAP = 50 mGy × 100 cm² = 5 Gy·cm². Collimate to 5 × 5 cm at the same K<sub>a,r</sub> and KAP falls fourfold to 1.25 Gy·cm², yet the skin in the field gets the same dose. Mind the conversion from mGy to Gy, which is where the wrong options come from.</p>
+<p>K<sub>a,r</sub> is not peak skin dose. It is a free-in-air value at a fixed point. It ignores table attenuation, the patient's real position and backscatter, which adds roughly 30–40%, and it sums every projection as if all hit one spot. Some of these raise the true skin dose and some lower it, so no fixed correction converts one into the other. Biplane totals add both planes. Some systems now map estimated skin dose in real time (Lesson 47).</p>
+<p>Fluoroscopes made since 10 June 2006 must display air kerma rate and cumulative air kerma at the reference location, accurate to ±35%. The FDA does not require KAP, although some reviews say it does. The IEC interventional standard does, with the same ±35% tolerance.</p>
+<p class="callout"><strong>What they ask.</strong> KAP includes field size and tracks stochastic risk. K<sub>a,r</sub> tracks skin dose but is not peak skin dose, and it, not KAP, is what the FDA requires on the display.</p>
+</section>
+
+<section><h2 id="s10-1-2">Geometry</h2>
+<p>Fluoroscopic geometry is projection geometry (Lesson 29) with a twist: the AERC turns every geometric change into a dose change (<a class="xref" href="#x-phy19-d4">Figure 41.4</a>).</p>
+
+<figure class="fig" id="x-phy19-d4"><img src="/physics/img/PHY19-d4.svg" width="880" height="560" alt="Left: an isocentric C-arm with the tube below the table, patient centered on the isocenter, receptor above, and SID, SOD and OID marked; the interventional reference point lies 15 cm below the isocenter. Right: three source-patient-receptor arrangements with relative entrance dose rates of 1.0, 2.0 and 1.4"><figcaption><b class="cap-label">Figure 41.4.</b> <span class="cap-p"><strong>C-arm geometry and dose.</strong> (a) Tube and receptor rotate about the isocenter, and the IRP lies 15 cm from it toward the tube. (b) Arrangements A, B and C from the text: the same patient and receptor signal, with different entrance dose rates.</span></figcaption></figure>
+
+<h3 id="s10-1-2-1">SID, SOD and OID</h3>
+<p>The source-to-image receptor distance (SID) runs from the focal spot to the receptor. The source-to-object distance (SOD) runs to the structure, or to the skin as the source-to-skin distance (SSD), and the object-to-image receptor distance (OID) is the rest, so SID = SOD + OID. On a C-arm the operator changes the SID by moving the receptor, up to about 120 cm on angiography systems.</p>
+<p>Because the AERC fixes the receptor air kerma, entrance air kerma rate scales as (SID/SSD)². In <a class="xref" href="#x-phy19-d4">Figure 41.4</a>b a 25 cm patient has the skin 70 cm from the focal spot and the receptor at 100 cm (A). Lower the table so the skin is at 50 cm (B), and the rate rises by (70/50)² ≈ 2.0. Raise the receptor to 120 cm instead (C), and it rises by (120/100)² = 1.44. In C the skin has not moved, but the AERC must restore the signal at a farther receptor, and the skin gets that increase. Spacer cones enforce minimum SSDs of 38 cm on stationary units and 30 cm on mobile ones (Lesson 46).</p>
+<p class="callout"><strong>What they ask.</strong> With AERC, entrance dose rate is proportional to (SID/SSD)², and the linear ratio is the standard wrong answer. Raising the table toward the receptor and lowering the receptor onto the patient both cut skin dose.</p>
+
+<h3 id="s10-1-2-2">Focal spot size</h3>
+<p>A focal spot of width f blurs each edge by f × OID/SOD = f(M − 1) at the receptor. A 0.6 mm spot at M = 1.25 gives 0.15 mm, which is below a 200 µm del, so the detector limits sharpness. A 1.0 mm spot at M = 1.5 gives 0.5 mm, more than two dels, and focal-spot blur dominates. Small spots suit magnified views but tolerate less current, so a thick patient may force the larger spot.</p>
+
+<h3 id="s10-1-2-3">Geometric magnification</h3>
+<p>M = SID/SOD. At mid-patient in <a class="xref" href="#x-phy19-d4">Figure 41.4</a>b, M ≈ 100/82.5 = 1.2 in A and 100/62.5 = 1.6 in B. Geometric magnification enlarges small structures relative to the del size, which helps on a flat panel whose zoom adds no real resolution, and the air gap rejects some scatter. The costs are higher skin dose, more focal-spot blur and less anatomy covered. Use the small spot and the least magnification that shows the detail.</p>
+
+<h3 id="s10-1-2-4">System configurations</h3>
+<p>Where the tube sits decides where the scatter goes. Scatter is strongest at the beam's entrance surface and travels mostly back toward the tube side. A tube above the patient puts it at head and eye height beside the table, and a tube below sends it toward the floor (<a class="xref" href="#x-phy19-t2">Table 41.2</a>). So keep the tube under the table, and stand on the receptor side for lateral projections.</p>
+
+<figure class="tbl" id="x-phy19-t2"><figcaption><b class="cap-label">Table 41.2.</b> <span class="cap-title">Fluoroscopic system configurations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Configuration</th><th>Geometry</th><th>Typical use</th><th>Staff dose</th></tr></thead>
+<tbody>
+<tr><td>Under-table R/F</td><td>Tube below table; receptor tower above</td><td>GI and GU studies at tableside</td><td>Scatter mostly below table; drapes on tower</td></tr>
+<tr><td>Over-table (remote) R/F</td><td>Tube above; receptor below; tilting table</td><td>Barium studies from the control room</td><td>High at head height; work remotely</td></tr>
+<tr><td>Fixed C-arm</td><td>Floor, ceiling or robot; isocentric</td><td>Angiography, cardiac, neuro, cone-beam CT</td><td>Tube under table; receptor side for laterals</td></tr>
+<tr><td>Biplane</td><td>Frontal plus lateral C-arm</td><td>Neurointervention, pediatric cardiology</td><td>Two scatter sources</td></tr>
+<tr><td>Mobile C-arm</td><td>Wheeled; SID about 1 m</td><td>Operating room</td><td>Staff often close; tube under table</td></tr>
+<tr><td>Mini C-arm</td><td>SID under 45 cm</td><td>Hand and foot surgery</td><td>Low output; minimum SSD 19 cm</td></tr>
+<tr><td>O-arm</td><td>Ring gantry that opens</td><td>Spine and orthopedic navigation</td><td>Step back for 3D spins</td></tr>
+</tbody></table></div>
+</figure>
+
+<h4 id="s10-1-2-4-1">Under-table and over-table rooms</h4>
+<p>The conventional R/F room has the tube under the table and the receptor in a tower with lead drapes, and the radiologist stands at the table for swallows and enemas. The remote room reverses this and is run from the control room, so staff dose falls sharply. Anyone who must stay at the tableside of an over-table unit stands in the strongest scatter, at eye level.</p>
+
+<h4 id="s10-1-2-4-3">Biplane</h4>
+<p>A second C-arm, usually lateral, images together with the frontal plane, so one injection gives two projections. That saves contrast and time, which matters in neurointervention and in children. Each plane has its own AERC and dose display, the two planes irradiate different skin areas, and the lateral tube's scatter is aimed at the operator's side.</p>
+
+<h4 id="s10-1-2-4-4">C-arms</h4>
+<p>Tube and receptor sit at the ends of a C that rotates about an <strong>isocenter</strong>, which stays at the field center at any angle. Fixed C-arms have powerful generators and variable copper filtration, and a fast rotation gives cone-beam CT (Lesson 43). Mobile C-arms have a fixed SID of about 1 m, smaller receptors and lower output. Mini C-arms (SID under 45 cm, extremity use) may come as close as 19 cm to the skin, or 10 cm for specified surgical uses.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The O-arm is a mobile ring gantry that opens to enclose the patient on the surgical table. Inside it a tube and flat panel rotate a full circle for 2D fluoroscopy or the cone-beam CT used in spinal navigation. A 3D spin delivers far more dose than a few seconds of fluoroscopy, so its protocols deserve CT-level scrutiny.</p>
+</section>
+
+<section><h2 id="pl41-key">If you remember nothing else</h2>
+<ul>
+<li>Flat-panel resolution is 1/(2 × pitch), which is 2.5 lp/mm for 200 µm dels, and 2 × 2 binning halves it.</li>
+<li>Flat-panel zoom is collimation: it adds resolution only by ending binning and raises the dose rate roughly as 1/FOV, against 1/FOV² on an II.</li>
+<li>Pincushion, S distortion, vignetting and veiling glare belong to the II, and dead dels and read noise belong to the flat panel.</li>
+<li>KAP (Gy·cm²) is the same at any distance and tracks stochastic risk, whereas K<sub>a,r</sub> at the IRP tracks skin dose but is not peak skin dose.</li>
+<li>The FDA requires a display of air kerma rate and cumulative air kerma at the reference location, accurate to ±35%, and does not require KAP.</li>
+<li>With AERC, entrance dose rate is proportional to (SID/SSD)², and focal-spot blur at the receptor is f(M − 1).</li>
+<li>Scatter is strongest on the tube side, so the tube goes under the table and you stand on the receptor side for laterals.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl41-refs">Sources</h2>
+<ol>
+<li>Nickoloff EL. AAPM/RSNA physics tutorial for residents: physics of flat-panel fluoroscopy systems. Survey of modern fluoroscopy imaging: flat-panel detectors versus image intensifiers and more. RadioGraphics 2011;31(2):591–602. doi:10.1148/rg.312105185</li>
+<li>Lin PJ, Rauch P, Balter S, et al. Functionality and operation of fluoroscopic automatic brightness control/automatic dose rate control logic in modern cardiovascular and interventional angiography systems. AAPM Report No. 125 (Task Group 125). College Park, MD: American Association of Physicists in Medicine; 2012. https://www.aapm.org/pubs/reports/rpt_125.pdf</li>
+<li>Jones AK. Fluoroscopic imaging systems. In: Dance DR, Christofides S, Maidment ADA, McLean ID, Ng KH, eds. Diagnostic Radiology Physics: A Handbook for Teachers and Students. Vienna: International Atomic Energy Agency; 2014. Chapter 8 (and the IAEA teaching slide set for the chapter). https://humanhealth.iaea.org/HHW/MedicalPhysics/TheMedicalPhysicist/Studentscorner/HandbookforTeachersandStudents/Chapter_08.pdf</li>
+<li>Sheth NM, Zbijewski W, Jacobson MW, et al. Mobile C-arm with a CMOS detector: technical assessment of fluoroscopy and cone-beam CT imaging performance. Med Phys 2018;45(12):5420–5436. doi:10.1002/mp.13244</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.32, Fluoroscopic equipment (field limitation, air kerma rate limits, minimum source-to-skin distance, fluoroscopy time display, dose display and reference location). https://www.ecfr.gov/current/title-21/section-1020.32</li>
+<li>International Electrotechnical Commission. IEC 60601-2-43: Medical electrical equipment, Part 2-43: Particular requirements for the basic safety and essential performance of X-ray equipment for interventional procedures. Edition 3.0 (2022), replacing Edition 2.0 (2010) and its Amendments 1 (2017) and 2 (2019). Geneva: IEC.</li>
+<li>Wunderle KA, Rakowski JT, Dong FF. Effect of fluoroscopic X-ray beam spectrum on air-kerma measurement accuracy: implications for establishing correction coefficients on interventional fluoroscopes with KAP meters. J Appl Clin Med Phys 2016;17(3):467–474. doi:10.1120/jacmp.v17i3.6092</li>
+</ol></section>

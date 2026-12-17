@@ -1,0 +1,126 @@
+{
+  "slot": "GU13",
+  "questions": [
+    {
+      "kind": "management",
+      "stem": "A 35-year-old man with two prior spontaneously passed kidney stones presents with 3 hours of acute flank pain, vomiting and hematuria on dipstick. He has no abdominal tenderness, and his pain resolves with intravenous analgesia. Point-of-care ultrasonography shows no hydronephrosis and no visible stone. What is the next best step in imaging?",
+      "options": ["No further imaging", "Reduced-dose noncontrast CT", "Radiology-performed renal ultrasonography", "CT with intravenous contrast", "Abdominal radiograph (KUB)"],
+      "answer": 0,
+      "explain": "A young patient with a known stone history, a typical presentation and controlled pain is the base case in which CT adds little: renal colic is usually self-limited, and CT has not been shown to change admission or intervention rates. The expert panel agreed unanimously that no further imaging is needed here whether or not hydronephrosis is seen. Reduced-dose CT is the reflex choice, but it would expose the patient to radiation without changing management.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 35-year-old man with no history of kidney stones presents with 3 hours of acute flank pain, vomiting and hematuria. He has no abdominal tenderness, and his pain is relieved after intravenous analgesics. What is the most appropriate initial imaging?",
+      "options": ["Point-of-care ultrasonography", "Reduced-dose noncontrast CT", "Standard-dose noncontrast CT", "CT with intravenous contrast", "MR urography"],
+      "answer": 0,
+      "explain": "Even for a first-time stone, a young patient with a typical presentation and good pain control can start with ultrasonography, and CT may be avoided. The common teaching that every first-time stone needs CT is the tempting wrong answer; the multispecialty panel, including all the urologists, did not consider CT necessary in this scenario.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 75-year-old man with two prior kidney stones presents with 3 hours of acute left flank pain, vomiting and hematuria. He has no abdominal tenderness, and his pain resolves with intravenous analgesia. What is the most appropriate initial imaging?",
+      "options": ["Reduced-dose noncontrast CT", "Point-of-care ultrasonography", "No imaging", "Radiology-performed renal ultrasonography", "Abdominal radiograph (KUB)"],
+      "answer": 0,
+      "explain": "In older patients, CT is recommended regardless of stone history or how typical the symptoms are, because the risk of a serious alternate diagnosis that mimics renal colic (for example, aortic aneurysm or other acute abdominal disease) is higher. When CT is used for suspected renal colic, a reduced-radiation-dose technique is preferred. Ultrasonography or no imaging is reasonable in a young patient with a stone history, but not at this age.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 55-year-old man with no history of kidney stones presents with 3 hours of acute right flank pain, vomiting and hematuria. He has no abdominal tenderness, and his pain is controlled with intravenous analgesia. What is the most appropriate initial imaging?",
+      "options": ["Reduced-dose noncontrast CT", "Point-of-care ultrasonography", "No imaging", "CT with intravenous contrast", "MR urography"],
+      "answer": 0,
+      "explain": "For middle-aged patients, the consensus recommends CT when there is no prior history of stones, because a first presentation at this age has a broader differential. With a prior stone history and a typical presentation, a 55-year-old could instead have ultrasonography or no imaging. Contrast is not needed to diagnose a stone, and reduced-dose noncontrast CT is the preferred technique.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 35-year-old man with typical left renal colic, vomiting and hematuria continues to have severe pain despite repeated doses of intravenous analgesics. What is the most appropriate imaging?",
+      "options": ["Reduced-dose noncontrast CT", "Point-of-care ultrasonography only", "No imaging; discharge with analgesics", "Abdominal radiograph (KUB)", "MR urography"],
+      "answer": 0,
+      "explain": "Pain that cannot be controlled changes the decision even in a young patient: CT can identify a stone that needs urologic intervention or an alternate diagnosis. After a short observation period, reduced-dose CT is recommended. The ultrasonography-first or no-imaging pathway applies only when symptoms are relieved.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 35-year-old woman who is 10 weeks pregnant presents with 3 hours of acute right flank pain, vomiting and hematuria. She has no abdominal tenderness, and her pain is relieved with analgesia. What is the most appropriate initial imaging?",
+      "options": ["Renal ultrasonography", "Reduced-dose noncontrast CT", "Standard-dose noncontrast CT", "MR urography", "No imaging"],
+      "answer": 0,
+      "explain": "Pregnant patients with a typical presentation should undergo ultrasonography first, and initial CT is not needed if symptoms are relieved. Most experts favored a radiology-performed study. Reduced-dose CT is the tempting answer but is not the first test in pregnancy, and MR urography is not a first-line test for suspected renal colic.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 12-year-old boy has 3 hours of acute flank pain, vomiting and hematuria; he has no abdominal tenderness, and his pain resolves with analgesia. Renal ultrasonography shows ipsilateral hydronephrosis, but no stone is seen. What is the next best step in imaging?",
+      "options": ["No further imaging", "Reduced-dose noncontrast CT", "Standard-dose noncontrast CT", "MR urography", "Voiding cystourethrography"],
+      "answer": 0,
+      "explain": "In children with a typical presentation, ultrasonography is the initial test, and ipsilateral hydronephrosis with controlled pain is enough to support the clinical diagnosis without CT. Failing to see the stone itself is expected, because ultrasonography is much less sensitive than CT for direct stone visualization. CT is reserved for uncontrolled pain, failure to pass the stone, or diagnostic doubt.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 35-year-old man had a ureteral stent placed yesterday for a 6-mm left ureteral stone. He returns with worsening left flank and suprapubic pain, which is relieved with analgesics. What is the most appropriate initial imaging?",
+      "options": ["Point-of-care ultrasonography", "Reduced-dose noncontrast CT", "CT urography", "Abdominal radiograph (KUB)", "No imaging"],
+      "answer": 0,
+      "explain": "After stent placement, the key question is whether the stent is draining the kidney, which bedside ultrasonography answers directly. Hydronephrosis suggests a nonfunctioning stent, whereas no hydronephrosis with controlled pain allows discharge without further imaging; stent-related flank and suprapubic discomfort is common. CT is not needed as the first step.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 35-year-old man underwent shock-wave lithotripsy of a renal stone 2 days ago without stent placement. He now has 3 hours of acute flank pain and hematuria that is relieved with analgesics. Why is radiology-performed ultrasonography preferred over point-of-care ultrasonography?",
+      "options": ["It is more likely to show a perirenal hematoma", "It measures stone density more accurately", "It shows ureteral peristalsis more reliably", "It can grade hydronephrosis while point-of-care scans cannot", "It avoids the need for a full bladder"],
+      "answer": 0,
+      "explain": "Perirenal or subcapsular hematoma is a recognized complication of shock-wave lithotripsy, and a complete radiology-performed renal ultrasound is better at detecting it than a focused bedside scan that looks mainly for hydronephrosis. Point-of-care ultrasonography can grade hydronephrosis, so that is not the reason. CT is not required first if pain is controlled.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 35-year-old man was seen in the emergency department yesterday, where noncontrast CT showed a 4-mm proximal right ureteral stone with mild hydronephrosis. He returns today with recurrent severe right flank pain but no fever. What is the most appropriate imaging?",
+      "options": ["No further imaging", "Repeat reduced-dose noncontrast CT", "CT with intravenous contrast", "Radiology-performed renal ultrasonography", "MR urography"],
+      "answer": 0,
+      "explain": "The stone has already been characterized, and recurrent colic from a small stone that is still passing is expected, so repeating imaging within a day does not change management. The panel agreed unanimously on no further imaging in this scenario. Repeat CT adds radiation without new information unless there are new features such as fever, uncontrolled pain or signs of an alternate diagnosis.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "Point-of-care ultrasonography in suspected renal colic relies mainly on indirect signs rather than seeing the stone itself. Which finding makes the examination most specific for an obstructing stone?",
+      "options": ["Moderate or greater hydronephrosis", "Any degree of hydronephrosis", "Increased renal cortical echogenicity", "Small amount of perinephric fluid", "Visualization of an echogenic renal sinus"],
+      "answer": 0,
+      "explain": "Point-of-care accuracy is based on hydronephrosis; using any degree of hydronephrosis gives only moderate sensitivity and specificity, but requiring moderate or greater hydronephrosis makes the finding highly specific for stone. Mild hydronephrosis is the tempting choice but overlaps with other causes and normal variation. Normal renal sinus echogenicity is not a sign of obstruction.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "Radiology-performed ultrasonography is less sensitive than CT for detecting kidney stones. Why is it still an acceptable initial test in many patients with suspected renal colic?",
+      "options": ["It rarely misses stones that require intervention", "It detects alternate diagnoses as well as CT", "It reliably visualizes stones in the mid ureter", "Its sensitivity equals CT when hydronephrosis is absent", "It accurately predicts stone composition"],
+      "answer": 0,
+      "explain": "The stones that matter for management, mainly large or obstructing stones that need urologic intervention, are seldom missed, and starting with ultrasonography lowers radiation without worsening patient outcomes. Its reported sensitivity varies widely depending on whether direct stone visualization or hydronephrosis is the criterion, and it is poor for the mid ureter, which is often obscured by bowel gas.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A department adopts a reduced-radiation-dose noncontrast CT protocol for suspected renal colic. Compared with standard-dose CT, which statement about its diagnostic performance is most accurate?",
+      "options": ["Sensitivity remains high, especially for larger stones that are more likely to need intervention", "Sensitivity is high only for stones smaller than 2 mm", "Intravenous contrast is needed to keep sensitivity acceptable", "It cannot detect ureteral stones, only renal stones", "Specificity falls below that of ultrasonography"],
+      "answer": 0,
+      "explain": "Reduced-dose CT keeps high sensitivity and specificity for ureteral stones; any loss of performance affects mainly very small stones, which are the ones most likely to pass on their own. That is why ACR, ACEP and AUA all recommend reduced-dose technique whenever CT is used, consistent with ALARA. Intravenous contrast is not needed to detect calculi and can obscure them in the collecting system.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "When CT is performed for suspected uncomplicated renal colic in the emergency department, how often does it reveal an acute, clinically important alternate diagnosis, using strict definitions?",
+      "options": ["Less than 5% of patients", "About 15% of patients", "About 30% of patients", "About 50% of patients"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "When only acute findings that change management are counted, important alternate diagnoses are uncommon, typically under 5%. Higher figures of up to a third come from studies that also counted incidental or chronic findings. This low yield, together with no effect on admission or intervention rates, is why CT can be avoided in many young patients with a typical presentation.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 35-year-old man with prior kidney stones has 2 days of left flank pain with some left lower quadrant tenderness. His pain is relieved with analgesia. Point-of-care ultrasonography shows no hydronephrosis and no stone. How should the absence of hydronephrosis be interpreted?",
+      "options": ["It lowers the likelihood of an obstructing stone, so an alternate diagnosis should be considered", "It excludes a ureteral stone", "It confirms that the stone has passed", "It indicates a nonobstructing renal stone that needs urology referral", "It means the examination was technically inadequate"],
+      "answer": 0,
+      "explain": "In a patient with a moderate or less typical clinical picture, hydronephrosis supports stone and allows no further imaging, whereas its absence should raise concern for another cause; in this scenario a substantial minority of experts would obtain reduced-dose CT. Absent hydronephrosis does not exclude a stone, because obstruction may be early or partial, and it does not prove passage.",
+      "ref": "s10"
+    }
+  ]
+}

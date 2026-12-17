@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" width="860" height="620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ahv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<rect x="20" y="48" width="244" height="240" fill="#dbeafe" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="142.0" y="72.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Electron (β⁻, photoelectron)</text>
+<rect x="308" y="48" width="244" height="240" fill="#fee2e2" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="430.0" y="72.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Alpha particle</text>
+<rect x="596" y="48" width="244" height="240" fill="#d1fae5" stroke="none" stroke-width="1.5" rx="8"/>
+<text x="718.0" y="72.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Positron (β⁺)</text>
+<polyline points="40.0,160.0 70.0,158.0 95.0,168.0 118.0,160.0 140.0,172.0 155.0,190.0 172.0,182.0 185.0,200.0 205.0,196.0 215.0,180.0 232.0,188.0" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="55.0" cy="159.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="82.5" cy="163.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="106.5" cy="164.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="129.0" cy="166.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="147.5" cy="181.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="163.5" cy="186.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="178.5" cy="191.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="195.0" cy="198.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="210.0" cy="188.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="223.5" cy="184.0" r="2.2" stroke="#374151" fill="#374151" stroke-width="1"/>
+<line x1="26.0" y1="160.0" x2="40.0" y2="160.0" stroke="#2563eb" stroke-width="2.2"/>
+<polyline points="118.0,160.0 112.0,142.0 118.0,128.0" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="92.0" y="124.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">δ-ray</text>
+<polyline points="140.0,172.0 143.2,173.6 144.7,173.1 144.3,170.2 143.3,166.4 143.4,164.2 145.6,164.6 149.0,166.5 151.8,167.6 152.6,166.2 151.8,162.7 151.0,159.2 151.8,157.9 154.6,159.0 158.0,160.9 160.2,161.2 160.3,159.0 159.3,155.2 158.9,152.3 160.4,151.8 163.6,153.4 166.8,155.1 168.3,154.6 167.9,151.6 166.8,147.9 167.0,145.6 169.2,146.0 172.6,147.9 175.4,149.0 176.2,147.6 175.3,144.1 174.5,140.7 175.4,139.3 178.1,140.4 181.5,142.3 183.7,142.6 183.9,140.4 182.8,136.6 182.4,133.7 184.0,133.3 187.2,134.9 190.3,136.5 191.8,136.0 191.4,133.0 190.4,129.3 190.6,127.1 192.8,127.5 195.4,128.4 196.6,127.4 197.8,126.5 198.9,125.6 200.1,124.6 201.3,123.7 202.5,122.8 203.6,121.9 204.8,120.9 206.0,120.0" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" marker-end="url(#aha)"/>
+<text x="212.0" y="96.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">bremsstrahlung</text>
+<text x="212.0" y="112.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">x-ray</text>
+<text x="142.0" y="244.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Light: deflected at every collision</text>
+<text x="142.0" y="264.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Sparse ionization (low LET)</text>
+<line x1="324.0" y1="165.0" x2="338.0" y2="165.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="338.0" y1="165.0" x2="458.0" y2="165.0" stroke="#dc2626" stroke-width="3"/>
+<circle cx="338.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="341.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="344.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="347.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="350.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="353.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="356.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="359.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="362.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="365.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="368.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="371.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="374.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="377.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="380.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="383.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="386.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="389.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="392.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="395.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="398.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="401.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="404.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="407.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="410.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="413.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="416.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="419.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="422.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="425.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="428.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="431.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="434.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="437.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="440.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="443.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="446.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="449.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="452.0" cy="171.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<circle cx="455.0" cy="159.0" r="2.0" stroke="#374151" fill="#374151" stroke-width="1"/>
+<text x="466.0" y="170.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">stops</text>
+<text x="430.0" y="131.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">5 MeV α: ~40 µm in water</text>
+<text x="430.0" y="244.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Heavy: travels straight</text>
+<text x="430.0" y="264.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Dense ionization (high LET)</text>
+<circle cx="630.0" cy="150.0" r="9.0" stroke="#374151" fill="#ffffff" stroke-width="1.5"/>
+<text x="630.0" y="178.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">¹⁸F</text>
+<polyline points="639.0,150.0 658.0,142.0 674.0,156.0 690.0,146.0 702.0,158.0 718.0,152.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="718.0" cy="152.0" r="6.0" stroke="#059669" fill="#059669" stroke-width="1"/>
+<polyline points="724.1,146.9 727.4,148.4 728.9,147.8 728.3,144.8 727.2,141.1 727.4,138.9 729.7,139.3 733.2,141.2 735.9,142.0 736.5,140.5 735.5,136.9 734.7,133.5 735.7,132.4 738.6,133.6 742.1,135.3 744.1,135.3 743.9,132.8 742.7,129.0 742.4,126.3 744.3,126.2 747.7,127.9 750.8,129.2 751.9,128.2 751.1,124.9 750.1,121.3 750.6,119.5 753.2,120.3 756.7,122.1 759.1,122.7 759.4,120.7 758.3,117.0 757.7,113.9 761.2,115.8 762.4,114.8 763.5,113.8 764.7,112.8 765.8,111.9 767.0,110.9 768.1,109.9 769.3,108.9 770.5,108.0 771.6,107.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" marker-end="url(#ahv)"/>
+<polyline points="711.9,157.1 708.6,155.6 707.1,156.2 707.7,159.2 708.8,162.9 708.6,165.1 706.3,164.7 702.8,162.8 700.1,162.0 699.5,163.5 700.5,167.1 701.3,170.5 700.3,171.6 697.4,170.4 693.9,168.7 691.9,168.7 692.1,171.2 693.3,175.0 693.6,177.7 691.7,177.8 688.3,176.1 685.2,174.8 684.1,175.8 684.9,179.1 685.9,182.7 685.4,184.5 682.8,183.7 679.3,181.9 676.9,181.3 676.6,183.3 677.7,187.0 678.3,190.1 674.8,188.2 673.6,189.2 672.5,190.2 671.3,191.2 670.2,192.1 669.0,193.1 667.9,194.1 666.7,195.1 665.5,196.0 664.4,197.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" marker-end="url(#ahv)"/>
+<text x="761.6" y="97.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">511 keV</text>
+<text x="678.4" y="205.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">511 keV</text>
+<text x="718.0" y="224.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Annihilates at rest: two</text>
+<text x="718.0" y="244.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">511 keV photons ~180° apart</text>
+<text x="718.0" y="264.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Mean range ¹⁸F: 0.6 mm</text>
+<line x1="90.0" y1="550.0" x2="820.0" y2="550.0" stroke="#374151" stroke-width="2"/>
+<line x1="90.0" y1="550.0" x2="90.0" y2="334.0" stroke="#374151" stroke-width="2"/>
+<line x1="90.0" y1="550.0" x2="90.0" y2="555.0" stroke="#374151" stroke-width="2"/>
+<text x="90.0" y="570.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">0</text>
+<line x1="211.7" y1="550.0" x2="211.7" y2="555.0" stroke="#374151" stroke-width="2"/>
+<text x="211.7" y="570.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">3</text>
+<line x1="333.3" y1="550.0" x2="333.3" y2="555.0" stroke="#374151" stroke-width="2"/>
+<text x="333.3" y="570.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">6</text>
+<line x1="455.0" y1="550.0" x2="455.0" y2="555.0" stroke="#374151" stroke-width="2"/>
+<text x="455.0" y="570.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">9</text>
+<line x1="576.7" y1="550.0" x2="576.7" y2="555.0" stroke="#374151" stroke-width="2"/>
+<text x="576.7" y="570.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">12</text>
+<line x1="698.3" y1="550.0" x2="698.3" y2="555.0" stroke="#374151" stroke-width="2"/>
+<text x="698.3" y="570.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">15</text>
+<line x1="820.0" y1="550.0" x2="820.0" y2="555.0" stroke="#374151" stroke-width="2"/>
+<text x="820.0" y="570.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">18</text>
+<line x1="85.0" y1="550.0" x2="90.0" y2="550.0" stroke="#374151" stroke-width="2"/>
+<text x="81.0" y="555.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">0.0</text>
+<line x1="85.0" y1="450.0" x2="90.0" y2="450.0" stroke="#374151" stroke-width="2"/>
+<text x="81.0" y="455.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">0.5</text>
+<line x1="85.0" y1="350.0" x2="90.0" y2="350.0" stroke="#374151" stroke-width="2"/>
+<text x="81.0" y="355.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">1.0</text>
+<text x="455.0" y="588.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937">Depth in water (cm)</text>
+<text font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" transform="translate(36,445.0) rotate(-90)">Relative energy deposited</text>
+<polyline points="90.0,506.0 92.9,506.0 95.9,506.0 98.8,506.0 101.8,505.9 104.7,505.9 107.7,505.9 110.6,505.9 113.5,505.8 116.5,505.8 119.4,505.8 122.4,505.7 125.3,505.7 128.3,505.7 131.2,505.6 134.2,505.6 137.1,505.6 140.0,505.6 143.0,505.5 145.9,505.5 148.9,505.5 151.8,505.4 154.8,505.4 157.7,505.4 160.6,505.3 163.6,505.3 166.5,505.2 169.5,505.2 172.4,505.2 175.4,505.1 178.3,505.1 181.3,505.1 184.2,505.0 187.1,505.0 190.1,505.0 193.0,504.9 196.0,504.9 198.9,504.8 201.9,504.8 204.8,504.7 207.7,504.7 210.7,504.7 213.6,504.6 216.6,504.6 219.5,504.5 222.5,504.5 225.4,504.4 228.3,504.4 231.3,504.4 234.2,504.3 237.2,504.3 240.1,504.2 243.1,504.2 246.0,504.1 249.0,504.1 251.9,504.0 254.8,504.0 257.8,503.9 260.7,503.9 263.7,503.8 266.6,503.7 269.6,503.7 272.5,503.6 275.4,503.6 278.4,503.5 281.3,503.4 284.3,503.4 287.2,503.3 290.2,503.3 293.1,503.2 296.1,503.1 299.0,503.1 301.9,503.0 304.9,502.9 307.8,502.9 310.8,502.8 313.7,502.7 316.7,502.6 319.6,502.6 322.5,502.5 325.5,502.4 328.4,502.3 331.4,502.3 334.3,502.2 337.3,502.1 340.2,502.0 343.1,502.0 346.1,501.9 349.0,501.8 352.0,501.7 354.9,501.6 357.9,501.5 360.8,501.4 363.8,501.3 366.7,501.3 369.6,501.2 372.6,501.1 375.5,501.0 378.5,500.9 381.4,500.8 384.4,500.7 387.3,500.6 390.2,500.5 393.2,500.4 396.1,500.3 399.1,500.2 402.0,500.0 405.0,499.9 407.9,499.8 410.9,499.7 413.8,499.6 416.7,499.5 419.7,499.3 422.6,499.2 425.6,499.1 428.5,498.9 431.5,498.8 434.4,498.7 437.3,498.5 440.3,498.4 443.2,498.3 446.2,498.1 449.1,498.0 452.1,497.8 455.0,497.7 457.9,497.5 460.9,497.3 463.8,497.2 466.8,497.0 469.7,496.8 472.7,496.7 475.6,496.5 478.6,496.3 481.5,496.1 484.4,495.9 487.4,495.7 490.3,495.5 493.3,495.3 496.2,495.1 499.2,494.9 502.1,494.7 505.0,494.5 508.0,494.2 510.9,494.0 513.9,493.8 516.8,493.5 519.8,493.3 522.7,493.0 525.7,492.8 528.6,492.5 531.5,492.2 534.5,492.0 537.4,491.7 540.4,491.4 543.3,491.1 546.3,490.8 549.2,490.4 552.1,490.1 555.1,489.8 558.0,489.4 561.0,489.1 563.9,488.7 566.9,488.3 569.8,488.0 572.7,487.6 575.7,487.1 578.6,486.7 581.6,486.3 584.5,485.8 587.5,485.3 590.4,484.9 593.4,484.4 596.3,483.8 599.2,483.3 602.2,482.7 605.1,482.1 608.1,481.5 611.0,480.9 614.0,480.3 616.9,479.6 619.8,478.9 622.8,478.2 625.7,477.4 628.7,476.6 631.6,475.8 634.6,474.9 637.5,474.0 640.5,473.0 643.4,472.0 646.3,470.9 649.3,469.7 652.2,468.5 655.2,467.2 658.1,465.9 661.1,464.4 664.0,462.8 666.9,461.1 669.9,459.3 672.8,457.4 675.8,455.2 678.7,452.9 681.7,450.4 684.6,447.6 687.5,444.4 690.5,440.9 693.4,436.9 696.4,432.3 699.3,427.0 702.3,420.5 705.2,412.5 708.2,402.6 711.1,390.4 714.0,376.3 717.0,362.1 719.9,351.6 722.9,350.0 725.8,361.6 728.8,387.2 731.7,422.9 734.6,461.4 737.6,495.2 740.5,520.2 743.5,535.8 746.4,544.1 749.4,547.8 752.3,549.3 755.3,549.8 758.2,550.0 761.1,550.0 764.1,550.0 767.0,550.0 770.0,550.0 772.9,550.0 775.9,550.0 778.8,550.0 781.7,550.0 784.7,550.0 787.6,550.0 790.6,550.0 793.5,550.0" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="706.6" y="344.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#1f2937">Bragg peak</text>
+<text x="130.6" y="488.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">150 MeV protons: low, nearly flat entrance dose</text>
+<text x="755.1" y="490.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">no dose beyond</text>
+<text x="755.1" y="507.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">the range</text>
+<text x="96.0" y="326.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1f2937">Heavy charged particle: LET and dose rise as it slows</text>
+</svg>

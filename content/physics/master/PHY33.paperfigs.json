@@ -1,0 +1,6 @@
+[
+  { "file": "PHY33-p1", "pdf": "huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.pdf", "page": 4, "figure": "Figure 2", "panels": "b and c", "crop": [0.106, 0.327, 0.884, 0.512], "note": "stent-graft susceptibility: large void on gradient echo, much smaller on fast spin echo" },
+  { "file": "PHY33-p2", "pdf": "huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.pdf", "page": 9, "figure": "Figure 7", "panels": "a and b", "crop": [0.116, 0.063, 0.731, 0.372], "note": "3 T standing-wave (dielectric) shading in a patient with ascites" },
+  { "file": "PHY33-p3", "pdf": "huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.pdf", "page": 13, "figure": "Figure 12", "panels": "a and b", "crop": [0.119, 0.063, 0.851, 0.253], "note": "RF interference zipper, without and with" },
+  { "file": "PHY33-p4", "pdf": "noda-et-al-2022-primer-on-commonly-occurring-mri-artifacts-and-how-to-overcome-them - slides.pdf", "page": 16, "figure": "Hot Lips and Parallel Imaging Unfolding Errors slide", "panels": "A, B and C", "crop": [0.065, 0.336, 0.929, 0.789], "note": "parallel imaging unfolding errors in the abdomen and a 3D brain acquisition" }
+]

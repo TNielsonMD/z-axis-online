@@ -1,0 +1,110 @@
+{
+ "slot": "PL48",
+ "questions": [
+  {
+   "id": "PHY22-010",
+   "kind": "scenario",
+   "topic": "Localizer Radiograph",
+   "stem": "A patient lies on the table well below isocenter. A single PA localizer (tube below the table) is acquired and tube current modulation plans the scan from it. What is the likely result?",
+   "options": [
+    "The patient appears smaller, so mA, dose and noise all fall",
+    "The patient appears larger, so mA and dose rise and noise falls",
+    "Apparent size is unchanged because the localizer is corrected for magnification",
+    "Only the bow-tie filter selection changes; mA is unaffected"
+   ],
+   "answer": 1,
+   "explain": "The localizer is a divergent-beam projection. Lying low puts the patient nearer the tube under the table, so the PA image magnifies the body. Modulation reads the patient as larger and raises mA: more dose, less noise. With an AP localizer the same patient would look smaller and get too little mA.",
+   "ref": "s11-1-3-1"
+  },
+  {
+   "id": "PHY22-011",
+   "kind": "pitfall",
+   "topic": "Bow-Tie Filters",
+   "stem": "A large patient is scanned with the table set too high, so the body center sits well above isocenter. Considering the bow-tie filter alone, what is expected?",
+   "options": [
+    "Lower surface dose because the filter edges are thicker",
+    "No effect, because the bow-tie only matters for the scan field of view",
+    "Higher surface dose and higher noise, because the filter's thin center and thick edges no longer match the body",
+    "Lower noise because more photons reach the detector center"
+   ],
+   "answer": 2,
+   "explain": "The bow-tie is thin in the middle and thick at the edges, designed for a centered patient who is thick in the middle. Off center, thick anatomy sits under the thick edge (raising noise) while the near surface gets less filtered beam (raising skin dose). Centering is part of dose optimization.",
+   "ref": "s11-1-1-3"
+  },
+  {
+   "id": "PHY22-012",
+   "kind": "calculation",
+   "topic": "Collimation",
+   "stem": "Overbeaming on a scanner adds a penumbra of about 3 mm in total beyond the nominal beam width. With a 16 × 1.25 mm configuration, what fraction of the beam along z falls on active detector rows?",
+   "options": [
+    "About 57%",
+    "About 87%",
+    "About 93%",
+    "100%, because the penumbra is blocked by the postpatient grid"
+   ],
+   "answer": 1,
+   "explain": "The nominal beam width is 16 × 1.25 = 20 mm, so the irradiated width is about 23 mm and the z-efficiency is 20/23 ≈ 87%. A 4 mm beam would be only about 57% efficient and a 40 mm beam about 93%, which is why overbeaming wastes most with narrow beams. The antiscatter grid does not remove penumbra dose to the patient.",
+   "ref": "s11-1-1-4"
+  },
+  {
+   "id": "PHY22-015",
+   "kind": "concept",
+   "topic": "Detector Types",
+   "stem": "Compared with an energy-integrating scintillator detector, which property belongs to a photon-counting CT detector?",
+   "options": [
+    "It converts x-rays to light, read by a photodiode",
+    "It weights each photon by its energy, emphasizing high-energy photons",
+    "An energy threshold rejects electronic noise and photons are sorted into energy bins",
+    "It requires a separate dual-energy acquisition to produce spectral images"
+   ],
+   "answer": 2,
+   "explain": "Photon-counting detectors use a direct-conversion semiconductor (CdTe or silicon) that turns each photon into a pulse; a threshold removes electronic noise and pulses are binned by energy, so every scan is spectral. Light conversion and energy weighting describe the conventional integrating detector, which undervalues the low-energy photons that carry most contrast.",
+   "ref": "s11-1-1-5"
+  },
+  {
+   "id": "PHY22-022",
+   "kind": "calculation",
+   "topic": "Dual Source",
+   "stem": "A single-source and a dual-source scanner both rotate in 0.28 s. What are their approximate temporal resolutions for cardiac imaging?",
+   "options": [
+    "280 ms and 140 ms",
+    "140 ms and 70 ms",
+    "140 ms and 35 ms",
+    "70 ms and 70 ms"
+   ],
+   "answer": 1,
+   "explain": "A single-source scanner needs about half a rotation of data, so 0.28/2 = 140 ms. Two tube–detector pairs about 90° apart together collect that 180° in a quarter turn, so about 0.28/4 = 70 ms. A full rotation is not needed for one image.",
+   "ref": "s11-1-2-2"
+  },
+  {
+   "id": "PHY22-023",
+   "kind": "scenario",
+   "topic": "Cardiac Gating",
+   "stem": "A patient with atrial fibrillation at about 90 beats per minute needs coronary CT angiography and an assessment of left ventricular function across the cardiac cycle. Which acquisition is most appropriate?",
+   "options": [
+    "Prospective triggering at 70–75% of the R–R interval with no padding",
+    "High-pitch prospective helical acquisition in one heartbeat",
+    "Non-gated helical acquisition at pitch 1.5",
+    "Retrospective ECG gating with a low-pitch helix, using ECG-based tube current modulation where possible"
+   ],
+   "answer": 3,
+   "explain": "Retrospective gating keeps the tube on throughout a low-pitch helix, so images can be sorted to any phase: needed for function and for an irregular, fast rhythm. ECG-based modulation lowers mA outside the chosen phase to save dose. Prospective and high-pitch modes need a slow, regular rhythm and do not give the whole cycle.",
+   "ref": "s11-1-3-4"
+  },
+  {
+   "id": "PHY22-024",
+   "kind": "concept",
+   "topic": "Flying Focal Spot",
+   "stem": "A scanner has 64 physical detector rows of 0.6 mm and a z-flying focal spot. How many slices per rotation does it acquire, and why?",
+   "options": [
+    "128, because the focal spot shifts by half a row along z on alternate readings, doubling z sampling",
+    "64, because the focal spot motion only improves in-plane resolution",
+    "128, because the flying spot doubles the beam width",
+    "32, because the focal spot motion halves the usable rows"
+   ],
+   "answer": 0,
+   "explain": "A z-flying focal spot is deflected between two positions along z, half a row apart, on alternate readings. Each row then samples two overlapping positions, doubling the slices per rotation (64 rows → 128 slices) without widening the beam. This is why marketed slice counts can exceed the physical row count.",
+   "ref": "s11-1-1-2"
+  }
+ ]
+}

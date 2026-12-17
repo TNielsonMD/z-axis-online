@@ -1,0 +1,79 @@
+<!--title: Fluoroscopy modes: pulsed, high-level, cine and DSA-->
+<section><h2 id="s10-2">Driving the fluoroscope</h2>
+<p>Lessons 40 and 41 built the fluoroscope, and this lesson and the next two are about driving it. Nearly every control you touch (pulse rate, acquisition mode, table height, field size, image processing) moves patient dose and image quality together, and the exam asks which way each one goes. The dose metrics, regulations and staff protection that sit on top of these choices come afterwards (Lessons 45–47).</p>
+</section>
+
+<section><h2 id="s10-2-1">Operating modes</h2>
+<p>The modes form a ladder. At the bottom is low-dose live fluoroscopy, which you use to watch and steer. At the top are the recorded acquisitions (spot images, cine and digital subtraction angiography, DSA), whose frames carry far more dose so that they can be kept and studied (<a class="xref" href="#x-phy20-t1">Table 42.1</a>). One rule covers all of them: <strong>dose rate = dose per frame × frames per second</strong>, and the two factors are set separately. Many of the calculation questions are that equation with one factor changed.</p>
+
+<figure class="tbl" id="x-phy20-t1"><figcaption><b class="cap-label">Table 42.1.</b> <span class="cap-title">The operating modes compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Mode</th><th>Typical rate</th><th>Dose per frame</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>Continuous fluoroscopy</td><td>30 frames/s, tube always on</td><td>Low</td><td>Legacy units</td></tr>
+<tr><td>Pulsed fluoroscopy</td><td>30, 15, 7.5 pulses/s or lower</td><td>Low</td><td>Default live imaging</td></tr>
+<tr><td>High-level control</td><td>As fluoroscopy</td><td>Higher; rate capped at 176 mGy/min</td><td>Large patients, steep angles</td></tr>
+<tr><td>Spot image</td><td>Single frame</td><td>Much higher</td><td>Documentation</td></tr>
+<tr><td>Cine or serial run</td><td>About 2–30 frames/s</td><td>Much higher</td><td>Coronary angiography, runs</td></tr>
+<tr><td>DSA</td><td>A few frames/s, often variable</td><td>Highest: tens to hundreds × a fluoroscopy frame</td><td>Vascular anatomy</td></tr>
+<tr><td>Cone-beam CT</td><td>One rotation, hundreds of projections</td><td>Large total for one spin</td><td>3D anatomy, device position</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Rates are from AAPM Report 125, and the limit is from 21 CFR 1020.32. Cone-beam CT is covered in Lesson 43.</p></div>
+</figure>
+
+<h3 id="s10-2-1-1">Continuous fluoroscopy</h3>
+<p>In continuous mode the tube runs without interruption at a few mA, and the detector is read at video rate, classically 30 frames/s. Each frame integrates about 33 ms of exposure, so a beating heart or a moving catheter tip is blurred. This mode belongs to the image-intensifier era, and current units pulse by default. You need it mainly as the thing pulsed fluoroscopy is compared with.</p>
+
+<h3 id="s10-2-1-2">High-dose-rate fluoroscopy</h3>
+<p><strong>High-level control</strong>, or “boost”, lets the system exceed its normal ceiling when a large patient or a steep angle leaves the image too noisy. For fluoroscopes made since 19 May 1995, federal rules cap the air kerma rate at <strong>88 mGy/min (10 R/min)</strong> in normal mode and <strong>176 mGy/min (20 R/min)</strong> in high-level control. High-level control also needs a separate means of activation, continuous pressure on the switch and a continuous audible signal. The signal sounds for as long as boost is on, and the annoyance is deliberate.</p>
+<p>These limits apply only to live fluoroscopy. Modes that record images for later review, such as cine and DSA, are exempt. The rules therefore cap live fluoroscopy, which has the lowest dose per frame, and leave the recorded modes with the highest dose per frame alone, which is odd enough to be easy to remember. Boost doubles the permitted rate, so use it briefly and deliberately.</p>
+<p class="callout"><strong>What they ask.</strong> The limits are 88 mGy/min (10 R/min) in normal mode and 176 mGy/min (20 R/min) in high-level control, which needs special activation and a continuous audible signal. Cine and DSA are exempt, so a recorded run measured above 176 mGy/min is not a violation.</p>
+
+<h3 id="s10-2-1-3">Variable frame-rate pulsed fluoroscopy</h3>
+<p>In pulsed fluoroscopy the generator (or a grid-controlled tube) fires short pulses at a higher tube current, and the detector is read between pulses. A pulse typically lasts from a few milliseconds up to about 16 ms. Two benefits follow (<a class="xref" href="#x-phy20-d1">Figure 42.1</a>).</p>
+<p>The first is less motion blur. Blur depends on the <strong>pulse width</strong>, not on the interval between frames, so a 6 ms pulse freezes motion about five times better than a 33 ms continuous frame. For children, pulses under 10 ms are recommended, and no more than about 5 ms in small children.</p>
+<p>The second is less dose at lower rates. With the dose per pulse unchanged, the dose rate is proportional to the <strong>pulse rate</strong>, so going from 30 to 7.5 pulses/s cuts it to a quarter.</p>
+
+<figure class="fig" id="x-phy20-d1"><img src="/physics/img/PHY20-d1.svg" width="880" height="520" alt="Timing diagram comparing continuous fluoroscopy, pulsed fluoroscopy at 30 and 7.5 pulses per second, and a DSA run at 3 frames per second, with pulse height showing tube current"><figcaption><b class="cap-label">Figure 42.1.</b> <span class="cap-p"><strong>How each mode spends dose.</strong> Continuous fluoroscopy uses a low, steady tube current. Pulsed fluoroscopy puts a similar dose per frame into short pulses that freeze motion, and fewer pulses mean less dose. A DSA frame uses so much more tube current × time that its bar runs off the scale. The drawing is schematic.</span></figcaption></figure>
+
+<p>The catch is perception. The eye blends successive frames, so at low pulse rates the image looks noisier and motion looks jerky, and many programs raise the dose per pulse when the rate drops. Take a display that reads 20 mGy/min at 15 pulses/s. At 7.5 pulses/s with the same dose per pulse it reads 10 mGy/min. If the program adds 40% per pulse it reads 14 mGy/min, which is a 30% saving rather than 50%. An AAPM task group even found a system whose lower pulse-rate programs gave <em>higher</em> dose rates. Read the displayed rate instead of trusting the label on the button.</p>
+<p class="callout"><strong>What they ask.</strong> Pulse width controls motion blur, and pulse rate controls dose. Dose rate = dose per pulse × pulse rate, so halving the rate halves the dose only if the dose per pulse is unchanged. When a question describes blurred heart borders, the answer is a shorter pulse, not a lower pulse rate.</p>
+
+<h3 id="s10-2-1-4">Digital spot images</h3>
+<p>A <strong>spot image</strong>, also called a photospot, is a single recorded frame made at a much higher detector dose than a fluoroscopy frame, so it is far less noisy. It replaced the spot film and the 100 mm photospot camera that photographed an image intensifier's output. Spot images document barium studies and cystograms, but each one costs the dose of many fluoroscopy frames. When a noisier image will do, a stored fluoroscopy frame costs nothing extra (Lesson 43).</p>
+
+<h3 id="s10-2-1-5">Digital cine and runs</h3>
+<p>A <strong>run</strong>, or serial acquisition, records a sequence of high-dose frames. In the cardiac lab it is called <strong>cine</strong>. One published example program starts cine at 30 frames/s, DSA at 4 frames/s and serial runs at 2 frames/s, and many adult cardiac labs now use 15 frames/s. Here both factors of the equation are high, the dose per frame and the frame rate, so a few seconds of cine can equal minutes of fluoroscopy. When you are asked which mode has the highest air kerma rate, the answer is cine or a digital run.</p>
+</section>
+
+<section><h2 id="s10-2-1-6">Digital subtraction angiography</h2>
+<p>DSA removes everything that does not change between images. The system acquires a <strong>mask</strong> before contrast arrives, then a run of contrast frames, and subtracts the mask from each one. Four things about it are tested: the subtraction is logarithmic, the beam must not change, motion spoils it, and it is expensive in dose.</p>
+<p><strong>The subtraction is done on the logarithm of the image.</strong> Transmission through tissue and an iodinated vessel is I = I<sub>0</sub>e<sup>−(μ<sub>t</sub>x<sub>t</sub> + μ<sub>I</sub>x<sub>I</sub>)</sup>. Taking logarithms turns that product into a sum, so ln(mask) − ln(contrast) = μ<sub>I</sub>x<sub>I</sub>. The iodine signal then no longer depends on the bone or soft tissue in front of the vessel. Subtracting the raw signals would make a vessel behind bone look much fainter than the same vessel over soft tissue (<a class="xref" href="#x-phy20-d2">Figure 42.2</a>). Taking logarithms does not reduce noise, and it does not correct for motion.</p>
+
+<figure class="fig" id="x-phy20-d2"><img src="/physics/img/PHY20-d2.svg" width="880" height="570" alt="Three graphs: transmitted signal profiles of mask and contrast frames across bone and soft tissue, the result of linear subtraction with unequal vessel signals, and the result of logarithmic subtraction with equal vessel signals"><figcaption><b class="cap-label">Figure 42.2.</b> <span class="cap-p"><strong>Why DSA subtracts logarithms.</strong> Two vessels hold the same iodine, one over soft tissue and one behind bone that transmits e<sup>−1.5</sup> as much. Linear subtraction (B) leaves the second vessel 4.5 times fainter, whereas logarithmic subtraction (C) gives both the iodine's own μx. The values are illustrative.</span></figcaption></figure>
+
+<p><strong>The mask and the contrast frames must use the same beam.</strong> A change in kV or filtration between them changes how bone and soft tissue attenuate, so they no longer cancel and residual anatomy is left in the subtracted image. Logarithmic subtraction removes the dependence on tissue thickness, not the dependence on beam quality. DSA programs therefore lock the technique for the run.</p>
+<p><strong>Motion spoils the subtraction.</strong> Breathing, swallowing or bowel gas moving between the mask and the contrast frames misaligns edges and leaves bright and dark fringes, which is called <strong>misregistration</strong>. The remedies before the run are coaching and breath-holding. The remedies afterwards are <strong>pixel shifting</strong> (sliding the mask to realign it) and <strong>remasking</strong> (choosing a different pre-contrast frame).</p>
+<p><strong>DSA frames are expensive.</strong> Subtraction roughly doubles the noise variance, because the result carries the noise of both images, so DSA frames are acquired at very high dose. In a head-phantom comparison, DSA entrance dose was 0.74–2.8 mGy per frame, against fluoroscopy at 44–172 µGy/s and 6.3–15 pulses/s, which is roughly 3–27 µGy per fluoroscopy frame. One DSA frame therefore costs tens to hundreds of fluoroscopy frames.</p>
+<p>The arithmetic is worth doing once, because it comes back as a calculation question. A 10 s run at 3 frames/s is 30 frames. At 1.5 mGy each the entrance air kerma is 45 mGy, which equals 7.5 minutes of fluoroscopy at 6 mGy/min. During the run the rate is 4.5 mGy/s, or 270 mGy/min. That is above the 176 mGy/min fluoroscopy ceiling, and it is legal only because recorded modes are exempt. The main ways to spend less are lower frame rates, variable frame-rate programs (fast for arteries, slow for veins) and stopping the run once the question is answered.</p>
+<p class="callout"><strong>What they ask.</strong> DSA uses logarithmic subtraction of a mask made at the same kV and filtration, which makes the iodine signal independent of the tissue over the vessel. Motion causes misregistration, which is fixed by pixel shifting or remasking. DSA has the highest dose per frame of any mode.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A stepping-table <strong>bolus chase</strong> follows one injection down the legs. Carbon dioxide can replace iodine below the diaphragm, but its negative contrast is weak and needs DSA.</p>
+</section>
+
+<section><h2 id="pl42-key">If you remember nothing else</h2>
+<ul>
+<li>Dose rate equals dose per frame × frame rate, and the two factors are set separately.</li>
+<li>Pulse width sets motion blur, whereas pulse rate sets dose, and only in proportion if the dose per pulse is held constant.</li>
+<li>For fluoroscopes made since 1995 the limits are 88 mGy/min (10 R/min) in normal mode and 176 mGy/min (20 R/min) in high-level control, which needs special activation and a continuous audible signal.</li>
+<li>Recorded modes such as cine and DSA are exempt from those limits and have the highest air kerma rates.</li>
+<li>DSA subtracts the logarithms of a mask and contrast frames made at the same kV and filtration, so the iodine signal does not depend on the tissue over the vessel.</li>
+<li>Motion between the mask and the contrast frames causes misregistration, which is corrected by pixel shifting or remasking.</li>
+<li>One DSA frame costs tens to hundreds of fluoroscopy frames, partly because subtraction roughly doubles the noise variance.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl42-refs">Sources</h2>
+<ol>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.32, Fluoroscopic equipment. https://www.ecfr.gov/current/title-21/section-1020.32</li>
+<li>Lin PJP, Rauch P, Balter S, et al. Functionality and operation of fluoroscopic automatic brightness control/automatic dose rate control logic in modern cardiovascular and interventional angiography systems. AAPM Report No. 125 (Task Group 125). College Park, MD: American Association of Physicists in Medicine; 2012. https://www.aapm.org/pubs/reports/RPT_125.pdf</li>
+<li>Strauss KJ. Pediatric interventional radiography equipment: safety considerations. Pediatr Radiol 2006;36(Suppl 2):126–135. doi:10.1007/s00247-006-0220-4</li>
+<li>Geleijns J, Overvelde ML, Zweers D, Mourik JE. Multicentre comparison of patient and detector dose for X-ray-guided embolisations of arteriovenous malformations in the brain. Radiat Prot Dosimetry 2016;169(1–4):217–220. doi:10.1093/rpd/ncw050</li>
+</ol></section>

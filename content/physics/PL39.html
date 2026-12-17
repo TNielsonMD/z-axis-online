@@ -1,0 +1,112 @@
+<!--title: Mammography: DBT artifacts, glandular dose and MQSA-->
+<section><h2 id="s9-3-2">Machine artifacts</h2>
+<p>This lesson finishes the artifact list from Lesson 38 and then turns to dose and regulation, where the exam asks for the numbers directly.</p>
+<p>A grid that fails to move, or a digital breast tomosynthesis (DBT) unit that fails to retract its grid, shows lines or a honeycomb. Misaligned paddles or collimators appear at the chest wall or cut it off, and debris and filter defects appear as fixed shapes.</p>
+<p>Tomosynthesis adds two geometry artifacts. The first is <strong>blurring–ripple</strong>. A dense object such as a biopsy clip is back-projected along every ray that crossed it. In its own slice the contributions coincide. In other slices they land at different points along the direction of tube travel, first as a smear and then, farther away, as separate faint copies (<a class="xref" href="#x-phy18-d3">Figure 39.1</a>, <a class="xref" href="#x-phy18-p1">Figure 39.2</a>). The copies are <strong>equal in number to the projections, N, and each has about 1/N of the object's contrast</strong>. More projections, iterative reconstruction and metal-reduction software reduce the artifact. On synthesized 2D it appears as streaks or dark halos beside metal.</p>
+<figure class="fig" id="x-phy18-d3"><img src="/physics/img/PHY18-d3.svg" width="880" height="560" alt="Diagram of nine tube positions whose rays cross at a clip; on a nearby slice the rays land close together and on a distant slice they form a widely spaced row of nine dots, with sketches of how each slice looks"><figcaption><b class="cap-label">Figure 39.1.</b> <span class="cap-p"><strong>Where the ripple artifact comes from.</strong> The rays meet in the clip's slice, spread slightly in a nearby slice and separate into N faint copies farther away.</span></figcaption></figure>
+<figure class="fig" id="x-phy18-p1"><img src="/api/img?k=phys/PHY18-p1.webp" width="1000" height="312" alt="Three images of a biopsy clip: a synthesized 2D view with a streak, a DBT slice near the clip with a blurred widened clip, and a distant slice with a ladder of faint copies"><figcaption><b class="cap-label">Figure 39.2.</b> <span class="cap-p"><strong>Ripple artifact from a biopsy clip.</strong> There is a streak on synthesized 2D (left), a widened clip on a nearby slice, and faint copies on a distant slice (right). <span class="cap-src">Source: Tirada N et al, RadioGraphics 2019, Figure 4.</span></span></figcaption></figure>
+<p>The second is <strong>truncation</strong>. The detector is finite and the tube swings sideways, so peripheral tissue is seen by some projections and not by others. Structures outside the reconstructed volume, such as the shoulder on a mediolateral oblique (MLO) view, still attenuate the oblique rays. They leave stair-step lines on the slices and a bright line on synthesized 2D (<a class="xref" href="#x-phy18-p2">Figure 39.3</a>). Tissue seen only by wide-angle rays gives bright edges.</p>
+<figure class="fig" id="x-phy18-p2"><img src="/api/img?k=phys/PHY18-p2.webp" width="870" height="794" alt="DBT slice and synthesized 2D image of the upper breast with insets showing curved stair-step lines from the shoulder and a bright horizontal line marked by arrows"><figcaption><b class="cap-label">Figure 39.3.</b> <span class="cap-p"><strong>Truncation (stair-step) artifact.</strong> The shoulder gives stepped lines on the DBT slice (left inset) and a bright line on synthesized 2D (right, arrows). <span class="cap-src">Source: Tirada N et al, RadioGraphics 2019, Figure 8.</span></span></figcaption></figure>
+</section>
+
+<section><h2 id="s9-3-3">Patient artifacts</h2>
+<p><strong>Motion</strong> matters most, because it erases the detail that defines calcifications. Anything that lengthens the exposure raises the risk: thick dense breasts, magnification, step-and-shoot DBT and combination exams. Firm compression is the defense. On DBT, motion is easy to miss because the slices already contain out-of-plane blur, which hides the added blur. Look for wavy blurring at the skin line, axilla and inframammary fold, and scroll the projections in cine. In a combination exam one image may be blurred and the other sharp (<a class="xref" href="#x-phy18-p3">Figure 39.4</a>).</p>
+<figure class="fig" id="x-phy18-p3"><img src="/api/img?k=phys/PHY18-p3.webp" width="864" height="846" alt="Digital mammogram with a magnified inset showing blurred tissue next to a sharp synthesized 2D image of the same breast"><figcaption><b class="cap-label">Figure 39.4.</b> <span class="cap-p"><strong>Motion on a combination exam.</strong> The acquired 2D image (left, with inset) is blurred by motion, and the synthesized 2D image (right) is sharp. <span class="cap-src">Source: Tirada N et al, RadioGraphics 2019, Figure 11.</span></span></figcaption></figure>
+<p><strong>Positioning</strong> errors leave tissue out (a short pectoralis, a chest wall not pulled forward) or add structures: skin folds, chin, hair, shoulder, the other breast. Antiperspirant, powder and creams contain metal salts that mimic axillary or skin calcifications. The answer is to clean the skin and repeat the views, not to biopsy the deodorant.</p>
+</section>
+
+<section><h2 id="s9-3-4">Processing artifacts</h2>
+<p>Edge enhancement (unsharp masking) boosts fine detail. Beside an implant, clip or large mass its overshoot draws a dark <strong>halo</strong>, and it can sharpen the border of an ill-defined mass so that it looks benign. Synthesized 2D can create pseudocalcifications and lose amorphous ones. Processing that changes between the current and prior exams can mimic a change in density. Lossy compression discards high-frequency detail first, which is exactly the detail that shows calcifications, and it causes blocking at high ratios. That is why it is barred from interpretation (Lesson 38).</p>
+</section>
+
+<section><h2 id="s9-4">Dose, quality and regulation</h2>
+<p>The Mammography Quality Standards Act (MQSA) regulates dose, equipment, people and outcomes.</p>
+
+<h3 id="s9-4-1">Radiation dose</h3>
+<p>The quantity you can measure is the <strong>incident (entrance) air kerma</strong>, K: the air kerma at the plane of the breast's upper surface, measured in air without backscatter. It says little about risk, because the soft beam loses most of its intensity in the breast, so entrance air kerma is several times the glandular dose.</p>
+
+<h4 id="s9-4-1-2">Glandular dose</h4>
+<p>The tissue at risk is fibroglandular, so mammography reports the <strong>average (mean) glandular dose</strong> (AGD), calculated from K with Monte Carlo factors:</p>
+<p>AGD = K × g × c × s</p>
+<p>The factor g converts K to glandular dose for a 50% glandular breast of a given thickness and half-value layer (HVL), c corrects for other glandularity, and s corrects for the target/filter spectrum. Other protocols use a single equivalent factor, DgN. The value of g is well below 1, roughly 0.2–0.3 for a 4–5 cm breast at typical HVLs, and it rises with HVL and falls with thickness. For example, K = 6 mGy with g × c × s = 0.25 gives an AGD of 1.5 mGy.</p>
+<p>Typical digital values are about 1.2–1.8 mGy per view. A four-view screen at 1.5 mGy per view gives each breast about 3 mGy. With the breast tissue weighting factor of 0.12, the effective dose is ≈ 0.12 × 3 ≈ 0.36 mSv, consistent with the 0.4 mSv usually quoted. The 3 mGy is the organ dose averaged over both breasts, so the two breasts are not added together.</p>
+
+<h4 id="s9-4-1-3">The MQSA limit</h4>
+<p>MQSA sets one dose limit. The AGD for a single craniocaudal (CC) view of an FDA-accepted phantom simulating a standard breast (4.2 cm compressed, average density), at the clinical technique for such a breast, must not exceed <strong>3.0 mGy (0.3 rad)</strong>. The ACR applies 3.0 mGy to both 2D and DBT. The physicist checks it annually and at every equipment evaluation, and a failure must be corrected before further patients.</p>
+<p class="callout"><strong>What they ask.</strong> The 3.0 mGy limit applies to the machine's technique for a reference breast, not to any patient. An 8 cm dense breast may properly receive more than 3 mGy per view.</p>
+
+<h3 id="s9-4-2">What changes patient dose</h3>
+<h4 id="s9-4-2-1">Beam quality</h4>
+<p>Mammographic HVLs are a few tenths of a millimeter of aluminum. The FDA's minimum is numerically kVp/100 in mm Al (0.30 mm at 30 kV, 0.25 mm at 25 kV), which excludes useless soft photons. A harder beam needs less entrance air kerma for the same detector signal and has a larger g. The net AGD is lower, at some cost in subject contrast.</p>
+
+<h4 id="s9-4-2-2">AEC, kV and target/filter</h4>
+<p>The automatic exposure control (AEC) ends each exposure at a target detector signal, so it sets the mAs and the dose. Under AEC, raising the kV lowers dose because more photons reach the detector, and tungsten targets with rhodium or silver filters do the same for thick breasts. A misplaced sensor or a high target signal raises dose without gain, and the opposite error gives a noisy underexposed image. Output must also be reproducible (the screen-film rule is a coefficient of variation ≤ 0.05).</p>
+
+<h4 id="s9-4-2-3">Thickness and density</h4>
+<p>Thickness dominates. Breast tissue attenuates about half the beam per centimeter near 20 keV (μ ≈ 0.7 cm<sup>−1</sup>, Lesson 37), so at fixed kV each extra centimeter roughly doubles the entrance air kerma needed. Compressing a 6 cm breast to 5 cm therefore roughly halves the entrance air kerma at the same kV. The AEC raises the kV for thick breasts, so AGD climbs more slowly, but a thick breast can still receive several times the dose of a thin one. Dense breasts need more exposure and usually receive a higher AGD, and density affects 2D dose more than DBT dose.</p>
+
+<h4 id="s9-4-2-4">Tomosynthesis dose</h4>
+<p>DBT spreads a dose similar to one 2D view across all of its projections. Per view it is equal to or modestly above digital 2D, and one clinical comparison found about 25–30% more. <strong>Combination mode</strong> (acquired 2D plus DBT in the same compression) roughly doubles the dose, by a factor of about 2.25 in one review. Replacing the acquired 2D with <strong>synthesized 2D</strong> cut that by about 45%, which removes most of the increase. All of these remain below 3.0 mGy on the phantom.</p>
+
+<h3 id="s9-4-3">Quality management</h3>
+<p>The MQSA quality assurance (QA) program covers more than equipment. It requires equipment quality control (QC) with corrective action, and a <strong>medical outcomes audit</strong> at least every 12 months, with recall rate, cancer detection rate and positive predictive value for each radiologist and for the facility. It also requires clinical image review with corrective action (checked under the FDA's EQUIP program since 2017), records, a complaint process and infection control. Reports must reach the referring provider, and a lay summary must reach the patient, within 30 days. For Suspicious or Highly Suggestive of Malignancy assessments the deadline is 7 days.</p>
+
+<h3 id="s9-4-4">Phantom and quality control</h3>
+<p>The ACR digital mammography phantom simulates a 4.2 cm compressed breast of average density and holds six each of nylon fibers (spicules), speck groups (calcifications) and masses. Passing needs at least <strong>2.0 fibers, 3.0 speck groups and 2.0 masses</strong> with no significant artifacts. Each threshold must be met, so a score of 3.0 fibers, 2.5 speck groups and 2.5 masses fails. For DBT a single 1 mm reconstructed slice in which the objects are best seen is scored (slabs are not accepted), with the same thresholds. The older small ACR phantom, still accepted, needs 4, 3 and 3.</p>
+<p>Digital units follow the manufacturer's QC program or the ACR Digital Mammography QC Manual, which the FDA accepts as an alternative for both 2D and DBT. Manufacturers' DBT programs add tests such as geometry calibration, volume coverage and z-resolution. A failed phantom, dose, compression or manufacturer digital test must be fixed before further patients, and other failures within 30 days. <a class="xref" href="#x-phy18-t2">Table 39.1</a> lists the numbers worth knowing.</p>
+<figure class="tbl" id="x-phy18-t2"><figcaption><b class="cap-label">Table 39.1.</b> <span class="cap-title">Mammography QC and regulatory numbers</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Item</th><th>Requirement</th><th>Who, how often</th></tr></thead>
+<tbody>
+<tr><td>AGD, standard phantom</td><td>≤ 3.0 mGy per CC view</td><td>Physicist, annual and MEE</td></tr>
+<tr><td>ACR DM phantom</td><td>≥ 2.0 fibers, 3.0 specks, 2.0 masses</td><td>Technologist weekly; physicist annual</td></tr>
+<tr><td>Compression force</td><td>≥ 111 N (25 lb); power drive ≤ 200 N (45 lb)</td><td>Technologist, semiannual</td></tr>
+<tr><td>Monitors, visual checklist, thickness indicator</td><td>Vendor or ACR criteria</td><td>Technologist, monthly</td></tr>
+<tr><td>Facility QC review</td><td>All QC records</td><td>Technologist, quarterly</td></tr>
+<tr><td>Minimum HVL</td><td>kVp/100 mm Al</td><td>Physicist</td></tr>
+<tr><td>X-ray field beyond receptor</td><td>≤ 2% of SID</td><td>Physicist</td></tr>
+<tr><td>Equipment evaluation (MEE)</td><td>New, converted or repaired unit, before use</td><td>Physicist; report in 30 days</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>From 21 CFR 900.12 and ACR accreditation pages. Vendor programs may differ.</p></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> The technologist images the phantom weekly and tests compression semiannually. The compression force must reach at least 111 N (25 lb), and the power drive must stop at no more than 200 N (45 lb), so 111 N is the minimum and not the maximum.</p>
+
+<h3 id="s9-4-5">Regulation and responsibility</h3>
+<h4 id="s9-4-5-1">MQSA, FDA and accreditation</h4>
+<p>Under MQSA (1992) the FDA writes the rules (21 CFR 900), approves accreditation bodies, certifies facilities and inspects each one at least yearly (<a class="xref" href="#x-phy18-d4">Figure 39.5</a>). A full certificate lasts 3 years and requires accreditation, which reviews phantom images, clinical images, dose and personnel for each unit. In 2026 the accreditation bodies are the <strong>ACR and the State of Arkansas</strong>, which is not a typo. Illinois, Iowa, South Carolina and Texas certify facilities in their own states.</p>
+<figure class="fig" id="x-phy18-d4"><img src="/physics/img/PHY18-d4.svg" width="880" height="600" alt="Block diagram of FDA approving accreditation bodies and delegating to certifying states, which accredit, certify and inspect a facility whose lead interpreting physician, interpreting physicians, QC technologist and medical physicist have listed duties"><figcaption><b class="cap-label">Figure 39.5.</b> <span class="cap-p"><strong>Who does what under MQSA.</strong> The FDA sets standards, approves accreditation bodies, and certifies and inspects facilities, directly or through certifying states.</span></figcaption></figure>
+<p class="lowyield"><strong>Low-yield, read once.</strong> DBT was first allowed through an FDA certificate extension, and since April 2018 the accreditation bodies accredit it like 2D. The 2023 amendments, enforced from 10 September 2024, added density notification, 7-day reporting of suspicious findings, required audit metrics and an explicit clinical image quality standard.</p>
+
+<h4 id="s9-4-5-2">Who is responsible for what</h4>
+<p>The <strong>lead interpreting physician</strong> carries general responsibility for the whole QA program, and no one else may keep a QA task unless that physician judges them qualified. Every <strong>interpreting physician</strong> must follow corrective action for poor images and take part in the outcomes audit. The <strong>QC technologist</strong> owns every QC task not assigned to the physician or physicist. The <strong>medical physicist</strong> performs the annual survey and equipment evaluations, reports within 30 days and oversees equipment QC.</p>
+<p>To stay qualified, radiologists read 960 exams per 24 months, technologists perform 200, and physicists survey 2 facilities and 6 units. Each needs 15 continuing credits per 36 months and 8 hours of training before using a new modality such as DBT.</p>
+
+<h4 id="s9-4-5-3">Protecting patients and staff</h4>
+<p>Patient protection is mainly good technique and no repeats. Thyroid shields are not recommended: they can enter the field and force a repeat, and AAPM cites measured thyroid doses of about 0.04 mGy for a screening exam. Fetal dose from a two-view exam is about 0.001–0.01 mGy, so pregnancy is not a contraindication. AAPM reserves a lap apron for a patient who is or may be pregnant, or who asks for one. Staff protection is simple because low-kV scatter is easily stopped: the technologist stands behind the control barrier, and the receptor support absorbs the primary beam.</p>
+</section>
+
+<section><h2 id="pl39-key">If you remember nothing else</h2>
+<ul>
+<li>DBT ripple is N faint copies of a dense object along the sweep, and truncation gives stair-steps and bright edges.</li>
+<li>AGD = K × g × c × s, and typical digital values are about 1.2–1.8 mGy per view.</li>
+<li>The MQSA limit is 3.0 mGy per CC view of the 4.2 cm phantom, and it is not a patient limit.</li>
+<li>Each extra centimeter of breast roughly doubles the entrance air kerma at fixed kV.</li>
+<li>Combination mode roughly doubles dose, and synthesized 2D cuts that by about 45%.</li>
+<li>The ACR phantom needs 2.0 fibers, 3.0 speck groups and 2.0 masses, and it is imaged weekly.</li>
+<li>The accreditation bodies are the ACR and Arkansas, and the lead interpreting physician is responsible for the QA program.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl39-refs">Sources</h2>
+<ol>
+<li>Tirada N, Li G, Dreizin D, et al. Digital breast tomosynthesis: physics, artifacts, and quality control considerations. RadioGraphics 2019;39(2):413–426. doi:10.1148/rg.2019180046</li>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Imaging Informatics in Medicine. ACR–AAPM–SIIM Practice Parameter for Determinants of Image Quality in Mammography (revised 2022). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=140</li>
+<li>Dance DR, Skinner CL, Young KC, Beckett JR, Kotre CJ. Additional factors for the estimation of mean glandular breast dose using the UK mammography dosimetry protocol. Phys Med Biol 2000;45(11):3225–3240. doi:10.1088/0031-9155/45/11/308</li>
+<li>Teoh KC, Manan HA, Mohd Norsuddin N, Rizuana IH. Comparison of mean glandular dose between full-field digital mammography and digital breast tomosynthesis. Healthcare (Basel) 2021;9(12):1758. doi:10.3390/healthcare9121758</li>
+<li>U.S. Food and Drug Administration. 21 CFR 900.12, Quality standards (Mammography Quality Standards Act regulations), current text. https://www.ecfr.gov/current/title-21/section-900.12</li>
+<li>American College of Radiology. Phantom testing: mammography (accreditation support, revised 2026). https://accreditationsupport.acr.org/support/solutions/articles/11000065938-phantom-testing-mammography</li>
+<li>U.S. Food and Drug Administration. Important information: final rule to amend the Mammography Quality Standards Act (MQSA) regulations (published 10 March 2023, effective 10 September 2024). https://www.fda.gov/radiation-emitting-products/mammography-quality-standards-act-mqsa-and-mqsa-program/important-information-final-rule-amend-mammography-quality-standards-act-mqsa</li>
+<li>American College of Radiology. Quality control: mammography (accreditation support) and Digital Mammography QC Manual FAQs (2024). https://accreditationsupport.acr.org/support/solutions/articles/11000056196-quality-control-mammography</li>
+<li>U.S. Food and Drug Administration. MQSA facility accreditation and certification. https://www.fda.gov/radiation-emitting-products/mammography-quality-standards-act-mqsa-and-mqsa-program/facility-accreditation-and-certification</li>
+<li>U.S. Food and Drug Administration. MQSA Insights: DBT accreditation, it's here (archived copy). https://public4.pagefreezer.com/content/FDA/08-02-2022T03:01/https:/www.fda.gov/radiation-emitting-products/mqsa-insights/dbt-accreditation-its-here</li>
+<li>American Association of Physicists in Medicine. AAPM response in regards to the use of lead aprons and thyroid shields in mammography (14 April 2011). https://w3.aapm.org/media/releases/LeadApronsMammographyResponse.php</li>
+<li>Tirada N, Dreizin D, Khati NJ, Akin EA, Zeman RK. Imaging pregnant and lactating patients. RadioGraphics 2015;35(6):1751–1765. doi:10.1148/rg.2015150031</li>
+</ol></section>

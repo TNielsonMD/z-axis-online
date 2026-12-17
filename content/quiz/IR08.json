@@ -1,0 +1,107 @@
+{
+  "slot": "IR08",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 75-year-old man with a history of PE stopped anticoagulation because of lower GI bleeding and now has right thigh pain. Longitudinal color Doppler ultrasound of the superficial femoral vein is shown. What does the arrow indicate?",
+      "image": { "src": "9168300/JCIS-12-26-g001.webp", "crop": [0.503, 0, 1, 1], "alt": "Longitudinal color Doppler ultrasound of the thigh" },
+      "options": ["Intraluminal thrombus without flow", "Color aliasing artifact", "Normal venous valve leaflet", "Calcified arterial plaque", "Mirror-image artifact"],
+      "answer": 0,
+      "explain": "Color fills only part of the vein, and the arrow marks a hypoechoic region with no flow within the lumen: thrombus. Together with partial compressibility on grayscale imaging, this is acute DVT. Aliasing produces mixed colors within flowing blood rather than a color void, and a valve leaflet is a thin mobile line at a sinus, not a filling defect.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 51-year-old man has longstanding right leg swelling and pain. A contrast venogram of the right thigh and pelvis is shown. What do the arrows indicate?",
+      "image": { "src": "9168300/JCIS-12-26-g002.webp", "crop": [0, 0.424, 0.34, 1], "alt": "Digital subtraction contrast venogram of the right thigh" },
+      "options": ["Collateral veins bypassing a chronic occlusion", "Contrast extravasation from venous rupture", "Arteriovenous fistula", "Normal duplicated femoral vein", "Lymphatic opacification"],
+      "answer": 0,
+      "explain": "Multiple small tortuous channels run around a femoral and iliac segment that fails to opacify normally: collateral veins bypassing a chronic thrombotic occlusion. Collaterals, recanalization, and wall thickening all point to chronic disease. A duplicated femoral vein is a smooth parallel channel of similar caliber, not a network of small tortuous vessels.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 66-year-old man with metastatic prostate cancer, prior DVT, and an iliac vein stent has worsening right leg swelling. Intravascular ultrasound (IVUS) of the femoral vein is shown. How is the material around the catheter best classified?",
+      "image": { "src": "9168300/JCIS-12-26-g003.webp", "crop": [0.21, 0, 0.53, 1], "alt": "Intravascular ultrasound image of a femoral vein" },
+      "options": ["Chronic organized thrombus", "Acute thrombus", "Tumor thrombus", "Normal venous wall", "Venous valve leaflets"],
+      "answer": 0,
+      "explain": "The lumen is filled with bright, echogenic material adherent to the wall, typical of chronic fibrin-rich thrombus on IVUS. Acute thrombus is rich in red cells and is often nearly anechoic, so it can be hard to see on IVUS. IVUS also detects treatable iliofemoral stenosis better than venography.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 16-year-old male soccer goalkeeper has 3 days of right arm pain and swelling that worsens when he raises his arm. Ultrasound shows axillary vein thrombus. A right upper extremity venogram is shown. What is the most likely diagnosis?",
+      "image": { "src": "9168300/JCIS-12-26-g007.webp", "crop": [0, 0, 0.61, 1], "alt": "Contrast venogram of the right upper extremity and chest" },
+      "options": ["Paget-Schroetter syndrome", "Catheter-associated venous thrombosis", "Malignant superior vena cava syndrome", "Subclavian artery aneurysm", "Primary lymphedema"],
+      "answer": 0,
+      "explain": "Extensive axillosubclavian thrombosis with collaterals in a young athlete who repeatedly abducts the arm is effort thrombosis (Paget-Schroetter syndrome). The subclavian vein is repeatedly compressed in the costoclavicular space between the clavicle and first rib. Catheter-related thrombosis needs a line, and SVC syndrome involves the central veins and causes bilateral upper body and facial swelling.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 62-year-old woman on anticoagulation for acute DVT develops sepsis with disseminated intravascular coagulation and active bleeding, so anticoagulation is stopped. The device shown (arrow) is placed. Two weeks later the bleeding has stopped and her platelets have recovered. What is the most appropriate plan?",
+      "image": { "src": "9168300/JCIS-12-26-g010.webp", "crop": [0.5, 0, 1, 1], "alt": "Frontal fluoroscopic image of the abdomen" },
+      "options": ["Resume anticoagulation and plan device retrieval", "Leave the device permanently without anticoagulation", "Add a second device above the renal veins", "Infuse thrombolytic through the device", "Withhold anticoagulation for 6 months"],
+      "answer": 0,
+      "explain": "A retrievable IVC filter was placed because anticoagulation was contraindicated. Once the contraindication resolves, anticoagulation should be restarted, and the filter retrieved once PE risk no longer requires it. Failure to retrieve filters is a well-known problem, and long-dwelling filters carry higher complication rates. A filter protects against PE but does not treat the DVT, so leaving her without anticoagulation is wrong.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 62-year-old woman has left leg pain and swelling. Contrast-enhanced axial CT at the level of the lower lumbar spine is shown; the arrow marks the site of interest, and thrombus extends into the left femoral veins on lower images. What is the most likely diagnosis?",
+      "image": { "src": "9168300/JCIS-12-26-g011.webp", "crop": [0, 0, 0.44, 1], "alt": "Axial contrast-enhanced CT of the lower abdomen" },
+      "options": ["May-Thurner syndrome", "Nutcracker syndrome", "Retroperitoneal fibrosis", "Iliac vein leiomyosarcoma", "Psoas hematoma compressing the vein"],
+      "answer": 0,
+      "explain": "The left common iliac vein is flattened between the overlying right common iliac artery and the lumbar spine, with left-sided iliofemoral DVT: May-Thurner syndrome. It is classically treated by thrombus removal followed by venous angioplasty and stenting of the compressed segment. Nutcracker syndrome is compression of the left renal vein between the aorta and the SMA, at a higher level.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 44-year-old woman has a thrombus in the popliteal vein on duplex ultrasound. Which additional ultrasound feature favors acute rather than chronic DVT?",
+      "options": ["Distended vein lumen", "Venous wall thickening", "Hyperechoic thrombus", "Recanalization channels within the clot", "Calcification in the vein wall"],
+      "answer": 0,
+      "explain": "Acute thrombus is typically hypoechoic, loosely attached or mobile, still somewhat compressible, and it expands the vein. Chronic thrombus is hyperechoic, firmly adherent, and associated with wall thickening or scarring, a normal-size or small vein, recanalization, and sometimes calcification. Two or more acute or chronic features are needed to call the clot definitely acute or definitely chronic.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "MR direct thrombus imaging (MR-DTI) uses a T1-weighted, water-selective inversion-recovery sequence that nulls fat and flowing blood. Why does a fresh thrombus appear bright on this sequence?",
+      "options": ["Methemoglobin shortens T1", "Deoxyhemoglobin shortens T2", "Hemosiderin causes susceptibility blooming", "Gadolinium enhancement of the clot", "Flow-related enhancement in the vein"],
+      "answer": 0,
+      "explain": "Methemoglobin forms in fresh thrombus and is paramagnetic, shortening T1 so the clot is bright on T1-weighted images. MR-DTI highlights it by suppressing fat with water-selective excitation and nulling blood, which has a long T1. This lets MR-DTI help separate a new recurrent clot from an older persisting one in the same vein. Hemosiderin and deoxyhemoglobin produce dark signal, not bright T1 signal.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 57-year-old man with metastatic lung cancer has a massively swollen, painful, blue left leg with decreasing sensation and weak dorsiflexion. Duplex ultrasound shows occlusive thrombus in the iliofemoral veins and the superficial veins. Heparin has been started. What is the most appropriate next step?",
+      "options": ["Urgent catheter-directed or pharmacomechanical thrombus removal", "Leg elevation and compression stockings only", "IVC filter placement alone", "Elective iliac vein stenting in 3 months", "Primary above-knee amputation"],
+      "answer": 0,
+      "explain": "This is phlegmasia cerulea dolens: occlusion of the deep and superficial veins raises interstitial pressure until it exceeds arterial closing pressure, causing ischemia and risking venous gangrene. Neurologic deficits mean the limb is threatened, so urgent endovascular thrombus removal is indicated, with catheter-directed thrombolysis or pharmacomechanical or mechanical thrombectomy. A filter alone does nothing to restore venous outflow.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 19-year-old competitive swimmer with effort thrombosis of the right subclavian vein undergoes catheter-directed thrombolysis, which clears most of the clot but leaves a tight stenosis where the vein passes between the clavicle and first rib. What should be done before any stent is placed?",
+      "options": ["Surgical decompression with first rib resection", "Venous angioplasty alone without further treatment", "Immediate stent placement at the stenosis", "SVC filter placement", "Lifelong anticoagulation alone"],
+      "answer": 0,
+      "explain": "The stenosis comes from external compression in the costoclavicular space, so the thoracic outlet must be decompressed surgically, usually by first rib resection, before the residual stenosis is treated. A stent placed before decompression is repeatedly crushed between the clavicle and rib, with high rates of fracture and rethrombosis. Angioplasty or stenting is considered only after decompression.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 48-year-old woman with acute iliofemoral DVT asks what adding pharmacomechanical catheter-directed thrombolysis to anticoagulation would do for her risk of post-thrombotic syndrome. Based on randomized trial evidence (ATTRACT), what is the best answer?",
+      "options": ["It reduces PTS severity but does not prevent PTS", "It eliminates the risk of PTS", "It has no effect on symptoms at any time point", "It increases the risk of PTS", "It replaces the need for anticoagulation"],
+      "answer": 0,
+      "explain": "Adding pharmacomechanical thrombolysis to anticoagulation did not lower the overall rate of post-thrombotic syndrome, but it reduced PTS severity, and patients with iliofemoral DVT had better quality of life in the early months. The benefit must be weighed against the bleeding risk of thrombolytics. Anticoagulation remains the foundation of treatment in every case.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 52-year-old man has severe, symptomatic acute iliofemoral DVT 5 days after major abdominal surgery. The team wants to remove the thrombus but is worried about the bleeding risk of thrombolytic drugs. Which endovascular option best fits?",
+      "options": ["Mechanical thrombectomy without a thrombolytic", "Catheter-directed tPA infusion over 24 hours", "Ultrasound-assisted catheter-directed thrombolysis", "Systemic intravenous thrombolysis", "Pharmacomechanical thrombolysis with a lytic"],
+      "answer": 0,
+      "explain": "Purely mechanical thrombectomy devices, such as coring-and-capture or rotational devices and large-bore aspiration systems, remove clot without a thrombolytic drug. They avoid the bleeding risk and the ICU monitoring that lytic infusions need. Catheter-directed thrombolysis, with or without ultrasound assistance, and pharmacomechanical techniques all rely on a fibrinolytic agent, which is what the team wants to avoid.",
+      "ref": "s7"
+    }
+  ]
+}

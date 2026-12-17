@@ -1,0 +1,108 @@
+{
+  "slot": "BR07",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 29-year-old breastfeeding woman has a red, warm, painful breast. Ultrasound of the affected area is shown. What do the arrows indicate?",
+      "image": { "src": "5768507/kjr-19-5-g001.webp", "crop": [0, 0, 0.495, 0.95], "alt": "Grayscale breast ultrasound" },
+      "options": ["Fluid tracking between fat lobules from subcutaneous edema", "Dilated lactiferous ducts", "Cooper ligaments", "Abscess wall", "Dilated dermal lymphatics from carcinoma"],
+      "answer": 0,
+      "explain": "Inflammation of the breast spreads to the skin and subcutaneous tissue: the subcutaneous fat becomes thickened and echogenic, and fluid then collects as anechoic or hypoechoic lines that separate the fat lobules (a cobblestone look). Lactiferous ducts run radially toward the nipple in the parenchyma, not as a branching network between subcutaneous fat lobules. Edema is nonspecific, and the same pattern in a non-lactating woman who does not respond to treatment should raise concern for inflammatory carcinoma.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 33-year-old woman is being treated for a large right breast abscess. Ultrasound of the right axilla is shown. What is the most likely nature of this lymph node?",
+      "image": { "src": "5768507/kjr-19-5-g002.webp", "crop": [0, 0, 0.54, 0.95], "alt": "Grayscale ultrasound of the axilla" },
+      "options": ["Reactive hyperplasia", "Metastatic carcinoma", "Lymphoma", "Tuberculous lymphadenitis", "Silicone lymphadenopathy"],
+      "answer": 0,
+      "explain": "The node is enlarged but keeps its reniform shape, has smooth, even cortical thickening, and preserves its echogenic fatty hilum, all features of a benign reactive node draining an infected breast. Malignant involvement (metastasis or lymphoma) tends to cause irregular, eccentric, or bulky cortical thickening with effacement or loss of the fatty hilum. Imaging overlap exists, so a node that does not regress after the infection resolves should be sampled.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old woman who is breastfeeding presents with right breast swelling and pain. A mediolateral oblique mammogram detail is shown. What is the most likely diagnosis?",
+      "image": { "src": "5768507/kjr-19-5-g003.webp", "crop": [0, 0, 0.305, 0.95], "alt": "Mammogram, mediolateral oblique detail view" },
+      "options": ["Infected galactocele", "Lipoma", "Hamartoma", "Oil cyst from fat necrosis", "Phyllodes tumor"],
+      "answer": 0,
+      "explain": "A circumscribed, partly lucent mass containing denser material in a lactating woman is typical of a galactocele, a milk-filled cyst whose fat gives it lucency. Infection is a common complication; on ultrasound it resembles an abscess but follows a ductal distribution, and aspiration of milky and purulent fluid confirms it. A lipoma or oil cyst is uniformly lucent, and a hamartoma shows the mixed fat-and-soft-tissue 'breast within a breast' pattern without a lactation history.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 49-year-old man has recurrent painful swelling behind the left nipple with intermittent drainage. Axial fat-suppressed post-contrast T1-weighted MRI is shown. Which risk factor is most strongly associated with this condition?",
+      "image": { "src": "5768507/kjr-19-5-g005.webp", "crop": [0.645, 0, 1, 0.93], "alt": "Axial fat-suppressed post-contrast T1-weighted breast MRI" },
+      "options": ["Cigarette smoking", "Recent lactation", "Insulin-dependent diabetes", "Prior breast irradiation", "BRCA1 mutation"],
+      "answer": 0,
+      "explain": "A rim-enhancing retroareolar collection with a fistulous tract to the skin is non-puerperal subareolar abscess (Zuska disease), which is strongly linked to smoking. Squamous metaplasia of the lactiferous ducts obstructs them, causing stasis, abscess, and recurrent periareolar fistulas, and it can affect men. Recent lactation points to puerperal mastitis or galactocele instead, and because subareolar mastitis can resemble inflammatory carcinoma, biopsy is needed when malignancy is suspected.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 38-year-old non-lactating woman with known fibrocystic change develops several tender lumps in the upper right breast. Axial fat-suppressed post-contrast T1-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "5768507/kjr-19-5-g006.webp", "crop": [0.643, 0, 1, 0.93], "alt": "Axial fat-suppressed post-contrast T1-weighted breast MRI" },
+      "options": ["Infected cysts", "Multicentric invasive carcinoma", "Fat necrosis", "Simple cysts", "Intracystic papillary carcinoma"],
+      "answer": 0,
+      "explain": "Round collections with smooth, thick, enhancing walls in a painful breast with known cysts are typical of infected cysts (peripheral non-puerperal abscesses). On ultrasound they show thickened walls, internal echogenic debris, and increased peripheral vascularity. Simple cysts do not have thick enhancing walls, and intracystic papillary carcinoma shows an enhancing solid mural nodule rather than a uniform rim.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 71-year-old woman has a routine screening mammogram. Bilateral mediolateral oblique views are shown. What is the most likely cause of the calcifications?",
+      "image": { "src": "5768507/kjr-19-5-g012.webp", "crop": [0.575, 0, 1, 0.93], "alt": "Bilateral mediolateral oblique screening mammograms" },
+      "options": ["Plasma cell mastitis", "Ductal carcinoma in situ", "Vascular calcification", "Dermal calcification", "Fat necrosis"],
+      "answer": 0,
+      "explain": "Bilateral, thick, rod-like calcifications oriented toward the nipple are the secretory calcifications of plasma cell mastitis (duct ectasia), caused by calcified inspissated material within and around dilated ducts. They are benign and need no workup. DCIS can also follow ducts, but its casting calcifications are thin, irregular, and fragmented, usually segmental and unilateral, rather than thick, smooth, and diffuse.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 29-year-old woman presents with hard, painless lumps in the upper outer quadrants of both breasts. Ultrasound of the left breast is shown, and the right breast looks similar. Biopsy shows no malignancy. Which underlying condition is most likely?",
+      "image": { "src": "5768507/kjr-19-5-g013.webp", "crop": null, "alt": "Grayscale breast ultrasound" },
+      "options": ["Long-standing type 1 diabetes mellitus", "Heavy cigarette smoking", "Recent lactation", "Pulmonary tuberculosis", "Rheumatoid arthritis"],
+      "answer": 0,
+      "explain": "An ill-defined hypoechoic area with marked posterior acoustic shadowing, often bilateral or multifocal and presenting as hard painless masses, is the typical picture of diabetic mastopathy in long-standing insulin-dependent diabetes. It is easily mistaken for carcinoma, so histologic confirmation is usually needed. Smoking is the key association of subareolar (Zuska) abscess, which is painful and retroareolar rather than a hard shadowing mass.",
+      "ref": "s15"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 40-year-old woman who gave birth two years ago has months of right breast pain and swelling. Ultrasound of the upper right breast is shown. Click the abnormality.",
+      "image": { "src": "5768507/kjr-19-5-g010.webp", "crop": [0.35, 0.16, 1, 0.95], "alt": "Grayscale breast ultrasound" },
+      "spot": [0.17, 0.17, 0.70, 0.55],
+      "explain": "The abnormality is a lobulated, heterogeneous hypoechoic mass in the upper breast, which proved to be granulomatous mastitis. Idiopathic granulomatous mastitis typically affects young women within a few years of childbirth and mimics carcinoma both clinically and on imaging, often with lymphadenopathy, so ultrasound-guided core biopsy is required. Histology shows non-caseating granulomas.",
+      "ref": "s12"
+    },
+    {
+      "kind": "management",
+      "stem": "A 47-year-old non-lactating woman has had diffuse erythema, warmth, and swelling of the left breast for 3 weeks despite two courses of oral antibiotics. Ultrasound shows skin thickening and subcutaneous edema without a drainable collection. What is the next best step?",
+      "options": ["Biopsy to exclude inflammatory breast cancer", "A third course of broader-spectrum antibiotics", "Follow-up ultrasound in 6 months", "Warm compresses and reassurance", "Incision and drainage"],
+      "answer": 0,
+      "explain": "Mastitis that does not respond to antibiotics, especially in a non-lactating woman, must be biopsied (skin and any mass or abnormal tissue) to exclude inflammatory breast cancer, which can look clinically and radiologically like infection. Changing to yet another antibiotic only delays the diagnosis of an aggressive cancer that is often metastatic at presentation. Incision and drainage requires a collection, and there is none here.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman with a red, swollen breast has breast MRI to distinguish inflammatory breast cancer from benign mastitis. Both show skin thickening, edema, and an enhancing lesion. Which feature most favors inflammatory breast cancer?",
+      "options": ["Rapid initial enhancement with washout", "Persistent delayed enhancement", "Subareolar location of the lesion", "Mixed solid-cystic collections on ultrasound", "Perilesional edema"],
+      "answer": 0,
+      "explain": "Morphology overlaps between the two, so kinetics help: lesions of inflammatory breast cancer tend to show strong early enhancement and washout, while benign mastitis more often shows persistent or plateau curves. Mastitis also favors a subareolar location and mixed solid-cystic collections on ultrasound, whereas cancer tends to lie centrally or deep in the breast and to form a solid mass. Edema occurs in both.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 33-year-old woman has multiple communicating breast abscesses with chronic discharging sinuses to the skin. Ultrasound-guided core biopsy is performed. Which histologic finding confirms tuberculous mastitis?",
+      "options": ["Acid-fast bacilli on Ziehl-Neelsen stain", "Non-caseating granulomas centered on lobules", "Lipid-laden foamy macrophages with cholesterol clefts", "Squamous metaplasia of lactiferous ducts", "Periductal plasma cell infiltrate"],
+      "answer": 0,
+      "explain": "Breast tuberculosis is confirmed by finding acid-fast bacilli on Ziehl-Neelsen stain or by culture. Non-caseating granulomas without organisms suggest idiopathic granulomatous mastitis, which can look identical on imaging with abscesses and sinus tracts. Foamy macrophages indicate xanthogranulomatous mastitis, squamous metaplasia of the ducts underlies Zuska disease, and a periductal plasma cell infiltrate is plasma cell mastitis.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 30-year-old woman, 3 weeks postpartum and breastfeeding, has fever and a tender, red breast despite 48 hours of oral antibiotics. Ultrasound shows a 3-cm hypoechoic collection with heterogeneous contents and peripheral hyperemia. What is the most appropriate next step?",
+      "options": ["Ultrasound-guided aspiration or drainage", "Core biopsy to exclude carcinoma", "Stop breastfeeding and observe", "Breast MRI", "Mammography"],
+      "answer": 0,
+      "explain": "Puerperal mastitis, usually from Staphylococcus aureus or Streptococcus, generally responds to antibiotics, but a minority form abscesses that need drainage, and ultrasound is the tool for finding and guiding drainage of them. Biopsy to exclude cancer is reserved for inflammation that persists despite appropriate treatment, not a lactating patient with a drainable collection. Milk stasis is a risk factor, so stopping breastfeeding is not the answer.",
+      "ref": "s4"
+    }
+  ]
+}

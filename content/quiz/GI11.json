@@ -1,0 +1,89 @@
+{
+  "slot": "GI11",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 64-year-old man has vague epigastric discomfort. Endoscopy shows a smooth bulge with normal overlying mucosa. Coronal contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "3533593/qims-02-04-274-f1.webp", "crop": null, "alt": "Coronal contrast-enhanced CT of the upper abdomen" },
+      "options": ["Gastrointestinal stromal tumor", "Gastric adenocarcinoma", "Primary gastric lymphoma", "Gastric varices", "Hypertrophic gastritis"],
+      "answer": 0,
+      "explain": "A well-defined, heterogeneously enhancing mass growing outward from the gastric wall with intact mucosa draped over it (arrowheads) has the features of a subepithelial (submucosal) tumor, and GIST is by far the most common gastric subepithelial neoplasm. Adenocarcinoma arises from the mucosa, so it ulcerates or thickens the mucosal surface rather than lifting intact mucosa. Lymphoma usually causes diffuse wall thickening with adenopathy rather than a discrete exophytic mass.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 52-year-old woman with a known large gastric mass is scanned after drinking oral contrast. Axial unenhanced CT is shown. What does the arrow indicate?",
+      "image": { "src": "3533593/qims-02-04-274-f6.webp", "crop": null, "alt": "Axial unenhanced CT of the upper abdomen" },
+      "options": ["Oral contrast in a necrotic cavity communicating with the lumen", "Dystrophic calcification within the tumor", "Acute hemorrhage within the tumor", "Calcified splenic artery aneurysm", "Calcified gastric varix"],
+      "answer": 0,
+      "explain": "Large GISTs commonly undergo central necrosis, and the necrotic cavity can ulcerate into the gastric lumen; oral contrast (and sometimes gas, giving an air-fluid level) then layers dependently inside the mass. Hemorrhage is mildly hyperattenuating (roughly 50-80 HU) and does not reach the density of positive oral contrast, and dystrophic calcification would not layer with a fluid level. Recognizing this fistulous communication explains why bulky GISTs often present with GI bleeding.",
+      "ref": "s2"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 50-year-old man has a large mass arising from the stomach. Axial contrast-enhanced CT is shown. Click the finding that indicates hematogenous metastatic disease.",
+      "image": { "src": "3533593/qims-02-04-274-f7.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "spot": [0.07, 0.13, 0.42, 0.66],
+      "explain": "The large, heterogeneously enhancing mass in the right hepatic lobe is a liver metastasis, separate from the primary gastric tumor, which also shows an ulcer and direct invasion of the left hepatic lobe. The liver (and peritoneum) is the dominant site of spread for malignant GIST, whereas nodal and extra-abdominal metastases are rare. Large size, wall invasion, and hepatic metastasis all point to a high-grade tumor with a poor prognosis.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 72-year-old man has an incidental gastric lesion that proves to be a GIST. Axial contrast-enhanced CT is shown. Which growth pattern does this tumor demonstrate?",
+      "image": { "src": "3533593/qims-02-04-274-f3.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Intraluminal (endophytic)", "Exophytic (extraluminal)", "Dumbbell (mixed)", "Diffuse infiltrative wall thickening", "Pedunculated serosal"],
+      "answer": 0,
+      "explain": "The small, homogeneously enhancing nodule protrudes into the gastric lumen, which is the intraluminal (endophytic) pattern. GISTs arise in the muscularis propria and can grow inward, outward, or both (dumbbell), but most gastric GISTs are exophytic, so the intraluminal form is the less common one. Small GISTs like this tend to be homogeneous, while large ones become heterogeneous with necrosis.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 28-year-old man has early satiety. Unenhanced CT shows a large left upper quadrant mass indenting the stomach, and the arrow marks the interface. From which organ does this mass most likely arise?",
+      "image": { "src": "3533593/qims-02-04-274-f13.webp", "crop": null, "alt": "Axial unenhanced CT of the upper abdomen" },
+      "options": ["Spleen", "Gastric muscularis propria", "Left adrenal gland", "Pancreatic tail", "Left kidney"],
+      "answer": 0,
+      "explain": "The mass occupies the splenic bed with no separate normal spleen visible, and it smoothly indents the greater curvature from outside: an extrinsic splenic mass (here splenic lymphoma) mimicking an exophytic gastric subepithelial tumor. Masses from the spleen or liver, and peritoneal or retroperitoneal tumors, can compress or invade the stomach and simulate GIST. Look for the organ of origin (claw sign, missing normal organ) on multiplanar images before calling a gastric GIST.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A pathologist reviews a spindle-cell tumor from the gastric wall. Gastric GIST is thought to arise from which cell type?",
+      "options": ["Interstitial cells of Cajal", "Smooth muscle cells of the muscularis mucosae", "Schwann cells of the myenteric plexus", "Enterochromaffin-like cells", "Parietal cells"],
+      "answer": 0,
+      "explain": "GISTs derive from the interstitial cells of Cajal, the pacemaker cells of gut motility that lie in the muscularis propria, which is why GISTs behave as subepithelial masses. Leiomyomas arise from smooth muscle cells and schwannomas from Schwann cells of the neural plexus; both can look similar under the light microscope. Enterochromaffin-like cells give rise to gastric neuroendocrine tumors.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 42-year-old man has a 3 cm enhancing subepithelial mass in the gastric antrum with intact overlying mucosa on CT. Which finding definitively distinguishes a GIST from a gastric leiomyoma?",
+      "options": ["CD117 (KIT) positivity on immunohistochemistry", "Avid arterial-phase enhancement", "Exophytic growth on CT", "Homogeneous intermediate T2 signal", "Absence of calcification"],
+      "answer": 0,
+      "explain": "Leiomyoma and GIST overlap completely on CT and MRI: both are enhancing subepithelial masses, so imaging cannot reliably separate them. The diagnosis is made by immunohistochemistry: GIST is CD117 (KIT) positive, whereas leiomyoma stains for smooth muscle actin and desmin and is negative for CD117, CD34, and S-100. Enhancement pattern and growth direction are not specific.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old woman had a high-grade gastric GIST resected one year ago and returns for surveillance CT. Which site is the most likely location of metastatic disease?",
+      "options": ["Liver", "Regional lymph nodes", "Lungs", "Bone", "Adrenal glands"],
+      "answer": 0,
+      "explain": "Malignant GIST spreads hematogenously to the liver and by seeding to the peritoneum and mesentery; these are the sites to scrutinize on follow-up. Lymph node metastases are rare, which is a key difference from gastric adenocarcinoma and lymphoma, and extra-abdominal spread (lung, bone) is uncommon. Treated hepatic metastases may become cystic and should not be mistaken for new benign cysts.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 62-year-old woman has weight loss. CT shows marked circumferential thickening of the gastric body and antrum with bulky perigastric and retroperitoneal lymph nodes. What is the most likely diagnosis?",
+      "options": ["Gastric lymphoma", "Gastric GIST", "Gastric schwannoma", "Gastric leiomyoma", "Gastric neuroendocrine tumor"],
+      "answer": 0,
+      "explain": "Because gastric lymphoma spreads in the submucosa, it typically produces extensive wall thickening, often with bulky adenopathy (including nodes below the renal hilum). GIST usually forms a discrete, often exophytic mass and rarely involves lymph nodes. Lymphoma occasionally forms a focal subepithelial-appearing mass, so perigastric adenopathy is the clue that favors it over GIST.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man has a 12 cm gastric mass with central necrosis on CT. Which additional finding would most favor GIST over gastric adenocarcinoma?",
+      "options": ["No lymphadenopathy or outlet obstruction", "Gastric outlet obstruction", "Large-volume ascites", "Enlarged perigastric lymph nodes", "Diffuse rigid wall thickening"],
+      "answer": 0,
+      "explain": "GISTs grow slowly and outward, so they can become very large before causing symptoms, yet they seldom obstruct the GI tract, rarely produce ascites, and rarely spread to lymph nodes. Adenocarcinoma is mucosal in origin and commonly causes luminal narrowing or obstruction, nodal metastases, and peritoneal carcinomatosis with ascites. A huge necrotic subepithelial mass with liver metastases but no adenopathy is classic for malignant GIST.",
+      "ref": "s8"
+    }
+  ]
+}

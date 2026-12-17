@@ -1,0 +1,109 @@
+{
+  "slot": "TH13",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 34-year-old woman taking oral contraceptives has acute pleuritic right chest pain and hemoptysis. Which sign does the arrow indicate on the frontal chest radiograph?",
+      "image": { "src": "7362911/bjr.20190635.g001.webp", "crop": null, "alt": "Frontal chest radiograph" },
+      "options": ["Hampton hump", "Westermark sign", "Fleischner sign", "Palla sign", "Golden S sign"],
+      "answer": 0,
+      "explain": "A peripheral, pleural-based, wedge-shaped opacity at the right base is the Hampton hump, the radiographic appearance of a pulmonary infarct. The Westermark sign is the opposite kind of finding: focal hyperlucency (oligemia) distal to an occluded artery. Both signs are specific but insensitive, so a normal radiograph does not exclude PE; the radiograph's main role is to find an alternative diagnosis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 47-year-old woman has progressive exertional dyspnea and a history of pulmonary embolism. Which sign do the black arrows indicate on the frontal chest radiograph?",
+      "image": { "src": "7362911/bjr.20190635.g002.webp", "crop": null, "alt": "Frontal chest radiograph" },
+      "options": ["Palla sign", "Westermark sign", "Hampton hump", "Hilum overlay sign", "Hilar convergence sign"],
+      "answer": 0,
+      "explain": "The black arrows mark a prominent right descending pulmonary artery, the Palla sign, which reflects arterial distension proximal to an occlusion. The Fleischner sign refers to enlargement of a central pulmonary artery (here the main pulmonary artery segment, white arrow). The Westermark sign is focal oligemia, and the hilar overlay and convergence signs are used to tell a hilar mass from an enlarged pulmonary artery, not signs of PE.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 61-year-old man has 8 months of progressive exertional dyspnea. Axial lung-window CT with maximum intensity projection reformatting is shown. The bronchi are normal and expiratory images show no air trapping. What is the most likely cause of this pattern?",
+      "image": { "src": "7362911/bjr.20190635.g003.webp", "crop": [0, 0, 0.575, 1], "alt": "Axial CT of the chest, lung window, maximum intensity projection" },
+      "options": ["Chronic thromboembolic disease", "Constrictive bronchiolitis", "Hypersensitivity pneumonitis", "Centrilobular emphysema", "Pulmonary edema"],
+      "answer": 0,
+      "explain": "Patchy regions of differing lung attenuation with smaller vessels in the lucent areas and larger vessels in the denser areas is mosaic perfusion from occlusive vascular disease, most often chronic thromboembolism. Constrictive bronchiolitis also causes mosaic attenuation, but it comes with bronchial abnormalities and air trapping on expiration; that is why the airways and expiratory images must be checked before suggesting a vascular cause.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 67-year-old woman has right pleuritic chest pain 10 days after hip replacement. Axial lung-window CT of the right lower lobe is shown. What is the most likely diagnosis of the lesion at the arrow?",
+      "image": { "src": "7362911/bjr.20190635.g004.webp", "crop": [0, 0, 0.465, 1], "alt": "Axial CT of the right lower chest, lung window" },
+      "options": ["Pulmonary infarction", "Organizing pneumonia", "Invasive aspergillosis", "Lobar pneumonia", "Lung adenocarcinoma"],
+      "answer": 0,
+      "explain": "A peripheral, pleural-based wedge of consolidation with a reversed halo appearance whose center is low in attenuation with fine reticulation is highly suggestive of pulmonary infarction, especially with lower-lobe, subpleural location in a patient at risk for PE. The reversed halo sign itself is nonspecific (organizing pneumonia, fungal infection), but those causes do not typically have the low-attenuation reticulated center. Air bronchograms would argue against infarction.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 72-year-old man with stage 4 chronic kidney disease presents with syncope and hypoxemia. Unenhanced axial chest CT in mediastinal window is shown. What does the arrow indicate?",
+      "image": { "src": "7362911/bjr.20190635.g007.webp", "crop": [0, 0, 0.33, 1], "alt": "Axial unenhanced CT of the chest, mediastinal window" },
+      "options": ["Hyperattenuating acute thrombus", "Calcified chronic thrombus", "Pulmonary artery sarcoma", "Enlarged mediastinal lymph node", "Normal unopacified blood pool"],
+      "answer": 0,
+      "explain": "A curvilinear band of material denser than the surrounding blood pool, straddling the pulmonary artery bifurcation, is a hyperattenuating (saddle) thrombus seen without contrast. As a fresh clot retracts it loses water and concentrates hemoglobin, so it becomes denser than circulating blood. The sign is highly specific and most useful for central PE; a calcified chronic thrombus would be much denser, approaching bone attenuation.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 55-year-old woman with right lower lobe pulmonary embolism undergoes unenhanced chest MRI. An unenhanced axial T1-weighted image is shown; the subpleural wedge-shaped consolidation (arrow) contains T1 hyperintense signal. What is the most likely age of this infarct?",
+      "image": { "src": "7362911/bjr.20190635.g008.webp", "crop": [0, 0.505, 0.497, 1], "alt": "Axial unenhanced T1-weighted MRI of the chest" },
+      "options": ["Less than 24 hours", "Up to 1 week", "About 3 months", "More than 1 year"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "The MRI appearance of an infarct depends on the age of the blood products within it. An infarct less than 24 hours old has low T1 and high T2 signal; in the subacute phase, up to about 1 week, methemoglobin makes the hemorrhagic consolidation T1 hyperintense, as here. Over weeks the infarct shrinks toward a flat peripheral scar.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 30-year-old pregnant woman with suspected pulmonary embolism undergoes unenhanced chest MRI with a steady-state free precession (bright-blood) sequence. What does the arrow indicate?",
+      "image": { "src": "7362911/bjr.20190635.g010.webp", "crop": [0.515, 0, 1, 1], "alt": "Unenhanced steady-state free precession MRI of the chest" },
+      "options": ["Thrombus in the right pulmonary artery", "Right main bronchus", "Superior pericardial recess", "Right hilar lymph node", "Normal laminar flow in the right pulmonary artery"],
+      "answer": 0,
+      "explain": "On bright-blood SSFP images flowing blood is high in signal, so a clot appears as a dark filling defect within the vessel; here it lies centrally in the right pulmonary artery, outlined by a rim of bright blood. SSFP needs no gadolinium and resists motion, which suits patients who cannot hold their breath. Off-resonance artifact can mimic a clot, so a suspected filling defect should be confirmed in a second plane.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with acute pulmonary embolism has a new peripheral consolidation in the left lower lobe on CT. Which internal feature most strongly favors pulmonary infarction over pneumonia?",
+      "options": ["Central lucencies", "Air bronchograms", "Surrounding ground-glass halo", "Cavitation with an air-fluid level", "Bulging fissure"],
+      "answer": 0,
+      "explain": "Central lucencies within a peripheral consolidation, representing spared aerated lobules within hemorrhagic lung, are a highly specific (though insensitive) predictor of infarction. Air bronchograms point the other way: a consolidation with patent air-filled bronchi is unlikely to be an infarct and favors pneumonia.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "On an unenhanced steady-state free precession MRI performed for suspected pulmonary embolism, a dark focus is seen in a lobar pulmonary artery on a single axial image. Off-resonance artifact is a concern. What is the best way to address this?",
+      "options": ["Repeat the SSFP sequence in another plane", "Add a T2-weighted fat-suppressed sequence", "Lower the receiver bandwidth", "Switch to a spin-echo T1 sequence", "Report the finding as an embolus"],
+      "answer": 0,
+      "explain": "Off-resonance artifact from magnetic field inhomogeneity can create dark bands in the vessel lumen on SSFP images that mimic thrombus. A real clot persists when the sequence is repeated in a different plane, whereas the artifact changes or disappears, so re-imaging in another plane avoids a false-positive diagnosis. Reporting it immediately risks unnecessary anticoagulation.",
+      "ref": "s12"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 64-year-old woman with dyspnea has an unenhanced chest CT because she has no venous access. No hyperattenuating material is seen in the main, lobar, or segmental pulmonary arteries. How should this be interpreted?",
+      "options": ["It does not exclude peripheral PE", "It excludes PE of any size", "It excludes chronic PE only", "It proves any embolus is older than 1 week", "It confirms that the dyspnea is not vascular"],
+      "answer": 0,
+      "explain": "Spontaneously visible hyperattenuating thrombus on unenhanced CT is highly specific and reasonably sensitive for central PE, but its sensitivity for peripheral emboli is poor. Its absence therefore cannot exclude PE, and the lung should still be searched for indirect signs such as infarcts or mosaic perfusion that would justify contrast-enhanced imaging.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man had a pleural-based wedge-shaped consolidation in the right lower lobe during an episode of pulmonary embolism. Follow-up CT 6 weeks later shows the lesion has shrunk from the periphery inward, leaving a thin linear subpleural scar. Which sign describes this evolution?",
+      "options": ["Melting sign", "Reversed halo sign", "Halo sign", "Air crescent sign", "Westermark sign"],
+      "answer": 0,
+      "explain": "Over weeks a pulmonary infarct decreases in size and becomes a flat peripheral scar, the so-called melting sign; similar scars are seen in chronic thromboembolic disease. Pneumonia instead tends to resolve patchily throughout the consolidation. The reversed halo sign describes a ring of consolidation around central ground glass, which can be seen in an acute infarct but not in its healing.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 66-year-old woman has a subpleural wedge-shaped opacity at the right base on MRI. Which MRI technique has been shown to help distinguish a pulmonary infarct from atelectasis?",
+      "options": ["Diffusion-weighted imaging with ADC", "Chemical shift in- and opposed-phase imaging", "Susceptibility-weighted imaging", "Time-of-flight angiography", "Fat-suppressed T2-weighted imaging"],
+      "answer": 0,
+      "explain": "Pulmonary infarcts show high signal on diffusion-weighted images with low apparent diffusion coefficient values, and ADC values differ significantly between infarcts and atelectasis. Chemical shift imaging detects intravoxel fat and does not separate these two causes of subpleural opacity.",
+      "ref": "s11"
+    }
+  ]
+}

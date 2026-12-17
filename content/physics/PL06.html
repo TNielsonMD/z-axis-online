@@ -1,0 +1,77 @@
+<!--title: Exposure, kerma and absorbed dose-->
+<section><h2 id="s3-3">Exposure</h2>
+<p>This lesson covers the three physical rungs of the ladder: exposure, kerma and absorbed dose. The exam likes to describe one of them in words and ask you to name it, so the definitions matter here more than usual.</p>
+<p><strong>Exposure</strong> (X) is the total charge of ions of one sign produced in air by x- or γ-rays, divided by the mass of that air, once all the electrons set free by the photons have used up their energy in air. Three restrictions define it, and each one is testable. It applies only to <strong>photons</strong>, not to electrons, alpha particles or neutrons. It applies only to <strong>air</strong>, so there is no such thing as the exposure of tissue. And it is practical only for photons up to about 3 MeV, because above that the secondary electrons travel too far for their ionization to be collected in a chamber of reasonable size.</p>
+<p>Exposure is measured with an ionization chamber (Lesson 25). It describes the beam at a point, not what the patient absorbs.</p>
+
+<h3 id="s3-3-1">Coulomb per kilogram</h3>
+<p>The SI unit of exposure is the coulomb per kilogram of air. It has no special name and is rarely quoted clinically, because 1 C/kg is huge (about 3,900 R). It is a charge per mass, and it is <em>not</em> the gray.</p>
+
+<h3 id="s3-3-2">Roentgen</h3>
+<p>The roentgen is defined as exactly 2.58 × 10<sup>−4</sup> C/kg. It can be turned into energy because making one ion pair in dry air costs on average W<sub>air</sub> = 33.97 eV, which is the same as 33.97 joules per coulomb of charge. Multiplying the two gives about 8.76 × 10<sup>−3</sup> J/kg, so 1 R corresponds to about <strong>8.76 mGy of air kerma</strong>. That is the number to memorize. Since 1 mR is then 8.76 μGy, a survey meter reading 50 mR/h corresponds to an air kerma rate of about 438 μGy/h, or 0.44 mGy/h.</p>
+<p>The same number is built into federal rules. Tube-housing leakage of 100 mR in an hour at 1 m is written as 0.88 mGy. The fluoroscopy rate limit of 10 R/min is written as 88 mGy/min, and the high-level control limit of 20 R/min as 176 mGy/min.</p>
+<p>For quick estimates with diagnostic x-rays, many texts use a chain of rough equalities: 1 R of exposure gives about 1 rad (10 mGy) in soft tissue, which for x-rays is about 1 rem (10 mSv). It works because 1 R is 0.876 rad of air kerma, and soft tissue absorbs 5–10% more energy per gram than air, which gives about 0.92–0.96 rad. The shortcut is fine for checking a survey reading. It is not for calculations with exact factors, and it fails for bone at low energies.</p>
+<p>Equipment specifications, dose displays and AAPM and IEC documents have now moved fully to air kerma. The roentgen survives mainly on survey meters.</p>
+<p class="callout"><strong>What they ask.</strong> Exposure is defined only for x- and γ-rays ionizing air. Its SI unit is the C/kg and its traditional unit is the roentgen. 1 R ≈ 8.76 mGy of air kerma, so the 10 R/min fluoroscopy limit is 88 mGy/min.</p>
+</section>
+
+<section><h2 id="s3-4">Kerma</h2>
+<p><strong>Kerma</strong> (K) stands for kinetic energy released in matter. It is the sum of the initial kinetic energies of all charged particles released by uncharged radiation (photons or neutrons) in a small mass of material, divided by that mass. It is the first step of energy transfer: the photon interacts, and an electron leaves carrying kinetic energy. Unlike exposure, kerma applies to any material and is an energy per mass.</p>
+<p>Kerma has two parts. <strong>Collision kerma</strong> is the energy the electrons will spend on ionization and excitation near their tracks. <strong>Radiative kerma</strong> is the part they will lose as bremsstrahlung, which escapes. In air and soft tissue at diagnostic energies the radiative part is a tiny fraction of a percent. Air kerma and air collision kerma are therefore effectively equal, and air kerma is simply exposure in energy units.</p>
+<p>Air kerma has replaced exposure as the measured quantity behind nearly every patient dose indicator (<a class="xref" href="#x-phy03-p1">Figure 6.1</a>). Radiography uses entrance air kerma (Lesson 32). Fluoroscopy uses reference air kerma (K<sub>a,r</sub>, in Gy) and kerma-area product (P<sub>KA</sub>, in Gy·cm²), both covered with fluoroscopy dose (Lesson 46). Mammography uses incident air kerma, which is converted to mean glandular dose (Lesson 39). CT uses CTDI<sub>vol</sub> (mGy), measured in a PMMA phantom, and DLP (mGy·cm), covered with CT dose (Lesson 53).</p>
+<p>The kerma-area product has one property to learn now. Air kerma falls by the inverse square law while the beam area grows with the square of distance, so their product is the same at any plane across the beam.</p>
+
+<figure class="fig" id="x-phy03-p1"><img src="/api/img?k=phys/PHY03-p1.webp" width="662" height="761" alt="Line drawings of a patient under a radiographic beam with the entrance dose point, under a fluoroscopic beam with dose-area product planes, and inside a CT gantry with CTDI and scan length"><figcaption><b class="cap-label">Figure 6.1.</b> <span class="cap-p"><strong>Where each modality defines its dose indicator.</strong> Radiography uses a point value where the beam enters the patient (top left). Fluoroscopy uses air kerma times beam area, which is equal at any plane (top right). CT uses a dose index times the scan length (bottom). <span class="cap-src">Source: Verdun FR et al, RadioGraphics 2008, Figure 2.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> If a kerma-area product meter at the collimator reads 20 Gy·cm², the value at the patient's entrance surface is also 20 Gy·cm², ignoring air attenuation and scatter. You do not need the distance, and the wrong answers apply only one of the two changes.</p>
+
+<h3 id="s3-4-1">Gray: kerma is not absorbed dose</h3>
+<p>Kerma is expressed in grays and has no traditional unit. Absorbed dose is also in grays, but the two happen in different places. Kerma counts energy <em>handed over</em> where the photon interacts, whether or not that energy is deposited there. Absorbed dose counts energy <em>left behind</em> where the electrons slow down and stop.</p>
+<p>When the electrons stop close to where they start, the two are nearly equal. This is the condition of <strong>charged-particle equilibrium</strong> (CPE): as much electron energy enters a small volume as leaves it. Diagnostic x-rays produce electrons with ranges well under a millimeter, so CPE holds almost everywhere, and dose equals collision kerma except in thin layers at interfaces.</p>
+<p>Megavoltage therapy beams show the difference clearly, which is why a diagnostic exam keeps asking about them (<a class="xref" href="#x-phy03-d2">Figure 6.2</a>). Their electrons travel forward for centimeters. Kerma is highest at the surface, but the electrons released there deposit their energy deeper, so the skin dose is low and dose builds up with depth. That is the basis of skin sparing. Kerma is not zero at the surface, because photons interact at every depth, and equilibrium is reached only near d<sub>max</sub>.</p>
+
+<figure class="fig" id="x-phy03-d2"><img src="/physics/img/PHY03-d2.svg" width="860" height="500" alt="Graph of collision kerma falling exponentially with depth and absorbed dose rising through a build-up region to a maximum near 1.5 cm, then running just above kerma"><figcaption><b class="cap-label">Figure 6.2.</b> <span class="cap-p"><strong>Kerma and absorbed dose against depth.</strong> In a megavoltage beam, kerma is greatest at the surface while dose builds up with depth. The two curves meet at d<sub>max</sub>. Past it, dose runs slightly above kerma, because electrons deposit their energy a little downstream of where they were released. The curves are illustrative.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Kerma is energy transferred where the photon interacts, and absorbed dose is energy deposited where the electrons stop. In a diagnostic beam, dose equals collision kerma because electron ranges are well under a millimeter and charged-particle equilibrium holds. At the surface of a megavoltage beam, dose is much lower than kerma.</p>
+</section>
+
+<section><h2 id="s3-5">Absorbed dose</h2>
+<p><strong>Absorbed dose</strong> (D) is the mean energy imparted by ionizing radiation to a small volume of matter, divided by its mass. It applies to every ionizing radiation and every material. A dose means nothing until the material is named, however: 5 mGy to air and 5 mGy to bone are different situations.</p>
+<p>Absorbed dose is the physical quantity that predicts <strong>tissue reactions</strong> (deterministic effects). The thresholds for erythema, epilation, cataract, sterility and fetal malformation are all in Gy (Lessons 20 and 21). The risk of skin injury after a long interventional procedure is therefore estimated from absorbed dose to the skin, in Gy. Effective dose and equivalent dose in mSv are both wrong answers to that question.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Dose is an energy concentration, not a total energy. A whole-body dose of 1 Gy warms tissue by only about 0.0002 °C and is still clinically serious, because what matters is how the energy is distributed along tracks. Dose times mass is the total energy, called the integral dose, and it is in joules.</p>
+
+<h3 id="s3-5-1">Gray</h3>
+<p>One gray is 1 J/kg. Diagnostic organ doses are usually in milligrays, and the skin in a long interventional procedure can reach several Gy.</p>
+
+<h4 id="s3-5-1-air-to-tissue">From air kerma to tissue dose</h4>
+<p>A dosimeter measures air kerma, but the patient is made of tissue. Where CPE holds, the dose to a medium at a point equals the air kerma there multiplied by the ratio of the mass energy-absorption coefficients, (μ<sub>en</sub>/ρ)<sub>medium</sub> ÷ (μ<sub>en</sub>/ρ)<sub>air</sub>.</p>
+<p>For soft tissue (skeletal muscle) the ratio is about 1.05 at 30–40 keV, 1.07 at 60 keV and 1.09 at 100 keV. Soft tissue therefore receives 5–10% more dose than air in the same beam. As a worked example, an air kerma of 10 mGy in a 60 keV beam gives 10 × 1.07 = 10.7 mGy to muscle.</p>
+<p>For cortical bone the ratio is about 7.0 at 30 keV, 4.6 at 60 keV and 2.0 at 100 keV. Bone's higher atomic number boosts photoelectric absorption (Lesson 3), so at low energies bone absorbs several times more energy per gram than soft tissue. Two distractors follow from this. Fat has a low atomic number, so in a low-energy beam it absorbs less energy per kilogram, not more. Lung's low density reduces the energy deposited per volume, not per kilogram.</p>
+<p>Older texts call the product 0.876 × ratio the <em>f-factor</em>, in rad per roentgen. It is about 0.92–0.96 for soft tissue, which is why 1 R ≈ 1 rad there. The 0.876 converts roentgens. If a question already gives you air kerma, multiply by the ratio alone.</p>
+<p>At the skin, radiation scattered back from deeper tissue adds a further increase, so entrance skin dose is larger than the incident air kerma measured free in air (backscatter, Lesson 3).</p>
+
+<h3 id="s3-5-2">Rad</h3>
+<p>The rad (radiation absorbed dose) is 100 erg per gram, which is 0.01 J/kg. So 1 Gy = 100 rad, 1 rad = 1 cGy = 10 mGy, and 1 mGy = 100 mrad. “180 cGy per fraction” and “180 rad per fraction” are the same prescription. A peak skin dose reported as 600 rad is 6 Gy.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The Joint Commission's former fluoroscopy sentinel-event trigger was written as both 1,500 rad and 15 Gy to a single skin field. The current definition is based on permanent tissue injury and has no dose number (Lesson 24).</p>
+</section>
+
+<section><h2 id="pl06-key">If you remember nothing else</h2>
+<ul>
+<li>Exposure is ion charge per mass of air, is defined only for photons, and is measured in C/kg (SI) or roentgens.</li>
+<li>1 R = 2.58 × 10<sup>−4</sup> C/kg ≈ 8.76 mGy of air kerma, so the 10 R/min fluoroscopy limit is 88 mGy/min.</li>
+<li>Kerma is the kinetic energy transferred to charged particles per mass, in Gy, for photons or neutrons in any material.</li>
+<li>Kerma-area product is the same at any distance, because the beam area grows as the kerma falls.</li>
+<li>Dose equals collision kerma under charged-particle equilibrium, which holds at diagnostic energies, whereas megavoltage beams show build-up and skin sparing.</li>
+<li>Absorbed dose is energy absorbed per mass of a named material (1 Gy = 1 J/kg = 100 rad), and it is the quantity that predicts tissue reactions.</li>
+<li>Soft tissue receives 5–10% more dose than air in the same beam, and cortical bone receives several times more at low photon energies.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl06-refs">Sources</h2>
+<ol>
+<li>Thompson A, Taylor BN. Guide for the Use of the International System of Units (SI). NIST Special Publication 811, 2008 edition, Chapter 5 and Table 9. https://www.nist.gov/pml/special-publication-811</li>
+<li>International Commission on Radiation Units and Measurements. Key Data for Ionizing-Radiation Dosimetry: Measurement Standards and Applications. ICRU Report 90. J ICRU 2014;14(1) (published 2016).</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30(k), Leakage radiation from the diagnostic source assembly, and 1020.32(d), Fluoroscopic air kerma rates. eCFR, checked December 2026. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-J/part-1020</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 20.1004, Units of radiation dose, and 20.1005, Units of radioactivity. eCFR, current text checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A</li>
+<li>Hubbell JH, Seltzer SM. Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients (NIST Standard Reference Database 126): air, skeletal muscle (ICRU-44) and cortical bone (ICRU-44). https://physics.nist.gov/PhysRefData/XrayMassCoef/</li>
+<li>The Joint Commission. Sentinel Event Data 2024 Annual Review (list of sentinel event types: fluoroscopy resulting in permanent tissue injury). https://www.jointcommission.org/-/media/tjc/documents/resources/patient-safety-topics/sentinel-event/2024/2024_sentinel-event-_annual-review_published-2024.pdf</li>
+</ol></section>

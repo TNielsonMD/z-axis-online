@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">X-ray on-time in three fluoroscopy modes (first 200 ms)</text>
+<!-- grid lines at 33.3 ms frame boundaries -->
+<!-- Row 1 continuous -->
+<text x="120" y="72" font-size="14" fill="#1f2937" font-weight="bold">Continuous, 30 frames/s</text>
+<rect x="120" y="82" width="660" height="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<g stroke="#2563eb" stroke-width="1.5"><line x1="230" y1="82" x2="230" y2="116"/><line x1="340" y1="82" x2="340" y2="116"/><line x1="450" y1="82" x2="450" y2="116"/><line x1="560" y1="82" x2="560" y2="116"/><line x1="670" y1="82" x2="670" y2="116"/></g>
+<text x="450" y="136" text-anchor="middle" font-size="13" fill="#1f2937">beam always on: each frame (between blue ticks) integrates the full 33 ms</text>
+<!-- Row 2 pulsed 15 -->
+<text x="120" y="162" font-size="14" fill="#1f2937" font-weight="bold">Pulsed, 15 pulses/s, 8 ms pulses</text>
+<line x1="120" y1="204" x2="780" y2="204" stroke="#374151" stroke-width="1.5"/>
+<rect x="120" y="170" width="26" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="340" y="170" width="26" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="560" y="170" width="26" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<line x1="120" y1="222" x2="340" y2="222" stroke="#374151" stroke-width="1.5"/>
+<path d="M120 222 l8 -4 v8 z M340 222 l-8 -4 v8 z" fill="#374151"/>
+<text x="230" y="240" text-anchor="middle" font-size="13" fill="#1f2937">frame interval 1/15 s = 67 ms</text>
+<text x="380" y="192" font-size="13" fill="#dc2626">8 ms</text>
+<!-- Row 3 pulsed 7.5 -->
+<text x="120" y="270" font-size="14" fill="#1f2937" font-weight="bold">Pulsed, 7.5 pulses/s, 8 ms pulses</text>
+<line x1="120" y1="314" x2="780" y2="314" stroke="#374151" stroke-width="1.5"/>
+<rect x="120" y="280" width="26" height="34" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<rect x="560" y="280" width="26" height="34" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="353" y="302" text-anchor="middle" font-size="13" fill="#1f2937">interval 133 ms: smaller dose, choppier motion</text>
+<!-- time axis -->
+<line x1="120" y1="340" x2="780" y2="340" stroke="#374151" stroke-width="2"/>
+<g stroke="#374151" stroke-width="1.5"><line x1="120" y1="340" x2="120" y2="347"/><line x1="285" y1="340" x2="285" y2="347"/><line x1="450" y1="340" x2="450" y2="347"/><line x1="615" y1="340" x2="615" y2="347"/><line x1="780" y1="340" x2="780" y2="347"/></g>
+<g font-size="13" fill="#1f2937" text-anchor="middle"><text x="120" y="363">0</text><text x="285" y="363">50</text><text x="450" y="363">100</text><text x="615" y="363">150</text><text x="780" y="363">200</text></g>
+<text x="450" y="383" text-anchor="middle" font-size="14" fill="#1f2937">Time (ms)</text>
+<text x="410" y="414" text-anchor="middle" font-size="14" fill="#1f2937">Motion blur = speed × time the beam is on per frame. A wire tip moving 20 cm/s smears</text>
+<text x="410" y="432" text-anchor="middle" font-size="14" fill="#1f2937">≈ 6.7 mm in a 33 ms continuous frame but only ≈ 1.6 mm in an 8 ms pulse.</text>
+</svg>

@@ -1,0 +1,80 @@
+{
+ "slot": "PL79",
+ "questions": [
+  {
+   "id": "PHY36-001",
+   "kind": "scenario",
+   "topic": "Energy Discrimination",
+   "stem": "A 140 keV Tc-99m photon Compton-scatters through 45° in the patient and then travels straight down a collimator hole into the crystal. The camera uses a symmetric 20% window (126–154 keV). What happens to this event?",
+   "options": [
+    "It is rejected, because every scattered photon falls below the window",
+    "It is stopped by the septa, because it changed direction",
+    "It is accepted and recorded at the wrong location",
+    "It is accepted and recorded at its true point of origin"
+   ],
+   "answer": 2,
+   "explain": "A 45° scatter leaves the photon with about 130 keV, above the 126 keV lower edge, so the pulse-height analyzer accepts it. Because it now travels along a hole from the scatter site, it is placed there rather than at the source. The collimator judges only direction relative to the hole axis, and only larger scatter angles (beyond about 53° for a 20% window) are energy-rejected.",
+   "ref": "s14-1-6-2-3"
+  },
+  {
+   "id": "PHY36-002",
+   "kind": "pitfall",
+   "topic": "Energy Discrimination",
+   "stem": "Each morning a technologist peaks the camera on the Co-57 sheet source used for the extrinsic flood, then images Tc-99m patients all day without re-peaking. What is the expected effect on patient images?",
+   "options": [
+    "The 140 keV photopeak sits off center in the window, lowering counts and contrast and admitting more scatter",
+    "No effect, because Co-57 and Tc-99m emit photons of the same energy",
+    "Better uniformity, because the Co-57 window is narrower",
+    "A change in image magnification, because the window sets the pixel size"
+   ],
+   "answer": 0,
+   "explain": "Co-57 emits 122 keV photons, so a window centered there samples only the low side of the 140 keV Tc-99m photopeak plus scattered photons. Counts and contrast fall and scatter rises. Peaking must be done daily for each radionuclide imaged; the window has nothing to do with magnification or pixel size.",
+   "ref": "s14-1-6-2-3"
+  },
+  {
+   "id": "PHY36-003",
+   "kind": "concept",
+   "topic": "Spatial Localization",
+   "stem": "In Anger positioning logic, the position-weighted sums of the PMT signals are divided by the total signal Z = ΣS. What is the purpose of this division?",
+   "options": [
+    "To correct the image for attenuation in the patient",
+    "To make the computed position independent of the brightness of each flash",
+    "To convert the light signal into an energy in keV",
+    "To reject events that strike the edge of the crystal"
+   ],
+   "answer": 1,
+   "explain": "Dividing by the summed signal normalizes the centroid, so a bright and a dim flash at the same spot give the same X and Y. Z itself is the energy signal sent to the pulse-height analyzer. The division does not correct attenuation or reject edge events.",
+   "ref": "s14-1-6-2-2"
+  },
+  {
+   "id": "PHY36-004",
+   "kind": "scenario",
+   "topic": "Crystal Parameters",
+   "stem": "A department plans post-therapy I-131 (364 keV) imaging on a general-purpose camera with a 9.5 mm (3/8 inch) NaI(Tl) crystal. Apart from the collimator, what most limits detection efficiency?",
+   "options": [
+    "NaI(Tl) does not scintillate for photons above 200 keV",
+    "The photomultiplier tubes saturate above 300 keV",
+    "The pulse-height analyzer cannot be set above 200 keV",
+    "The crystal interacts with only about a third of 364 keV photons"
+   ],
+   "answer": 3,
+   "explain": "A 9.5 mm crystal interacts with about 92% of 140 keV photons but only about 37% of 364 keV photons; most pass straight through. A 15.9 mm crystal raises this to about 53% at some cost in intrinsic resolution. NaI scintillates at any energy and windows can be set for I-131.",
+   "ref": "s14-1-6-2-1"
+  },
+  {
+   "id": "PHY36-005",
+   "kind": "pitfall",
+   "topic": "Camera Corrections",
+   "stem": "The daily flood shows a large round cold area over one photomultiplier tube. To keep the schedule running, a colleague suggests acquiring a new high-count uniformity correction map to flatten the flood. Why is this inappropriate?",
+   "options": [
+    "Uniformity maps may only be acquired by the physicist once a year",
+    "Uniformity correction is applied before energy correction, so it would have no effect",
+    "Uniformity correction is meant for small residual variations; it would hide a hardware fault and add noise",
+    "Uniformity correction changes the energy window and would admit more scatter"
+   ],
+   "answer": 2,
+   "explain": "Uniformity correction is the last, fine step after energy and linearity correction. Using large correction factors to mask a failed or detuned tube leaves positioning and energy errors in place and amplifies noise; the tube must be repaired before patients are imaged. It does not change the energy window.",
+   "ref": "s14-1-6-2-4"
+  }
+ ]
+}

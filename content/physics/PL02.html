@@ -1,0 +1,99 @@
+<!--title: Photons, the EM spectrum and particle radiation-->
+<section><h2 id="s1-2">Electromagnetic radiation</h2>
+<p>The exam asks where x-rays and gamma rays come from, how photon energy relates to wavelength, where the spectrum becomes ionizing, and why particles can deliver therapy but cannot make an image.</p>
+
+<h3 id="s1-2-1">The photon</h3>
+<p>Electromagnetic (EM) radiation travels as a wave and interacts as a particle. Its energy arrives in packets called <strong>photons</strong> (quanta), and an atom absorbs a whole photon or none. A photon has no charge and no rest mass. Its energy is E = hf, where f is the frequency and h = 4.136 × 10<sup>−15</sup> eV·s is Planck's constant.</p>
+<p>In an x-ray beam the kV sets the photon energies (beam quality), and at a fixed kV the mAs sets the number of photons (quantity). If each photon is below the ionization energy, none of them ionizes, however intense the beam.</p>
+
+<h4 id="s1-2-1-origin">Where x-rays and gamma rays come from</h4>
+<p>X-rays and gamma rays are the same radiation, named by origin and not by energy. <strong>X-rays</strong> come from electrons outside the nucleus: bremsstrahlung, emitted when a fast electron is deflected and slowed by a nucleus's electric field, and characteristic x-rays from shell transitions (Lesson 1). Diagnostic tubes reach 150 keV and therapy linacs reach several MeV. <strong>Gamma rays</strong> come from an excited nucleus dropping to a lower state, at discrete energies: 140.5 keV for Tc-99m, 364 keV for I-131 and 662 keV for Cs-137. The energies of the two overlap, so energy cannot tell them apart.</p>
+<p><strong>Annihilation radiation</strong> comes from a positron meeting an electron. Their combined rest mass, 2 × 0.511 MeV, becomes two 511 keV photons emitted in opposite directions, the pairs that PET detects (Lessons 3 and 82).</p>
+<p class="callout"><strong>What they ask.</strong> X-ray versus gamma ray is about origin (electrons versus nucleus), not energy. Both have zero rest mass and travel at c. Annihilation photons are always 511 keV and travel in opposite directions.</p>
+
+<h4 id="s1-2-1-properties">Mass, speed and energy</h4>
+<p><strong>Energy and mass.</strong> E = mc<sup>2</sup> works in both directions. Annihilation turns mass into photon energy (511 keV per electron mass), and above 1.022 MeV a photon can create an electron–positron pair near a nucleus, which never happens at diagnostic x-ray energies.</p>
+<p><strong>Speed.</strong> Every photon, of any energy, travels at c = 2.998 × 10<sup>8</sup> m/s in vacuum, and x-rays travel essentially at c in tissue. Since c = fλ, a higher frequency means a shorter wavelength. Ultrasound, by contrast, is a mechanical wave that moves through soft tissue at about 1540 m/s, some 200,000 times slower.</p>
+<p><strong>Energy.</strong> Combining E = hf with c = fλ gives E = hc/λ. With hc = 1.24 keV·nm, that becomes the one formula here worth memorizing:</p>
+<p>E (keV) = 1.24 / λ (nm)</p>
+<p>A 140 keV Tc-99m photon has λ = 1.24/140 = 0.0089 nm and a frequency of about 3.4 × 10<sup>19</sup> Hz. Green light at 550 nm carries 1240/550 ≈ 2.3 eV. A 1.5 T MR scanner transmits at 63.9 MHz, so each RF photon carries 4.136 × 10<sup>−15</sup> × 6.39 × 10<sup>7</sup> ≈ 2.6 × 10<sup>−7</sup> eV, about 50 million times less than the 13.6 eV needed to ionize hydrogen. At 3 T (128 MHz) each photon carries about 5 × 10<sup>−7</sup> eV, still tens of millions of times too little to ionize.</p>
+
+<h3 id="s1-2-2">The electromagnetic spectrum</h3>
+<p>The EM spectrum spans more than 15 orders of magnitude in energy, from radio waves to MeV gamma rays (<a class="xref" href="#x-phy01-d4">Figure 2.1</a>).</p>
+
+<figure class="fig" id="x-phy01-d4"><img src="/physics/img/PHY01-d4.svg" width="900" height="450" alt="Electromagnetic spectrum on aligned logarithmic scales of wavelength, photon energy and frequency, marking the ionizing boundary near 10 to 15 eV and the energies used in MRI, microwave ablation, visible light, mammography, radiography, CT, SPECT and PET"><figcaption><b class="cap-label">Figure 2.1.</b> <span class="cap-p"><strong>The electromagnetic spectrum in radiology.</strong> MRI and microwave ablation lie far below the ionizing boundary, and all x-ray and nuclear imaging lies about three orders of magnitude or more above it.</span></figcaption></figure>
+
+<h4 id="s1-2-2-ionizing">Ionizing radiation</h4>
+<p>Radiation is <strong>ionizing</strong> if one photon or particle can remove an electron from an atom. The outer electrons of tissue atoms need about 11–15 eV (carbon 11.3, hydrogen and oxygen 13.6, nitrogen 14.5 eV), so the boundary lies in the far ultraviolet, at roughly 10–15 eV or wavelengths near 100 nm. Textbooks differ slightly on the exact cut-off. Diagnostic x-rays and nuclear medicine photons, at 15 to 511 keV, are far above it.</p>
+<p>Photons are <strong>indirectly ionizing</strong>. A photon gives all or part of its energy to one electron by a photoelectric or Compton interaction, and that fast electron creates thousands of ion pairs along its track. In air the average energy spent per ion pair, the W-value, is 33.97 eV, which is more than the ionization energy because much of the energy goes into excitation. A 140 keV photon absorbed in air therefore yields about 140,000/34 ≈ 4,100 ion pairs, and a 70 keV photon about 2,100. Ionization chambers measure this charge (Lesson 25), and the resulting DNA damage belongs to radiobiology (Lesson 19).</p>
+
+<h4 id="s1-2-2-nonionizing">Non-ionizing radiation</h4>
+<p>Below the boundary, photons heat tissue or excite molecules but cannot ionize. Radio frequencies (64 MHz at 1.5 T, 128 MHz at 3 T) and microwaves (ablation probes at 915 MHz or 2.45 GHz) heat by driving ions and polar molecules. Visible light (about 1.7–3.3 eV) is the output of scintillators, phosphors and displays. Ultraviolet straddles the boundary, and most UV injures skin photochemically, by linking adjacent DNA bases, rather than by ionization.</p>
+<p>An EM wave is an electric and a magnetic field oscillating in phase, perpendicular to each other and to the direction of travel (a transverse wave). In MRI they do different jobs. The magnetic component of the RF field, B<sub>1</sub>, tips the protons' magnetization when it oscillates at the Larmor frequency (Lesson 64). The electric component, and the currents induced in conductive tissue, deposit heat, so RF exposure is limited by the specific absorption rate (SAR; Lesson 75). The RF hazard is heating and burns, not DNA breaks.</p>
+<p class="callout"><strong>What they ask.</strong> E (keV) = 1.24/λ (nm), and ionization needs roughly 10–15 eV per photon. MRI (RF) and visible light are non-ionizing. Ultrasound is non-ionizing too, but it is a mechanical wave and not electromagnetic at all, so when a question asks for non-ionizing electromagnetic radiation the answer is MRI and ultrasound is the distractor.</p>
+
+<h4 id="s1-2-2-absorption">How the body absorbs the spectrum</h4>
+<p>X-rays below about 20 keV are absorbed in the first centimeters and add skin dose without reaching the detector, which is why tubes are filtered (Lesson 12). Mammography uses that low end because the breast is thin and needs soft-tissue contrast. Diagnostic x-rays (about 20–150 keV) are partly absorbed and partly transmitted, and that balance makes contrast: the half-value layer in water is about 1.8 cm at 30 keV and 3.4 cm at 60 keV. For gamma and annihilation photons it is about 4.5 cm at 140 keV and 7.2 cm at 511 keV, so enough escape the patient for emission imaging.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> RF penetrates the body and deposits heat throughout, and at 3 T the shorter RF wavelength in tissue also causes uneven excitation (dielectric shading). Infrared, visible and UV light are absorbed within millimeters of the surface, so they are useless for transmission imaging of deep anatomy.</p>
+</section>
+
+<section><h2 id="s1-3">Particulate radiation</h2>
+<p>Particulate radiation consists of particles with rest mass. Charged particles ionize directly, lose energy continuously and stop within a definite range (<a class="xref" href="#x-phy01-t4">Table 2.1</a>).</p>
+
+<figure class="tbl" id="x-phy01-t4"><figcaption><b class="cap-label">Table 2.1.</b> <span class="cap-title">Particles met in radiology, with a photon for comparison</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Radiation</th><th>Charge</th><th>Rest energy</th><th>Penetration in water</th><th>Where it appears</th></tr></thead>
+<tbody>
+<tr><td>Electron (β<sup>−</sup>)</td><td>−1</td><td>0.511 MeV</td><td>Range 0.14 mm at 100 keV, 4.4 mm at 1 MeV</td><td>β<sup>−</sup> therapy, tube current, secondary electrons</td></tr>
+<tr><td>Positron (β<sup>+</sup>)</td><td>+1</td><td>0.511 MeV</td><td>F-18: 0.6 mm mean, 2.4 mm max</td><td>PET tracers</td></tr>
+<tr><td>Proton</td><td>+1</td><td>938.3 MeV</td><td>Range 15.8 cm at 150 MeV</td><td>Cyclotrons, proton therapy</td></tr>
+<tr><td>Alpha particle</td><td>+2</td><td>3727 MeV</td><td>Range 0.04 mm at 5 MeV</td><td>Ra-223 therapy, radon</td></tr>
+<tr><td>Neutron</td><td>0</td><td>939.6 MeV</td><td>No fixed range</td><td>Reactors, high-energy linacs</td></tr>
+<tr><td>Neutrino</td><td>0</td><td>Nearly zero</td><td>Passes through the Earth</td><td>β decay and EC</td></tr>
+<tr><td>Photon</td><td>0</td><td>None</td><td>No fixed range; HVL 4.5 cm at 140 keV</td><td>All imaging</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s1-3-1">Electrons and positrons</h3>
+<p>You meet electrons as the tube current, as the β<sup>−</sup> particles of I-131, Y-90 and Lu-177, and as the secondary electrons (photoelectrons and Compton electrons) that deposit the dose from photons. Being light, an electron is easily deflected and follows a tortuous path. Its range in water is about 0.14 mm at 100 keV and 4.4 mm at 1 MeV. Above about 1 MeV, allow 0.5 cm of tissue per MeV: the most energetic β<sup>−</sup> particles of Y-90 (E<sub>max</sub> 2.28 MeV) travel about 1.1 cm.</p>
+<p>Each β decay shares its energy between the β particle and a neutrino or antineutrino, in varying proportions. The β energies therefore form a continuous spectrum from zero to E<sub>max</sub>, with a mean of roughly one-third of E<sub>max</sub>. I-131 has an E<sub>max</sub> of 606 keV and a mean of 192 keV, and these short-range β<sup>−</sup> particles give most of the thyroid dose.</p>
+<p>The <strong>positron</strong> is the electron's antiparticle, with the same mass and the opposite charge. It slows down in tissue and, nearly at rest, annihilates with an electron into two 511 keV photons. The distance it travels first, the positron range, blurs PET. The mean range in water is 0.6 mm for F-18 but 7.1 mm for the energetic positrons of Rb-82, which is why Rb-82 images are blurrier on the same scanner. The photon energy is not the reason, because annihilation photons are 511 keV whatever the nuclide.</p>
+
+<h3 id="s1-3-2">Heavy charged particles</h3>
+<p>An <strong>alpha particle</strong> is a helium-4 nucleus: two protons and two neutrons, charge +2, emitted by heavy nuclei with a few MeV. It ionizes densely (high linear energy transfer) and stops quickly. A 5 MeV alpha travels about 0.04 mm in water, a few cell diameters, and cannot cross the dead outer layer of skin. Alpha emitters are therefore harmless outside the body and dangerous inside it, with a radiation weighting factor of 20 (Lesson 7). Radium-223 therapy uses this, delivering intense dose within 0.1 mm of bone surfaces.</p>
+<p>A <strong>proton</strong>, 1,836 times heavier than an electron, travels nearly straight and deposits a burst of dose just before stopping, the Bragg peak. Proton therapy uses this to place dose at depth and spare the tissue beyond; a 150 MeV proton stops at about 15.8 cm in water. In imaging, protons appear mainly as the cyclotron beams that make PET and SPECT radionuclides.</p>
+
+<h3 id="s1-3-3">Uncharged particles</h3>
+<p><strong>Neutrons</strong> have no charge, so they interact only with nuclei, by collision or capture. They have no fixed range and are best slowed by hydrogen-rich materials (water, polyethylene, concrete); lead is a poor neutron shield. Neutron capture in reactors makes many medical radionuclides (Mo-98 + n → Mo-99), and neutrons are a shielding concern around therapy linacs above about 10 MV.</p>
+<p><strong>Neutrinos</strong> (from β<sup>+</sup> decay and electron capture) and <strong>antineutrinos</strong> (from β<sup>−</sup> decay) are uncharged, almost massless, and almost never interact. They carry off part of the energy of each β decay, and that energy contributes neither dose nor signal. On the exam their only job is to explain the continuous β spectrum.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> ICRP 103 gives protons a radiation weighting factor of 2 and neutrons an energy-dependent one peaking near 20 around 1 MeV; the NRC uses a quality factor of 10 for neutrons when the energy is unknown. A free neutron decays to a proton, an electron and an antineutrino with a mean life of about 880 s, a half-life near 10 minutes.</p>
+
+<h4 id="s1-3-3-imaging">Why particles do not make diagnostic images</h4>
+<p>An image needs radiation that leaves the body in a straight line. Electrons and alphas stop within millimeters, and protons stop at a set depth. Neutrons penetrate but are hard to detect, scatter widely, activate tissue and carry a high weighting factor. Photons have a probability of interaction rather than a range, so a useful fraction crosses the body unscattered. Every nuclear medicine imaging agent must therefore emit photons. A pure β<sup>−</sup> emitter such as Y-90 can be imaged only through its bremsstrahlung or a rare internal pair-production branch, and PET images annihilation photons, not positrons.</p>
+<p class="callout"><strong>What they ask.</strong> The same ranges guide safety, because outside the patient only photons matter. After Lu-177 therapy the β<sup>−</sup> particles (E<sub>max</sub> 0.50 MeV) stop within millimeters, so the dose rate beside the patient, and the reading on a survey meter at 1 m, come from the 113 and 208 keV gamma rays. A count rate that drops to background when a thin cap covers the probe window means β particles or very soft photons.</p>
+</section>
+
+<section><h2 id="pl02-key">If you remember nothing else</h2>
+<ul>
+<li>X-rays come from electrons and gamma rays come from the nucleus; the names say nothing about energy.</li>
+<li>Annihilation gives two 511 keV photons in opposite directions.</li>
+<li>E = hf and E (keV) = 1.24/λ (nm), and every photon travels at c.</li>
+<li>Ionization needs about 10–15 eV per photon, so MRI's RF is non-ionizing and its hazard is heating; ultrasound is not EM radiation.</li>
+<li>β energies form a continuous spectrum with a mean of roughly one-third of E<sub>max</sub>, because a neutrino or antineutrino shares the decay energy.</li>
+<li>A 5 MeV alpha particle travels about 0.04 mm in water and has a radiation weighting factor of 20.</li>
+<li>Charged particles have finite ranges, so only photons carry images out of the body.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl02-refs">Sources</h2>
+<ol>
+<li>National Institute of Standards and Technology. CODATA internationally recommended 2022 values of the fundamental physical constants (electron, proton and neutron rest energies, atomic mass unit, Planck constant, speed of light, proton gyromagnetic ratio). https://physics.nist.gov/cuu/Constants/</li>
+<li>International Atomic Energy Agency, Nuclear Data Section. LiveChart of Nuclides (ENSDF decay data). https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html</li>
+<li>Kramida A, Ralchenko Yu, Reader J, NIST ASD Team. NIST Atomic Spectra Database: ionization energies. https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html</li>
+<li>International Commission on Radiation Units and Measurements. ICRU Report 90: Key data for ionizing-radiation dosimetry: measurement standards and applications. J ICRU 2016;14(1).</li>
+<li>Lubner MG, Brace CL, Hinshaw JL, Lee FT Jr. Microwave tumor ablation: mechanism of action, clinical results, and devices. J Vasc Interv Radiol 2010;21(8 Suppl):S192–S203. doi:10.1016/j.jvir.2010.04.007</li>
+<li>Hubbell JH, Seltzer SM. Tables of X-ray mass attenuation coefficients and mass energy-absorption coefficients (NIST Standard Reference Database 126): water, liquid. https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html</li>
+<li>Berger MJ, Coursey JS, Zucker MA, Chang J. ESTAR, PSTAR and ASTAR: computer programs for calculating stopping-power and range tables for electrons, protons and helium ions (NIST Standard Reference Database 124). https://physics.nist.gov/PhysRefData/Star/Text/</li>
+<li>Conti M, Eriksson L. Physics of pure and non-pure positron emitters for PET: a review and a discussion. EJNMMI Phys 2016;3:8. doi:10.1186/s40658-016-0144-5</li>
+<li>International Commission on Radiological Protection. The 2007 recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann ICRP 2007;37(2–4).</li>
+<li>Particle Data Group, Navas S, et al. Review of Particle Physics: n mean life. Phys Rev D 2024;110:030001. https://pdg.lbl.gov/2024/AtomicNuclearProperties/neutron.html</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 20.1004, Units of radiation dose (quality factors). https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A/section-20.1004</li>
+</ol></section>

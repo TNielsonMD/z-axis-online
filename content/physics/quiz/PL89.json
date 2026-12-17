@@ -1,0 +1,185 @@
+{
+ "slot": "PL89",
+ "questions": [
+  {
+   "id": "PHY40-008",
+   "kind": "scenario",
+   "topic": "CT Registration",
+   "stem": "On one PET/CT scanner, every patient scanned this week shows FDG uptake displaced about 8 mm in the same direction from the CT anatomy, including patients who held perfectly still. What is the best next step?",
+   "options": [
+    "Repeat the daily detector check with the Ge-68 cylinder",
+    "Cross-calibrate the scanner against the dose calibrator",
+    "Coach patients to breathe shallowly during the CT scan",
+    "Measure PET–CT alignment with a dual-modality phantom"
+   ],
+   "answer": 3,
+   "explain": "A shift that is the same in every patient points to a hardware registration error (wrong stored gantry offset, misalignment or table sag), which is measured with a phantom whose sources show on both modalities. The detector check and cross-calibration test counts and SUV, not spatial alignment. Breathing causes variable misregistration near the diaphragm, not a fixed shift in every patient.",
+   "ref": "s14-4-8-4"
+  },
+  {
+   "id": "PHY40-014",
+   "kind": "scenario",
+   "topic": "I-131 Sodium Iodide",
+   "stem": "A resident asks why a thyroid uptake study uses I-123 rather than I-131, given that the gland handles both isotopes identically. Which property of I-131 chiefly explains its far higher thyroid dose per MBq?",
+   "options": [
+    "Its 364 keV gamma ray, most of which is absorbed in the gland",
+    "Its beta particles, absorbed within about 2 mm of each decay",
+    "Its higher specific activity at the time of administration",
+    "Its stronger binding to thyroglobulin within the follicles"
+   ],
+   "answer": 1,
+   "explain": "I-131 beta particles (mean range about 0.4 mm, maximum about 2 mm) deposit their energy inside the gland and give most of its thyroid dose, while I-123 decays by electron capture without betas; per unit activity I-131 gives roughly 100 times the thyroid dose. Most of the 364 keV gamma energy escapes the small gland. Both are the same element and chemical form, so trapping and organification do not differ.",
+   "ref": "s14-4-5-1-1"
+  },
+  {
+   "id": "PHY40-015",
+   "kind": "calculation",
+   "topic": "Y-90 Microspheres",
+   "stem": "Glass Y-90 microspheres are planned to deliver 100 Gy to a 1.2 kg liver lobe, assuming complete local absorption and no lung shunt. About how much activity must be delivered?",
+   "options": [
+    "1.7 GBq",
+    "1.2 GBq",
+    "6.0 GBq",
+    "2.4 GBq"
+   ],
+   "answer": 3,
+   "explain": "One GBq of Y-90 decaying completely in 1 kg deposits about 50 Gy, so activity = 100 Gy × 1.2 kg ÷ 50 = 2.4 GBq. Dividing by the mass instead of multiplying gives 1.7 GBq.",
+   "ref": "s14-4-5-1-2"
+  },
+  {
+   "id": "PHY40-016",
+   "kind": "calculation",
+   "topic": "Y-90 Microspheres",
+   "stem": "A Tc-99m MAA study before radioembolization shows a 20% lung shunt fraction. If 3.0 GBq of Y-90 is planned, what is the estimated lung dose, assuming 1 kg of lung?",
+   "options": [
+    "30 Gy",
+    "15 Gy",
+    "60 Gy",
+    "3 Gy"
+   ],
+   "answer": 0,
+   "explain": "The lungs receive 0.20 × 3.0 = 0.6 GBq, and 0.6 GBq × 50 Gy per GBq per kg ÷ 1 kg = 30 Gy, which reaches the commonly used single-treatment limit for glass spheres. 15 Gy and 60 Gy come from halving or doubling the 50 Gy factor.",
+   "ref": "s14-4-5-1-2"
+  },
+  {
+   "id": "PHY40-017",
+   "kind": "concept",
+   "topic": "Ra-223 Dichloride",
+   "stem": "Ra-223 dichloride causes relatively little marrow suppression for an effective dose to bone metastases, compared with beta-emitting bone agents. Why?",
+   "options": [
+    "Ra-223 is cleared rapidly from the blood into the urine",
+    "Ra-223 emits no photons, so marrow receives no gamma dose",
+    "Its alpha particles stop within 0.1 mm of the bone surface",
+    "Its half-life is much shorter than that of Sm-153"
+   ],
+   "answer": 2,
+   "explain": "The alphas from Ra-223 and its daughters stop within a few cell diameters, so dose stays at the bone metastases instead of crossfiring millimeters into marrow as betas do. Ra-223 is excreted mainly through the bowel, it does emit weak photons, and its 11.4-day half-life is longer than Sm-153's 46.3 hours.",
+   "ref": "s14-4-5-1-3"
+  },
+  {
+   "id": "PHY40-018",
+   "kind": "regulation",
+   "topic": "Written Directive",
+   "stem": "Which of these administrations requires a written directive under 10 CFR 35.40?",
+   "options": [
+    "370 MBq (10 mCi) F-18 FDG for oncologic PET",
+    "1.1 GBq (30 mCi) Tc-99m sestamibi for myocardial perfusion",
+    "0.37 MBq (10 µCi) I-131 sodium iodide for a thyroid uptake",
+    "185 MBq (5 mCi) I-131 sodium iodide for a whole-body scan"
+   ],
+   "answer": 3,
+   "explain": "A written directive is required for any I-131 sodium iodide administration above 1.11 MBq (30 µCi), even a diagnostic one, and for any therapeutic dosage. A 10 µCi uptake dose is below the threshold, and diagnostic FDG and sestamibi never need one.",
+   "ref": "s14-4-5-4"
+  },
+  {
+   "id": "PHY40-019",
+   "kind": "scenario",
+   "topic": "Medical Events",
+   "stem": "A patient prescribed 5.55 GBq (150 mCi) of I-131 for remnant ablation receives 3.7 GBq (100 mCi) because the wrong capsule was dispensed. The remnant dose is far more than 0.5 Sv below the intended dose. Which statement is correct?",
+   "options": [
+    "A medical event; telephone the NRC by the next calendar day",
+    "Not a medical event, because the patient received less than prescribed",
+    "Not a medical event, because the dosage error is under 50%",
+    "A medical event, but only a written report within 15 days is needed"
+   ],
+   "answer": 0,
+   "explain": "The dosage is 33% low (at least 20%) and the organ dose differs by more than 0.5 Sv, so both medical event criteria are met; underdosing counts as well as overdosing. The NRC is called by the next calendar day, the written report follows within 15 days, and the referring physician and patient are told within 24 hours.",
+   "ref": "s14-4-5-4"
+  },
+  {
+   "id": "PHY40-020",
+   "kind": "scenario",
+   "topic": "Patient Release",
+   "stem": "The morning after 5.55 GBq (150 mCi) of I-131 for thyroid cancer, a patient's measured dose rate at 1 m is 0.05 mSv/h (5 mrem/h). Under NRC guidance, which is correct?",
+   "options": [
+    "She cannot be released until retained activity falls below 1.2 GBq (33 mCi) by calculation",
+    "She may be released with written instructions, and the release based on dose rate must be recorded",
+    "She may be released without instructions, because the dose rate is below 0.07 mSv/h",
+    "She must stay hospitalized for at least one physical half-life (8 days)"
+   ],
+   "answer": 1,
+   "explain": "Release is allowed at 0.07 mSv/h (7 mrem/h) or less at 1 m, but instructions are required above 0.02 mSv/h (2 mrem/h), and a release based on measured dose rate must be recorded. The activity table is only one of the allowed methods, and there is no minimum hospital stay.",
+   "ref": "s14-4-5-5"
+  },
+  {
+   "id": "PHY40-021",
+   "kind": "pitfall",
+   "topic": "Staff Dose",
+   "stem": "A radiopharmacist draws FDG dosages all day. Where should her ring dosimeter be worn?",
+   "options": [
+    "On the non-dominant hand, chip facing outward",
+    "On the collar, because whole-body dose is the limiting quantity",
+    "On the hand that holds the syringe, chip facing the source",
+    "On the wrist of the syringe hand, to keep it clean"
+   ],
+   "answer": 2,
+   "explain": "The ring should record the highest extremity dose, which is on the hand holding the syringe and on the palm side facing the source. A collar badge measures a different quantity, and a wrist or back-of-hand position underestimates finger dose, which in radiopharmacy often exceeds 10% of the 500 mSv extremity limit.",
+   "ref": "s14-4-6"
+  },
+  {
+   "id": "PHY40-022",
+   "kind": "calculation",
+   "topic": "Propagation of Error",
+   "stem": "A sample gives 2,500 counts in 5 minutes and background gives 900 counts in 5 minutes. What are the net counts and their standard deviation?",
+   "options": [
+    "1,600 ± 40",
+    "1,600 ± 30",
+    "1,600 ± 50",
+    "1,600 ± 58"
+   ],
+   "answer": 3,
+   "explain": "Net counts are 2,500 − 900 = 1,600, and the variances add even though the counts subtract: σ = √(2,500 + 900) = √3,400 ≈ 58. Taking √1,600 = 40 ignores the background's own uncertainty; 50 and 30 are the standard deviations of the gross and background counts alone.",
+   "ref": "s14-4-7"
+  },
+  {
+   "id": "PHY40-023",
+   "kind": "scenario",
+   "topic": "PET Testing",
+   "stem": "A uniform cylinder filled with F-18, assayed in the site's own dose calibrator, gives a mean SUV of 0.90 on the PET scanner. If this is not corrected, patient SUVs will be:",
+   "options": [
+    "About 10% too low",
+    "About 10% too high",
+    "Correct, because SUV is a ratio that cancels calibration errors",
+    "Too low only in lesions smaller than twice the resolution"
+   ],
+   "answer": 0,
+   "explain": "A uniform phantom should give SUV 1.0; a reading of 0.90 means the scanner reports 10% less concentration than the calibrator-measured activity implies, so every patient SUV will be about 10% low. The numerator and denominator come from different instruments, so the error does not cancel. Partial-volume loss in small lesions is a separate effect.",
+   "ref": "s14-4-8-3"
+  },
+  {
+   "id": "PHY40-024",
+   "kind": "scenario",
+   "topic": "NM Testing",
+   "stem": "A SPECT acquisition of a point source with a 360° orbit reconstructs as a small ring instead of a point. Which quality control measurement is most likely out of tolerance?",
+   "options": [
+    "Energy peaking",
+    "Center of rotation",
+    "Dose calibrator constancy",
+    "Count-rate performance"
+   ],
+   "answer": 1,
+   "explain": "A center-of-rotation offset of more than about half a pixel back-projects each view to the wrong place, turning a point into a ring with a 360° orbit (or a tuning fork with 180°). Mispeaking lowers counts and contrast but does not split a point source, and the other tests do not affect geometry.",
+   "ref": "s14-4-8-2"
+  }
+ ]
+}

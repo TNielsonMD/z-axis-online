@@ -1,0 +1,90 @@
+{
+  "slot": "MK15",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 68-year-old man had a right total hip arthroplasty with acetabular bone grafting 1 year ago and now reports stiffness. AP radiograph of the right hip is shown. What does the arrow indicate?",
+      "image": { "src": "7159040/rb-53-01-0056-g04.webp", "crop": null, "alt": "Frontal radiograph of the right hip with arthroplasty" },
+      "options": ["Heterotopic ossification", "Displaced greater trochanteric fracture", "Extruded cement", "Calcified periprosthetic abscess", "Polyethylene debris"],
+      "answer": 0,
+      "explain": "Amorphous, trabeculated bone in the periarticular soft tissues lateral to the proximal femur after arthroplasty is heterotopic ossification, a common complication that is usually clinically silent but can limit motion. Unlike extruded cement, which is homogeneously dense and featureless, heterotopic bone matures to show a cortex and internal trabeculae. Male sex, age over 65, prior hip surgery, and spondyloarthropathy are risk factors.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 79-year-old woman with a left hip arthroplasty fell at home. AP radiograph of the left femur is shown; on review of serial films, the femoral stem has subsided and is judged loose, but proximal bone stock is adequate. How is this periprosthetic fracture classified in the Vancouver system?",
+      "image": { "src": "7159040/rb-53-01-0056-g08.webp", "crop": [0, 0.28, 1, 0.85], "alt": "Frontal radiograph of the left proximal femur with a femoral stem" },
+      "options": ["B2", "B1", "B3", "AG", "C"],
+      "answer": 0,
+      "explain": "The fracture is at the tip of the femoral stem, the typical stress-riser location for postoperative fractures, so it is a Vancouver type B; with a loose stem and adequate bone stock it is B2. B1 has a well-fixed stem and B3 a loose stem with substantial bone loss. Type C fractures occur well below the tip of the stem, and type A involves the trochanters.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 71-year-old woman with a left hip arthroplasty has fever, thigh swelling, and elevated inflammatory markers. Coronal reformatted CT of the thighs is shown. Click the abnormality.",
+      "image": { "src": "7159040/rb-53-01-0056-g09.webp", "crop": [0.2, 0, 1, 0.558], "alt": "Coronal reformatted CT of the thighs, soft tissue window" },
+      "spot": [0.62, 0.72, 0.88, 1],
+      "explain": "Along the lateral aspect of the distal femoral stem there is an oval fluid collection containing gas bubbles, in keeping with a periprosthetic abscess from an infected arthroplasty. Gas in a collection in contact with the implant, remote from recent surgery, is highly suspicious for infection. Do not confuse it with the normal mottled subcutaneous fat, which lies more superficially and lacks a defined collection.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 66-year-old woman with a left total hip arthroplasty placed 12 years ago has gradually increasing groin pain. Coronal CT reformat is shown. What is the most likely diagnosis?",
+      "image": { "src": "7159040/rb-53-01-0056-g14.webp", "crop": null, "alt": "Coronal reformatted CT of the left hip arthroplasty" },
+      "options": ["Polyethylene liner wear", "Acetabular component loosening", "Superior dislocation of the femoral head", "Vancouver type A fracture", "Heterotopic ossification"],
+      "answer": 0,
+      "explain": "The metallic head sits eccentrically in the cup, with loss of the superior (weight-bearing) space between the head and the acetabular shell, which indicates wear of the polyethylene liner. The head remains within the cup, so this is not a dislocation. Wear particles can incite granulomatous osteolysis, so wear should prompt a search for periprosthetic lucency.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 62-year-old man with a left total hip arthroplasty has new thigh pain. On the AP radiograph, a lucency is present at the bone-implant interface (arrowhead). In which femoral (Gruen) zone is this lucency?",
+      "image": { "src": "7159040/rb-53-01-0056-g13.webp", "crop": [0, 0.08, 0.432, 0.97], "alt": "Frontal radiograph of the left hip arthroplasty" },
+      "options": ["Zone 1", "Zone 4", "Zone 7", "Zone 8", "Zone 14"],
+      "answer": 0,
+      "explain": "On the AP view, zones 1 to 3 run proximal to distal along the lateral side of the stem, zone 4 is at the tip, and zones 5 to 7 run back up the medial side, ending at the calcar (zone 7). The arrowhead marks the proximal lateral stem, so this is zone 1. Zones 8 to 14 are used only on the lateral view, so they cannot be assigned from an AP radiograph.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "fixed": true,
+      "stem": "A 70-year-old man has a stiff hip 1 year after total hip arthroplasty. The AP radiograph shows a continuous bony bridge between the femur and the inferior acetabular margin. What is the Brooker grade?",
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV"],
+      "answer": 3,
+      "explain": "Brooker grade IV is bony ankylosis: heterotopic bone bridges the pelvis and femur. Grade III is ossification occupying more than half the space between pelvis and femur without bridging, grade II occupies less than half, and grade I consists of isolated small islands of bone. The grade is assigned on the AP radiograph of the hip.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 72-year-old man with ankylosing spondylitis and prior heterotopic ossification after a contralateral hip replacement is scheduled for total hip arthroplasty. Which perioperative measure is used to reduce the risk of recurrent heterotopic ossification?",
+      "options": ["Low-dose radiation therapy", "Bisphosphonate infusion", "Systemic corticosteroids", "Prophylactic antibiotics", "Postoperative immobilization"],
+      "answer": 0,
+      "explain": "Low-dose radiation therapy and NSAIDs are the established prophylactic options for heterotopic ossification after hip arthroplasty; NSAIDs are avoided in patients with peptic ulcer disease or gastrointestinal intolerance. This patient has several risk factors: male sex, spondyloarthropathy, and prior heterotopic ossification. Antibiotics reduce infection risk but have no effect on heterotopic bone formation.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 74-year-old woman has a cemented femoral stem placed 8 years ago. Which radiographic finding indicates loosening of the cemented component?",
+      "options": ["Lucency greater than 2 mm at the cement-bone interface", "Thin sclerotic line at the cement-bone interface", "Cortical thickening near the stem tip", "Rounding of the calcar", "Small foci of heterotopic ossification"],
+      "answer": 0,
+      "explain": "For a cemented component, a lucency wider than 2 mm at the cement-bone interface, a lucency that progressively widens on serial films, or a fracture of the cement mantle indicates loosening. A thin lucent line with a sclerotic margin under 2 mm is a common stable finding. Cortical thickening near the stem tip and calcar remodeling reflect altered load transfer (stress shielding) rather than loosening.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 67-year-old man with a painful hip arthroplasty has periprosthetic lucency on radiographs. Which additional radiographic finding most favors septic rather than aseptic loosening?",
+      "options": ["Periosteal reaction along the femur", "Eccentric position of the femoral head", "Stress shielding of the proximal femur", "Lucency confined to a single Gruen zone", "Brooker grade I heterotopic ossification"],
+      "answer": 0,
+      "explain": "Periosteal new bone along the femur and rapidly progressive lucency are the radiographic findings that point toward infection; joint effusion and periprosthetic fluid collections also raise suspicion. An eccentric femoral head indicates polyethylene wear, which causes aseptic particle-induced osteolysis. Distinguishing septic from aseptic loosening on radiographs is difficult, and comparison with prior films is very helpful.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 76-year-old woman has had two nontraumatic dislocations within 6 weeks of a total hip arthroplasty. Which radiographic finding most likely explains the instability?",
+      "options": ["Excessively vertical acetabular cup", "Thin lucency in Gruen zone 7", "Brooker grade I heterotopic ossification", "Cortical thickening at the stem tip", "Cemented femoral stem"],
+      "answer": 0,
+      "explain": "Malposition of the components, particularly an acetabular cup that is too vertical (steep abduction angle) or excessively anteverted or retroverted, predisposes to dislocation. Early dislocations are also related to immature pseudocapsule and soft tissues. A small lucency, minor heterotopic bone, or cortical remodeling does not cause instability.",
+      "ref": "s7"
+    }
+  ]
+}

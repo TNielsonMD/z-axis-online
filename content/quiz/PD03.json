@@ -1,0 +1,135 @@
+{
+  "slot": "PD03",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 10-day-old infant born at 28 weeks' gestation develops feeding intolerance, increased gastric residuals and mild abdominal distension. Vital signs are stable. A supine abdominal radiograph is shown. What is the next best imaging step to look for early bowel wall injury?",
+      "image": { "src": "5537125/qims-07-03-336-f1.webp", "crop": null, "alt": "Supine frontal abdominal radiograph of a neonate" },
+      "options": ["Bowel ultrasound with color Doppler", "Upper GI series with barium", "Contrast enema", "CT of the abdomen with IV contrast", "No further imaging is needed"],
+      "answer": 0,
+      "explain": "The radiograph shows only diffuse gaseous distension of bowel loops, a nonspecific finding of suspected (early) NEC. Bowel ultrasound can show earlier, more specific signs that radiographs miss: wall thickening, loss of wall layering, altered perfusion on color Doppler, tiny intramural gas bubbles and small amounts of free fluid. Barium studies are contraindicated when NEC is suspected because of the risk of perforation, and CT adds radiation without being the standard tool in neonates.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 2-week-old preterm infant has bloody stools and abdominal distension. A supine frontal abdominal radiograph is shown. What does the arrowhead in the right lower quadrant indicate?",
+      "image": { "src": "5537125/qims-07-03-336-f3.webp", "crop": [0, 0, 0.455, 1], "alt": "Supine frontal abdominal radiograph of a neonate" },
+      "options": ["Intramural gas (pneumatosis intestinalis)", "Gas in the portal venous system", "Retained meconium in the cecum", "Normal colonic haustra", "Umbilical venous catheter"],
+      "answer": 0,
+      "explain": "The arrowhead marks linear and bubbly lucencies following the bowel wall, which is pneumatosis intestinalis, the radiographic hallmark of proven NEC. Portal venous gas appears instead as branching lucencies extending to the periphery of the liver. Retained stool or meconium can mimic the bubbly form of pneumatosis, which is why the linear (curvilinear) pattern along the wall is the more specific sign.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 3-week-old infant born at 27 weeks with known NEC becomes hypotensive and acidotic, with marked abdominal distension. A horizontal-beam lateral abdominal radiograph is shown. Which modified Bell stage do these findings indicate?",
+      "image": { "src": "5537125/qims-07-03-336-f3.webp", "crop": [0.462, 0, 1, 1], "alt": "Horizontal-beam lateral abdominal radiograph of a neonate" },
+      "options": ["Stage IA", "Stage IIA", "Stage IIB", "Stage IIIA", "Stage IIIB"],
+      "fixed": true,
+      "answer": 4,
+      "explain": "The arrow shows free intraperitoneal air collecting beneath the anterior abdominal wall, which is pneumoperitoneum from bowel perforation. In the modified Bell criteria, pneumoperitoneum defines stage IIIB (advanced NEC, perforated bowel) and is an indication for urgent surgery. Stage IIIA has the same severe systemic picture with definite ascites but intact bowel and no free air.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 30-week preterm infant has new abdominal distension and occult blood in the stool. A high-frequency ultrasound of the abdomen is shown. Which abnormality of the loop indicated by the arrow is shown?",
+      "image": { "src": "5537125/qims-07-03-336-f5.webp", "crop": [0, 0, 0.94, 1], "alt": "Abdominal ultrasound of a neonate, high-frequency linear transducer" },
+      "options": ["Loss of wall layering with increased echogenicity", "Normal gut signature with preserved layers", "Intraluminal meconium with acoustic shadowing", "Intussusception with a target appearance", "Fluid-filled loop with a thin, imperceptible wall"],
+      "answer": 0,
+      "explain": "The bowel wall has lost its normal alternating hyperechoic and hypoechoic layers and appears diffusely echogenic. This is an early ultrasound sign of bowel wall injury in NEC, seen before pneumatosis is visible on radiographs. A normal neonatal bowel loop keeps its distinct gut signature and has a thin wall.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 26-week preterm infant has worsening feeding intolerance; the abdominal radiograph shows only mildly dilated loops. A longitudinal high-frequency ultrasound of a bowel loop is shown. What do the bright foci at the arrow represent?",
+      "image": { "src": "5537125/qims-07-03-336-f7.webp", "crop": [0, 0.06, 1, 1], "alt": "Longitudinal abdominal ultrasound of a neonatal bowel loop" },
+      "options": ["Intramural gas microbubbles", "Intraluminal gas with reverberation", "Mural calcifications", "Echogenic intraluminal meconium", "Mesenteric lymph nodes"],
+      "answer": 0,
+      "explain": "Multiple tiny hyperechoic dots within the bowel wall, usually without posterior reverberation, are intramural gas: early pneumatosis from gas entering through damaged mucosa. Ultrasound can detect this small amount of gas before it is visible on radiographs. Intraluminal gas lies centrally in the lumen and produces reverberation (dirty shadowing), and moves with peristalsis rather than following the wall.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 2-week-old infant born at 29 weeks has abdominal distension and bilious residuals. Ultrasound of the liver shows these echogenic foci that move during real-time scanning. What is the most likely explanation?",
+      "image": { "src": "5537125/qims-07-03-336-f11.webp", "crop": null, "alt": "Ultrasound of the liver of a neonate, high-frequency transducer" },
+      "options": ["Portal venous gas", "Pneumobilia", "Hepatic calcifications from congenital infection", "Hepatic microabscesses", "Normal portal triads"],
+      "answer": 0,
+      "explain": "Tiny, bright, moving echoes scattered through the liver parenchyma are gas bubbles carried in peripheral portal vein branches. In the setting of suspected NEC, portal venous gas indicates more advanced disease (modified Bell stage IIB). Pneumobilia lies more centrally in the bile ducts and is unusual in neonates without biliary surgery. Calcifications from congenital infection are fixed and do not move.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 3-week-old preterm infant with NEC continues to deteriorate despite medical therapy. Ultrasound with color Doppler of an affected bowel loop is shown, with optimized low-flow settings. This finding is most strongly associated with which complication?",
+      "image": { "src": "5537125/qims-07-03-336-f13.webp", "crop": null, "alt": "Color Doppler ultrasound of a neonatal bowel loop" },
+      "options": ["Transmural necrosis with impending perforation", "Early reversible mucosal inflammation", "Normal neonatal bowel perfusion", "Reactive mesenteric hyperemia", "Meconium plug obstruction"],
+      "answer": 0,
+      "explain": "No color flow is seen in the wall of the loop, while flow is still present in surrounding vessels. Markedly reduced or absent wall perfusion, especially with wall thinning, indicates ischemic, nonviable bowel that is at risk of perforation. Early NEC shows the opposite pattern, with increased flow in the wall and mesentery, so hyperemia is the tempting but wrong choice.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 25-day-old infant born at 26 weeks with NEC has worsening distension and thrombocytopenia. Radiographs show no definite free air. Abdominal ultrasound shows the findings marked by the asterisks. What is the next best step?",
+      "image": { "src": "5537125/qims-07-03-336-f14.webp", "crop": [0, 0.07, 1, 1], "alt": "Abdominal ultrasound of a neonate, curvilinear transducer" },
+      "options": ["Urgent pediatric surgical consultation", "Repeat ultrasound in 1 week", "Ultrasound-guided paracentesis for cytology", "Barium enema to assess the colon", "Resume feeds and observe"],
+      "answer": 0,
+      "explain": "The asterisks mark abundant free fluid between the loops containing internal echoes and septations. Complex free fluid in NEC suggests bowel perforation even when radiographs do not show pneumoperitoneum, and perforation needs urgent surgery. A small amount of simple fluid between loops can be normal in newborns, so both the amount and the complexity of the fluid matter.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "In a preterm neonate with suspected NEC, the wall of a small-bowel loop is measured on high-frequency ultrasound. Above approximately which thickness is the bowel wall considered abnormally thickened?",
+      "options": ["1.0 mm", "2.6 mm", "4.5 mm", "6.0 mm"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "A neonatal bowel wall thicker than about 2.6 mm is considered pathologic and is one of the early ultrasound signs of NEC, often accompanied by hyperemia. Thresholds of 4–6 mm are adult or older-child values and would miss early neonatal disease. Later in the disease, a thin wall with absent flow is more ominous than thickening.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 31-week preterm infant has feeding intolerance and abdominal distension. Which radiographic finding is required to move from suspected NEC (stage I) to proven NEC (stage II) in the modified Bell criteria?",
+      "options": ["Diffuse bowel dilatation", "Intestinal pneumatosis", "Pneumoperitoneum", "Mild ileus pattern", "Thickened gastric wall"],
+      "answer": 1,
+      "explain": "In the modified Bell staging, stage I (suspected NEC) has only nonspecific findings such as bowel dilatation or mild ileus. Pneumatosis intestinalis defines stage IIA (proven NEC); portal venous gas is added in IIB and ascites in IIIA. Pneumoperitoneum indicates perforation and stage IIIB, far beyond the threshold for proven disease.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 4-day-old 32-week infant has mild distension and has not yet passed much stool. The radiograph shows a mottled, bubbly lucency in the right lower quadrant, and no linear lucencies along the bowel wall. Why should this appearance be interpreted with caution?",
+      "options": ["Retained stool or meconium can mimic it", "It is a normal finding after day 3", "It always represents portal venous gas", "It indicates free intraperitoneal air", "It is a positioning artifact from skin folds"],
+      "answer": 0,
+      "explain": "The bubbly (cystic) form of intramural gas looks very similar to gas trapped in retained stool or meconium, so it is less specific than a linear strip of gas outlining the bowel wall. When the radiograph is equivocal, ultrasound can show whether the gas is truly within the wall. Skin folds produce long straight lines extending beyond the abdomen, not mottled lucency over a bowel segment.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "During ultrasound of a preterm infant with NEC, a distended small-bowel loop filled with fluid has a wall that looks thinner than adjacent loops, but color Doppler shows normal mural flow. What is the most likely explanation for the thin wall?",
+      "options": ["Wall stretching from luminal fluid distension", "Transmural necrosis", "Early pneumatosis", "Normal finding of a collapsed loop", "Mural hemorrhage"],
+      "answer": 0,
+      "explain": "Real wall thinning in NEC reflects ischemia and usually comes with reduced or absent perfusion. A loop distended by fluid can look thin simply because the wall is stretched, which happens in infants with and without NEC. Preserved mural flow favors stretching over necrosis, so a thin wall should always be interpreted together with Doppler.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A preterm infant with NEC has a supine radiograph with no visible free air. Ultrasound shows a few small echogenic foci with reverberation between the anterior surface of the liver and the abdominal wall, outside the bowel. What do these foci most likely represent?",
+      "options": ["Small-volume pneumoperitoneum", "Portal venous gas", "Normal intraluminal colonic gas", "Hepatic calcifications", "Pneumobilia"],
+      "answer": 0,
+      "explain": "Small gas bubbles in the peritoneal space anterior to the liver, or between loops, are extraintestinal gas, an early sign of perforation. Ultrasound is more sensitive than radiography for small amounts of free air, so a negative radiograph does not exclude it. Portal venous gas lies within the liver parenchyma along portal branches, not in the space between the liver and the abdominal wall.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 28-week neonate has worsening clinical status, but serial radiographs show only nonspecific bowel distension. Which information can bowel ultrasound provide that radiography cannot?",
+      "options": ["Bowel wall perfusion on color Doppler", "Detection of a large pneumoperitoneum", "Position of an umbilical catheter tip", "Overall bowel gas distribution", "Lung base aeration"],
+      "answer": 0,
+      "explain": "Ultrasound shows the bowel wall directly in real time. It can measure wall thickness, assess peristalsis, detect small amounts of free fluid, and use color Doppler to judge wall perfusion and therefore viability. Radiographs are good for gas distribution, a large pneumoperitoneum and catheter position, but they cannot assess wall vascularity.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A full-term neonate develops abdominal distension and bloody stools. Compared with preterm infants, when does NEC typically present in term infants?",
+      "options": ["Earlier, usually in the first few days of life", "At the same postnatal age as preterm infants", "Later, typically after the first month", "Only after the introduction of solid foods", "Only after a surgical procedure"],
+      "answer": 0,
+      "explain": "The age at onset of NEC is inversely related to gestational age. Term infants develop it much earlier, usually within the first week and often in the first 2–3 days of life. Preterm infants, who account for most cases, typically present later, after feeding has been established over several weeks.",
+      "ref": "s2"
+    }
+  ]
+}

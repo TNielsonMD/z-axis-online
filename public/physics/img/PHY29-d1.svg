@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker>
+</defs>
+<text x="110" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2937" text-anchor="middle">(a) No external field</text>
+<text x="330" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2937" text-anchor="middle">(b) One proton in B<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<text x="550" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2937" text-anchor="middle">(c) Two energy states</text>
+<text x="770" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2937" text-anchor="middle">(d) Net magnetization</text>
+<line x1="220" y1="56" x2="220" y2="406" stroke="#e5e7eb" stroke-width="1.5"/>
+<line x1="440" y1="56" x2="440" y2="406" stroke="#e5e7eb" stroke-width="1.5"/>
+<line x1="660" y1="56" x2="660" y2="406" stroke="#e5e7eb" stroke-width="1.5"/>
+<circle cx="60" cy="110" r="3.5" fill="#dc2626"/><line x1="60" y1="110" x2="78.0" y2="122.6" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="120" cy="95" r="3.5" fill="#dc2626"/><line x1="120" y1="95" x2="99.3" y2="87.5" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="170" cy="130" r="3.5" fill="#dc2626"/><line x1="170" y1="130" x2="177.5" y2="109.3" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="170" r="3.5" fill="#dc2626"/><line x1="80" y1="170" x2="63.1" y2="184.1" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="140" cy="165" r="3.5" fill="#dc2626"/><line x1="140" y1="165" x2="151.0" y2="184.1" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="55" cy="235" r="3.5" fill="#dc2626"/><line x1="55" y1="235" x2="47.5" y2="214.3" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="110" cy="220" r="3.5" fill="#dc2626"/><line x1="110" y1="220" x2="129.1" y2="209.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="170" cy="215" r="3.5" fill="#dc2626"/><line x1="170" y1="215" x2="148.3" y2="218.8" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="85" cy="290" r="3.5" fill="#dc2626"/><line x1="85" y1="290" x2="105.7" y2="297.5" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="150" cy="280" r="3.5" fill="#dc2626"/><line x1="150" y1="280" x2="142.5" y2="300.7" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="110" cy="135" r="3.5" fill="#dc2626"/><line x1="110" y1="135" x2="108.1" y2="156.9" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="180" cy="295" r="3.5" fill="#dc2626"/><line x1="180" y1="295" x2="165.9" y2="278.1" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="110" y="345" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >Moments point every way</text>
+<text x="110" y="365" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >and cancel: M = 0</text>
+<line x1="262" y1="320" x2="262" y2="80" stroke="#374151" stroke-width="2.5" marker-end="url(#ah)"/><text x="252" y="200" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2937" text-anchor="end">B<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<line x1="330" y1="300" x2="330" y2="110" stroke="#374151" stroke-width="1.5" stroke-dasharray="4 4"/>
+<ellipse cx="330" cy="150" rx="50" ry="14" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3"/>
+<line x1="330" y1="300" x2="280" y2="150" stroke="#9ca3af" stroke-width="1.5"/><line x1="330" y1="300" x2="380" y2="150" stroke="#9ca3af" stroke-width="1.5"/>
+<line x1="330" y1="300" x2="364" y2="161" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
+<circle cx="330" cy="300" r="9" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<path d="M 300 128 A 50 14 0 0 1 368 131" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text x="330" y="102" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">precesses</text>
+<text x="376" y="200" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#dc2626">μ</text>
+<text x="330" y="345" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >Precession frequency:</text>
+<text x="330" y="367" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="700">f<tspan baseline-shift="sub" font-size="12">0</tspan> = (γ/2π) × B<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<text x="330" y="389" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >42.58 MHz/T × 1.5 T ≈ 64 MHz</text>
+<line x1="470" y1="130" x2="590" y2="130" stroke="#374151" stroke-width="2.5"/><line x1="470" y1="250" x2="590" y2="250" stroke="#374151" stroke-width="2.5"/>
+<line x1="484" y1="124" x2="484" y2="96" stroke="#dc2626" stroke-width="2" marker-start="url(#ar)"/>
+<line x1="507" y1="124" x2="507" y2="96" stroke="#dc2626" stroke-width="2" marker-start="url(#ar)"/>
+<line x1="530" y1="124" x2="530" y2="96" stroke="#dc2626" stroke-width="2" marker-start="url(#ar)"/>
+<line x1="553" y1="124" x2="553" y2="96" stroke="#dc2626" stroke-width="2" marker-start="url(#ar)"/>
+<line x1="576" y1="124" x2="576" y2="96" stroke="#dc2626" stroke-width="2" marker-start="url(#ar)"/>
+<line x1="478" y1="244" x2="478" y2="216" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="499" y1="244" x2="499" y2="216" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="520" y1="244" x2="520" y2="216" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="541" y1="244" x2="541" y2="216" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="562" y1="244" x2="562" y2="216" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="583" y1="244" x2="583" y2="216" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+<text x="530" y="150" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >antiparallel: higher energy</text>
+<text x="530" y="270" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >parallel: lower energy</text>
+<line x1="614" y1="250" x2="614" y2="130" stroke="#374151" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="530" y="188" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2937" text-anchor="middle">ΔE = hf<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<text x="550" y="345" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >Slight excess in the lower state:</text>
+<text x="550" y="367" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="700">about 5 per million at 1.5 T,</text>
+<text x="550" y="389" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >proportional to B<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<ellipse cx="770" cy="150" rx="55" ry="15" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 3"/>
+<line x1="770" y1="290" x2="822.5" y2="154.4" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="803.0" y2="162.0" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="770.8" y2="165.0" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="738.3" y2="162.3" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="717.9" y2="154.8" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="717.5" y2="145.6" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="737.0" y2="138.0" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="769.2" y2="135.0" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="801.7" y2="137.7" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="822.1" y2="145.2" stroke="#fca5a5" stroke-width="1.5"/>
+<line x1="770" y1="290" x2="770" y2="92" stroke="#2563eb" stroke-width="4" marker-end="url(#ab)"/>
+<text x="780" y="100" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#2563eb">M<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<line x1="690" y1="290" x2="850" y2="290" stroke="#374151" stroke-width="1.5"/><text x="846" y="308" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">x–y plane</text>
+<text x="770" y="345" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >Phases are random, so the</text>
+<text x="770" y="367" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >x–y parts cancel: M<tspan baseline-shift="sub" font-size="12">xy</tspan> = 0.</text>
+<text x="770" y="389" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" >The excess sums to M<tspan baseline-shift="sub" font-size="12">0</tspan> along z.</text>
+</svg>

@@ -1,0 +1,108 @@
+{
+  "slot": "TH10",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "On chest CT, which feature distinguishes ground-glass opacity from consolidation?",
+      "options": ["Vessels and bronchial walls remain visible through the opacity", "The opacity is bilateral", "Air bronchograms are present", "Interlobular septa are thickened", "The opacity is centrilobular"],
+      "answer": 0,
+      "explain": "Ground-glass opacity is a hazy increase in lung attenuation through which the bronchovascular markings are still seen; consolidation is dense enough to obscure the vessels and airway walls. Air bronchograms are typical of consolidation, not a discriminator for ground glass. Ground glass itself is nonspecific (partial airspace filling, interstitial thickening, partial collapse or increased blood volume), so it must be read with the other findings and the clinical setting.",
+      "ref": "s1"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 85-year-old man on warfarin, whose dose was recently increased, presents with epistaxis, hematuria and a falling hemoglobin. He has no fever. Axial chest CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7935089/2317-6385-eins-19-eRW5772-gf01.webp", "crop": [0, 0, 1, 0.515], "alt": "Axial chest CT, lung window" },
+      "options": ["Diffuse alveolar hemorrhage", "Cardiogenic pulmonary edema", "Pneumocystis pneumonia", "Lipoid pneumonia", "Fat embolism"],
+      "answer": 0,
+      "explain": "Bilateral centrilobular and patchy ground-glass opacities in a patient with over-anticoagulation and bleeding elsewhere point to alveolar hemorrhage. Hemorrhage tends to be diffuse and central, may spare the apices and costophrenic angles, does not respect fissures, and clears quickly once bleeding stops; hemoptysis may be absent. Edema would usually be accompanied by smooth septal thickening, cardiomegaly or effusions; definitive diagnosis of hemorrhage is by bronchoalveolar lavage showing progressively bloodier returns.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 65-year-old man with ischemic cardiomyopathy presents with worsening dyspnea and orthopnea. He is afebrile. Small bilateral pleural effusions were present on lower images. Axial chest CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7935089/2317-6385-eins-19-eRW5772-gf02.webp", "crop": [0, 0, 1, 0.49], "alt": "Axial chest CT, lung window" },
+      "options": ["Cardiogenic pulmonary edema", "COVID-19 pneumonia", "Organizing pneumonia", "Pulmonary contusion", "Pulmonary infarction"],
+      "answer": 0,
+      "explain": "Ground-glass and consolidative opacity concentrated around the hila with relative sparing of the periphery (the batwing pattern), smooth interlobular septal thickening and bilateral effusions are typical of cardiogenic pulmonary edema. COVID-19 and organizing pneumonia do the opposite, favoring the peripheral and subpleural lung. The clinical context of heart failure without fever supports edema.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old woman with acute dyspnea after a myocardial infarction has a new loud holosystolic murmur. Chest CT shows ground-glass opacity and septal thickening confined predominantly to the right upper lobe. What is the most likely explanation for this distribution?",
+      "options": ["Pulmonary edema from acute mitral regurgitation", "Right upper lobe aspiration pneumonia", "Pulmonary infarction", "Alveolar hemorrhage", "Reexpansion edema"],
+      "answer": 0,
+      "explain": "Severe mitral regurgitation can direct the regurgitant jet into the right upper lobe pulmonary vein, producing edema that predominates in the right upper lobe. This asymmetric edema is a classic mimic of pneumonia. Edema can also be asymmetric in emphysema, where it spares the most destroyed regions.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old man has 6 days of fever, dry cough, myalgia, loss of smell and progressive dyspnea. Axial chest CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7935089/2317-6385-eins-19-eRW5772-gf05.webp", "crop": [0, 0, 1, 0.495], "alt": "Axial chest CT, lung window" },
+      "options": ["COVID-19 pneumonia", "Cardiogenic pulmonary edema", "Diffuse alveolar hemorrhage", "Pneumocystis pneumonia", "Mycoplasma bronchopneumonia"],
+      "answer": 0,
+      "explain": "Bilateral ground-glass opacities in a peripheral, subpleural and posterior distribution, with some reticulation, are the hallmark of COVID-19 pneumonia; crazy paving, a reversed halo and consolidation may also appear. Edema, hemorrhage and Pneumocystis tend to be central or diffuse rather than peripheral. Mycoplasma is bronchocentric, with bronchial wall thickening and centrilobular nodules.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 44-year-old man has cough and malaise. A follow-up axial chest CT is shown. Which sign is indicated by the arrow?",
+      "image": { "src": "7935089/2317-6385-eins-19-eRW5772-gf14.webp", "crop": [0, 0.5, 1, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Reversed halo sign", "Halo sign", "Air crescent sign", "Crazy paving", "Tree-in-bud pattern"],
+      "answer": 0,
+      "explain": "The arrow shows a ring of denser opacity surrounding central ground glass: the reversed halo (atoll) sign. It is classically associated with organizing pneumonia, and also occurs in pulmonary infarction, COVID-19 and fungal infection. The halo sign is the opposite, a solid nodule surrounded by ground glass, as seen in angioinvasive infection or hemorrhagic nodules.",
+      "ref": "s13"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 30-year-old woman taking oral contraceptives presents with sudden dyspnea and left-sided pleuritic chest pain. A CT pulmonary angiogram is performed; a lung window image is shown. What does the opacity at the arrow most likely represent?",
+      "image": { "src": "7935089/2317-6385-eins-19-eRW5772-gf08.webp", "crop": [0, 0, 1, 0.495], "alt": "Axial CT pulmonary angiogram, lung window" },
+      "options": ["Pulmonary infarction", "Organizing pneumonia", "Pulmonary contusion", "Lung adenocarcinoma", "Round atelectasis"],
+      "answer": 0,
+      "explain": "A peripheral wedge-shaped opacity with its base on the pleura and apex toward the hilum, with central ground glass and a rim of consolidation (reversed halo), in a young woman with risk factors for thrombosis, is a pulmonary infarct from embolism. CT angiography is the gold standard and shows filling defects in the supplying arteries. Organizing pneumonia can also show a reversed halo but is not wedge-shaped and does not present with sudden pleuritic pain and dyspnea.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 26-year-old man develops sudden hypoxemia, confusion and a petechial rash 36 hours after fixation of a tibial fracture. CT pulmonary angiography shows no filling defects but bilateral well-demarcated ground-glass opacities and poorly defined centrilobular nodules. What is the most likely diagnosis?",
+      "options": ["Fat embolism", "Pulmonary thromboembolism", "Pulmonary contusion", "Aspiration pneumonia", "Transfusion-associated circulatory overload"],
+      "answer": 0,
+      "explain": "Fat globules released after long-bone fracture or fixation cause a capillaritis with well-demarcated bilateral ground glass and ill-defined centrilobular nodules, typically 1–2 days after the injury, often with neurologic and skin findings. Thrombotic embolism would show filling defects and wedge-shaped infarcts. Contusion requires direct chest trauma and appears within hours at the site of impact.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 19-year-old man is brought in after a motorcycle crash with left chest wall pain. A radiograph showed no pneumothorax, and chest CT was obtained. What is the most likely diagnosis?",
+      "image": { "src": "7935089/2317-6385-eins-19-eRW5772-gf10.webp", "crop": null, "alt": "Axial chest CT, lung window" },
+      "options": ["Pulmonary contusion", "Aspiration pneumonia", "Fat embolism", "Pulmonary laceration", "Diffuse alveolar damage"],
+      "answer": 0,
+      "explain": "Nonsegmental ground-glass and consolidative opacity at the site of blunt impact, not respecting fissures or bronchial anatomy (often with a thin rim of subpleural sparing), is a pulmonary contusion, the most common lung injury in blunt chest trauma. It appears within about 6 hours and starts to clear within 24–48 hours. A laceration would show an air- or blood-filled cavity (pneumatocele or hematoma) within the opacity.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 78-year-old woman has taken nightly mineral oil for chronic constipation for years. Chest CT shows bilateral lower lobe consolidations with crazy paving. Which CT finding would be most specific for the diagnosis?",
+      "options": ["Negative (fat) attenuation within the consolidation", "Air bronchograms within the consolidation", "Centrilobular micronodules", "Peripheral reversed halo sign", "Cavitation within the consolidation"],
+      "answer": 0,
+      "explain": "Exogenous lipoid pneumonia from aspirated mineral oil or oily nose drops is most specifically diagnosed by fat attenuation (negative Hounsfield units) within the consolidation on a soft-tissue window. Crazy paving, ground glass and micronodules are common but nonspecific. Air bronchograms simply indicate airspace disease.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 46-year-old woman with untreated HIV infection and a CD4 count of 40 cells/µL has several weeks of progressive dyspnea and cough. She is not taking prophylaxis. Axial chest CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7935089/2317-6385-eins-19-eRW5772-gf12.webp", "crop": [0, 0, 1, 0.495], "alt": "Axial chest CT, lung window" },
+      "options": ["Pneumocystis pneumonia", "Cytomegalovirus pneumonia", "Cardiogenic pulmonary edema", "Diffuse alveolar hemorrhage", "Lipoid pneumonia"],
+      "answer": 0,
+      "explain": "Extensive bilateral ground-glass opacity with mild septal thickening and no consolidation in a severely immunosuppressed HIV patient is classic for Pneumocystis pneumonia, which often relatively spares the periphery and can produce thick-walled cysts in about a third of patients. Cytomegalovirus also causes ground glass in immunocompromised patients but more often with small, poorly defined centrilobular nodules and consolidation, and is less typical in AIDS than after transplantation.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 20-year-old man who uses a THC vaping cartridge daily has 1 week of cough, dyspnea and fever. Infectious workup is negative. CT shows bilateral ground-glass opacities with lower lobe predominance, interlobular septal thickening and a thin rim of subpleural sparing. What is the most likely diagnosis?",
+      "options": ["E-cigarette or vaping product use-associated lung injury", "Influenza pneumonia", "Mycoplasma pneumonia", "Pulmonary contusion", "Measles pneumonia"],
+      "answer": 0,
+      "explain": "EVALI is a diagnosis of exclusion in a patient with recent vaping and negative infectious workup. It can take several patterns (acute lung injury, organizing pneumonia, hemorrhage, hypersensitivity pneumonitis, lipoid pneumonia); bilateral ground glass with subpleural sparing is common. Mycoplasma and influenza can look similar but require infection, and Mycoplasma is typically bronchocentric with bronchial wall thickening and centrilobular nodules.",
+      "ref": "s12"
+    }
+  ]
+}

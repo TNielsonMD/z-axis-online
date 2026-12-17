@@ -1,0 +1,197 @@
+<section><h2 id="s10-2">10.2 Effective Use</h2>
+<p>Chapter 19 built the fluoroscope; this chapter is about driving it. Nearly every control the operator touches (pulse rate, acquisition mode, table height, field size, image processing) moves patient dose and image quality together, and the exam asks which way. Chapter 21 covers the dose metrics, regulations and staff protection that sit on top of these choices.</p>
+
+<section><h3 id="s10-2-1">10.2.1 Operating Modes</h3>
+<p>The modes form a ladder. At the bottom is low-dose live fluoroscopy, used to watch and steer; at the top are recorded acquisitions (spot images, cine and digital subtraction angiography, DSA), whose frames carry far more dose so they can be kept and studied (<a class="xref" href="#x-phy20-d1">Figure 20.1</a>, <a class="xref" href="#x-phy20-t1">Table 20.1</a>). One rule governs them all: dose rate = dose per frame × frames per second, and the two factors are set separately.</p>
+
+<h4 id="s10-2-1-1">Continuous fluoroscopy</h4>
+<p>In continuous mode the tube runs without interruption at a few mA and the detector is read at video rate, classically 30 frames/s. Each frame integrates about 33 ms of exposure, so a beating heart or a moving catheter tip is blurred. Continuous mode belongs to the image-intensifier era; current units pulse by default.</p>
+
+<h4 id="s10-2-1-2">High-dose-rate fluoroscopy</h4>
+<p><strong>High-level control</strong> ("boost") lets the system exceed the normal ceiling when a large patient or a steep angle leaves the image too noisy. For fluoroscopes made since 19 May 1995, federal rules cap the air kerma rate at 88 mGy/min (10 R/min) in normal mode and 176 mGy/min (20 R/min) in high-level control, which also needs a separate means of activation, continuous pressure on the switch and a continuous audible signal (<a class="xref" href="#ref-2">2</a>). The limits apply only to live fluoroscopy: modes that record images for later review, such as cine and DSA, are exempt. Boost doubles the permitted rate, so use it briefly and deliberately.</p>
+
+<h4 id="s10-2-1-3">Variable frame-rate pulsed fluoroscopy</h4>
+<p>In pulsed fluoroscopy the generator (or a grid-controlled tube) fires short pulses, typically a few milliseconds up to about 16 ms, at a higher tube current, and the detector is read between pulses (<a class="xref" href="#ref-3">3</a>). Two benefits follow.</p>
+<ul>
+<li><strong>Less motion blur.</strong> Blur depends on pulse width, not frame interval, so a 6 ms pulse freezes motion about five times better than a 33 ms continuous frame. For children, pulses under 10 ms are recommended, and no more than about 5 ms in small children (<a class="xref" href="#ref-12">12</a>).</li>
+<li><strong>Less dose at lower rates.</strong> With the dose per pulse unchanged, dose rate is proportional to pulse rate: 30 to 7.5 pulses/s cuts it to a quarter.</li>
+</ul>
+<p>The catch is perception. The eye blends successive frames, so at low rates the image looks noisier and motion looks jerky, and many programs raise the dose per pulse when the rate drops. Worked example: at 15 pulses/s the display reads 20 mGy/min. At 7.5 pulses/s with the same dose per pulse it reads 10 mGy/min; if the program adds 40% per pulse, 14 mGy/min, a 30% saving rather than 50%. AAPM Task Group 125 even found a system whose lower pulse-rate programs gave <em>higher</em> dose rates (<a class="xref" href="#ref-3">3</a>). Check the displayed rate; do not assume.</p>
+<p class="callout"><strong>Exam point.</strong> Pulse width controls motion blur; pulse rate controls dose. Dose rate = dose per pulse × pulse rate, so halving the rate halves the dose only if the dose per pulse is unchanged.</p>
+<figure class="fig" id="x-phy20-d1"><img src="/physics/img/PHY20-d1.svg" width="880" height="520" alt="Timing diagram comparing continuous fluoroscopy, pulsed fluoroscopy at 30 and 7.5 pulses per second, and a DSA run at 3 frames per second, with pulse height showing tube current"><figcaption><b class="cap-label">Figure 20.1.</b> <span class="cap-p"><strong>How the modes spend dose.</strong> Continuous fluoroscopy uses a low, steady tube current; pulsed fluoroscopy packs a similar dose per frame into short pulses that freeze motion, and fewer pulses mean less dose. A DSA frame uses so much more tube current × time that its bar is broken off scale. Schematic.</span></figcaption></figure>
+
+<h4 id="s10-2-1-4">Digital spot (photospot) images</h4>
+<p>A <strong>spot image</strong> is a single recorded frame at a much higher detector dose than a fluoroscopy frame, so it is far less noisy. It replaced the spot film and the 100 mm photospot camera that photographed an image intensifier's output. Spot images document barium studies and cystograms, but each costs the dose of many fluoroscopy frames (<a class="xref" href="#ref-3">3</a>). When a noisier image will do, a stored fluoroscopy frame costs nothing extra (see Fluoro frame recording below).</p>
+
+<h4 id="s10-2-1-5">Digital cine and runs</h4>
+<p>A <strong>run</strong> (serial acquisition; in the cardiac lab, <strong>cine</strong>) records a sequence of high-dose frames. TG-125's example program starts cine at 30 frames/s, DSA at 4 frames/s and serial runs at 2 frames/s (<a class="xref" href="#ref-3">3</a>); many adult cardiac labs now use 15 frames/s. With both dose per frame and frame rate high, a few seconds of cine can equal minutes of fluoroscopy. Asked which mode has the highest air kerma rate, the answer is cine or a digital run.</p>
+
+<figure class="tbl" id="x-phy20-t1"><figcaption><b class="cap-label">Table 20.1.</b> <span class="cap-title">Fluoroscopic operating modes compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Mode</th><th>Typical rate</th><th>Dose per frame</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>Continuous fluoroscopy</td><td>30 frames/s, tube always on</td><td>Low</td><td>Legacy units</td></tr>
+<tr><td>Pulsed fluoroscopy</td><td>30, 15, 7.5 pulses/s or lower</td><td>Low</td><td>Default live imaging</td></tr>
+<tr><td>High-level control</td><td>As fluoroscopy</td><td>Higher; rate capped at 176 mGy/min</td><td>Large patients, steep angles</td></tr>
+<tr><td>Spot image</td><td>Single frame</td><td>Much higher</td><td>Documentation</td></tr>
+<tr><td>Cine or serial run</td><td>About 2–30 frames/s</td><td>Much higher</td><td>Coronary angiography, runs</td></tr>
+<tr><td>DSA</td><td>A few frames/s, often variable</td><td>Highest: tens to hundreds × a fluoroscopy frame</td><td>Vascular anatomy</td></tr>
+<tr><td>Cone-beam CT</td><td>One rotation, hundreds of projections</td><td>Large total for one spin</td><td>3D anatomy, device position</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Rates from AAPM Report 125 (<a class="xref" href="#ref-3">3</a>); DSA ratio from phantom data (<a class="xref" href="#ref-4">4</a>); limit from 21 CFR 1020.32 (<a class="xref" href="#ref-2">2</a>).</p></div>
+</figure>
+
+<h4 id="s10-2-1-6">Digital subtraction angiography (DSA)</h4>
+<p>DSA removes everything that does not change between images. The system acquires a <strong>mask</strong> before contrast arrives, then a run of contrast frames, and subtracts the mask from each.</p>
+<p>The subtraction is done on the <strong>logarithm</strong> of the image. Transmission through tissue and an iodinated vessel is I = I<sub>0</sub>e<sup>−(μ<sub>t</sub>x<sub>t</sub> + μ<sub>I</sub>x<sub>I</sub>)</sup>; taking logs turns the product into a sum, so ln(mask) − ln(contrast) = μ<sub>I</sub>x<sub>I</sub>. The iodine signal no longer depends on the bone or soft tissue in front of it, whereas subtracting raw signals would make a vessel behind bone look much fainter (<a class="xref" href="#x-phy20-d2">Figure 20.2</a>).</p>
+<figure class="fig" id="x-phy20-d2"><img src="/physics/img/PHY20-d2.svg" width="880" height="570" alt="Three graphs: transmitted signal profiles of mask and contrast frames across bone and soft tissue, the result of linear subtraction with unequal vessel signals, and the result of logarithmic subtraction with equal vessel signals"><figcaption><b class="cap-label">Figure 20.2.</b> <span class="cap-p"><strong>Why DSA subtracts logarithms.</strong> Two vessels hold the same iodine, one over soft tissue and one behind bone that transmits e<sup>−1.5</sup> as much. Linear subtraction (B) leaves the second vessel 4.5 times fainter; logarithmic subtraction (C) gives both the iodine's own μx. Illustrative values.</span></figcaption></figure>
+<p>Cancellation works only if mask and contrast frames use the <strong>same beam</strong>. A change in kV or filtration changes how bone and soft tissue attenuate, so they no longer cancel. DSA programs therefore lock the technique for the run.</p>
+<p>The other enemy is <strong>motion</strong>. Breathing, swallowing or bowel gas moving between mask and contrast frames misaligns edges and leaves bright and dark fringes (misregistration). Remedies are coaching and breath-holding, <strong>pixel shifting</strong> (sliding the mask to realign it) and <strong>remasking</strong> (choosing a different pre-contrast frame).</p>
+<p>Subtraction also roughly doubles the noise variance, because the result carries the noise of both images, so DSA frames are acquired at very high dose. In a head-phantom comparison of brain arteriovenous malformation embolization protocols at four hospitals, DSA entrance dose was 0.74–2.8 mGy per frame, against fluoroscopy at 44–172 µGy/s and 6.3–15 pulses/s, or roughly 3–27 µGy per fluoroscopy frame (<a class="xref" href="#ref-4">4</a>). One DSA frame costs tens to hundreds of fluoroscopy frames.</p>
+<p><strong>Worked example.</strong> A 10 s run at 3 frames/s is 30 frames; at 1.5 mGy each the entrance air kerma is 45 mGy, equal to 7.5 minutes of fluoroscopy at 6 mGy/min. During the run the rate is 4.5 mGy/s (270 mGy/min), above the 176 mGy/min fluoroscopy ceiling and legal only because recorded modes are exempt. Lower frame rates, variable frame-rate programs (fast for arteries, slow for veins) and stopping once the question is answered are the main levers. A stepping-table <strong>bolus chase</strong> follows one injection down the legs; carbon dioxide can replace iodine below the diaphragm, but its weak negative contrast needs DSA.</p>
+<p class="callout"><strong>Exam point.</strong> DSA uses logarithmic subtraction of a mask made at the same kV and filtration. Motion causes misregistration, fixed by pixel shifting or remasking. DSA has the highest dose per frame of any mode.</p>
+
+<h4 id="s10-2-1-7">Cone-beam CT (3D rotational angiography)</h4>
+<p>A flat-panel C-arm can spin around the patient and reconstruct a CT-like volume (<a class="xref" href="#ref-6">6</a>). A short-scan arc of a little over 180° (180° plus the fan angle, typically about 200° or more) takes roughly 5–20 s and yields a few hundred projections (<a class="xref" href="#ref-7">7</a>). With intra-arterial contrast the result is <strong>3D rotational angiography</strong>; without it, a soft-tissue cone-beam CT to check a needle, embolic agent or stent.</p>
+<p>Compared with multidetector CT, cone-beam CT has excellent, nearly isotropic spatial resolution but poorer low-contrast resolution, because the wide cone collects much scatter and the field is limited; truncation, streak and motion artifacts are common. In 752 patients at one center the median kerma-area product (KAP) per acquisition was 47 Gy·cm² for the abdomen and 54 Gy·cm² for the head (<a class="xref" href="#ref-7">7</a>), about one sixth of the 300 Gy·cm² level at which NCRP Report 168 suggests notifying the operator (<a class="xref" href="#ref-9">9</a>). Because the entrance dose is spread around the body, a spin adds less to peak skin dose than its KAP suggests. Staff should stand behind a shield or leave the room during the spin.</p>
+
+<h4 id="s10-2-1-8">Road mapping</h4>
+<p><strong>Road mapping</strong> makes subtraction live. A small injection is captured at peak opacification and kept as the mask; later fluoroscopy frames are subtracted from it, so the vessels stay displayed as a fixed "road" while the wire and catheter move along it. It saves contrast and runs, but any patient or table movement breaks the registration and the map must be redone. Overlays of a 3D rotational data set on live fluoroscopy extend the idea to three dimensions.</p>
+</section>
+
+<section><h3 id="s10-2-2">10.2.2 Image Processing and Storage</h3>
+<p>Fluoroscopy frames are made at very low dose, so each is noisy. Processing trades some temporal or spatial sharpness for less visible noise; storage choices decide what a permanent record costs.</p>
+
+<h4 id="s10-2-2-1">Temporal recursive filtering and frame averaging</h4>
+<p><strong>Frame averaging</strong> displays the mean of the last N frames: noise falls by √N while stationary anatomy is unchanged, so averaging four frames halves the noise at no extra dose. A <strong>recursive filter</strong> does the same more cheaply: output = α × new frame + (1 − α) × previous output, so older frames fade geometrically (<a class="xref" href="#ref-1">1</a>).</p>
+<p>For a static scene the noise standard deviation falls to √[α/(2 − α)] of one frame; at α = 0.25 that is 0.38, like averaging 7 frames. The price is <strong>lag</strong>. After a sudden change the display reaches 90% of the new scene only after about 9 frames at α = 0.25 (0.6 s at 15 pulses/s), so a moving wire leaves a fading trail (<a class="xref" href="#x-phy20-d3">Figure 20.3</a>). Heavy filtering suits static anatomy; light filtering suits the heart and fast catheter work. Some systems filter only pixels that are not changing.</p>
+<figure class="fig" id="x-phy20-d3"><img src="/physics/img/PHY20-d3.svg" width="860" height="470" alt="Graph of displayed response to a sudden change against frame number for recursive filter weights of 0.5, 0.25 and 0.125, with a table of noise reduction and lag"><figcaption><b class="cap-label">Figure 20.3.</b> <span class="cap-p"><strong>The recursive filter trade.</strong> A smaller weight α on the newest frame lowers noise (like averaging 3, 7 or 15 frames) but makes the display respond more slowly, so moving objects lag and leave trails.</span></figcaption></figure>
+<p class="callout"><strong>Exam point.</strong> Temporal filtering lowers noise without extra dose but causes lag on moving objects. Increase it for static anatomy, decrease it for cardiac and fast interventional work.</p>
+
+<h4 id="s10-2-2-2">Last-image hold and last-series hold</h4>
+<p><strong>Last-image hold (LIH)</strong> keeps the final frame on the monitor when the pedal is released, so the operator can study, plan or teach without radiation. The held frame is usually the filtered one, so it is less noisy than a single raw frame. LIH has been required on fluoroscopes made since 10 June 2006, and the display must show whether an image is live or held (<a class="xref" href="#ref-2">2</a>). <strong>Last-series hold</strong> keeps the last few seconds for replay. Many systems also let the operator position collimator blades and wedge filters on the held image ("virtual collimation") before the next exposure.</p>
+
+<h4 id="s10-2-2-3">Edge enhancement and smoothing</h4>
+<p><strong>Edge enhancement</strong> (unsharp masking: subtract a blurred copy and amplify the difference) makes guidewires, stent struts and vessel margins stand out, but amplifies noise and can create halos. <strong>Smoothing</strong> (low-pass filtering) gives quieter images with softer edges. Neither changes the dose or the information captured; both change what the eye sees. <strong>Dynamic range compression</strong> lifts dark areas and tames bright ones, such as lung beside mediastinum (<a class="xref" href="#ref-1">1</a>).</p>
+
+<h4 id="s10-2-2-4">Fluoro frame recording</h4>
+<p><strong>Fluoro store</strong> (fluoro save) writes the current LIH frame to the study. It adds <em>no</em> radiation, because the frame already exists. It is noisier than a spot image but adequate for many records (catheter position, a filled bladder, mucosal coating in a child). Using stored frames instead of spot images wherever quality allows is among the simplest dose reductions in conventional fluoroscopy, and pulsed equipment with last-image hold is part of Image Gently's advice (<a class="xref" href="#ref-11">11</a>, <a class="xref" href="#ref-14">14</a>).</p>
+
+<h4 id="s10-2-2-5">Fluoro loop recording</h4>
+<p>Loop recording saves a sequence of fluoroscopy frames, from the last-series buffer or a deliberate clip, at fluoroscopic dose. It documents dynamic events (a swallow, reflux, flow across an anastomosis) at a fraction of the dose of a cine run; loops recorded at low pulse rates look choppy on replay.</p>
+<p class="callout"><strong>Exam point.</strong> Storing an LIH frame or a fluoroscopy loop adds no dose; a spot image or run does. LIH is required on all fluoroscopes made since June 2006.</p>
+</section>
+
+<section><h3 id="s10-2-3">10.2.3 Applications</h3>
+
+<h4 id="s10-2-3-1">Conventional fluoroscopy</h4>
+<p>Diagnostic fluoroscopy covers swallows, upper GI and small-bowel studies, enemas, voiding cystourethrography, hysterosalpingography, arthrography, myelography and guided injections, in rooms with under-table or remote-controlled over-table tubes (Chapter 19). Barium studies run at high kV for penetration; iodine studies run lower (see Contrast media below). Representative effective doses are about 6 mSv for an upper GI series, 5 mSv for a small-bowel series and 8 mSv for a barium enema, varying widely with fluoroscopy time, spot images and equipment (<a class="xref" href="#ref-8">8</a>). Most controllable dose lies in beam-on time and the number of recorded images.</p>
+
+<h4 id="s10-2-3-2">Interventional fluoroscopy</h4>
+<p>Interventions (embolization, TIPS, coronary and neurovascular work) combine long fluoroscopy, many runs, steep projections through thick anatomy and a beam that often stays on one patch of skin. Effective doses are about 7 mSv for diagnostic coronary angiography, 15 mSv for coronary intervention and 70 mSv for TIPS (<a class="xref" href="#ref-8">8</a>). The specific hazard is skin injury: transient erythema can follow about 2 Gy to one site, and higher doses cause epilation, desquamation and, rarely, necrosis (<a class="xref" href="#ref-15">15</a>). NCRP Report 168 and the AAPM fluoroscopy guideline treat a reference air kerma above 5 Gy as a substantial dose that calls for follow-up (<a class="xref" href="#ref-9">9</a>, <a class="xref" href="#ref-10">10</a>). The operator should watch the displayed reference air kerma, rotate the gantry between views to move the entrance field, and use every technique in 10.2.4. Chapter 21 covers metrics, thresholds and Joint Commission rules.</p>
+
+<h4 id="s10-2-3-3">Pediatric procedures</h4>
+<p>Children are more radiosensitive than adults (Chapter 10) and small, so equipment tuned for adults can over-irradiate them. Image Gently's <strong>Pause and Pulse</strong> campaign, launched in 2011, sets out the core practice (<a class="xref" href="#ref-11">11</a>, <a class="xref" href="#ref-14">14</a>):</p>
+<ul>
+<li>Pause to plan and size the technique to the child; consider ultrasound or MRI instead.</li>
+<li>Use the lowest pulse rate that answers the question; limit beam-on time and magnification.</li>
+<li>Collimate tightly to the area of interest.</li>
+<li>Use pulsed equipment with last-image hold and capture, and store frames instead of exposing new ones.</li>
+</ul>
+<p>Physics adds two more. <strong>Remove the grid</strong> for small children: thin parts scatter little, so the grid mostly absorbs primary photons, and without it the system can lower output by roughly the grid's Bucky factor (Chapter 15). And use the extra copper filtration, short pulses (under 10 ms, about 5 ms or less in small children) and, where output allows, the small focal spot (<a class="xref" href="#ref-12">12</a>). Pediatric interventional and cardiac suites are often biplane because the total iodine a child can safely receive limits the number of injections, and each injection then yields two views (<a class="xref" href="#ref-12">12</a>).</p>
+</section>
+
+<section><h3 id="s10-2-4">10.2.4 Protocol Optimization</h3>
+<p>Optimization means the lowest dose that gives an image good enough for the task. <a class="xref" href="#x-phy20-t2">Table 20.2</a> summarizes the levers.</p>
+
+<figure class="tbl" id="x-phy20-t2"><figcaption><b class="cap-label">Table 20.2.</b> <span class="cap-title">Operator controls and their effects</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Action</th><th>Patient entrance dose</th><th>Image effect</th></tr></thead>
+<tbody>
+<tr><td>Lower pulse rate</td><td>Falls (in proportion if dose per pulse is fixed)</td><td>Choppier motion</td></tr>
+<tr><td>Higher kV, lower mA</td><td>Falls</td><td>Less contrast, especially iodine</td></tr>
+<tr><td>Add copper filtration</td><td>Falls (58% for 0.35 mm Cu on a phantom)</td><td>Slightly less contrast; more tube loading</td></tr>
+<tr><td>Raise table, lower detector</td><td>Falls (inverse square)</td><td>Less magnification blur</td></tr>
+<tr><td>Electronic magnification</td><td>Rises: up to (FOV ratio)² on an II, about the FOV ratio on flat panels</td><td>Larger display; better resolution on II</td></tr>
+<tr><td>Collimate tightly</td><td>Similar at field center; KAP falls</td><td>Better contrast; less staff scatter</td></tr>
+<tr><td>Fluoro store instead of spot</td><td>No added dose</td><td>Noisier record</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Copper value from Nicholson et al (<a class="xref" href="#ref-13">13</a>); magnification behavior from Nickoloff (<a class="xref" href="#ref-1">1</a>).</p></div>
+</figure>
+
+<h4 id="s10-2-4-1">Acquisition parameters (kV, pulse rate)</h4>
+<p>Under automatic exposure rate control (AERC) the detector target is fixed, and the system walks kV, tube current, pulse width and filtration along a programmed curve to reach it (Chapter 19). Higher kV penetrates better, so fewer photons must enter the patient for the same detector signal: <strong>high kV with low mA gives the lowest skin dose</strong>, at the cost of contrast. Low kV with high mA gives the best contrast and the highest dose.</p>
+<p>TG-125 shows one interventional program at work on a growing acrylic phantom: about 60 kV with 0.9 mm of copper when thin, then copper stepping down through 0.6, 0.3 and 0.2 to 0.1 mm as kV climbs toward 120 kV and the pulse lengthens from 6 to 16 ms (<a class="xref" href="#ref-3">3</a>). Filtration is spent where output is plentiful and given back when the tube runs short. The operator's own levers are the dose level (low, normal, high detector targets; low is often enough for wire work) and the pulse rate (7.5 pulses/s or less for slow work).</p>
+
+<h4 id="s10-2-4-2">Contrast media</h4>
+<p>Iodine's K-shell binding energy is 33.2 keV (<a class="xref" href="#ref-16">16</a>), just below the mean energy of a filtered beam at 60–80 kV, so many of the beam's photons sit just above the edge, where iodine absorbs strongly. Iodine studies are therefore best at about 60–80 kV with copper filtration, which strips low-energy photons that would only be absorbed in skin. Raising kV for a large patient moves the spectrum away from the edge and iodine contrast falls, so the operator must accept more noise, more contrast volume or more dose. Barium (K-edge 37.4 keV) is dense and concentrated, so barium studies can run at high kV without losing the column's contrast. DSA makes dilute iodine visible, allowing smaller volumes; carbon dioxide gives negative contrast in selected patients.</p>
+
+<h4 id="s10-2-4-3">Patient positioning and geometry</h4>
+<p>With the detector air kerma fixed by AERC, the entrance skin kerma scales as (SID/SSD)², where SID is source-to-image and SSD source-to-skin distance. Keep the patient far from the tube and the detector close to the patient (<a class="xref" href="#x-phy20-d4">Figure 20.4</a>).</p>
+<p><strong>Worked example.</strong> A 25 cm patient's skin is 45 cm from the focal spot with the detector at 100 cm: (100/45)² = 4.9. Raise the table to put the skin at 65 cm and lower the detector to 92 cm: (92/65)² = 2.0. Entrance skin kerma falls 59% for the same image. The irradiated skin area grows as the patient moves away from the tube, so KAP changes much less; the gain is in peak skin dose, which is what causes injury.</p>
+<figure class="fig" id="x-phy20-d4"><img src="/physics/img/PHY20-d4.svg" width="860" height="600" alt="Two under-table C-arm diagrams comparing a low table with a high detector against a raised table with a lowered detector, with source-to-image and source-to-skin distances marked"><figcaption><b class="cap-label">Figure 20.4.</b> <span class="cap-p"><strong>Table up, detector down.</strong> With the detector air kerma held constant, entrance skin kerma scales as (SID/SSD)². Moving the skin from 45 to 65 cm from the focal spot and the detector from 100 to 92 cm cuts it by 59%.</span></figcaption></figure>
+<p>Also avoid <strong>geometric magnification</strong> (patient near the tube, large air gap), which raises skin dose and focal spot blur; keep arms out of lateral beams, where they take the entrance dose and drive output up; and in long cases <strong>change the gantry angle</strong> so the entrance field moves to fresh skin. Steep obliques and laterals in large patients push the system to its highest rates.</p>
+<p class="callout"><strong>Exam point.</strong> To minimize skin dose, put the patient as far from the tube and the detector as close to the patient as possible: entrance kerma ∝ (SID/SSD)² at constant detector dose.</p>
+
+<h4 id="s10-2-4-4">Filtration</h4>
+<p>Copper (spectral) filtration removes low-energy photons that add skin dose but almost nothing to the image. In one study 0.35 mm of copper cut the entrance dose to a 22 cm water phantom by a mean 58% across eight fluoroscope models, with 29% more tube loading, and six cardiologists judged the effect on image quality in cardiac procedures insignificant (<a class="xref" href="#ref-13">13</a>). Interventional systems choose among about 0.1–0.9 mm Cu automatically (<a class="xref" href="#ref-3">3</a>), and high-output fluoroscopes made since 2006 must offer added filtration (Chapter 19). The limit is tube output, so filtration is generous on thin patients and reduced on large ones. <strong>Wedge</strong> and semitransparent filters over lung or body edges stop lightly attenuated beam from saturating the detector and misleading the AERC.</p>
+
+<h4 id="s10-2-4-5">Acquisition mode</h4>
+<p>Choose the lowest-dose mode that answers the question: LIH and fluoro store, then a fluoroscopy loop, a spot image, a low-rate run, and finally DSA or cine. Use variable frame-rate programs, keep runs to the phase of interest, and coach the patient first so motion does not force a repeat. One cone-beam CT may replace several oblique DSA runs, so the mode with the larger single dose can lower the total.</p>
+
+<h4 id="s10-2-4-6">Beam-on time</h4>
+<p>Dose is proportional to beam-on time. Step on the pedal only while watching the monitor and when the image will change a decision; plan on LIH; show colleagues stored frames rather than re-fluoroscoping. Fluoroscopes made since 2006 display fluoroscopy time and sound an alarm every 5 minutes (Chapter 21). Time alone is a weak predictor of dose because it ignores dose rate, runs and geometry; NCRP Report 168 includes 60 minutes among its substantial-dose triggers, but it is the weakest of them (<a class="xref" href="#ref-9">9</a>).</p>
+
+<h4 id="s10-2-4-7">Image processing</h4>
+<p>Processing can stand in for dose. Stronger temporal filtering and spatial noise reduction let the system run at a lower detector dose per frame, if the lag and smoothing suit the task. In neuroangiography, a quarter-dose DSA program with real-time noise reduction gave a mean dose-area product 25.3% of the reference with no loss of image quality (<a class="xref" href="#ref-5">5</a>), and in a population study of 614 patients the approach cut total dose-area product by about 60% (<a class="xref" href="#ref-17">17</a>). Newer systems add motion-compensated and deep-learning denoising. The rule stands: processing saves dose only if the detector target is actually lowered.</p>
+
+<h4 id="s10-2-4-8">Electronic magnification</h4>
+<p>A smaller field of view (FOV) spreads a smaller part of the detector across the monitor (<a class="xref" href="#x-phy20-p1">Figure 20.5</a>). The dose response depends on the detector (<a class="xref" href="#x-phy20-p2">Figure 20.6</a>).</p>
+<ul>
+<li><strong>Image intensifier.</strong> Minification gain falls as FOV², so to keep brightness and noise the input dose must rise, in principle by (FOV<sub>large</sub>/FOV<sub>small</sub>)²: 32 to 16 cm quadruples the entrance dose rate. Measured increases are often 1.4–2 times per step (<a class="xref" href="#ref-1">1</a>). Spatial resolution improves.</li>
+<li><strong>Flat panel.</strong> Each element sees the same flux at any FOV, so no increase is physically required, but vendors raise dose roughly as 1/FOV to offset the more visible noise of a magnified display (<a class="xref" href="#ref-1">1</a>): halving the FOV about doubles the rate. Resolution is fixed by element size except where large fields are binned (Chapter 19).</li>
+</ul>
+<p>Since the field area shrinks as entrance kerma rises, KAP changes far less than skin dose, but that dose is concentrated on a smaller patch. Magnify only when the detail is needed; enlarging the LIH image digitally costs nothing.</p>
+<figure class="fig" id="x-phy20-p1"><img src="/api/img?k=phys/PHY20-p1.webp" width="679" height="682" alt="Abdominal digital subtraction angiogram with nested squares marking 40, 32, 20 and 16 centimetre fields of view on a flat-panel detector"><figcaption><b class="cap-label">Figure 20.5.</b> <span class="cap-p"><strong>Fields of view on a flat panel.</strong> An abdominal DSA image acquired at the full 40 cm field, with the 32, 20 and 16 cm fields drawn as nested squares. Choosing a smaller field narrows the beam to the inner square, and that region is then enlarged to fill the monitor. <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 13.</span></span></figcaption></figure>
+<figure class="fig" id="x-phy20-p2"><img src="/api/img?k=phys/PHY20-p2.webp" width="648" height="482" alt="Graph of phantom entrance dose rate against field of view for an image intensifier and a flat-panel fluoroscope, both rising as the field shrinks, the image intensifier more steeply"><figcaption><b class="cap-label">Figure 20.6.</b> <span class="cap-p"><strong>Magnification costs dose.</strong> Phantom entrance dose rate at 15 pulses/s rises as the field shrinks: steeply for the image intensifier (dashed) and roughly as 1/FOV for the flat panel (solid). <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 9.</span></span></figcaption></figure>
+<p class="callout"><strong>Exam point.</strong> On an image intensifier, entrance dose rate rises as (FOV ratio)²: 32 to 16 cm gives 4 times. Flat panels usually rise about as the FOV ratio. Collimation, not magnification, is the dose-saving way to concentrate on a small area.</p>
+
+<h4 id="s10-2-4-9">Collimation</h4>
+<p>Collimation is the one control that improves the image and lowers dose for everyone. KAP is proportional to field area: closing a 20 × 20 cm field to 14 × 14 cm cuts the area from 400 to 196 cm², about halving KAP and the energy imparted to the patient. Less irradiated volume means less scatter, so contrast improves and staff dose falls. The entrance kerma at the field center barely changes, so peak skin dose is little affected, but the beam is kept off skin and organs that do not need it, such as the eyes, breast and thyroid. Blades can often be set on the LIH image without radiation; a visible collimator edge proves the field is no larger than the image.</p>
+</section>
+</section>
+
+<section><h2 id="phy20-key">Key Points</h2>
+<ul>
+<li>Dose rate = dose per frame × frame rate. Pulse width sets motion blur; pulse rate sets dose only if dose per pulse is held constant.</li>
+<li>Fluoroscopes made since 1995: 88 mGy/min (10 R/min) normal, 176 mGy/min (20 R/min) high-level control with special activation and a continuous audible signal. Recorded modes (cine, DSA) are exempt.</li>
+<li>Recorded runs have the highest air kerma rate; a DSA frame costs tens to hundreds of fluoroscopy frames.</li>
+<li>DSA subtracts logarithms of a mask and contrast frames made at the same kV; motion causes misregistration, fixed by pixel shifting or remasking.</li>
+<li>Recursive filtering lowers noise to √[α/(2 − α)] without dose but causes lag; averaging N frames lowers noise by √N.</li>
+<li>LIH is required on fluoroscopes made since June 2006; storing an LIH frame or loop adds no dose.</li>
+<li>Cone-beam CT gives high-resolution 3D images with poorer low-contrast resolution than CT, at tens of Gy·cm² of KAP per spin.</li>
+<li>Under AERC, high kV and low mA give the lowest skin dose; iodine contrast (K-edge 33.2 keV) is best at about 60–80 kV.</li>
+<li>Copper filtration cuts skin dose substantially (58% for 0.35 mm Cu on a phantom) at the cost of tube loading.</li>
+<li>Entrance skin kerma ∝ (SID/SSD)²: table up, detector down.</li>
+<li>Electronic magnification raises dose rate by (FOV ratio)² on an image intensifier, about the FOV ratio on flat panels.</li>
+<li>Collimation reduces KAP in proportion to field area, improves contrast and lowers staff dose.</li>
+<li>Children: lowest pulse rate, short pulses, grid removed for small children, tight collimation, minimal magnification, extra copper, LIH and fluoro store.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="phy20-refs">References</h2><ol>
+<li id="ref-1">Nickoloff EL. AAPM/RSNA physics tutorial for residents: physics of flat-panel fluoroscopy systems. Survey of modern fluoroscopy imaging: flat-panel detectors versus image intensifiers and more. RadioGraphics 2011;31(2):591–602. doi:10.1148/rg.312105185</li>
+<li id="ref-2">U.S. Food and Drug Administration. 21 CFR 1020.32, Fluoroscopic equipment. https://www.ecfr.gov/current/title-21/section-1020.32</li>
+<li id="ref-3">Lin PJP, Rauch P, Balter S, et al. Functionality and operation of fluoroscopic automatic brightness control/automatic dose rate control logic in modern cardiovascular and interventional angiography systems. AAPM Report No. 125 (Task Group 125). College Park, MD: American Association of Physicists in Medicine; 2012. https://www.aapm.org/pubs/reports/RPT_125.pdf</li>
+<li id="ref-4">Geleijns J, Overvelde ML, Zweers D, Mourik JE. Multicentre comparison of patient and detector dose for X-ray-guided embolisations of arteriovenous malformations in the brain. Radiat Prot Dosimetry 2016;169(1–4):217–220. doi:10.1093/rpd/ncw050</li>
+<li id="ref-5">Söderman M, Holmin S, Andersson T, Palmgren C, Babic D, Hoornaert B. Image noise reduction algorithm for digital subtraction angiography: clinical results. Radiology 2013;269(2):553–560. doi:10.1148/radiol.13121262</li>
+<li id="ref-6">Orth RC, Wallace MJ, Kuo MD; Technology Assessment Committee of the Society of Interventional Radiology. C-arm cone-beam CT: general principles and technical considerations for use in interventional radiology. J Vasc Interv Radiol 2008;19(6):814–820. doi:10.1016/j.jvir.2008.02.002</li>
+<li id="ref-7">Li M, Qu W, Zhang D, et al. Evaluation of radiation exposure and influential factors in cone-beam computed tomography (CBCT) of the head and abdomen during interventional procedures. Tomography 2024;10(3):320–330. doi:10.3390/tomography10030025</li>
+<li id="ref-8">Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li id="ref-9">National Council on Radiation Protection and Measurements. NCRP Report No. 168: Radiation dose management for fluoroscopically-guided interventional medical procedures. Bethesda, MD: NCRP; 2010.</li>
+<li id="ref-10">Fisher RF, Applegate KE, Berkowitz LK, et al. AAPM Medical Physics Practice Guideline 12.a: Fluoroscopy dose management. J Appl Clin Med Phys 2022;23(3):e13526. doi:10.1002/acm2.13526</li>
+<li id="ref-11">Hernanz-Schulman M, Goske MJ, Bercha IH, Strauss KJ. Pause and pulse: ten steps that help manage radiation dose during pediatric fluoroscopy. AJR Am J Roentgenol 2011;197(2):475–481. doi:10.2214/AJR.10.6122</li>
+<li id="ref-12">Strauss KJ. Pediatric interventional radiography equipment: safety considerations. Pediatr Radiol 2006;36(Suppl 2):126–135. doi:10.1007/s00247-006-0220-4</li>
+<li id="ref-13">Nicholson R, Tuffee F, Uthappa MC. Skin sparing in interventional radiology: the effect of copper filtration. Br J Radiol 2000;73(865):36–42. doi:10.1259/bjr.73.865.10721318</li>
+<li id="ref-14">Image Gently Alliance. Pause and Pulse: Image Gently in fluoroscopy. https://www.imagegently.org/Procedures/Fluoroscopy</li>
+<li id="ref-15">Balter S, Hopewell JW, Miller DL, Wagner LK, Zelefsky MJ. Fluoroscopically guided interventional procedures: a review of radiation effects on patients' skin and hair. Radiology 2010;254(2):326–341. doi:10.1148/radiol.2542082312</li>
+<li id="ref-16">Lawrence Berkeley National Laboratory. X-Ray Data Booklet, Table 1-1: Electron binding energies. https://xdb.lbl.gov/Section1/Table_1-1b.htm</li>
+<li id="ref-17">Söderman M, Mauti M, Boon S, et al. Radiation dose in neuroangiography using image noise reduction technology: a population study based on 614 patients. Neuroradiology 2013;55(11):1365–1372. doi:10.1007/s00234-013-1276-0</li>
+</ol></section>

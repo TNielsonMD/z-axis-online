@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 450" width="880" height="450" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<rect x="30" y="50" width="220" height="80" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="140" y="77" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Start</text>
+<text x="140" y="95" font-size="13" fill="#1f2937" text-anchor="middle">Measured sinogram →</text>
+<text x="140" y="113" font-size="13" fill="#1f2937" text-anchor="middle">quick FBP image</text>
+<rect x="320" y="50" width="220" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="430" y="86" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Current image</text>
+<text x="430" y="104" font-size="13" fill="#1f2937" text-anchor="middle">estimate of μ(x, y)</text>
+<rect x="610" y="50" width="240" height="80" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="730" y="68" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Forward project</text>
+<text x="730" y="86" font-size="13" fill="#1f2937" text-anchor="middle">simulate the sinogram</text>
+<text x="730" y="104" font-size="13" fill="#1f2937" text-anchor="middle">(model-based: focal spot,</text>
+<text x="730" y="122" font-size="13" fill="#1f2937" text-anchor="middle">detector, spectrum)</text>
+<rect x="610" y="220" width="240" height="80" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="730" y="247" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Compare</text>
+<text x="730" y="265" font-size="13" fill="#1f2937" text-anchor="middle">simulated vs measured,</text>
+<text x="730" y="283" font-size="13" fill="#1f2937" text-anchor="middle">rays weighted by photon count</text>
+<rect x="320" y="220" width="220" height="80" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="430" y="247" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Update image</text>
+<text x="430" y="265" font-size="13" fill="#1f2937" text-anchor="middle">correct the mismatch +</text>
+<text x="430" y="283" font-size="13" fill="#1f2937" text-anchor="middle">noise penalty (regularization)</text>
+<rect x="610" y="360" width="240" height="60" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="730" y="386" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Measured sinogram</text>
+<text x="730" y="404" font-size="13" fill="#1f2937" text-anchor="middle">(raw projection data)</text>
+<rect x="30" y="220" width="220" height="80" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="140" y="247" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Stop</text>
+<text x="140" y="265" font-size="13" fill="#1f2937" text-anchor="middle">when converged or</text>
+<text x="140" y="283" font-size="13" fill="#1f2937" text-anchor="middle">after set iterations</text>
+<line x1="250" y1="90" x2="318" y2="90" stroke="#374151" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="540" y1="90" x2="608" y2="90" stroke="#374151" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="730" y1="130" x2="730" y2="218" stroke="#374151" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="730" y1="360" x2="730" y2="302" stroke="#374151" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="610" y1="260" x2="542" y2="260" stroke="#374151" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="430" y1="220" x2="430" y2="132" stroke="#374151" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M 340 130 Q 260 175 250 218" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="225" y="170" font-size="13" fill="#1f2937" text-anchor="end">final image</text>
+<text x="470" y="180" font-size="13" fill="#1f2937">repeat</text>
+<text x="30" y="350" font-size="13" fill="#1f2937">Hybrid (statistical) IR: statistics of noise, simplified geometry;</text>
+<text x="30" y="372" font-size="13" fill="#1f2937">  strength set as a blend or level (e.g., 30–50%)</text>
+<text x="30" y="394" font-size="13" fill="#1f2937">Model-based IR: full system model, more noise and artifact</text>
+<text x="30" y="416" font-size="13" fill="#1f2937">  reduction, slower; noise texture shifts to low frequencies</text>
+</svg>

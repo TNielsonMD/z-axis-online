@@ -1,0 +1,605 @@
+{
+  "slot": "RISC7",
+  "questions": [
+    {
+      "id": "RISC7-001",
+      "kind": "numbers",
+      "topic": "Medical Events",
+      "stem": "Under the NRC definition of a medical event, the dose must differ from the dose that the prescribed dosage would have produced by more than which amount to an organ or tissue?",
+      "options": [
+        "5 rem (0.05 Sv)",
+        "50 rem (0.5 Sv)",
+        "20 rem (0.2 Sv)",
+        "500 rem (5 Sv)"
+      ],
+      "answer": 1,
+      "explain": "The dose criterion is a difference of more than 5 rem (0.05 Sv) effective dose equivalent, 50 rem (0.5 Sv) to an organ or tissue, or 50 rem (0.5 Sv) shallow dose equivalent to the skin. The 5 rem figure applies to effective dose equivalent, not to an individual organ.",
+      "ref": "s7-1"
+    },
+    {
+      "id": "RISC7-002",
+      "kind": "scenario",
+      "topic": "Medical Events",
+      "stem": "A patient prescribed 150 mCi of I-131 for thyroid cancer receives 130 mCi because of a dose-calibrator setting error. The resulting dose to the thyroid remnant differs from the intended dose by more than 50 rem. How should this administration be classified?",
+      "options": [
+        "A medical event, because the organ dose criterion was exceeded",
+        "A medical event, because any underdose of a therapeutic dosage qualifies",
+        "Not a medical event, because the dosage is off by less than 20%",
+        "Not a medical event, because only overdoses are reportable"
+      ],
+      "answer": 2,
+      "explain": "A medical event requires BOTH the dose-difference criterion AND one or more listed incidents, such as a dosage off by at least 20%. Here 130 mCi is about 13% below 150 mCi, so the second condition is not met even though the organ dose criterion is. Underdoses can qualify (the 20% rule applies to too high or too low), but only when both conditions are met.",
+      "ref": "s7-1"
+    },
+    {
+      "id": "RISC7-003",
+      "kind": "numbers",
+      "topic": "Medical Events",
+      "stem": "A radiopharmaceutical dosage is inadvertently delivered to the wrong part of the body. Assuming the dose-difference criterion is also met, this qualifies as a medical event when the dosage to that area exceeds what it should have received by at least what percentage?",
+      "options": [
+        "20%",
+        "10%",
+        "100%",
+        "50%"
+      ],
+      "answer": 3,
+      "explain": "One of the listed incidents is a dosage administered to the wrong part of the body that exceeds by 50% or more the dosage that area should have received. The 20% threshold applies to the total dosage given compared with the prescribed dosage, not to wrong-site delivery.",
+      "ref": "s7-1"
+    },
+    {
+      "id": "RISC7-004",
+      "kind": "pitfall",
+      "topic": "Medical Events",
+      "stem": "A patient's family learns that a medical event was reported to the NRC after their relative's radiopharmaceutical therapy and concludes that the patient must have been harmed. Which statement best reflects the guide?",
+      "options": [
+        "It flags a possible problem in the facility's use of radioactive material, not proven harm",
+        "A medical event is reportable only after a deterministic injury has been documented in the patient",
+        "Harm is a concern only when the dosage was too high, since an underdose cannot injure a patient",
+        "The NRC confirms patient harm in every case before it accepts a medical event report"
+      ],
+      "answer": 0,
+      "explain": "The guide stresses that a medical event does not necessarily mean harm; it shows the licensee had a problem administering the AU's prescription, and there is no scientific basis to conclude that such an error harms the patient. The physician (AU) must do more analysis. Harm can come from too high a dosage but also from inadequate treatment when a dosage is too low.",
+      "ref": "s7-1"
+    },
+    {
+      "id": "RISC7-005",
+      "kind": "management",
+      "topic": "Medical Events",
+      "stem": "After a radiopharmaceutical therapy, the delivered dosage is found to be far more than 20% above the prescribed dosage. In such a severe event, who does the guide say will assess the patient's risk of harm?",
+      "options": [
+        "The licensee's radiation safety officer",
+        "An independent medical consultant",
+        "The supervising nuclear medicine technologist",
+        "The NRC regional enforcement office"
+      ],
+      "answer": 1,
+      "explain": "Severe events, such as a dosage error well over 20% too high or too low, are rare; in these cases an independent medical consultant assesses the patient's risk of harm. The RSO oversees radiation safety but is not the party the guide names for assessing harm in severe events.",
+      "ref": "s7-1"
+    },
+    {
+      "id": "RISC7-006",
+      "kind": "regulation",
+      "topic": "Medical Events",
+      "stem": "A licensee reports a medical event to the NRC. According to the guide, what does the NRC do with the report?",
+      "options": [
+        "Suspends the authorized user's privileges until a formal hearing is held",
+        "Orders the patient to undergo independent follow-up dosimetry imaging",
+        "Closes the file once the licensee documents that no patient was harmed",
+        "Analyzes the event, may take enforcement action, and looks for trends"
+      ],
+      "answer": 3,
+      "explain": "The NRC analyzes each event to see if further action is needed, may take enforcement action if regulations were violated, and looks for trends suggesting its regulations or guidance need clarification. Absence of harm does not end the process; the rules ensure events are reported to the NRC and the public even when no patient is harmed.",
+      "ref": "s7-1"
+    },
+    {
+      "id": "RISC7-007",
+      "kind": "scenario",
+      "topic": "Spills",
+      "stem": "A vial containing 3 mCi of I-131 sodium iodide solution breaks on the hot-lab floor. Using the guide's spill table, how should this spill be handled?",
+      "options": [
+        "As a minor spill, because it is below 10 mCi",
+        "As a major spill, because it is at or above 1 mCi",
+        "As an evacuation-level spill, because I-131 is volatile",
+        "By restricting access only, pending complete decay"
+      ],
+      "answer": 1,
+      "explain": "Table 8 sets the minor/major dividing line for I-131 at 1 mCi, so a 3 mCi spill is major; no evacuation level is listed for I-131. The 10 mCi dividing line belongs to agents such as Ga-67, In-111 and I-123, not I-131.",
+      "ref": "s7-2"
+    },
+    {
+      "id": "RISC7-008",
+      "kind": "scenario",
+      "topic": "Spills",
+      "stem": "A technologist drops a syringe containing 60 mCi of Tc-99m MDP on the floor of the injection room. Which spill procedure applies?",
+      "options": [
+        "Major spill procedure, because the activity exceeds 10 mCi",
+        "Evacuation of the area, because the activity exceeds 50 mCi",
+        "Minor spill procedure, because the activity is below 100 mCi",
+        "Major spill procedure, because it occurred in a patient care area"
+      ],
+      "answer": 2,
+      "explain": "For Tc-99m the dividing line in Table 8 is 100 mCi, so 60 mCi is a minor spill; its evacuation level is 400 mCi. The 10 mCi line and the 50 mCi evacuation level apply to other radionuclides such as Cu-64.",
+      "ref": "s7-2"
+    },
+    {
+      "id": "RISC7-009",
+      "kind": "scenario",
+      "topic": "Spills",
+      "stem": "During a lung ventilation study, the Xe-133 delivery system leaks gas into the imaging room. According to the guide's spill table, at what activity should the area be evacuated?",
+      "options": [
+        "10 mCi or more",
+        "1 mCi or more",
+        "100 mCi or more",
+        "Any amount"
+      ],
+      "answer": 3,
+      "explain": "Table 8 lists Xe-133 gas with minor and major spill levels of n/a and an evacuate level of Any, so any release calls for evacuation. Numeric dividing lines such as 1 mCi or 10 mCi apply to liquid radionuclides, not the gas.",
+      "ref": "s7-2"
+    },
+    {
+      "id": "RISC7-010",
+      "kind": "numbers",
+      "topic": "Spills",
+      "stem": "A 300 mCi Tc-99m generator eluate spills in the hot lab. Based on the guide's spill table, which classification is correct?",
+      "options": [
+        "Minor spill, because Tc-99m is short-lived",
+        "Major spill, but below the 400 mCi evacuation level",
+        "Major spill requiring evacuation, because it exceeds 250 mCi",
+        "Evacuation-level spill, because it exceeds 100 mCi"
+      ],
+      "answer": 1,
+      "explain": "For Tc-99m, spills of 100 mCi or more are major and the evacuate level is 400 mCi, so 300 mCi is a major spill without evacuation. The 250 mCi evacuation level belongs to F-18, not Tc-99m.",
+      "ref": "s7-2"
+    },
+    {
+      "id": "RISC7-011",
+      "kind": "regulation",
+      "topic": "Spills",
+      "stem": "A syringe containing a small fraction of a millicurie of Ra-223 dichloride leaks onto a treatment-room counter. How does the guide's spill table classify this spill?",
+      "options": [
+        "Minor, because it is below 1 mCi",
+        "Minor, because it is below 2 mCi",
+        "Major, because any amount of Ra-223 is a major spill",
+        "Evacuation level, because Ra-223 is an alpha emitter"
+      ],
+      "answer": 2,
+      "explain": "Table 8 lists Ac-225, Pb-212 and Ra-223 with minor spill n/a, major spill Any, and evacuate level n/a. Any spill of these agents is therefore major regardless of activity; the 1 and 2 mCi dividing lines apply to I-131/Y-90 and Lu-177.",
+      "ref": "s7-2"
+    },
+    {
+      "id": "RISC7-012",
+      "kind": "concept",
+      "topic": "Spills",
+      "stem": "For some spills of short-lived radionuclides, what does the guide say may be the best spill procedure?",
+      "options": [
+        "Immediate scrubbing with detergent before the activity decays",
+        "Covering the spill with lead and reopening the room at once",
+        "Evacuating the building and notifying federal agencies",
+        "Restricting access to the area pending complete decay"
+      ],
+      "answer": 3,
+      "explain": "The guide notes that for some spills of short-lived radionuclides, the best spill procedure may be restricted access pending complete decay. The choice of procedure also depends on factors such as the number of people affected, other hazards, likelihood of spread, surfaces involved and radiotoxicity.",
+      "ref": "s7-2"
+    },
+    {
+      "id": "RISC7-013",
+      "kind": "management",
+      "topic": "Spills",
+      "stem": "A technologist spills 25 mCi of I-131 on the hot-lab floor. Which action is consistent with the guide's major spill procedure?",
+      "options": [
+        "Cover the spill with absorbent paper but do not attempt to clean it up",
+        "Clean up immediately with absorbent paper folded clean side out",
+        "Scrub the spill from its borders toward the center with detergent",
+        "Have potentially contaminated staff walk out of the building quickly"
+      ],
+      "answer": 0,
+      "explain": "In a major spill, you cover the spill with absorbent paper but do not attempt to clean it up, and you limit the movement of anyone who may be contaminated. Folding absorbent paper clean side out and bagging it is the cleanup step of the minor spill procedure; in a major spill the RSO supervises cleanup.",
+      "ref": "s7-2-1"
+    },
+    {
+      "id": "RISC7-014",
+      "kind": "management",
+      "topic": "Spills",
+      "stem": "After a major spill, a technologist's forearm is still contaminated after flushing with lukewarm water and washing with mild soap. What is the next step in the guide's personnel decontamination procedure?",
+      "options": [
+        "Scrub with an abrasive brush until all of the contamination is removed",
+        "Rewash with hot water to open the pores",
+        "Apply a chelating cream and wait for the RSO",
+        "Cover the area with plastic to induce perspiration, then wash again"
+      ],
+      "answer": 3,
+      "explain": "If contamination remains after the lukewarm water and mild soap wash, the guide says to induce perspiration by covering the area with plastic and then wash again to remove contamination released by the perspiration. Hot water and abrasive scrubbing are not part of the procedure.",
+      "ref": "s7-2-1"
+    },
+    {
+      "id": "RISC7-015",
+      "kind": "regulation",
+      "topic": "Spills",
+      "stem": "In a major radioactive spill, who supervises the cleanup and completes the Radioactive Spill Report and the Radioactive Spill Contamination Survey report forms?",
+      "options": [
+        "The technologist who caused the spill",
+        "The radiation safety officer",
+        "The authorized user who prescribed the dosage",
+        "Environmental Health and Safety staff"
+      ],
+      "answer": 1,
+      "explain": "In the major spill procedure, the RSO is notified immediately and supervises the cleanup, then completes the spill report and contamination survey forms. In a minor spill, by contrast, the person involved cleans up, reports to the RSO, and completes the forms.",
+      "ref": "s7-2-1"
+    },
+    {
+      "id": "RISC7-016",
+      "kind": "scenario",
+      "topic": "Spills",
+      "stem": "A 0.5 mCi drop of Lu-177 dotatate spills onto a countertop in the injection room. Which sequence follows the guide's procedure for this spill?",
+      "options": [
+        "Clear the room, lock it, shield the spill, and wait for the RSO to supervise the cleanup",
+        "Clean up first, notify persons in the area afterward, and document only if contamination remains",
+        "Notify, cover, clean up with gloves, survey with a low-range meter, report to the RSO, document",
+        "Survey with a high-range ionization chamber, clean up, and skip RSO notification if the area is clean"
+      ],
+      "answer": 2,
+      "explain": "Lu-177 spills below 2 mCi are minor. The minor spill procedure is notify, prevent the spread with absorbent paper, clean up with disposable gloves, survey the area and your hands, clothing and shoes with a low-range survey meter, report to the RSO, and document. Clearing and locking the room is the major spill procedure.",
+      "ref": "s7-2-2"
+    },
+    {
+      "id": "RISC7-017",
+      "kind": "numbers",
+      "topic": "Spills",
+      "stem": "What is the maximum allowable removable surface contamination for Tc-99m in a restricted area, according to the guide?",
+      "options": [
+        "200 dpm/100 cm²",
+        "2,000 dpm/100 cm²",
+        "20,000 dpm/100 cm²",
+        "200,000 dpm/100 cm²"
+      ],
+      "answer": 2,
+      "explain": "Table 9 groups Ga-67, Tc-99m and Tl-201 at 20,000 dpm/100 cm² in restricted areas. The 2,000 dpm/100 cm² level applies to In-111, I-123, I-131, Lu-177 and Y-90, and 200 dpm/100 cm² to all alpha emitters.",
+      "ref": "s7-2-3"
+    },
+    {
+      "id": "RISC7-018",
+      "kind": "scenario",
+      "topic": "Spills",
+      "stem": "A weekly wipe test of a restricted-area counter where I-131 capsules are handled shows 5,000 dpm per 100 cm². How does this compare with the guide's surface contamination limit?",
+      "options": [
+        "It exceeds the 2,000 dpm/100 cm² limit for I-131",
+        "It is within the 20,000 dpm/100 cm² limit for I-131",
+        "It is acceptable, since only alpha emitters have a set limit",
+        "It exceeds the 200 dpm/100 cm² limit for beta emitters"
+      ],
+      "answer": 0,
+      "explain": "Table 9 sets the restricted-area limit for I-131 (with In-111, I-123, Lu-177 and Y-90) at 2,000 dpm/100 cm², so 5,000 dpm exceeds it. The 20,000 dpm level applies to Ga-67, Tc-99m and Tl-201, and the 200 dpm level applies to alpha emitters.",
+      "ref": "s7-2-3"
+    },
+    {
+      "id": "RISC7-019",
+      "kind": "regulation",
+      "topic": "Spills",
+      "stem": "A technologist needs to check a small vial shield, whose whole surface is about 25 cm², for removable contamination. According to the guide, how should this be done?",
+      "options": [
+        "Wipe a 100 cm² area of the bench beneath the shield instead",
+        "Apply the standard per-100 cm² limit unchanged to a partial wipe of the shield",
+        "Omit wipe testing, because objects under 100 cm² are exempt",
+        "Wipe the entire surface and reduce the allowable level proportionally"
+      ],
+      "answer": 3,
+      "explain": "Removable contamination is normally assessed by wiping 100 cm² with moderate pressure and counting the wipe with an instrument of known efficiency. For objects with less surface area, the guide says the pertinent levels should be reduced proportionally and the entire surface wiped.",
+      "ref": "s7-2-3"
+    },
+    {
+      "id": "RISC7-020",
+      "kind": "concept",
+      "topic": "Emergencies",
+      "stem": "Which statement about a radiological dispersal device (\"dirty bomb\") is consistent with the guide?",
+      "options": [
+        "Its radiation cloud would typically spread over thousands of square miles",
+        "The conventional explosive is usually more harmful than the radioactive material",
+        "It is a weapon of mass destruction because of the radiation doses it delivers",
+        "It is a small nuclear bomb that combines fission with a conventional charge"
+      ],
+      "answer": 1,
+      "explain": "Most RDDs would not release enough radiation to kill or cause severe illness; the conventional explosive itself would be more harmful. A dirty bomb is not a nuclear bomb, its radiation would be dispersed within a few blocks or miles, and it is a weapon of mass disruption rather than mass destruction.",
+      "ref": "s7-2-4-background"
+    },
+    {
+      "id": "RISC7-021",
+      "kind": "scenario",
+      "topic": "Emergencies",
+      "stem": "A technologist slips while carrying a vial of F-18 FDG, sustains a scalp laceration with heavy bleeding, and her gown is contaminated. What is the most appropriate response?",
+      "options": [
+        "Decontaminate her completely before allowing any emergency responders to touch her",
+        "Survey the area and lock the room to prevent spread, then call 911 for help",
+        "Treat her injury first, telling responders beforehand that radioactive material is involved",
+        "Delay all treatment until the RSO arrives to estimate her radiation exposure and contamination"
+      ],
+      "answer": 2,
+      "explain": "For any accident with personal injury, medical treatment is always the first priority; contamination and exposure control should never delay or impede it. Emergency personnel should be told radioactive materials are involved before treatment so they can protect themselves and limit spread. Spill procedures follow after the injured person is treated and removed.",
+      "ref": "s7-2-4-personal-injury"
+    },
+    {
+      "id": "RISC7-022",
+      "kind": "management",
+      "topic": "Emergencies",
+      "stem": "A laboratory worker notices that a radiopharmaceutical has splashed onto his gloves, lab coat sleeve, and wrist. According to the guide's personal contamination steps, what should he do first?",
+      "options": [
+        "Remove the contaminated lab coat and gloves",
+        "Wash the wrist with mild soap and water",
+        "Survey the wrist with a portable meter",
+        "Notify Environmental Health and Safety"
+      ],
+      "answer": 0,
+      "explain": "The personal contamination steps are: remove all contaminated laboratory protective clothing, wash the contaminated area with mild soap and water if possible, then monitor and repeat washing as necessary. Washing comes second, after the contaminated clothing is removed.",
+      "ref": "s7-2-4-personal-contamination"
+    },
+    {
+      "id": "RISC7-023",
+      "kind": "management",
+      "topic": "Emergencies",
+      "stem": "A radionuclide user discovers removable contamination on a laboratory bench after a minor incident. Which step is consistent with the guide's decontamination procedure?",
+      "options": [
+        "Scrub from the borders toward the center, cleaning small areas at a time",
+        "Scrub from the center outward so contamination is pushed to the edges",
+        "Clean the whole bench in one pass with a large wet towel",
+        "Discard used paper towels and gloves in the regular trash once surveyed"
+      ],
+      "answer": 0,
+      "explain": "After marking the perimeter and notifying the RSO, the user scrubs from the borders to the center, cleaning small areas at a time, and monitors progress with wipes and surveys. All contaminated cleaning materials go in a plastic bag labeled radioactive waste, and EHS is notified at the end for a follow-up survey.",
+      "ref": "s7-2-4-decontamination"
+    },
+    {
+      "id": "RISC7-024",
+      "kind": "pitfall",
+      "topic": "Acute Radiation Syndrome",
+      "stem": "A resident argues that hematopoietic stem cell transplant should be the mainstay of treatment for hematopoietic subsyndrome after a radiation accident. How does the guide characterize the use of stem cell transplants in ARS?",
+      "options": [
+        "It is the FDA-approved first-line therapy for all ARS subsyndromes",
+        "It is reserved for doses above 10 Gy, where it is highly successful",
+        "It is preferred over colony stimulating factors because it restores all lineages",
+        "Data are limited and mixed, with a very low and questionable success rate"
+      ],
+      "answer": 3,
+      "explain": "The guide calls stem cell transplant a logical thought but notes that historical data are limited and mixed with a very low and questionable success rate. FDA-approved ARS treatments are the colony stimulating factors and the TPO receptor activator romiplostim, alongside supportive care.",
+      "ref": "s7-2-4-ars"
+    },
+    {
+      "id": "RISC7-025",
+      "kind": "concept",
+      "topic": "Acute Radiation Syndrome",
+      "stem": "Which exposure best fits the guide's definition of acute radiation syndrome?",
+      "options": [
+        "A 2 Gy acute external penetrating dose to over 70% of the body",
+        "A 0.5 Gy whole-body dose of penetrating radiation delivered over a few minutes",
+        "A 3 Gy dose to one hand from handling an unshielded syringe",
+        "A 2 Gy dose from ingested beta emitters accumulated over several months"
+      ],
+      "answer": 0,
+      "explain": "ARS requires an acute high dose (>0.7 Gy), a high dose rate over a short interval, an external dose of penetrating radiation, and exposure of greater than 70% of the body. A 0.5 Gy dose is below the threshold, a hand dose is not whole-body, and protracted internal exposure fails the dose-rate and external criteria.",
+      "ref": "s7-2-4-ars"
+    },
+    {
+      "id": "RISC7-026",
+      "kind": "numbers",
+      "topic": "Acute Radiation Syndrome",
+      "stem": "Without medical intervention, what is the estimated LD50/60 of acute, whole-body, low-LET irradiation according to the guide?",
+      "options": [
+        "1.0 to 2.0 Gy",
+        "7 to 9 Gy",
+        "3.5 to 4.0 Gy",
+        "4.5 to 7 Gy"
+      ],
+      "answer": 2,
+      "explain": "The guide gives an LD50/60 of 3.5 to 4.0 Gy without medical intervention. Antibiotics and supportive treatment can raise it to 4.5 to 7 Gy, and intensive care, reverse isolation and hematopoietic cell transplantation can potentially raise it to 7 to 9 Gy.",
+      "ref": "s7-2-4-ars"
+    },
+    {
+      "id": "RISC7-027",
+      "kind": "scenario",
+      "topic": "Acute Radiation Syndrome",
+      "stem": "Several days after an industrial radiography source accident, a worker with an estimated whole-body dose of 7 Gy develops severe GI symptoms, GI bleeding, electrolyte abnormalities, and sepsis. Which ARS subsyndrome best explains this picture?",
+      "options": [
+        "Hematopoietic subsyndrome",
+        "Gastrointestinal subsyndrome",
+        "Neurovascular subsyndrome",
+        "Prodromal subsyndrome"
+      ],
+      "answer": 1,
+      "explain": "Figure 6 places the gastrointestinal subsyndrome at 6–9 Gy, with severe GI symptoms, GI bleeding, electrolyte abnormalities and sepsis, reflecting GI stem cell toxicity. The hematopoietic subsyndrome occurs at 0.7–5 Gy with bone marrow failure, and the neurovascular subsyndrome above 10 Gy; prodromal is a phase, not a subsyndrome.",
+      "ref": "s7-2-4-ars"
+    },
+    {
+      "id": "RISC7-028",
+      "kind": "management",
+      "topic": "Acute Radiation Syndrome",
+      "stem": "A patient with hematopoietic subsyndrome after a radiation accident develops profound thrombocytopenia. Which FDA-approved agent for ARS promotes megakaryocytes and platelets?",
+      "options": [
+        "Filgramostim (Neupogen)",
+        "PEGylated filgramostim (Neulasta)",
+        "Sargramostim (Leukine)",
+        "Romiplostim (Nplate)"
+      ],
+      "answer": 3,
+      "explain": "Romiplostim is the thrombopoietin (TPO) receptor activator approved for ARS that promotes megakaryocytes and platelets. The colony stimulating factors predominantly promote neutrophil recovery; sargramostim also supports additional bone marrow lineages but is not the platelet-directed agent.",
+      "ref": "s7-2-4-ars"
+    },
+    {
+      "id": "RISC7-029",
+      "kind": "scenario",
+      "topic": "Instruments",
+      "stem": "A technologist passes a Geiger-Mueller survey meter over an unlabeled spill on a counter and gets an elevated reading in counts per minute. What does this reading tell her?",
+      "options": [
+        "That ionizing events are occurring, but not the type of radiation or its energy",
+        "The identity of the radionuclide, based on the pulse height of each count",
+        "The photon energy, which allows identification from the photopeak",
+        "The activity in millicuries, because the meter is calibrated to each isotope"
+      ],
+      "answer": 0,
+      "explain": "A Geiger counter indicates when an ion pair is created, usually reported as counts per minute, but nothing about the type of radiation or its energy. Identifying the radionuclide requires energy-selective counting, such as a well counter with a multichannel analyzer.",
+      "ref": "s-app1"
+    },
+    {
+      "id": "RISC7-030",
+      "kind": "scenario",
+      "topic": "Instruments",
+      "stem": "Wipe samples from a contaminated area must be counted to determine which radionuclide caused the contamination. Which instrument is best suited to this task?",
+      "options": [
+        "A Geiger-Mueller survey meter",
+        "A radioisotope dose calibrator",
+        "A well counter with a multichannel analyzer",
+        "An open ionization chamber personal dosimeter"
+      ],
+      "answer": 2,
+      "explain": "Well counters provide high-sensitivity counting of wipes, and modern units with a multichannel analyzer allow energy (isotope)-selective counting that can determine the specific radionuclide contamination. A Geiger counter gives no information about radiation type or energy, and a dose calibrator is a sealed ionization chamber calibrated to specific isotopes rather than a sensitive counter for wipes.",
+      "ref": "s-app1"
+    },
+    {
+      "id": "RISC7-031",
+      "kind": "numbers",
+      "topic": "Instruments",
+      "stem": "Up to approximately what activity can a scintillation well counter reliably be used before dead-time counting losses make the measured counts inaccurate?",
+      "options": [
+        "3.7 kBq (0.0001 mCi)",
+        "37 kBq (0.001 mCi)",
+        "370 kBq (0.01 mCi)",
+        "37 MBq (1 mCi)"
+      ],
+      "answer": 1,
+      "explain": "Because of their high intrinsic and geometric efficiencies, well counters are extremely sensitive and can reliably be used only up to about 37 kBq (0.001 mCi). At higher activities, dead-time counting losses become prohibitive and the measured counts inaccurate.",
+      "ref": "s-app1"
+    },
+    {
+      "id": "RISC7-032",
+      "kind": "concept",
+      "topic": "Instruments",
+      "stem": "Which statement about ionization chambers is correct according to the guide?",
+      "options": [
+        "Dose calibrators are sealed ionization chambers calibrated to specific isotopes",
+        "Dose calibrators are open ionization chambers so that room air is sampled continuously",
+        "Sealed ionization chambers are the type typically used as personal dosimeters",
+        "Ionization chambers detect light flashes amplified by a photomultiplier tube"
+      ],
+      "answer": 0,
+      "explain": "Dose calibrators are sealed ionization chambers whose output is proportional to radiation dose and that are calibrated to specific isotopes. Open ionization chambers are the type typically used as personal dosimeters, and light flashes with a photomultiplier tube describe scintillation detectors.",
+      "ref": "s-app1"
+    },
+    {
+      "id": "RISC7-033",
+      "kind": "scenario",
+      "topic": "Instruments",
+      "stem": "A radiopharmacy needs to check the radiochemical purity of a kit preparation that contains only a few radioactive species. Which method does the guide say is preferred, and why?",
+      "options": [
+        "Radio-HPLC, because it is quicker when there are few species",
+        "Well counting with a multichannel analyzer, because it separates chemical forms",
+        "Liquid scintillation counting, because it separates bound from free label",
+        "Radio-TLC, because of its simplicity and relatively quick analysis time"
+      ],
+      "answer": 3,
+      "explain": "Radio-TLC is commonly used to analyze radiochemical purity, and when there are few radioactive species it is preferred over radio-high-performance liquid chromatography because of its simplicity and relatively quick analysis time. Well counters and liquid scintillation counters measure activity but do not separate chemical species.",
+      "ref": "s-app1"
+    },
+    {
+      "id": "RISC7-034",
+      "kind": "regulation",
+      "topic": "Radiopharmaceuticals",
+      "stem": "The ABR's list of currently-in-use radiopharmaceuticals includes a Quality Control category. Which radionuclide appears in that category?",
+      "options": [
+        "Gallium-67",
+        "Thallium-201",
+        "Cobalt-57",
+        "Indium-111"
+      ],
+      "answer": 2,
+      "explain": "The Quality Control list in Appendix 2 is Ba-133, Cs-137, Co-57, Gd-153, Ge-68 and Tc-99m. Ga-67, Tl-201 and In-111 appear only as imaging agents in the gamma camera/SPECT list.",
+      "ref": "s-app2-qc"
+    },
+    {
+      "id": "RISC7-035",
+      "kind": "numbers",
+      "topic": "Radionuclides",
+      "stem": "Of the following PET radionuclides, which has the shortest physical half-life listed in the guide's table?",
+      "options": [
+        "Oxygen-15",
+        "Rubidium-82",
+        "Nitrogen-13",
+        "Carbon-11"
+      ],
+      "answer": 1,
+      "explain": "Rb-82 has a half-life of 1.27 min (about 76 s), shorter than O-15 at 124 s, N-13 at 10.0 min and C-11 at 20.3 min. O-15 is the tempting choice because its half-life is listed in seconds.",
+      "ref": "s-app3"
+    },
+    {
+      "id": "RISC7-036",
+      "kind": "concept",
+      "topic": "Radionuclides",
+      "stem": "A PET quality control source contains Ge-68, which decays by electron capture with a 271-day half-life. What is the origin of its 0.511 MeV photons?",
+      "options": [
+        "Positron annihilation from its Ga-68 daughter",
+        "Internal pair production in Ge-68 itself",
+        "Isomeric transition of Ge-68 to its ground state",
+        "Characteristic x-rays released after electron capture"
+      ],
+      "answer": 0,
+      "explain": "The guide's table lists Ge-68 as EC with a 0.511 MeV photopeak from its Ga-68 daughter; Ga-68 (EC, β+, 67.8 min) produces 0.511 MeV annihilation photons at 89% abundance. Ge-68 itself does not emit positrons, and internal pair production is listed only for Y-90.",
+      "ref": "s-app3"
+    },
+    {
+      "id": "RISC7-037",
+      "kind": "scenario",
+      "topic": "Radionuclides",
+      "stem": "A post-therapy whole-body scan is performed after I-131 sodium iodide therapy. Which I-131 photopeak has the highest abundance in the guide's table?",
+      "options": [
+        "0.284 MeV",
+        "0.637 MeV",
+        "0.364 MeV",
+        "0.159 MeV"
+      ],
+      "answer": 2,
+      "explain": "The guide lists I-131 (β−, 8.06 d) photopeaks of 0.364 MeV (81.5%), 0.284 MeV (6.1%), 0.637 MeV (7.2%) and 0.164 MeV (0.02%). The 0.159 MeV photopeak belongs to I-123, not I-131.",
+      "ref": "s-app3"
+    },
+    {
+      "id": "RISC7-038",
+      "kind": "numbers",
+      "topic": "Radionuclides",
+      "stem": "For an In-111 labeled leukocyte study, which photopeaks does the guide's table list for In-111?",
+      "options": [
+        "0.093, 0.184 and 0.300 MeV",
+        "0.135 and 0.167 MeV",
+        "0.122 and 0.136 MeV",
+        "0.171 and 0.245 MeV"
+      ],
+      "answer": 3,
+      "explain": "In-111 (half-life 2.81 d) has photopeaks at 0.171 MeV (90%) and 0.245 MeV (94%). The 0.093/0.184/0.300 MeV set belongs to Ga-67, 0.135/0.167 MeV to Tl-201, and 0.122/0.136 MeV to Co-57.",
+      "ref": "s-app3"
+    },
+    {
+      "id": "RISC7-039",
+      "kind": "numbers",
+      "topic": "Radionuclides",
+      "stem": "A patient receives Lu-177 dotatate for a neuroendocrine tumor. What physical half-life does the guide's table list for Lu-177?",
+      "options": [
+        "8.06 d",
+        "6.65 d",
+        "2.81 d",
+        "64.6 hr"
+      ],
+      "answer": 1,
+      "explain": "Lu-177 is a β− emitter with a half-life of 6.65 d and imageable photopeaks including 0.208 MeV (11.1%) and 0.113 MeV (6.6%). 8.06 d is the half-life of I-131, 2.81 d that of In-111, and 64.6 hr that of Y-90.",
+      "ref": "s-app3"
+    },
+    {
+      "id": "RISC7-040",
+      "kind": "concept",
+      "topic": "Radionuclides",
+      "stem": "Y-90 microspheres are imaged after radioembolization. Y-90 is listed as a β− emitter with a 64.6 hr half-life, yet it has a small 0.511 MeV photopeak. Which decay mode in the guide's table accounts for this photon?",
+      "options": [
+        "Internal pair production (IPP)",
+        "Electron capture (EC)",
+        "Isomeric transition (IT)",
+        "Positron (β+) decay at high abundance"
+      ],
+      "answer": 0,
+      "explain": "The table lists Y-90 decay modes as β− and IPP, with a 0.511 MeV photopeak of only 0.003% plus an X-ray spectrum. Internal pair production explains the 0.511 MeV photon; Y-90 is not listed as decaying by EC, IT or β+.",
+      "ref": "s-app3"
+    }
+  ]
+}

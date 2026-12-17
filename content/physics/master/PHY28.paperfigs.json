@@ -1,0 +1,5 @@
+[
+  { "file": "PHY28-p1", "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf", "page": 10, "figure": "Figure 10", "panels": "b", "crop": [0.396, 0.062, 0.718, 0.306], "note": "mirror image of a hepatic hemangioma across the diaphragm" },
+  { "file": "PHY28-p2", "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf", "page": 15, "figure": "Figure 14", "panels": "b, c, d and e", "crop": [0.268, 0.290, 0.882, 0.786], "note": "posterior enhancement behind gallbladder, clean shadow behind a large stone, unresolved shadows of small stones, dirty shadow from bowel gas" },
+  { "file": "PHY28-p3", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 36, "figure": "Twinkling Artifact slide", "panels": "a and b", "crop": [0.152, 0.129, 0.863, 0.596], "note": "distal ureteral stone with shadowing on gray scale and twinkling on color Doppler" }
+]

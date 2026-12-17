@@ -1,0 +1,4 @@
+[
+  { "file": "PHY37-p1", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 46, "figure": "Slide 46 (Metallic Objects and Contrast Material)", "panels": "a-d", "crop": [0.012, 0.212, 0.464, 0.742], "note": "hip prosthesis: CT, CT-AC PET, fused, non-AC PET" },
+  { "file": "PHY37-p2", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 47, "figure": "Slide 47 (Truncation Artifact)", "panels": "a-d", "crop": [0.012, 0.215, 0.522, 0.738], "note": "CT truncation at 50 cm FOV and 70 cm extended reconstruction" }
+]

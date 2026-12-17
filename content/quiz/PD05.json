@@ -1,0 +1,106 @@
+{
+  "slot": "PD05",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "An 11-year-old boy has headaches and difficulty looking upward. MRI shows a homogeneously enhancing pineal region mass with restricted diffusion. Axial unenhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "10192609/fped-11-1141397-g001.webp", "crop": [0.667, 0.5, 1, 1], "alt": "Axial unenhanced head CT" },
+      "options": ["Germinoma", "Pineoblastoma", "Pineocytoma", "Pineal cyst", "Tentorial meningioma"],
+      "answer": 0,
+      "explain": "In an adolescent boy with Parinaud syndrome, a pineal mass with calcification engulfed centrally by tumor, homogeneous enhancement and restricted diffusion is classic for germinoma, the most common pineal region tumor. Pineoblastoma tends to occur in younger children and pushes calcification to the periphery ('exploded'). Pineocytoma occurs in middle-aged adults and does not restrict diffusion.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 4-year-old boy has vomiting, lethargy and an enlarging head circumference. MRI shows a large lobulated pineal region mass with restricted diffusion, heterogeneous enhancement and obstructive hydrocephalus. Axial unenhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "10192609/fped-11-1141397-g003.webp", "crop": [0.667, 0.5, 1, 1], "alt": "Axial unenhanced head CT" },
+      "options": ["Pineoblastoma", "Germinoma", "Pineocytoma", "Mature teratoma", "Pineal cyst"],
+      "answer": 0,
+      "explain": "Pineoblastoma is a highly malignant embryonal tumor of early childhood. It forms a large, heterogeneous, hyperdense mass with calcification scattered toward the periphery ('exploded'), restricted diffusion, hydrocephalus and a tendency to spread through the CSF. Germinoma also restricts diffusion, but it peaks in the second decade and engulfs calcification centrally. Pineoblastoma can occur with bilateral retinoblastoma, a combination called trilateral retinoblastoma.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 10-year-old boy has polyuria, polydipsia and upward gaze palsy. Sagittal post-contrast T1-weighted MRI shows enhancing lesions in both the pineal and the suprasellar regions. What is the next best step?",
+      "image": { "src": "10192609/fped-11-1141397-g002.webp", "crop": [0.502, 0, 1, 1], "alt": "Sagittal post-contrast T1-weighted MRI of the brain" },
+      "options": ["Spine MRI and serum/CSF tumor markers", "Gross total resection of both lesions", "Stereotactic radiosurgery to the pineal lesion", "Repeat brain MRI in 6 months", "Catheter angiography of the circle of Willis"],
+      "answer": 0,
+      "explain": "Synchronous pineal and suprasellar lesions strongly suggest bifocal germinoma, although NGGCT is not excluded. Because germ cell tumors spread through the CSF, the whole neuraxis should be imaged, and serum and CSF AFP and beta-hCG should be measured to separate germinoma from NGGCT. Surgery is not the treatment for germinoma, and biopsy is often unnecessary when markers and imaging are typical.",
+      "ref": "s3"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "An 11-year-old girl has 6 months of polyuria and polydipsia, now with declining vision. Sagittal post-contrast T1-weighted MRI is shown. Click the abnormality.",
+      "image": { "src": "10192609/fped-11-1141397-g004.webp", "crop": [0.335, 0.5, 0.665, 1], "alt": "Sagittal post-contrast T1-weighted MRI of the brain" },
+      "spot": [0.37, 0.37, 0.77, 0.74],
+      "explain": "A large, heterogeneously enhancing mass arises from the floor of the third ventricle and the infundibulum and extends toward the chiasm. In a child whose first symptom was diabetes insipidus, this is typical of a suprasellar germinoma. Suprasellar germinoma is slightly more common in girls, and the earliest finding may be only a thickened stalk with loss of the posterior pituitary bright spot. These tumors are very radiosensitive and often shrink dramatically after radiotherapy.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 2-year-old girl has headaches and a bitemporal visual field defect. Sagittal unenhanced CT is shown; MRI showed a predominantly cystic sellar and suprasellar mass with an enhancing wall. What is the most likely diagnosis?",
+      "image": { "src": "10192609/fped-11-1141397-g005.webp", "crop": [0, 0, 0.25, 1], "alt": "Sagittal unenhanced head CT" },
+      "options": ["Craniopharyngioma", "Suprasellar germinoma", "Hypothalamic-chiasmatic glioma", "Pituitary macroadenoma", "Langerhans cell histiocytosis"],
+      "answer": 0,
+      "explain": "A cystic sellar and suprasellar mass with rim ('eggshell') calcification in a young child is classic for craniopharyngioma, which peaks in childhood and again in middle age. Suprasellar germinoma characteristically lacks calcification and tends to cause diabetes insipidus with loss of the posterior pituitary bright spot, which is usually preserved with craniopharyngioma. Pituitary adenoma is rare in young children.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 31-month-old boy has polyuria, polydipsia and a soft scalp swelling over a lytic skull lesion. Sagittal post-contrast T1-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "10192609/fped-11-1141397-g006.webp", "crop": [0.667, 0, 1, 1], "alt": "Sagittal post-contrast T1-weighted MRI of the sella" },
+      "options": ["Langerhans cell histiocytosis", "Suprasellar germinoma", "Craniopharyngioma", "Hypothalamic-chiasmatic glioma", "Pituitary adenoma"],
+      "answer": 0,
+      "explain": "A thickened, avidly enhancing pituitary stalk (more than 3 mm) with diabetes insipidus and lytic skull lesions in a toddler is typical of Langerhans cell histiocytosis. Germinoma can look identical at the stalk and also erases the posterior pituitary bright spot, but it peaks in the second decade and does not cause lytic skull lesions. Hypothalamic glioma enlarges the hypothalamus or chiasm and usually spares the posterior pituitary bright spot.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 12-year-old girl presents with new-onset central diabetes insipidus. Which MRI finding is most characteristic of a suprasellar germinoma?",
+      "options": ["Loss of the posterior pituitary T1 bright spot", "Eggshell calcification of a cystic mass", "Snowman-shaped sellar mass", "Fusiform enlargement of the optic chiasm", "Fat-containing mass with chemical shift"],
+      "answer": 0,
+      "explain": "Suprasellar germinomas arise from the hypothalamus or infundibulum and invade the posterior pituitary pathway, so diabetes insipidus is the most common presentation. Loss of the normal posterior pituitary T1 bright spot is the most characteristic MRI finding, sometimes with stalk thickening as the only other abnormality. Eggshell calcification suggests craniopharyngioma, a snowman shape suggests pituitary adenoma, and chiasmal enlargement suggests optic pathway glioma.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 14-year-old boy has a heterogeneous pineal region mass with intratumoral T1 hyperintense foci. Serum and CSF alpha-fetoprotein (AFP) are markedly elevated, and beta-hCG is normal. What is the most likely histology?",
+      "options": ["Yolk sac tumor", "Pure germinoma", "Choriocarcinoma", "Mature teratoma", "Pineocytoma"],
+      "answer": 0,
+      "explain": "A markedly elevated AFP defines a nongerminomatous germ cell tumor, and very high levels point to a yolk sac tumor. Choriocarcinoma secretes beta-hCG rather than AFP, and pure germinoma and mature teratoma do not secrete AFP. Markers should be checked in both serum and CSF, since beta-hCG is higher in CSF and AFP slightly higher in serum.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 13-year-old boy has a homogeneously enhancing pineal mass with low ADC values and centrally engulfed calcification. CSF beta-hCG is mildly elevated, and AFP is normal in serum and CSF. How should the mildly elevated beta-hCG be interpreted?",
+      "options": ["Compatible with germinoma with syncytiotrophoblastic cells", "Diagnostic of choriocarcinoma", "Diagnostic of yolk sac tumor", "Excludes a germ cell tumor", "Indicates a pineoblastoma"],
+      "answer": 0,
+      "explain": "Germinomas that contain syncytiotrophoblastic giant cells can secrete beta-hCG and cause a modest rise. With normal AFP and typical germinoma imaging, a mild rise should not be read as choriocarcinoma, which usually produces very high beta-hCG levels. Conversely, normal markers do not exclude an intracranial germ cell tumor.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 15-year-old boy has a pineal mass with imaging typical of germinoma, normal AFP and negative spinal MRI. A germinoma diagnosis is established. What is the primary treatment?",
+      "options": ["Radiotherapy", "Gross total surgical resection", "Observation with serial MRI", "Surgical debulking followed by observation", "High-dose corticosteroids alone"],
+      "answer": 0,
+      "explain": "Germinoma is highly radiosensitive and is treated mainly with radiotherapy (classically craniospinal irradiation), with cure rates above 90%. Resection is not recommended because the risks of surgery in this deep location outweigh any benefit. NGGCTs, by contrast, need aggressive multimodal therapy, often including resection, which is why distinguishing them before treatment matters.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 12-year-old boy has right hemiparesis that has slowly progressed over 8 months. MRI shows a T2 hyperintense left basal ganglia lesion with small cysts, minimal mass effect, faint patchy enhancement, hypointensity on SWI and atrophy of the left cerebral peduncle. MR angiography is normal. What is the most likely diagnosis?",
+      "options": ["Basal ganglia germinoma", "Subacute lacunar infarct", "NF1 focal areas of signal intensity", "Low-grade astrocytoma", "Toxoplasmosis abscess"],
+      "answer": 0,
+      "explain": "Basal ganglia germinoma has a strong male predominance and causes slowly progressive hemiparesis. Reliable signs are SWI hypointensity and Wallerian degeneration with ipsilateral hemispheric or cerebral peduncle atrophy, despite little mass effect or enhancement. Early lesions are often mistaken for infarcts, but an infarct usually lacks SWI hypointensity and may show MCA stenosis. NF1 signal abnormalities are usually bilateral, cause no atrophy and do not progress.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 13-year-old boy has a pineal region germ cell tumor, and markers are pending. Which MRI feature favors a nongerminomatous germ cell tumor over a germinoma?",
+      "options": ["Prominent SWI hypointensity from hemorrhage", "Low ADC values in the solid tumor", "Homogeneous contrast enhancement", "Bithalamic extension with peritumoral edema", "Engulfed central calcification"],
+      "answer": 0,
+      "explain": "NGGCTs are larger and more heterogeneous, with intratumoral T1 hyperintense foci and prominent hypointensity on T2* GRE or SWI from hemorrhage. They also have higher ADC values and higher perfusion. Germinomas restrict diffusion more (lower ADC), enhance homogeneously and more often show bithalamic extension and thick peritumoral edema.",
+      "ref": "s7"
+    }
+  ]
+}

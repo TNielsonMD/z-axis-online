@@ -1,0 +1,115 @@
+{
+  "slot": "TH04",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 65-year-old man has a biopsy-proven adenocarcinoma in the right lower lobe measuring 3 cm (arrow). The node marked by the arrowhead is the only abnormal node, and there are no distant metastases. Using the 9th edition TNM, what is the stage group?",
+      "image": { "src": "12165876/330_2024_11345_Fig3_HTML.webp", "crop": null, "alt": "Coronal contrast-enhanced CT of the chest" },
+      "options": ["Stage IB", "Stage IIA", "Stage IIB", "Stage IIIA", "Stage IIIB"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "A 3-cm tumor is T1c, and the arrowhead marks a subcarinal (station 7) node, which is a single ipsilateral mediastinal/subcarinal station, so N2a. In the 9th edition T1 N2a M0 is stage IIB. Stage IIIA was the answer under the 8th edition (T1 N2 M0), which is exactly the downstaging that the N2 split introduced.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 58-year-old man has a 4.5-cm right upper lobe adenocarcinoma (arrow). On contrast-enhanced CT the mass directly infiltrates the superior vena cava. What is the T category?",
+      "image": { "src": "12165876/330_2024_11345_Fig4_HTML.webp", "crop": [0, 0.22, 0.54, 0.82], "alt": "Axial contrast-enhanced CT of the chest at the level of the aortic arch branches" },
+      "options": ["T1c", "T2a", "T2b", "T3", "T4"],
+      "fixed": true,
+      "answer": 4,
+      "explain": "Invasion of the heart or great vessels, including the superior vena cava, makes a tumor T4 regardless of its diameter. Size alone (4.5 cm) would give T2b, which is the tempting answer if the invasion is overlooked; the highest applicable descriptor always determines the T category.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "Same patient. Coronal FDG PET/CT shows avid ipsilateral mediastinal nodes (arrowheads), a liver lesion (red circle) and several bone lesions (white circles), all confirmed as metastases. Which M descriptor applies in the 9th edition TNM?",
+      "image": { "src": "12165876/330_2024_11345_Fig4_HTML.webp", "crop": [0.55, 0, 1, 1], "alt": "Coronal fused FDG PET/CT from skull base to pelvis" },
+      "options": ["M1a", "M1b", "M1c1", "M1c2"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Multiple extrathoracic metastases involving more than one organ system (here liver and skeleton) are M1c2. M1c1 is reserved for multiple metastases confined to a single organ system, and M1b is a single extrathoracic metastasis. Both M1c1 and M1c2 remain stage IVB.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A schematic summarizes the staging of a right upper lobe primary tumor (purple) with metastatic lymph nodes (green) at several ipsilateral mediastinal locations, including the paratracheal and subcarinal regions. Which N category applies in the 9th edition TNM?",
+      "image": { "src": "12165876/330_2024_11345_Fig1_HTML.webp", "crop": [0.6, 0.17, 1, 1], "alt": "Schematic drawing of the lungs and airways with a primary tumor and lymph nodes" },
+      "options": ["N1", "N2a", "N2b", "N3"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Involvement of more than one ipsilateral mediastinal or subcarinal station is N2b, whereas a single station is N2a. N3 requires contralateral mediastinal or hilar nodes or supraclavicular/scalene nodes, which are not involved here because all the nodes are on the tumor side.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A schematic shows the distribution of biopsy-proven metastases in a patient with lung adenocarcinoma: several lesions, all within the skeleton, and no other metastatic sites. Which M descriptor applies in the 9th edition TNM?",
+      "image": { "src": "12165876/330_2024_11345_Fig2_HTML.webp", "crop": [0, 0.1, 0.5, 1], "alt": "Schematic drawing of the human body showing muscles and skeleton with dark lesions" },
+      "options": ["M1a", "M1b", "M1c1", "M1c2"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "The skeleton counts as one diffuse organ system, so multiple bone metastases without other sites are M1c1. It is not M1c2, because the lesions are spread over many bones but not over more than one organ system. M1b would apply only to a single extrathoracic metastasis.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 62-year-old woman with left upper lobe adenocarcinoma has three enlarged FDG-avid nodes, all within the left lower paratracheal station (4L), and no other nodal disease. What is the N category in the 9th edition TNM?",
+      "options": ["N1", "N2a", "N2b", "N3"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "The 9th edition counts involved stations, not individual nodes. Three nodes in one ipsilateral mediastinal station are still single-station disease, so N2a. Calling it N2b because several nodes are involved is the classic error, which is why the report should state the number of stations involved.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man has a 2.5-cm right upper lobe adenocarcinoma with a single biopsy-proven ipsilateral hilar node metastasis and no mediastinal or distant disease. What is the stage group in the 9th edition TNM?",
+      "options": ["Stage IB", "Stage IIA", "Stage IIB", "Stage IIIA"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "A 2.5-cm tumor is T1c and an ipsilateral hilar node is N1. In the 9th edition T1 N1 M0 is stage IIA. It was stage IIB in the 8th edition, so readers who learned the older stage table will choose IIB.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old woman has a 2.8-cm left lower lobe adenocarcinoma without nodal disease. Staging CT shows three metastases in the liver and no other metastatic sites. What is the stage group?",
+      "options": ["Stage IIIB", "Stage IIIC", "Stage IVA", "Stage IVB"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Multiple metastases in a single organ system are M1c1, and both M1c1 and M1c2 are stage IVB, so the new subdivision does not change the stage group. Stage IVA is reserved for M1a and M1b disease, such as a single extrathoracic metastasis.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 59-year-old man has a 2.5-cm spiculated adenocarcinoma in the right upper lobe. A second solid nodule in the right lower lobe is biopsied and shows the same histology and features as the primary tumor. How is the second nodule classified?",
+      "options": ["T3", "T4", "M1a", "M1b", "Separate synchronous primary, staged independently"],
+      "answer": 1,
+      "explain": "A separate tumor nodule with the same histology is T3 in the same lobe, T4 in a different ipsilateral lobe, and M1a in the contralateral lung. The right lower lobe is a different ipsilateral lobe, so T4. A separate synchronous primary staged on its own requires a different histologic type.",
+      "ref": "s9"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 64-year-old woman has a biopsy-proven adenocarcinoma that appears as a part-solid nodule. On 1-mm thin-section CT in lung windows, the whole lesion measures 2.8 cm and the solid component measures 1.4 cm. What is the clinical T category?",
+      "options": ["T1a", "T1b", "T1c", "T2a"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "For clinical T staging, measure only the solid component on thin-section CT (1.5 mm or thinner) in lung windows and exclude the ground-glass (lepidic) component. A 1.4-cm solid component is T1b (more than 1 cm and up to 2 cm). Using the overall 2.8-cm size would wrongly give T1c.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 57-year-old woman with right upper lobe adenocarcinoma has an enlarged, FDG-avid right axillary lymph node that is confirmed as metastatic. No other nodal disease is present. How should the axillary node be classified?",
+      "options": ["N1", "N2a", "N2b", "N3", "Distant metastasis (M category)"],
+      "answer": 4,
+      "explain": "Axillary, internal mammary, cervical, intercostal and diaphragmatic nodes are not regional nodes for lung cancer, so they are classified as distant metastatic disease. N3 is tempting because the node lies far from the tumor, but N3 includes only contralateral mediastinal or hilar nodes and scalene or supraclavicular nodes.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 61-year-old man has a 2-cm right lower lobe adenocarcinoma being considered for curative treatment. CT shows a 1.4-cm subcarinal node that is FDG-avid on PET/CT, and no other suspicious nodes. What is the next best step?",
+      "options": ["EBUS-guided transbronchial needle aspiration of the node", "Proceed directly to lobectomy without nodal sampling", "Repeat contrast-enhanced CT in 3 months", "Stage as N2a on PET/CT and begin palliative chemotherapy", "Brain MRI as the only further workup"],
+      "answer": 0,
+      "explain": "CT and PET/CT are imperfect for nodal staging, and inflammatory or granulomatous nodes can be enlarged and FDG-avid, so a suspicious node needs pathologic confirmation when curative treatment is intended. EBUS-TBNA, with targets chosen by PET avidity, is the usual method. Treating the node as metastatic on imaging alone risks denying the patient surgery.",
+      "ref": "s10"
+    }
+  ]
+}

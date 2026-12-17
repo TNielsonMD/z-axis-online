@@ -1,0 +1,114 @@
+<!--title: Mammography in practice: screening, geometry and display-->
+<section><h2 id="s9-2">Using the mammography unit</h2>
+<p>Lessons 36 and 37 built the machine, and this one uses it. The exam's favorites are the magnification setup, the heel effect, chest-wall coverage and lossy compression.</p>
+
+<h3 id="s9-2-1">Why we screen, and on what</h3>
+<h4 id="s9-2-1-1">Benefits and risks of screening</h4>
+<p>The benefit of screening is fewer breast cancer deaths, because small node-negative cancers are treated more successfully. Most of the harm is not radiation: false-positive recalls, benign biopsies and overdiagnosis affect far more women.</p>
+<p>The radiation risk is small but real, and risk per mGy falls steeply with age at exposure (Lessons 20 and 21). A modeling study using real digital doses estimated that annual screening of 100,000 women aged 40–74 would cause about 125 radiation-induced cancers and 16 deaths while averting 968 breast cancer deaths. Biennial screening from 50 cut the induced cancers about fivefold, and women needing extra views for large breasts carried about twice the average risk. A two-view bilateral screen gives an effective dose of about 0.4 mSv, roughly seven weeks of US natural background.</p>
+<p class="callout"><strong>What they ask.</strong> For screening from age 40, deaths averted outnumber radiation-induced deaths by about 60 to 1. The radiation risk is highest in young women and in those who need more views.</p>
+
+<h4 id="s9-2-1-2">Screening versus diagnostic exams</h4>
+<p><strong>Screening</strong> looks for occult cancer in women without symptoms. It is a standardized craniocaudal (CC) and mediolateral oblique (MLO) view of each breast, increasingly with tomosynthesis, read in batches and judged by population metrics: recall rate, cancer detection rate and positive predictive value. The Mammography Quality Standards Act (MQSA, Lesson 39) requires each facility to audit them yearly. <strong>Diagnostic</strong> mammography works up a symptom, a recall or a follow-up, tailored by the radiologist with spot compression, magnification, extra projections and ultrasound.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The US Preventive Services Task Force (2024) recommends biennial screening from 40 to 74, and the ACR recommends annual screening from 40 and risk assessment for every woman by age 25.</p>
+
+<h4 id="s9-2-1-3">Dedicated equipment</h4>
+<p>MQSA prohibits mammography on a general radiographic unit, even one with mammography attachments. The unit must be FDA-cleared and designed for the breast, so bolting a paddle onto the chest room is not an option. It must have hands-free power compression with fine adjustment from both sides of the patient, flat paddles that deflect no more than 1.0 cm and are sized to each receptor, and at least one magnification between 1.4 and 2.0 usable without the grid. It must indicate the focal spot and target before exposure, and the technique actually used after an automatic exposure control (AEC) exposure. A unit converted to another modality, for example 2D to tomosynthesis, counts as new and needs a physicist's equipment evaluation before clinical use.</p>
+
+<h4 id="s9-2-1-4">Anatomy that matters for imaging</h4>
+<p>Most cancers arise in terminal duct lobular units. Glandular tissue attenuates slightly more than fat, and carcinoma only slightly more than gland, so masses have low subject contrast. Calcifications (hydroxyapatite) have high contrast but are tiny.</p>
+<p><strong>Density</strong> is the fibroglandular fraction, reported in four BI-RADS categories from almost entirely fatty to extremely dense. Dense tissue masks cancers and raises risk. Since 10 September 2024 every report states the category, and the patient letter says whether the breasts are dense.</p>
+
+<h3 id="s9-2-2">Image acquisition</h3>
+<h4 id="s9-2-2-1">Distances</h4>
+<p>The source-to-image distance (SID) is about 65–70 cm. Magnification is M = SID/SOD, where SOD is the source-to-object distance, and the object-to-detector distance (OID) is SID − SOD. In a contact view the breast lies just above the grid and detector, so the mid-breast OID is a few centimeters and M ≈ 1.05–1.1. A magnification view lifts the breast toward the tube to increase the OID.</p>
+
+<h4 id="s9-2-2-2">Focal spot</h4>
+<p>The nominal focal spots are <strong>0.3 mm for contact views and 0.1 mm for magnification</strong>. Geometric blur at the detector is U = f × (M − 1), as in radiography (Lesson 33). Expect to calculate it, and note that the multiplier is (M − 1), not M. In contact mode a 0.3 mm spot at M ≈ 1.1 gives about 0.03 mm, smaller than a detector element. At M = 1.8 the same spot would give 0.24 mm, larger than the calcifications being magnified, whereas the 0.1 mm spot gives 0.08 mm. The small spot tolerates only a low tube current, so exposures lengthen and motion becomes the dominant blur.</p>
+
+<h4 id="s9-2-2-4">Reaching the chest wall</h4>
+<p>Mammography uses a <strong>half-field geometry</strong>. The focal spot sits over the chest-wall edge of the detector, so the chest-wall ray is perpendicular to the detector and no posterior tissue is projected off the receptor (<a class="xref" href="#x-phy18-d1">Figure 38.1</a>). The paddle's chest-wall edge must be straight, parallel to the receptor and not visible in the image. Any inactive strip at the detector's chest-wall edge is tissue that is never imaged, so it should not exceed 7 mm. Typical digital units have 4–7 mm.</p>
+<figure class="fig" id="x-phy18-d1"><img src="/physics/img/PHY18-d1.svg" width="820" height="600" alt="Side view of a mammography unit showing the focal spot above the chest-wall edge, a vertical chest-wall ray, the compressed breast, the inactive detector edge and a heel-effect intensity profile falling toward the nipple"><figcaption><b class="cap-label">Figure 38.1.</b> <span class="cap-p"><strong>Half-field geometry and the heel effect.</strong> The chest-wall ray is perpendicular to the detector, and intensity falls from the cathode (chest wall) to the anode (nipple) side.</span></figcaption></figure>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The x-ray field may exceed any receptor edge by no more than 2% of the SID, yet it must reach the chest-wall edge. The receptor support is the primary barrier, and on units built since 1999 it must transmit no more than 0.88 µGy (0.1 mR) per exposure 5 cm beyond it.</p>
+
+<h4 id="s9-2-2-5">Heel effect</h4>
+<p>Photons emitted toward the anode side cross more target material, so the field is weaker there, and the effect is strong with mammography's small anode angle and short SID. The tube is mounted with the <strong>cathode at the chest wall and the anode toward the nipple</strong>, so the most intense beam falls on the thickest tissue and exposure across the detector is more uniform. If the tube is mounted the other way round, the weakest beam falls on the thickest tissue and exposure is less uniform. Nothing else changes: scatter and anode heat loading are the same.</p>
+
+<h4 id="s9-2-2-6">Grid or air gap</h4>
+<p>Contact views use the low-ratio (about 4:1–5:1) moving linear or cellular grid from Lesson 36. It raises contrast but absorbs some primary radiation, so more exposure is needed for the same detector signal. Magnification views drop the grid and rely on the air gap: scatter leaves the breast at wide angles, and across 20–30 cm most of it misses the detector or arrives spread thinly. For digital breast tomosynthesis (DBT) some systems retract the grid or have none, because each projection gets little exposure.</p>
+
+<h4 id="s9-2-2-7">Magnification views</h4>
+<p>Magnification, typically 1.5–1.8×, characterizes calcifications and margins. It helps because the object is enlarged relative to the detector elements, so detector blur matters less, because the air gap removes scatter, and because the small paddle allows firm compression. The costs are a higher entrance air kerma for the same detector signal (the breast is closer to the source, so inverse square), long exposures from the 0.1 mm spot that invite motion, and a field that covers less breast. With an SID of 65 cm and the breast 36 cm from the source, M ≈ 1.8 and the OID is 29 cm (<a class="xref" href="#x-phy18-d2">Figure 38.2</a>).</p>
+<figure class="fig" id="x-phy18-d2"><img src="/physics/img/PHY18-d2.svg" width="880" height="640" alt="Two panels comparing a contact mammogram with the breast on the detector and grid and a magnification view with the breast raised on a platform, a large air gap and the small focal spot, with magnification and blur calculations"><figcaption><b class="cap-label">Figure 38.2.</b> <span class="cap-p"><strong>Contact versus magnification geometry.</strong> The magnification view raises the breast, uses the small focal spot and replaces the grid with an air gap.</span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> Contact views use the 0.3 mm spot and a grid. Magnification views use the 0.1 mm spot and an air gap instead of the grid, with M within 1.4–2.0. They cost more dose and a longer exposure, so motion is their main risk.</p>
+
+<h4 id="s9-2-2-8">Tomosynthesis versus 2D</h4>
+<p>DBT takes a series of low-dose projections over a limited arc and reconstructs 0.5–1 mm slices parallel to the detector. Because it removes tissue overlap, 2D plus DBT raised cancer detection by roughly 40–53% and cut recalls by about 15–37% in large studies. Systems differ in sweep (15° to 50°), projections (9 to 25) and scan time (under 4 s to about 25 s).</p>
+<p>A 2D image is still needed for calcification distribution and for comparison with priors. It is either acquired in the same compression (<strong>combination mode</strong>) or <strong>synthesized</strong> from the DBT data, which saves the second exposure. Synthesized images make calcifications conspicuous, but they have lower resolution and can create pseudocalcifications.</p>
+
+<h4 id="s9-2-2-9">Positioning</h4>
+<p>The MLO, with the receptor parallel to the pectoralis, shows the most tissue, including the upper outer quadrant and axillary tail. A good one has a convex pectoral muscle reaching about nipple level and an open inframammary fold. The CC must include medial tissue without losing lateral. The posterior nipple line ties the views together: its CC length (nipple to image edge) should be within about 1 cm of its MLO length (nipple to pectoral edge). The nipple should be in profile without skin folds, and implants need displaced views.</p>
+
+<h4 id="s9-2-2-10">Choosing target, filter and kV</h4>
+<p>A thin fatty breast suits a soft beam: about 25 kV with a Mo or W target and a K-edge filter. As thickness and density increase, the AEC moves to higher kV and harder pairs (Mo/Rh, Rh/Rh, W/Rh, W/Ag, in the low 30s of kV), and tungsten DBT uses aluminum or rhodium filtration and higher kV still.</p>
+<p>Digital detectors moved the optimum beam energy upward. Film fixed contrast at exposure, so low kV was essential. Digital display contrast is set by processing, so the aim becomes adequate signal-difference-to-noise at the lowest dose, which is reached at higher energy. Low kV still gives more subject contrast, but at more dose than it is worth.</p>
+
+<h3 id="s9-2-3">Image processing</h3>
+<p><strong>Raw</strong> data are the detector signals before correction. Offset, gain (flat-field) and defective-element corrections give the <strong>for-processing</strong> image, which is still linear in exposure and looks flat. Vendor processing (segmentation, peripheral equalization, detail enhancement, display curve) gives the <strong>for-presentation</strong> image, which is the one you read. For-presentation images must be archived so the reading can be reproduced. Storing for-processing images is optional, though many computer-aided detection (CAD) systems use them.</p>
+
+<p class="lowyield"><strong>Low-yield, read once.</strong> Traditional CAD marks possible calcification clusters and masses, and a large US registry study found it improved neither sensitivity, specificity nor cancer detection. Deep-learning tools score whole 2D and DBT exams. In one randomized trial, AI-supported reading found 6.1 cancers per 1,000 against 5.1 with double reading, with similar recall and 44% less reading workload.</p>
+
+<h4 id="s9-2-3-3">Compression of image files</h4>
+<p class="callout"><strong>What they ask.</strong> Lossless (reversible) compression may always be used. Lossy (irreversible) compression may not be used for final interpretation, transmission or retention of digital mammograms, and lossy priors may be used only for comparison. A displayed lossy-compressed image must say so and give the approximate ratio, which still does not make it acceptable for reading.</p>
+
+<h3 id="s9-2-4">Workstations and displays</h3>
+<p>Mammograms are read on high-resolution grayscale displays, traditionally the 5-megapixel class, calibrated to the DICOM grayscale display function (Lesson 17). For mammography the ACR–AAPM–SIIM standard asks for a maximum luminance of at least 420 cd/m² with a minimum of 1.2 cd/m² (ratio 350), against 350 cd/m² for other diagnostic reading, plus a pixel pitch near 0.2 mm and a dim room of about 25–75 lux. Workstations must show true size, hang current and prior four-view exams together and scroll DBT smoothly. The FDA recommends but does not require displays cleared for mammography. A physicist tests a diagnostic workstation before clinical use, and display QC continues monthly.</p>
+</section>
+
+<section><h2 id="s9-3">Artifacts</h2>
+<p>Mammography needs sharpness for 0.1–0.2 mm calcifications, contrast for masses barely denser than gland, and low noise for both. Artifacts, which are features not in the breast, are easiest to sort by source (<a class="xref" href="#x-phy18-t1">Table 38.1</a>). Detector artifacts are below, and the rest are in Lesson 39.</p>
+<figure class="tbl" id="x-phy18-t1"><figcaption><b class="cap-label">Table 38.1.</b> <span class="cap-title">Common mammography artifacts by source</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Source</th><th>Artifact</th><th>Appearance</th></tr></thead>
+<tbody>
+<tr><td>Detector</td><td>Dead pixels or lines</td><td>Dots or lines fixed on every image</td></tr>
+<tr><td>Detector</td><td>Ghosting</td><td>Faint copy of a prior exposure</td></tr>
+<tr><td>Detector</td><td>Flat-field error</td><td>Patches, seams, dust shapes</td></tr>
+<tr><td>Machine</td><td>Grid lines</td><td>Fine lines or honeycomb</td></tr>
+<tr><td>Machine (DBT)</td><td>Ripple, truncation</td><td>Echoes of dense objects; stair-steps, bright edges</td></tr>
+<tr><td>Patient</td><td>Motion</td><td>Blurred edges and calcifications</td></tr>
+<tr><td>Patient</td><td>Deodorant, powder</td><td>Calcification-like dots in axilla or skin</td></tr>
+<tr><td>Processing</td><td>Halo; lossy compression</td><td>Dark rim at dense objects; blocking, lost calcifications</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s9-3-1">Detector artifacts</h3>
+<p>Isolated <strong>dead pixels</strong> are mapped and filled by interpolation, and they are invisible unless they cluster. A failed gate driver or readout channel gives an <strong>unread line</strong>: a whole row or column at the same place on every image, phantoms included. Amorphous selenium can trap charge after a heavy exposure and leave a <strong>ghost</strong> of the previous image, often a paddle edge or a phantom. The <strong>flat-field correction</strong> assumes the detector is unchanged since calibration. If it has drifted, or dust sat on the paddle during calibration, the correction imprints patches, tile seams or debris shapes.</p>
+<p>An <strong>underexposed</strong> image, from a thick breast or an AEC fault, is noisy, and processing amplifies the noise into mottle that hides fine calcifications. At the other end of the range, thin skin and subcutaneous tissue can <strong>saturate</strong> the detector in a large or dense breast and erase skin-line detail, most noticeably on DBT.</p>
+</section>
+
+<section><h2 id="pl38-key">If you remember nothing else</h2>
+<ul>
+<li>Screening from age 40 averts about 60 breast cancer deaths per radiation-induced death.</li>
+<li>Half-field geometry makes the chest-wall ray perpendicular to the detector, and the inactive strip there should not exceed 7 mm.</li>
+<li>The cathode goes toward the chest wall so that the heel effect evens out exposure.</li>
+<li>Contact views use the 0.3 mm spot and a grid, and magnification views (1.4–2.0×) use the 0.1 mm spot and an air gap.</li>
+<li>Lossy compression is not allowed for reading, sending or keeping mammograms.</li>
+<li>A line at the same place on every image, phantom included, is a failed detector readout line.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl38-refs">Sources</h2>
+<ol>
+<li>Tirada N, Li G, Dreizin D, et al. Digital breast tomosynthesis: physics, artifacts, and quality control considerations. RadioGraphics 2019;39(2):413–426. doi:10.1148/rg.2019180046</li>
+<li>Miglioretti DL, Lange J, van den Broek JJ, et al. Radiation-induced breast cancer incidence and mortality from digital mammography screening: a modeling study. Ann Intern Med 2016;164(4):205–214. doi:10.7326/M15-1241</li>
+<li>Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li>U.S. Food and Drug Administration. 21 CFR 900.12, Quality standards (Mammography Quality Standards Act regulations), current text. https://www.ecfr.gov/current/title-21/section-900.12</li>
+<li>US Preventive Services Task Force; Nicholson WK, Silverstein M, Wong JB, et al. Screening for breast cancer: US Preventive Services Task Force recommendation statement. JAMA 2024;331(22):1918–1930. doi:10.1001/jama.2024.5534</li>
+<li>Monticciolo DL, Newell MS, Moy L, Lee CS, Destounis SV. Breast cancer screening for women at higher-than-average risk: updated recommendations from the ACR. J Am Coll Radiol 2023;20(9):902–914. doi:10.1016/j.jacr.2023.04.002</li>
+<li>U.S. Food and Drug Administration. Important information: final rule to amend the Mammography Quality Standards Act (MQSA) regulations (published 10 March 2023, effective 10 September 2024). https://www.fda.gov/radiation-emitting-products/mammography-quality-standards-act-mqsa-and-mqsa-program/important-information-final-rule-amend-mammography-quality-standards-act-mqsa</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment (paragraphs (f)(3) and (m), mammography beam limitation and primary barrier). https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Imaging Informatics in Medicine. ACR–AAPM–SIIM Practice Parameter for Determinants of Image Quality in Mammography (revised 2022). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=140</li>
+<li>Lehman CD, Wellman RD, Buist DS, Kerlikowske K, Tosteson AN, Miglioretti DL. Diagnostic accuracy of digital screening mammography with and without computer-aided detection. JAMA Intern Med 2015;175(11):1828–1837. doi:10.1001/jamainternmed.2015.5231</li>
+<li>Lång K, Josefsson V, Larsson AM, et al. Artificial intelligence-supported screen reading versus standard double reading in the Mammography Screening with Artificial Intelligence trial (MASAI). Lancet Oncol 2023;24(8):936–944. doi:10.1016/S1470-2045(23)00298-X</li>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Imaging Informatics in Medicine. ACR–AAPM–SIIM Technical Standard for Electronic Practice of Medical Imaging (revised 2022). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=136</li>
+<li>American College of Radiology. Quality control: mammography (accreditation support) and Digital Mammography QC Manual FAQs (2024). https://accreditationsupport.acr.org/support/solutions/articles/11000056196-quality-control-mammography</li>
+</ol></section>

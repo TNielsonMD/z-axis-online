@@ -1,0 +1,140 @@
+{
+ "slot": "PL30",
+ "questions": [
+  {
+   "id": "PHY14-016",
+   "kind": "scenario",
+   "topic": "Electronic noise",
+   "stem": "A neonatal team pushes chest exposures to very low detector air kerma. Below a certain level, image noise worsens faster than quantum statistics predict. Why?",
+   "options": [
+    "The detector saturates",
+    "The Nyquist limit falls at low exposure",
+    "Fill factor falls at low exposure",
+    "Fixed electronic readout noise becomes comparable to the small x-ray signal"
+   ],
+   "answer": 3,
+   "explain": "Readout electronics add a fixed noise of a few thousand electrons per pixel. When only a few x-rays reach each pixel, this noise is no longer negligible, so relative noise rises faster than 1/√K. Saturation is a high-exposure problem; fill factor and Nyquist limit do not depend on exposure.",
+   "ref": "s8-1-3-1-2"
+  },
+  {
+   "id": "PHY14-017",
+   "kind": "scenario",
+   "topic": "Saturation",
+   "stem": "A portable abdomen taken with a manual technique about twice the recommended value shows the femurs and lateral soft tissue as uniform black, with no detail after reprocessing. What happened, and what is the remedy?",
+   "options": [
+    "Grid cutoff; realign the grid",
+    "Detector saturation; repeat with the correct size-based technique",
+    "Underexposure; double the mAs",
+    "Image processing failure; reprocess with a different algorithm"
+   ],
+   "answer": 1,
+   "explain": "Pixels above the detector's maximum are clipped to one value and cannot be recovered by processing, so the exam must be repeated at the proper technique. Flat panels saturate at lower exposures than CR. Grid cutoff and underexposure reduce signal rather than clipping it, and reprocessing was already unsuccessful.",
+   "ref": "s8-1-3-1-2"
+  },
+  {
+   "id": "PHY14-018",
+   "kind": "calculation",
+   "topic": "Quantum detection efficiency",
+   "stem": "A detector layer absorbs 50% of incident 60 keV photons. If its thickness is doubled, what fraction will it absorb?",
+   "options": [
+    "100%",
+    "75%",
+    "50%",
+    "87.5%"
+   ],
+   "answer": 1,
+   "explain": "Absorbed fraction = 1 − e^(−μt). If e^(−μt) = 0.5, doubling t gives e^(−2μt) = 0.25, so 75% is absorbed. 100% assumes linear growth; 87.5% corresponds to three thicknesses; 50% ignores the change.",
+   "ref": "s8-1-3-1-3"
+  },
+  {
+   "id": "PHY14-019",
+   "kind": "concept",
+   "topic": "CR readout",
+   "stem": "In a CR reader, what is the purpose of the optical filter in front of the photomultiplier tube?",
+   "options": [
+    "To absorb the red stimulating laser light while passing the blue emitted light",
+    "To block x-rays from reaching the photomultiplier",
+    "To erase residual trapped charge",
+    "To convert blue light to red for better photomultiplier sensitivity"
+   ],
+   "answer": 0,
+   "explain": "The laser (about 2 eV, red) frees trapped electrons, which recombine and emit blue-violet light (about 3 eV). Because the energies differ, a filter can pass only the emitted light, so the signal is not swamped by reflected laser light. Erasure uses a separate white-light lamp.",
+   "ref": "s8-1-3-2-3"
+  },
+  {
+   "id": "PHY14-020",
+   "kind": "scenario",
+   "topic": "Latent image fading",
+   "stem": "A CR cassette exposed in a clinic at 8 a.m. is not read until 4 p.m. Compared with prompt reading, what should be expected?",
+   "options": [
+    "No change, because the latent image is permanent until erased",
+    "A stronger signal, because trapped charge accumulates",
+    "About a quarter less stored signal, giving a noisier, lower-EI image",
+    "Complete loss of the image"
+   ],
+   "answer": 2,
+   "explain": "Trapped electrons leak by phosphorescence; a typical plate loses about 25% of its signal between 10 minutes and 8 hours after exposure, then fades more slowly. Processing restores brightness, but fewer signal quanta mean more noise and a lower exposure index. The image is not lost entirely.",
+   "ref": "s8-1-3-2-2"
+  },
+  {
+   "id": "PHY14-021",
+   "kind": "calculation",
+   "topic": "Nyquist limit",
+   "stem": "A flat-panel detector has a 150 µm pixel pitch. What is the highest spatial frequency it can faithfully record?",
+   "options": [
+    "6.7 lp/mm",
+    "1.5 lp/mm",
+    "3.3 lp/mm",
+    "0.3 lp/mm"
+   ],
+   "answer": 2,
+   "explain": "f_N = 1/(2p) = 1/(2 × 0.15 mm) ≈ 3.3 lp/mm. 6.7 lp/mm is 1/p, forgetting the two samples per cycle; the other values misplace the decimal or the factor of 2. Raising dose does not raise this limit.",
+   "ref": "s8-1-3-3-2"
+  },
+  {
+   "id": "PHY14-022",
+   "kind": "concept",
+   "topic": "Direct versus indirect conversion",
+   "stem": "Two flat panels have the same 140 µm pixel pitch: one amorphous selenium, one CsI scintillator. Why does the selenium panel have the higher MTF near the Nyquist limit?",
+   "options": [
+    "Selenium absorbs more x-rays at 80 keV",
+    "CsI emits ultraviolet light that scatters more",
+    "Selenium panels use smaller TFTs",
+    "The electric field drives charge straight to the pixel electrode, so there is no light spread"
+   ],
+   "answer": 3,
+   "explain": "In direct conversion the charge follows the field lines with almost no lateral spread, so the element aperture sets resolution and the MTF at Nyquist is about 60%; in an indirect panel light spread, even in CsI columns, lowers it much further. Selenium actually absorbs less than CsI at 80 keV, CsI emits green light, and TFT size does not set the MTF.",
+   "ref": "s8-1-3-3-1"
+  },
+  {
+   "id": "PHY14-023",
+   "kind": "pitfall",
+   "topic": "Gain calibration",
+   "stem": "After a detector calibration, wavy lucent lines appear near the edge of every image from the table detector, staying in the same place on the detector when it is rotated. What is the most likely cause?",
+   "options": [
+    "Patient motion",
+    "Grid cutoff from an off-center tube",
+    "An object in the beam during gain calibration, built into the flat-field correction",
+    "Dead detector lines from a fracture"
+   ],
+   "answer": 2,
+   "explain": "The gain map records whatever attenuated the beam at calibration, so the object reappears inverted (lucent) on later images and stays fixed to the detector. Removing it and recalibrating cures it. Motion varies image to image; grid cutoff follows tube geometry; dead lines are straight and follow readout rows or columns.",
+   "ref": "s8-1-3-3-6"
+  },
+  {
+   "id": "PHY14-024",
+   "kind": "scenario",
+   "topic": "Pediatric detectors",
+   "stem": "A children's hospital is choosing a detector for low-dose neonatal chest imaging in incubators. Which property matters most for image quality at the lowest doses?",
+   "options": [
+    "A high saturation level",
+    "High DQE with low electronic noise",
+    "The largest available detector size",
+    "A powder-phosphor screen for durability"
+   ],
+   "answer": 1,
+   "explain": "At low exposures, the noise for a given dose depends on how efficiently the detector uses each photon (DQE) and on how little electronic noise it adds, which favors CsI flat panels over CR. Saturation matters at high exposures, neonates need small rather than large panels, and powder phosphors are less efficient than columnar CsI.",
+   "ref": "s8-1-3-4"
+  }
+ ]
+}

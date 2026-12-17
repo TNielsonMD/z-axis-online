@@ -1,0 +1,185 @@
+{
+ "slot": "PL37",
+ "questions": [
+  {
+   "id": "PHY17-003",
+   "kind": "calculation",
+   "topic": "Stereotactic depth calculation",
+   "stem": "On a stereotactic biopsy pair acquired at +15° and −15°, a lesion's image shifts by Δx = 8 mm between the two views. Using the simplified relation z = Δx/(2 tan 15°), how high above the detector is the lesion?",
+   "options": [
+    "About 4.3 mm",
+    "About 8 mm",
+    "About 15 mm",
+    "About 30 mm"
+   ],
+   "answer": 2,
+   "explain": "2 tan 15° = 2 × 0.268 = 0.536, so z = 8/0.536 ≈ 15 mm (equivalently z ≈ 1.87 × Δx). About 30 mm results from dividing by tan 15° alone, about 4.3 mm from multiplying instead of dividing, and 8 mm assumes the shift equals the depth.",
+   "ref": "s9-1-3-6"
+  },
+  {
+   "id": "PHY17-004",
+   "kind": "pitfall",
+   "topic": "Stereotactic targeting error",
+   "stem": "During a stereotactic biopsy of a tight cluster of calcifications, the radiologist unknowingly marks one calcification on the +15° image and a neighboring one on the −15° image. Which coordinate of the calculated target is most affected?",
+   "options": [
+    "The x coordinate along the detector",
+    "The y coordinate along the chest wall",
+    "The depth (z) coordinate",
+    "None, because the scout image fixes all three coordinates"
+   ],
+   "answer": 2,
+   "explain": "Depth is calculated from the difference in position between the two stereo images, so any mismatch in the marked points goes straight into z and is amplified about 1.9 times. The x and y coordinates come from position on either image and are hardly changed by a small mismatch. A single 0° scout provides no depth information.",
+   "ref": "s9-1-3-6"
+  },
+  {
+   "id": "PHY17-009",
+   "kind": "concept",
+   "topic": "K-edge filtration",
+   "stem": "Why does a molybdenum filter transmit the characteristic x-rays of a molybdenum target well while removing most bremsstrahlung above 20 keV?",
+   "options": [
+    "Molybdenum absorbs only by Compton scattering at these energies",
+    "The Mo K lines (17.5 and 19.6 keV) lie just below the Mo K-edge (20.0 keV), where the filter is relatively transparent",
+    "The filter is thin enough that it attenuates all energies equally",
+    "Characteristic photons travel in a narrower beam than bremsstrahlung photons"
+   ],
+   "answer": 1,
+   "explain": "A K-edge filter is relatively transparent just below its edge and absorbs strongly just above it. A metal's own K lines always lie just below its K-edge, so a same-element filter passes them and removes the harder bremsstrahlung above 20 keV. At these energies molybdenum absorbs mainly by the photoelectric effect, and attenuation is strongly energy dependent.",
+   "ref": "s9-1-3-1"
+  },
+  {
+   "id": "PHY17-011",
+   "kind": "scenario",
+   "topic": "Target/filter selection",
+   "stem": "A woman with extremely dense breasts compresses to 8 cm on a tungsten-target unit with Rh, Ag and Al filters. Which 2D technique is the AEC most likely to choose?",
+   "options": [
+    "W/Ag at about 31–34 kV",
+    "W/Rh at 25 kV",
+    "W/Al at 25 kV",
+    "W/Rh at 34 kV with the grid removed"
+   ],
+   "answer": 0,
+   "explain": "Thick, dense breasts need a harder beam: a higher-Z filter with a higher K-edge (Ag, 25.5 keV) and higher kV; in a published evaluation the AEC chose W/Ag at 31–34 kV above about 6 cm. W/Rh at 25 kV suits thin breasts, W/Al is used for tomosynthesis on that system, and the grid is not removed for contact views.",
+   "ref": "s9-1-3-3"
+  },
+  {
+   "id": "PHY17-013",
+   "kind": "calculation",
+   "topic": "Subject contrast and energy",
+   "stem": "At 30 keV the difference in linear attenuation coefficient between fibroglandular tissue and fat is about 0.085 cm⁻¹. What is the primary subject contrast of a 1 cm region of fibroglandular tissue replacing fat?",
+   "options": [
+    "About 0.8%",
+    "About 8%",
+    "About 24%",
+    "About 85%"
+   ],
+   "answer": 1,
+   "explain": "C = 1 − e^(−Δμx) = 1 − e^(−0.085) ≈ 0.08, or about 8%. At 20 keV, where Δμ is about 0.27 cm⁻¹, the same region gives about 24%, which is why mammography uses low energies. 0.8% and 85% are slips of a factor of 10.",
+   "ref": "s9-1-3-4"
+  },
+  {
+   "id": "PHY17-014",
+   "kind": "scenario",
+   "topic": "Too-soft beam in a thick breast",
+   "stem": "A resident suggests lowering the beam energy for a 9 cm dense breast (same filter, from 34 kV to 25 kV) to maximize contrast. What is the most likely result?",
+   "options": [
+    "Better CNR at lower dose, because subject contrast rises",
+    "No change, because the AEC holds detector signal constant",
+    "Much higher glandular dose and long exposure time, with no gain in CNR",
+    "Lower dose because fewer high-energy photons are produced"
+   ],
+   "answer": 2,
+   "explain": "Subject contrast does rise at lower energy, but a thick dense breast absorbs almost all soft photons, so the AEC must give a very large mAs, raising glandular dose and exposure time (and motion), while noise limits CNR. The best energy maximizes CNR per unit dose and rises with thickness and density, which is why harder beams are chosen for thick breasts.",
+   "ref": "s9-1-3-4"
+  },
+  {
+   "id": "PHY17-015",
+   "kind": "concept",
+   "topic": "Masses versus calcifications",
+   "stem": "Why are noncalcified cancers in dense breasts hard to see on 2D mammography, whereas the detection of microcalcifications is limited mainly by their size and image noise?",
+   "options": [
+    "Carcinoma attenuates far less than fat, while calcium attenuates like water",
+    "Carcinoma attenuates only slightly more than fibroglandular tissue, while calcium is a strong photoelectric absorber",
+    "Masses are blurred by the focal spot, while calcifications lie on the detector",
+    "Masses scatter more radiation than calcifications"
+   ],
+   "answer": 1,
+   "explain": "Invasive carcinoma and fibroglandular tissue have nearly the same attenuation, so a mass in dense tissue has very low subject contrast. Calcium (Z = 20) absorbs strongly by the photoelectric effect: a 0.2 mm hydroxyapatite speck has about 33% primary contrast at 20 keV, so its visibility depends on size, blur and noise. Carcinoma attenuates more than fat, not less.",
+   "ref": "s9-1-3-4"
+  },
+  {
+   "id": "PHY17-016",
+   "kind": "calculation",
+   "topic": "Compression and dose",
+   "stem": "Firmer compression reduces a breast from 6 cm to 5 cm. Taking μ ≈ 0.70 cm⁻¹ for mixed breast tissue at the effective energy and keeping the beam quality unchanged, about what fraction of the original entrance air kerma is now needed for the same detector signal?",
+   "options": [
+    "About 90%",
+    "About 70%",
+    "About 50%",
+    "About 25%"
+   ],
+   "answer": 2,
+   "explain": "Transmission increases by e^(0.70 × 1 cm) ≈ 2.0, so about half the entrance air kerma gives the same detector signal. 25% would correspond to removing 2 cm. Beam hardening makes the real saving somewhat smaller, but each centimeter of compression roughly halves the exposure needed.",
+   "ref": "s9-1-3-5"
+  },
+  {
+   "id": "PHY17-017",
+   "kind": "scenario",
+   "topic": "Inadequate compression",
+   "stem": "A patient tolerates only light compression, and her breast measures 7.5 cm instead of the expected 5.5 cm. Compared with adequate compression, what is expected?",
+   "options": [
+    "Lower contrast from more scatter, higher dose, and more motion blur",
+    "Lower dose, because the AEC shortens the exposure for a softer breast",
+    "Higher contrast, because more tissue is in the beam",
+    "Unchanged image quality, because the AEC compensates for thickness"
+   ],
+   "answer": 0,
+   "explain": "A thicker breast scatters more (lower contrast), needs more exposure (higher dose), takes longer (more motion), has more overlapping tissue and sits farther from the detector (more blur). The AEC restores detector signal but cannot undo the extra scatter, overlap or dose.",
+   "ref": "s9-1-3-5"
+  },
+  {
+   "id": "PHY17-021",
+   "kind": "scenario",
+   "topic": "Tomosynthesis arc width",
+   "stem": "A practice choosing between DBT systems wants the best separation in depth of overlapping tissue, to show masses and architectural distortion. Which acquisition feature matters most?",
+   "options": [
+    "A narrower sweep angle",
+    "A wider sweep angle",
+    "Continuous rather than step-and-shoot tube motion",
+    "A smaller detector pixel binning factor"
+   ],
+   "answer": 1,
+   "explain": "A wider arc shifts the shadow of an object more per millimeter of height, giving thinner effective slices and better depth (z) separation, which helps masses and distortion. A narrow arc favors calcification sharpness and speed. Continuous motion shortens the scan but adds focal-spot blur, and pixel binning affects in-plane, not depth, resolution.",
+   "ref": "s9-1-3-7"
+  },
+  {
+   "id": "PHY17-022",
+   "kind": "numbers",
+   "topic": "Out-of-plane ripple",
+   "stem": "A DBT system acquires 15 projections. On a slice far from a metallic biopsy clip, the clip's out-of-plane trail separates into how many faint copies?",
+   "options": [
+    "1",
+    "7",
+    "15",
+    "30"
+   ],
+   "answer": 2,
+   "explain": "Each projection places an out-of-plane object at a different position, so a dense object far from the slice appears as one faint copy per projection: 15 here. Near the clip the copies merge into a blur. Acquiring more projections reduces this ripple.",
+   "ref": "s9-1-3-7"
+  },
+  {
+   "id": "PHY17-023",
+   "kind": "pitfall",
+   "topic": "Number of DBT projections",
+   "stem": "An engineer proposes doubling the number of DBT projections while keeping the total dose of the sweep unchanged. What is the main drawback?",
+   "options": [
+    "The in-plane resolution falls to that of CT",
+    "The sweep angle must be halved",
+    "Out-of-plane ripple artifacts become stronger",
+    "Each projection receives half the dose and is noisier"
+   ],
+   "answer": 3,
+   "explain": "Total DBT dose is held near that of a 2D view, so more projections means less dose and more quantum noise in each one. More projections actually reduce out-of-plane ripple, and they do not force a narrower arc or degrade in-plane resolution to CT levels.",
+   "ref": "s9-1-3-7"
+  }
+ ]
+}

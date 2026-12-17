@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 432" width="880" height="432">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="250" y="30" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="16" font-weight="700">One OSEM update (one subset of projections)</text>
+<rect x="30" y="55" width="200" height="70" rx="8" fill="#dbeafe" stroke="#374151" stroke-width="1.8"/>
+<text x="130" y="86" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="14" font-weight="700">1. Image estimate</text>
+<text x="130" y="104" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >start: uniform image</text>
+<rect x="270" y="55" width="210" height="70" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="1.8"/>
+<text x="375" y="77" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="14" font-weight="700">2. Forward-project</text>
+<text x="375" y="95" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >system model: geometry,</text>
+<text x="375" y="113" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >attenuation, PSF, TOF</text>
+<rect x="270" y="175" width="210" height="70" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="1.8"/>
+<text x="375" y="197" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="14" font-weight="700">3. Expected data</text>
+<text x="375" y="215" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >add estimated</text>
+<text x="375" y="233" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >randoms + scatter</text>
+<rect x="270" y="295" width="210" height="70" rx="8" fill="#d1fae5" stroke="#374151" stroke-width="1.8"/>
+<text x="375" y="317" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="14" font-weight="700">4. Compare</text>
+<text x="375" y="335" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >measured ÷ expected</text>
+<text x="375" y="353" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >for this subset</text>
+<rect x="30" y="295" width="200" height="70" rx="8" fill="#d1fae5" stroke="#374151" stroke-width="1.8"/>
+<text x="130" y="317" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="14" font-weight="700">5. Back-project ratio</text>
+<text x="130" y="335" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >ratio &gt; 1: estimate too low</text>
+<text x="130" y="353" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >ratio &lt; 1: estimate too high</text>
+<rect x="30" y="175" width="200" height="70" rx="8" fill="#dbeafe" stroke="#374151" stroke-width="1.8"/>
+<text x="130" y="197" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="14" font-weight="700">6. Multiply image</text>
+<text x="130" y="215" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >by back-projected ratio</text>
+<text x="130" y="233" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13" >(stays ≥ 0)</text>
+<line x1="230" y1="90" x2="268" y2="90" stroke="#374151" stroke-width="2"/><path d="M259.0,85.7 L268,90 L259.0,94.3" fill="none" stroke="#374151" stroke-width="2"/>
+<line x1="375" y1="125" x2="375" y2="173" stroke="#374151" stroke-width="2"/><path d="M379.3,164.0 L375,173 L370.7,164.0" fill="none" stroke="#374151" stroke-width="2"/>
+<line x1="375" y1="245" x2="375" y2="293" stroke="#374151" stroke-width="2"/><path d="M379.3,284.0 L375,293 L370.7,284.0" fill="none" stroke="#374151" stroke-width="2"/>
+<line x1="270" y1="330" x2="232" y2="330" stroke="#374151" stroke-width="2"/><path d="M241.0,334.3 L232,330 L241.0,325.7" fill="none" stroke="#374151" stroke-width="2"/>
+<line x1="130" y1="295" x2="130" y2="247" stroke="#374151" stroke-width="2"/><path d="M125.7,256.0 L130,247 L134.3,256.0" fill="none" stroke="#374151" stroke-width="2"/>
+<line x1="130" y1="175" x2="130" y2="127" stroke="#374151" stroke-width="2"/><path d="M125.7,136.0 L130,127 L134.3,136.0" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="255" y="394" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13">Then the next subset. All subsets once = 1 iteration</text>
+<text x="255" y="412" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13">(e.g. 3 iterations × 21 subsets = 63 updates)</text>
+<line x1="560" y1="330" x2="850" y2="330" stroke="#374151" stroke-width="1.8"/><line x1="560" y1="330" x2="560" y2="70" stroke="#374151" stroke-width="1.8"/>
+<text x="705" y="30" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="16" font-weight="700">Stopping early is a choice</text>
+<text x="705" y="354" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13">number of updates →</text>
+<text x="546" y="200" font-size="13" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" transform="rotate(-90 546 200)">relative value</text>
+<path d="M560.0,330.0 L562.9,319.4 L565.8,309.3 L568.7,299.7 L571.6,290.5 L574.5,281.6 L577.4,273.2 L580.3,265.1 L583.2,257.4 L586.1,250.1 L589.0,243.0 L591.9,236.3 L594.8,229.9 L597.7,223.7 L600.6,217.8 L603.5,212.2 L606.4,206.8 L609.3,201.7 L612.2,196.8 L615.1,192.1 L618.0,187.6 L620.9,183.3 L623.8,179.2 L626.7,175.3 L629.6,171.5 L632.5,167.9 L635.4,164.5 L638.3,161.2 L641.2,158.1 L644.1,155.1 L647.0,152.2 L649.9,149.5 L652.8,146.9 L655.7,144.4 L658.6,142.0 L661.5,139.7 L664.4,137.5 L667.3,135.4 L670.2,133.4 L673.1,131.5 L676.0,129.7 L678.9,127.9 L681.8,126.3 L684.7,124.7 L687.6,123.1 L690.5,121.7 L693.4,120.3 L696.3,119.0 L699.2,117.7 L702.1,116.5 L705.0,115.3 L707.9,114.2 L710.8,113.1 L713.7,112.1 L716.6,111.1 L719.5,110.2 L722.4,109.3 L725.3,108.5 L728.2,107.6 L731.1,106.9 L734.0,106.1 L736.9,105.4 L739.8,104.7 L742.7,104.1 L745.6,103.5 L748.5,102.9 L751.4,102.3 L754.3,101.8 L757.2,101.3 L760.1,100.8 L763.0,100.3 L765.9,99.8 L768.8,99.4 L771.7,99.0 L774.6,98.6 L777.5,98.2 L780.4,97.9 L783.3,97.5 L786.2,97.2 L789.1,96.9 L792.0,96.6 L794.9,96.3 L797.8,96.0 L800.7,95.7 L803.6,95.5 L806.5,95.2 L809.4,95.0 L812.3,94.8 L815.2,94.6 L818.1,94.4 L821.0,94.2 L823.9,94.0 L826.8,93.8 L829.7,93.7 L832.6,93.5 L835.5,93.3 L838.4,93.2 L841.3,93.1 L844.2,92.9 L847.1,92.8 L850.0,92.7" fill="none" stroke="#2563eb" stroke-width="2.4"/><path d="M560.0,310.8 L562.9,310.3 L565.8,309.5 L568.7,308.7 L571.6,307.7 L574.5,306.6 L577.4,305.5 L580.3,304.4 L583.2,303.2 L586.1,301.9 L589.0,300.6 L591.9,299.2 L594.8,297.8 L597.7,296.4 L600.6,295.0 L603.5,293.5 L606.4,292.0 L609.3,290.4 L612.2,288.8 L615.1,287.2 L618.0,285.6 L620.9,284.0 L623.8,282.3 L626.7,280.6 L629.6,278.9 L632.5,277.2 L635.4,275.4 L638.3,273.6 L641.2,271.8 L644.1,270.0 L647.0,268.2 L649.9,266.3 L652.8,264.4 L655.7,262.5 L658.6,260.6 L661.5,258.7 L664.4,256.7 L667.3,254.8 L670.2,252.8 L673.1,250.8 L676.0,248.8 L678.9,246.8 L681.8,244.8 L684.7,242.7 L687.6,240.6 L690.5,238.6 L693.4,236.5 L696.3,234.4 L699.2,232.2 L702.1,230.1 L705.0,228.0 L707.9,225.8 L710.8,223.6 L713.7,221.4 L716.6,219.2 L719.5,217.0 L722.4,214.8 L725.3,212.6 L728.2,210.3 L731.1,208.1 L734.0,205.8 L736.9,203.5 L739.8,201.2 L742.7,198.9 L745.6,196.6 L748.5,194.3 L751.4,191.9 L754.3,189.6 L757.2,187.2 L760.1,184.9 L763.0,182.5 L765.9,180.1 L768.8,177.7 L771.7,175.3 L774.6,172.9 L777.5,170.5 L780.4,168.0 L783.3,165.6 L786.2,163.1 L789.1,160.6 L792.0,158.2 L794.9,155.7 L797.8,153.2 L800.7,150.7 L803.6,148.2 L806.5,145.7 L809.4,143.1 L812.3,140.6 L815.2,138.0 L818.1,135.5 L821.0,132.9 L823.9,130.3 L826.8,127.8 L829.7,125.2 L832.6,122.6 L835.5,120.0 L838.4,117.3 L841.3,114.7 L844.2,112.1 L847.1,109.4 L850.0,106.8" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+<text x="620" y="76" font-family="Inter, Helvetica, Arial, sans-serif" fill="#2563eb" font-size="13">small-lesion contrast</text>
+<text x="846" y="205" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="end" fill="#dc2626" font-size="13">image noise</text>
+<line x1="652.8" y1="330" x2="652.8" y2="100" stroke="#374151" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="658.8" y="300" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13">clinical stop</text>
+<text x="658.8" y="316" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13">+ post-filter</text>
+</svg>

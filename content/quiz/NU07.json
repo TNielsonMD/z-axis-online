@@ -1,0 +1,223 @@
+{
+  "slot": "NU07",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 1-year-old with antenatally detected unilateral hydronephrosis undergoes diuretic renal dynamic scintigraphy. Sequential frames and time-activity curves are shown; one kidney drains promptly. How should the curve of the other kidney (the curve that keeps rising and then plateaus) be interpreted?",
+      "image": {
+        "src": "12503179/IJNM-40-227-g001.webp",
+        "crop": [
+          0,
+          0.535,
+          0.385,
+          1
+        ],
+        "alt": "Renal dynamic scintigraphy frames with renogram time-activity curves"
+      },
+      "options": [
+        "Obstructive drainage pattern",
+        "Normal nonobstructive drainage",
+        "Nonfunctioning kidney",
+        "Acute tubular necrosis pattern",
+        "Vesicoureteral reflux pattern"
+      ],
+      "answer": 0,
+      "explain": "Progressive accumulation of tracer in a dilated collecting system with a curve that never washes out despite diuretic is the obstructive pattern; in this infant it confirmed pelvic-ureteric junction obstruction with preserved split function. A normal or merely dilated nonobstructed system peaks and then clears, like the dashed curve of the opposite kidney. A nonfunctioning kidney would show no meaningful uptake at all.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 16-year-old with end-stage renal disease received a dual kidney transplant. Renal dynamic scintigraphy time-activity curves of both grafts are shown. What is the best interpretation?",
+      "image": {
+        "src": "12503179/IJNM-40-227-g011.webp",
+        "crop": [
+          0,
+          0.69,
+          0.71,
+          0.99
+        ],
+        "alt": "Renogram time-activity curves of two transplanted kidneys"
+      },
+      "options": [
+        "Normal function with nonobstructive drainage",
+        "Bilateral graft obstruction",
+        "Acute tubular necrosis of both grafts",
+        "Absent perfusion of one graft",
+        "Urine leak from one graft"
+      ],
+      "answer": 0,
+      "explain": "Both curves rise briskly to a peak within the first few minutes and then fall steadily, showing good uptake with prompt clearance, so both grafts function normally and drain without obstruction. Obstruction or acute tubular necrosis would give a curve that keeps rising or plateaus because tracer is retained. Post-transplant scintigraphy assesses perfusion, function and drainage of the graft.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 16-year-old boy with repaired bladder exstrophy has recurrent urinary tract infections. A frontal image from a voiding cystourethrogram is shown. What is the international grade of the vesicoureteral reflux?",
+      "image": {
+        "src": "12503179/IJNM-40-227-g010.webp",
+        "crop": [
+          0,
+          0,
+          0.405,
+          1
+        ],
+        "alt": "Frontal fluoroscopic images from a voiding cystourethrogram"
+      },
+      "options": [
+        "Grade II",
+        "Grade III",
+        "Grade IV",
+        "Grade V"
+      ],
+      "answer": 3,
+      "fixed": true,
+      "explain": "Contrast refluxes into grossly dilated, tortuous ureters and severely dilated collecting systems with loss of the normal calyceal architecture, which is grade V reflux, here bilateral. Grade IV shows moderate ureteral tortuosity and calyceal blunting but the papillary impressions are still visible. Grade II fills a non-dilated collecting system, and grade III shows mild to moderate dilatation.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 10-year-old boy has a 1-year history of intermittent right upper quadrant pain, recurrent urinary tract infections and a firm palpable right flank mass. Ultrasound of both kidneys is shown. Surgery is being considered. What is the next best step to decide between pyeloplasty and nephrectomy?",
+      "image": {
+        "src": "12503179/IJNM-40-227-g004.webp",
+        "crop": [
+          0,
+          0,
+          0.49,
+          0.505
+        ],
+        "alt": "Longitudinal ultrasound images of the left and right kidneys"
+      },
+      "options": [
+        "Renal dynamic scintigraphy for split function",
+        "Voiding cystourethrogram",
+        "Repeat ultrasound in 6 months",
+        "Non-contrast CT for calculi",
+        "Percutaneous renal biopsy"
+      ],
+      "answer": 0,
+      "explain": "The right kidney shows severe hydronephrosis with markedly thinned parenchyma. Renal dynamic scintigraphy gives the differential (split) function of each kidney and the drainage pattern; a nonfunctioning kidney points to nephrectomy, whereas preserved function favors pyeloplasty. A voiding cystourethrogram looks for reflux but says nothing about how much the hydronephrotic kidney still contributes.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "In the same 10-year-old boy with a right flank mass, a 5-minute excretory urogram is shown. Which finding is present?",
+      "image": {
+        "src": "12503179/IJNM-40-227-g004.webp",
+        "crop": [
+          0.245,
+          0.52,
+          0.485,
+          1
+        ],
+        "alt": "Frontal radiograph from an intravenous urogram"
+      },
+      "options": [
+        "Nonvisualization of the right kidney",
+        "Right ureteral calculus",
+        "Left-to-right crossed ectopia",
+        "Horseshoe kidney",
+        "Bilateral duplex collecting systems"
+      ],
+      "answer": 0,
+      "explain": "The left collecting system opacifies and drains down a normal-caliber ureter, but no contrast is excreted on the right, so the right kidney and ureter are not visualized. Together with a severely hydronephrotic kidney on ultrasound and CT, this suggests a poorly functioning or nonfunctioning right kidney, which renal scintigraphy then quantifies. A horseshoe kidney would show medially oriented lower pole calyces on both sides.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 2-month-old with antenatal hydronephrosis is found to have pelvic-ureteric junction obstruction. What is the most common underlying cause of this condition?",
+      "options": [
+        "Intrinsic adynamic stenotic segment",
+        "Crossing lower pole vessel",
+        "Ureteral calculus",
+        "Fibroepithelial polyp",
+        "High ureteral insertion"
+      ],
+      "answer": 0,
+      "explain": "About three-quarters of pelvic-ureteric junction obstructions are intrinsic, caused by an adynamic, narrowed segment at the junction that fails to transmit peristalsis. Extrinsic compression by a crossing lower pole vessel is a well-known cause but is less common and typically presents in older children and adults.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 4-month-old asymptomatic infant has unilateral pelvic-ureteric junction obstruction with moderate hydronephrosis and preserved split function on renal scintigraphy. What is the most appropriate management?",
+      "options": [
+        "Surveillance with serial ultrasound and renal scintigraphy",
+        "Immediate pyeloplasty",
+        "Percutaneous nephrostomy",
+        "Nephrectomy",
+        "Endoscopic ureteral stent placement"
+      ],
+      "answer": 0,
+      "explain": "Hydronephrosis from pelvic-ureteric junction obstruction improves spontaneously in about two-thirds of children, so asymptomatic infants with preserved function are followed with serial ultrasound and dynamic renal scintigraphy. Pyeloplasty is reserved for those with symptoms, worsening dilatation or declining split function.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 5-year-old girl with grade II vesicoureteral reflux has had three febrile urinary tract infections in the past year despite continuous antibiotic prophylaxis. What is the most appropriate next step?",
+      "options": [
+        "Surgical correction of the reflux",
+        "Continue prophylaxis unchanged",
+        "Stop prophylaxis and observe",
+        "Repeat voiding cystourethrogram in 2 years",
+        "Percutaneous nephrostomy"
+      ],
+      "answer": 0,
+      "explain": "Most reflux is managed medically with continuous antibiotic prophylaxis, but breakthrough infections despite prophylaxis are an indication for surgery, as are high-grade reflux, a low chance of spontaneous resolution and reflux nephropathy. Continuing unchanged prophylaxis ignores the failure of medical therapy and risks further renal scarring.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 3-year-old boy has a febrile urinary tract infection and suspected vesicoureteral reflux. Which examination is considered the primary and gold-standard test to detect and grade the reflux?",
+      "options": [
+        "Voiding cystourethrogram",
+        "Tc-99m DMSA renal scintigraphy",
+        "Renal and bladder ultrasound",
+        "Diuretic renal dynamic scintigraphy",
+        "CT urography"
+      ],
+      "answer": 0,
+      "explain": "Fluoroscopic voiding cystourethrography is the gold standard for detecting reflux and grading it, and it also shows urethral and bladder anatomy. Radionuclide cystography is a lower-dose alternative, mainly for follow-up, but it gives less anatomic detail. DMSA shows the consequence of reflux (cortical scarring), not the reflux itself.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 7-year-old girl with long-standing high-grade vesicoureteral reflux and repeated pyelonephritis needs evaluation for reflux nephropathy. Which study best demonstrates renal cortical scarring?",
+      "options": [
+        "Tc-99m DMSA renal scintigraphy",
+        "Voiding cystourethrogram",
+        "Radionuclide cystography",
+        "Diuretic renal dynamic scintigraphy",
+        "Abdominal radiograph"
+      ],
+      "answer": 0,
+      "explain": "DMSA binds to the renal cortex (proximal tubules), so scars appear as focal photopenic cortical defects with loss of the normal contour, making it the study of choice for reflux nephropathy. Voiding and radionuclide cystography show reflux itself but not the parenchymal damage. Dynamic renography is used for drainage and split function.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 8-year-old girl has intermittent right flank pain. Ultrasound shows a thin-walled cystic dilatation of the distal right ureter bulging into the bladder (cobra head appearance), and the voiding cystourethrogram shows an oval lucent filling defect at the right side of the trigone. What is the most likely diagnosis?",
+      "options": [
+        "Ureterocele",
+        "Bladder diverticulum",
+        "Ectopic ureteral insertion into the vagina",
+        "Bladder rhabdomyosarcoma",
+        "Posterior urethral valves"
+      ],
+      "answer": 0,
+      "explain": "A ureterocele is a congenital cystic dilatation of the intravesical distal ureter; it produces the cobra head appearance on ultrasound or urography and an oval smooth filling defect at the trigone on cystography. A bladder diverticulum projects outside the bladder wall and fills with contrast rather than appearing as a lucent defect. Rhabdomyosarcoma produces an irregular, lobulated solid mass.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 17-year-old has a horseshoe kidney on CT urography and presents with intermittent flank pain. Which complication is this anomaly particularly prone to because of poor drainage?",
+      "options": [
+        "Pelvic-ureteric junction obstruction",
+        "Renal vein thrombosis",
+        "Papillary necrosis",
+        "Renal artery stenosis",
+        "Medullary nephrocalcinosis"
+      ],
+      "answer": 0,
+      "explain": "In a horseshoe kidney the high ureteral insertion and the ureters passing over the isthmus impair drainage, predisposing to pelvic-ureteric junction obstruction, hydronephrosis, calculi and infection; these kidneys are also prone to reflux. Dynamic scintigraphy helps separate true obstruction from passive dilatation and shows functioning tissue in the isthmus. Renal vein thrombosis and papillary necrosis are not features of fusion anomalies.",
+      "ref": "s2"
+    }
+  ]
+}

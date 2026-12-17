@@ -1,0 +1,82 @@
+<!--title: Making x-rays and reading a spectrum-->
+<section><h2 id="s4-1">Bremsstrahlung</h2>
+<p>Every diagnostic x-ray beam is made the same way: electrons from a hot filament are accelerated through tens of kilovolts into a metal target. The exam's favorite use of this lesson is to show you two spectra and ask what changed. Only four things can change, so these are about as close to free points as physics gets.</p>
+<p>An electron that has crossed 100 kV arrives at the anode with 100 keV of kinetic energy. It loses that energy in many small steps, and almost all of them are collisions with outer-shell electrons that do nothing except heat the metal. Occasionally the electron passes close to a nucleus, is sharply deflected and radiates part of its energy as a photon. That photon is <strong>bremsstrahlung</strong>, or braking radiation.</p>
+<p>The photon can take any fraction of the electron's energy, so the spectrum is continuous. A complete stop in a single event is rare, but it sets the ceiling: <strong>the maximum photon energy in keV equals the peak tube voltage in kV</strong>. Gentle, distant encounters far outnumber close ones, so low-energy photons are made in the greatest numbers. In a thick target the theoretical unfiltered spectrum, plotted as intensity per keV, is a straight line that falls to zero at the kVp (<a class="xref" href="#x-phy04-d1">Figure 8.1</a>). You never see that line in practice, because the target, the window and the filters absorb most of the low-energy end before it leaves the tube.</p>
+
+<figure class="fig" id="x-phy04-d1"><img src="/physics/img/PHY04-d1.svg" width="760" height="470" alt="Spectrum of a tungsten target at 100 kV showing the straight unfiltered bremsstrahlung line, the filtered hump with characteristic spikes near 58, 59 and 67 keV, and an endpoint at 100 keV"><figcaption><b class="cap-label">Figure 8.1.</b> <span class="cap-p"><strong>The parts of an x-ray spectrum.</strong> The dashed line is the theoretical unfiltered bremsstrahlung spectrum. Filtration (here 3 mm Al) removes most photons below about 20 keV and leaves a hump whose mean energy is a little under half the kVp. The tungsten K lines sit on top of the hump at fixed energies.</span></figcaption></figure>
+
+<p>The process is inefficient. At 100 kV in tungsten, less than 1% of the electron energy becomes x-rays and more than 99% becomes heat, which is why tube design is mostly heat management (Lesson 9). The yield rises roughly in proportion to the target's atomic number Z and to the electron energy. A molybdenum target (Z = 42) at 28 kV therefore converts energy about (42 × 28)/(74 × 100) ≈ 0.16 times as efficiently as tungsten (Z = 74) at 100 kV. At diagnostic energies bremsstrahlung leaves the target in all directions, which is why the housing is lined with lead.</p>
+</section>
+
+<section><h2 id="s4-2">Characteristic radiation</h2>
+<p>Less often, the incoming electron ejects an inner-shell electron from a target atom. An electron from a higher shell fills the vacancy, and the difference between the two binding energies leaves as a photon (or goes to an Auger electron instead). That energy depends only on the element and never on the kV, which is why the lines are called characteristic (binding energies are in Lesson 1).</p>
+<p>Tungsten's K-shell binding energy is 69.5 keV and its L<sub>3</sub> binding energy is about 10.2 keV, so an L-to-K transition gives 69.5 − 10.2 = 59.3 keV. That is the Kα<sub>1</sub> line. Kα<sub>2</sub> is at 58.0 keV, and Kβ, which comes from the M and N shells, is at about 67 keV. Two rules follow.</p>
+<p>The first is the <strong>threshold</strong>. K lines appear only when the electron energy exceeds the K-shell binding energy, so a tungsten tube makes no K radiation below 69.5 kVp. Above the threshold the lines grow quickly with kV. The second is <strong>fixed energy</strong>. Raising the kV makes the lines taller but never moves them. If two spectra have spikes at different energies, they came from different targets.</p>
+<p class="callout"><strong>What they ask.</strong> A tungsten tube at 65 kVp makes no K lines, even though the lines themselves sit at 58–59 keV. The electron has to eject a K-shell electron first, and that takes more than 69.5 keV, so the beam is essentially all bremsstrahlung.</p>
+<p>Tungsten also has L lines at 8–11 keV, but the window and the filters absorb them. In general radiography characteristic photons are a minor part of the beam. In mammography they are the point: molybdenum and rhodium targets put strong lines in the 17–23 keV band, where breast contrast is best (<a class="xref" href="#x-phy04-t1">Table 8.1</a>).</p>
+
+<figure class="tbl" id="x-phy04-t1"><figcaption><b class="cap-label">Table 8.1.</b> <span class="cap-title">Target and filter elements: K-edges and characteristic lines</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Element</th><th>Z</th><th>K-edge (keV)</th><th>Kα (keV)</th><th>Kβ (keV)</th><th>Used as</th></tr></thead>
+<tbody>
+<tr><td>Tungsten (W)</td><td>74</td><td>69.5</td><td>58.0, 59.3</td><td>67.2</td><td>Target in radiography, fluoroscopy, CT and most current mammography</td></tr>
+<tr><td>Molybdenum (Mo)</td><td>42</td><td>20.0</td><td>17.5</td><td>19.6</td><td>Mammography target and filter (older units)</td></tr>
+<tr><td>Rhodium (Rh)</td><td>45</td><td>23.2</td><td>20.2</td><td>22.7</td><td>Mammography filter, and target on some units</td></tr>
+<tr><td>Silver (Ag)</td><td>47</td><td>25.5</td><td>n/a</td><td>n/a</td><td>Mammography filter with a W target</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Silver is used only as a filter.</p></div>
+</figure>
+</section>
+
+<section><h2 id="s4-3">What each control does to the beam</h2>
+<p>A beam has a <strong>quantity</strong>, which is how many photons it contains and is measured as air kerma (Lesson 6), and a <strong>quality</strong>, which is how penetrating it is and is summarized by the half-value layer (HVL) or the mean energy. <a class="xref" href="#x-phy04-d2">Figure 8.2</a> shows what each control does to both.</p>
+
+<figure class="fig" id="x-phy04-d2"><img src="/physics/img/PHY04-d2.svg" width="860" height="640" alt="Four panels comparing x-ray spectra when mAs is doubled, kV is raised from 80 to 100, copper filtration is added, and the target and filter are changed at 28 kV"><figcaption><b class="cap-label">Figure 8.2.</b> <span class="cap-p"><strong>What each control does to the spectrum.</strong> (A) Doubling the mAs scales the curve and leaves its shape alone. (B) Raising the kV extends the endpoint and raises the output at every energy, while the tungsten lines stay at 58–67 keV. (C) Adding 0.2 mm of copper removes low energies and raises the mean energy without moving the endpoint. (D) At 28 kV, Mo/Mo gives lines at 17.5 and 19.6 keV and a cutoff at the 20 keV K-edge, while W/Rh gives a smooth spectrum cut at 23.2 keV.</span></figcaption></figure>
+
+<h3 id="s4-3-1">Intensity and dose</h3>
+<p>Tube output, and with it the entrance air kerma, scales approximately as</p>
+<p>output ∝ Z × kV<sup>2</sup> × mAs</p>
+<p>The mAs term is exact in principle. Tube current sets how many electrons hit the target each second and the exposure time sets for how long, so doubling the mAs doubles the photons at every energy and doubles the dose. The shape, the HVL and the maximum energy all stay the same (panel A).</p>
+<p>The kV-squared term is a rule of thumb. Going from 80 to 100 kV raises the output by about (100/80)<sup>2</sup> ≈ 1.56. That is the output in front of the patient. Behind the patient the gain is much larger, because the extra photons also penetrate better, and that is where the 15% rule comes from (Lesson 11).</p>
+<p>Output also follows the inverse square law: 4 mGy at 50 cm from the focal spot becomes 1 mGy at 100 cm. Filtration lowers tube output, and yet for the same signal at the detector it lowers skin dose, because the photons it removes would have stopped in the skin.</p>
+
+<h3 id="s4-3-2">Tube voltage</h3>
+<p>The tube voltage fixes the energy of the electrons, and through that it does three things. It sets the maximum photon energy (keV = kVp). It shifts the hump upward, which raises the mean energy and the HVL. It also decides whether K lines can be made at all. In panel B the higher-kV spectrum reaches further to the right and is larger at every energy, while its lines stay where they were.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> No generator waveform is perfectly flat. A high-ripple single-phase unit gives a softer, weaker beam than a high-frequency generator at the same kVp setting (Lesson 11).</p>
+
+<h3 id="s4-3-3">Target material</h3>
+<p>A target needs a high Z for bremsstrahlung yield, and a high melting point and good conduction to survive the heat. Tungsten (Z = 74, melting point 3422 °C) meets both needs and is the target in almost every diagnostic tube. Changing Z changes the output in proportion and moves the characteristic lines (panel D). Replacing a molybdenum target with tungsten at the same kV, mA and filtration raises the bremsstrahlung output by 74/42 ≈ 1.76, or about 1.8 times. The tempting wrong answer is 3.1, which comes from squaring Z.</p>
+<p>Mammography wants a soft, narrow spectrum rather than maximum output, which is the reason for molybdenum and rhodium targets. Most current units use tungsten anyway, with rhodium, silver or aluminum filters, because digital detectors tolerate a slightly harder beam and the higher output shortens exposures and lowers dose.</p>
+
+<h3 id="s4-3-4">Filtration</h3>
+<p>Filtration is any material between the focal spot and the patient. Photoelectric absorption falls steeply with energy, so a filter removes low-energy photons far more than high-energy ones. This is <strong>beam hardening</strong>: fewer photons come out, with a higher mean energy and a higher HVL (panel C). The maximum energy and the line energies do not change.</p>
+<p>The purpose is dose. A 15 keV photon almost never crosses 20 cm of tissue, so it adds skin dose and contributes nothing to the image. Removing such photons cuts the entrance dose substantially for a small loss of contrast, and the tube has to supply somewhat more mAs to make up the difference. Federal rules enforce filtration by requiring a minimum HVL, which is 2.9 mm Al at 80 kVp for equipment made since June 2006. Inherent, added and copper filtration are covered in Lesson 12.</p>
+<p>A <strong>K-edge filter</strong> is fairly transparent just below its own K-edge and absorbs strongly just above it. A molybdenum filter (K-edge 20.0 keV) passes molybdenum's own 17.5 and 19.6 keV lines and removes the bremsstrahlung above 20 keV. That leaves a narrow window of energies (panel D, red), which is the basis of the target–filter pairs in mammography (Lesson 10).</p>
+<p class="callout"><strong>What they ask.</strong> Filtration removes low-energy photons. Output falls, the mean energy and HVL rise, the maximum energy and the line energies stay the same, and skin dose goes down for the same signal at the detector. No filter of any kind raises the maximum energy.</p>
+
+<h3 id="s4-3-5">Reading a spectrum and describing beam quality</h3>
+<p>Each feature of a spectrum points to one cause: the right-hand endpoint to the kVp, the low-energy cutoff to the filtration, the spike positions to the target, and the overall height, with nothing else changed, to the mAs.</p>
+<p class="callout"><strong>What they ask.</strong> The same endpoint and shape with a different height means the mAs changed. A different endpoint means the kV changed. The same endpoint with the low energies cut and the hump shifted to the right means filtration was added. Spikes at different energies mean a different target.</p>
+<p>A beam with many energies is summarized by its HVL, by its <strong>mean energy</strong>, which is typically one-third to one-half of the kVp (about 47 keV in <a class="xref" href="#x-phy04-d1">Figure 8.1</a>), and by its <strong>effective energy</strong>, which is the energy of a monoenergetic beam with the same HVL. Raising the kV or adding filtration increases all three, and changing the mAs changes none of them. The beam also keeps hardening as it crosses the patient, which is the root of beam-hardening artifacts in CT.</p>
+</section>
+
+<section><h2 id="pl08-key">If you remember nothing else</h2>
+<ul>
+<li>Bremsstrahlung is a continuous spectrum whose maximum energy in keV equals the kVp, and at 100 kV in tungsten less than 1% of the electron energy becomes x-rays.</li>
+<li>Characteristic lines are fixed by the target: tungsten Kα is at 58–59 keV and Kβ at about 67 keV, and they appear only above 69.5 kVp.</li>
+<li>Output is proportional to Z × kV<sup>2</sup> × mAs, so 80 to 100 kV raises output about 1.56 times in front of the patient.</li>
+<li>The mAs changes quantity only, whereas the kV changes both quantity and quality, and the mean energy is about one-third to one-half of the kVp.</li>
+<li>Filtration hardens the beam: fewer photons, a higher mean energy and HVL, the same maximum energy and a lower skin dose.</li>
+<li>A K-edge filter passes photons just below its K-edge and absorbs those just above it, so a molybdenum filter passes the 17.5 and 19.6 keV lines and removes bremsstrahlung above 20 keV.</li>
+<li>On a spectrum, the endpoint is the kV, the low-energy cutoff is the filtration, the spike positions are the target, and the height alone is the mAs.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl08-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 6, X-ray production, x-ray tubes and x-ray generators.</li>
+<li>Dance DR, Christofides S, Maidment ADA, McLean ID, Ng KH, eds. Diagnostic Radiology Physics: A Handbook for Teachers and Students. Vienna: International Atomic Energy Agency; 2014. Chapter 5, X-ray production.</li>
+<li>Hubbell JH, Seltzer SM. Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients (NIST Standard Reference Database 126): aluminum, copper, molybdenum, rhodium. https://physics.nist.gov/PhysRefData/XrayMassCoef/</li>
+<li>Thompson AC, et al. X-Ray Data Booklet, Tables 1-1 (electron binding energies) and 1-2 (photon energies of principal K-, L- and M-shell emission lines). Lawrence Berkeley National Laboratory. https://xdb.lbl.gov/</li>
+<li>Tirada N, Li G, Dreizin D, et al. Digital breast tomosynthesis: physics, artifacts, and quality control considerations. RadioGraphics 2019;39(2):413–426. doi:10.1148/rg.2019180046</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30, Diagnostic x-ray systems and their major components (leakage radiation, paragraph k; beam quality, minimum HVL Table 1 and optional filtration, paragraph m; battery charge indicator, paragraph o). https://www.ecfr.gov/current/title-21/section-1020.30</li>
+</ol></section>

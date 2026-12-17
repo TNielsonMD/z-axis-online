@@ -1,0 +1,170 @@
+{
+ "slot": "PL53",
+ "questions": [
+  {
+   "id": "PHY24-001",
+   "kind": "calculation",
+   "topic": "CTDIvol",
+   "stem": "A physicist measures CTDI100 in the 32 cm body phantom: 10 mGy at the center and 16 mGy averaged over the peripheral holes. The clinical helical protocol uses the same settings at a pitch of 1.4. What CTDIvol should the console display?",
+   "options": [
+    "13 mGy",
+    "14 mGy",
+    "10 mGy",
+    "19.6 mGy"
+   ],
+   "answer": 2,
+   "explain": "CTDIw = ⅓(10) + ⅔(16) = 3.3 + 10.7 = 14 mGy, and CTDIvol = CTDIw / pitch = 14 / 1.4 = 10 mGy. 14 mGy forgets the pitch, 19.6 mGy multiplies by pitch instead of dividing, and 13 mGy is a simple unweighted average.",
+   "ref": "s11-4-1-1"
+  },
+  {
+   "id": "PHY24-002",
+   "kind": "regulation",
+   "topic": "Quality Control",
+   "stem": "Under the ACR CT quality control program, which test does the technologist perform every day?",
+   "options": [
+    "A water phantom scan checking CT number, noise and artifacts",
+    "A CTDIvol measurement with a pencil chamber in the body phantom",
+    "High-contrast resolution with the bar-pattern module",
+    "A review of all clinical protocols against reference levels"
+   ],
+   "answer": 0,
+   "explain": "The ACR manual assigns technologists a daily water phantom scan for water CT number, standard deviation (noise) and artifacts, plus monthly visual and display checks. Dosimetry, spatial resolution testing and protocol review belong to the annual medical physicist survey.",
+   "ref": "s11-4-4"
+  },
+  {
+   "id": "PHY24-003",
+   "kind": "calculation",
+   "topic": "Effective Dose",
+   "stem": "An abdomen–pelvis CT has a total DLP of 700 mGy·cm. Using the AAPM Report 96 adult k-factor, what is the approximate effective dose?",
+   "options": [
+    "1.5 mSv",
+    "9.8 mSv",
+    "105 mSv",
+    "10.5 mSv"
+   ],
+   "answer": 3,
+   "explain": "E ≈ k × DLP = 0.015 × 700 = 10.5 mSv. 1.5 mSv uses the head factor (0.0021), 9.8 mSv uses the chest factor (0.014), and 105 mSv misplaces the decimal.",
+   "ref": "s11-4-1-5"
+  },
+  {
+   "id": "PHY24-004",
+   "kind": "scenario",
+   "topic": "DLP",
+   "stem": "A technologist extends a chest CT from 30 cm to 45 cm to include the upper abdomen, with no other change. What happens to the dose indices?",
+   "options": [
+    "CTDIvol rises 50%; DLP is unchanged",
+    "CTDIvol is unchanged; DLP rises 50%",
+    "Both CTDIvol and DLP rise 50%",
+    "CTDIvol falls and DLP is unchanged"
+   ],
+   "answer": 1,
+   "explain": "CTDIvol is the dose index per unit length and does not depend on scan length. DLP = CTDIvol × length, so it rises in proportion to length, here by 50%.",
+   "ref": "s11-4-1-2"
+  },
+  {
+   "id": "PHY24-005",
+   "kind": "calculation",
+   "topic": "SSDE",
+   "stem": "A child with an effective diameter of 16 cm undergoes abdominal CT with a displayed CTDIvol of 5 mGy referenced to the 32 cm phantom. Using the AAPM Report 204 factor for 16 cm (2.06), what is the SSDE?",
+   "options": [
+    "2.4 mGy",
+    "5.0 mGy",
+    "10.3 mGy",
+    "7.5 mGy"
+   ],
+   "answer": 2,
+   "explain": "SSDE = f × CTDIvol(32 cm) = 2.06 × 5 = 10.3 mGy. Small patients absorb more dose than the 32 cm phantom for the same output, so f is above 1; dividing by f (2.4 mGy) is the common error.",
+   "ref": "s11-4-1-4"
+  },
+  {
+   "id": "PHY24-006",
+   "kind": "concept",
+   "topic": "Diagnostic Reference Levels",
+   "stem": "A practice finds that its median CTDIvol for routine adult abdomen–pelvis CT is above the national diagnostic reference level. What is the correct interpretation?",
+   "options": [
+    "The protocol should be reviewed for possible optimization; the DRL is not a dose limit",
+    "The scanner fails accreditation and must stop scanning",
+    "Each patient above the DRL must be reported to the state",
+    "The DRL is the median of facility doses, so half of all sites exceed it"
+   ],
+   "answer": 0,
+   "explain": "A DRL is the 75th percentile of facility median doses and acts as a trigger for protocol review, not a limit for a scanner or an individual patient. The median is the achievable dose, not the DRL.",
+   "ref": "s11-4-2"
+  },
+  {
+   "id": "PHY24-007",
+   "kind": "pitfall",
+   "topic": "CTDI Phantom Size",
+   "stem": "Two scanners run identical pediatric abdominal techniques. One displays CTDIvol 8 mGy and the other 4 mGy. What is the most likely explanation?",
+   "options": [
+    "One scanner has a failing x-ray tube",
+    "One uses tube current modulation and the other does not",
+    "The second scanner uses a higher pitch",
+    "They report CTDIvol for different phantoms, 16 cm and 32 cm"
+   ],
+   "answer": 3,
+   "explain": "The same technique gives roughly twice the CTDIvol in the 16 cm phantom as in the 32 cm phantom, and vendors differ in which phantom they use for pediatric body scans. Always check the reference phantom before comparing.",
+   "ref": "s11-4-1-1"
+  },
+  {
+   "id": "PHY24-019",
+   "kind": "pitfall",
+   "topic": "Effective Dose",
+   "stem": "A 35-year-old woman asks about her abdomen–pelvis CT, which had an estimated effective dose of 9 mSv. Which statement is most appropriate?",
+   "options": [
+    "Each of her organs received a dose of about 9 mGy",
+    "Her SSDE should be multiplied by a k-factor instead",
+    "It is a reference-person estimate, about 3 years of background",
+    "Her lifetime cancer risk follows precisely from this number"
+   ],
+   "answer": 2,
+   "explain": "Effective dose describes a reference person averaged over age and sex, with uncertainty around ±40% even for a standard patient, so it is not her personal risk. It is useful as an order of magnitude: 9 mSv is about three years of U.S. natural background (about 3.1 mSv a year). Organ doses vary widely and k-factors apply to DLP, not SSDE.",
+   "ref": "s11-4-1-5"
+  },
+  {
+   "id": "PHY24-020",
+   "kind": "regulation",
+   "topic": "ACR Accreditation",
+   "stem": "During ACR accreditation testing, a scanner's adult head protocol measures CTDIvol 78 mGy in the 16 cm phantom. What is the result?",
+   "options": [
+    "It fails accreditation because it exceeds 75 mGy",
+    "It must be reported to the FDA as an overexposure",
+    "It passes, and no review is expected below 80 mGy",
+    "It passes, but exceeding 75 mGy calls for physicist review"
+   ],
+   "answer": 3,
+   "explain": "For adult head the ACR reference level is 75 mGy and the pass/fail value is 80 mGy. 78 mGy passes, but because it is above the reference level the ACR expects the protocol to be reviewed with a medical physicist.",
+   "ref": "s11-4-6-1"
+  },
+  {
+   "id": "PHY24-021",
+   "kind": "regulation",
+   "topic": "Dose Check",
+   "stem": "Before a repeat CT perfusion acquisition, the scanner warns that the accumulated CTDIvol at the scan location will exceed 1000 mGy. What does NEMA XR 25 Dose Check require to continue?",
+   "options": [
+    "The operator enters a name, and the event is logged",
+    "The operator clicks to confirm, and nothing is recorded",
+    "A medical physicist must approve the scan on site",
+    "The scanner blocks any further scanning at that location"
+   ],
+   "answer": 0,
+   "explain": "An alert value applies to cumulative CTDIvol at a location; the suggested 1000 mGy is about half the dose for transient erythema. The operator may proceed after entering a name (optionally a password), and the event is logged. A simple confirmation is the behavior of a per-series notification value, and Dose Check never blocks the scan or requires a physicist.",
+   "ref": "s11-4-5"
+  },
+  {
+   "id": "PHY24-022",
+   "kind": "regulation",
+   "topic": "The Joint Commission",
+   "stem": "Under Joint Commission requirements, the annual physicist evaluation of a CT scanner must verify that measured CTDIvol agrees with the displayed value within what tolerance?",
+   "options": [
+    "5%",
+    "10%",
+    "20%",
+    "50%"
+   ],
+   "answer": 2,
+   "explain": "TJC requires the physicist to measure CTDIvol at least annually for adult brain, adult abdomen, pediatric brain and pediatric abdomen protocols and verify each is within 20% of the displayed value. TJC also requires a dose index to be recorded for every CT exam.",
+   "ref": "s11-4-6-2"
+  }
+ ]
+}

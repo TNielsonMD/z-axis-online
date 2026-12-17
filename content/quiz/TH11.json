@@ -1,0 +1,90 @@
+{
+  "slot": "TH11",
+  "questions": [
+    {
+      "kind": "image-association",
+      "stem": "A 65-year-old woman has a smoothly marginated retrocardiac mass on a chest radiograph. Contrast-enhanced CT shows the lesion at the arrow: a well-defined, homogeneously enhancing soft-tissue mass abutting the pleura. Biopsy shows a spindle-cell tumor. Which extrathoracic manifestation is classically associated with this tumor?",
+      "image": { "src": "9431864/jksr-81-1109-g001.webp", "crop": [0.44, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the lower chest" },
+      "options": ["Hypoglycemia", "Hypercalcemia", "Syndrome of inappropriate antidiuretic hormone", "Cushing syndrome", "Myasthenia gravis"],
+      "answer": 0,
+      "explain": "A well-circumscribed, enhancing pleural-based mass that forms an obtuse angle with the pleura in an asymptomatic adult is typical of a solitary fibrous tumor of the pleura, which usually arises from the visceral pleura. Its classic paraneoplastic associations are hypertrophic osteoarthropathy and, with very large tumors, hypoglycemia from tumor production of an insulin-like growth factor (Doege-Potter syndrome). SIADH and Cushing syndrome are associations of small cell lung cancer, and myasthenia gravis of thymoma.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 59-year-old man has a pleural-based mass diagnosed as a solitary fibrous tumor of the pleura. Which CT feature most suggests the malignant form?",
+      "options": ["Diameter greater than 10 cm with central necrosis", "Obtuse angle with the pleural surface", "Location within an interlobar fissure", "Intense contrast enhancement", "Origin from the visceral pleura"],
+      "answer": 0,
+      "explain": "Features that favor a malignant solitary fibrous tumor are large size (over 10 cm), central necrosis and an ipsilateral pleural effusion. Intense enhancement reflects the tumor's rich vascularity and is seen in benign lesions too. Fissural location and visceral pleural origin are typical of the tumor in general and do not indicate malignancy.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 60-year-old retired shipyard worker has progressive right chest pain, dyspnea and weight loss. Contrast-enhanced chest CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "9431864/jksr-81-1109-g002.webp", "crop": null, "alt": "Axial contrast-enhanced chest CT, soft-tissue window" },
+      "options": ["Malignant pleural mesothelioma", "Solitary fibrous tumor of the pleura", "Tuberculous pleurisy", "Benign asbestos-related pleural plaques", "Pleural loose body"],
+      "answer": 0,
+      "explain": "Diffuse, irregular pleural thickening that envelops the right lung and invades the chest wall with rib destruction (arrow) in a patient with asbestos exposure is malignant pleural mesothelioma. Benign plaques are discrete, often calcified, spare the costophrenic angles and do not invade. Pleural metastases can look identical; metastatic lung nodules or nodal disease would favor metastasis.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 70-year-old man with known malignant pleural mesothelioma has a chest radiograph showing near-complete opacification of the left hemithorax. Which finding is most consistent with advanced mesothelioma encasing the lung rather than a simple large effusion?",
+      "options": ["Mediastinal shift toward the opacified side", "Mediastinal shift away from the opacified side", "Widened intercostal spaces on the left", "Depression of the left hemidiaphragm", "Air-fluid level in the left pleural space"],
+      "answer": 0,
+      "explain": "As mesothelioma progresses it forms a rind that encases and constricts the lung, so the hemithorax contracts: ipsilateral mediastinal shift, elevated hemidiaphragm and narrowed intercostal spaces. A large free effusion does the opposite, pushing the mediastinum away and widening the rib spaces. A fixed, volume-losing opaque hemithorax should therefore raise concern for a pleural rind.",
+      "ref": "s5"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 63-year-old woman has left chest discomfort. Her frontal chest radiograph is shown. Click the abnormality.",
+      "image": { "src": "9431864/jksr-81-1109-g004.webp", "crop": [0, 0, 0.47, 1], "alt": "Frontal chest radiograph" },
+      "spot": [0.57, 0.45, 0.86, 0.83],
+      "explain": "There is a large, sharply marginated, homogeneous mass in the left lower hemithorax. Biopsy showed localized sarcomatoid mesothelioma, an uncommon presentation; CT showed chest wall invasion and rib destruction, which are the features that separate it from a benign solitary fibrous tumor of similar appearance on radiograph.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old man with HIV infection has dyspnea and weight loss. Contrast-enhanced chest CT is shown; the arrow marks an intercostal artery. What is the most likely diagnosis?",
+      "image": { "src": "9431864/jksr-81-1109-g005.webp", "crop": null, "alt": "Axial contrast-enhanced chest CT, soft-tissue window" },
+      "options": ["Primary pleural lymphoma", "Malignant pleural mesothelioma", "Tuberculous empyema", "Solitary fibrous tumor of the pleura", "Pleural metastasis from lung cancer"],
+      "answer": 0,
+      "explain": "Enhancing soft tissue on both sides of the parietal pleura, pleural and extrapleural, sandwiching the intercostal artery between them is the pleural sandwich sign, which favors primary pleural lymphoma. This rare tumor typically affects immunocompromised patients such as those with HIV or organ transplants, and may present as a lenticular mass, nodular thickening or an isolated effusion. Mesothelioma and metastases thicken the pleura but do not characteristically wrap the intercostal vessels this way.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 33-year-old man has fever and a left pleural effusion. CT shows enhancing pleural thickening. Which CT feature would most raise concern for malignant rather than benign pleural disease?",
+      "options": ["Involvement of the mediastinal pleura", "Smooth thickening less than 1 cm", "Pleural enhancement", "Associated pleural effusion", "Bilateral calcified plaques sparing the costophrenic angles"],
+      "answer": 0,
+      "explain": "Nodular thickening, circumferential (rind-like) involvement, mediastinal pleural involvement and parietal thickening greater than 1 cm all favor malignancy. Effusion and mild uniform enhancing thickening are nonspecific and common in infection. The pitfall is that tuberculous pleurisy can sometimes show these 'malignant' features, so the criteria raise suspicion but do not replace sampling.",
+      "ref": "s13"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 76-year-old man had a chronic tuberculous empyema treated 40 years ago. He now has a painful, enlarging right chest wall mass. CT shows a necrotic, peripherally enhancing mass invading the extrapleural space beside the calcified empyema, with focal breakdown of the pleural calcification. What is the most likely malignancy?",
+      "options": ["Non-Hodgkin lymphoma", "Squamous cell carcinoma", "Malignant mesothelioma", "Angiosarcoma", "Hodgkin lymphoma"],
+      "answer": 0,
+      "explain": "Malignancy is a rare late complication of chronic empyema, usually after more than 5 years, and the most common type is pyothorax-associated lymphoma, a non-Hodgkin (usually diffuse large B-cell) lymphoma. Squamous cell carcinoma, mesothelioma and sarcomas also occur but are less common. Clues on CT are a necrotic enhancing soft-tissue mass, rib destruction and medial displacement or breakdown of the calcified pleura; extensive necrosis can mimic empyema necessitatis.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 63-year-old man who worked for decades installing insulation is asymptomatic. Contrast-enhanced chest CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "9431864/jksr-81-1109-g013.webp", "crop": [0.378, 0.43, 0.687, 1], "alt": "Axial contrast-enhanced chest CT, soft-tissue window" },
+      "options": ["Asbestos-related pleural plaques", "Calcified fibrothorax from prior hemothorax", "Malignant pleural mesothelioma", "Pleural metastases", "Tuberculous empyema"],
+      "answer": 0,
+      "explain": "Multiple bilateral, discrete, partly calcified foci of pleural thickening along the chest wall are asbestos-related pleural plaques, the most common manifestation of asbestos exposure and a marker of increased risk of mesothelioma and lung cancer. Plaques favor the upper ventral and lower dorsal chest wall, the diaphragm and the mediastinum and typically spare the costophrenic angles. Calcification after hemothorax or tuberculous empyema is usually unilateral and sheet-like.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 76-year-old man has two chest CT scans 5 years apart. A small, smoothly marginated nodule with a tiny calcification (arrows) lies in the left pleural space on both, but in a different position. What is the most likely diagnosis?",
+      "image": { "src": "9431864/jksr-81-1109-g014.webp", "crop": null, "alt": "Axial chest CT at two time points" },
+      "options": ["Pleural loose body", "Solitary fibrous tumor of the pleura", "Calcified pleural plaque", "Pleural metastasis", "Calcified granuloma in the lung"],
+      "answer": 0,
+      "explain": "A small (5–15 mm) smooth ovoid nodule that changes position within the pleural space, often lying in the dependent posterior costophrenic recess, is a pleural loose body (thoracolithiasis). It typically has a fatty or calcified core and does not enhance, which helps separate a noncalcified loose body from a benign pleural neoplasm. A plaque, tumor or lung granuloma is fixed in place.",
+      "ref": "s15"
+    }
+  ]
+}

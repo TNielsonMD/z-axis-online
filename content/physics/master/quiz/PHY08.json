@@ -1,0 +1,365 @@
+{
+  "slot": "PHY08",
+  "questions": [
+    {
+      "id": "PHY08-001",
+      "kind": "calculation",
+      "topic": "Pixel pitch",
+      "stem": "A 3-megapixel display (1536 × 2048 pixels) has a 54 cm diagonal, so its pixel pitch is about 0.21 mm. What is the highest spatial frequency it can present?",
+      "options": [
+        "About 1.2 cycles/mm",
+        "About 2.4 cycles/mm",
+        "About 4.8 cycles/mm",
+        "About 0.21 cycles/mm"
+      ],
+      "answer": 1,
+      "explain": "The display Nyquist frequency is 1/(2 × pitch) = 1/(2 × 0.21 mm) ≈ 2.4 cycles/mm, close to the roughly 2.5 cycles/mm the eye resolves at 60 cm. 4.8 cycles/mm forgets the factor of 2, and 1.2 cycles/mm divides by 2 twice.",
+      "ref": "s5-6-2-pitch"
+    },
+    {
+      "id": "PHY08-002",
+      "kind": "calculation",
+      "topic": "Ambient luminance",
+      "stem": "A display is calibrated to Lmin 0.8 and Lmax 349.8 cd/m² in a room that adds 0.2 cd/m² of reflected light. Overhead lights are switched on and the reflected (ambient) luminance rises to 2.0 cd/m². What is the new effective luminance ratio L′max/L′min?",
+      "options": [
+        "About 350",
+        "About 175",
+        "About 126",
+        "About 35"
+      ],
+      "answer": 2,
+      "explain": "L′min = 0.8 + 2.0 = 2.8 and L′max = 349.8 + 2.0 = 351.8 cd/m², so the ratio is 351.8/2.8 ≈ 126, down from 350. Ambient light adds the same amount to every level, so it hurts the dark end most; 350 ignores the ambient term.",
+      "ref": "s5-6-2-luminance"
+    },
+    {
+      "id": "PHY08-003",
+      "kind": "numbers",
+      "topic": "Display luminance",
+      "stem": "Under current ACR–AAPM recommendations, what is the minimum maximum luminance (L′max) for a display used to interpret mammograms?",
+      "options": [
+        "250 cd/m²",
+        "350 cd/m²",
+        "1,000 cd/m²",
+        "420 cd/m²"
+      ],
+      "answer": 3,
+      "explain": "Mammography displays should reach L′max of at least 420 cd/m² with L′min of at least 1.2 cd/m². 350 cd/m² is the figure for other diagnostic displays and 250 cd/m² for non-diagnostic uses.",
+      "ref": "s5-6-2-luminance"
+    },
+    {
+      "id": "PHY08-004",
+      "kind": "scenario",
+      "topic": "Ambient lighting",
+      "stem": "A radiologist reads chest radiographs in a room with open blinds and finds that subtle lung detail in the darkest areas looks washed out, although the display passed its annual test. What is the best correction?",
+      "options": [
+        "Lower the room illuminance to about 25–75 lux",
+        "Raise the display maximum luminance to 600 cd/m²",
+        "Widen the window width on every image",
+        "Install a 10-bit graphics card"
+      ],
+      "answer": 0,
+      "explain": "Reflected room light adds to every gray level and compresses contrast at the dark end; the recommended reading-room illuminance is 25–75 lux. A brighter backlight does not remove the reflected light, widening the window lowers displayed contrast, and bit depth does not address glare.",
+      "ref": "s5-6-3-ambient"
+    },
+    {
+      "id": "PHY08-005",
+      "kind": "concept",
+      "topic": "GSDF",
+      "stem": "What is the purpose of calibrating a diagnostic display to the DICOM Grayscale Standard Display Function?",
+      "options": [
+        "To raise the maximum luminance as high as the backlight allows",
+        "To make luminance a linear function of pixel value",
+        "To convert 12-bit pixel values into 8-bit values by windowing",
+        "To make equal pixel-value steps appear as equal contrast steps across the gray scale"
+      ],
+      "answer": 3,
+      "explain": "The GSDF assigns each gray level a luminance spaced in just noticeable differences, so a given pixel difference is equally visible in dark and bright regions and images look the same on every calibrated display. A linear luminance scale would lose contrast in the dark, and windowing is a separate lookup-table step.",
+      "ref": "s5-6-2-gsdf"
+    },
+    {
+      "id": "PHY08-006",
+      "kind": "scenario",
+      "topic": "Mammography display",
+      "stem": "A digital mammogram of about 3,300 × 4,100 pixels is displayed whole ('fit to screen') on a 5-megapixel display. What should the radiologist do to search reliably for fine calcifications?",
+      "options": [
+        "Review the image at full resolution (one image pixel per display pixel) by zooming and panning",
+        "Move closer to the screen while keeping the whole-image view",
+        "Raise the window width so calcifications stand out",
+        "Switch to a 3-megapixel display, which has a coarser pixel pitch"
+      ],
+      "answer": 0,
+      "explain": "A 5 MP display holds only about 38% of such an image at full resolution, so the whole-image view is minified about 1.6-fold and fine calcifications can be averaged away. Zooming to 1:1 restores the acquired detail; leaning in cannot recover pixels that were never displayed, and a coarser display makes it worse.",
+      "ref": "s5-6-2-pitch"
+    },
+    {
+      "id": "PHY08-007",
+      "kind": "regulation",
+      "topic": "Display QC",
+      "stem": "According to the 2024 ACR–AAPM display standard, which display QC task should a trained user perform at least quarterly?",
+      "options": [
+        "Measuring the luminance response at 18 gray levels with an external photometer",
+        "Visual review of a test pattern such as TG18-QC or TG270-sQC",
+        "Quantitative measurement of luminance uniformity",
+        "Cross-checking the built-in sensor against an external meter"
+      ],
+      "answer": 1,
+      "explain": "Visual test-pattern and uniform-field review is the at-least-quarterly user task. Luminance response measurements are annual physicist tests, uniformity is measured at setup, and the built-in sensor is cross-checked about every 10,000 backlight hours.",
+      "ref": "s5-6-2-qc"
+    },
+    {
+      "id": "PHY08-008",
+      "kind": "scenario",
+      "topic": "Viewing angle",
+      "stem": "At a four-display workstation, a radiologist notices that faint low-density detail is hard to see on the far-right display, which faces straight ahead and is viewed obliquely, but looks normal when the display is turned toward her. Why?",
+      "options": [
+        "The far display has a larger pixel pitch",
+        "The far display is out of GSDF calibration",
+        "Viewing distance has exceeded the eye's acuity limit",
+        "Viewing an LCD off axis raises its dark levels and lowers its bright levels, shrinking the luminance ratio"
+      ],
+      "answer": 3,
+      "explain": "LCD luminance depends on viewing direction; off axis the luminance ratio shrinks and the calibrated response no longer holds, so the defect disappears when the display is angled toward the viewer. Pixel pitch and calibration do not change with the display's orientation.",
+      "ref": "s5-6-3-angle"
+    },
+    {
+      "id": "PHY08-009",
+      "kind": "calculation",
+      "topic": "Rose model",
+      "stem": "In a quantum-limited image, a 2 mm disk of a certain contrast is just at the detection threshold. By what factor must the dose (photon fluence) increase for a 1 mm disk of the same contrast to be equally detectable?",
+      "options": [
+        "2",
+        "√2",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "For quantum noise SNR ∝ C × d × √(fluence). Halving d halves SNR, so √(fluence) must double, which means four times the fluence. A factor of 2 forgets the square root.",
+      "ref": "s5-7-1"
+    },
+    {
+      "id": "PHY08-010",
+      "kind": "scenario",
+      "topic": "Conspicuity",
+      "stem": "A CT protocol's tube current–time product is cut from 90 to 10 mAs and image noise rises markedly. Which finding is most likely to be missed at the lower dose?",
+      "options": [
+        "A 1 cm liver lesion differing from liver by 10 HU",
+        "A segmental pulmonary embolus in a well-enhanced artery",
+        "A densely calcified granuloma",
+        "A large pneumothorax"
+      ],
+      "answer": 0,
+      "explain": "Small, low-contrast objects lose detectability first when noise rises, because SNR scales with contrast times size. An embolus inside bright contrast, a calcification and a large pneumothorax are high-contrast or large and survive heavy noise.",
+      "ref": "s5-7-1"
+    },
+    {
+      "id": "PHY08-011",
+      "kind": "scenario",
+      "topic": "Perceptual errors",
+      "stem": "Eye-tracking shows that a radiologist dwelt on a 9 mm lung nodule for over a second. Asked later, she recalls the opacity but thought it was an end-on vessel, so she did not report it. How is this miss classified?",
+      "options": [
+        "Search error",
+        "Decision error",
+        "Recognition error",
+        "Satisfaction of search"
+      ],
+      "answer": 1,
+      "explain": "The lesion was fixated and noticed but judged normal, which is a decision error. A search error means the eye never fixated the lesion; a recognition error means it was fixated but not noticed.",
+      "ref": "s5-7-1"
+    },
+    {
+      "id": "PHY08-012",
+      "kind": "scenario",
+      "topic": "Components and Terminology of DICOM",
+      "stem": "A new CT scanner is connected to the PACS and begins sending each completed series for archiving. In DICOM terms, which description of this exchange is correct?",
+      "options": [
+        "The PACS is the storage service class user (SCU) because it receives the images",
+        "The scanner sends the pixel data to the PACS inside HL7 ADT messages",
+        "The PACS pulls each image from the scanner with a C-FIND query",
+        "The scanner is the storage service class user (SCU) and the PACS the service class provider (SCP)"
+      ],
+      "answer": 3,
+      "explain": "The device that requests a service is the SCU and the device that performs it is the SCP; a scanner pushing images with C-STORE is the storage SCU and the PACS the storage SCP. Receiving data does not make the PACS the user, HL7 carries text rather than images, and C-FIND is a query, not an image transfer.",
+      "ref": "s5-8-3-dicom"
+    },
+    {
+      "id": "PHY08-013",
+      "kind": "calculation",
+      "topic": "Predictive values",
+      "stem": "A screening test with 80% sensitivity and 95% specificity is applied to 10,000 people with 1% disease prevalence. What is its positive predictive value?",
+      "options": [
+        "About 14%",
+        "About 80%",
+        "About 95%",
+        "About 1%"
+      ],
+      "answer": 0,
+      "explain": "There are 100 diseased (80 true positives) and 9,900 healthy, of whom 5% = 495 are false positives. PPV = 80/(80 + 495) ≈ 14%. 80% and 95% are the sensitivity and specificity, which do not answer the question 'if positive, how likely is disease?'",
+      "ref": "s5-7-2-pv"
+    },
+    {
+      "id": "PHY08-014",
+      "kind": "calculation",
+      "topic": "Accuracy",
+      "stem": "An AI tool labels every chest radiograph 'no pneumothorax' in a population where 2% have a pneumothorax. What is its accuracy?",
+      "options": [
+        "0%",
+        "2%",
+        "98%",
+        "50%"
+      ],
+      "answer": 2,
+      "explain": "All 98% of negative cases are correct and all 2% of positive cases are missed, so accuracy is 98% while sensitivity is zero. At low prevalence accuracy is dominated by the larger group and can hide a useless test.",
+      "ref": "s5-7-2-sens"
+    },
+    {
+      "id": "PHY08-015",
+      "kind": "scenario",
+      "topic": "Prevalence",
+      "stem": "A test validated in a screening population is used unchanged in a symptomatic clinic where the disease is far more common. What change in its performance is expected?",
+      "options": [
+        "Sensitivity rises and specificity falls",
+        "Positive predictive value rises, with sensitivity and specificity essentially unchanged",
+        "Negative predictive value rises",
+        "The area under the ROC curve rises"
+      ],
+      "answer": 1,
+      "explain": "Sensitivity and specificity are properties of the test at its threshold; PPV rises and NPV falls as prevalence increases. AUC is also independent of prevalence.",
+      "ref": "s5-7-2-pv"
+    },
+    {
+      "id": "PHY08-016",
+      "kind": "calculation",
+      "topic": "Contrast-detail",
+      "stem": "On a contrast-detail phantom, the threshold contrast for a 1 mm disk is 4% at the current dose, and detection of such small disks is quantum-limited. If the dose is quadrupled, what is the expected threshold contrast?",
+      "options": [
+        "1%",
+        "4%",
+        "2.8%",
+        "2%"
+      ],
+      "answer": 3,
+      "explain": "Quadrupling dose halves noise, so the threshold contrast for quantum-limited objects halves, from 4% to 2%. 2.8% is the result of doubling the dose, and 1% wrongly assumes threshold contrast falls in proportion to dose.",
+      "ref": "s5-7-2-cd"
+    },
+    {
+      "id": "PHY08-017",
+      "kind": "scenario",
+      "topic": "ROC analysis",
+      "stem": "After a missed cancer, a breast imager decides to recall more borderline cases. Her skill at separating normal from abnormal cases does not change. What happens on her ROC plot?",
+      "options": [
+        "Her operating point moves up and to the right along the same curve, and AUC is unchanged",
+        "Her curve shifts up and to the left, and AUC increases",
+        "Sensitivity rises and the false-positive fraction falls",
+        "Her operating point moves down and to the left, and AUC falls"
+      ],
+      "answer": 0,
+      "explain": "Changing the threshold trades specificity for sensitivity: both the true-positive and false-positive fractions rise, moving along the same curve. Only better separation of the distributions shifts the whole curve and raises AUC.",
+      "ref": "s5-7-2-roc"
+    },
+    {
+      "id": "PHY08-018",
+      "kind": "concept",
+      "topic": "AUC",
+      "stem": "A reader study reports an area under the ROC curve of 0.85 for a new reconstruction. What does this value mean?",
+      "options": [
+        "85% of positive calls are correct",
+        "A randomly chosen diseased case has an 85% probability of a higher rating than a randomly chosen normal case",
+        "Sensitivity is 85% at every threshold",
+        "85% of all calls are correct"
+      ],
+      "answer": 1,
+      "explain": "AUC equals the probability that a random diseased case is rated above a random normal case, summarized over all thresholds. The other options describe PPV, a single sensitivity and accuracy.",
+      "ref": "s5-7-2-roc"
+    },
+    {
+      "id": "PHY08-019",
+      "kind": "scenario",
+      "topic": "Modality worklist",
+      "stem": "A CT technologist types a patient's name by hand and misspells it; the study fails to match its order and sits unread in PACS. Which DICOM service would best prevent this?",
+      "options": [
+        "Storage commitment",
+        "Lossless compression",
+        "Grayscale softcopy presentation state",
+        "Modality worklist"
+      ],
+      "answer": 3,
+      "explain": "With modality worklist the scanner queries the RIS (C-FIND) and downloads the scheduled patient's demographics and accession number, so nothing is typed. Storage commitment confirms archiving, and the others concern image data and display.",
+      "ref": "s5-8-3-mwl"
+    },
+    {
+      "id": "PHY08-020",
+      "kind": "calculation",
+      "topic": "Bandwidth",
+      "stem": "A 2 GB CT study is sent over a network link with a bandwidth of 200 Mb/s. Ignoring overhead, what is the minimum transfer time?",
+      "options": [
+        "10 s",
+        "40 s",
+        "80 s",
+        "640 s"
+      ],
+      "answer": 2,
+      "explain": "2 GB = 16 gigabits = 16,000 Mb; 16,000/200 = 80 s. 10 s forgets that bandwidth is quoted in bits, not bytes. Real throughput is lower than bandwidth, so actual times are longer.",
+      "ref": "s5-8-6-bandwidth"
+    },
+    {
+      "id": "PHY08-021",
+      "kind": "regulation",
+      "topic": "Compression",
+      "stem": "A breast center proposes to archive its digital mammograms with 15:1 JPEG 2000 compression to save storage. Under MQSA, is this acceptable?",
+      "options": [
+        "No: the retained mammogram must be an original, and only lossless compression preserves that",
+        "Yes, if the radiologist judges the compression diagnostically acceptable",
+        "Yes, if the images are kept for at least 10 years",
+        "No, because no compression of any kind is allowed"
+      ],
+      "answer": 0,
+      "explain": "FDA does not accept lossy-compressed digital mammograms for final interpretation or retention; lossless compression keeps an image 'original'. The ACR's diagnostically acceptable irreversible compression applies to other studies, and lossy priors may still be used for comparison.",
+      "ref": "s5-8-7-compression"
+    },
+    {
+      "id": "PHY08-022",
+      "kind": "regulation",
+      "topic": "De-identification",
+      "stem": "A research dataset is de-identified by the HIPAA safe-harbor method. Which item may remain?",
+      "options": [
+        "The full date of birth",
+        "The year of the examination",
+        "An age of 93 years",
+        "The five-digit ZIP code"
+      ],
+      "answer": 1,
+      "explain": "Safe harbor removes all date elements except the year, ages over 89, and ZIP codes beyond the first three digits (and those only if the area has more than 20,000 people). The year alone may stay.",
+      "ref": "s5-8-8-anon"
+    },
+    {
+      "id": "PHY08-023",
+      "kind": "scenario",
+      "topic": "Research and IRB",
+      "stem": "A resident wants to review 500 archived chest CTs to measure the prevalence of incidental findings and publish the results. What must happen first?",
+      "options": [
+        "Nothing, because the study is retrospective",
+        "Written consent from every patient",
+        "An IRB determination, such as exemption or waiver of consent",
+        "Approval from the department chair alone"
+      ],
+      "answer": 2,
+      "explain": "A retrospective study aimed at generalizable, publishable knowledge is research, and an IRB (not the investigator) decides whether it is exempt or whether consent can be waived. Individual consent is often unnecessary if a waiver is granted.",
+      "ref": "s5-8-8-hipaa"
+    },
+    {
+      "id": "PHY08-024",
+      "kind": "pitfall",
+      "topic": "Disaster recovery",
+      "stem": "A hospital's only image archive is a RAID 5 array. Ransomware encrypts the stored studies. What would have protected the images?",
+      "options": [
+        "RAID 6 instead of RAID 5",
+        "Faster solid-state drives",
+        "A separate, geographically remote or offline backup copy",
+        "Lossless compression of the archive"
+      ],
+      "answer": 2,
+      "explain": "RAID protects against disk failure but faithfully writes deletions, corruption and encryption to every disk. Recovery needs an independent, separate copy and a tested restore; RAID 6 only tolerates a second failed disk.",
+      "ref": "s5-8-7-dr"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Inter, Helvetica, Arial, sans-serif" fill="#1f2937">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="210" y="32" font-size="15" font-weight="700">Approximate maximum range in soft tissue</text>
+<rect x="354.2" y="96" width="43.4" height="224" fill="#fef3c7"/>
+<text x="375.7" y="72" font-size="13" text-anchor="middle" fill="#92400e">One cell</text>
+<text x="375.7" y="88" font-size="13" text-anchor="middle" fill="#92400e">≈10–20 µm</text>
+<line x1="210.0" y1="96" x2="210.0" y2="320" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="320" x2="210.0" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="210.0" y="341" font-size="13" text-anchor="middle">1 µm</text>
+<line x1="354.2" y1="96" x2="354.2" y2="320" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="354.2" y1="320" x2="354.2" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="354.2" y="341" font-size="13" text-anchor="middle">10 µm</text>
+<line x1="498.3" y1="96" x2="498.3" y2="320" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="498.3" y1="320" x2="498.3" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="498.3" y="341" font-size="13" text-anchor="middle">0.1 mm</text>
+<line x1="642.5" y1="96" x2="642.5" y2="320" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="642.5" y1="320" x2="642.5" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="642.5" y="341" font-size="13" text-anchor="middle">1 mm</text>
+<line x1="786.6" y1="96" x2="786.6" y2="320" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="786.6" y1="320" x2="786.6" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="786.6" y="341" font-size="13" text-anchor="middle">10 mm</text>
+<line x1="210" y1="320" x2="830" y2="320" stroke="#374151" stroke-width="2"/>
+<text x="520" y="368" font-size="14" text-anchor="middle">Distance from the decaying atom (log scale)</text>
+<rect x="210" y="100.0" width="278.1" height="26" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="198" y="112.0" font-size="14" text-anchor="end" font-weight="700">Ra-223</text>
+<text x="198" y="127.0" font-size="12" text-anchor="end">α, 5.7–7.4 MeV</text>
+<text x="496.1" y="118.0" font-size="13" >&lt; 0.1 mm</text>
+<rect x="210" y="146.0" width="469.3" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="198" y="158.0" font-size="14" text-anchor="end" font-weight="700">Lu-177</text>
+<text x="198" y="173.0" font-size="12" text-anchor="end">β⁻, Emax 0.50 MeV</text>
+<text x="687.3" y="164.0" font-size="13" >≈ 2 mm</text>
+<rect x="210" y="192.0" width="484.6" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="198" y="204.0" font-size="14" text-anchor="end" font-weight="700">I-131</text>
+<text x="198" y="219.0" font-size="12" text-anchor="end">β⁻, Emax 0.61 MeV</text>
+<text x="702.6" y="210.0" font-size="13" >≈ 2 mm</text>
+<rect x="210" y="238.0" width="507.2" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="198" y="250.0" font-size="14" text-anchor="end" font-weight="700">Sm-153</text>
+<text x="198" y="265.0" font-size="12" text-anchor="end">β⁻, Emax 0.81 MeV</text>
+<text x="725.2" y="256.0" font-size="13" >≈ 3 mm</text>
+<rect x="210" y="284.0" width="582.6" height="26" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="198" y="296.0" font-size="14" text-anchor="end" font-weight="700">Y-90</text>
+<text x="198" y="311.0" font-size="12" text-anchor="end">β⁻, Emax 2.28 MeV</text>
+<text x="800.6" y="302.0" font-size="13" >≈ 11 mm</text>
+</svg>

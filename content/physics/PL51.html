@@ -1,0 +1,121 @@
+<!--title: Dual-energy CT, CT numbers, and what sets dose-->
+<section><h2 id="s11-2-1-8">Dual-energy CT</h2>
+<p>The hardware is in Lesson 48. What the exam asks is why two energies can separate materials, what each derived image is for, and how each one misleads.</p>
+<p>Two materials can have the same HU at one energy but not at two. Photoelectric absorption grows steeply with atomic number and falls steeply with energy, while Compton scattering depends mainly on electron density. Iodine (Z = 53) and calcium (Z = 20) therefore gain far more attenuation at low energy than water-like tissue does. If each voxel's low-energy HU is plotted against its high-energy HU, the materials fall on lines of different slope (<a class="xref" href="#x-phy23-d4">Figure 51.1</a>). One dual-source study quotes ratios near 2.2 for iodine and 1.4 for bone. Iodine is the steeper of the two because it has the higher Z and a K-edge at 33.2 keV.</p>
+
+<figure class="fig" id="x-phy23-d4"><img src="/physics/img/PHY23-d4.svg" width="840" height="480" alt="Scatter plot of CT number at 100 kV against CT number at tin-filtered 140 kV, with a steep iodine line of slope about 2.2, a calcium line of slope about 1.4 and a dashed identity line; a contrast-filled aorta lies on the iodine line, a calcium stone on the calcium line, a uric acid stone near the identity line, and an arrow slides an enhancing kidney voxel back along the iodine direction to a virtual noncontrast value near 60 HU"><figcaption><b class="cap-label">Figure 51.1.</b> <span class="cap-p"><strong>Material decomposition.</strong> Two stones with the same high-energy HU separate by their low-energy HU. Removing a voxel's iodine component gives its virtual noncontrast value, and the size of that component is the iodine concentration.</span></figcaption></figure>
+
+<p>From one acquisition the scanner derives several image types, each with its own way of being wrong (<a class="xref" href="#x-phy23-t1">Table 51.1</a>). <strong>Virtual monoenergetic images</strong> (VMIs) simulate a single-energy beam. A 70 keV image resembles a 120 kV image, low keV brightens iodine dramatically (<a class="xref" href="#x-phy23-p1">Figure 51.2</a>), and high keV reduces beam-hardening streaks. <strong>Iodine maps</strong> show iodine in mg/mL, and <strong>virtual noncontrast</strong> (VNC) images subtract it (<a class="xref" href="#x-phy23-p2">Figure 51.3</a>). Other decompositions label uric acid, remove bone, or show marrow edema by subtracting calcium.</p>
+
+<figure class="fig" id="x-phy23-p1"><img src="/api/img?k=phys/PHY23-p1.webp" width="1000" height="660" alt="Six virtual monoenergetic images at the level of the main pulmonary artery from 90 keV to 40 keV, with the measured pulmonary artery CT number rising from about 185 to 839 HU"><figcaption><b class="cap-label">Figure 51.2.</b> <span class="cap-p"><strong>Low-keV images boost iodine.</strong> From 90 down to 40 keV, pulmonary artery attenuation climbs from about 185 HU to about 839 HU as the simulated energy approaches iodine's K-edge, and noise rises with it. <span class="cap-src">Source: Rajiah P et al, RadioGraphics 2020, Figure 6.</span></span></figcaption></figure>
+
+<figure class="fig" id="x-phy23-p2"><img src="/api/img?k=phys/PHY23-p2.webp" width="1000" height="293" alt="Three images of a left upper pole renal lesion: bright on the contrast-enhanced image, still bright on the virtual noncontrast image, and without iodine on the iodine map"><figcaption><b class="cap-label">Figure 51.3.</b> <span class="cap-p"><strong>Bright lesion: blood or enhancement?</strong> A hyperattenuating renal lesion on the contrast-enhanced image (left) stays dense on the virtual noncontrast image (middle) and shows no iodine on the iodine map (right): a hemorrhagic cyst, not an enhancing tumor, without a separate unenhanced scan. <span class="cap-src">Source: Rajiah P et al, RadioGraphics 2020, Figure 15.</span></span></figcaption></figure>
+
+<figure class="tbl" id="x-phy23-t1"><figcaption><b class="cap-label">Table 51.1.</b> <span class="cap-title">Dual-energy image types</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Image</th><th>Typical uses</th><th>Pitfalls</th></tr></thead>
+<tbody>
+<tr><td>Low-keV VMI (40–60 keV)</td><td>Rescue weak CTA enhancement; less contrast medium; hypervascular lesions</td><td>More noise; small cysts can still pseudoenhance</td></tr>
+<tr><td>High-keV VMI (about 100–150 keV)</td><td>Beam hardening and metal streaks from small or low-Z implants</td><td>Iodine contrast lost; cannot fix photon starvation from dense metal</td></tr>
+<tr><td>Iodine map</td><td>Enhancement in one phase; perfusion defects; tumor response</td><td>Calcium shows as "iodine"; thresholds vary by platform and patient size</td></tr>
+<tr><td>Virtual noncontrast</td><td>Replaces true unenhanced phase; hemorrhage vs enhancement</td><td>Reads about 10–15 HU high; residual dense iodine; small stones erased</td></tr>
+<tr><td>Uric acid / calcium labeling</td><td>Stone composition; gout</td><td>Keratin (nail beds, skin) mimics urate</td></tr>
+</tbody></table></div>
+</figure>
+
+<p>Most of the pitfalls come from one assumption. The decomposition assumes two (or three) basis materials, and anything else is forced into them. Bone and calcified stones therefore appear on iodine maps, and bismuth or barium can mimic iodine. On VNC images, very concentrated iodine is incompletely removed, and stones smaller than about 3 mm or under about 390 HU may vanish. Properly set, a dual-energy scan delivers a dose comparable to a single-energy scan, not double.</p>
+<p class="callout"><strong>What they ask.</strong> Brightness that persists on the VNC image with no iodine on the iodine map is intrinsic density such as blood or protein, not enhancement. VNC attenuation tends to read about 10–15 HU above true unenhanced values, which is enough to change an adrenal or liver-fat call.</p>
+</section>
+
+<section><h2 id="s11-2-2">CT numbers and quantitative use</h2>
+<p>The HU scale fixes water at 0 and air at −1000 (Lesson 49). <a class="xref" href="#x-phy23-t2">Table 51.2</a> lists typical values. Learn the order and not the decimals, because every value shifts with kV, filtration, patient size, reconstruction and scanner.</p>
+
+<figure class="tbl" id="x-phy23-t2"><figcaption><b class="cap-label">Table 51.2.</b> <span class="cap-title">Typical CT numbers at 120 kV</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Material</th><th>Typical HU</th></tr></thead>
+<tbody>
+<tr><td>Air</td><td>−1000</td></tr>
+<tr><td>Lung</td><td>about −700 to −900</td></tr>
+<tr><td>Fat</td><td>about −50 to −100</td></tr>
+<tr><td>Water; simple fluid</td><td>0 (cerebrospinal fluid about 0–15)</td></tr>
+<tr><td>White / gray matter</td><td>about 25–30 / 35–45</td></tr>
+<tr><td>Muscle</td><td>about 40–50</td></tr>
+<tr><td>Unenhanced blood; acute clot</td><td>about 40; 60–80</td></tr>
+<tr><td>Liver (unenhanced)</td><td>about 50–65</td></tr>
+<tr><td>Cortical bone</td><td>about +700 to over +1000</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Textbook ranges; values vary with technique and scanner.</p></div>
+</figure>
+
+<p>The thresholds that radiologists use every day rest on these numbers.</p>
+<ul>
+<li>An <strong>adrenal nodule</strong> of 10 HU or less on unenhanced CT is a lipid-rich adenoma.</li>
+<li>A <strong>renal mass</strong> that rises by 20 HU or more after contrast is enhancing, and a homogeneous, thin-walled cyst of −9 to 20 HU is Bosniak I.</li>
+<li><strong>Hepatic steatosis</strong> is an unenhanced liver below about 40 HU, or more than 10 HU below the spleen.</li>
+<li><strong>Emphysema</strong> is lung voxels below −950 HU, and coronary calcium is counted from 130 HU (Lesson 50).</li>
+</ul>
+<p>Each threshold assumes 120 kV, a standard kernel and filtered back projection or mild iterative reconstruction, and each has traps. Low kV or low-keV images raise the HU of anything containing iodine, so a cyst next to enhancing parenchyma can cross the 20 HU line. This is <strong>pseudoenhancement</strong>, and it is worst in small lesions. VMI values depend on the keV: one study measured liver at about 110, 80 and 65 HU at 50, 70 and 140 keV. VNC values run high, so a lipid-rich adenoma can measure above 10 HU. Strong iterative reconstruction shifts emphysema and calcium scores. Beam hardening lowers HU between dense bones, and truncation corrupts HU at the edge of the field (Lesson 52).</p>
+<p class="callout"><strong>What they ask.</strong> A CT number is a measurement, not a tissue constant. The kV is the acquisition parameter most likely to change it. The mA, rotation time and pitch change noise, not mean HU.</p>
+</section>
+
+<section><h2 id="s11-2-3">What sets image quality and dose</h2>
+<p>Each factor below changes either the photons delivered (dose) or how the data become an image (quality at a fixed dose).</p>
+
+<h3 id="s11-2-3-1">Acquisition parameters</h3>
+<p>Acquisition choices set the dose (Lesson 49), and two scaling rules organize them. Noise varies as 1/√(mAs × slice thickness), so lowering noise by 30% needs 1/0.7² ≈ 2 times the dose. Halving the in-plane pixel at fixed slice thickness and noise needs about 8 times the dose, which is why ultra-high-resolution modes are dose-hungry. The cheapest dose reduction of all is scan length, because DLP is proportional to it and image quality is unaffected.</p>
+<p><strong>Gating</strong> trades dose for motion control. CTDI<sub>vol</sub> is inversely proportional to pitch at fixed mAs per rotation, so a retrospective cardiac helix at pitch 0.2 delivers five times the CTDI<sub>vol</sub> of the same mA and rotation time at pitch 1 (Lesson 50). Respiratory-correlated 4D CT for radiotherapy planning keeps the beam on at each position for at least a full breath, so its dose is several times that of a diagnostic chest.</p>
+<p>Dose also scales with the number of <strong>phases</strong> and the length of each. A CT urogram with three full phases triples the DLP, so each phase should change management.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Dual-source systems improve temporal resolution (to about a quarter of the rotation time, under 100 ms) and permit pitch above 3, so motion falls and sedation can often be avoided. In dual-energy mode their second detector has a smaller field of view (roughly 33–36 cm), so a large or off-center patient loses spectral data at the periphery. Some platforms have a minimum dual-energy output or lack modulation in that mode, which penalizes small children.</p>
+
+<h3 id="s11-2-3-2">Reconstruction parameters</h3>
+<p>Slice thickness, kernel, interval, field of view and reconstruction algorithm do not change dose, but they decide how much dose a task needs. Thicker images and smoother kernels lower noise, so a protocol read at 3–5 mm with a soft kernel can run at lower mAs than one read at 0.625 mm with a sharp kernel. Iterative reconstruction typically allows a dose reduction of 30–50% (hybrid) and up to about 60–70% (model-based) at equal measured noise, and deep-learning reconstruction offers similar gains.</p>
+<p>The limit is low-contrast detectability. Noise can look acceptable while a subtle liver lesion is lost, so dose cuts must be validated on the task and not on the standard deviation. One practical trap: on noise-index scanners the index applies to the first reconstructed series, so changing the thickness of that series changes the mA.</p>
+
+<h3 id="s11-2-3-3">Patient size and centering</h3>
+<p>Size sets how many photons are needed (Lesson 50). Centering decides whether they are used well. Most patients lie a few centimeters below isocenter, and miscentering does harm in two ways (<a class="xref" href="#x-phy23-d2">Figure 51.4</a>).</p>
+<p>The first is <strong>localizer magnification</strong>. The localizer is a fan-beam projection with the source about 57 cm from isocenter. With a PA localizer (tube under the table), a patient 5 cm low sits 52 cm from the source and projects 57/52 ≈ 1.10 times wider. The scanner concludes that the patient is bigger and raises the mA. With an AP localizer the same patient sits 62 cm from the source, looks 57/62 ≈ 0.92 times as wide and gets too little mA.</p>
+<p>The second is <strong>bow-tie mismatch</strong>. The bow-tie filter assumes that the thickest anatomy is at isocenter. Off center, the thick edge of the filter sits in front of thick anatomy, which adds noise, and the thin center irradiates the near surface, which adds skin dose.</p>
+
+<figure class="fig" id="x-phy23-d2"><img src="/physics/img/PHY23-d2.svg" width="880" height="480" alt="Left: a PA localizer with the tube under the table; a patient 5 cm below isocenter casts a shadow 1.10 times wider on the detector than a centered patient. Right: tube at the side with a bow-tie filter; the central least-filtered ray crosses the anterior part of the lowered patient while the ray through the patient's center passes through thicker filter"><figcaption><b class="cap-label">Figure 51.4.</b> <span class="cap-p"><strong>Why centering matters.</strong> (a) A patient below isocenter is magnified on a PA localizer, so the modulation over-estimates size. (b) The same offset misaligns the patient with the bow-tie filter, which raises surface dose and noise.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> A patient lying low looks larger on a PA localizer, so the mA and the dose rise and noise falls. On an AP localizer the same patient looks smaller, so the mA falls and noise rises. Center the patient with the lateral laser before the localizer.</p>
+
+<h3 id="s11-2-3-4">Reducing patient dose</h3>
+<p>Justification comes first, because the scan that is not needed has no dose. Appropriateness criteria and clinical decision support guide that choice. (The federal Appropriate Use Criteria program for advanced imaging was paused, and its regulations were rescinded in the 2024 Medicare physician fee schedule.) Optimization is then a short list: the correct indication-specific protocol, a tight scan range, as few phases as possible, ATCM with sensible targets, task-based kV, iterative or deep-learning reconstruction, good centering and no repeats. Facilities check the result against diagnostic reference levels and use Dose Check notifications as a guard against setup errors (Lesson 53).</p>
+<p>Dual-energy postprocessing is a dose tool as well. It can replace an unenhanced phase or a repeat scan, and high-keV images rescue hardware studies without extra exposure (<a class="xref" href="#x-phy23-p3">Figure 51.5</a>).</p>
+
+<figure class="fig" id="x-phy23-p3"><img src="/api/img?k=phys/PHY23-p3.webp" width="1000" height="398" alt="Two axial CT images through a lumbar pedicle screw: the standard image is crossed by bright and dark streaks obscuring the kidney, while the 190 keV virtual monoenergetic image shows the kidney with few streaks"><figcaption><b class="cap-label">Figure 51.5.</b> <span class="cap-p"><strong>High-keV images against metal.</strong> Beam-hardening streaks from a pedicle screw hide the kidney (asterisk) on the standard image (left). The 190 keV virtual monoenergetic image from the same dual-energy scan (right) recovers it at no extra dose. <span class="cap-src">Source: Gottumukkala RV et al, RadioGraphics 2019, Figure 3.</span></span></figcaption></figure>
+
+<h4 id="s11-2-3-4-1">Organ dose modulation</h4>
+<p>Organ dose modulation lowers the mA over an anterior arc of the rotation to spare superficial sensitive organs: the breast, the thyroid and, in head CT, the lens. Breast dose fell by 35–39% in one chest study, but holding noise constant requires more current from behind, which raises posterior dose. In head CT the lens can also be kept out of the primary beam by tilting the gantry or the head in axial mode. A PA rather than an AP localizer also lowers breast and thyroid dose.</p>
+
+<h4 id="s11-2-3-4-2">Patient shielding</h4>
+<p>In-plane bismuth shields over the breasts, thyroid or eyes lower the dose to those organs, but they add noise and streaks and shift the CT numbers beneath them. AAPM recommends the alternatives, a lower global mA or organ dose modulation, which give similar organ savings without the artifacts.</p>
+<p class="callout"><strong>What they ask.</strong> A bismuth shield placed before the localizer looks like extra patient attenuation, so ATCM raises the mA and dose can go up. A shield placed after the localizer avoids the mA increase on some scanners, but image quality still departs from the plan.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Out-of-field shields, such as a lead apron over the pelvis during a chest CT, do almost nothing, because the remaining organ dose comes from scatter inside the body. AAPM has advised against routine gonadal and fetal shielding since 2019, and NCRP Statement 13 (2021) advises against routine gonadal shielding in radiography, although some state rules still mention it.</p>
+</section>
+
+<section><h2 id="pl51-key">If you remember nothing else</h2>
+<ul>
+<li>Dual-energy CT separates materials by their low-to-high-energy attenuation ratio, at a dose comparable to single-energy CT.</li>
+<li>A 70 keV image resembles 120 kV, low keV brightens iodine, and high keV reduces beam hardening.</li>
+<li>VNC reads about 10–15 HU high and can erase small stones, and calcium appears on iodine maps.</li>
+<li>The HU thresholds (adrenal 10, renal enhancement 20, steatosis 40, calcium 130, emphysema −950) assume 120 kV, and kV or keV changes the HU of anything containing iodine.</li>
+<li>Noise varies as 1/√(mAs × slice thickness), DLP is proportional to scan length, and CTDI<sub>vol</sub> at pitch 0.2 is five times that at pitch 1.</li>
+<li>A patient below isocenter looks larger on a PA localizer (more dose) and smaller on an AP localizer (more noise), and miscentering also raises skin dose and noise through the bow-tie filter.</li>
+<li>A bismuth shield placed before the localizer raises the mA, so organ dose modulation or a lower global mA is preferred.</li>
+<li>AAPM has advised against routine gonadal and fetal shielding since 2019.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl51-refs">Sources</h2>
+<ol>
+<li>Rajiah P, Parakh A, Kay F, Baruah D, Kambadakone AR, Leng S. Update on multienergy CT: physics, principles, and applications. RadioGraphics 2020;40(5):1284–1308. doi:10.1148/rg.2020200038</li>
+<li>Parakh A, Lennartz S, An C, et al. Dual-energy CT images: pearls and pitfalls. RadioGraphics 2021;41(1):98–119. doi:10.1148/rg.2021200102</li>
+<li>Mayo-Smith WW, Song JH, Boland GL, et al. Management of incidental adrenal masses: a white paper of the ACR Incidental Findings Committee. J Am Coll Radiol 2017;14(8):1038–1044.</li>
+<li>Silverman SG, Pedrosa I, Ellis JH, et al. Bosniak classification of cystic renal masses, version 2019: an update proposal and needs assessment. Radiology 2019;292(2):475–488.</li>
+<li>Kaza RK, Platt JF, Goodsitt MM, et al. Emerging techniques for dose optimization in abdominal CT. RadioGraphics 2014;34(1):4–17. doi:10.1148/rg.341135038</li>
+<li>Litmanovich DE, Tack DM, Shahrzad M, Bankier AA. Dose reduction in cardiothoracic CT: review of currently available methods. RadioGraphics 2014;34(6):1469–1489. doi:10.1148/rg.346140084</li>
+<li>Gottumukkala RV, Kalra MK, Tabari A, Otrakji A, Gee MS. Advanced CT techniques for decreasing radiation dose, reducing sedation requirements, and optimizing image quality in children. RadioGraphics 2019;39(3):709–726. doi:10.1148/rg.2019180082</li>
+<li>American Association of Physicists in Medicine. AAPM recommendations regarding notification and alert values for CT scanners: guidelines for use of the NEMA XR 25 CT dose-check standard, version 1.0. 27 April 2011. https://www.aapm.org/pubs/CTProtocols/documents/NotificationLevelsStatement.pdf</li>
+<li>American Association of Physicists in Medicine. AAPM position statement on the use of bismuth shielding for the purpose of dose reduction in CT scanning. 2012; revised 2017. https://www.aapm.org/publicgeneral/BismuthShielding.pdf</li>
+<li>American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (PS 8-A, approved 2 April 2019). https://www.aapm.org/org/policies/details.asp?id=2552</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography. 12 January 2021. https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+</ol></section>

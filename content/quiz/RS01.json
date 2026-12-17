@@ -1,0 +1,105 @@
+{
+  "slot": "RS01",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 68-year-old man develops a well-demarcated patch of erythema and hair loss on his upper back weeks after a prolonged coronary intervention. Which feature characterizes this type of radiation effect?",
+      "options": ["It occurs only above a threshold dose, with severity rising with dose", "Its probability, but not its severity, increases with dose", "It has no threshold dose", "It typically appears decades after exposure", "Its severity is independent of the dose received"],
+      "answer": 0,
+      "explain": "Skin injury is a tissue reaction (formerly called a deterministic effect): it does not occur below a threshold dose, and above the threshold its severity increases with dose. Stochastic effects such as radiation-induced cancer have no known threshold, their probability rather than severity increases with dose, and they appear after long latency (skin cancer more than 15 years later).",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 74-year-old woman undergoes a 3-hour complex embolization. That evening the nurse notes faint, transient redness of the skin on her back at the beam entry site. What is the approximate minimum skin dose needed to cause this reaction?",
+      "options": ["2 Gy", "6 Gy", "10 Gy", "15 Gy", "24 Gy"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "Early transient erythema appears within hours (2 to 24 h) of a skin dose above about 2 Gy, and is the most common prompt skin reaction after long fluoroscopic procedures. The main erythema reaction needs about 6 Gy and appears around 1.5 weeks later, so redness on the same day points to the lower threshold. Its presence is a warning that the skin received a substantial dose and the patient should be followed.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man undergoes a long embolization of a cerebral arteriovenous malformation with an estimated peak skin dose of about 4 Gy to the occipital scalp. When is temporary epilation most likely to appear?",
+      "options": ["Within 24 hours", "About 1.5 weeks", "About 3 weeks", "About 10 weeks", "More than 1 year"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Temporary epilation has a threshold of about 3 Gy and appears roughly 3 weeks after exposure; above about 7 Gy hair loss may be permanent. Changes within 24 hours are transient erythema, and onset beyond a year corresponds to late effects such as dermal atrophy, telangiectasia, and delayed necrosis.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "After a fluoroscopically guided procedure, a patient receives a single peak skin dose of about 20 Gy to one area of the back. When is moist desquamation expected to appear?",
+      "options": ["Within 24 hours", "About 1.5 weeks", "About 4 weeks", "About 10 weeks", "More than 1 year"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Dry desquamation (about 14 Gy) and moist desquamation (about 18 Gy) both appear around 4 weeks after exposure. Secondary ulceration follows after more than 6 weeks, and ischemic dermal necrosis after more than 10 weeks, so a high-dose patient needs follow-up for months rather than days. Prompt changes within 24 hours are only transient erythema.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "The dose report after a complex endovascular aneurysm repair is reviewed. Which cumulative reference-point air kerma is the substantial radiation dose level that should trigger patient follow-up for skin injury?",
+      "options": ["1 Gy", "2 Gy", "3 Gy", "5 Gy", "10 Gy"],
+      "answer": 3,
+      "fixed": true,
+      "explain": "The NCRP substantial radiation dose levels are a cumulative reference-point air kerma of 5 Gy, a peak skin dose of 3 Gy, a kerma-area product of 500 Gy·cm², or 60 minutes of fluoroscopy. The tempting 3 Gy value applies to peak skin dose, not to reference air kerma, which overestimates skin dose when the beam is moved. Exceeding any of these levels should prompt documentation, patient counseling, and follow-up.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 71-year-old man with diabetes and several coronary interventions over the past 2 years sees a dermatologist for a painful, slowly enlarging, rectangular atrophic plaque with telangiectasia and a central ulcer on his upper back. He recalls no earlier skin reaction. What is the most likely diagnosis?",
+      "options": ["Chronic radiation-induced skin injury", "Morphea", "Pressure ulcer", "Fixed drug eruption", "Allergic contact dermatitis to electrodes"],
+      "answer": 0,
+      "explain": "Chronic radiation injury of the skin appears months to years after repeated high-dose exposures (cumulative peak skin dose around 10 Gy or more) with atrophy, telangiectasia, permanent erythema, and ulceration, often at the beam entry site on the back. It is frequently missed because it may not be preceded by a noticed acute reaction and patients present to dermatologists or primary care physicians unaware of the exposure. A geometric shape matching the beam field is the clue; a pressure ulcer forms over bony prominences rather than in a rectangular field.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "An interventional radiologist is planning a long hepatic embolization. Which coexisting condition most increases the patient's risk of radiation skin injury at a given dose?",
+      "options": ["Systemic lupus erythematosus", "Fitzpatrick skin type VI", "Hypothyroidism", "Low body mass index", "Iodinated contrast allergy"],
+      "answer": 0,
+      "explain": "Connective tissue and autoimmune diseases such as lupus and scleroderma increase radiosensitivity, as do diabetes, smoking, obesity, prior irradiation of the same area, fair skin (Fitzpatrick I to II), hyperthyroidism, DNA repair disorders such as ataxia-telangiectasia, and some chemotherapy drugs. Dark skin is not a risk factor, and obesity rather than a low body mass index raises skin dose because more radiation is needed to penetrate the patient.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "In acute radiation injury of the skin, which cells are primarily damaged, explaining the later epidermal breakdown and hair loss?",
+      "options": ["Proliferating basal keratinocytes", "Superficial cornified keratinocytes", "Dermal adipocytes", "Dermal mast cells", "Mature sebocytes"],
+      "answer": 0,
+      "explain": "Radiation damages DNA mainly in rapidly dividing cells, so the proliferating keratinocytes of the epidermal basal layer (and hair follicle cells) die, followed by inflammatory mediator release, vascular injury, and loss of the epidermal barrier. The superficial cornified layer is already nonviable and is not the target. Damage to the dermal vasculature explains the later waves of erythema, telangiectasia, and ischemic necrosis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 66-year-old man has a painful, nonhealing ulcer at the beam entry site on his back 9 months after a complex endovascular procedure. What is the most appropriate management?",
+      "options": ["Wound care with debridement and moist dressings, with excision and grafting if needed", "Long-term high-potency topical corticosteroids", "Hot packs to relieve pain and pruritus", "Observation, since radiation ulcers heal spontaneously", "Repeat procedure through the same skin field"],
+      "answer": 0,
+      "explain": "Radiation ulcers are managed with general wound care principles, including debridement and moist dressings (hydrogel, foam, hydrocolloid), and refractory ulcers may need excision and skin grafting. Topical corticosteroids help in the early inflammatory phase, but prolonged use impairs epidermal proliferation and barrier function. Heat and scratching can trigger or worsen ulceration, and these ulcers do not reliably heal on their own.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "During a fluoroscopically guided intervention in a large patient, which change most effectively reduces the patient's skin dose?",
+      "options": ["Move the image receptor as close to the patient as possible", "Increase electronic magnification", "Move the x-ray tube closer to the patient", "Switch to a steep oblique projection", "Use digital subtraction runs instead of stored fluoroscopy loops"],
+      "answer": 0,
+      "explain": "Bringing the image receptor close to the patient, which also allows the tube to stay as far from the patient as possible, lowers the entrance skin dose rate required to form the image. Magnification raises dose, moving the tube closer increases entrance dose by the inverse square law, and steep angles lengthen the tissue path so automatic exposure control increases output (about 3 cm more tissue doubles the skin dose). Stored fluoroscopy loops and last-image hold should replace acquisition runs whenever possible.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "Which dose metric displayed on a modern angiography system is a reasonable surrogate for estimating a patient's peak skin dose during a procedure?",
+      "options": ["Cumulative reference-point air kerma", "Total fluoroscopy time", "Number of acquisition runs", "Effective dose", "Pulse rate setting"],
+      "answer": 0,
+      "explain": "Reference-point air kerma (together with kerma-area product) is a reasonable surrogate for skin dose and is used to trigger follow-up. Fluoroscopy time ignores dose rate, acquisition runs, patient size, and angulation, so it is a poor indicator of skin dose. Displayed values carry an uncertainty of about 35%, and reference air kerma overestimates peak skin dose when the beam entry site is moved during the case.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "After a complex embolization, the estimated peak skin dose to the patient's back is 12 Gy. What follow-up is most appropriate?",
+      "options": ["Arrange medical follow-up by a physician aware of the dose", "No notification is needed", "Tell the patient that mild erythema may appear and fade", "Ask only for self-examination by a partner for 2 to 10 weeks", "Refer for prophylactic skin excision"],
+      "answer": 0,
+      "explain": "At 10 to 15 Gy, skin effects may be prolonged with pain and necrosis, so medical follow-up by a physician who knows about the exposure is appropriate; above 15 Gy it is essential. Self-examination alone fits the 5 to 10 Gy range, and a reassurance-only discussion fits 2 to 5 Gy. The procedure report should include the dose metrics and document that the patient was informed.",
+      "ref": "s6"
+    }
+  ]
+}

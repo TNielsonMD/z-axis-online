@@ -1,0 +1,125 @@
+{
+ "slot": "PL64",
+ "questions": [
+  {
+   "id": "PHY29-001",
+   "kind": "calculation",
+   "topic": "Larmor frequency",
+   "stem": "A 3.0 T scanner must transmit RF at the hydrogen resonance frequency. What is that frequency?",
+   "options": [
+    "42.6 MHz",
+    "63.9 MHz",
+    "127.7 MHz",
+    "255.4 MHz"
+   ],
+   "answer": 2,
+   "explain": "f0 = 42.58 MHz/T × 3.0 T ≈ 127.7 MHz. 63.9 MHz is the 1.5 T value, 42.6 MHz is the frequency per tesla (1 T), and 255 MHz would correspond to 6 T.",
+   "ref": "s13-1-3-3"
+  },
+  {
+   "id": "PHY29-002",
+   "kind": "calculation",
+   "topic": "Field units",
+   "stem": "Current ACR guidance uses a 9 G line to bound the static-field hazard area. Expressed in SI units, 9 G equals:",
+   "options": [
+    "0.09 mT",
+    "0.9 mT",
+    "9 mT",
+    "0.9 T"
+   ],
+   "answer": 1,
+   "explain": "1 mT = 10 G, so 9 G = 0.9 mT. 9 mT would be 90 G, and 0.9 T is 9,000 G, roughly the field inside a low-field scanner.",
+   "ref": "s13-1-2-1"
+  },
+  {
+   "id": "PHY29-003",
+   "kind": "concept",
+   "topic": "Susceptibility classes",
+   "stem": "Hemosiderin in an old hematoma behaves magnetically as which class of material?",
+   "options": [
+    "Diamagnetic",
+    "Paramagnetic",
+    "Superparamagnetic",
+    "Ferromagnetic"
+   ],
+   "answer": 2,
+   "explain": "Hemosiderin and ferritin contain iron oxide crystals too small for more than one domain: they magnetize strongly in the field but keep no magnetization afterward, which is superparamagnetism. Ferromagnetic materials have coupled domains and remanence; paramagnetic species such as Gd3+ have a much smaller positive susceptibility.",
+   "ref": "s13-1-1-1"
+  },
+  {
+   "id": "PHY29-004",
+   "kind": "concept",
+   "topic": "Susceptibility classes",
+   "stem": "Which of these hemoglobin states or ions is diamagnetic?",
+   "options": [
+    "Oxyhemoglobin",
+    "Deoxyhemoglobin",
+    "Methemoglobin",
+    "Gd3+ ion"
+   ],
+   "answer": 0,
+   "explain": "Oxyhemoglobin has all electrons paired and is diamagnetic, like water and most tissue. Deoxyhemoglobin and methemoglobin contain iron with unpaired electrons and are paramagnetic, as is Gd3+ with seven unpaired electrons.",
+   "ref": "s13-1-1-1"
+  },
+  {
+   "id": "PHY29-005",
+   "kind": "calculation",
+   "topic": "Spin populations",
+   "stem": "At body temperature the excess of protons in the parallel (low-energy) state is about 3.3 per million per tesla. At 3 T the excess is closest to:",
+   "options": [
+    "1 per million",
+    "3 per million",
+    "100 per million",
+    "10 per million"
+   ],
+   "answer": 3,
+   "explain": "The excess scales linearly with B0: 3.3 × 3 ≈ 10 per million (about 5 per million at 1.5 T). 3 per million is roughly the 1 T value; 100 per million would need about 30 T.",
+   "ref": "s13-1-3-1"
+  },
+  {
+   "id": "PHY29-006",
+   "kind": "calculation",
+   "topic": "Larmor equation and gradients",
+   "stem": "A 20 mT/m gradient is switched on along z. By how much does the proton precession frequency change 5 cm from isocenter?",
+   "options": [
+    "42.6 MHz",
+    "4.26 kHz",
+    "426 kHz",
+    "42.6 kHz"
+   ],
+   "answer": 3,
+   "explain": "ΔB = 0.020 T/m × 0.05 m = 1 mT, and Δf = 42.58 MHz/T × 0.001 T ≈ 42.6 kHz. 4.26 kHz would need only 0.1 mT, and 42.6 MHz is the frequency shift for a full tesla.",
+   "ref": "s13-1-3-3"
+  },
+  {
+   "id": "PHY29-007",
+   "kind": "calculation",
+   "topic": "Chemical shift",
+   "stem": "Fat protons resonate about 3.5 ppm below water. What is the fat–water frequency difference at 3 T?",
+   "options": [
+    "About 3.5 Hz",
+    "About 128 Hz",
+    "About 224 Hz",
+    "About 447 Hz"
+   ],
+   "answer": 3,
+   "explain": "3.5 × 10⁻⁶ × 127.7 MHz ≈ 447 Hz. 224 Hz is the 1.5 T value; the shift in hertz doubles with field because it is a fixed fraction of the Larmor frequency.",
+   "ref": "s13-1-3-3"
+  },
+  {
+   "id": "PHY29-024",
+   "kind": "pitfall",
+   "topic": "Dipoles in a field",
+   "stem": "A technologist says a ferromagnetic clip is pulled hardest at isocenter because the field is strongest there. What is correct?",
+   "options": [
+    "Both torque and pull peak at isocenter",
+    "Torque peaks at isocenter; pull peaks near the bore entrance",
+    "Neither torque nor pull acts in a uniform field",
+    "Pull peaks at isocenter; torque peaks near the bore entrance"
+   ],
+   "answer": 1,
+   "explain": "A dipole in a uniform field feels torque but no net pull; translational force needs a spatial gradient, which is steepest near the bore entrance. Torque is greatest where the field is strongest, at isocenter.",
+   "ref": "s13-1-2-2"
+  }
+ ]
+}

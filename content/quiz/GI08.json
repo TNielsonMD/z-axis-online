@@ -1,0 +1,223 @@
+{
+  "slot": "GI08",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old woman has 3 days of right lower quadrant pain and fever. Sagittal reformatted contrast-enhanced CT of the pelvis is shown; the arrowhead marks a calcified appendicolith within a thick-walled, enlarged appendix. What does the arrow indicate?",
+      "image": {
+        "src": "5665630/EAJM-49-3-198-g02.webp",
+        "crop": [
+          0,
+          0.08,
+          1,
+          1
+        ],
+        "alt": "Sagittal reformatted contrast-enhanced CT of the right lower abdomen and pelvis"
+      },
+      "options": [
+        "Extraluminal gas from perforation",
+        "Normal gas within the appendiceal lumen",
+        "Gas in a mesenteric vein branch",
+        "A calcified mesenteric lymph node",
+        "Gas in a colonic diverticulum"
+      ],
+      "answer": 0,
+      "explain": "A gas locule outside the appendix, within the periappendiceal phlegmonous inflammation, is a key sign of perforation, together with a wall defect, abscess or an extraluminal appendicolith. Perforation matters because it raises the risk of postoperative complications. Intraluminal gas would lie within the appendiceal lumen, and a calcified node would be dense rather than black.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old man has right lower quadrant pain and a tender, nonreducible bulge in the right groin. Sagittal reformatted CT of the right lower abdomen and pelvis is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5665630/EAJM-49-3-198-g04.webp",
+        "crop": null,
+        "alt": "Sagittal reformatted CT of the right lower abdomen and pelvis"
+      },
+      "options": [
+        "Amyand hernia",
+        "De Garengeot hernia",
+        "Spigelian hernia",
+        "Littre hernia",
+        "Richter hernia"
+      ],
+      "answer": 0,
+      "explain": "A blind-ending tubular structure arising from the cecum and extending into an inguinal hernia sac, here with inflammation at its base, is an Amyand hernia. De Garengeot hernia is the appendix within a femoral hernia sac, which lies below the inguinal ligament and medial to the femoral vein. Clinically these are usually mistaken for incarcerated or strangulated hernias, so the radiologist must trace the appendix into the sac.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 32-year-old man has sudden-onset abdominal pain, nausea and vomiting. Axial CT with oral contrast is shown. At surgery, the arrowed structure is a gangrenous blind-ending pouch arising from the antimesenteric border of the distal ileum. This structure is a remnant of which embryologic structure?",
+      "image": {
+        "src": "5665630/EAJM-49-3-198-g11.webp",
+        "crop": [
+          0,
+          0,
+          0.487,
+          1
+        ],
+        "alt": "Axial CT of the lower abdomen with oral contrast"
+      },
+      "options": [
+        "Omphalomesenteric (vitelline) duct",
+        "Urachus",
+        "Allantois",
+        "Ventral pancreatic bud",
+        "Mesonephric duct"
+      ],
+      "answer": 0,
+      "explain": "A blind-ending, fluid-filled pouch on the antimesenteric side of the distal ileum is a Meckel diverticulum, a true diverticulum containing all bowel wall layers that persists from the omphalomesenteric (vitelline) duct. It may contain ectopic gastric or pancreatic tissue and, when inflamed, mimics appendicitis anywhere from the right lower quadrant to the mid abdomen. Urachal remnants instead lie in the midline between the bladder dome and umbilicus.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 67-year-old woman has acute right-sided abdominal pain without trauma, dysuria or hematuria. Delayed-phase axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5665630/EAJM-49-3-198-g13.webp",
+        "crop": [
+          0,
+          0,
+          0.484,
+          1
+        ],
+        "alt": "Axial delayed-phase contrast-enhanced CT of the abdomen"
+      },
+      "options": [
+        "Spontaneous urinary extravasation",
+        "Renal laceration",
+        "Perinephric abscess",
+        "Hemorrhagic angiomyolipoma",
+        "Renal infarction"
+      ],
+      "answer": 0,
+      "explain": "Excreted contrast leaking from the right renal collecting system into the perirenal space on delayed images indicates spontaneous (non-traumatic) urinary extravasation, usually from a sudden pressure rise behind an obstructing stone. Its pain can mimic appendicitis. A laceration requires trauma, and an abscess or hemorrhage would not contain dense excreted contrast.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 49-year-old woman with a history of malignancy has acute right-sided abdominal pain, nausea and vomiting. Laboratory tests show leukocytosis, hematuria and elevated lactate dehydrogenase. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "5665630/EAJM-49-3-198-g14.webp",
+        "crop": null,
+        "alt": "Axial contrast-enhanced CT of the upper abdomen"
+      },
+      "options": [
+        "Renal infarction from renal artery thrombosis",
+        "Acute pyelonephritis",
+        "Renal vein thrombosis",
+        "Obstructive uropathy",
+        "Renal lymphoma"
+      ],
+      "answer": 0,
+      "explain": "A filling defect in the right renal artery (arrow) with poor, patchy enhancement of the right kidney indicates acute renal infarction, which can present like an acute abdomen with leukocytosis, hematuria and a raised LDH. Pyelonephritis can also cause striated or wedge-shaped hypoenhancement, but it does not produce an arterial filling defect. Contrast-enhanced CT is the best way to recognize renal infarction.",
+      "ref": "s18"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 16-year-old girl has recurrent pelvic pain since menarche and a palpable pelvic mass. Axial T2-weighted MRI of the pelvis is shown. Which associated finding should be specifically sought?",
+      "image": {
+        "src": "5665630/EAJM-49-3-198-g15.webp",
+        "crop": [
+          0,
+          0,
+          1,
+          0.395
+        ],
+        "alt": "Axial T2-weighted MRI of the pelvis"
+      },
+      "options": [
+        "Renal agenesis on the side of the obstructed hemivagina",
+        "Horseshoe kidney",
+        "Bilateral polycystic kidneys",
+        "Contralateral ovarian dermoid",
+        "Bilateral hydronephrosis"
+      ],
+      "answer": 0,
+      "explain": "Two separate uterine bodies (arrows) with a distended, fluid-filled obstructed hemivagina (star) indicate OHVIRA syndrome: obstructed hemivagina and ipsilateral renal anomaly with uterus didelphys, from failed fusion of the müllerian ducts. The kidney on the side of the obstruction is typically absent, so the renal fossae must be checked. MRI is the best modality to confirm the diagnosis.",
+      "ref": "s19"
+    },
+    {
+      "kind": "concept",
+      "stem": "On contrast-enhanced CT of an adult with right lower quadrant pain, what is the upper limit of normal for the outer wall-to-wall diameter of the appendix?",
+      "options": [
+        "3 mm",
+        "6 mm",
+        "10 mm",
+        "15 mm"
+      ],
+      "answer": 1,
+      "fixed": true,
+      "explain": "A normal appendix is a thin-walled, blind-ending tube under 6 mm in outer diameter with wall thickness under 2 mm; it may contain gas, feces or oral contrast. A dilated (over 6 mm), thick-walled appendix with periappendiceal inflammation and mucosal hyperenhancement supports acute appendicitis. Using 10 mm as the cutoff would miss many early cases.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 28-year-old woman at 20 weeks of gestation has right lower quadrant pain and leukocytosis. Graded-compression ultrasound does not visualize the appendix. What is the next best imaging study?",
+      "options": [
+        "MRI of the abdomen and pelvis",
+        "Contrast-enhanced CT of the abdomen and pelvis",
+        "Abdominal radiograph",
+        "Repeat ultrasound in 1 week",
+        "Tc-99m labeled leukocyte scintigraphy"
+      ],
+      "answer": 0,
+      "explain": "Ultrasound often fails to visualize the appendix in pregnancy because of anatomic displacement, and CT exposes the fetus to ionizing radiation, so MRI is the safe and preferred next study. Findings of appendicitis on MRI include a diameter over 7 mm, wall over 2 mm, T2-hyperintense luminal contents, periappendiceal T2-bright fat stranding or fluid, and restricted diffusion. Delaying imaging risks perforation.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 40-year-old man has CT for persistent fever 1 week after presenting late with perforated appendicitis. Which finding indicates pylephlebitis?",
+      "options": [
+        "Thrombus or gas in the mesenteric or portal veins",
+        "Air-fluid level in the right iliac fossa",
+        "Thickened enhancing cecal wall",
+        "Free intraperitoneal air",
+        "Fistula to the urinary bladder"
+      ],
+      "answer": 0,
+      "explain": "Pylephlebitis is septic thrombophlebitis of the portal venous system, seen as thrombus (sometimes with gas) in the mesenteric or portal veins draining the infected region; it is a recognized complication of perforated appendicitis. An air-fluid collection in the right iliac fossa indicates an abscess, and free air indicates perforation, which are different complications.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 19-year-old woman has acute abdominal pain and leukocytosis. CT shows a fluid-filled tubular cystic structure intimately attached to a loop of jejunum. Which feature favors an enteric duplication cyst over a Meckel diverticulum?",
+      "options": [
+        "Origin from the mesenteric border of the bowel",
+        "Origin from the antimesenteric border of the bowel",
+        "Location in the distal ileum near the ileocecal valve",
+        "A fibrous cord extending to the umbilicus",
+        "Presence of ectopic gastric mucosa"
+      ],
+      "answer": 0,
+      "explain": "Enteric duplications lie on the mesenteric side of the bowel and share its blood supply, and may be cystic or tubular. A Meckel diverticulum arises from the antimesenteric border of the distal ileum as a remnant of the omphalomesenteric duct. Ectopic gastric mucosa does not separate the two, because both can contain it.",
+      "ref": "s14"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 60-year-old man with an obstructing distal ureteral stone has sudden worsening right flank pain. Portal venous phase CT shows new perinephric fluid. Which acquisition best confirms a collecting system leak and its site?",
+      "options": [
+        "Delayed excretory-phase CT",
+        "Late arterial-phase CT",
+        "Unenhanced CT",
+        "Dual-energy virtual non-contrast reconstruction",
+        "CT angiography of the renal arteries"
+      ],
+      "answer": 0,
+      "explain": "Delayed (excretory) images opacify the collecting system, so contrast escaping into the perinephric or retroperitoneal space confirms urinary extravasation and shows the rupture site. Portal venous and arterial phases are acquired before contrast reaches the collecting system, and unenhanced images cannot separate urine from other fluid. Spontaneous extravasation is most often caused by a stone at the ureterovesical junction.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old man with no prior abdominal surgery presents with right lower quadrant pain and vomiting. CT shows small bowel obstruction with entrapment of the distal ileum beneath a curvilinear band extending from the anterior abdominal wall to the mesenteric root. What is the most likely cause?",
+      "options": [
+        "Anomalous congenital band",
+        "Postoperative adhesion",
+        "Ileocolic intussusception",
+        "Internal hernia through a mesenteric defect after gastric bypass",
+        "Carcinoid tumor with desmoplasia"
+      ],
+      "answer": 0,
+      "explain": "In a patient without previous surgery, a fibrous band causing bowel entrapment is most likely congenital, since postoperative adhesions are excluded by the history. Congenital bands are rare in adults, can occur between the bowel, mesentery, abdominal wall and liver, and may present like appendicitis. A preoperative diagnosis is difficult, so the possibility should be raised when this picture is seen.",
+      "ref": "s13"
+    }
+  ]
+}

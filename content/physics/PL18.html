@@ -1,0 +1,131 @@
+<!--title: Observer performance, ROC and imaging informatics-->
+<section><h2 id="s5-7-2">Measuring observer performance</h2>
+<p>A binary call compared with a reference standard is a true positive (TP), false positive (FP), true negative (TN) or false negative (FN). Every metric is a ratio of those counts (<a class="xref" href="#x-phy08-t2">Table 18.1</a>), and what each one divides by decides whether it changes with prevalence.</p>
+
+<figure class="tbl" id="x-phy08-t2"><figcaption><b class="cap-label">Table 18.1.</b> <span class="cap-title">Metrics from the 2 × 2 table</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Metric</th><th>Formula</th><th>Depends on prevalence?</th></tr></thead>
+<tbody>
+<tr><td>Sensitivity (true-positive fraction)</td><td>TP/(TP + FN)</td><td>No</td></tr>
+<tr><td>Specificity (true-negative fraction)</td><td>TN/(TN + FP)</td><td>No</td></tr>
+<tr><td>Positive predictive value (PPV)</td><td>TP/(TP + FP)</td><td>Yes, rises with prevalence</td></tr>
+<tr><td>Negative predictive value (NPV)</td><td>TN/(TN + FN)</td><td>Yes, falls with prevalence</td></tr>
+<tr><td>Accuracy</td><td>(TP + TN)/all</td><td>Yes, dominated by the larger group</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>False-positive fraction = 1 − specificity.</p></div>
+</figure>
+
+<h3 id="s5-7-2-pv">Predictive values</h3>
+<p>Fill in the table and count. Screen 10,000 women at 0.5% prevalence (50 cancers) with 90% sensitivity and 90% specificity. There are 45 true positives and 5 false negatives, and 10% of the 9,950 healthy women (995) are false positives. Only 45 of the 1,040 positive calls are cancers, so PPV = 45/1,040 ≈ 4.3%, and NPV = 8,955/8,960 ≈ 99.9%. At 20% prevalence the same test gives PPV = 1,800/2,600 ≈ 69%. The test did not change; the population did.</p>
+
+<h3 id="s5-7-2-sens">Sensitivity, specificity and accuracy</h3>
+<p>Sensitivity and specificity describe the test at one threshold, and they trade against each other. <strong>Accuracy</strong> misleads at low prevalence. In the example it is (45 + 8,955)/10,000 = 90%, while a reader who calls every case negative scores 99.5% and finds no cancer.</p>
+<p class="callout"><strong>What they ask.</strong> Sensitivity and specificity belong to the test and are essentially unchanged by prevalence. PPV rises and NPV falls where disease is more common. High accuracy can hide zero sensitivity.</p>
+
+<h3 id="s5-7-2-cd">Contrast-detail analysis</h3>
+<p>A <strong>contrast-detail phantom</strong> contains disks that shrink in one direction and fade in the other. Observers mark the faintest visible disk at each size, and threshold contrast is plotted against diameter (<a class="xref" href="#x-phy08-d2">Figure 18.1</a>). A lower curve is the better system. For small, quantum-limited objects the curve has a slope of −1 (contrast × diameter is constant) and drops by √(dose ratio) as dose rises, so quadrupling the dose halves the noise and the threshold contrast. For large objects it flattens at a floor set by the eye, the display and anatomical noise.</p>
+<p>The ACR CT and mammography phantoms use simplified versions of this test. Its weakness is that each reader's willingness to say "seen" shifts the threshold, which ROC analysis removes.</p>
+
+<figure class="fig" id="x-phy08-d2"><img src="/physics/img/PHY08-d2.svg" width="760" height="420" alt="Log-log graph of threshold contrast against object diameter with two descending curves for dose D and four times D; a 1 millimetre, 3 percent contrast disk lies between them"><figcaption><b class="cap-label">Figure 18.1.</b> <span class="cap-p"><strong>Contrast-detail curves.</strong> Objects above a curve are visible. The 1 mm, 3% disk lies between the two curves, so it is invisible at dose D but visible at 4D. The curves are illustrative.</span></figcaption></figure>
+
+<h3 id="s5-7-2-roc">ROC analysis</h3>
+<p>Reader confidence forms two overlapping distributions, one for normal and one for diseased cases (<a class="xref" href="#x-phy08-d3">Figure 18.2</a>). Cases above the reader's threshold are called positive. A strict threshold gives few false positives and modest sensitivity, and a lax one finds nearly all disease with many false positives. Plotting true-positive fraction against false-positive fraction for every threshold traces the <strong>receiver operating characteristic (ROC) curve</strong>. In reader studies, each boundary of a confidence rating scale gives one point.</p>
+
+<figure class="fig" id="x-phy08-d3"><img src="/physics/img/PHY08-d3.svg" width="880" height="420" alt="Left, overlapping normal and diseased score distributions with three thresholds A, B and C; right, the ROC curve with the three operating points, a better curve above it and the chance diagonal"><figcaption><b class="cap-label">Figure 18.2.</b> <span class="cap-p"><strong>From thresholds to an ROC curve.</strong> Thresholds A (strict), B and C (lax) are three operating points on the same curve.</span></figcaption></figure>
+
+<p>The <strong>area under the curve (AUC)</strong> summarizes all thresholds: 1.0 is perfect and 0.5 is chance. It equals the probability that a random diseased case is rated higher than a random normal case. Because it is independent of threshold and prevalence, AUC is the standard for comparing displays, reconstructions or readers, usually in multireader, multicase studies, since readers vary more than systems. When lesions must also be located, localization methods such as free-response ROC (FROC) are used, typically for CAD and AI.</p>
+<p class="callout"><strong>What they ask.</strong> Changing the threshold moves along the ROC curve: a reader who recalls more borderline cases raises both her true-positive and false-positive fractions, and her AUC is unchanged. Only a better system or reader moves the whole curve up and left and raises AUC.</p>
+</section>
+
+<section><h2 id="s5-8">Informatics</h2>
+<p>Informatics questions are vocabulary questions: which standard does what, and bits against bytes. None of it is difficult and all of it is forgettable.</p>
+
+<h3 id="s5-8-1">Basic computer terminology</h3>
+<p>A <strong>bit</strong> is one binary digit, and n bits encode 2<sup>n</sup> values: 8 bits give 256 and 12 bits give 4,096, the CT range of −1,024 to +3,071 HU. A <strong>byte</strong> is 8 bits, and each image pixel usually occupies 2 bytes, so image size is rows × columns × bytes per pixel × images (<a class="xref" href="#x-phy08-t3">Table 18.2</a>). Storage is quoted in bytes (MB, GB, TB, PB, each about 1,000 times the last), but network speed is quoted in <em>bits</em> per second.</p>
+<p>The <strong>CPU</strong> runs general instructions, and the <strong>GPU</strong> runs many simple operations in parallel, which suits rendering, reconstruction and AI. <strong>RAM</strong> is fast working memory lost at power-off. A zero-footprint viewer streams images from a <strong>server</strong> to a browser without installed software.</p>
+
+<figure class="tbl" id="x-phy08-t3"><figcaption><b class="cap-label">Table 18.2.</b> <span class="cap-title">Approximate image sizes (uncompressed, 2 bytes per pixel)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Image</th><th>Matrix</th><th>Size</th></tr></thead>
+<tbody>
+<tr><td>CT slice</td><td>512 × 512</td><td>0.5 MB</td></tr>
+<tr><td>CT study, 2,000 thin slices</td><td>512 × 512 × 2,000</td><td>≈ 1 GB</td></tr>
+<tr><td>Digital chest radiograph</td><td>≈ 3,000 × 3,000</td><td>≈ 18 MB</td></tr>
+<tr><td>Digital mammogram, one view</td><td>≈ 3,300 × 4,100</td><td>≈ 27 MB (four views ≈ 110 MB)</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s5-8-2">Standards and conformance</h3>
+<p>A vendor's <strong>DICOM conformance statement</strong> lists exactly which DICOM services and objects a product supports, so comparing statements before purchase predicts whether two products will talk. "DICOM compatible" on a brochure guarantees little.</p>
+
+<h3 id="s5-8-3">HL7, DICOM and IHE</h3>
+<p><strong>HL7</strong> carries text between hospital systems: version 2 messages such as ADT (admission, discharge, transfer), orders and results, and now <strong>FHIR</strong>, which exposes patients, orders, imaging studies and reports as web resources. <strong>DICOM</strong> defines image objects and the network services that move them. <strong>IHE</strong> (Integrating the Healthcare Enterprise) writes no new standard. Its <em>integration profiles</em> specify how to combine DICOM and HL7 for a workflow (<a class="xref" href="#x-phy08-d4">Figure 18.3</a>).</p>
+
+<figure class="fig" id="x-phy08-d4"><img src="/physics/img/PHY08-d4.svg" width="880" height="470" alt="Block diagram of radiology workflow: HIS or EMR, RIS and reporting system linked by HL7 messages; RIS, modality, PACS archive and workstation linked by DICOM services"><figcaption><b class="cap-label">Figure 18.3.</b> <span class="cap-p"><strong>Radiology data flow.</strong> HL7 (amber) carries registrations, orders and reports, and DICOM (blue) carries the worklist and the images. Modality Performed Procedure Step (MPPS) reports that the exam is complete, and storage commitment confirms the archive holds every image before the modality deletes its copy.</span></figcaption></figure>
+
+<p class="lowyield"><strong>Low-yield, read once.</strong> IHE profiles include Scheduled Workflow, Patient Information Reconciliation, Consistent Presentation of Images, Radiation Exposure Monitoring, Portable Data for Imaging (patient CDs), cross-enterprise sharing (XDS-I.b) and AI Results.</p>
+
+<h4 id="s5-8-3-mwl">Modality worklist</h4>
+<p>With <strong>DICOM Modality Worklist</strong> the scanner queries the RIS (a C-FIND) and downloads the scheduled patient's name, ID, birth date, accession number and procedure. Picking from a list instead of typing prevents misspelled names and wrong IDs, the main cause of studies that fail to match their orders or hang under the wrong patient.</p>
+
+<h4 id="s5-8-3-dicom">DICOM components and terminology</h4>
+<p>DICOM organizes data as Patient → Study → Series → Instance. Each image is an <strong>information object</strong>: a header of <strong>attributes</strong>, each with a (group, element) tag such as (0010,0010) Patient's Name, then the pixel data. Studies, series and images carry globally unique identifiers (<strong>UIDs</strong>). A <strong>service–object pair (SOP) class</strong> joins an object type with a service, such as CT Image Storage.</p>
+<p>Two devices open an <strong>association</strong> and agree on a <strong>transfer syntax</strong> (byte order, compression). The requester is the <strong>service class user (SCU)</strong> and the responder is the <strong>service class provider (SCP)</strong>, so a scanner pushing images is the storage SCU and the PACS is the storage SCP. The core services are C-ECHO (verify), C-STORE (send), C-FIND (query) and C-MOVE or C-GET (retrieve). <strong>DICOMweb</strong> does the same over HTTPS.</p>
+<p>Non-image objects include presentation states (saved windows and annotations), key-image notes and structured reports. The <strong>Radiation Dose Structured Report</strong> records CTDI<sub>vol</sub> and DLP per irradiation event and feeds the ACR Dose Index Registry.</p>
+
+<h3 id="s5-8-4">PACS, RIS and HIS</h3>
+<p>The <strong>HIS</strong> handles hospital-wide registration, admission and billing. The <strong>RIS</strong> manages radiology orders, scheduling, accession numbers, exam tracking and reports. <strong>PACS</strong> receives, archives and distributes images to reading workstations. The accession number links the RIS order to the PACS images.</p>
+<p>A <strong>vendor-neutral archive (VNA)</strong> keeps enterprise images in standard DICOM independent of any viewer, which eases vendor changes. <strong>Hanging protocols</strong> lay out studies automatically from DICOM header values, so they need consistent series descriptions.</p>
+
+<h3 id="s5-8-5">Electronic medical record</h3>
+<p>Imaging orders start in the <strong>EMR</strong>, often with decision support. Since the 21st Century Cures Act information-blocking rules took effect in April 2021, reports generally reach patient portals without deliberate delay, so patients often read them before their clinician does.</p>
+
+<h3 id="s5-8-6">Networks and image exchange</h3>
+<p>A <strong>LAN</strong> links devices within a site, a <strong>WAN</strong> links sites, and a <strong>VPN</strong> builds an encrypted tunnel over the internet for teleradiology. <strong>Bandwidth</strong> is a link's maximum rate in bits per second, <strong>latency</strong> is the delay before data arrive, and <strong>throughput</strong> is the rate actually achieved, which is always lower.</p>
+<p>A 1 GB CT study is 8 gigabits, so it needs at least 80 s at 100 Mb/s and 8 s at 1 Gb/s. Forgetting the factor of 8 between bytes and bits is the classic error. Prefetching priors hides these delays.</p>
+
+<h3 id="s5-8-7">Storage</h3>
+<p>Archive growth is studies per year times average study size. Retention follows state law and some federal rules. MQSA requires mammograms and reports to be kept at least 5 years, or at least 10 years if the patient has no later mammogram at the facility, or longer if state law says so.</p>
+<p><strong>RAID</strong> spreads data across disks so that a failed disk loses nothing (RAID 1 mirrors, RAID 5 survives one failure and RAID 6 two). It also copies deletions, corruption and ransomware faithfully, so it is not a backup. <strong>Disaster recovery</strong> needs a geographically separate copy and a tested restore, and <strong>business continuity</strong> plans keep the department reading during downtime.</p>
+
+<h4 id="s5-8-7-compression">Lossy and lossless compression</h4>
+<p><strong>Lossless</strong> compression restores every pixel exactly but reaches only about 2:1 to 3:1 on medical images, since noise does not compress. It may always be used. <strong>Lossy</strong> compression (JPEG, JPEG 2000) discards information to reach 10:1 or more, and when pushed it causes blocking, blurring and edge ringing. The ACR accepts <em>diagnostically acceptable irreversible compression</em> chosen by the responsible physician for each type of study, using DICOM-standard methods, with the viewer showing that lossy compression was applied. Recompressing with another lossy scheme during migration compounds the loss.</p>
+<p>Mammography is the tested exception. Lossy-compressed digital mammograms may not be used for final interpretation or kept as the retained original, because only lossless compression preserves an "original" under MQSA. Lossy priors may be used for comparison.</p>
+<p class="callout"><strong>What they ask.</strong> Lossless compression (about 2–3:1) is always acceptable. Lossy compression is the responsible physician's decision for each type of study, and it is never acceptable for interpreting or retaining mammograms.</p>
+
+<h3 id="s5-8-8">Security and privacy</h3>
+<p>HIPAA <strong>de-identification</strong> uses expert determination or <em>safe harbor</em>, which removes 18 identifier types. They include names, geography smaller than a state (the first three ZIP digits may stay if that area has over 20,000 people), all date elements except year, ages over 89, record and device numbers, and full-face photographs and comparable images.</p>
+<p>In images, identifiers hide in header and private tags, UIDs, text burned into pixels (ultrasound, screen captures) and the face itself, which can be rendered from head CT or MR. DICOM Part 15 profiles clean the header, but burned-in text and faces need separate review or defacing.</p>
+<p class="callout"><strong>What they ask.</strong> Safe harbor removes 18 identifier types, including full-face images, so check burned-in text and facial reconstructions, not only the header.</p>
+<p><strong>Encryption</strong> protects data at rest and in transit (TLS, VPN), and loss of properly encrypted data is not a reportable breach. <strong>Firewalls</strong> filter traffic by address, port and protocol to wall modalities and PACS off from the internet. Add individual logins, role-based access, audit logs, multifactor authentication and patching.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A breach of unsecured information must be reported to each patient without unreasonable delay and within 60 days of discovery, to HHS at the same time if 500 or more people are affected, and to prominent media in a state as well if more than 500 of its residents are affected. Encryption is still "addressable" under the Security Rule.</p>
+
+<h4 id="s5-8-8-hipaa">Research, HIPAA and IRBs</h4>
+<p>Protected health information may be used for research with patient authorization, with a waiver approved by an <strong>institutional review board (IRB)</strong> or privacy board, as de-identified data, or as a <strong>limited data set</strong> (direct identifiers removed, dates and ZIP code kept) under a data use agreement. The revised Common Rule (45 CFR 46) sets IRB oversight of human-subjects research.</p>
+<p>A retrospective image study is research and needs an IRB determination (often exemption or waiver of consent), not the investigator's own judgment. Quality improvement aimed only at local care, such as auditing display QC, usually is not research, but if it seeks generalizable knowledge or will be published as such, ask the IRB first. A QI project picks one measurable target, records a baseline, changes one thing and remeasures (plan–do–study–act). Sending images to an outside AI or cloud vendor requires a business associate agreement or properly de-identified data.</p>
+</section>
+
+<section><h2 id="pl18-key">If you remember nothing else</h2>
+<ul>
+<li>Sensitivity and specificity ignore prevalence, PPV and NPV do not, and accuracy can be high with zero sensitivity.</li>
+<li>A lower contrast-detail curve is better, and four times the dose halves the threshold contrast for small objects.</li>
+<li>Changing the threshold moves along the ROC curve, and AUC (0.5 chance, 1.0 perfect) compares systems.</li>
+<li>HL7 and FHIR carry text, DICOM carries images and services, IHE profiles combine them, and modality worklist prevents demographic errors.</li>
+<li>Bandwidth is in bits per second, so 1 GB needs at least 80 s at 100 Mb/s.</li>
+<li>RAID is not a backup, and mammograms are kept at least 5 years (10 if there is no later mammogram) with no lossy compression.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl18-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapters 4–5.</li>
+<li>Litmanovich DE, Tack DM, Shahrzad M, Bankier AA. Dose reduction in cardiothoracic CT: review of currently available methods. RadioGraphics 2014;34(6):1469–1489. doi:10.1148/rg.346140084</li>
+<li>Metz CE. Basic principles of ROC analysis. Semin Nucl Med 1978;8(4):283–298. doi:10.1016/S0001-2998(78)80014-2</li>
+<li>Integrating the Healthcare Enterprise. IHE Radiology Technical Framework and integration profiles. https://www.ihe.net/resources/technical_frameworks/#radiology</li>
+<li>HL7 International. FHIR (Fast Healthcare Interoperability Resources) specification. https://hl7.org/fhir/</li>
+<li>National Electrical Manufacturers Association. Digital Imaging and Communications in Medicine (DICOM) Standard, current edition, including PS3.15 Annex E (attribute confidentiality profiles). https://www.dicomstandard.org/current</li>
+<li>American College of Radiology, AAPM, SIIM. ACR–AAPM–SIIM Technical Standard for Electronic Practice of Medical Imaging (revised 2022). https://gravitas.acr.org/PPTS/GetDocumentView?docId=136</li>
+<li>Office of the National Coordinator for Health IT. 21st Century Cures Act: interoperability, information blocking, and the ONC Health IT Certification Program (final rule). Federal Register 2020;85:25642; 45 CFR Part 171. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-D/part-171</li>
+<li>U.S. Food and Drug Administration. Mammography Quality Standards Act final rule. Federal Register 2023;88(47):15126–15171 (10 March 2023); 21 CFR 900.12(c)(4). https://www.ecfr.gov/current/title-21/section-900.12</li>
+<li>U.S. Department of Health and Human Services. HIPAA Privacy Rule, 45 CFR 164.508, 164.512(i) and 164.514 (de-identification, limited data sets, research). https://www.ecfr.gov/current/title-45/section-164.514</li>
+<li>U.S. Department of Health and Human Services. Breach notification for unsecured protected health information, 45 CFR 164.400–164.414. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-D</li>
+<li>U.S. Department of Health and Human Services, Office for Civil Rights. HIPAA Security Rule to strengthen the cybersecurity of electronic protected health information (proposed rule). Federal Register, 6 January 2025. https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives</li>
+<li>U.S. Department of Health and Human Services. Protection of Human Subjects (revised Common Rule), 45 CFR 46, Subpart A; final rule 82 FR 7149 (19 January 2017), general compliance date 21 January 2019. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46</li>
+</ol></section>

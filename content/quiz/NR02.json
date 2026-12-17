@@ -1,0 +1,108 @@
+{
+  "slot": "NR02",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 71-year-old man is brought in 60 minutes after sudden onset of right hemiparesis and expressive aphasia. Axial non-contrast head CT is shown. What does the arrow indicate?",
+      "image": { "src": "7905153/SMJ-61-230-g001.webp", "crop": [0, 0, 0.487, 1], "alt": "Axial non-contrast CT of the brain at the level of the basal cisterns" },
+      "options": ["Thrombus in the M1 segment of the left MCA", "Calcified atheroma of the left MCA", "Subarachnoid blood in the left Sylvian cistern", "Beam-hardening artifact from the sphenoid ridge", "Thrombus in the left posterior cerebral artery"],
+      "answer": 0,
+      "explain": "A linear hyperdensity following the horizontal course of the left M1 segment in a patient with an acute left hemispheric syndrome is the hyperdense MCA sign, i.e. fresh occlusive thrombus. It is one of the earliest stroke signs and can appear before any parenchymal change. Calcified atheroma is far denser (near bone attenuation, persisting on bone window) and usually curvilinear at the vessel wall, rather than filling the lumen.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 64-year-old woman presents with acute left face and arm weakness. Axial non-contrast head CT is shown. The arrowed finding most likely represents thrombus in which vessel?",
+      "image": { "src": "7905153/SMJ-61-230-g002.webp", "crop": [0, 0, 0.43, 1], "alt": "Axial non-contrast CT of the brain at the level of the Sylvian fissures" },
+      "options": ["M2 branch of the right MCA", "M1 segment of the right MCA", "A2 segment of the right ACA", "P2 segment of the right PCA", "Supraclinoid right ICA"],
+      "answer": 0,
+      "explain": "A punctate hyperdensity within the Sylvian fissure is the MCA 'dot' sign: thrombus in an M2 (or M3) branch beyond the MCA bifurcation, seen in cross-section as it runs in the fissure. An M1 thrombus instead appears as a linear hyperdensity along the horizontal segment medial to the fissure, near the suprasellar cistern.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 68-year-old man with atrial fibrillation develops sudden left homonymous hemianopia. Axial non-contrast head CT is shown. Which vessel is most likely occluded?",
+      "image": { "src": "7905153/SMJ-61-230-g005.webp", "crop": null, "alt": "Axial non-contrast CT of the brain at the level of the midbrain" },
+      "options": ["Right posterior cerebral artery", "Right middle cerebral artery", "Basilar artery", "Right superior cerebellar artery", "Right anterior choroidal artery"],
+      "answer": 0,
+      "explain": "The arrow marks a hyperdense P2 segment of the right PCA as it wraps around the midbrain, denser than the normal left PCA (arrowhead); there is also early loss of gray-white differentiation in the right occipital and posterior temporal lobes, matching the visual field deficit. The hyperdense vessel sign is not limited to the MCA, and comparing with the contralateral vessel is the key to spotting it in less familiar locations.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old woman taking oral contraceptives has a 3-day history of worsening severe headache and a seizure. Axial non-contrast head CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7905153/SMJ-61-230-g008.webp", "crop": [0, 0, 0.29, 1], "alt": "Axial non-contrast CT of the brain at the vertex" },
+      "options": ["Superior sagittal sinus and cortical vein thrombosis", "Acute interhemispheric subdural hematoma", "Aneurysmal subarachnoid hemorrhage", "Calcification of the falx cerebri", "Diffuse leptomeningeal carcinomatosis"],
+      "answer": 0,
+      "explain": "The superior sagittal sinus (arrow) and frontal cortical veins (arrowheads) are hyperdense, the venous counterpart of the hyperdense vessel sign (dense 'cord' sign) in cerebral venous thrombosis. The superior sagittal sinus is the most commonly involved sinus. Interhemispheric subdural blood would be a crescent along the falx extending anteriorly and posteriorly, not tubular density within the sinus and cortical veins.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 27-year-old postpartum woman presents with severe headache and vomiting. Axial non-contrast head CT is shown. What is the next best step?",
+      "image": { "src": "7905153/SMJ-61-230-g009.webp", "crop": [0, 0, 0.31, 1], "alt": "Axial non-contrast CT of the brain through the posterior fossa" },
+      "options": ["CT or MR venography", "Lumbar puncture", "CT angiography of the neck", "Repeat non-contrast CT in 24 hours", "Conventional catheter angiography"],
+      "answer": 0,
+      "explain": "The right transverse sinus is hyperdense (arrow), raising concern for transverse sinus thrombosis. The diagnosis should be confirmed noninvasively with CT or MR venography, which show a filling defect or absent flow; delayed diagnosis is linked to poor outcome. Lumbar puncture does not confirm the diagnosis, and catheter angiography is reserved for equivocal cases or intervention.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 82-year-old woman with dizziness has an apparent hyperdense right MCA on a narrow-window non-contrast head CT. The same image viewed at bone window is shown. What is the most likely explanation for the hyperdensity?",
+      "image": { "src": "7905153/SMJ-61-230-g012.webp", "crop": [0.672, 0, 1, 1], "alt": "Axial non-contrast CT of the head displayed at bone window" },
+      "options": ["Vascular calcification", "Acute occlusive thrombus", "Beam-hardening artifact", "Elevated hematocrit", "Partial volume averaging"],
+      "answer": 0,
+      "explain": "A focus that stays bright on a bone window has attenuation close to bone, which is calcification, not thrombus; it is also curvilinear and at the vessel periphery. An acute thrombus measures only about 50-60 HU and disappears into the background at bone window. Checking the hyperdense vessel on standard and bone windows is the simple way to exclude this mimic.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 59-year-old man with headache and a ruddy complexion has the axial non-contrast head CT shown. Lumbar puncture shows no xanthochromia. Which underlying condition best explains the CT appearance?",
+      "image": { "src": "7905153/SMJ-61-230-g016.webp", "crop": [0, 0, 0.505, 1], "alt": "Axial non-contrast CT of the brain at the level of the lateral ventricles" },
+      "options": ["Polycythemia vera", "Bacterial meningitis", "Iron deficiency anemia", "Ruptured cerebral aneurysm", "Prior intrathecal contrast"],
+      "answer": 0,
+      "explain": "Diffuse symmetric sulcal hyperdensity without true blood in the CSF is pseudosubarachnoid hemorrhage. In polycythemia the raised hematocrit increases the attenuation of all intravascular blood (attenuation rises linearly with hematocrit), so cortical vessels in the sulci look dense. Anemia does the opposite and makes vessels and sinuses look hypodense.",
+      "ref": "s10"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 74-year-old man presents 2 hours after onset of left hemiparesis. On a non-contrast head CT viewed at a standard brain window, a possible hyperdense right MCA is equivocal. Which display change best increases conspicuity of the hyperdense vessel and early ischemic change?",
+      "options": ["Narrow the window width to about 30 HU", "Widen the window width to about 400 HU", "Raise the window level to about 80 HU", "Reconstruct with a bone (sharp) kernel", "Review at bone window settings"],
+      "answer": 0,
+      "explain": "A narrow 'stroke window' (width around 30 HU centered near gray matter attenuation) stretches the small density differences between thrombus, normal blood, and ischemic brain across the gray scale, making the hyperdense vessel and loss of gray-white differentiation more conspicuous. Wider windows compress these differences. Standard and narrow windows should both be reviewed on every non-contrast head CT.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old woman has an acute left MCA syndrome. A non-contrast head CT shows no hyperdense vessel sign. How should this negative finding be interpreted?",
+      "options": ["It does not exclude a proximal arterial occlusion", "It reliably excludes an M1 occlusion", "It indicates the stroke is more than 24 hours old", "It indicates a hemorrhagic rather than ischemic stroke", "It means the occlusion has already recanalized"],
+      "answer": 0,
+      "explain": "The hyperdense vessel sign is highly specific but only moderately sensitive for arterial occlusion, so its presence is a strong clue while its absence proves little. Vascular imaging (CTA) is still needed to identify a large vessel occlusion. Its absence does not date the stroke or imply recanalization.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 55-year-old man with known polycythemia vera presents with headache. Non-contrast CT shows hyperdense dural venous sinuses. Which feature favors hyperviscous blood from polycythemia rather than dural sinus thrombosis?",
+      "options": ["Symmetric homogeneous density in nearly all sinuses", "Focal density confined to one transverse sinus", "Adjacent parenchymal edema with hemorrhage", "Hyperdense cortical veins over one convexity", "Sinus denser than the arteries on the same slice"],
+      "answer": 0,
+      "explain": "Raised hematocrit increases the density of all circulating blood, so the sinuses, veins, and arteries become uniformly and symmetrically dense. Thrombosis is focal: one sinus or segment denser than the rest, sometimes with cortical vein involvement or venous infarct. Because polycythemia itself predisposes to venous thrombosis, doubtful cases need CT or MR venography.",
+      "ref": "s10"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 70-year-old man with vertigo has an axial non-contrast head CT on which the basilar artery looks hyperdense. Sagittal reformats show the density only where the artery lies against the thick clivus and petrous bones. What is the most likely cause?",
+      "options": ["Beam-hardening artifact", "Basilar artery thrombosis", "Basilar artery calcification", "Elevated hematocrit", "Prepontine subarachnoid blood"],
+      "answer": 0,
+      "explain": "Beam hardening from dense skull base bone raises the measured attenuation of adjacent structures, so the vertebrobasilar arteries and the posterior sinuses can falsely look hyperdense. Density that tracks the adjacent bone on reformats and is not intrinsic to the vessel favors artifact. True basilar thrombosis would show density along the vessel regardless of its relationship to the bone and requires CTA confirmation.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 45-year-old woman with fever, confusion, and seizures has a non-contrast head CT showing hypodensity of the right medial temporal lobe; the adjacent right MCA appears dense. MRI later shows no infarct. What best explains the apparent hyperdense MCA?",
+      "options": ["Contrast with the adjacent hypoattenuating brain", "Occlusive thrombus in the right MCA", "Calcified atheroma of the right MCA", "Beam-hardening artifact from the skull base", "Partial volume averaging from head tilt"],
+      "answer": 0,
+      "explain": "A normal artery looks relatively dense when it runs next to hypoattenuating parenchyma, such as edematous temporal lobe in herpes or limbic encephalitis, producing a false-positive hyperdense MCA sign. Compare the vessel with the contralateral MCA and with normal brain, not with the abnormal tissue next to it. The medial temporal and limbic distribution of the hypodensity, sparing the lateral MCA territory, also argues against MCA infarction.",
+      "ref": "s8"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  { "file": "PHY36-p1", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 41, "figure": "Off-Peak Artifact slide", "panels": "a and b", "crop": [0.008, 0.222, 0.622, 0.762], "note": "Tl-201 myocardial slices acquired off peak and after correct peaking" },
+  { "file": "PHY36-p2", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 40, "figure": "Star Pattern Artifact slide", "panels": "all", "crop": [0.020, 0.195, 0.506, 0.795], "note": "six-pointed star from septal penetration on post-therapy I-131 whole-body images" },
+  { "file": "PHY36-p3", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 44, "figure": "PMT Malfunction slide", "panels": "a and b", "crop": [0.143, 0.135, 0.857, 0.572], "note": "decoupled PMT on a flood and on an off-peak flood" },
+  { "file": "PHY36-p4", "pdf": "triche-et-al-2019-recognizing-and-minimizing-artifacts-at-ct-mri-us-and-molecular-imaging - slides.pdf", "page": 43, "figure": "Nonlinearity Artifact slide", "panels": "a and b", "crop": [0.082, 0.108, 0.903, 0.580], "note": "bowed bars on a four-quadrant bar phantom, corrected by a new linearity map" }
+]

@@ -1,0 +1,6 @@
+[
+  { "file": "PHY25-p1", "pdf": "fetzer-et-al-2023-us-quantification-of-liver-fat-past-present-and-future.pdf", "page": 7, "figure": "Figure 6", "panels": "C and D", "crop": [0.056, 0.3295, 0.484, 0.489], "note": "normal liver vs steatotic liver: increased backscatter makes the fatty liver hyperechoic" },
+  { "file": "PHY25-p2", "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf", "page": 7, "figure": "Figure 5", "panels": "a and b", "crop": [0.265, 0.125, 0.885, 0.377], "note": "speckle in liver without and with speckle reduction imaging" },
+  { "file": "PHY25-p3", "pdf": "baad-et-al-2017-clinical-significance-of-us-artifacts.pdf", "page": 15, "figure": "Figure 14", "panels": "b and c", "crop": [0.265, 0.289, 0.885, 0.539], "note": "posterior enhancement behind gallbladder and clean shadow behind a stone" },
+  { "file": "PHY25-p4", "pdf": "fetzer-et-al-2023-us-quantification-of-liver-fat-past-present-and-future.pdf", "page": 7, "figure": "Figure 7", "panels": "C and D", "crop": [0.515, 0.3295, 0.945, 0.489], "note": "far-field darkening from increased attenuation in steatosis" }
+]

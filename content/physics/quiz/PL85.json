@@ -1,0 +1,230 @@
+{
+ "slot": "PL85",
+ "questions": [
+  {
+   "id": "PHY38-010",
+   "kind": "concept",
+   "topic": "Cardiac PET Tracers",
+   "stem": "A cardiology practice without an on-site cyclotron wants PET myocardial perfusion imaging with treadmill exercise stress. Which tracer fits?",
+   "options": [
+    "Rb-82 chloride",
+    "N-13 ammonia",
+    "F-18 flurpiridaz",
+    "F-18 FDG"
+   ],
+   "answer": 2,
+   "explain": "F-18 flurpiridaz has a long enough half-life to be delivered as a unit dose and to allow exercise. Rb-82 (75 s) requires pharmacologic stress, N-13 ammonia (10 min) needs an on-site cyclotron, and FDG measures glucose use, not perfusion.",
+   "ref": "s14-2-3-1"
+  },
+  {
+   "id": "PHY38-011",
+   "kind": "concept",
+   "topic": "Amyloid PET",
+   "stem": "Which appearance indicates a positive (abnormal) florbetapir amyloid PET scan?",
+   "options": [
+    "Reduced uptake in the temporoparietal cortex",
+    "Cortical uptake that blurs the gray–white matter border",
+    "White-matter uptake with a sharp gray–white border",
+    "Hypometabolism confined to the posterior cingulate"
+   ],
+   "answer": 1,
+   "explain": "Amyloid agents bind cortical plaque, so a positive scan shows cortical activity that erases the normal gray–white contrast. A sharp border with white-matter uptake is the normal (negative) pattern. Temporoparietal and posterior cingulate hypometabolism are FDG findings.",
+   "ref": "s14-2-3-1"
+  },
+  {
+   "id": "PHY38-012",
+   "kind": "scenario",
+   "topic": "Attenuation Correction",
+   "stem": "FDG PET/CT shows a focal hot area beside a right hip prosthesis on the attenuation-corrected images. What is the best next step to decide whether the uptake is real?",
+   "options": [
+    "Check the non-attenuation-corrected PET images",
+    "Recalculate the SUV normalized to lean body mass",
+    "Reconstruct the PET with more OSEM iterations",
+    "Repeat the CT with a lower tube current"
+   ],
+   "answer": 0,
+   "explain": "Metal raises CT numbers, so the attenuation map is too high and the PET is overcorrected next to the prosthesis. Real uptake persists on the NAC images while the artifact does not. Changing the SUV normalization or iterations does not address the cause.",
+   "ref": "s14-2-3-2"
+  },
+  {
+   "id": "PHY38-013",
+   "kind": "calculation",
+   "topic": "SUV",
+   "stem": "A 74 kg patient receives 296 MBq of FDG. A lesion measures 18 kBq/mL, decay-corrected to the time of injection. What is its SUV?",
+   "options": [
+    "4.5",
+    "0.22",
+    "9.0",
+    "18"
+   ],
+   "answer": 0,
+   "explain": "Injected activity per gram is 296,000 kBq ÷ 74,000 g = 4.0 kBq/g, so SUV = 18 ÷ 4.0 = 4.5. 0.22 inverts the ratio, 9.0 is what a doubled weight would give, and 18 is the raw concentration.",
+   "ref": "s14-2-3-3"
+  },
+  {
+   "id": "PHY38-014",
+   "kind": "calculation",
+   "topic": "SUV Weight Error",
+   "stem": "A technologist enters 60 kg for a patient who weighs 90 kg. The scanner reports a lesion SUVmax of 4.0. What is the correct SUVmax?",
+   "options": [
+    "2.7",
+    "4.0",
+    "6.0",
+    "9.0"
+   ],
+   "answer": 2,
+   "explain": "SUV is proportional to the body weight used, so the correct value is 4.0 × 90/60 = 6.0. An entered weight that is too low makes the dose per gram look too high and the SUV too low. 2.7 applies the correction in the wrong direction.",
+   "ref": "s14-2-3-3"
+  },
+  {
+   "id": "PHY38-015",
+   "kind": "pitfall",
+   "topic": "SUV and Extravasation",
+   "stem": "Much of an FDG dose infiltrates at the antecubital injection site. How are SUVs in the liver and tumours affected?",
+   "options": [
+    "Falsely low, because less tracer reaches the circulation than was assumed",
+    "Falsely high, because the arm activity is added to the injected activity",
+    "Unchanged, because SUV is a ratio of two concentrations",
+    "Unchanged, because the scanner decay-corrects the injected activity"
+   ],
+   "answer": 0,
+   "explain": "The SUV denominator assumes the full injected activity entered the circulation. Tracer trapped in the arm never reaches tissue, so every SUV is underestimated. Decay correction does not account for tracer that stays at the injection site.",
+   "ref": "s14-2-3-3"
+  },
+  {
+   "id": "PHY38-016",
+   "kind": "scenario",
+   "topic": "Partial-Volume Effect",
+   "stem": "An 8 mm lung nodule has a true SUV of 8. It is imaged on a PET system whose effective resolution is 6 mm FWHM. About what SUVmax will be measured?",
+   "options": [
+    "About 1",
+    "About 7",
+    "About 8",
+    "About 4"
+   ],
+   "answer": 3,
+   "explain": "The nodule is only about 1.3 times the FWHM, so blurring spreads its counts and the peak recovers only about half its true value. Full recovery needs a lesion two to three times the FWHM. This is why small lesions can look falsely benign by SUV.",
+   "ref": "s14-3-1"
+  },
+  {
+   "id": "PHY38-017",
+   "kind": "calculation",
+   "topic": "Gamma Camera Resolution",
+   "stem": "A gamma camera has intrinsic resolution 4 mm FWHM. At the depth of a lesion the collimator resolution is 7.5 mm FWHM. What is the approximate system resolution?",
+   "options": [
+    "3.5 mm",
+    "7.5 mm",
+    "11.5 mm",
+    "8.5 mm"
+   ],
+   "answer": 3,
+   "explain": "Independent blurs add in quadrature: √(4² + 7.5²) = √72 ≈ 8.5 mm. Adding them linearly gives 11.5 mm, and the system can never be sharper than its worst component, which rules out 3.5 and 7.5 mm.",
+   "ref": "s14-3-1"
+  },
+  {
+   "id": "PHY38-018",
+   "kind": "numbers",
+   "topic": "Collimator Sensitivity",
+   "stem": "A parallel-hole collimator is replaced by one of the same length with holes twice the diameter (thin septa). What changes?",
+   "options": [
+    "Sensitivity doubles and collimator blur halves",
+    "Sensitivity rises about fourfold and collimator blur roughly doubles",
+    "Sensitivity doubles with no change in resolution",
+    "Sensitivity rises fourfold and now falls with source distance"
+   ],
+   "answer": 1,
+   "explain": "Collimator sensitivity varies roughly as the square of collimator resolution, so doubling hole diameter gives about four times the counts and twice the blur. Parallel-hole sensitivity in air stays independent of distance. You cannot gain both sensitivity and resolution by changing the holes.",
+   "ref": "s14-3-2"
+  },
+  {
+   "id": "PHY38-019",
+   "kind": "calculation",
+   "topic": "Poisson Noise",
+   "stem": "A planar study is acquired on a 256 × 256 matrix instead of 128 × 128 over the same field, with the same total counts. How does relative noise per pixel change?",
+   "options": [
+    "It halves",
+    "It stays the same",
+    "It doubles",
+    "It quadruples"
+   ],
+   "answer": 2,
+   "explain": "Each pixel now has a quarter of the counts. Relative noise is 1/√N, so it rises by √4 = 2. The total counts are unchanged, but noise depends on counts per pixel.",
+   "ref": "s14-3-3"
+  },
+  {
+   "id": "PHY38-020",
+   "kind": "concept",
+   "topic": "Count Rate and NECR",
+   "stem": "A PET protocol already operates beyond the peak of the scanner's noise-equivalent count rate (NECR) curve. What does adding more activity do?",
+   "options": [
+    "Improves image quality, because true coincidences still rise linearly",
+    "Leaves image quality unchanged, because randoms are fully subtracted",
+    "Improves spatial resolution, because more events are localized",
+    "Worsens image quality and adds dose, because randoms rise with the square of activity"
+   ],
+   "answer": 3,
+   "explain": "Trues rise linearly with activity but randoms rise with its square, so NECR peaks and then falls. Beyond the peak extra activity adds noise and dose. Subtracting randoms removes their mean but not their noise, and count rate does not change spatial resolution.",
+   "ref": "s14-3-4"
+  },
+  {
+   "id": "PHY38-021",
+   "kind": "scenario",
+   "topic": "Improper Energy Peaking",
+   "stem": "After the daily Co-57 flood, the camera is left peaked at 122 keV and a Tc-99m study is acquired. The images are noisy, blurred and low in contrast. What is the cause?",
+   "options": [
+    "The window sits below the photopeak and accepts mostly scatter",
+    "The 140 keV photons penetrate the septa of the low-energy collimator",
+    "The flood source introduced a center-of-rotation error",
+    "Dead-time losses from the flood source left in the room"
+   ],
+   "answer": 0,
+   "explain": "Peaking must match the radionuclide in use. A window centred at 122 keV catches only the lower edge of the 140 keV photopeak and admits many Compton-scattered photons, degrading contrast and resolution. 140 keV photons do not penetrate a low-energy collimator appreciably, and peaking does not affect center of rotation or dead time.",
+   "ref": "s14-3-5-1"
+  },
+  {
+   "id": "PHY38-022",
+   "kind": "scenario",
+   "topic": "Collimator Artifact",
+   "stem": "A post-therapy I-131 whole-body scan shows six spokes radiating from intense uptake in the thyroid bed. What is the best explanation?",
+   "options": [
+    "Patient motion during the whole-body scan",
+    "A cracked scintillation crystal in the detector",
+    "A photomultiplier tube with drifting gain",
+    "Septal penetration by high-energy photons"
+   ],
+   "answer": 3,
+   "explain": "High-energy I-131 photons cross the septa along the hexagonal hole pattern, producing a six-pointed star around very intense foci, even with a high-energy collimator. A cracked crystal gives a sharp cold line and a failing tube a round spot, both fixed in position.",
+   "ref": "s14-3-5-1"
+  },
+  {
+   "id": "PHY38-023",
+   "kind": "scenario",
+   "topic": "Attenuation Artifact in SPECT",
+   "stem": "Tc-99m perfusion SPECT in a woman shows a mild anterior wall defect that is identical at rest and stress, with normal wall motion and thickening on the gated images. What is the most likely explanation?",
+   "options": [
+    "Breast attenuation artifact",
+    "Anterior infarct with scar",
+    "Center-of-rotation error",
+    "Diaphragmatic attenuation"
+   ],
+   "answer": 0,
+   "explain": "Breast tissue attenuates the anterior wall. A fixed defect with normal motion and thickening points to attenuation rather than scar, which would move poorly. Diaphragmatic attenuation affects the inferior wall, typically in men.",
+   "ref": "s14-3-5-2"
+  },
+  {
+   "id": "PHY38-024",
+   "kind": "scenario",
+   "topic": "Respiratory Misregistration",
+   "stem": "FDG PET/CT shows a curved photopenic band just above the right hemidiaphragm, and a liver dome lesion appears to lie in the lung base. What is the cause and remedy?",
+   "options": [
+    "Truncation of the CT field of view; use extended-field CT reconstruction",
+    "Metal overcorrection; review the non-attenuation-corrected images",
+    "High serum glucose; reschedule after a longer fast",
+    "CT–PET breathing mismatch; use shallow-breathing CT or respiratory gating"
+   ],
+   "answer": 3,
+   "explain": "The CT captures one breathing phase while the PET averages many, so the attenuation map is misaligned at the diaphragm, producing a cold band and mislocalizing lesions. Truncation affects the edges of large patients, and glucose lowers uptake globally.",
+   "ref": "s14-3-5-4"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+  "slot": "RS02",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with lymphoma has had six FDG PET/CT scans in two years, and his referring oncologist asks whether he has reached his annual radiation dose limit. Which statement is correct?",
+      "options": [
+        "Dose limits do not apply to medical exposure of patients",
+        "He may not exceed 1 mSv per year",
+        "He may not exceed 20 mSv per year",
+        "He may not exceed 50 mSv per year",
+        "He may not exceed 100 mSv over 5 years"
+      ],
+      "answer": 0,
+      "explain": "Of the three principles of radiation protection, dose limitation is not applied to medical exposure, because the exposure is intended to benefit the patient and a limit could deny needed care. Patient exposure is governed instead by justification (benefit outweighs harm) and optimization (as low as reasonably achievable). Annual limits such as 1 mSv for the public and 20 to 50 mSv for workers apply to other exposure categories.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A mother holds her 3-year-old son still during his Tc-99m MAG3 renal scan. She is not a hospital employee. How is her radiation exposure classified?",
+      "options": [
+        "Medical exposure",
+        "Occupational exposure",
+        "Public exposure",
+        "Emergency exposure"
+      ],
+      "answer": 0,
+      "explain": "Exposure knowingly and willingly accepted by family members or friends who support and comfort a patient (comforters and carers) is classified as medical exposure, not public exposure. It is managed with dose constraints rather than the public dose limit. Occupational exposure applies only to workers exposed as part of their job.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 26-year-old woman who is not pregnant presents with pleuritic chest pain and suspected pulmonary embolism. Her chest radiograph is normal. Considering radiation protection, which imaging study is preferred?",
+      "options": [
+        "Ventilation-perfusion scintigraphy",
+        "CT pulmonary angiography",
+        "FDG PET/CT",
+        "Contrast-enhanced chest MRI",
+        "Catheter pulmonary angiography"
+      ],
+      "answer": 0,
+      "explain": "In a young woman with a normal chest radiograph, a V/Q scan is likely to be diagnostic and avoids the substantial breast dose of CT pulmonary angiography, so it is the justified choice. A normal radiograph predicts few matched defects, so V/Q is reliable in this group. This appropriate-use principle is an application of justification: each exam must give enough benefit to offset its radiation detriment.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 45-year-old woman has a palpable 2-cm thyroid nodule. Her TSH and free T4 are normal. Which is the most appropriate next imaging study?",
+      "options": [
+        "Thyroid ultrasound",
+        "I-123 thyroid scan",
+        "Tc-99m pertechnetate thyroid scan",
+        "FDG PET/CT",
+        "I-131 whole-body scan"
+      ],
+      "answer": 0,
+      "explain": "Radionuclide thyroid scans should not be used to evaluate thyroid nodules in patients with normal thyroid function; ultrasound characterizes the nodule and guides biopsy without ionizing radiation. Scintigraphy is reserved for nodules in a patient with low TSH to look for an autonomously functioning nodule. Ordering a scan here fails the justification principle.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 60-year-old man has just completed an FDG PET/CT for lung cancer staging. Which instruction will most reduce his own absorbed radiation dose?",
+      "options": [
+        "Drink fluids and void frequently",
+        "Avoid voiding for the next 2 hours",
+        "Fast for the rest of the day",
+        "Take potassium iodide tablets",
+        "Rest in a warm, quiet room"
+      ],
+      "answer": 0,
+      "explain": "FDG is excreted by the kidneys, so hydration and frequent voiding shorten the residence time of activity in the bladder and lower the bladder wall dose, the critical organ for FDG. Holding urine does the opposite. Potassium iodide blocks thyroid uptake of radioiodine and has no effect on FDG, and fasting and keeping warm are preparation measures that improve image quality by limiting muscle and brown fat uptake, not ways to lower dose after the scan.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A national survey of administered activities for a nuclear medicine procedure is collected from many hospitals to set a diagnostic reference level. Which point of the distribution is conventionally used?",
+      "options": [
+        "25th percentile",
+        "50th percentile",
+        "75th percentile",
+        "95th percentile"
+      ],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Diagnostic reference levels are typically set at the 75th percentile of the dose distribution in a country or region, so that facilities in the upper quartile are flagged for review. A DRL is a tool of optimization and should be updated as practice changes. It is not a limit or a target for individual patients.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "An audit shows that a hospital's typical administered activity for Tc-99m MDP bone scans is above the national diagnostic reference level. What is the most appropriate response?",
+      "options": [
+        "Investigate the reason and review the protocol",
+        "Report a regulatory violation subject to sanction",
+        "Stop bone scans until an inspection is completed",
+        "Notify every scanned patient of an overexposure",
+        "Take no action, since reference levels apply only to CT"
+      ],
+      "answer": 0,
+      "explain": "A DRL is non-regulatory: exceeding it triggers investigation of the reason and, if appropriate, optimization of the protocol, not legal sanctions. Exceeding a DRL does not automatically mean the exam was performed inadequately, and meeting it does not guarantee good practice. Regulatory dose limits, which carry sanctions, apply to occupational and public exposure, not to patients.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old man is released home after I-131 ablation for thyroid cancer, and his wife will care for him during the following days. What is the recommended dose constraint for an adult relative caring for him?",
+      "options": [
+        "1 mSv per episode",
+        "5 mSv per episode",
+        "20 mSv per episode",
+        "50 mSv per episode"
+      ],
+      "answer": 1,
+      "fixed": true,
+      "explain": "For adult relatives and carers who knowingly help a patient after radioiodine therapy, a dose constraint of 5 mSv per episode is used. Members of the public, by contrast, are held to the 1 mSv per year dose limit. Written instructions on distance, time, and hygiene are given to the patient so caregivers and the public stay within these values.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "After I-131 therapy, an outpatient takes a long bus ride home, sitting next to an unrelated passenger. What is the annual effective dose limit for a member of the public such as this passenger?",
+      "options": [
+        "0.1 mSv",
+        "1 mSv",
+        "5 mSv",
+        "20 mSv",
+        "50 mSv"
+      ],
+      "answer": 1,
+      "fixed": true,
+      "explain": "The dose limit for members of the public is 1 mSv per year from regulated sources, excluding medical and natural background exposure. Prolonged close contact with a recently treated patient can deliver several mSv, which is why release criteria, patient instructions, and avoiding public transport or crowding are emphasized. The 5 mSv figure is the per-episode constraint for consenting caregivers, not the public limit.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 32-year-old woman scheduled for I-131 ablation after thyroidectomy has a positive pregnancy test. Why does this radiopharmaceutical pose a greater fetal risk than most diagnostic Tc-99m agents?",
+      "options": [
+        "It crosses the placenta and irradiates the fetus internally",
+        "It acts only as an external source to the fetus",
+        "It is cleared mainly through bile into the bowel",
+        "It emits positrons with high-energy annihilation photons",
+        "It is retained in the maternal bladder for days"
+      ],
+      "answer": 0,
+      "explain": "Radioiodine crosses the placenta, so the fetus is irradiated by activity within its own tissues, including the fetal thyroid once it begins concentrating iodine, and the benefit must be weighed very carefully against fetal risk. Agents that do not cross the placenta irradiate the fetus only from maternal tissues, as an external source, and the fetal dose is usually small compared with the risk of not doing the study.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 30-year-old woman at 20 weeks of gestation needs a perfusion lung scan for suspected pulmonary embolism. Which measure most reduces the fetal radiation dose after injection?",
+      "options": [
+        "Maternal hydration with frequent voiding",
+        "Prone positioning during imaging",
+        "Lead apron over the abdomen during imaging",
+        "Administering potassium iodide",
+        "Delaying imaging for 24 hours"
+      ],
+      "answer": 0,
+      "explain": "For radiopharmaceuticals excreted in the urine that do not cross the placenta, the main fetal dose comes from activity in nearby maternal organs, especially the bladder, so hydration and frequent voiding significantly reduce fetal dose. Shielding during imaging does little because the source is inside the mother. Potassium iodide is relevant only for free radioiodine.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 28-year-old woman learns she was 10 weeks pregnant when she underwent a diagnostic nuclear medicine study. Below what fetal dose should radiation exposure not be considered a reason to terminate the pregnancy?",
+      "options": [
+        "1 mGy",
+        "10 mGy",
+        "50 mGy",
+        "100 mGy",
+        "500 mGy"
+      ],
+      "answer": 3,
+      "fixed": true,
+      "explain": "Fetal doses below 100 mGy should not be considered a reason to terminate a pregnancy, and diagnostic procedures almost always deliver far less. Above 100 mGy, deterministic effects depend on dose and gestational age, with reduced IQ most likely after exposure at 8 to 25 weeks. The risk of childhood cancer is thought to be similar to that after childhood exposure.",
+      "ref": "s10"
+    }
+  ]
+}

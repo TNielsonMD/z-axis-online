@@ -1,0 +1,4 @@
+[
+  { "file": "PHY29-p1", "pdf": "cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.pdf", "page": 23, "figure": "Figure 22", "panels": "a to f", "crop": [0.125, 0.062, 0.885, 0.674], "note": "iron-overloaded liver darkens progressively from TE 2.3 to 13.8 ms (T2* decay)" },
+  { "file": "PHY29-p2", "pdf": "huang-et-al-2015-body-mr-imaging-artifacts-k-space-and-solutions.pdf", "page": 4, "figure": "Figure 2", "panels": "b and c", "crop": [0.104, 0.326, 0.885, 0.531], "note": "metal stent-graft: large signal void on gradient-echo, much smaller on fast spin-echo" }
+]

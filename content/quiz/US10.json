@@ -1,0 +1,102 @@
+{
+  "slot": "US10",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 60-kg woman is having an ultrasound-guided synovial biopsy of the knee. Using a maximum dose of 5 mg/kg of plain lidocaine, what is the largest volume of 1% lidocaine that may be given?",
+      "options": ["3 mL", "10 mL", "30 mL", "60 mL", "300 mL"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "A 1% solution contains 1 g per 100 mL, that is 10 mg/mL. The maximum dose is 5 mg/kg × 60 kg = 300 mg, which is 30 mL of 1% lidocaine. The common error is to confuse milligrams with milliliters (300 mL) or to forget the 10-fold conversion; the 10 mL typically used for a large joint (100 mg) is well under the limit, but doses must be calculated carefully in children.",
+      "ref": "s13"
+    },
+    {
+      "kind": "management",
+      "stem": "During local anesthetic infiltration for an ultrasound-guided joint biopsy, a 55-year-old man reports a metallic taste, ringing in his ears and blurred vision. What is the most likely cause?",
+      "options": ["Systemic local anesthetic toxicity", "Vasovagal reaction", "Anaphylaxis to chlorhexidine", "Acute septic arthritis", "Hyperventilation from anxiety"],
+      "answer": 0,
+      "explain": "Metallic taste, tinnitus, blurred vision and paresthesia are early neurologic signs of local anesthetic toxicity, which can progress to hypertension and arrhythmia. It is most often caused by an overdose or inadvertent intravascular injection, so stop injecting, monitor the patient, and in future keep the needle tip in view and aspirate before injecting. A vasovagal reaction causes pallor, bradycardia and hypotension, not a metallic taste or tinnitus.",
+      "ref": "s14"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 70-year-old man with a hot, swollen knee undergoes ultrasound-guided synovial biopsy to exclude infection. A large volume of lidocaine was injected into the joint before the tissue was sampled. Which problem may this cause?",
+      "options": ["False-negative culture", "False-positive Gram stain", "Spurious crystal formation", "Falsely raised synovial cell count", "Contamination with skin flora"],
+      "answer": 0,
+      "explain": "Lidocaine and other local anesthetics are bacteriostatic and bactericidal in a dose-dependent way, so anesthetic that mixes with the sample can suppress growth and yield a false-negative or low-yield culture. When infection is a question, anesthetize the skin and tract and avoid flooding the joint or target before sampling. Skin-flora contamination is a real risk too, but it comes from poor asepsis, not from the anesthetic.",
+      "ref": "s16"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A resident asks about the risk of cartilage damage (chondrolysis) from local anesthetics used in joint procedures. Which practice has the strongest clinical association with chondrolysis?",
+      "options": ["Continuous intra-articular bupivacaine infusion", "Single intra-articular lidocaine injection", "Subcutaneous lidocaine at the skin entry", "Chlorhexidine skin preparation", "Single intra-articular steroid injection"],
+      "answer": 0,
+      "explain": "Clinically significant chondrolysis has been reported mainly with continuous intra-articular infusion of bupivacaine, most often in the glenohumeral joint after surgery. No clinical chondrolysis has been shown after a single injection, although laboratory studies show that lidocaine, bupivacaine and ropivacaine are toxic to chondrocytes in a dose- and time-dependent way. The practical message is to use the smallest effective dose and avoid prolonged intra-articular exposure.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "You are choosing a skin antiseptic for an ultrasound-guided biopsy. Which property favors chlorhexidine gluconate over povidone-iodine?",
+      "options": ["Persistent residual antimicrobial activity", "Complete absence of allergic reactions", "Activity limited to gram-positive bacteria", "Lack of bacterial resistance", "Higher available iodine content"],
+      "answer": 0,
+      "explain": "Chlorhexidine is broad spectrum (gram-positive, gram-negative and enveloped viruses) and binds to the skin, preventing regrowth of organisms for up to about 6 hours. Allergic reactions to chlorhexidine are uncommon but do occur, including anaphylaxis, so 'no allergy' is wrong. Lack of bacterial resistance is a property claimed for povidone-iodine, which is the tempting distractor.",
+      "ref": "s12"
+    },
+    {
+      "kind": "physics",
+      "stem": "You are preparing a transducer for a sterile ultrasound-guided biopsy using a sterile probe sheath. Which setup is acceptable?",
+      "options": ["Non-sterile gel inside the sheath, sterile medium on the skin", "Non-sterile gel inside the sheath and on the skin", "No sheath; probe wiped with alcohol, non-sterile gel", "No gel or antiseptic between sheath and skin", "Sterile gel inside the sheath, non-sterile gel on the skin"],
+      "answer": 0,
+      "explain": "Inside the sheath, gel only couples the probe to the cover, so non-sterile gel is acceptable (or an adhesive sheath without gel). Everything outside the sheath touches the sterile field, so the skin contact medium must be sterile: sterile gel or the antiseptic solution itself, such as chlorhexidine, which also provides acoustic coupling. Without any coupling medium, air between sheath and skin blocks the beam and the image is lost.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "Before a sterile ultrasound-guided biopsy, the operator prepares their hands. According to WHO guidance, which method is preferred for surgical hand preparation?",
+      "options": ["Alcohol-based handrub", "Non-medicated soap and water", "Povidone-iodine scrub", "Chlorhexidine scrub", "Sterile saline rinse"],
+      "answer": 0,
+      "explain": "Alcohol-based handrubs (60–95% ethanol or isopropanol) achieve greater reduction in bacterial counts, are better tolerated by skin and are preferred by WHO; chlorhexidine or povidone-iodine scrubs remain acceptable alternatives. Plain soap and water is used beforehand only when hands are visibly soiled, because alcohol does not kill bacterial spores. Rings and watches are removed and nails kept short before preparation.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 48-year-old woman is referred for ultrasound-guided synovial biopsy of the wrist. Which step most reduces the risk of bleeding and of tendon or nerve injury?",
+      "options": ["Pre-procedure ultrasound mapping of the needle path", "Shaving the skin at the entry site", "Using a larger volume of local anesthetic", "Intra-articular steroid at the end of the procedure", "Routine prophylactic antibiotics"],
+      "answer": 0,
+      "explain": "A pre-biopsy ultrasound (including Doppler) identifies vessels, tendons and nerves so that a path avoiding them can be planned, and the needle and especially its tip are kept in view throughout the procedure. This matters most in complex joints such as the wrist, elbow and ankle. More anesthetic does not prevent injury and adds dose; shaving is not required.",
+      "ref": "s17"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A nurse is preparing a patient for an ultrasound-guided biopsy of the knee. Which preparation step is unnecessary?",
+      "options": ["Shaving the needle entry site", "Removing rings and bracelets", "Antiseptic skin preparation", "Sterile draping of the target joint", "Masks for the patient and assistant"],
+      "answer": 0,
+      "explain": "Shaving the entry site is not required; razor shaving causes small skin abrasions that can increase rather than reduce infection risk. Removing jewelry, antiseptic preparation of a generous area around the target (including interdigital spaces and nails for the hands and feet), sterile draping and masks for the patient and assistants are all part of standard asepsis.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "An ultrasound-guided core biopsy of the knee synovium has just been completed in a 39-year-old man. What is the appropriate care of the needle entry site?",
+      "options": ["Manual compression for 1–2 minutes, then a small dressing", "Suture closure of the entry site", "Compression bandage kept on for 1 week", "Routine Doppler ultrasound at 24 hours", "Bed rest for 48 hours"],
+      "answer": 0,
+      "explain": "After cleaning the site, brief manual compression for 1–2 minutes followed by a small dressing is sufficient; the dressing can come off the next morning. The patient is given contact details and told to call for significant pain, swelling, bleeding or neurologic symptoms in the following week. Routine imaging is not needed; unexpected bleeding is managed with clinical examination and surveillance.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A department is choosing between a portal-and-forceps technique and a semi-automatic guillotine (Tru-Cut type) core needle for ultrasound-guided synovial biopsy. Which statement about the core needle is most accurate?",
+      "options": ["Comparable tissue quality and safety, usually one operator", "Better tissue quality but more complications", "Requires a Seldinger technique and two operators", "Uses reusable autoclavable instruments", "Always requires a coaxial introducer"],
+      "answer": 0,
+      "explain": "Both techniques give tissue of similar histologic quality with similar safety and tolerability. The portal-and-forceps method uses a modified Seldinger technique with a coaxial sheath, often needs two operators, takes slightly longer and uses autoclavable instruments. The disposable semi-automatic core needle can be used with or without an introducer, depending on the size of the target.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 33-year-old woman with active inflammatory arthritis of the knee has just had an ultrasound-guided synovial biopsy. Her rheumatologist asks whether an intra-articular corticosteroid can be injected now. What is the best response?",
+      "options": ["Inject now; it is safe and may reduce post-biopsy swelling", "Defer for 6 weeks because of high infection risk", "Avoid it because it mixes poorly with lidocaine", "Give it only through a separate skin puncture", "Give it only if cultures return negative"],
+      "answer": 0,
+      "explain": "An intra-articular glucocorticoid (such as triamcinolone or methylprednisolone) can be injected under ultrasound guidance at the end of the biopsy if clinically indicated. The risk of septic arthritis after intra-articular steroid injection is very low, and injection after biopsy has not increased adverse events and has been associated with less post-biopsy swelling. In small joints some of the injectate may leak from the entry site because of raised intra-articular pressure.",
+      "ref": "s18"
+    }
+  ]
+}

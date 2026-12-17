@@ -1,0 +1,365 @@
+{
+  "slot": "PHY11",
+  "questions": [
+    {
+      "id": "PHY11-001",
+      "kind": "concept",
+      "topic": "Population dose",
+      "stem": "A patient asks how the average American's yearly natural background dose compared with the average medical dose in 2006. According to NCRP Report 160, which statement is correct?",
+      "options": [
+        "Background was about six times the medical dose",
+        "Background was about twice the medical dose",
+        "The two were about equal, each near 3 mSv",
+        "Medical dose was about twice the background dose"
+      ],
+      "answer": 2,
+      "explain": "NCRP 160 gave 3.1 mSv from natural background and 3.0 mSv from medical exposure, together almost all of the 6.2 mSv total. Background was about six times medical dose in the early 1980s (3.0 vs 0.53 mSv), before medical use grew; the US average medical dose has never been twice background.",
+      "ref": "s7-1"
+    },
+    {
+      "id": "PHY11-002",
+      "kind": "concept",
+      "topic": "Natural background",
+      "stem": "Which single source contributed the most to the average US effective dose in NCRP Report 160?",
+      "options": [
+        "CT",
+        "Radon and thoron",
+        "Cosmic radiation",
+        "Potassium-40 inside the body"
+      ],
+      "answer": 1,
+      "explain": "Radon and thoron gave about 2.28 mSv, 37% of the total and the largest single source. CT (1.47 mSv) was the largest medical source, but all medical sources together only matched background; cosmic (0.33 mSv) and internal (0.29 mSv) are much smaller.",
+      "ref": "s7-1-1"
+    },
+    {
+      "id": "PHY11-003",
+      "kind": "concept",
+      "topic": "Medical dose trends",
+      "stem": "Compared with NCRP Report 160 (2006 data), what did NCRP Report 184 (2016 data) find for US medical exposure?",
+      "options": [
+        "It fell about 20%, and nuclear medicine dose fell by more than half",
+        "It doubled, because the number of CT examinations doubled",
+        "It fell, because fewer CT examinations were performed",
+        "It was unchanged, while natural background dose rose"
+      ],
+      "answer": 0,
+      "explain": "Medical dose fell from about 3.0 to 2.16 mSv per person. CT procedures actually rose (62 to 74 million), with CT dose per person roughly flat, while nuclear medicine dose fell from 0.77 to 0.32 mSv. NCRP did not re-estimate background.",
+      "ref": "s7-1-2"
+    },
+    {
+      "id": "PHY11-004",
+      "kind": "calculation",
+      "topic": "Consumer sources",
+      "stem": "A patient anxious about a CT scan mentions her upcoming 10-hour international flight. At about 5 μSv per hour at cruising altitude, her flight dose is closest to:",
+      "options": [
+        "0.005 mSv",
+        "0.5 mSv",
+        "5 mSv",
+        "0.05 mSv"
+      ],
+      "answer": 3,
+      "explain": "10 h × 5 μSv/h = 50 μSv = 0.05 mSv. Commercial air travel is about a quarter of the 0.13 mSv consumer contribution in NCRP 160. 0.5 and 5 mSv mix up μSv and mSv by factors of 10 and 100.",
+      "ref": "s7-1-3"
+    },
+    {
+      "id": "PHY11-005",
+      "kind": "concept",
+      "topic": "Occupational dose",
+      "stem": "In NCRP Report 160, which occupational group had the highest average annual effective dose?",
+      "options": [
+        "Medical workers with a recordable dose",
+        "Commercial nuclear power workers",
+        "Airline aircrew",
+        "Industrial and commercial radiation workers"
+      ],
+      "answer": 2,
+      "explain": "Aircrew averaged about 3.1 mSv a year from cosmic radiation, computed from flight hours because they are not badged. Nuclear power workers averaged about 1.9 mSv and medical workers with a recordable dose about 0.75 mSv.",
+      "ref": "s7-1-5"
+    },
+    {
+      "id": "PHY11-006",
+      "kind": "calculation",
+      "topic": "Fluoroscopy staff dose",
+      "stem": "During fluoroscopy the patient's entrance air kerma rate is 30 mGy/min with a 20 × 20 cm field. An operator's unshielded eyes are 0.5 m from the patient for 10 minutes of beam-on time. Using the 0.1%-at-1-m rule, the eye dose is about:",
+      "options": [
+        "1.2 mGy",
+        "0.3 mGy",
+        "0.6 mGy",
+        "3.0 mGy"
+      ],
+      "answer": 0,
+      "explain": "Scatter at 1 m is 0.1% × 30 = 0.03 mGy/min, or 0.3 mGy in 10 min. Halving the distance multiplies it by 4 (inverse square), giving 1.2 mGy. 0.3 mGy ignores the distance, 0.6 mGy applies 1/d instead of 1/d², and 3.0 mGy uses 1% and also ignores the distance.",
+      "ref": "s7-2-3"
+    },
+    {
+      "id": "PHY11-007",
+      "kind": "scenario",
+      "topic": "Fluoroscopy staff dose",
+      "stem": "For a lateral projection on a C-arm with the x-ray tube on the patient's right, where should the operator stand to minimize scatter dose?",
+      "options": [
+        "On the patient's right, next to the x-ray tube",
+        "On the patient's left, on the image receptor side",
+        "Anywhere: scatter is the same in all directions",
+        "On the patient's right, behind the tube housing"
+      ],
+      "answer": 1,
+      "explain": "Scatter is most intense where the beam enters the patient, because the patient's body attenuates scatter leaving the exit side. In a lateral view the entrance side is the tube side, so the operator stands on the receptor side; the tube housing does not shield patient scatter, and scatter is not uniform.",
+      "ref": "s7-2-3"
+    },
+    {
+      "id": "PHY11-008",
+      "kind": "concept",
+      "topic": "Interventional staff dose",
+      "stem": "Which change reduces both the patient's dose and the interventionalist's scatter dose by the same factor?",
+      "options": [
+        "Switching from a 0.25 mm to a 0.5 mm lead-equivalent apron",
+        "Stepping back from 0.5 m to 1 m during runs",
+        "Wearing leaded eyeglasses",
+        "Reducing pulsed fluoroscopy from 15 to 7.5 pulses per second at the same dose per pulse"
+      ],
+      "answer": 3,
+      "explain": "Staff dose is scatter from the patient, so halving the patient's dose rate halves the scatter. Aprons, distance and glasses reduce only the operator's dose; they do nothing for the patient.",
+      "ref": "s7-2-4"
+    },
+    {
+      "id": "PHY11-009",
+      "kind": "scenario",
+      "topic": "Mammography staff dose",
+      "stem": "A mammography technologist declares her pregnancy and asks whether she must stop performing screening mammograms. The best answer is:",
+      "options": [
+        "She must stop, because the fetal limit is 0.05 mSv per month",
+        "She may continue only while wearing a 0.5 mm lead apron",
+        "She may continue unchanged, because her dose is negligible",
+        "She must transfer to CT, where staff dose is lower"
+      ],
+      "answer": 2,
+      "explain": "Mammography uses 25–35 kV beams, and their scatter is absorbed by the operator console's built-in shield, so staff doses are negligible. No duty change is needed; the declared fetal limit of 5 mSv per pregnancy would not be approached.",
+      "ref": "s7-2-2"
+    },
+    {
+      "id": "PHY11-010",
+      "kind": "calculation",
+      "topic": "PET staff dose",
+      "stem": "A PET technologist stands 1 m from a patient injected with 370 MBq of F-18 FDG for 15 minutes. Using a patient dose-rate constant of 0.092 μSv·m²/(MBq·h), the technologist's dose is about:",
+      "options": [
+        "8.5 μSv",
+        "0.9 μSv",
+        "13 μSv",
+        "85 μSv"
+      ],
+      "answer": 0,
+      "explain": "Dose rate = 370 × 0.092 ≈ 34 μSv/h at 1 m; 15 minutes is 0.25 h, so the dose is about 8.5 μSv. 13 μSv uses the bare-source constant (0.143), which ignores absorption in the patient; the other options are decimal errors.",
+      "ref": "s7-2-7"
+    },
+    {
+      "id": "PHY11-011",
+      "kind": "calculation",
+      "topic": "CT staff dose",
+      "stem": "A body CT scan has a DLP of 800 mGy·cm. A nurse stays in the room, unshielded, 2 m from isocenter. Using a scatter estimate of 3 × 10⁻⁴ cm⁻¹ × DLP at 1 m, her dose from the scan is about:",
+      "options": [
+        "0.012 mGy",
+        "0.12 mGy",
+        "0.24 mGy",
+        "0.06 mGy"
+      ],
+      "answer": 3,
+      "explain": "At 1 m: 3 × 10⁻⁴ × 800 = 0.24 mGy. At 2 m the inverse-square law divides by 4, giving 0.06 mGy. 0.24 mGy ignores distance and 0.12 mGy divides by 2 instead of 4. The lesson: anyone staying in a CT room needs an apron and distance.",
+      "ref": "s7-2-5"
+    },
+    {
+      "id": "PHY11-012",
+      "kind": "concept",
+      "topic": "Diagnostic reference levels",
+      "stem": "How is a US diagnostic reference level (DRL) for an examination defined?",
+      "options": [
+        "The 50th percentile of individual patient doses at one facility",
+        "The 75th percentile of the median doses reported by surveyed facilities",
+        "The 95th percentile of individual patient doses nationwide",
+        "The maximum dose permitted for a standard-sized patient"
+      ],
+      "answer": 1,
+      "explain": "Each facility reports its median dose for a standard patient and protocol; the DRL is the 75th percentile of those medians and the achievable dose is the 50th. A DRL is an investigation level, not a maximum.",
+      "ref": "s7-3-1"
+    },
+    {
+      "id": "PHY11-013",
+      "kind": "pitfall",
+      "topic": "Diagnostic reference levels",
+      "stem": "A 150-kg patient's abdomen-pelvis CT has a CTDIvol of 32 mGy, above the adult DRL of 25 mGy. The protocol's median dose for standard-sized patients is 15 mGy. What is the appropriate response?",
+      "options": [
+        "No action: DRLs apply to typical doses, not to one large patient",
+        "Report the examination to the state as an overexposure",
+        "Repeat the scan at a lower dose so the DRL is not exceeded",
+        "Record a physician override, which exceeding a DRL requires"
+      ],
+      "answer": 0,
+      "explain": "DRLs apply to a facility's median dose for a standard-sized patient, not to individual examinations. This facility's median (15 mGy) is well below the DRL, and a large patient legitimately needs a higher CTDIvol. Exceeding a DRL is never a reportable event.",
+      "ref": "s7-3-1"
+    },
+    {
+      "id": "PHY11-014",
+      "kind": "scenario",
+      "topic": "Trigger levels",
+      "stem": "After a hepatic embolization, the fluoroscope displays a cumulative reference air kerma of 6.2 Gy. The patient had no earlier procedures. What should follow?",
+      "options": [
+        "Report a medical event to the NRC",
+        "Report a sentinel event to The Joint Commission, because 5 Gy was exceeded",
+        "Document the dose, inform the patient and arrange skin follow-up",
+        "Nothing, because the dose is below 15 Gy"
+      ],
+      "answer": 2,
+      "explain": "6.2 Gy exceeds the NCRP 168 substantial radiation dose level of 5 Gy reference air kerma, which calls for documentation, telling the patient and follow-up for skin injury. The NRC does not regulate x-ray procedures, and a TJC sentinel event now requires permanent tissue injury.",
+      "ref": "s7-3-1"
+    },
+    {
+      "id": "PHY11-015",
+      "kind": "regulation",
+      "topic": "Joint Commission sentinel event",
+      "stem": "A patient has three hepatic embolizations in 4 months with an estimated cumulative peak skin dose of 16 Gy to one field. Optimized technique was documented, and there is no permanent skin injury. Under the current Joint Commission definition, this is:",
+      "options": [
+        "A sentinel event, because skin dose exceeded 15 Gy within 6–12 months",
+        "An NRC medical event, because the organ dose exceeded 0.5 Gy",
+        "A sentinel event only if the dose was more than 25% above the planned dose",
+        "Not a sentinel event, because the definition now requires permanent tissue injury when optimization was not done"
+      ],
+      "answer": 3,
+      "explain": "Since January 2022 the fluoroscopy sentinel event is harm-based: permanent tissue injury when optimization was not carried out or practice parameters were not followed. The 15 Gy threshold is the pre-2022 definition. The NRC regulates only radioactive material, and the 25% rule applies to radiation therapy.",
+      "ref": "s7-3-2"
+    },
+    {
+      "id": "PHY11-016",
+      "kind": "scenario",
+      "topic": "NRC medical event",
+      "stem": "Which of the following is most likely an NRC medical event?",
+      "options": [
+        "1110 MBq of Tc-99m MDP given instead of the prescribed 925 MBq",
+        "11 MBq of I-131 sodium iodide given instead of I-123 for a thyroid uptake study",
+        "A bone-scan dosage of Tc-99m MDP given to the wrong patient",
+        "A noncontrast head CT performed on the wrong patient"
+      ],
+      "answer": 1,
+      "explain": "A medical event needs an administration error plus a dose consequence above 50 mSv effective, 0.5 Sv to an organ or 0.5 Sv to skin. I-131 in place of I-123 gives the thyroid several gray. The MDP errors add only about 1–5 mSv, and the NRC does not regulate CT.",
+      "ref": "s7-3-3"
+    },
+    {
+      "id": "PHY11-017",
+      "kind": "regulation",
+      "topic": "NRC medical event",
+      "stem": "A licensee discovers a medical event after a radiopharmaceutical therapy. By when must the NRC Operations Center be notified by telephone?",
+      "options": [
+        "No later than the next calendar day after discovery",
+        "Within 1 hour of discovery",
+        "Within 15 days, with the written report",
+        "Within 30 days, in writing only"
+      ],
+      "answer": 0,
+      "explain": "The NRC must be telephoned by the next calendar day; a written report follows within 15 days, and the referring physician and patient are notified within 24 hours. The 15-day figure applies to the written report, not the call.",
+      "ref": "s7-3-3"
+    },
+    {
+      "id": "PHY11-018",
+      "kind": "pitfall",
+      "topic": "Patient dose tracking",
+      "stem": "A referring physician wants to cancel a clinically indicated CT because dose-tracking software shows the patient's cumulative effective dose over 5 years is 110 mSv. The best response is:",
+      "options": [
+        "Cancel the scan, because 100 mSv is the lifetime patient limit",
+        "Substitute a lower-dose CT regardless of diagnostic quality",
+        "Proceed if indicated and optimized; past dose does not alter its risk",
+        "Proceed only after consent for exceeding the 100 mSv limit"
+      ],
+      "answer": 2,
+      "explain": "Patients have no dose limits. The AAPM, ACR and HPS recommend against using cumulative dose, effective dose included, to decide on the next examination; the decision rests on clinical grounds, with the examination optimized.",
+      "ref": "s7-3-4"
+    },
+    {
+      "id": "PHY11-019",
+      "kind": "calculation",
+      "topic": "Patient dose tracking",
+      "stem": "A chest CT dose page lists a bolus-monitoring series (CTDIvol 12 mGy, DLP 10 mGy·cm) and a helical series (CTDIvol 9 mGy, DLP 380 mGy·cm). With a chest conversion coefficient of 0.014 mSv/(mGy·cm), the effective dose for a reference patient is about:",
+      "options": [
+        "0.3 mSv",
+        "5.3 mSv",
+        "55 mSv",
+        "5.5 mSv"
+      ],
+      "answer": 3,
+      "explain": "DLPs of the series add: 10 + 380 = 390 mGy·cm, and 390 × 0.014 ≈ 5.5 mSv. Using only the helical DLP gives 5.3 mSv; multiplying the summed CTDIvol values by the coefficient gives 0.3 mSv, which confuses CTDIvol with DLP; 55 mSv is a decimal error.",
+      "ref": "s7-3-4"
+    },
+    {
+      "id": "PHY11-020",
+      "kind": "scenario",
+      "topic": "Pregnant workers",
+      "stem": "A fluoroscopy technologist declares her pregnancy in writing at 10 weeks. Her under-apron waist badge reads about 0.15 mSv per month. Which statement is correct under NRC rules?",
+      "options": [
+        "She must stop fluoroscopy work for the rest of the pregnancy",
+        "She may continue; the fetal limit is 5 mSv for the whole pregnancy, and her projected fetal dose is about 1 mSv",
+        "She may continue only if her fetal dose stays below 0.05 mSv per month",
+        "The fetus is a member of the public, so the 1 mSv annual public limit applies and she must stop now"
+      ],
+      "answer": 1,
+      "explain": "After declaration, the NRC limits the embryo/fetus to 5 mSv for the pregnancy. About 6.5 remaining months × 0.15 mSv ≈ 1 mSv, and the waist badge overestimates fetal dose. NCRP's 0.5 mSv per month is a recommendation, and there is no 0.05 mSv monthly limit.",
+      "ref": "s7-4-1-3"
+    },
+    {
+      "id": "PHY11-021",
+      "kind": "pitfall",
+      "topic": "Specific organ limits",
+      "stem": "An interventional radiologist's collar badge implies an annual lens dose equivalent of 30 mSv. Which statement is correct?",
+      "options": [
+        "It is within the NRC limit of 150 mSv but above the ICRP-recommended 20 mSv",
+        "It exceeds the NRC lens limit and must be reported",
+        "It exceeds the NCRP recommendation of 25 mGy",
+        "Lens dose is controlled only through the 50 mSv effective dose limit"
+      ],
+      "answer": 0,
+      "explain": "The NRC lens limit is 150 mSv a year. ICRP recommends 20 mSv a year averaged over 5 years, and NCRP recommends 50 mGy, so 30 mSv is legal but above ICRP's value and calls for better eye protection. Lens dose has its own limit, separate from effective dose.",
+      "ref": "s7-4-1-2"
+    },
+    {
+      "id": "PHY11-022",
+      "kind": "regulation",
+      "topic": "Members of the public",
+      "stem": "A survey of a public hallway next to a PET uptake room shows 0.03 mSv in one hour during a busy afternoon. The projected annual dose to anyone in the hallway is 0.4 mSv. Under current NRC rules:",
+      "options": [
+        "This is acceptable, because the annual dose is below 1 mSv",
+        "This exceeds the 1 mSv annual public limit",
+        "Hallways are restricted areas, so occupational limits apply",
+        "This exceeds the limit of 0.02 mSv in any one hour for an unrestricted area"
+      ],
+      "answer": 3,
+      "explain": "The public limits are 1 mSv a year and no more than 0.02 mSv (2 mrem) in any one hour in an unrestricted area; both must be met, so the hourly value fails. A 2026 NRC proposal would delete the hourly limit, but it is not yet final.",
+      "ref": "s7-4-2-1"
+    },
+    {
+      "id": "PHY11-023",
+      "kind": "scenario",
+      "topic": "Caregivers",
+      "stem": "After I-131 therapy, calculations show the patient's spouse is likely to receive about 3 mSv. Under 10 CFR 35.75, the patient:",
+      "options": [
+        "Must stay hospitalized, because 3 mSv exceeds the 1 mSv public limit",
+        "May be released without any instructions",
+        "May be released, with written instructions on reducing dose to others",
+        "May be released only if the spouse's dose is below 0.5 mSv"
+      ],
+      "answer": 2,
+      "explain": "Release is allowed if no other person is likely to receive more than 5 mSv. Because the spouse could receive more than 1 mSv, written instructions are required. The 1 mSv public limit does not govern doses from a released patient.",
+      "ref": "s7-4-2-2"
+    },
+    {
+      "id": "PHY11-024",
+      "kind": "calculation",
+      "topic": "Effective dose limits",
+      "stem": "Under the NCRP recommendation for cumulative occupational dose, what is the maximum lifetime effective dose for a 38-year-old radiologist?",
+      "options": [
+        "50 mSv",
+        "380 mSv",
+        "190 mSv",
+        "500 mSv"
+      ],
+      "answer": 1,
+      "explain": "NCRP recommends a lifetime occupational effective dose no greater than 10 mSv × age, so 10 × 38 = 380 mSv, along with 50 mSv in any one year. The NRC has no lifetime limit. 190 mSv uses 5 mSv × age; 50 mSv is the annual limit.",
+      "ref": "s7-4-1-1"
+    }
+  ]
+}

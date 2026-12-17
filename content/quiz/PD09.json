@@ -1,0 +1,113 @@
+{
+  "slot": "PD09",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 6-day-old boy had prenatal urinary tract dilation. Sagittal ultrasound of the right kidney is shown. The APRPD is 12 mm, the dilation involves the pelvis and major calyces only, and parenchymal thickness and echogenicity, the ureter, and the bladder are normal. What is the UTD classification?",
+      "image": { "src": "6430301/40477_2018_340_Fig2_HTML.webp", "crop": [0, 0, 0.493, 1], "alt": "Sagittal grayscale ultrasound of a neonatal kidney" },
+      "options": ["Normal (no UTD)", "UTD P1", "UTD P2", "UTD P3"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "Postnatally (after 48 hours), an APRPD of 10 to under 15 mm with at most central (major) calyceal dilation and a normal parenchyma, ureter, and bladder is UTD P1, the low-risk group. Central calyceal dilation alone does not upgrade the category; peripheral calyceal dilation, an APRPD of 15 mm or more, or a dilated ureter would make it P2.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 10-day-old girl with prenatally detected right urinary tract dilation has a postnatal ultrasound. The APRPD measures 13 mm. A sagittal image of the right kidney is shown; the parenchyma has normal echogenicity, and the ureter and bladder are normal. What is the UTD classification?",
+      "image": { "src": "6430301/40477_2018_340_Fig2_HTML.webp", "crop": [0.503, 0, 1, 1], "alt": "Sagittal grayscale ultrasound of a neonatal kidney" },
+      "options": ["Normal (no UTD)", "UTD P1", "UTD P2", "UTD P3"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "The image shows dilation of the peripheral (minor) calyces extending toward the cortex, not just the central calyces. Peripheral calyceal dilation places the kidney in UTD P2 (intermediate risk) even though the APRPD is under 15 mm, because the classification is assigned by the most concerning feature. Choosing P1 on the basis of the APRPD alone is the classic error.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 2-week-old boy had bilateral urinary tract dilation on prenatal ultrasound. Postnatally the APRPD is 11 mm on each side with normal renal parenchyma. A transverse image of the bladder is shown. What is the UTD classification?",
+      "image": { "src": "6430301/40477_2018_340_Fig5_HTML.webp", "crop": null, "alt": "Transverse grayscale ultrasound of the bladder with calipers on the bladder wall" },
+      "options": ["Normal (no UTD)", "UTD P1", "UTD P2", "UTD P3"],
+      "answer": 3,
+      "fixed": true,
+      "explain": "The bladder wall is diffusely and markedly thickened and irregular, an abnormal bladder. Any bladder abnormality (wall thickening, ureterocele, dilated posterior urethra) or abnormal parenchyma (thinning, increased echogenicity, loss of corticomedullary differentiation) makes the case UTD P3, the high-risk group, regardless of the APRPD. In a boy, a thick-walled bladder with bilateral dilation should prompt evaluation for posterior urethral valves.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 3-week-old boy had left urinary tract dilation on prenatal ultrasound. Postnatal sagittal ultrasound behind the bladder is shown; on real-time imaging the boxed distal segment showed no peristalsis. A VCUG shows no reflux. What is the most likely diagnosis?",
+      "image": { "src": "6430301/40477_2018_340_Fig4_HTML.webp", "crop": null, "alt": "Sagittal grayscale ultrasound of the pelvis posterior to the bladder with a boxed region" },
+      "options": ["Primary obstructive megaureter", "Ureteropelvic junction obstruction", "Ectopic ureterocele", "Bladder diverticulum", "Posterior urethral valves"],
+      "answer": 0,
+      "explain": "A dilated distal ureter behind the bladder that tapers into a short aperistaltic juxtavesical segment, with no reflux on VCUG, is primary obstructive megaureter. A dilated ureter places the case at least in UTD P2. Ureteropelvic junction obstruction dilates the pelvis and calyces but the ureter is not seen, and a ureterocele is a cystic dilation projecting into the bladder lumen.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 4-year-old girl has recurrent febrile urinary tract infections. Transverse ultrasound of the bladder base is shown, with a small rounded anechoic outpouching at the posterolateral bladder wall near the ureteral orifice. Which condition is most commonly associated with this finding?",
+      "image": { "src": "6430301/40477_2018_340_Fig6_HTML.webp", "crop": [0, 0, 0.565, 1], "alt": "Transverse grayscale ultrasound of the urinary bladder" },
+      "options": ["Secondary vesicoureteral reflux", "Ureteropelvic junction obstruction", "Multicystic dysplastic kidney", "Autosomal recessive polycystic kidney disease", "Urachal remnant"],
+      "answer": 0,
+      "explain": "A para-ureteral (Hutch) diverticulum arises next to the ureterovesical junction and distorts its anatomy, making the junction incompetent; it is a recognized cause of secondary vesicoureteral reflux. Other secondary causes include posterior urethral valves and duplication anomalies, whereas primary reflux reflects a developmentally deficient junction. A urachal remnant lies at the bladder dome, not near the ureteral orifice.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 2-year-old girl with a febrile urinary tract infection undergoes contrast-enhanced voiding urosonography after intravesical instillation of microbubble contrast. Grayscale (left) and contrast-mode (right) images of the left kidney are shown. Which finding is demonstrated?",
+      "image": { "src": "6430301/40477_2018_340_Fig9_HTML.webp", "crop": null, "alt": "Side-by-side grayscale and contrast-mode ultrasound of the left kidney" },
+      "options": ["Vesicoureteral reflux into the renal collecting system", "Normal renal cortical perfusion", "Renal abscess", "Contrast excretion by the kidney", "Acute pyelonephritis with focal hypoperfusion"],
+      "answer": 0,
+      "explain": "Echogenic microbubbles filling the renal pelvis and calyces during bladder filling or voiding mean contrast has traveled retrogradely from the bladder: vesicoureteral reflux. Ultrasound contrast agents are not filtered or excreted by the kidneys, so their presence in the collecting system cannot be excretion. Reflux on voiding urosonography is graded on a five-grade scale analogous to VCUG, without ionizing radiation.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 3-month-old boy with febrile urinary tract infection undergoes VCUG. The image shows bilateral reflux with markedly dilated, tortuous ureters and dilated collecting systems. Before attributing this to primary reflux, which cause of secondary reflux must be excluded on the voiding images?",
+      "image": { "src": "6430301/40477_2018_340_Fig10_HTML.webp", "crop": [0.41, 0, 1, 1], "alt": "Frontal voiding cystourethrogram of an infant" },
+      "options": ["Posterior urethral valves", "Ureteropelvic junction obstruction", "Urachal cyst", "Renal duplication with ectopic ureter", "Nutcracker syndrome"],
+      "answer": 0,
+      "explain": "Bilateral high-grade reflux in a boy should prompt careful evaluation of the posterior urethra during voiding, because posterior urethral valves cause bladder outlet obstruction and secondary reflux. VCUG is the reference standard precisely because it depicts the urethra, which radionuclide cystography and ultrasound show poorly. UPJ obstruction causes pelvicalyceal dilation without ureteral dilation and is not a cause of reflux.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 4-day-old girl had mild urinary tract dilation on her third-trimester ultrasound. Postnatal ultrasound shows an APRPD of 8 mm with no calyceal dilation and a normal parenchyma, ureter, and bladder. How should the kidney be classified?",
+      "options": ["Normal (no UTD)", "UTD P1", "UTD P2", "UTD P3"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "After 48 hours of life, an APRPD below 10 mm with no calyceal dilation and normal parenchyma, ureter, and bladder is considered normal under the UTD system. UTD P1 begins at an APRPD of 10 mm (up to under 15 mm) or with central calyceal dilation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "At a 22-week anatomy ultrasound, the fetal renal pelvis is measured in the transverse plane. Below what APRPD is the renal pelvis considered not dilated at this gestational age?",
+      "options": ["4 mm", "7 mm", "10 mm", "15 mm"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "Under the UTD consensus the normal upper limits depend on age: APRPD under 4 mm at 16–27 weeks, under 7 mm at 28 weeks or more, and under 10 mm postnatally (after 48 hours). Using the third-trimester 7-mm cut-off in the second trimester would miss dilation that warrants follow-up.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A newborn with prenatal urinary tract dilation is scheduled for discharge on day 1. The team requests a renal ultrasound before discharge. Why is an ultrasound at this time likely to be misleading?",
+      "options": ["Physiologic neonatal oliguria can underestimate dilation", "The kidneys are not visible until 72 hours", "Bowel gas always obscures the kidneys on day 1", "Maternal hormones cause transient parenchymal echogenicity", "Calyces cannot be distinguished from pyramids before 1 week"],
+      "answer": 0,
+      "explain": "In the first 48 hours, relative dehydration and low urine output can make the collecting system look smaller than it is, so a falsely reassuring study may result; the postnatal UTD thresholds therefore apply to examinations after 48 hours. Hydration, bladder filling, and patient position all change the measured dilation, which is why the consensus standardizes the technique. An earlier scan is reserved for suspected severe obstruction, such as posterior urethral valves.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A sonographer is measuring the anteroposterior renal pelvic diameter in an infant with urinary tract dilation. Which technique is correct?",
+      "options": ["Transverse plane, maximal AP diameter of the intrarenal pelvis", "Sagittal plane, longest dimension of the pelvis", "Transverse plane, extrarenal pelvis at its widest point", "Coronal plane, from upper to lower pole calyx", "Sagittal plane, including the dilated calyces"],
+      "answer": 0,
+      "explain": "The APRPD is measured on a transverse image of the kidney at the maximal anteroposterior diameter of the pelvis within the renal hilum (intrarenal portion). Including an extrarenal pelvis overestimates dilation, because an extrarenal pelvis can be large without obstruction. Standardizing this measurement is central to the UTD system, which allows prenatal and postnatal results to be compared.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 5-month-old boy has his first febrile urinary tract infection, and ultrasound shows bilateral UTD with dilated ureters. Which test is the reference standard to diagnose reflux and also evaluate the posterior urethra?",
+      "options": ["Voiding cystourethrogram", "Radionuclide cystography", "Contrast-enhanced voiding urosonography", "Tc-99m MAG3 renography", "Tc-99m DMSA scan"],
+      "answer": 0,
+      "explain": "VCUG remains the gold standard for reflux and grades it on a five-point scale while showing the urethral anatomy, essential in a boy to exclude posterior urethral valves. Radionuclide cystography has comparable sensitivity and lower dose but poor spatial resolution and urethral detail, so it is mainly used to follow known reflux. Contrast-enhanced voiding urosonography is a radiation-free alternative with high sensitivity, but its urethral imaging is limited compared with VCUG.",
+      "ref": "s9"
+    }
+  ]
+}

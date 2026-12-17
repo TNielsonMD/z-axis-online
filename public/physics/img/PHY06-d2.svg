@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="230" y="30" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Poisson, mean N = 4 counts</text>
+<rect x="73.7" y="300.9" width="17.2" height="19.1" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="98.3" y="243.4" width="17.2" height="76.6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="122.9" y="166.8" width="17.2" height="153.2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="147.5" y="115.8" width="17.2" height="204.2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="172.2" y="115.8" width="17.2" height="204.2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="196.8" y="156.6" width="17.2" height="163.4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="221.4" y="211.1" width="17.2" height="108.9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="246.0" y="257.8" width="17.2" height="62.2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="270.6" y="288.9" width="17.2" height="31.1" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="295.2" y="306.2" width="17.2" height="13.8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="319.8" y="314.5" width="17.2" height="5.5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="344.5" y="318.0" width="17.2" height="2.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="369.1" y="319.3" width="17.2" height="0.7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M70.0 303.4 L72.5 301.5 L74.9 299.3 L77.4 297.0 L79.8 294.5 L82.3 291.8 L84.8 288.8 L87.2 285.7 L89.7 282.3 L92.2 278.7 L94.6 274.9 L97.1 270.8 L99.5 266.5 L102.0 262.0 L104.5 257.3 L106.9 252.3 L109.4 247.1 L111.8 241.7 L114.3 236.2 L116.8 230.4 L119.2 224.5 L121.7 218.5 L124.2 212.4 L126.6 206.1 L129.1 199.8 L131.5 193.5 L134.0 187.2 L136.5 180.9 L138.9 174.7 L141.4 168.6 L143.8 162.6 L146.3 156.8 L148.8 151.2 L151.2 145.8 L153.7 140.7 L156.2 136.0 L158.6 131.5 L161.1 127.5 L163.5 123.9 L166.0 120.6 L168.5 117.9 L170.9 115.6 L173.4 113.8 L175.8 112.5 L178.3 111.7 L180.8 111.5 L183.2 111.7 L185.7 112.5 L188.2 113.8 L190.6 115.6 L193.1 117.9 L195.5 120.6 L198.0 123.9 L200.5 127.5 L202.9 131.5 L205.4 136.0 L207.8 140.7 L210.3 145.8 L212.8 151.2 L215.2 156.8 L217.7 162.6 L220.2 168.6 L222.6 174.7 L225.1 180.9 L227.5 187.2 L230.0 193.5 L232.5 199.8 L234.9 206.1 L237.4 212.4 L239.8 218.5 L242.3 224.5 L244.8 230.4 L247.2 236.2 L249.7 241.7 L252.2 247.1 L254.6 252.3 L257.1 257.3 L259.5 262.0 L262.0 266.5 L264.5 270.8 L266.9 274.9 L269.4 278.7 L271.8 282.3 L274.3 285.7 L276.8 288.8 L279.2 291.8 L281.7 294.5 L284.2 297.0 L286.6 299.3 L289.1 301.5 L291.5 303.4 L294.0 305.2 L296.5 306.8 L298.9 308.3 L301.4 309.6 L303.8 310.8 L306.3 311.9 L308.8 312.9 L311.2 313.8 L313.7 314.6 L316.2 315.2 L318.6 315.9 L321.1 316.4 L323.5 316.9 L326.0 317.3 L328.5 317.7 L330.9 318.0 L333.4 318.3 L335.8 318.5 L338.3 318.8 L340.8 318.9 L343.2 319.1 L345.7 319.2 L348.2 319.4 L350.6 319.5 L353.1 319.5 L355.5 319.6 L358.0 319.7 L360.5 319.7 L362.9 319.8 L365.4 319.8 L367.8 319.8 L370.3 319.9 L372.8 319.9 L375.2 319.9 L377.7 319.9 L380.2 319.9 L382.6 320.0 L385.1 320.0 L387.5 320.0 L390.0 320.0" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="70" y1="320" x2="390" y2="320" stroke="#374151" stroke-width="2"/>
+<line x1="70" y1="320" x2="70" y2="90" stroke="#374151" stroke-width="2"/>
+<line x1="82.3076923076923" y1="320" x2="82.3076923076923" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="82.3076923076923" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="131.53846153846155" y1="320" x2="131.53846153846155" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="131.53846153846155" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">2</text>
+<line x1="180.76923076923077" y1="320" x2="180.76923076923077" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="180.76923076923077" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="230" y1="320" x2="230" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="230" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">6</text>
+<line x1="279.2307692307692" y1="320" x2="279.2307692307692" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="279.2307692307692" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="328.46153846153845" y1="320" x2="328.46153846153845" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="328.46153846153845" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="377.6923076923077" y1="320" x2="377.6923076923077" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="377.6923076923077" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">12</text>
+<line x1="65" y1="320" x2="70" y2="320" stroke="#374151" stroke-width="1.5"/>
+<text x="61" y="325" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">0.0</text>
+<line x1="65" y1="215.45454545454544" x2="70" y2="215.45454545454544" stroke="#374151" stroke-width="1.5"/>
+<text x="61" y="220.45454545454544" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">0.1</text>
+<line x1="65" y1="110.90909090909088" x2="70" y2="110.90909090909088" stroke="#374151" stroke-width="1.5"/>
+<text x="61" y="115.90909090909088" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">0.2</text>
+<text x="230" y="366" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">Counts recorded in one measurement</text>
+<text x="24" y="205" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" transform="rotate(-90 24 205)">Probability</text>
+<text x="245" y="90" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#2563eb">bars: Poisson (σ = √4 = 2)</text>
+<text x="245" y="110" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#dc2626">dashed: normal, same mean, σ</text>
+<text x="245" y="130" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#374151">skewed and discrete at low N</text>
+<text x="650" y="30" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Normal (Gaussian) distribution</text>
+<path d="M522.5 320.0 L522.5 317.6 L524.6 317.3 L526.8 316.8 L528.9 316.4 L531.0 315.8 L533.1 315.2 L535.3 314.5 L537.4 313.7 L539.5 312.8 L541.6 311.8 L543.7 310.7 L545.9 309.5 L548.0 308.1 L550.1 306.6 L552.2 305.0 L554.4 303.2 L556.5 301.2 L558.6 299.0 L560.7 296.7 L562.9 294.1 L565.0 291.4 L567.1 288.4 L569.2 285.2 L571.4 281.8 L573.5 278.1 L575.6 274.2 L577.7 270.1 L579.9 265.8 L582.0 261.2 L584.1 256.3 L586.2 251.3 L588.4 246.0 L590.5 240.6 L592.6 234.9 L594.7 229.1 L596.9 223.1 L599.0 217.0 L601.1 210.8 L603.2 204.5 L605.4 198.1 L607.5 191.7 L609.6 185.2 L611.7 178.9 L613.9 172.6 L616.0 166.3 L618.1 160.3 L620.2 154.4 L622.4 148.7 L624.5 143.3 L626.6 138.1 L628.7 133.3 L630.9 128.8 L633.0 124.7 L635.1 121.0 L637.2 117.7 L639.4 114.9 L641.5 112.6 L643.6 110.8 L645.7 109.5 L647.9 108.7 L650.0 108.4 L652.1 108.7 L654.2 109.5 L656.4 110.8 L658.5 112.6 L660.6 114.9 L662.7 117.7 L664.9 121.0 L667.0 124.7 L669.1 128.8 L671.2 133.3 L673.4 138.1 L675.5 143.3 L677.6 148.7 L679.7 154.4 L681.9 160.3 L684.0 166.3 L686.1 172.6 L688.2 178.9 L690.4 185.2 L692.5 191.7 L694.6 198.1 L696.7 204.5 L698.9 210.8 L701.0 217.0 L703.1 223.1 L705.2 229.1 L707.4 234.9 L709.5 240.6 L711.6 246.0 L713.7 251.3 L715.9 256.3 L718.0 261.2 L720.1 265.8 L722.3 270.1 L724.4 274.2 L726.5 278.1 L728.6 281.8 L730.8 285.2 L732.9 288.4 L735.0 291.4 L737.1 294.1 L739.3 296.7 L741.4 299.0 L743.5 301.2 L745.6 303.2 L747.8 305.0 L749.9 306.6 L752.0 308.1 L754.1 309.5 L756.2 310.7 L758.4 311.8 L760.5 312.8 L762.6 313.7 L764.7 314.5 L766.9 315.2 L769.0 315.8 L771.1 316.4 L773.2 316.8 L775.4 317.3 L777.5 317.6 L777.5 320.0 Z" fill="#fef3c7" stroke="none" stroke-width="0"/>
+<path d="M565.0 320.0 L565.0 291.4 L567.1 288.4 L569.3 285.2 L571.4 281.8 L573.5 278.1 L575.6 274.2 L577.8 270.1 L579.9 265.8 L582.0 261.2 L584.1 256.3 L586.3 251.3 L588.4 246.0 L590.5 240.6 L592.6 234.9 L594.8 229.1 L596.9 223.1 L599.0 217.0 L601.1 210.8 L603.3 204.5 L605.4 198.1 L607.5 191.7 L609.6 185.2 L611.8 178.9 L613.9 172.6 L616.0 166.3 L618.1 160.3 L620.3 154.4 L622.4 148.7 L624.5 143.3 L626.6 138.1 L628.8 133.3 L630.9 128.8 L633.0 124.7 L635.1 121.0 L637.3 117.7 L639.4 114.9 L641.5 112.6 L643.6 110.8 L645.8 109.5 L647.9 108.7 L650.0 108.4 L652.1 108.7 L654.3 109.5 L656.4 110.8 L658.5 112.6 L660.6 114.9 L662.8 117.7 L664.9 121.0 L667.0 124.7 L669.1 128.8 L671.3 133.3 L673.4 138.1 L675.5 143.3 L677.6 148.7 L679.8 154.4 L681.9 160.3 L684.0 166.3 L686.1 172.6 L688.3 178.9 L690.4 185.2 L692.5 191.7 L694.6 198.1 L696.8 204.5 L698.9 210.8 L701.0 217.0 L703.1 223.1 L705.3 229.1 L707.4 234.9 L709.5 240.6 L711.6 246.0 L713.8 251.3 L715.9 256.3 L718.0 261.2 L720.1 265.8 L722.3 270.1 L724.4 274.2 L726.5 278.1 L728.6 281.8 L730.8 285.2 L732.9 288.4 L735.0 291.4 L735.0 320.0 Z" fill="#d1fae5" stroke="none" stroke-width="0"/>
+<path d="M607.5 320.0 L607.5 191.7 L609.6 185.2 L611.8 178.9 L613.9 172.6 L616.0 166.3 L618.1 160.3 L620.3 154.4 L622.4 148.7 L624.5 143.3 L626.6 138.1 L628.8 133.3 L630.9 128.8 L633.0 124.7 L635.1 121.0 L637.3 117.7 L639.4 114.9 L641.5 112.6 L643.6 110.8 L645.8 109.5 L647.9 108.7 L650.0 108.4 L652.1 108.7 L654.3 109.5 L656.4 110.8 L658.5 112.6 L660.6 114.9 L662.8 117.7 L664.9 121.0 L667.0 124.7 L669.1 128.8 L671.3 133.3 L673.4 138.1 L675.5 143.3 L677.6 148.7 L679.8 154.4 L681.9 160.3 L684.0 166.3 L686.1 172.6 L688.3 178.9 L690.4 185.2 L692.5 191.7 L692.5 320.0 Z" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<path d="M480.0 319.9 L482.1 319.9 L484.3 319.9 L486.4 319.9 L488.5 319.8 L490.6 319.8 L492.7 319.8 L494.9 319.7 L497.0 319.7 L499.1 319.6 L501.2 319.5 L503.4 319.4 L505.5 319.3 L507.6 319.2 L509.7 319.1 L511.9 318.9 L514.0 318.7 L516.1 318.5 L518.2 318.3 L520.4 318.0 L522.5 317.6 L524.6 317.3 L526.7 316.8 L528.9 316.4 L531.0 315.8 L533.1 315.2 L535.2 314.5 L537.4 313.7 L539.5 312.8 L541.6 311.8 L543.7 310.7 L545.9 309.5 L548.0 308.1 L550.1 306.6 L552.2 305.0 L554.4 303.2 L556.5 301.2 L558.6 299.0 L560.7 296.7 L562.9 294.1 L565.0 291.4 L567.1 288.4 L569.2 285.2 L571.4 281.8 L573.5 278.1 L575.6 274.2 L577.7 270.1 L579.9 265.8 L582.0 261.2 L584.1 256.3 L586.2 251.3 L588.4 246.0 L590.5 240.6 L592.6 234.9 L594.7 229.1 L596.9 223.1 L599.0 217.0 L601.1 210.8 L603.2 204.5 L605.4 198.1 L607.5 191.7 L609.6 185.2 L611.7 178.9 L613.9 172.6 L616.0 166.3 L618.1 160.3 L620.2 154.4 L622.4 148.7 L624.5 143.3 L626.6 138.1 L628.7 133.3 L630.9 128.8 L633.0 124.7 L635.1 121.0 L637.2 117.7 L639.4 114.9 L641.5 112.6 L643.6 110.8 L645.7 109.5 L647.9 108.7 L650.0 108.4 L652.1 108.7 L654.2 109.5 L656.4 110.8 L658.5 112.6 L660.6 114.9 L662.7 117.7 L664.9 121.0 L667.0 124.7 L669.1 128.8 L671.2 133.3 L673.4 138.1 L675.5 143.3 L677.6 148.7 L679.7 154.4 L681.9 160.3 L684.0 166.3 L686.1 172.6 L688.2 178.9 L690.4 185.2 L692.5 191.7 L694.6 198.1 L696.7 204.5 L698.9 210.8 L701.0 217.0 L703.1 223.1 L705.2 229.1 L707.4 234.9 L709.5 240.6 L711.6 246.0 L713.7 251.3 L715.9 256.3 L718.0 261.2 L720.1 265.8 L722.2 270.1 L724.4 274.2 L726.5 278.1 L728.6 281.8 L730.7 285.2 L732.9 288.4 L735.0 291.4 L737.1 294.1 L739.2 296.7 L741.4 299.0 L743.5 301.2 L745.6 303.2 L747.7 305.0 L749.9 306.6 L752.0 308.1 L754.1 309.5 L756.2 310.7 L758.4 311.8 L760.5 312.8 L762.6 313.7 L764.7 314.5 L766.9 315.2 L769.0 315.8 L771.1 316.4 L773.2 316.8 L775.4 317.3 L777.5 317.6 L779.6 318.0 L781.7 318.3 L783.9 318.5 L786.0 318.7 L788.1 318.9 L790.2 319.1 L792.4 319.2 L794.5 319.3 L796.6 319.4 L798.7 319.5 L800.9 319.6 L803.0 319.7 L805.1 319.7 L807.2 319.8 L809.4 319.8 L811.5 319.8 L813.6 319.9 L815.7 319.9 L817.9 319.9 L820.0 319.9" fill="none" stroke="#374151" stroke-width="2.5"/>
+<line x1="480" y1="320" x2="820" y2="320" stroke="#374151" stroke-width="2"/>
+<line x1="522.5" y1="320" x2="522.5" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="522.5" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">−3σ</text>
+<line x1="565" y1="320" x2="565" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="565" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">−2σ</text>
+<line x1="607.5" y1="320" x2="607.5" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="607.5" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">−σ</text>
+<line x1="650" y1="320" x2="650" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="650" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">mean</text>
+<line x1="692.5" y1="320" x2="692.5" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="692.5" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">+σ</text>
+<line x1="735" y1="320" x2="735" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="735" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">+2σ</text>
+<line x1="777.5" y1="320" x2="777.5" y2="325" stroke="#374151" stroke-width="1.5"/>
+<text x="777.5" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">+3σ</text>
+<line x1="607.5" y1="364" x2="692.5" y2="364" stroke="#2563eb" stroke-width="2"/>
+<line x1="607.5" y1="359" x2="607.5" y2="369" stroke="#2563eb" stroke-width="2"/>
+<line x1="692.5" y1="359" x2="692.5" y2="369" stroke="#2563eb" stroke-width="2"/>
+<text x="650" y="358" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">68%</text>
+<line x1="565" y1="384" x2="735" y2="384" stroke="#059669" stroke-width="2"/>
+<line x1="565" y1="379" x2="565" y2="389" stroke="#059669" stroke-width="2"/>
+<line x1="735" y1="379" x2="735" y2="389" stroke="#059669" stroke-width="2"/>
+<text x="650" y="378" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#059669" text-anchor="middle" font-weight="600">95%</text>
+<line x1="522.5" y1="404" x2="777.5" y2="404" stroke="#d97706" stroke-width="2"/>
+<line x1="522.5" y1="399" x2="522.5" y2="409" stroke="#d97706" stroke-width="2"/>
+<line x1="777.5" y1="399" x2="777.5" y2="409" stroke="#d97706" stroke-width="2"/>
+<text x="650" y="398" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#d97706" text-anchor="middle" font-weight="600">99.7%</text>
+</svg>

@@ -1,0 +1,107 @@
+{
+  "slot": "GU14",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old woman has mildly elevated lipase and liver enzymes but little abdominal pain. Axial portal venous phase CT is shown. There is no pancreatic duct dilatation and no peripancreatic fat stranding. What is the most likely diagnosis?",
+      "image": { "src": "6849681/bjr.20190448.g008.webp", "crop": [0.335, 0, 0.665, 1], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["IgG4-related autoimmune pancreatitis", "Acute interstitial edematous pancreatitis", "Pancreatic ductal adenocarcinoma", "Chronic calcific pancreatitis", "Pancreatic neuroendocrine tumor"],
+      "answer": 0,
+      "explain": "Diffuse \"sausage-shaped\" enlargement of the pancreas with loss of the normal lobular clefts and a thin low-attenuation peripancreatic halo (rim), without fat stranding or ductal dilatation, is the classic appearance of IgG4-related autoimmune pancreatitis. Acute edematous pancreatitis also enlarges the gland but produces peripancreatic stranding and fluid and is usually painful. The focal mass-forming type of autoimmune pancreatitis is the form most easily mistaken for adenocarcinoma.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 32-year-old man has obstructive urinary symptoms and right hydroureteronephrosis. Axial portal venous phase CT is shown. Biopsy of the lesion shows a dense lymphoplasmacytic infiltrate rich in IgG4-positive plasma cells with fibrosis. What is the most appropriate initial treatment?",
+      "image": { "src": "6849681/bjr.20190448.g013.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial contrast-enhanced CT of the pelvis" },
+      "options": ["Systemic glucocorticoids", "Surgical resection of the mass", "External beam radiation therapy", "Combination chemotherapy", "Prolonged intravenous antibiotics"],
+      "answer": 0,
+      "explain": "The spiculated soft-tissue mass encasing the distal right ureter is IgG4-related retroperitoneal (periureteric) fibrosis. IgG4-related disease responds very well to glucocorticoids, and lesions often regress completely on follow-up imaging, as this one did. Surgery is not first line; the main role of imaging is to suggest the diagnosis early so that biopsy and steroid treatment are not delayed.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 35-year-old man with known IgG4-related disease has declining renal function. Axial portal venous phase CT is shown. Which pattern of IgG4-related renal involvement is present?",
+      "image": { "src": "6849681/bjr.20190448.g012.webp", "crop": [0.503, 0, 1, 0.493], "alt": "Axial contrast-enhanced CT of the abdomen at the level of the kidneys" },
+      "options": ["Perirenal soft-tissue rind", "Peripheral round or wedge-shaped cortical lesions", "Bilateral renal sinus nodules", "Diffuse wall thickening of the renal pelvis", "Diffuse patchy cortical involvement"],
+      "answer": 0,
+      "explain": "A homogeneous rind of soft tissue encasing the left kidney is the perirenal pattern; it is isoattenuating on unenhanced CT, hypoattenuating after contrast, and low on T1 and T2 with mild enhancement on MRI. Its main differentials are lymphoma and Erdheim-Chester disease. The most common renal pattern overall is multiple peripheral round or wedge-shaped cortical lesions, which this is not.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old woman with diffuse pancreatic enlargement and elevated liver enzymes undergoes coronal portal venous phase CT, shown. There is mild intrahepatic duct dilatation. What is the most likely cause of the finding at the arrow?",
+      "image": { "src": "6849681/bjr.20190448.g009.webp", "crop": [0.503, 0, 1, 0.495], "alt": "Coronal contrast-enhanced CT of the upper abdomen" },
+      "options": ["IgG4-related sclerosing cholangitis", "Primary sclerosing cholangitis", "Choledocholithiasis", "Hilar cholangiocarcinoma", "Recurrent pyogenic cholangitis"],
+      "answer": 0,
+      "explain": "Smooth, circumferential, homogeneously enhancing wall thickening of a dilated common bile duct in a patient with autoimmune pancreatitis indicates IgG4-related sclerosing cholangitis; the pancreas and biliary tree are the organs most often involved together. Primary sclerosing cholangitis is the main mimic, but it typically produces short strictures and beading rather than long smooth wall thickening and is not associated with autoimmune pancreatitis. Cholangiocarcinoma causes asymmetric, irregular, mass-like thickening.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 48-year-old woman has gradually progressive, painless swelling of both upper eyelids. A year later she develops painless enlargement of the parotid and submandibular glands. Axial post-gadolinium fat-suppressed T1-weighted MRI of the orbits is shown. What is the most likely diagnosis?",
+      "image": { "src": "6849681/bjr.20190448.g001.webp", "crop": [0.503, 0.505, 1, 1], "alt": "Axial post-gadolinium fat-suppressed T1-weighted MRI of the orbits" },
+      "options": ["IgG4-related dacryoadenitis", "Thyroid eye disease", "Bacterial dacryoadenitis", "Orbital cellulitis", "Lacrimal gland pleomorphic adenoma"],
+      "answer": 0,
+      "explain": "Bilateral, symmetric, homogeneously enhancing lacrimal gland enlargement followed by painless salivary gland swelling is the picture of Mikulicz disease, now recognized as IgG4-related dacryoadenitis and sialadenitis. Thyroid eye disease enlarges the extraocular muscle bellies rather than the lacrimal glands, and infection is painful and usually unilateral. Lymphoma, sarcoidosis and Sjogren syndrome are the important bilateral mimics.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 51-year-old man with known IgG4-related autoimmune pancreatitis has this incidental left upper lobe mass on CT, shown. It is intensely FDG avid on PET/CT. What is the next best step?",
+      "image": { "src": "6849681/bjr.20190448.g005.webp", "crop": [0, 0, 0.332, 0.495], "alt": "Axial contrast-enhanced chest CT in lung window" },
+      "options": ["Percutaneous or bronchoscopic biopsy", "Empiric glucocorticoids with follow-up CT", "Follow-up CT in 12 months", "No further evaluation", "Stereotactic body radiation therapy"],
+      "answer": 0,
+      "explain": "The nodular or mass-like form of IgG4-related lung disease is a spiculated solid mass that is usually FDG avid and cannot be distinguished from primary lung cancer on CT or PET. A history of IgG4-related disease raises the possibility, but tissue is still required before treatment. Empiric steroids would be wrong because a cancer would be left untreated.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man with back pain has a mantle of soft tissue surrounding the infrarenal aorta and medially entrapping both ureters, with bilateral hydronephrosis. No drug exposure, malignancy, infection or prior radiation is identified. With which condition is this process most often associated?",
+      "options": ["IgG4-related disease", "Lymphoma", "Erdheim-Chester disease", "Prior retroperitoneal hemorrhage", "Inflammatory bowel disease"],
+      "answer": 0,
+      "explain": "More than two thirds of so-called idiopathic retroperitoneal fibrosis is IgG4-related, which is why serum IgG4, a search for other organ involvement and biopsy are worth pursuing. Lymphoma is the most important mimic and must be excluded, but it is a differential diagnosis rather than the usual underlying cause. Recognizing IgG4 disease matters because it responds well to steroids.",
+      "ref": "s12"
+    },
+    {
+      "kind": "physics",
+      "stem": "In a patient with retroperitoneal fibrosis, the periaortic mass is followed on MRI. What mainly determines its signal intensity on T2-weighted images?",
+      "options": ["The degree of fibrosis versus active inflammation", "The patient's serum IgG4 level", "The amount of calcification in the mass", "The presence of intralesional fat", "The degree of ureteral obstruction"],
+      "answer": 0,
+      "explain": "Active, inflammatory and cellular plaques contain more edema and are relatively T2 hyperintense and enhance more, whereas mature fibrotic plaques are T2 hypointense with little enhancement. That is why T2 signal and enhancement vary from case to case, while T1 signal is usually low to intermediate. Serum IgG4 levels can be normal and do not determine the MRI appearance.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 65-year-old man with IgG4-related disease undergoes CT for vascular involvement. Where is IgG4-related aortitis or periaortitis most commonly found?",
+      "options": ["Infrarenal abdominal aorta and iliac arteries", "Ascending aorta and aortic root", "Aortic arch and supra-aortic branches", "Descending thoracic aorta", "Coronary arteries"],
+      "answer": 0,
+      "explain": "The infrarenal abdominal aorta and iliac arteries are the most common cardiovascular sites, with diffuse, homogeneously enhancing wall thickening greater than 2 mm. Supra-aortic branch and arch involvement is more typical of Takayasu arteritis and giant cell arteritis. Coronary involvement in IgG4-related disease is rare and usually accompanies another vascular lesion.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old man with autoimmune pancreatitis has multiple small, bilateral, round and wedge-shaped peripheral renal cortical lesions. Which enhancement behavior on multiphase CT is most typical?",
+      "options": ["Invisible unenhanced, hypoattenuating in early phase, isoattenuating on delayed phases", "Hyperattenuating unenhanced, with no enhancement on any phase", "Hyperenhancing in arterial phase with washout on delayed phase", "Hypoattenuating on all phases with a striated nephrogram and perinephric stranding", "Fat attenuation unenhanced with mild enhancement"],
+      "answer": 0,
+      "explain": "Peripheral cortical lesions, the most common renal pattern of IgG4-related disease, are usually not seen without contrast, are hypoattenuating on early post-contrast images, and become isoattenuating to the parenchyma on later phases, so a single delayed phase can miss them. Pyelonephritis, infarction, metastases and lymphoma are the differentials; pyelonephritis typically comes with fever and perinephric stranding. Arterial hyperenhancement with washout suggests renal cell carcinoma.",
+      "ref": "s11"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 58-year-old man has sausage-shaped pancreatic enlargement and periureteric soft tissue on CT. His serum IgG4 concentration is normal. How should this result be interpreted?",
+      "options": ["It does not exclude IgG4-related disease, and histopathology is needed for diagnosis", "It excludes IgG4-related disease", "It indicates the disease is burned out and needs no treatment", "It establishes pancreatic adenocarcinoma as the diagnosis", "It means steroid therapy will not be effective"],
+      "answer": 0,
+      "explain": "Serum IgG4 may be elevated or normal in IgG4-related disease, so a normal value does not exclude it. Definitive diagnosis rests on histopathology (IgG4-positive plasma cell infiltration with fibrosis), with imaging raising the suspicion and showing the extent of multiorgan disease. Recognizing the pattern helps avoid treatment delays and unnecessary surgery.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old man has painless, firm enlargement of both submandibular glands for several months. CT shows diffuse homogeneous enlargement and enhancement of the glands without calculi or ductal dilatation. What is the most likely diagnosis?",
+      "options": ["IgG4-related sialadenitis (Kuttner tumor)", "Obstructing submandibular sialolithiasis", "Bilateral Warthin tumors", "Acute bacterial sialadenitis", "Pleomorphic adenoma"],
+      "answer": 0,
+      "explain": "Kuttner tumor, chronic sclerosing sialadenitis of one or both submandibular glands, is part of the IgG4-related disease spectrum and appears as painless, homogeneously enlarged and enhancing glands, low to intermediate on T2. Sialolithiasis and bacterial sialadenitis are painful and show stones or ductal dilatation, and Warthin tumors arise in the parotid. With unilateral involvement, malignancy must be excluded.",
+      "ref": "s3"
+    }
+  ]
+}

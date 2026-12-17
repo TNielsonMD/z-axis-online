@@ -1,0 +1,171 @@
+{
+  "slot": "RS06",
+  "questions": [
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man with stage IV chronic kidney disease (eGFR 22 mL/min/1.73 m2) has new confusion, and brain metastases are suspected. Contrast-enhanced MRI is clinically indicated. What is the most appropriate approach?",
+      "options": [
+        "Give a group II agent at the lowest diagnostic dose",
+        "Perform non-contrast MRI only",
+        "Give a group I agent at half the standard dose",
+        "Perform contrast-enhanced CT instead",
+        "Postpone imaging until nephrology approves gadolinium"
+      ],
+      "answer": 0,
+      "explain": "Group II agents carry a vanishingly small, possibly nonexistent, risk of NSF even in stage IV or V CKD, so they should not be withheld when contrast MRI is medically indicated; give the lowest dose needed for diagnosis. Withholding contrast would lower sensitivity for metastases with no real safety gain. Group I agents are never acceptable in CKD, whatever the dose.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "An MRI department is reviewing its gadolinium formulary. Which of the following agents has a macrocyclic chelate structure?",
+      "options": [
+        "Gadoteridol",
+        "Gadodiamide",
+        "Gadopentetate dimeglumine",
+        "Gadobenate dimeglumine",
+        "Gadoversetamide"
+      ],
+      "answer": 0,
+      "explain": "Gadoteridol is macrocyclic, as are gadoterate, gadobutrol and gadopiclenol; all macrocyclic agents are in ACR group II. Gadodiamide, gadopentetate and gadoversetamide are linear group I agents with the highest NSF risk. Gadobenate is linear but is still classified as group II.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A resident states that every linear gadolinium-based contrast agent belongs to ACR group I. Which linear agent is in fact classified in group II?",
+      "options": [
+        "Gadobenate dimeglumine",
+        "Gadopentetate dimeglumine",
+        "Gadodiamide",
+        "Gadoversetamide"
+      ],
+      "answer": 0,
+      "explain": "The ACR groups are based on observed NSF risk, not on structure alone. Gadobenate dimeglumine (and gadoxetate disodium) are linear yet have very few unconfounded NSF cases, so they are group II. Gadopentetate, gadodiamide and gadoversetamide are the linear group I agents, contraindicated in patients with severe renal impairment.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "Why are linear gadolinium-based contrast agents more likely than macrocyclic agents to cause nephrogenic systemic fibrosis in patients with renal failure?",
+      "options": [
+        "Their chelates bind gadolinium less tightly, so free gadolinium is released",
+        "Their higher relaxivity requires larger doses",
+        "They are cleared only by hepatobiliary excretion",
+        "Their high osmolality causes direct tubular toxicity",
+        "They cross the intact blood-brain barrier"
+      ],
+      "answer": 0,
+      "explain": "In renal failure, slow excretion keeps the agent circulating for a long time, and less stable chelates gradually release free (unchelated) gadolinium, which deposits in tissues and in rare cases triggers NSF. Linear chelates hold gadolinium less tightly than the cage-like macrocyclic structure. NSF is not a nephrotoxic effect; it is a fibrosing disease of the skin and other organs caused by deposited gadolinium.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "Group I gadolinium-based contrast agents carry the highest risk of nephrogenic systemic fibrosis. Below what eGFR does the FDA contraindicate them?",
+      "options": [
+        "15 mL/min/1.73 m2",
+        "30 mL/min/1.73 m2",
+        "45 mL/min/1.73 m2",
+        "60 mL/min/1.73 m2"
+      ],
+      "fixed": true,
+      "answer": 1,
+      "explain": "Group I agents are contraindicated when eGFR is below 30 mL/min/1.73 m2 (stage IV and V CKD), the population in which nearly all NSF cases occurred. The ASNR goes further and advises never giving group I agents to patients with any history of CKD. An eGFR under 15 defines stage V, but the contraindication starts at stage IV.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 55-year-old ICU patient has acute kidney injury, with creatinine tripled over 48 hours, and needs a contrast-enhanced brain MRI. A colleague says the ACR group II reassurance for CKD applies equally here. What is the best response?",
+      "options": [
+        "The group risk data come from CKD, and data on NSF risk in AKI are very limited",
+        "Group I agents are preferred in AKI because they clear faster",
+        "Group II agents have been proven safe in AKI",
+        "AKI carries no NSF risk with any agent",
+        "AKI should be managed exactly like stage II CKD"
+      ],
+      "answer": 0,
+      "explain": "The ACR group framework describes NSF risk in chronic kidney disease and does not apply to acute kidney injury. Rare NSF cases have occurred in AKI, and there is very little agent-specific data for it. eGFR is also unreliable when creatinine is changing, so the decision to give contrast needs individual weighing of risk and benefit rather than automatic reassurance.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "An outpatient neuroradiology practice uses only group II gadolinium agents. The quality committee asks whether patients still need a renal-disease questionnaire and an eGFR before contrast MRI. What does the ASNR statement recommend?",
+      "options": [
+        "Routine renal questionnaires and eGFR testing are unnecessary",
+        "eGFR is required within 6 weeks for every patient",
+        "eGFR is required for all patients over 60",
+        "A renal questionnaire remains mandatory for every patient",
+        "eGFR is required only for patients with diabetes"
+      ],
+      "answer": 0,
+      "explain": "If only group II agents are used, routinely asking about renal disease or measuring renal function adds safety steps with no real benefit, because the NSF risk is so low that it may not exist. The ACR Manual similarly calls such screening optional for group II agents at standard doses. Screening still matters in any practice that might give a group I agent.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 70-year-old woman with stage V CKD, not yet on dialysis, needs MR perfusion with a gadolinium bolus to follow a treated glioblastoma. A group II agent will be used. What should be done about NSF-specific informed consent?",
+      "options": [
+        "Proceed without NSF-specific informed consent",
+        "Obtain written consent describing NSF risk",
+        "Obtain written approval from nephrology",
+        "Substitute a group I agent at reduced dose"
+      ],
+      "answer": 0,
+      "explain": "When there is a valid clinical indication, a group II agent can be given to patients with stage IV or V CKD without separate informed consent, because the NSF risk is minuscule if it exists at all. As always, the supervising radiologist confirms the contrast is necessary and uses the lowest diagnostic dose. Group I agents should never be given to patients with CKD.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "Gadopiclenol is a recently approved macrocyclic agent with very high relaxivity. What is its principal theoretical advantage?",
+      "options": [
+        "Comparable enhancement with about half the gadolinium dose",
+        "Proven absence of NSF risk in dialysis patients",
+        "Exclusive hepatobiliary excretion",
+        "Linear chelation that speeds renal clearance",
+        "Usefulness for oral administration"
+      ],
+      "answer": 0,
+      "explain": "Its high relaxivity gives the same or better enhancement while giving about half as many gadolinium atoms, which may reduce gadolinium retention in patients who receive many doses. It is in group II and is expected to be safe because of its macrocyclic chelate, but safety in CKD still has to be confirmed with more experience. Claiming its NSF safety is already proven overstates the evidence.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 10-day-old neonate with seizures needs contrast-enhanced brain MRI. How should the ASNR recommendations on gadolinium in renal impairment be applied?",
+      "options": [
+        "Use a group II agent, with caution for possible renal immaturity",
+        "Gadolinium is contraindicated in all infants",
+        "Use a group I agent because neonates clear it faster",
+        "Use a group II agent with no special consideration",
+        "Defer contrast until eGFR can be measured reliably"
+      ],
+      "answer": 0,
+      "explain": "The CKD recommendations apply to pediatric patients too, and very few pediatric NSF cases have been reported. Neonates and infants are the exception that calls for caution, because immature kidneys excrete the agent more slowly. A group II agent is used when clearly indicated, at the lowest diagnostic dose. Group I agents are never the choice.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "Nephrogenic systemic fibrosis became much rarer after about 2007, even though gadolinium use kept growing. What was the main reason?",
+      "options": [
+        "Group I agents were withheld from patients with renal disease",
+        "Hemodialysis became routine after every gadolinium dose",
+        "Iodinated contrast CT replaced gadolinium MRI",
+        "Macrocyclic agents were given at double dose",
+        "Gadolinium was restricted to patients under 60"
+      ],
+      "answer": 0,
+      "explain": "The worldwide drop in NSF followed regulatory action by the FDA, Health Canada and the European Medicines Agency to withhold high-risk group I agents from patients with renal impairment. Since then, a large body of evidence has shown that group II agents carry little or no NSF risk even in advanced CKD. Using contrast less overall was not what drove the decline.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "Which of the following patients would have had the highest risk of developing nephrogenic systemic fibrosis?",
+      "options": [
+        "A hemodialysis patient who received gadodiamide",
+        "A hemodialysis patient who received gadoteridol",
+        "A patient with eGFR 50 who received gadoterate",
+        "A patient with eGFR 85 who received gadobutrol",
+        "A patient with eGFR 40 who received gadobenate"
+      ],
+      "answer": 0,
+      "explain": "NSF risk depends on two things together: severe renal impairment (stage IV or V CKD, including dialysis) and a less stable group I agent such as gadodiamide. A dialysis patient given the macrocyclic group II agent gadoteridol has a minuscule risk, and patients with moderate or normal renal function given group II agents are at essentially no risk.",
+      "ref": "s6"
+    }
+  ]
+}

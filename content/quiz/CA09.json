@@ -1,0 +1,91 @@
+{
+  "slot": "CA09",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 64-year-old woman had her pacing system explanted for pocket infection last year and is now referred for MRI. What does the arrow on her preprocedure radiograph indicate?",
+      "image": { "src": "11195763/qyad009f1.webp", "crop": [0.42, 0.08, 0.75, 0.45], "alt": "Frontal chest radiograph, detail of the left upper chest" },
+      "options": ["Retained pacing lead fragment", "Embolized vascular coil", "Surgical ligation clip", "Calcified lymph node", "Venous stent"],
+      "answer": 0,
+      "explain": "A short linear radiopaque segment lying along the course of the left subclavian vein after device extraction is a retained lead remnant. Lead fragments left after removal must be identified and reported because they matter for MRI safety screening and for future venous access. A coil or stent would have a characteristic helical or mesh pattern and a different clinical history.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 79-year-old man had a device implanted for symptomatic bradycardia. Which device type is shown?",
+      "image": { "src": "11195763/qyad009f2.webp", "crop": [0, 0, 1, 0.9], "alt": "Frontal chest radiograph" },
+      "options": ["Single-chamber pacemaker", "Dual-chamber pacemaker", "Implantable cardioverter-defibrillator", "Cardiac resynchronization therapy device", "Leadless pacemaker"],
+      "answer": 0,
+      "explain": "A right infraclavicular generator with a single lead whose tip points toward the right ventricular apex (left of the spine) is a single-chamber ventricular pacemaker. A dual-chamber system adds a right atrial lead, a CRT device adds a coronary sinus left ventricular lead, and an ICD lead shows one or two thick shock coils. A leadless pacemaker has no generator or lead at all.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old man had a left-sided dual-chamber pacemaker placed today. What does the black arrow on the lateral radiograph indicate?",
+      "image": { "src": "11195763/qyad009f3.webp", "crop": [0.505, 0.04, 1, 0.92], "alt": "Lateral chest radiograph" },
+      "options": ["Atrial lead in the right atrial appendage", "Lead in the coronary sinus", "Dislodged atrial lead", "Ventricular lead in the outflow tract", "Lead perforating the atrial wall"],
+      "answer": 0,
+      "explain": "An atrial lead placed in the right atrial appendage curves into a J shape and points anteriorly and upward on the lateral view, as shown. A coronary sinus lead instead courses posteriorly along the atrioventricular groove toward the lateral or posterolateral left ventricle. A lateral view is needed to confirm lead position because frontal projection alone can hide anterior-posterior errors.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 71-year-old woman with intermittent heart block has a frontal radiograph showing two small rectangular devices over the left lower chest and no generator or leads. What does the black arrow on the lateral view indicate?",
+      "image": { "src": "11195763/qyad009f4.webp", "crop": [0.505, 0.05, 1, 0.9], "alt": "Lateral chest radiograph" },
+      "options": ["Leadless pacemaker in the right ventricle", "Subcutaneous implantable loop recorder", "Retained lead fragment", "Subcutaneous ICD electrode", "Epicardial pacing wire"],
+      "answer": 0,
+      "explain": "A small capsule-shaped device projecting within the heart over the right ventricle is a leadless pacemaker, inserted through the femoral vein. The implantable loop recorder (white arrow) lies subcutaneously in front of the sternum on the lateral view. Because the two look alike on a frontal radiograph, the lateral view is what separates them.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "Two days after a left dual-chamber pacemaker was placed, a 68-year-old man has pleuritic chest pain and loss of ventricular capture. The arrow indicates the tip of the ventricular lead. What is the most likely complication?",
+      "image": { "src": "11195763/qyad009f7.webp", "crop": [0, 0.08, 0.495, 0.9], "alt": "Portable frontal chest radiograph" },
+      "options": ["Myocardial perforation by the ventricular lead", "Twiddler syndrome", "Lead fracture at the first rib", "Atrial lead dislodgement", "Pneumothorax from subclavian puncture"],
+      "answer": 0,
+      "explain": "The ventricular lead tip projects at or beyond the edge of the cardiac silhouette inferolaterally, past the expected right ventricular apex, which with chest pain and loss of capture indicates myocardial perforation. Perforation is more frequent with ICD leads than pacemaker leads. Two-view radiography is a useful screen, but CT is more sensitive and specific. Twiddler syndrome causes lead retraction toward the generator, not lead advancement through the myocardium.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 76-year-old woman with a dual-chamber pacemaker has intermittent loss of atrial sensing on device interrogation. Which finding is shown on the lateral radiograph?",
+      "image": { "src": "11195763/qyad009f9.webp", "crop": [0.505, 0.03, 1, 0.97], "alt": "Lateral chest radiograph" },
+      "options": ["Dislodged atrial lead", "Ventricular lead perforation", "Atrial lead fracture", "Normal atrial lead in the appendage", "Lead in the coronary sinus"],
+      "answer": 0,
+      "explain": "The atrial lead tip (black arrow) lies low and has lost its anterior J configuration, so it no longer sits in the right atrial appendage, while the ventricular lead (red arrow) remains at the apex. Atrial leads dislodge more often than ventricular leads, and the change is easier to see on the lateral view than on the frontal view. A normal appendage lead curves anteriorly and upward in a J shape.",
+      "ref": "s13"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man with heart failure and left bundle branch block has a new device. The frontal radiograph shows right atrial and right ventricular leads plus a third lead that curves posteriorly and laterally over the left ventricle. Through which structure was the third lead placed?",
+      "options": ["Coronary sinus", "Left atrial appendage", "Through a patent foramen ovale", "Azygos vein", "Pericardial space"],
+      "answer": 0,
+      "explain": "The left ventricular lead of a cardiac resynchronization device is passed from the right atrium into the coronary sinus and then into a cardiac vein on the lateral or posterolateral left ventricular wall. Its posterior course on the lateral view separates it from a right ventricular lead, which points anteriorly. An epicardial lead placed surgically is a different technique and does not follow this venous course.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with a transvenous device receives an inappropriate shock. On review of his radiograph, at which site is a lead fracture most likely?",
+      "options": ["Between the clavicle and first rib", "At the tricuspid valve", "At the lead tip in the right ventricular apex", "Within the superior vena cava", "In the right atrial appendage"],
+      "answer": 0,
+      "explain": "Lead fracture is one of the most common chronic complications and occurs where the lead is under repeated mechanical stress, typically where it passes between the clavicle and first rib (subclavian crush) or at overly tight fixation sutures. Fracture can cause failure to sense or pace and, in defibrillators, inappropriate shocks. The entire lead should be traced for a break or discontinuity, comparing with prior films.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman with a pacemaker develops rhythmic hiccups and loss of capture. Radiographs show the generator rotated within its pocket and the leads coiled around it, with the lead tips pulled back into the SVC. What is the most likely diagnosis?",
+      "options": ["Twiddler syndrome", "Lead perforation", "Lead fracture", "Pocket hematoma", "Superior vena cava obstruction"],
+      "answer": 0,
+      "explain": "Twiddler syndrome results from conscious or unconscious manipulation of the generator, which rotates in its pocket and winds the leads around it, pulling them back from the heart. The retracted leads can stimulate the phrenic nerve or diaphragm and cause loss of capture. A simple fracture shows a break in an otherwise normally positioned lead without the generator twisting and lead coiling.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man with prior ventricular tachycardia has a transvenous device. On his radiograph, which feature identifies the device as a defibrillator rather than a pacemaker?",
+      "options": ["Thick radiopaque shock coil on the lead", "A lead tip in the right ventricular apex", "A generator in the left infraclavicular region", "Two transvenous leads", "A J-shaped atrial lead"],
+      "answer": 0,
+      "explain": "High-energy devices (ICD and CRT-D) are recognized by one or two thick coiled shock electrodes along the lead, through which the shock is delivered. Generator position, a right ventricular apical lead, and the number of leads are shared with ordinary pacemakers. Also note that epicardial and subcutaneous ICD systems can shock but cannot pace.",
+      "ref": "s8"
+    }
+  ]
+}

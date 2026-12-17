@@ -1,0 +1,108 @@
+<!--title: Badges, survey meters, time and distance-->
+<section><h2 id="s7-5">Radiation detectors</h2>
+<p>The exam asks three things from this lesson: which instrument fits which job, where the badge goes, and inverse-square arithmetic. Very little of it is conceptually hard. It is mostly a matching exercise, and the exam likes matching exercises. Shielding, ALARA and the regulators follow in Lesson 26.</p>
+
+<h3 id="s7-5-1">Personnel dosimeters</h3>
+<p>A personnel dosimeter records a worker's dose over a wear period, usually a month for fluoroscopy and interventional staff, and its reading is the legal dose record. Badges report dose at three tissue depths: deep dose at 1 cm, Hp(10), which is used for effective dose; lens dose at 0.3 cm, Hp(3); and shallow dose at 0.007 cm, Hp(0.07), for skin and extremities.</p>
+<p>The NRC requires monitoring of adults likely to exceed 10% of any annual limit (for example 5 mSv effective dose), and of minors and declared pregnant workers likely to exceed 1 mSv. Workers whose annual dose exceeds 1 mSv receive a written annual report. A <strong>control badge</strong>, kept away from radiation, travels with each batch, and its reading is subtracted from every worker's.</p>
+
+<h4 id="s7-5-1-tld">Thermoluminescent dosimeters (TLDs)</h4>
+<p>A TLD is a small lithium fluoride crystal doped with magnesium and titanium (LiF:Mg,Ti). Radiation lifts electrons into the conduction band, and some fall into traps in the band gap. The reader heats the crystal, the electrons escape and recombine, and a photomultiplier tube measures the light they emit (<a class="xref" href="#x-phy12-d1">Figure 25.1</a>). The plot of light against temperature is the <strong>glow curve</strong>, and its area is proportional to dose.</p>
+<p>LiF has an effective atomic number of about 8.2, close to soft tissue, so its response hardly changes with photon energy. Its chips are also small, which makes it the usual <strong>ring dosimeter</strong>. The drawbacks are that heating empties the traps, so a TLD is read only once, that some signal fades over weeks, and that many systems cannot report below about 0.1 mSv.</p>
+
+<figure class="fig" id="x-phy12-d1"><img src="/physics/img/PHY12-d1.svg" width="860" height="470" alt="Energy band diagrams of a luminescent dosimeter showing electrons trapped in the band gap during exposure and released by heat or light during readout, giving blue light"><figcaption><b class="cap-label">Figure 25.1.</b> <span class="cap-p"><strong>How TLD and OSL badges store dose.</strong> Traps catch electrons in proportion to dose. Heat (TLD) or green light (OSL) frees them, and the light they emit is counted.</span></figcaption></figure>
+
+<h4 id="s7-5-1-osl">Optically stimulated luminescent (OSL) dosimeters</h4>
+<p>The OSL badge is the standard whole-body dosimeter in U.S. hospitals. Its detector is carbon-doped aluminum oxide (Al<sub>2</sub>O<sub>3</sub>:C), which stores charge like a TLD but is read with green light and emits blue light. A brief stimulation frees only a small fraction of the trapped charge, so the badge can be re-read to confirm a high result. One commercial system reports photon doses from 0.01 mSv to 10 Sv, about ten times more sensitive than many TLD systems.</p>
+<p>Al<sub>2</sub>O<sub>3</sub> has a higher effective atomic number (about 11) than tissue, so it over-responds to low-energy photons. Small filters over parts of the element correct this: comparing the readings behind each filter tells the processor the beam energy and separates deep from shallow dose (<a class="xref" href="#x-phy12-t1">Table 25.1</a>).</p>
+
+<figure class="tbl" id="x-phy12-t1"><figcaption><b class="cap-label">Table 25.1.</b> <span class="cap-title">Personnel dosimeters compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Type</th><th>Readout</th><th>Strengths</th><th>Weaknesses</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Film (historical)</td><td>Film darkening</td><td>Permanent record</td><td>Heat and light fog; low-energy over-response</td><td>Largely retired</td></tr>
+<tr><td>TLD (LiF)</td><td>Heat → light</td><td>Tissue-equivalent; tiny</td><td>Read once; fading</td><td>Ring badge</td></tr>
+<tr><td>OSL (Al<sub>2</sub>O<sub>3</sub>:C)</td><td>Green light → blue light</td><td>0.01 mSv sensitivity; re-readable</td><td>Needs energy filters</td><td>Collar and waist badges</td></tr>
+<tr><td>Direct ion storage</td><td>Charge lost from a floating gate</td><td>Read on demand</td><td>Not real time</td><td>Self-read badges</td></tr>
+<tr><td>Electronic</td><td>Silicon diode, live display</td><td>Instant feedback; alarms</td><td>May under-read pulsed beams</td><td>IR and cardiology feedback</td></tr>
+</tbody></table></div>
+</figure>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A direct-ion storage (DIS) dosimeter is a tiny ion chamber over a transistor whose floating gate holds a charge. Radiation discharges the gate in proportion to dose, and the charge can be read on demand without erasing it. Electronic real-time dosimeters use a silicon diode and display dose and dose rate live. They are excellent feedback tools, but they may under-respond to short fluoroscopy pulses and are often not the dose of record.</p>
+
+<h4 id="s7-5-1-wear">Where the badge goes</h4>
+<p>Badge position decides what is measured (<a class="xref" href="#x-phy12-d2">Figure 25.2</a>). With one badge and an apron, wear it <strong>at the collar, outside the apron and thyroid shield</strong>. There it approximates lens and thyroid dose, and it is the badge most likely to reveal a problem. A single badge under the apron misses the head and neck and can underestimate effective dose many times over.</p>
+<p>A second badge goes at the waist under the apron, and a formula combines the two. The NRC accepts the CRCPD (Webster) formula for effective dose equivalent, EDE = 1.5 H<sub>W</sub> + 0.04 H<sub>N</sub>, where H<sub>W</sub> is the waist reading and H<sub>N</sub> the collar reading. NCRP Report 122 uses E ≈ 0.5 H<sub>W</sub> + 0.025 H<sub>N</sub>.</p>
+<p>Take an interventionalist whose monthly readings are 10 mSv at the collar and 0.2 mSv at the waist. EDE = 1.5 × 0.2 + 0.04 × 10 = 0.3 + 0.4 = 0.7 mSv. Calling the collar reading “effective dose” would overstate it about 14-fold. With a collar badge alone, the CRCPD method accepted by the NRC reports the collar reading itself as EDE or, once that reading exceeds 25% of the annual limit, 0.3 × the collar dose (here 3 mSv, still conservative).</p>
+<p>A ring badge goes under the glove on the hand nearest the beam or the syringe, with the chip facing the source. It measures an extremity, not the whole body. A declared pregnant worker wears a fetal badge at the waist under the apron, usually exchanged monthly. Never share a badge, never wear it during your own medical imaging, and never leave it on an apron in the room.</p>
+
+<figure class="fig" id="x-phy12-d2"><img src="/physics/img/PHY12-d2.svg" width="860" height="460" alt="Left, a figure in a lead apron with collar badge outside the thyroid shield, waist badge under the apron, ring badge and lead glasses; right, side view of an under-table x-ray tube showing larger scatter contours below the table than above"><figcaption><b class="cap-label">Figure 25.2.</b> <span class="cap-p"><strong>Badge placement and the scatter field.</strong> Left, where the collar, waist and ring badges go. Right, scatter is strongest where the beam enters the patient, so an under-table tube gives the highest dose below the table.</span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> A single badge goes at the collar, outside the apron and thyroid shield. A second badge goes at the waist under the apron, and the two readings are combined by formula, never simply added.</p>
+
+<h4 id="s7-5-1-limits">Why badge readings mislead</h4>
+<p>The commonest failure is human: badges not worn, worn under the apron instead of outside it, swapped, or left in the room. A badge left clipped to an apron on the rack records the dose to the rack. Poor compliance makes recorded doses falsely low and hides poor technique.</p>
+<p>Even a badge worn correctly measures only one spot in a very non-uniform scatter field, depends somewhat on energy and angle, and reports weeks after the exposure. A collar badge overestimates lens dose when leaded glasses are worn, and it should be clipped on the side of the body facing the patient and tube, where the head receives most scatter. When lens dose approaches its limit, a dedicated dosimeter at the eyes is better. High readings should trigger an investigation.</p>
+
+<h3 id="s7-5-2">Area monitors</h3>
+<p>Area monitors measure radiation at a place and not on a person, and the exam question is nearly always which instrument fits the job.</p>
+
+<h4 id="s7-5-2-gas">Gas-filled detectors</h4>
+<p>Ion chambers and Geiger–Müller (GM) counters are gas-filled tubes with a voltage across them. Radiation ionizes the gas, spending about 34 eV per ion pair in air, and the ions drift to the electrodes. The voltage sets the gas multiplication (<a class="xref" href="#x-phy12-d3">Figure 25.3</a>).</p>
+
+<figure class="fig" id="x-phy12-d3"><img src="/physics/img/PHY12-d3.svg" width="860" height="512" alt="Curve of collected ion pairs against applied voltage for alpha and beta particles, with recombination, ionization chamber, proportional, limited proportional, Geiger-Müller and discharge regions and the instruments that use each"><figcaption><b class="cap-label">Figure 25.3.</b> <span class="cap-p"><strong>The gas-detector response curve.</strong> On the ionization-chamber plateau every primary ion is collected with no gain. In the proportional region the signal is multiplied but stays proportional. In the Geiger–Müller region every event gives an identical pulse.</span></figcaption></figure>
+
+<h4 id="s7-5-2-ion">Ion chambers</h4>
+<p>An ion chamber collects all primary ions without multiplication. The current is tiny but proportional to the rate of energy deposition, so the meter reads exposure or air kerma rate accurately and nearly independently of photon energy. It is the instrument for <strong>measuring</strong> dose rate: at 1 m from a therapy patient before release, at a package surface, around a fluoroscope or behind a new wall. Its weakness is low sensitivity, so it cannot find a small spill. The dose calibrator (Lesson 88) and the physicist's x-ray and CT chambers work the same way.</p>
+
+<h4 id="s7-5-2-gm">Geiger–Müller counters</h4>
+<p>A GM tube runs at a higher voltage. One ionizing event sets off an avalanche along the whole anode wire, so every event gives the same large pulse whatever its energy. The tube is very sensitive, but it gives no energy information and cannot identify a radionuclide. After each discharge comes a <strong>dead time</strong> of tens to a few hundred microseconds when the tube cannot respond. A GM meter therefore reads low in strong fields, and beside a large source it can paralyze and read near zero, which is false reassurance.</p>
+<p>The thin-window <strong>pancake probe</strong> is the standard tool for finding contamination on benches, hands and shoes. It detects energetic betas well (roughly 15–40% efficiency for phosphorus-32, a pure beta emitter) but gamma rays at under 1%. Survey meters are calibrated before first use, annually and after repair.</p>
+
+<h4 id="s7-5-2-scint">Scintillators</h4>
+<p>A scintillator turns absorbed energy into light, which a photomultiplier converts into a pulse proportional to the energy deposited. Thallium-doped sodium iodide, NaI(Tl), is dense and contains iodine (Z = 53), so it stops gamma rays far better than gas. A NaI probe is therefore much more sensitive to photons than a GM tube, and its pulse heights can identify a radionuclide. A thin NaI probe is the right choice for iodine-125 seeds, whose low-energy photons a pancake probe barely sees (<a class="xref" href="#x-phy12-t2">Table 25.2</a>).</p>
+
+<figure class="tbl" id="x-phy12-t2"><figcaption><b class="cap-label">Table 25.2.</b> <span class="cap-title">Choosing a survey instrument</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Instrument</th><th>Sensitivity</th><th>Energy information</th><th>Best job</th><th>Pitfall</th></tr></thead>
+<tbody>
+<tr><td>Ion chamber</td><td>Low</td><td>No, but flat response</td><td>Measuring exposure or dose rate</td><td>Misses low-level contamination</td></tr>
+<tr><td>GM, pancake probe</td><td>Very high for betas; poor for gammas</td><td>None</td><td>Finding contamination</td><td>Dead time in high fields</td></tr>
+<tr><td>NaI(Tl) probe</td><td>Very high for gammas</td><td>Yes</td><td>I-125, nuclide identification, very low rates</td><td>Fragile, temperature-sensitive</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> To <em>find</em> a spill or check hands, use a GM meter with a pancake probe. To <em>measure</em> exposure or dose rate, use an ion chamber. For iodine-125, use a thin NaI probe.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> OSL or TLD badges posted in control booths, corridors, hot labs and PET uptake rooms confirm that shielding works, and alarming electronic monitors guard places where rates change quickly, such as cyclotron vaults. NaI “micro-R” meters measure rates near background, and the same crystal serves the well counter and thyroid probe (Lesson 88). Large plastic scintillators at loading docks catch radioactive trash.</p>
+</section>
+
+<section><h2 id="s7-6">Protection principles: time and distance</h2>
+<p>Time, distance and shielding control external dose. Shielding and the remaining principles are in Lesson 26.</p>
+
+<h3 id="s7-6-1">Time</h3>
+<p>Dose equals dose rate times time. In fluoroscopy, tap the pedal instead of holding it, use last-image hold, and save a fluoroscopy loop instead of acquiring a run when the loop suffices. Halving the pulse rate (15 to 7.5 per second) roughly halves the dose rate at a fixed dose per pulse. In PET an apron does little against the injected patient, so time at the bedside, together with distance, is what the technologist controls.</p>
+
+<h3 id="s7-6-2">Distance</h3>
+<p>For a point source, D<sub>2</sub> = D<sub>1</sub> × (d<sub>1</sub>/d<sub>2</sub>)<sup>2</sup>. Double the distance and the dose falls to a quarter; triple it and the dose falls to a ninth. A meter or more away, patient scatter behaves roughly like a point source.</p>
+<p>Suppose the patient's entrance air kerma rate is 20 mGy/min with a 20 × 20 cm field. Scatter at 1 m and 90° is about 0.1% of entrance kerma, so the operator receives 0.02 mGy/min, or 1.2 mGy/h. Then apply the inverse square law: at 0.5 m that becomes 4.8 mGy/h, and at 2 m it is 0.3 mGy/h.</p>
+<p>Scatter is not equal in all directions. It comes mainly from where the beam enters the patient (<a class="xref" href="#x-phy12-d2">Figure 25.2</a>), which is below the table for an under-table tube and on the tube side in a lateral view. In a lateral projection you therefore stand on the detector side. The tube housing does not shield you from radiation scattered by the patient. In nuclear medicine, tongs that move the fingers from 1 cm to 10 cm from a vial cut the dose 100-fold.</p>
+<p class="callout"><strong>What they ask.</strong> Moving from 1 m to 2 m cuts the dose rate to 1/4, and from 1 m to 3 m to 1/9; moving in from 2 m to 1 m raises it 4-fold. Dividing by the distance ratio without squaring it is the wrong answer they always offer. Scatter is greatest on the beam-entrance (tube) side.</p>
+</section>
+
+<section><h2 id="pl25-key">If you remember nothing else</h2>
+<ul>
+<li>The OSL badge is read with light, can be re-read and is the standard whole-body badge, whereas the LiF TLD is read with heat, only once, and is the usual ring badge.</li>
+<li>A single badge goes at the collar outside the apron and thyroid shield, and a second badge, like the fetal badge, goes at the waist under the apron.</li>
+<li>The CRCPD two-badge formula is EDE = 1.5 H<sub>W</sub> + 0.04 H<sub>N</sub>, and the raw collar reading overstates effective dose.</li>
+<li>An ion chamber measures dose rate accurately but is insensitive, whereas a GM pancake probe finds contamination but gives no energy information and reads low in high fields because of dead time.</li>
+<li>NaI(Tl) is the most sensitive to gamma rays and gives energy information, and a thin NaI probe is the one for I-125.</li>
+<li>Dose is proportional to time and to 1/distance<sup>2</sup>, and scatter at 1 m is about 0.1% of entrance kerma (20 × 20 cm field), highest on the tube side.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl25-refs">Sources</h2>
+<ol>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR Part 20, Standards for protection against radiation (§§ 20.1003, 20.1101, 20.1201, 20.1502). Electronic Code of Federal Regulations, current to December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR Part 19, Notices, instructions and reports to workers: inspection and investigations (§§ 19.11–19.13). https://www.ecfr.gov/current/title-10/chapter-I/part-19</li>
+<li>Landauer. Luxel+ optically stimulated luminescence dosimeter: specifications; and TLD dosimetry education pages. https://www.landauer.com/luxel</li>
+<li>Mirion Technologies. Dosimetry apparatus, systems, and methods (direct ion storage dosimeter). U.S. Patent 8,841,622, 2014. https://patents.google.com/patent/US8841622</li>
+<li>Strzelczyk J, Elder D. Monitoring occupational radiation doses in fluoroscopy applications. Council on Ionizing Radiation Measurements and Standards (CIRMS) meeting, October 2010. https://cirms.org/wp-content/uploads/cirms2010/medical/CIRMS2010_Med_Strzelczyk.pdf</li>
+<li>U.S. Nuclear Regulatory Commission. Regulatory Issue Summary 2002-06: Evaluating occupational dose for individuals exposed to NRC-licensed material and medical x-rays (Attachment 1, CRCPD methods). 2002. https://www.nrc.gov/reading-rm/doc-collections/gen-comm/reg-issues/2002/ri02006.pdf</li>
+<li>U.S. Nuclear Regulatory Commission. NUREG-1556, Vol. 9, Rev. 3: Consolidated guidance about materials licenses: program-specific guidance about medical use licenses. 2019 (Appendices K, N and R). https://www.nrc.gov/docs/ML1925/ML19256C219.pdf</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR Part 35, Medical use of byproduct material (§ 35.61, calibration of survey instruments). https://www.ecfr.gov/current/title-10/chapter-I/part-35</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Report No. 147: Structural shielding design for medical x-ray imaging facilities. Bethesda, MD: NCRP, 2004; as presented in Simpkin DJ, AAPM 2004 annual meeting. https://www.aapm.org/meetings/04am/pdf/14-2347-98919.pdf</li>
+</ol></section>

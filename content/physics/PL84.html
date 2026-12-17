@@ -1,0 +1,91 @@
+<!--title: Count-based measurements and how SPECT is acquired-->
+<section><h2 id="s14-2-1">Quantitative studies: one recipe, six organs</h2>
+<p>This lesson covers the numbers that come out of the camera, and the exam likes the arithmetic. None of it is harder than splitting a dinner bill. The questions are about which number to subtract from which.</p>
+<p>Nearly every planar quantitative study follows one recipe: draw a region of interest (ROI) over the organ, subtract background from a nearby ROI scaled to the same area, correct for decay if the study spans hours, and take a ratio. Because both numbers in the ratio come from the same camera, its absolute sensitivity cancels. What does not cancel is anything that changes the two counts unequally: a badly placed background ROI, different tissue depths, decay, or scatter from a second radionuclide. <a class="xref" href="#x-phy38-t1">Table 84.1</a> lists the studies and their reference values.</p>
+
+<figure class="tbl" id="x-phy38-t1"><figcaption><b class="cap-label">Table 84.1.</b> <span class="cap-title">The count-based studies and their normal values</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Study</th><th>Measurement</th><th>Usual reference value</th></tr></thead>
+<tbody>
+<tr><td>Thyroid uptake (radioiodine capsule, probe)</td><td>(Neck − thigh) ÷ (standard in phantom − room background)</td><td>24-h uptake roughly 10–30% (lab-specific)</td></tr>
+<tr><td>Renogram (Tc-99m MAG3 or DTPA)</td><td>Split function from early background-corrected kidney counts; half-time after furosemide</td><td>Split 45–55%; half-time &lt;10 min excludes obstruction, &gt;20 min suggests it</td></tr>
+<tr><td>Gated blood pool (Tc-99m red cells)</td><td>LVEF = (ED − ES) ÷ (ED − background)</td><td>LVEF ≥50%</td></tr>
+<tr><td>Lung perfusion (Tc-99m MAA)</td><td>Geometric-mean percent per lung or zone</td><td>Predicts postoperative FEV<sub>1</sub></td></tr>
+<tr><td>Gallbladder EF (Tc-99m mebrofenin, sincalide)</td><td>(Max − min) ÷ max net counts</td><td>≥38% with a 60-min infusion</td></tr>
+<tr><td>Gastric emptying (Tc-99m sulfur colloid meal)</td><td>Geometric-mean, decay-corrected percent retained</td><td>Delayed if &gt;60% at 2 h or &gt;10% at 4 h</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Reference values come from consensus papers, and local normal ranges vary.</p></div>
+</figure>
+
+<h3 id="s14-2-1-1">Thyroid uptake and parathyroid imaging</h3>
+<p>Radioiodine uptake is measured with a collimated NaI(Tl) probe, not a camera. A capsule identical to the patient's is counted in a plastic neck phantom at the same distance on the same day, so decay cancels. The thigh count estimates the activity in blood and soft tissue around the gland, which makes it the patient's background. The formula is <strong>uptake = (neck − thigh) ÷ (standard in phantom − room background)</strong>.</p>
+<p>Take a neck count of 18,400 counts/min, a thigh count of 2,400, a standard of 81,000 and a room background of 1,000. Uptake is 16,000 ÷ 80,000 = 20%. If you subtract room background from the neck instead of the thigh, you get 17,400 ÷ 80,000 = 22%, which is the standard wrong answer.</p>
+<p>Parathyroid imaging with Tc-99m sestamibi relies on differential washout: thyroid activity fades over about two hours while an adenoma retains the tracer. Subtraction imaging adds a thyroid-only agent, normalizes its image to the sestamibi thyroid counts and subtracts it. Motion between the two images leaves false residual foci, so I-123 (159 keV) and Tc-99m (140 keV) are acquired simultaneously, at the cost of crosstalk between two windows that sit close together. SPECT/CT localizes ectopic glands.</p>
+
+<h3 id="s14-2-1-2">Renogram</h3>
+<p>A renogram is a dynamic posterior acquisition, and a time–activity curve is drawn for each kidney. Tc-99m MAG3 is secreted by the tubules and gives good images even when function is poor. Tc-99m DTPA is filtered by the glomeruli and can estimate GFR. Split function uses background-subtracted counts during uptake, typically 1–2 or 1–3 min after injection, before tracer leaves the kidney: left % = L ÷ (L + R). After furosemide, a clearance half-time under 10 min excludes obstruction and one over 20 min suggests it, although the half-time is never the only criterion.</p>
+<p>The posterior method assumes that both kidneys lie at the same depth. A ptotic or anterior kidney is farther from the camera and is undercounted. The fix is the <strong>geometric mean</strong> of the anterior and posterior counts, √(A × P). For a source at depth d in a body of thickness T, posterior counts are proportional to e<sup>−μd</sup> and anterior counts to e<sup>−μ(T−d)</sup>, so √(A × P) is proportional to e<sup>−μT/2</sup>, and the depth has dropped out. With μ = 0.154 cm<sup>−1</sup> at 140 keV and T = 20 cm, every source is reduced by the same factor, about 0.21, at any depth.</p>
+
+<h3 id="s14-2-1-3">Cardiac: ejection fraction and perfusion</h3>
+<p>The gated blood pool study (MUGA) labels red cells with Tc-99m and divides each R–R interval into typically 16–24 frames, summed over hundreds of beats. In the left anterior oblique view that separates the ventricles, left ventricular counts are proportional to blood volume, so no geometric model is needed: <strong>LVEF = (ED counts − ES counts) ÷ (ED counts − background)</strong>.</p>
+<p>With end-diastolic (ED) counts of 20,000, end-systolic (ES) counts of 9,000 and a background of 4,000 per ROI, LVEF = (16,000 − 5,000) ÷ 16,000 = 69%. Leaving the background out gives 11,000 ÷ 20,000 = 55%. So too little background subtraction lowers the EF, and a background ROI placed over the spleen, where the counts are too high, raises it. Arrhythmia rejection discards beats of abnormal length. Serial MUGA monitors cardiotoxic chemotherapy, and a fall of about 10 points to below 50% is a common alarm.</p>
+<p>Gated perfusion SPECT uses 8 or 16 frames per cycle to give LVEF, volumes and wall motion. Perfusion is displayed as a polar (bull's-eye) map and compared with a normal database. Absolute blood flow needs PET (Lesson 85).</p>
+
+<h3 id="s14-2-1-4">Ventilation–perfusion</h3>
+<p>The order of imaging is a physics question. Tc-99m MAA photons that scatter in the patient lose energy and land in the 81 keV Xe-133 window. So do the lead x-rays (73–87 keV) that they excite in the collimator. The reverse cannot happen, because an 81 keV photon can never deposit 140 keV (<a class="xref" href="#x-phy38-d1">Figure 84.1</a>). Xe-133 ventilation therefore comes first.</p>
+<p>When ventilation uses a Tc-99m aerosol or Technegas, both studies are Tc-99m. Ventilation is still done first, with a small deposited activity, and perfusion follows with a count rate several times higher.</p>
+
+<figure class="fig" id="x-phy38-d1"><img src="/physics/img/PHY38-d1.svg" width="820" height="430" alt="Energy spectrum showing a Tc-99m photopeak at 140 keV with a broad Compton scatter continuum extending below 90 keV into the Xe-133 window centered on 81 keV"><figcaption><b class="cap-label">Figure 84.1.</b> <span class="cap-p"><strong>Downscatter.</strong> Scattered Tc-99m photons fill the lower-energy Xe-133 window (gray overlap), and the reverse cannot happen. The same rule governs every dual-isotope study.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Higher-energy photons scatter down into lower-energy windows and never the other way round, so Xe-133 ventilation is done before Tc-99m MAA perfusion.</p>
+<p>Before lung resection, each lung is divided into zones on anterior and posterior images and the geometric mean of each zone is taken. Predicted postoperative FEV<sub>1</sub> = preoperative FEV<sub>1</sub> × (1 − fraction of perfusion to the lung removed). With an FEV<sub>1</sub> of 2.0 L and 55% of perfusion going to the right lung, a right pneumonectomy leaves a predicted 0.9 L.</p>
+
+<h3 id="s14-2-1-5">Multi-energy imaging</h3>
+<p>A pulse-height analyzer can accept several windows at once. Radionuclides with several useful photons are imaged with the windows summed: Ga-67 at 93, 185 and 300 keV, and In-111 at 171 and 245 keV. Both use a medium-energy collimator, because the collimator is chosen for the highest energy accepted. Dual-isotope studies (In-111 leukocytes with Tc-99m sulfur colloid, or I-123 with Tc-99m sestamibi) follow the downscatter rule: the higher-energy agent contaminates the lower window.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Narrow windows reduce crosstalk at a cost in counts. Side windows next to a photopeak estimate the scatter under it so that it can be subtracted (dual- or triple-energy-window correction). CZT detectors have better energy resolution than NaI(Tl) and separate close peaks more cleanly.</p>
+
+<h3 id="s14-2-1-6">Gallbladder ejection fraction</h3>
+<p>Once Tc-99m mebrofenin has filled the gallbladder, sincalide is infused and GBEF = (maximum − minimum net counts) ÷ maximum. You divide by the maximum, not the minimum. The lower limit of normal is 38% for 0.02 µg/kg infused over 60 min. A maximum of 50,000 and a minimum of 30,000 give a GBEF of 40%. Tc-99m decays 11% in an hour, so without decay correction the minimum reads 26,700 and the GBEF becomes 47%. Uncorrected decay looks like emptying.</p>
+
+<h3 id="s14-2-1-7">Gastric emptying</h3>
+<p>The consensus solid-meal study uses a low-fat egg-white meal labeled with Tc-99m sulfur colloid, imaged at 0, 1, 2 and 4 h. Retention above 60% at 2 h or above 10% at 4 h is delayed, and retention below 30% at 1 h is rapid.</p>
+<p>Two corrections matter. First, food moves from the posterior fundus to the anterior antrum, so anterior counts rise without any emptying, and the geometric mean removes this depth effect. Second, by 4 h only 2<sup>−4/6</sup> = 63% of the Tc-99m remains. A stomach that truly holds 12% appears to hold 7.6% without decay correction, and a delayed study is reported as normal.</p>
+<p class="callout"><strong>What they ask.</strong> The geometric mean √(anterior × posterior) removes source depth from planar quantitation. Without decay correction, gastric emptying looks faster and gallbladder EF looks higher than they are.</p>
+</section>
+
+<section><h2 id="s14-2-2">SPECT and SPECT/CT</h2>
+<p>Single photon emission computed tomography (SPECT) reconstructs slices from planar projections taken around the patient. It removes overlying activity, so contrast improves even though resolution is worse than in close planar imaging. The main uses are myocardial perfusion, bone (spine, pars defects), brain perfusion for seizure foci, I-123 ioflupane dopamine transporter imaging, parathyroid, sentinel nodes, infection and imaging after Lu-177 therapy. The CT of SPECT/CT adds localization and an attenuation map at a modest extra dose. The projections are reconstructed with OSEM or similar methods (Lesson 83).</p>
+
+<h3 id="s14-2-2-2-1">One head or several</h3>
+<p>Counts depend on sensitivity × activity × time, so extra heads buy speed. A single head taking 120 views at 25 s each needs 50 min, and two opposed heads finish in 25 min with the same counts. Dual-head cameras are set opposed (180°) for 360° studies and at 90° (“L-mode”) for 180° cardiac orbits. Triple-head systems were designed for brain.</p>
+
+<h3 id="s14-2-2-2-2">Rotational arc</h3>
+<p>Body, bone and brain SPECT use 360°. Cardiac SPECT commonly uses 180°, from 45° right anterior oblique (RAO) to 45° left posterior oblique (LPO) (<a class="xref" href="#x-phy38-d2">Figure 84.2</a>). The heart lies anterior and to the left. Views from the right posterior side pass through more tissue, collect fewer and more scattered photons from farther away, and add noise rather than information. The shorter arc does not lower the patient's dose, which depends on the administered activity.</p>
+
+<figure class="fig" id="x-phy38-d2"><img src="/physics/img/PHY38-d2.svg" width="880" height="350" alt="Three axial diagrams of SPECT acquisition: a circular orbit with two opposed heads far from the patient's anterior surface, a body-contour orbit with heads close to the body, and a cardiac 180-degree arc from right anterior oblique to left posterior oblique with two heads at 90 degrees"><figcaption><b class="cap-label">Figure 84.2.</b> <span class="cap-p"><strong>SPECT orbits.</strong> A circular orbit (a) must clear the widest dimension, which leaves a gap over the thin anteroposterior dimension. A body-contour orbit (b) stays close at every angle, and the cardiac arc (c) keeps only the views near the heart.</span></figcaption></figure>
+
+<h4 id="s14-2-2-2-2-3">Noncircular orbits</h4>
+<p>Collimator blur grows almost linearly with distance, so the head should stay as close to the patient as it can. Body-contouring orbits, guided by proximity sensors, trace the patient's outline instead of a circle. Resolution improves most for anterior and posterior views of wide patients, and reconstruction that models depth-dependent resolution handles the varying distance.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Step-and-shoot is the usual mode: the head rotates, stops, acquires and moves on. The projections are sharp, but nothing is counted during the moves, which adds minutes over 60–128 stops. In continuous motion the heads rotate steadily and counts are binned into angular frames. No time is lost, but each frame smears activity over its angle, which slightly blurs objects far from the axis.</p>
+
+<h4 id="s14-2-2-2-2-4">Number of views</h4>
+<p>Angular sampling should roughly match spatial sampling, which means about as many views over 360° as there are pixels across the matrix. Body and bone studies use 120–128 views on a 128 × 128 matrix. Cardiac SPECT uses about 60–64 views over 180° on a 64 × 64 matrix with zoom, giving pixels near 6 mm. Too few views produce streaks near the edge of the image and around hot objects such as the bladder. Rings and spokes are different artifacts with different causes (Lesson 85). Pixels should be no larger than about half the system FWHM. For a fixed total time, more views mean fewer counts in each view but the same total counts and the same noise.</p>
+<p class="callout"><strong>What they ask.</strong> Cardiac SPECT uses a 180° arc from RAO to LPO to stay near the heart, and body-contour orbits sharpen the image because collimator blur grows with distance.</p>
+</section>
+
+<section><h2 id="pl84-key">If you remember nothing else</h2>
+<ul>
+<li>Planar quantitation is a ratio of background-corrected counts, so camera sensitivity cancels but depth and decay do not.</li>
+<li>Thyroid uptake is (neck − thigh) ÷ (standard in phantom − room background).</li>
+<li>LVEF is (ED − ES) ÷ (ED − background), and too little background subtraction lowers the EF.</li>
+<li>The geometric mean √(A × P) removes source depth, which is why it is used for gastric emptying, lung perfusion and a ptotic kidney.</li>
+<li>Gastric emptying is delayed if more than 60% is retained at 2 h or more than 10% at 4 h, and skipping decay correction makes it look faster.</li>
+<li>Higher-energy photons downscatter into lower windows, so Xe-133 ventilation comes before Tc-99m MAA perfusion.</li>
+<li>Cardiac SPECT uses a 180° arc from RAO to LPO, body-contour orbits keep the collimator close, and the number of views should roughly match the matrix size.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl84-refs">Sources</h2>
+<ol>
+<li>Abell TL, Camilleri M, Donohoe K, et al. Consensus recommendations for gastric emptying scintigraphy: a joint report of the American Neurogastroenterology and Motility Society and the Society of Nuclear Medicine. J Nucl Med Technol 2008;36(1):44–54. doi:10.2967/jnmt.107.048116</li>
+<li>Ziessman HA, Tulchinsky M, Lavely WC, et al. Sincalide-stimulated cholescintigraphy: a multicenter investigation to determine optimal infusion methodology and gallbladder ejection fraction normal values. J Nucl Med 2010;51(2):277–281. doi:10.2967/jnumed.109.069393</li>
+<li>Taylor AT. Radionuclides in nephrourology, part 1: radiopharmaceuticals, quality control, and quantitative indices. J Nucl Med 2014;55(4):608–615.</li>
+</ol></section>

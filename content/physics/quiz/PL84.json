@@ -1,0 +1,140 @@
+{
+ "slot": "PL84",
+ "questions": [
+  {
+   "id": "PHY38-001",
+   "kind": "calculation",
+   "topic": "Thyroid Uptake",
+   "stem": "A 24-hour radioiodine uptake is measured with a probe: neck 15,800 counts/min, thigh 2,300 counts/min, capsule standard in the neck phantom 46,000 counts/min, room background 1,000 counts/min. What is the uptake?",
+   "options": [
+    "29%",
+    "30%",
+    "33%",
+    "34%"
+   ],
+   "answer": 1,
+   "explain": "Uptake = (neck − thigh) ÷ (standard − room background) = 13,500 ÷ 45,000 = 30%. Subtracting only room background from the neck gives 14,800 ÷ 45,000 = 33%, leaving background off the standard gives 29%, and using raw counts gives 34%.",
+   "ref": "s14-2-1-1"
+  },
+  {
+   "id": "PHY38-002",
+   "kind": "calculation",
+   "topic": "Gated Blood Pool LVEF",
+   "stem": "On a gated blood pool study the left ventricular ROI contains 30,000 counts at end-diastole and 15,000 at end-systole. Background scaled to the same ROI size is 6,000 counts. What is the LVEF?",
+   "options": [
+    "38%",
+    "50%",
+    "63%",
+    "70%"
+   ],
+   "answer": 2,
+   "explain": "Net ED = 24,000 and net ES = 9,000, so LVEF = 15,000 ÷ 24,000 ≈ 63%. Ignoring background gives 50%, subtracting it only from the end-systolic counts gives 70%, and 38% is the fraction of counts left at end-systole.",
+   "ref": "s14-2-1-3"
+  },
+  {
+   "id": "PHY38-003",
+   "kind": "scenario",
+   "topic": "Renal Split Function",
+   "stem": "A posterior-only MAG3 renogram shows split function of 38% right and 62% left. CT shows a ptotic right kidney lying much farther from the posterior skin than the left. What is the best explanation and remedy?",
+   "options": [
+    "Extra attenuation of the deeper right kidney; use the anterior–posterior geometric mean",
+    "Right kidney counts are increased by scatter; repeat with a narrower energy window",
+    "Split function was measured too early; recalculate from counts at 20 minutes",
+    "The background ROI inflates the left kidney; recalculate without background subtraction"
+   ],
+   "answer": 0,
+   "explain": "Posterior-only split function assumes equal kidney depths, so a deeper kidney is undercounted. The geometric mean of anterior and posterior counts is independent of depth. Late counts are distorted by excretion, and dropping background subtraction adds error rather than removing it.",
+   "ref": "s14-2-1-2"
+  },
+  {
+   "id": "PHY38-004",
+   "kind": "calculation",
+   "topic": "Gastric Emptying",
+   "stem": "A solid-meal gastric emptying study gives geometric-mean counts of 60,000 at time 0 and 4,500 at 4 hours. The software did not apply decay correction (Tc-99m, 6 h half-life). What is the true 4-hour retention and interpretation?",
+   "options": [
+    "7.5% retained, normal",
+    "12% retained, delayed",
+    "7.5% retained, delayed",
+    "12% retained, normal"
+   ],
+   "answer": 1,
+   "explain": "After 4 h only 2^(−4/6) ≈ 0.63 of the Tc-99m remains, so the corrected count is 4,500 ÷ 0.63 ≈ 7,140, or about 12% of the initial counts. Retention above 10% at 4 h is delayed. The uncorrected 7.5% would wrongly be called normal.",
+   "ref": "s14-2-1-7"
+  },
+  {
+   "id": "PHY38-005",
+   "kind": "calculation",
+   "topic": "Gallbladder Ejection Fraction",
+   "stem": "During a 60-minute sincalide infusion, background- and decay-corrected gallbladder counts fall from a maximum of 40,000 to a minimum of 26,000. What is the GBEF and its interpretation?",
+   "options": [
+    "65%, normal",
+    "54%, normal",
+    "35%, normal",
+    "35%, below normal"
+   ],
+   "answer": 3,
+   "explain": "GBEF = (40,000 − 26,000) ÷ 40,000 = 35%, below the 38% lower limit for the 60-minute infusion. 65% is the fraction remaining, and 54% divides the change by the minimum instead of the maximum.",
+   "ref": "s14-2-1-6"
+  },
+  {
+   "id": "PHY38-006",
+   "kind": "scenario",
+   "topic": "Ventilation–Perfusion Order",
+   "stem": "A technologist plans to perform the Tc-99m MAA perfusion study first and then a Xe-133 ventilation study on the same camera. What is the main problem with this order?",
+   "options": [
+    "Xe-133 photons will be counted in the 140 keV perfusion window",
+    "Tc-99m scatter will fall into the Xe-133 window and contaminate ventilation",
+    "Xe-133 gas will displace the MAA particles from the pulmonary capillaries",
+    "The collimator required for Xe-133 will blur the perfusion images"
+   ],
+   "answer": 1,
+   "explain": "Higher-energy photons scatter down into lower-energy windows: Tc-99m (140 keV) scatter falls into the 81 keV Xe-133 window. The reverse cannot happen, which is why Xe-133 ventilation is done first. Both agents use a low-energy collimator.",
+   "ref": "s14-2-1-4"
+  },
+  {
+   "id": "PHY38-007",
+   "kind": "calculation",
+   "topic": "Multi-Head SPECT",
+   "stem": "A single-head camera needs 128 views at 20 s per view for a bone SPECT. How long does the same study take on a dual-head camera with heads opposed, keeping the same counts per view?",
+   "options": [
+    "85 min",
+    "43 min",
+    "21 min",
+    "11 min"
+   ],
+   "answer": 2,
+   "explain": "One head needs 128 × 20 s ≈ 43 min. Two opposed heads each acquire 64 views simultaneously, halving the time to about 21 min. 11 min would require four heads, and 85 min doubles rather than halves.",
+   "ref": "s14-2-2-2-1"
+  },
+  {
+   "id": "PHY38-008",
+   "kind": "concept",
+   "topic": "Cardiac SPECT Arc",
+   "stem": "Why do many laboratories acquire Tc-99m myocardial perfusion SPECT over a 180° arc from 45° RAO to 45° LPO instead of a full 360°?",
+   "options": [
+    "Right posterior views are attenuated, scattered and distant, adding mostly noise",
+    "A 180° arc halves the radiation dose received by the patient",
+    "Iterative reconstruction cannot use projections beyond 180°",
+    "The heart moves less while the detectors pass the anterior chest"
+   ],
+   "answer": 0,
+   "explain": "The heart is anterior and left, so views from the right posterior pass through more tissue, count fewer and more scattered photons and are farther away. Dropping them improves contrast and resolution. Patient dose depends on the administered activity, not the arc, and iterative methods can use any set of angles.",
+   "ref": "s14-2-2-2-2"
+  },
+  {
+   "id": "PHY38-009",
+   "kind": "scenario",
+   "topic": "SPECT Angular Sampling",
+   "stem": "To save time, a bone SPECT on a 128 × 128 matrix is acquired with only 32 views over 360°. What is the expected problem, and about how many views are usually acquired?",
+   "options": [
+    "Concentric rings from undersampling; about 64 views",
+    "Star-shaped spokes around the bladder; about 32 views",
+    "No artifact, only fewer total counts; 32 views suffice",
+    "Streaks at the edge and around the bladder; about 120–128 views"
+   ],
+   "answer": 3,
+   "explain": "Angular sampling should roughly match the matrix, about as many views over 360° as pixels across (120–128 for a 128 matrix). Too few views leave angular gaps that produce streaks near the edge and around hot objects such as the bladder. Rings come from detector nonuniformity, and spokes from septal penetration.",
+   "ref": "s14-2-2-2-2-4"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<g stroke="#374151" stroke-width="2">
+<rect x="24" y="30" width="300" height="72" rx="8" fill="#dbeafe"/>
+<rect x="144" y="137" width="300" height="72" rx="8" fill="#dbeafe"/>
+<rect x="264" y="244" width="300" height="72" rx="8" fill="#dbeafe"/>
+<rect x="384" y="351" width="300" height="72" rx="8" fill="#fef3c7"/>
+<rect x="504" y="458" width="300" height="72" rx="8" fill="#fef3c7"/>
+</g>
+<g fill="#1f2937">
+<text x="38" y="53" font-size="15" font-weight="700">Exposure, X</text>
+<text x="38" y="73" font-size="13">charge freed per kg of air (x, γ only)</text>
+<text x="38" y="92" font-size="13">C/kg  ·  roentgen (R)</text>
+<text x="158" y="160" font-size="15" font-weight="700">Air kerma, K</text>
+<text x="158" y="180" font-size="13">kinetic energy given to electrons per kg</text>
+<text x="158" y="199" font-size="13">gray (Gy = J/kg)</text>
+<text x="278" y="267" font-size="15" font-weight="700">Absorbed dose, D</text>
+<text x="278" y="287" font-size="13">energy absorbed per kg of a tissue</text>
+<text x="278" y="306" font-size="13">gray (Gy)  ·  rad</text>
+<text x="398" y="374" font-size="15" font-weight="700">Equivalent dose, H<tspan font-size="12" dy="4">T</tspan></text>
+<text x="398" y="394" font-size="13">organ dose × radiation weighting</text>
+<text x="398" y="413" font-size="13">sievert (Sv)  ·  rem</text>
+<text x="518" y="481" font-size="15" font-weight="700">Effective dose, E</text>
+<text x="518" y="501" font-size="13">risk-weighted sum over all organs</text>
+<text x="518" y="520" font-size="13">sievert (Sv)  ·  rem</text>
+</g>
+<g stroke="#374151" stroke-width="2" marker-end="url(#ah)">
+<line x1="300" y1="102" x2="300" y2="135"/>
+<line x1="420" y1="209" x2="420" y2="242"/>
+<line x1="540" y1="316" x2="540" y2="349"/>
+<line x1="660" y1="423" x2="660" y2="456"/>
+</g>
+<g fill="#1f2937" font-size="13">
+<text x="334" y="124">× W<tspan font-size="12" dy="3">air</tspan><tspan dy="-3">/e = 33.97 J/C: 1 R</tspan> → 8.76 mGy air kerma</text>
+<text x="454" y="231">× ratio of μ<tspan font-size="12" dy="3">en</tspan><tspan dy="-3">/ρ, tissue to air (≈1.05–1.1)</tspan></text>
+<text x="574" y="338">× w<tspan font-size="12" dy="3">R</tspan><tspan dx="5" dy="-3">(1 for x, γ, e⁻; 20 for α)</tspan></text>
+<text x="694" y="445">Σ w<tspan font-size="12" dy="3">T</tspan><tspan dx="5" dy="-3">· H</tspan><tspan font-size="12" dy="3">T</tspan></text>
+</g>
+<g>
+<rect x="24" y="380" width="22" height="22" rx="4" fill="#dbeafe" stroke="#374151" stroke-width="1.5"/>
+<text x="56" y="391" font-size="14" font-weight="700" fill="#1f2937">Physical quantities</text>
+<text x="56" y="409" font-size="13" fill="#1f2937">measured with ion chambers and dosimeters</text>
+<rect x="24" y="440" width="22" height="22" rx="4" fill="#fef3c7" stroke="#374151" stroke-width="1.5"/>
+<text x="56" y="451" font-size="14" font-weight="700" fill="#1f2937">Protection quantities</text>
+<text x="56" y="469" font-size="13" fill="#1f2937">calculated with weighting factors;</text>
+<text x="56" y="487" font-size="13" fill="#1f2937">never measured directly</text>
+</g>
+</svg>

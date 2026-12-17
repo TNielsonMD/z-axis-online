@@ -1,0 +1,108 @@
+{
+  "slot": "MK16",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 16-month-old child with failure to thrive and recurrent infections has a chest radiograph for suspected pneumonia. All the bones are diffusely dense. The lateral view is shown. What is the most likely diagnosis?",
+      "image": { "src": "11736858/rb-57-e20240058-g01.webp", "crop": [0.57, 0, 1, 1], "alt": "Lateral chest radiograph of an infant" },
+      "options": ["Osteopetrosis", "Renal osteodystrophy", "Camurati-Engelmann disease", "Osteopoikilosis", "Diffuse osteoblastic metastases"],
+      "answer": 0,
+      "explain": "Dense sclerotic bands along the superior and inferior endplates give the sandwich vertebra appearance, which together with diffusely dense bones with loss of corticomedullary differentiation in an infant indicates osteopetrosis (the severe autosomal recessive form presents early and carries a poor prognosis). Renal osteodystrophy produces a rugger-jersey spine, with less sharply defined endplate bands, in a patient with chronic kidney disease, not in a toddler. Other osteopetrosis features include bone-within-bone, Erlenmeyer flask deformity, and alternating metaphyseal bands.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 21-year-old man has a shoulder radiograph after a motorcycle crash. He has no shoulder symptoms before the injury. A wrist radiograph shows similar findings in the carpal bones. What is the most likely diagnosis?",
+      "image": { "src": "11736858/rb-57-e20240058-g02.webp", "crop": [0, 0, 0.545, 1], "alt": "Frontal radiograph of the shoulder" },
+      "options": ["Osteopoikilosis", "Osteoblastic metastases", "Melorheostosis", "Osteopathia striata", "Bone infarcts"],
+      "answer": 0,
+      "explain": "Multiple small, round or oval sclerotic foci clustered in the periarticular (metaepiphyseal) humeral head and glenoid, symmetrically involving other juxta-articular sites such as the carpal bones, are typical of osteopoikilosis, a hereditary disorder of multiple bone islands. Osteoblastic metastases are usually more variable in size, favor the axial skeleton, and may show cortical destruction or soft-tissue extension. Bone islands, unlike metastases, typically show no increased uptake on bone scintigraphy.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 25-year-old woman has a knee radiograph after being struck by a car. She has no history of knee problems. AP radiograph is shown. What is the most likely diagnosis?",
+      "image": { "src": "11736858/rb-57-e20240058-g03.webp", "crop": null, "alt": "Frontal radiograph of the knee" },
+      "options": ["Osteopathia striata", "Growth recovery lines", "Melorheostosis", "Ribbing disease", "Osteopoikilosis"],
+      "answer": 0,
+      "explain": "Fine, dense linear striations running parallel to the long axis of the bone in the metaphyses and diaphyses of the femur and tibia, with a normal cortex, are characteristic of osteopathia striata, an incidental, asymptomatic finding. Growth recovery lines are oriented transversely across the metaphysis, not longitudinally. In the iliac bones, the striations of osteopathia striata fan out.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old man has chronic anterior shin pain that began after adolescence. Muscle strength is normal and skull radiographs are normal. Coronal CT reformat of both legs is shown. What is the most likely diagnosis?",
+      "image": { "src": "11736858/rb-57-e20240058-g04.webp", "crop": [0, 0, 0.33, 1], "alt": "Coronal CT reformat of both lower legs, bone window" },
+      "options": ["Ribbing disease", "Camurati-Engelmann disease", "Osteopetrosis", "Melorheostosis", "Osteopathia striata"],
+      "answer": 0,
+      "explain": "Asymmetric periosteal and endosteal cortical thickening of the tibial diaphyses with medullary narrowing, sparing the metaphyses and epiphyses, in an adult whose symptoms began after puberty fits ribbing disease (hereditary multiple diaphyseal sclerosis). Camurati-Engelmann disease is the main mimic but presents in childhood with bone pain, reduced muscle mass, hypotonia and gait problems, and also involves the skull. Ribbing disease is a diagnosis of exclusion; osteoid osteoma, stress fracture, and osteomyelitis must be considered.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old woman has CT after being struck by a car. She reports intermittent mechanical thigh pain for several years. Coronal CT reformat is shown. What is the most likely diagnosis?",
+      "image": { "src": "11736858/rb-57-e20240058-g06.webp", "crop": [0, 0, 0.525, 1], "alt": "Coronal CT reformat of the thigh, bone window" },
+      "options": ["Intramedullary osteosclerosis", "Ribbing disease", "Camurati-Engelmann disease", "Chronic osteomyelitis", "Stress fracture"],
+      "answer": 0,
+      "explain": "Sclerosis confined to the medullary cavity of a long-bone diaphysis, without cortical thickening or periosteal reaction, is the hallmark of intramedullary osteosclerosis, a nonhereditary condition of adults that can cause chronic mechanical pain. Ribbing and Camurati-Engelmann diseases are defined by periosteal and endosteal cortical thickening, which is absent here. Bone scintigraphy shows intense uptake, and stress fracture, osteomyelitis, and bone-forming tumors are the main exclusions.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 39-year-old woman has chronic pain along the lateral forefoot. AP radiograph of the foot is shown. Which sign is demonstrated?",
+      "image": { "src": "11736858/rb-57-e20240058-g07.webp", "crop": null, "alt": "Frontal radiograph of the foot" },
+      "options": ["Dripping candle wax", "Bone within bone", "Rugger jersey", "Picture frame", "Celery stalk"],
+      "answer": 0,
+      "explain": "Flowing, wavy cortical and medullary hyperostosis along one side of the fourth and fifth metatarsals and fifth-ray phalanges produces the dripping candle wax sign of melorheostosis. The process is typically unilateral and segmental, involving one ray or limb in a sclerotomal (dermatomal) pattern, and adjacent soft tissues may show calcification, fibrosis, skin changes, or muscle atrophy. A picture frame vertebra is a sign of Paget disease, and bone within bone is seen in osteopetrosis.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 74-year-old man has hip pain and an elevated serum alkaline phosphatase with normal calcium. AP radiograph of the pelvis is shown. What is the most likely diagnosis?",
+      "image": { "src": "11736858/rb-57-e20240058-g12.webp", "crop": null, "alt": "Frontal radiograph of the pelvis" },
+      "options": ["Paget disease of bone", "Osteoblastic metastases", "Renal osteodystrophy", "Fibrous dysplasia", "Osteopetrosis"],
+      "answer": 0,
+      "explain": "Enlarged bones with thickened cortices, coarse disorganized trabeculae, and altered morphology of the pelvis and proximal femora are typical of the mixed or sclerotic phase of Paget disease, which favors the pelvis, spine, skull, and proximal long bones. Osteoblastic metastases cause sclerosis without bone enlargement or trabecular coarsening, and may erode the cortex. Despite the increased density, pagetic bone is weak and prone to fracture and deformity.",
+      "ref": "s16"
+    },
+    {
+      "kind": "concept",
+      "stem": "A child with diffusely dense bones has had multiple long-bone fractures and progressive visual and hearing loss. What is the underlying defect?",
+      "options": ["Deficient osteoclast resorption", "Excess osteoblast activity", "Defective type I collagen", "Elevated parathyroid hormone", "Impaired mineralization of osteoid"],
+      "answer": 0,
+      "explain": "Osteopetrosis results from reduced osteoclast activity, so bone is not remodeled: it becomes thick and dense but brittle, which explains fractures despite high density. Bony overgrowth of the skull base narrows the neural foramina, causing cranial nerve palsies such as optic and auditory nerve compromise, and marrow crowding can cause cytopenias and infections. Excess osteoblast activity is not the mechanism, and defective type I collagen is the basis of osteogenesis imperfecta, which causes osteopenia rather than sclerosis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 60-year-old man with newly diagnosed prostate cancer has multiple sclerotic foci in the pelvis and spine. Which radiographic finding most strongly favors osteoblastic metastases over a sclerosing bone dysplasia?",
+      "options": ["Cortical erosion with a soft-tissue mass", "Spiculated margins blending with trabeculae", "Symmetric periarticular distribution", "Linear striations parallel to the long axis", "Sclerosis sparing the cortex"],
+      "answer": 0,
+      "explain": "Metastases are infiltrative: they may destroy the cortex and extend into the soft tissues, and the clinical history (prostate, breast, and other primaries) supports the diagnosis. Spiculated brush-like margins blending with adjacent trabeculae are typical of bone islands, symmetric periarticular foci of osteopoikilosis, and longitudinal striations of osteopathia striata. When doubt persists, bone scintigraphy helps because bone islands are typically not active while metastases usually are.",
+      "ref": "s14"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 43-year-old woman with tuberous sclerosis complex has multiple sclerotic foci in the vertebral bodies, pedicles, and laminae of the thoracic spine on chest CT. Which result would best support benign tuberous sclerosis bone lesions rather than osteoblastic metastases?",
+      "options": ["No uptake on bone scintigraphy", "Intense uptake on bone scintigraphy", "Lesion growth on follow-up CT", "Associated cortical destruction", "Low signal on T1-weighted MRI"],
+      "answer": 0,
+      "explain": "Sclerotic bone lesions are a common finding in tuberous sclerosis and favor the vertebral bodies, posterior elements, and sacrum, closely mimicking osteoblastic metastases. Like bone islands, they typically show no tracer uptake on bone scintigraphy, whereas osteoblastic metastases usually show increased uptake. Low T1 signal is seen with any dense sclerotic lesion and does not discriminate.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man on long-term hemodialysis has diffusely increased density of the vertebral bodies on a lateral chest radiograph and diffusely low marrow signal on T1-weighted MRI. Which statement about this condition is correct?",
+      "options": ["The dense bone is weak and prone to fracture", "It is caused by deficient osteoclast activity", "It mainly affects cortical bone of the long-bone diaphyses", "It indicates diffuse marrow infiltration by tumor", "It typically shows dripping candle wax margins"],
+      "answer": 0,
+      "explain": "In renal osteodystrophy, secondary hyperparathyroidism exerts an anabolic effect that produces diffuse osteosclerosis, mainly in the trabecular-rich axial skeleton, yet the bone remains structurally weak and fractures are common. Deficient osteoclast activity is the mechanism of osteopetrosis, not renal osteodystrophy. The uniformly low T1 marrow signal reflects sclerosis, not tumor infiltration, in the absence of focal lesions.",
+      "ref": "s13"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 9-year-old boy has leg pain, a waddling gait, and reduced muscle mass. Radiographs show symmetric fusiform cortical thickening of the femoral and tibial diaphyses and thickening of the skull. What is the most likely diagnosis?",
+      "options": ["Camurati-Engelmann disease", "Ribbing disease", "Intramedullary osteosclerosis", "Melorheostosis", "Osteopoikilosis"],
+      "answer": 0,
+      "explain": "Camurati-Engelmann disease presents in childhood with limb pain, reduced muscle mass, and lower-limb hypotonia, and causes fusiform diaphyseal enlargement with periosteal and endosteal cortical thickening plus cranial hyperostosis; involvement is usually bilateral. Ribbing disease looks similar in the diaphyses but begins after puberty, is often asymmetric or unilateral, and spares the skull. Intramedullary osteosclerosis lacks cortical thickening altogether.",
+      "ref": "s7"
+    }
+  ]
+}

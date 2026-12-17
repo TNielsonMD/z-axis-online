@@ -1,0 +1,116 @@
+<!--title: Detector noise, computed radiography and flat panels-->
+<section><h2 id="s8-1-3-1-2">Mottle, electronic noise and saturation</h2>
+<p>Noise sets the floor of the dynamic range from Lesson 29 and saturation sets the ceiling. The exam describes an image and asks which one you hit.</p>
+<p><strong>Quantum mottle</strong> is the random variation in the number of x-rays absorbed per pixel. It follows Poisson statistics, so relative noise falls as 1/√N, and four times the dose halves it. Over the clinical range a good detector is quantum limited.</p>
+<p><strong>Electronic noise</strong> comes from the readout whether or not x-rays arrive. In a flat panel it is of the order of a thousand to a few thousand electrons per pixel, against about 1,000 electrons from each absorbed 50 keV photon. It is negligible at normal exposures but takes over at very low ones, as in some neonatal imaging.</p>
+<p><strong>Saturation</strong> occurs when a pixel's capacitor, amplifier or digitizer reaches its maximum. Every pixel above that level reads the same, and processing cannot recover it. Flat panels saturate at lower exposures than CR, so a technique one size step too high, or raw beam beside thin anatomy, can clip a DR image (<a class="xref" href="#x-phy14-p1">Figure 30.1</a>). The only fix is to repeat the exposure at the correct size-based technique.</p>
+
+<figure class="fig" id="x-phy14-p1"><img src="/api/img?k=phys/PHY14-p1.webp" width="1000" height="435" alt="Two portable abdominal radiographs: one with the femurs and lateral soft tissue missing as a featureless dark region, the other with a flat black band along the right hemidiaphragm"><figcaption><b class="cap-label">Figure 30.1.</b> <span class="cap-p"><strong>Flat-panel saturation.</strong> Manual techniques one size step too high (about twice the intended exposure on the left, 40% more on the right) clipped the femurs and soft tissue (left) and the lung base at the diaphragm (right, arrow). Both were simulated-grid acquisitions, which aim for a higher detector exposure. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 6.</span></span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> Noise that rises faster than 1/√N at very low exposure is electronic noise. A featureless black region that reprocessing cannot rescue is saturation.</p>
+
+<h3 id="s8-1-3-1-3">Detection efficiency</h3>
+<p>Quantum detection efficiency, the fraction of incident x-rays that interact, is 1 − e<sup>−μt</sup>, so a layer that absorbs 50% absorbs 75% when its thickness is doubled, not 100%. It depends strongly on energy and K-edges.</p>
+<p>An idealized 0.5 mm CsI layer absorbs about 94% of 50 keV photons but 56% at 80 keV, while 0.5 mm of amorphous selenium absorbs 56% at 50 keV. CsI's K-edges (33–36 keV) suit radiographic spectra, and selenium's (12.7 keV) suits mammography. Thicker phosphor absorbs more but blurs more. Sensitivity (signal per unit air kerma) also depends on conversion. Detective quantum efficiency (DQE, Lesson 14) combines absorption, conversion noise and blur, and required dose is inversely proportional to it.</p>
+</section>
+
+<section><h2 id="s8-1-3-2">Computed radiography</h2>
+<p>Computed radiography (CR) fits existing rooms because the plate lives in a cassette. Many departments have replaced it with wireless DR, but it remains in use and, more to the point, on the exam (<a class="xref" href="#x-phy14-d4">Figure 30.2</a>).</p>
+
+<figure class="fig" id="x-phy14-d4"><img src="/physics/img/PHY14-d4.svg" width="860" height="480" alt="Left: energy band diagram of a storage phosphor with an x-ray creating electron–hole pairs, an electron caught in an F-center trap, a red laser lifting it to the conduction band and recombination at europium emitting blue light. Right: a reader in which a laser and rotating polygon mirror sweep a line across a moving plate, with a light guide, PMT and erasure lamp"><figcaption><b class="cap-label">Figure 30.2.</b> <span class="cap-p"><strong>Computed radiography.</strong> (a) Electrons stored in F-center traps are freed by red laser light and emit blue-violet light when they recombine at europium. (b) The laser sweeps across the moving plate, a light guide and photomultiplier tube record the light, and white light then erases the plate.</span></figcaption></figure>
+
+<h3 id="s8-1-3-2-1">Imaging plate and reader</h3>
+<p>The <strong>imaging plate</strong> is a protective coat, storage phosphor crystals in a binder, often a reflective layer, and a support. Each cassette holds one plate and no screen. The <strong>reader</strong> extracts the plate in the dark, scans it with a laser, erases it and returns it.</p>
+
+<h3 id="s8-1-3-2-2">Storage phosphors and the latent image</h3>
+<p>The phosphor is europium-doped barium fluorohalide, typically BaFBr:Eu<sup>2+</sup>. An absorbed x-ray creates electron–hole pairs. The holes convert Eu<sup>2+</sup> to Eu<sup>3+</sup>, and the electrons fall into metastable traps at halide vacancies, called <strong>F-centers</strong>. The local number of trapped electrons is proportional to exposure, and that is the latent image.</p>
+<p>The traps leak. A typical plate loses about 25% of its signal between 10 minutes and 8 hours after exposure, so plates should be read promptly. A plate read hours late is noisier and has a lower exposure index. Stored plates also collect background radiation and are erased before use if their history is uncertain. Barium's K-edge (37.4 keV) makes the phosphor absorb strongly below about 50 keV, where much of the scatter lies, so CR is especially sensitive to scatter.</p>
+
+<h3 id="s8-1-3-2-3">Readout and image formation</h3>
+<p>A red laser (633 nm helium-neon or, now usually, a diode at about 680 nm) gives about 2 eV per photon. That is enough to free a trapped electron, which recombines at Eu<sup>3+</sup> and emits about 3 eV, near 400 nm. A filter blocks the red laser light, and a light guide carries the blue emitted light to a photomultiplier tube. A rotating polygon mirror sweeps the laser across the plate (fast scan) while rollers move the plate (slow scan). The signal is amplified logarithmically and digitized, and a 35 × 43 cm plate takes roughly 30–60 seconds.</p>
+<p>Pixel pitch, typically 100–200 µm, is set by the sampling rate and plate speed. Laser light scatters inside the phosphor and releases charge beside the intended spot, which limits resolution. Readout releases only part of the trapped charge, so an intense lamp erases the rest, and incomplete erasure leaves a ghost.</p>
+<p class="callout"><strong>What they ask.</strong> CR stores trapped electrons in BaFBr:Eu. Red laser light goes in, blue light comes out through a filter to a photomultiplier tube, and white light erases the plate.</p>
+
+<h3 id="s8-1-3-2-4">CR pre-processing</h3>
+<p>Pre-processing corrects the reader, not the patient. The light guide collects less light at the ends of each scan line, so a shading correction measured from a uniform exposure multiplies each fast-scan position by a factor. Dust on the guide gives a line along the slow-scan direction. Laser power is monitored and corrected, and the exposed field is located.</p>
+
+<h3 id="s8-1-3-2-5">CR post-processing</h3>
+<p>The reader builds a histogram of pixel values inside the exposed field, finds the values of interest for the body part, rescales them to a standard range and computes the exposure index (EI) from them. The rescaling is why images look alike whatever the exposure. Gradation curves, equalization and edge enhancement follow (Lesson 16). A misidentified collimation edge or histogram gives the wrong brightness and contrast despite a correct exposure, and reprocessing fixes it.</p>
+</section>
+
+<section><h2 id="s8-1-3-3">Indirect and direct flat panels</h2>
+<p>Flat-panel DR detectors read out in the plane where the image forms, using a glass plate of hydrogenated amorphous silicon (a-Si) electronics with one thin-film transistor (TFT) switch per detector element. The two families differ in how x-rays become charge (<a class="xref" href="#x-phy14-d5">Figure 30.3</a>).</p>
+
+<figure class="fig" id="x-phy14-d5"><img src="/physics/img/PHY14-d5.svg" width="880" height="550" alt="Cross-sections of three flat panels: powder phosphor with light spreading over three pixels, columnar CsI with light confined to one pixel, and amorphous selenium with charge drifting straight to one pixel electrode; below, a top view of detector elements with TFTs, gate lines and data lines"><figcaption><b class="cap-label">Figure 30.3.</b> <span class="cap-p"><strong>Flat-panel detectors.</strong> (a) Light spreads sideways in a powder phosphor. (b) Columnar CsI channels most of the light straight down. (c) In amorphous selenium the field pulls charge straight to the pixel electrode. (d) Each element has a sensitive area, a TFT, and gate and data lines.</span></figcaption></figure>
+
+<h3 id="s8-1-3-3-1">Primary components</h3>
+<p><strong>Indirect</strong> panels put a scintillator on an a-Si array of photodiodes and TFTs. The scintillator is thallium-doped cesium iodide (CsI:Tl), grown as needle-like columns that partly guide the light, or gadolinium oxysulfide (Gd<sub>2</sub>O<sub>2</sub>S:Tb) powder. Columnar CsI has about twice the resolution of a powder layer of equal thickness, so it can be thicker and more efficient for the same sharpness.</p>
+<p><strong>Direct</strong> panels use a photoconductor, in practice amorphous selenium (a-Se), over pixel electrodes, storage capacitors and TFTs, with a high-voltage electrode on top (about 10 V/µm). Selenium absorbs poorly at general radiography energies and is hard to make thick, so a-Se dominates mammography and indirect CsI dominates general radiography.</p>
+
+<h3 id="s8-1-3-3-2">Detector element size</h3>
+<p>The pitch p of the detector element (del, or dexel) sets the <strong>Nyquist limit</strong>, f<sub>N</sub> = 1/(2p). General radiography panels use about 100–200 µm. A pitch of 143 µm gives 1/(2 × 0.143 mm) ≈ 3.5 lp/mm, 200 µm gives 2.5 lp/mm, and a 70 µm mammography pitch gives about 7 lp/mm. More dose cannot raise this limit. Detail finer than f<sub>N</sub> aliases into false coarser patterns, such as moiré from stationary grids.</p>
+<p>The TFT and lines occupy a fixed area, so the <strong>fill factor</strong> (sensitive area ÷ p²) falls as elements shrink, which costs signal and DQE. Direct a-Se suffers less, because the field steers charge onto the electrode.</p>
+<p>In a direct panel the charge follows the field with almost no sideways spread, so the element aperture sets the resolution. The MTF at Nyquist is about 60%, which also means fine patterns and noise alias easily. In an indirect panel light spread dominates, and the MTF at Nyquist is much lower. Binning 2 × 2 elements trades resolution for lower noise and faster readout, as in fluoroscopy.</p>
+<p class="callout"><strong>What they ask.</strong> The Nyquist limit is 1/(2 × pixel pitch): 0.2 mm gives 2.5 lp/mm and 0.1 mm gives 5 lp/mm. At the same pitch a direct a-Se panel is sharper than an indirect one, and columnar CsI is sharper than powder.</p>
+
+<h3 id="s8-1-3-3-3">Charge conversion</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Indirect panels turn x-ray energy into green light, which a-Si photodiodes turn into charge, and in a-Se about 50 eV creates each electron–hole pair at 10 V/µm. Either way about 1,000 electrons are collected per 50 keV x-ray, and both are quantum limited at clinical exposures. In CR only about 5 electrons at the photomultiplier result from each absorbed x-ray, close to a secondary quantum sink.</p>
+
+<h3 id="s8-1-3-3-4">Charge collection: TFT arrays and CCDs</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A TFT array stores charge in each element until its transistor opens and sends it down its data line to an amplifier. A <strong>CCD</strong> instead shifts charge from element to element to an output at the chip edge. CCD chips are small, so large fields need lenses or fiber optics to shrink the light image, and the lost light is a secondary quantum sink. Large-area CMOS sensors, read like TFT arrays but in crystalline silicon, appear in some fluoroscopy and dental detectors. CCD-camera and selenium-drum systems are now rare.</p>
+
+<h3 id="s8-1-3-3-5">DR readout</h3>
+<p>Readout runs row by row. The gate driver opens every TFT in one row, each column's charge goes to its amplifier and digitizer, and the next row follows. Images appear within seconds.</p>
+
+<h3 id="s8-1-3-3-6">DR pre-processing: offset, gain and defects</h3>
+<p>Each element has its own dark signal (offset) and sensitivity (gain), and some elements or lines are dead. The raw image has the offset image (taken without x-rays) subtracted, is divided by a gain map from uniform calibration exposures, and has defective pixels replaced by interpolation (Lesson 15).</p>
+<p>Calibration records whatever was in the beam. A pillow edge present during gain calibration appears afterward as an inverted copy fixed to the detector (<a class="xref" href="#x-phy14-p2">Figure 30.4</a>). The artifact stays in the same place on the detector when the detector is rotated, and recalibration removes it. A skipped offset calibration after a battery change can print a ghost of the previous patient.</p>
+
+<figure class="fig" id="x-phy14-p2"><img src="/api/img?k=phys/PHY14-p2.webp" width="934" height="555" alt="Hip radiograph with screws; a magnified inset of the top edge shows thin wavy lucent lines that do not correspond to anatomy"><figcaption><b class="cap-label">Figure 30.4.</b> <span class="cap-p"><strong>Gain calibration error.</strong> A pillow edge left in the field during calibration of the table detector became wavy lucent lines on patient images (inset, arrow). <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 10.</span></span></figcaption></figure>
+
+<h3 id="s8-1-3-3-7">DR post-processing</h3>
+<p>DR post-processing mirrors CR: find the field, analyze the histogram, rescale, then apply gradation, equalization, edge enhancement, noise reduction and any grid-line suppression or scatter correction. Vendor processing largely determines the appearance, and settings tuned for one field size can fail on another. Processing cannot add resolution or recover clipped data.</p>
+</section>
+
+<section><h2 id="s8-1-3-4">Pediatric versus adult</h2>
+<p>Children are smaller, more radiosensitive and less still. Pediatric work aims for the lowest useful detector exposure, so high-DQE indirect CsI DR allows lower doses than CR for the same noise, and electronic noise at low dose matters more than in adults. Neonatal ribs, lines and airways are small, so fine pitch and high MTF help, and magnification views need a small focal spot. Short exposures at high mA freeze motion.</p>
+<p>Small, light wireless panels fit incubator trays, survive cleaning and show the image at once, so positioning is checked before the infant is moved. EI targets and processing are set by body size, not borrowed from adults, and thin anatomy needs less grid use (Lesson 31).</p>
+</section>
+
+<section><h2 id="s8-1-3-5">Strengths and weaknesses</h2>
+<p>Across many comparisons, flat panels, and indirect CsI panels most of all, matched the image quality of storage phosphors at clearly lower exposure, and conventional powder-phosphor CR needed the most dose. CR keeps a place where cost and fitting any cassette tray matter (<a class="xref" href="#x-phy14-t2">Table 30.1</a>).</p>
+
+<figure class="tbl" id="x-phy14-t2"><figcaption><b class="cap-label">Table 30.1.</b> <span class="cap-title">Radiographic detectors compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Feature</th><th>CR (BaFBr:Eu)</th><th>Indirect DR, CsI:Tl</th><th>Indirect DR, Gd<sub>2</sub>O<sub>2</sub>S</th><th>Direct DR, a-Se</th></tr></thead>
+<tbody>
+<tr><td>Conversion</td><td>Trapped charge, laser readout</td><td>Light, then photodiode</td><td>Light, then photodiode</td><td>Charge directly</td></tr>
+<tr><td>Main blur</td><td>Laser scatter in phosphor</td><td>Light spread, limited by columns</td><td>Light spread in powder</td><td>Element aperture only</td></tr>
+<tr><td>Dose efficiency</td><td>Lowest</td><td>Highest in general radiography</td><td>Intermediate</td><td>High at low energy, lower above about 50 keV</td></tr>
+<tr><td>Image ready</td><td>About 30–60 s after reading</td><td>Seconds</td><td>Seconds</td><td>Seconds</td></tr>
+<tr><td>Saturation</td><td>High</td><td>Lower</td><td>Lower</td><td>Lower</td></tr>
+<tr><td>Main use</td><td>Retrofit, low cost</td><td>Rooms and wireless portables</td><td>Lower-cost panels</td><td>Mammography</td></tr>
+<tr><td>Weak points</td><td>Fading, scatter sensitivity, ghosts, handling</td><td>Cost, drops, calibration</td><td>Less sharp and efficient than CsI</td><td>Limited thickness, lag</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Products vary.</p></div>
+</figure>
+</section>
+
+<section><h2 id="pl30-key">If you remember nothing else</h2>
+<ul>
+<li>Quantum mottle falls as 1/√dose, electronic noise matters only at very low exposure, and flat panels saturate at lower exposures than CR.</li>
+<li>CR stores electrons in F-center traps in BaFBr:Eu, a red laser frees them, they emit blue light (about 400 nm), and white light erases the plate.</li>
+<li>A CR plate loses about 25% of its signal between 10 minutes and 8 hours after exposure.</li>
+<li>Indirect DR (CsI:Tl or Gd<sub>2</sub>O<sub>2</sub>S) converts x-rays to light, and CsI panels have the best dose efficiency in general radiography.</li>
+<li>Direct DR (a-Se) converts x-rays straight to charge, has the least blur and is used mainly for mammography.</li>
+<li>The Nyquist limit is 1/(2p), and smaller elements raise it but lower the fill factor.</li>
+<li>Anything in the beam during gain calibration becomes a fixed inverse artifact on every later image.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl30-refs">Sources</h2>
+<ol>
+<li>Dance DR, Christofides S, Maidment ADA, McLean ID, Ng KH, eds. Diagnostic Radiology Physics: A Handbook for Teachers and Students. Vienna: International Atomic Energy Agency; 2014. Chapter 5 (X ray production), Chapter 6 (Poletti JL, Projection radiography) and Chapter 7 (Rowlands JA, Neitzel U, Receptors for projection radiography). https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf</li>
+<li>Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li>Hubbell JH, Seltzer SM. Tables of X-ray mass attenuation coefficients and mass energy-absorption coefficients (NIST Standard Reference Database 126): selenium, iodine and cesium. https://physics.nist.gov/PhysRefData/XrayMassCoef/</li>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li>Seibert JA, Bogucki TM, Ciona T, et al. Acceptance testing and quality control of photostimulable storage phosphor imaging systems. AAPM Report No. 93 (Task Group 10). College Park, MD: American Association of Physicists in Medicine; 2006.</li>
+<li>Kasap S, Frey JB, Belev G, et al. Amorphous and polycrystalline photoconductors for direct conversion flat panel x-ray image sensors. Sensors 2011;11(5):5112–5157. doi:10.3390/s110505112</li>
+</ol></section>

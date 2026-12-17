@@ -1,0 +1,365 @@
+{
+  "slot": "RISC4",
+  "questions": [
+    {
+      "id": "RISC4-001",
+      "kind": "numbers",
+      "topic": "Dose Limits",
+      "stem": "Individuals likely to receive more than what annual dose in the course of their employment must receive adequate training to protect themselves against radiation?",
+      "options": [
+        "10 mrem (0.1 mSv)/year",
+        "500 mrem (5 mSv)/year",
+        "100 mrem (1 mSv)/year",
+        "5 rem (50 mSv)/year"
+      ],
+      "answer": 2,
+      "explain": "All individuals likely to receive more than 100 mrem (1 mSv)/year in the course of their employment must receive adequate training and have the right to know their exposure. 5 rem (50 mSv) is the adult whole-body occupational limit, not the training trigger.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-002",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "A nuclear medicine technologist believes her working environment has safety problems that her employer has not addressed. According to the guide, which right does she have as a radiation worker?",
+      "options": [
+        "To ask the NRC to conduct an inspection",
+        "To refuse all radioactive work at full pay",
+        "To review her coworkers' dose records",
+        "To require that the licensee replace the RSO"
+      ],
+      "answer": 0,
+      "explain": "Radiation workers have the right to ask the NRC to conduct an inspection if they believe their working environment has safety problems, and the right to know the amount of radiation to which they have been exposed. Dose records of others are protected from disclosure because of their personal privacy nature.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-003",
+      "kind": "numbers",
+      "topic": "Dose Limits",
+      "stem": "What is the annual whole-body occupational dose limit for an adult radiation worker?",
+      "options": [
+        "0.5 rem (0.005 Sv)",
+        "15 rem (0.15 Sv)",
+        "50 rem (0.5 Sv)",
+        "5 rem (0.05 Sv)"
+      ],
+      "answer": 3,
+      "explain": "Table 5 lists the adult whole-body limit as 5 rem (0.05 Sv) per year. 0.5 rem is the whole-body limit for minors, 15 rem is the adult eye lens limit, and 50 rem is the adult individual organ and skin/extremity limit.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-004",
+      "kind": "numbers",
+      "topic": "Dose Limits",
+      "stem": "An interventional radiologist asks about the annual occupational dose limit for the lens of her eye. What is the adult limit?",
+      "options": [
+        "5 rem (0.05 Sv)",
+        "15 rem (0.15 Sv)",
+        "50 rem (0.5 Sv)",
+        "1.5 rem (0.015 Sv)"
+      ],
+      "answer": 1,
+      "explain": "Table 5 lists the adult eye lens limit as 15 rem (0.15 Sv) per year. 1.5 rem (0.015 Sv) is the eye lens limit for minors, which is 10% of the adult value.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-005",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "An adult nuclear pharmacist wears a ring dosimeter while drawing up doses. What is the annual occupational dose limit for skin or extremity (distal to the knee or elbow)?",
+      "options": [
+        "50 rem (0.5 Sv)",
+        "5 rem (0.05 Sv)",
+        "15 rem (0.15 Sv)",
+        "500 rem (5 Sv)"
+      ],
+      "answer": 0,
+      "explain": "Table 5 lists 50 rem (0.5 Sv) per year for adult skin or extremity, the same as the adult individual organ limit. 5 rem is the adult whole-body limit and also the minors' skin or extremity limit, which makes it a tempting distractor.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-006",
+      "kind": "management",
+      "topic": "Dose Limits",
+      "stem": "A technologist who works at two different hospitals reaches a whole-body dose of 5 rem by September. What does the guide say happens next?",
+      "options": [
+        "She may continue working if she drops to a single site",
+        "She may continue once the RSO approves a planned special exposure",
+        "She is not allowed in the radiation zone until the next calendar year",
+        "She may return after 3 months without any further exposure"
+      ],
+      "answer": 2,
+      "explain": "If an adult radiation worker exceeds the dose of 5 rem in less than a year, whether employed at one or multiple places, the individual will not be allowed in the radiation zone until the next calendar year. Working at fewer sites does not reset the dose already received.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-007",
+      "kind": "concept",
+      "topic": "Dose Limits",
+      "stem": "How must doses received in excess of the annual limits, including doses from accidents, emergencies, and planned special exposures, be handled?",
+      "options": [
+        "Disregarded if they were received during an emergency",
+        "Subtracted from the individual's planned special exposure limits",
+        "Averaged with the individual's doses over the next 5 years",
+        "Added on top of the following year's annual dose limit"
+      ],
+      "answer": 1,
+      "explain": "Such doses must be subtracted from the limits for planned special exposures that the individual may receive during the current year and during the individual's lifetime. Doses from accidents and emergencies are specifically included, not disregarded.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-008",
+      "kind": "numbers",
+      "topic": "Dose Limits",
+      "stem": "Over what area must the assigned shallow-dose equivalent be averaged?",
+      "options": [
+        "The 1 cm² of skin directly under the dosimeter",
+        "The 100 cm² of skin over the trunk receiving the most dose",
+        "The entire skin surface of the body",
+        "The contiguous 10 cm² of skin with the highest exposure"
+      ],
+      "answer": 3,
+      "explain": "The assigned shallow-dose equivalent must be the dose averaged over the contiguous 10 square centimeters of skin receiving the highest exposure. The assigned deep-dose equivalent, similarly, must be for the part of the body receiving the highest exposure.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-009",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "A radiologist who has worked at several licensees wants a history of her occupational doses. Which NRC resource maintains the individual dose data that licensees report?",
+      "options": [
+        "The NRC's Nuclear Material Events Database",
+        "The licensee's Radiation Safety Committee meeting minutes",
+        "The Uniform Low-Level Radioactive Waste Manifest system",
+        "The Radiation Exposure Information and Reporting System"
+      ],
+      "answer": 3,
+      "explain": "Licensees provide the NRC with an annual report of workers' individual dose equivalent exposures, which the NRC maintains in the Radiation Exposure Information and Reporting System (REIRS). REIRS is the resource for responding to workers' requests for exposure information and dose histories.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-010",
+      "kind": "regulation",
+      "topic": "Dose Limits",
+      "stem": "How often are licensees required to report their workers' individual dose equivalent exposures to the NRC?",
+      "options": [
+        "Quarterly",
+        "Annually",
+        "Every 3 years",
+        "Only upon a worker's request"
+      ],
+      "answer": 1,
+      "explain": "Licensees are required to provide the NRC with an annual report of their workers' individual dose equivalent exposures. Quarterly is the period the RSO uses to flag readings above 10% of the occupational exposure for investigation, not the NRC reporting interval.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "RISC4-011",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "A 17-year-old student is working in a research lab that handles radioactive material over the summer. What is his annual whole-body occupational dose limit?",
+      "options": [
+        "0.5 rem (0.005 Sv)",
+        "5 rem (0.05 Sv)",
+        "0.1 rem (0.001 Sv)",
+        "1.5 rem (0.015 Sv)"
+      ],
+      "answer": 0,
+      "explain": "Minors (under 18 years) have occupational dose limits that are 10% of the adult limits, so the whole-body limit is 0.5 rem (0.005 Sv) per year. 1.5 rem (0.015 Sv) is the minors' eye lens limit, and 5 rem is the adult whole-body limit.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "RISC4-012",
+      "kind": "regulation",
+      "topic": "Dose Limits",
+      "stem": "A licensee is organizing dose records for a declared pregnant worker. Where must the records of dose to the embryo/fetus be kept?",
+      "options": [
+        "In a separate file together with only the declaration",
+        "With the facility's public dose survey records",
+        "With the records of dose to the declared pregnant worker",
+        "In the infant's medical record after delivery"
+      ],
+      "answer": 2,
+      "explain": "The licensee shall maintain the records of dose to an embryo/fetus with the records of dose to the declared pregnant worker. It is the declaration of pregnancy, not the fetal dose record, that may be maintained separately from the dose records.",
+      "ref": "s4-5"
+    },
+    {
+      "id": "RISC4-013",
+      "kind": "numbers",
+      "topic": "Dose Limits",
+      "stem": "What is the maximum allowable dose to the embryo/fetus of a declared pregnant radiation worker?",
+      "options": [
+        "0.1 rem (1 mSv) for the entire gestation",
+        "0.5 rem (5 mSv) for the entire gestation",
+        "0.5 rem (5 mSv) per month of gestation",
+        "5 rem (50 mSv) for the entire gestation"
+      ],
+      "answer": 1,
+      "explain": "Table 6 lists 0.5 rem (5 mSv) for the entire gestation for pregnant workers (embryo/fetus). 0.1 rem (1 mSv) per year is the limit for members of the public, and 5 rem is the adult worker whole-body limit.",
+      "ref": "s4-2"
+    },
+    {
+      "id": "RISC4-014",
+      "kind": "pitfall",
+      "topic": "Dose Limits",
+      "stem": "A patient undergoing a diagnostic nuclear medicine study asks whether the 0.1 rem (1 mSv) annual limit for members of the public applies to the dose she receives from her own examination. What is correct?",
+      "options": [
+        "Yes; every patient is considered a member of the public",
+        "Yes, but only for outpatients who are released home",
+        "Only if the patient is younger than 18 years of age",
+        "No; a patient is not considered a member of the public"
+      ],
+      "answer": 3,
+      "explain": "The footnote to Table 6 states that a patient is not considered a “member of the public.” Likewise, the public dose limit excludes dose from any administration the individual has received.",
+      "ref": "s4-2"
+    },
+    {
+      "id": "RISC4-015",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "A PET technologist mentions to her supervisor in the hallway that she is pregnant. No written statement has been submitted. Is she a declared pregnant worker?",
+      "options": [
+        "Yes; a verbal notice to her supervisor is sufficient",
+        "Yes, once her physician confirms the pregnancy in writing",
+        "No; it must be in writing, with the estimated conception date",
+        "No; only the RSO can declare a pregnancy on her behalf"
+      ],
+      "answer": 2,
+      "explain": "A declared pregnant worker is one who has voluntarily informed the employer, in writing, of the pregnancy and the estimated date of conception. A verbal comment does not constitute a declaration, and the decision to declare belongs to the worker, not the RSO.",
+      "ref": "s4-2"
+    },
+    {
+      "id": "RISC4-016",
+      "kind": "regulation",
+      "topic": "Dose Limits",
+      "stem": "A declared pregnant worker wants to withdraw her declaration so that she can remain in her current position without work restrictions. What does the guide allow?",
+      "options": [
+        "She may de-declare the pregnancy at any time",
+        "She may de-declare only with the RSO's approval",
+        "She may de-declare only during the first trimester",
+        "A declaration cannot be withdrawn once it is filed"
+      ],
+      "answer": 0,
+      "explain": "A pregnant worker can decide not to declare the pregnancy and can de-declare it at any time, for example if the fetal dose may exceed limits and she does not want to change her place of work or stop work. No approval or time window is required.",
+      "ref": "s4-2"
+    },
+    {
+      "id": "RISC4-017",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "When a technologist declares her pregnancy, the dose equivalent to the embryo/fetus is found to already be 0.48 rem. For the licensee to be deemed in compliance, the additional embryo/fetus dose during the remainder of the pregnancy must not exceed what amount?",
+      "options": [
+        "0.05 rem (0.5 mSv)",
+        "0.02 rem (0.2 mSv)",
+        "0.5 rem (5 mSv)",
+        "0.1 rem (1 mSv)"
+      ],
+      "answer": 0,
+      "explain": "If the embryo/fetus dose has exceeded 0.5 rem or is within 0.05 rem (0.5 mSv) of it at declaration, the licensee is deemed in compliance if the additional dose does not exceed 0.05 rem (0.5 mSv) during the remainder of the pregnancy. Subtracting 0.48 from 0.5 to get 0.02 rem is the tempting but incorrect approach.",
+      "ref": "s4-2"
+    },
+    {
+      "id": "RISC4-018",
+      "kind": "regulation",
+      "topic": "Dose Limits",
+      "stem": "The total effective dose equivalent to individual members of the public from a licensed operation must not exceed 100 mrem (1 mSv) in a year. Which dose contribution is excluded from this limit?",
+      "options": [
+        "Scatter from the hot lab through a shared wall",
+        "Radioactive waste stored in a room beside a public corridor",
+        "A sealed source kept in an adjacent storage room",
+        "Exposure to individuals administered radioactive material"
+      ],
+      "answer": 3,
+      "explain": "The public limit is exclusive of dose from background radiation, any administration the individual has received, exposure to individuals administered radioactive material, and voluntary participation in medical research programs. Dose from the licensee's own sources, stored waste, or hot lab counts toward the limit.",
+      "ref": "s4-3"
+    },
+    {
+      "id": "RISC4-019",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "The adult son of an inpatient who cannot be released after radionuclide therapy wants to stay with his father. Under what condition may the licensee permit him to receive more than 0.1 rem (1 mSv)?",
+      "options": [
+        "If he signs a written waiver, in which case no upper dose limit applies",
+        "If he wears a dosimeter and his total dose stays under 5 rem (50 mSv)",
+        "If his dose stays at or below 0.5 rem (5 mSv) and the AU approved it beforehand",
+        "If the RSO reviews his dosimeter reading after the visit and approves it"
+      ],
+      "answer": 2,
+      "explain": "A licensee may permit visitors to an individual who cannot be released to receive more than 0.1 rem (1 mSv) if the dose does not exceed 0.5 rem (5 mSv) and the authorized user has determined before the visit that it is appropriate. Approval after the fact does not satisfy the requirement.",
+      "ref": "s4-3"
+    },
+    {
+      "id": "RISC4-020",
+      "kind": "numbers",
+      "topic": "Dose Limits",
+      "stem": "To protect the public, the dose in any unrestricted area from external sources must not exceed what hourly value?",
+      "options": [
+        "0.2 mrem (0.002 mSv)/hour",
+        "2 mrem (0.02 mSv)/hour",
+        "5 mrem (0.05 mSv)/hour",
+        "100 mrem (1 mSv)/hour"
+      ],
+      "answer": 1,
+      "explain": "The dose in any unrestricted area from external sources must not exceed 2 mrem (0.02 mSv)/hour. 5 mrem in an hour (at 30 cm from a source) is the threshold that defines a radiation area.",
+      "ref": "s4-3"
+    },
+    {
+      "id": "RISC4-021",
+      "kind": "regulation",
+      "topic": "Dose Limits",
+      "stem": "A licensee permits members of the public to have access to its controlled areas. Which dose limits apply to these individuals while they are there?",
+      "options": [
+        "The adult occupational limits",
+        "The limits for minors (10% of adult limits)",
+        "The limits for members of the public",
+        "No limit, if a radiation worker escorts them"
+      ],
+      "answer": 2,
+      "explain": "If the licensee permits members of the public to have access to controlled areas, the limits for members of the public continue to apply to those individuals. Entering a controlled area does not make a visitor a radiation worker subject to occupational limits.",
+      "ref": "s4-3"
+    },
+    {
+      "id": "RISC4-022",
+      "kind": "scenario",
+      "topic": "Dose Limits",
+      "stem": "A facilities engineer must briefly enter a high radiation area to repair a ventilation fan. His expected annual dose is far below 10% of the occupational limits. Is individual monitoring required?",
+      "options": [
+        "Yes; anyone entering a high radiation area must be monitored",
+        "No; monitoring depends only on his expected annual dose",
+        "No; monitoring applies only to badged radiation workers",
+        "Yes, but an extremity dosimeter alone would be sufficient"
+      ],
+      "answer": 0,
+      "explain": "Licensees must monitor individuals entering a high or very high radiation area, in addition to adults likely to receive more than 10% of the dose limits in a year. Monitoring is therefore required regardless of his low expected annual dose.",
+      "ref": "s4-5"
+    },
+    {
+      "id": "RISC4-023",
+      "kind": "numbers",
+      "topic": "Dose Limits",
+      "stem": "A declared pregnant worker must be individually monitored if she is likely to receive more than what dose from external radiation sources during the entire pregnancy?",
+      "options": [
+        "10 mrem (0.1 mSv)",
+        "100 mrem (1 mSv)",
+        "500 mrem (5 mSv)",
+        "50 mrem (0.5 mSv)"
+      ],
+      "answer": 1,
+      "explain": "Monitoring is required for a declared pregnant worker likely to receive more than 100 mrem (1 mSv) during the entire pregnancy from external sources. 500 mrem (5 mSv) is the embryo/fetus dose limit, not the monitoring trigger.",
+      "ref": "s4-5"
+    },
+    {
+      "id": "RISC4-024",
+      "kind": "management",
+      "topic": "Dose Limits",
+      "stem": "A nuclear medicine technologist's badge reading for the quarter exceeds 10% of the occupational exposure limit. What is the RSO's most appropriate next step?",
+      "options": [
+        "Remove her from all radiation work for the rest of the year",
+        "Report the reading to the NRC within 24 hours",
+        "Issue a second badge and wait for the next quarterly reading",
+        "Investigate the cause, including ALARA adherence and badge placement"
+      ],
+      "answer": 3,
+      "explain": "When a radiation worker exceeds 10% of the occupational exposure in a quarter, the RSO conducts an investigation into the cause of the higher exposure, including evaluation of adherence to ALARA principles and proper badge placement. The worker has not exceeded a limit, so removal from work is not indicated.",
+      "ref": "s4-5"
+    }
+  ]
+}

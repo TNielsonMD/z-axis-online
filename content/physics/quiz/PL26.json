@@ -1,0 +1,185 @@
+{
+ "slot": "PL26",
+ "questions": [
+  {
+   "id": "PHY12-012",
+   "kind": "calculation",
+   "topic": "Apron transmission",
+   "stem": "The half-value layer of lead is about 0.25 mm for the 140 keV photons of Tc-99m. Approximately what fraction of these photons passes through a 0.5 mm lead-equivalent apron (narrow-beam estimate)?",
+   "options": [
+    "3%",
+    "25%",
+    "50%",
+    "91%"
+   ],
+   "answer": 1,
+   "explain": "0.5 mm is 2 HVLs, so transmission is 2^−2 = 25%. About 3% is typical of fluoroscopic scatter, which is much lower in energy; 50% would be one HVL; about 91% is the transmission at 511 keV, where lead's HVL is about 4 mm.",
+   "ref": "s7-6-3"
+  },
+  {
+   "id": "PHY12-013",
+   "kind": "scenario",
+   "topic": "PET staff protection",
+   "stem": "A PET technologist asks whether she should wear a 0.5 mm lead apron while injecting F-18 FDG. What is the best advice?",
+   "options": [
+    "Yes; at 511 keV a 0.5 mm apron stops about 97% of the photons",
+    "Yes; two 0.5 mm aprons together reach lead's 4 mm half-value layer",
+    "No; it transmits about 90% at 511 keV, so rely on syringe shields and distance",
+    "No; annihilation photons are absorbed within the patient's own body"
+   ],
+   "answer": 2,
+   "explain": "Lead's HVL at 511 keV is about 4 mm, so 0.5 mm is about 0.13 HVL and transmits roughly 2^−0.13 ≈ 91%. Aprons add weight with almost no benefit; tungsten syringe shields, L-blocks, automated dispensing, distance and time are what work. The 97% figure applies to diagnostic x-ray scatter, and 511 keV photons readily leave the patient.",
+   "ref": "s7-6-3"
+  },
+  {
+   "id": "PHY12-015",
+   "kind": "pitfall",
+   "topic": "Patient shielding",
+   "stem": "A technologist routinely places a gonadal shield on every AP pelvis radiograph. What is the current AAPM and NCRP position?",
+   "options": [
+    "Not recommended routinely; benefit is negligible and it can hide anatomy or raise dose",
+    "Required under NRC rules for every patient of reproductive age having pelvic imaging",
+    "Recommended only with automatic exposure control, which keeps image dose constant",
+    "Recommended for adults but no longer for children, whose gonads lie outside the field"
+   ],
+   "answer": 0,
+   "explain": "AAPM (2019) and NCRP Statement 13 (2021) recommend ending routine gonadal and fetal shielding in radiography: the risk avoided is negligible, a shield may obscure anatomy and cause repeats, and over an AEC sensor it can increase dose. The NRC does not regulate x-ray radiography, and the AEC interaction is a reason against shielding, not for it.",
+   "ref": "s7-6-3-patient"
+  },
+  {
+   "id": "PHY12-016",
+   "kind": "calculation",
+   "topic": "Structural shielding",
+   "stem": "Without shielding, the air kerma in a public corridor beside a radiographic room would be 0.5 mGy per week. Using the NCRP 147 uncontrolled design goal of 0.02 mGy per week and an occupancy factor of 1/5, what is the maximum allowed barrier transmission?",
+   "options": [
+    "0.04",
+    "0.2",
+    "0.08",
+    "1.0"
+   ],
+   "answer": 1,
+   "explain": "Transmission B = P / (T × K) = 0.02 / (0.2 × 0.5) = 0.2. Ignoring occupancy gives 0.04. Using the controlled-area goal of 0.1 mGy per week gives 1.0, which wrongly suggests no barrier is needed for a public corridor.",
+   "ref": "s7-6-4-1"
+  },
+  {
+   "id": "PHY12-017",
+   "kind": "numbers",
+   "topic": "Shielding design goals",
+   "stem": "Under NCRP Report 147, what is the shielding design goal for a controlled area such as an x-ray control booth?",
+   "options": [
+    "0.02 mGy air kerma per week",
+    "1 mGy air kerma per week",
+    "0.1 mGy air kerma per week",
+    "0.5 mGy air kerma per week"
+   ],
+   "answer": 2,
+   "explain": "NCRP 147 sets 0.1 mGy per week (5 mGy a year) for controlled areas and 0.02 mGy per week (1 mGy a year) for uncontrolled areas. The 0.02 value is the uncontrolled goal, which matches the 1 mSv public limit over a year.",
+   "ref": "s7-6-4-1"
+  },
+  {
+   "id": "PHY12-018",
+   "kind": "concept",
+   "topic": "Contamination control",
+   "stem": "Which of these measures protects a technologist against internal contamination rather than external exposure?",
+   "options": [
+    "Wearing a 0.5 mm lead apron while scanning the patient",
+    "Standing 2 m from the patient after injection",
+    "Opening volatile I-131 solutions in a fume hood",
+    "Shortening the time spent positioning the patient"
+   ],
+   "answer": 2,
+   "explain": "Volatile iodine-131 can be inhaled and concentrate in the thyroid; a fume hood keeps the material out of the worker's body, which is contamination control. Aprons, distance and time all reduce external exposure from a source outside the body and do nothing once material has been inhaled or swallowed.",
+   "ref": "s7-6-5"
+  },
+  {
+   "id": "PHY12-019",
+   "kind": "regulation",
+   "topic": "ALARA",
+   "stem": "In December 2026, what is the regulatory status of ALARA for an NRC medical licensee?",
+   "options": [
+    "It was removed from 10 CFR Part 20 by a final rule published in 2026",
+    "It is required for public doses only; occupational doses need only meet the limits",
+    "It has always been advisory guidance and never appeared in NRC regulations",
+    "It is still required by 10 CFR 20.1101; a July 2026 proposal is not yet final"
+   ],
+   "answer": 3,
+   "explain": "Part 20 requires licensees to use procedures and engineering controls to keep occupational and public doses ALARA and to review the program at least annually. The NRC proposed in July 2026 to remove ALARA from the regulations, but no final rule had been published by December 2026.",
+   "ref": "s7-6-6"
+  },
+  {
+   "id": "PHY12-020",
+   "kind": "scenario",
+   "topic": "Appropriateness Criteria",
+   "stem": "For a clinical scenario, the ACR Appropriateness Criteria rate both ultrasound (no radiation symbols) and CT (three symbols, 1–10 mSv) as 8. Which choice best reflects justification?",
+   "options": [
+    "CT, because a higher relative radiation level implies higher diagnostic accuracy",
+    "Ultrasound, because both are usually appropriate and it uses no ionizing radiation",
+    "Neither, because a rating of 8 means the examination may be appropriate",
+    "CT, because dose limits do not apply to patients"
+   ],
+   "answer": 1,
+   "explain": "Ratings of 7–9 mean usually appropriate. When two examinations are rated similarly, the one with the lower relative radiation level is preferred, adjusted for the patient. The radiation level says nothing about accuracy, and the absence of dose limits for patients is why justification and optimization matter, not a reason to choose the higher-dose test.",
+   "ref": "s7-6-7"
+  },
+  {
+   "id": "PHY12-021",
+   "kind": "scenario",
+   "topic": "Advisory versus regulatory",
+   "stem": "A hospital in Europe applies an occupational lens dose limit of 20 mSv a year, while a U.S. hospital applies 150 mSv a year. What best explains the difference?",
+   "options": [
+    "The ICRP sets limits for Europe, while the NCRP sets binding limits for the United States",
+    "The IAEA inspects European hospitals and enforces the newer ICRP value directly",
+    "ICRP advice binds only where adopted; the IAEA standards include it, the NRC has not",
+    "U.S. rules assess lens dose at 1 cm depth, so the same exposure yields a smaller value"
+   ],
+   "answer": 2,
+   "explain": "The ICRP lowered its lens recommendation to 20 mSv a year in 2011, but advisory bodies have no legal force: the IAEA Basic Safety Standards adopted the value, which many countries enact, while the NRC kept 150 mSv. The NCRP is also advisory, the IAEA does not inspect hospitals, and U.S. lens dose is assessed at 0.3 cm, not 1 cm.",
+   "ref": "s7-7-1"
+  },
+  {
+   "id": "PHY12-022",
+   "kind": "scenario",
+   "topic": "Machine-produced sources",
+   "stem": "A hospital installs a new CT scanner. Which agency registers the scanner and inspects how the hospital uses it?",
+   "options": [
+    "The state radiation control program",
+    "The Nuclear Regulatory Commission",
+    "The FDA Center for Devices and Radiological Health",
+    "The Joint Commission"
+   ],
+   "answer": 0,
+   "explain": "No federal agency licenses the use of x-ray machines; every state registers and inspects radiography, fluoroscopy and CT units. The NRC regulates radioactive material only, the FDA regulates the manufacturer's equipment performance, and TJC is a private accreditor, not a regulator.",
+   "ref": "s7-8-2"
+  },
+  {
+   "id": "PHY12-023",
+   "kind": "calculation",
+   "topic": "DOT labels",
+   "stem": "A radiopharmaceutical package arrives reading 0.6 mSv/h at its surface and 0.8 mrem/h at 1 m. Which DOT label should it carry?",
+   "options": [
+    "White-I",
+    "Yellow-II, because the transport index is below 1",
+    "No label, because the transport index is below 1",
+    "Yellow-III, because the surface dose rate exceeds 0.5 mSv/h"
+   ],
+   "answer": 3,
+   "explain": "The transport index is the maximum dose rate at 1 m in mrem/h, here 0.8, which alone would allow Yellow-II. But the surface rate of 0.6 mSv/h exceeds the Yellow-II limit of 0.5 mSv/h, and the higher category of the two criteria applies, so the package is Yellow-III (surface up to 2 mSv/h, TI up to 10).",
+   "ref": "s7-8-5"
+  },
+  {
+   "id": "PHY12-024",
+   "kind": "regulation",
+   "topic": "10 CFR parts",
+   "stem": "Which part of Title 10 of the Code of Federal Regulations requires licensees to post NRC Form 3 and instruct workers likely to receive more than 1 mSv a year?",
+   "options": [
+    "Part 35",
+    "Part 19",
+    "Part 20",
+    "Part 30"
+   ],
+   "answer": 1,
+   "explain": "Part 19 covers notices, instructions and reports to workers, including NRC Form 3, training and annual dose reports. Part 20 contains the dose limits and ALARA requirement, Part 35 the medical use rules, and Part 30 general licensing of byproduct material.",
+   "ref": "s7-8-1-1"
+  }
+ ]
+}

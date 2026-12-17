@@ -1,0 +1,170 @@
+{
+ "slot": "PL75",
+ "questions": [
+  {
+   "id": "PHY34-001",
+   "kind": "scenario",
+   "topic": "Projectile hazards",
+   "stem": "A transporter carries a small steel oxygen cylinder from the doorway of a 3 T magnet room toward the scanner. Where along this path is the translational force pulling the cylinder toward the magnet greatest?",
+   "options": [
+    "At the 5 G line painted on the floor, where the fringe field begins",
+    "At isocentre, where the static field is strongest and most uniform",
+    "Near the bore entrance, where field and spatial gradient are both large",
+    "Evenly along the whole path, because the magnet is always on"
+   ],
+   "answer": 2,
+   "explain": "Translational force needs a field that changes with position; for unsaturated steel it scales with B × dB/dz, which peaks near the bore entrance. At isocentre the field is uniform, so the pull is zero even though torque is maximal there. The 5 G line marks a hazard to implanted electronics, not a projectile boundary.",
+   "ref": "s13-4-1-1"
+  },
+  {
+   "id": "PHY34-002",
+   "kind": "calculation",
+   "topic": "SAR and field strength",
+   "stem": "A fast spin-echo protocol produces a whole-body SAR of 0.8 W/kg on a 1.5 T scanner. The same protocol, with identical flip angles, TR and slices, is loaded on a 3 T scanner. What whole-body SAR should be expected?",
+   "options": [
+    "About 3.2 W/kg",
+    "About 1.6 W/kg",
+    "About 0.8 W/kg",
+    "About 6.4 W/kg"
+   ],
+   "answer": 0,
+   "explain": "SAR scales with the square of B0, so doubling the field from 1.5 T to 3 T multiplies SAR by about 4: 0.8 × 4 = 3.2 W/kg. A linear scaling would give 1.6 W/kg, which is the common mistake. At 3.2 W/kg the sequence exceeds the 2 W/kg Normal Mode limit.",
+   "ref": "s13-4-1-2"
+  },
+  {
+   "id": "PHY34-003",
+   "kind": "calculation",
+   "topic": "Reducing SAR",
+   "stem": "At 3 T a fast spin-echo sequence with 180° refocusing pulses exceeds the Normal Mode SAR limit at 3.0 W/kg. The technologist lowers the refocusing flip angle to 120° and changes nothing else. Assuming the refocusing pulses dominate SAR, about what SAR results?",
+   "options": [
+    "About 2.0 W/kg",
+    "About 1.3 W/kg",
+    "About 0.9 W/kg",
+    "About 2.6 W/kg"
+   ],
+   "answer": 1,
+   "explain": "SAR scales with the square of the flip angle: (120/180)² ≈ 0.44, and 3.0 × 0.44 ≈ 1.3 W/kg, now within the 2 W/kg Normal Mode limit. Scaling linearly with flip angle (× 0.67) would give 2.0 W/kg. This is why lowering refocusing angles is a standard SAR fix at 3 T.",
+   "ref": "s13-4-1-2"
+  },
+  {
+   "id": "PHY34-004",
+   "kind": "regulation",
+   "topic": "FDA static field criteria",
+   "stem": "Under FDA guidance, above what static field strength is MR imaging of a 2-week-old neonate considered a significant-risk investigation?",
+   "options": [
+    "1.5 T",
+    "3 T",
+    "8 T",
+    "4 T"
+   ],
+   "answer": 3,
+   "explain": "FDA's significant-risk level for the static field is above 4 T for neonates (1 month or younger) and above 8 T for adults, children and infants older than 1 month. These are thresholds for needing an investigational device exemption, not a cap on equipment. 3 T is the Normal Operating Mode ceiling in the IEC standard, not the FDA criterion.",
+   "ref": "s13-4-1-1"
+  },
+  {
+   "id": "PHY34-005",
+   "kind": "regulation",
+   "topic": "IEC operating modes",
+   "stem": "A body sequence on a clinical scanner is limited by whole-body SAR. What is the whole-body SAR limit in the IEC Normal Operating Mode?",
+   "options": [
+    "2 W/kg",
+    "3.2 W/kg",
+    "4 W/kg",
+    "8 W/kg"
+   ],
+   "answer": 0,
+   "explain": "The IEC whole-body limit is 2 W/kg in Normal Mode and 4 W/kg in First Level Controlled Mode, which needs operator confirmation and medical supervision. 3.2 W/kg is the head SAR limit. 4 W/kg (over 15 min) is also the FDA significant-risk level, which is a different kind of threshold.",
+   "ref": "s13-4-1-2"
+  },
+  {
+   "id": "PHY34-006",
+   "kind": "scenario",
+   "topic": "RF burns: loops",
+   "stem": "After a 30-minute pelvic MRI with normal displayed SAR, a patient has a blistered burn on the inner aspect of both calves. The legs were uncrossed but the calves were touching. What is the most likely mechanism and the preventive step?",
+   "options": [
+    "Excess whole-body SAR from the sequence; reduce the number of slices",
+    "Peripheral nerve stimulation by the gradients; lower the slew rate",
+    "A tissue loop closed at the calf contact; pad between the legs",
+    "Acoustic energy deposited by the gradient coil; use hearing protection"
+   ],
+   "answer": 2,
+   "explain": "Skin-to-skin contact closes a loop through the legs and pelvis, and RF-induced current crowds through the small contact area, burning it even at normal SAR. Insulating pads that keep the calves, thighs and hands apart prevent it. Nerve stimulation and noise do not cause burns, and whole-body SAR was within limits.",
+   "ref": "s13-4-1-2"
+  },
+  {
+   "id": "PHY34-007",
+   "kind": "scenario",
+   "topic": "RF burns: resonant leads",
+   "stem": "A patient monitored with a non-MR-Conditional pulse oximeter suffers a fingertip burn under the probe, although the cable was padded and not looped. Which mechanism best explains this?",
+   "options": [
+    "Torque on the probe's metal parts from the static magnetic field",
+    "The cable acting as a resonant antenna, concentrating RF energy at its tip",
+    "Ferromagnetic heating of the probe as it moved through the fringe field",
+    "Currents induced by the static field as the table moved into the bore"
+   ],
+   "answer": 1,
+   "explain": "A straight conductor whose length is near half the RF wavelength in tissue resonates like an antenna and deposits energy at its tip, so padding alone does not prevent it. The static field does not heat tissue, and torque does not burn. Only MR Conditional monitoring equipment, placed per its instructions, should be used, and unneeded leads removed.",
+   "ref": "s13-4-1-2"
+  },
+  {
+   "id": "PHY34-008",
+   "kind": "pitfall",
+   "topic": "SAR estimation",
+   "stem": "A 60-kg patient is registered by mistake as 120 kg before a 3 T examination. What is the consequence for RF safety?",
+   "options": [
+    "None, because SAR is measured directly with temperature probes",
+    "The scanner will under-power the pulses and images will be noisy but safe",
+    "The scanner will refuse to run any spin-echo sequence at all",
+    "The scanner may allow too much RF power, so true SAR exceeds the display"
+   ],
+   "answer": 3,
+   "explain": "SAR is not measured; the scanner estimates it from transmitted power, the entered weight and a body model. An overstated weight makes the same power look like a lower SAR, so the scanner permits more power and the real SAR in the smaller patient is higher than shown. Accurate weight entry is part of RF safety.",
+   "ref": "s13-4-1-2"
+  },
+  {
+   "id": "PHY34-009",
+   "kind": "calculation",
+   "topic": "Peripheral nerve stimulation",
+   "stem": "A diffusion sequence uses gradients slewing at 200 T/m/s. What dB/dt is experienced by tissue 0.30 m from isocentre along that gradient axis?",
+   "options": [
+    "About 20 T/s",
+    "About 200 T/s",
+    "About 60 T/s",
+    "About 6.7 T/s"
+   ],
+   "answer": 2,
+   "explain": "The gradient field grows linearly with distance from isocentre, so dB/dt = slew rate × distance = 200 × 0.30 = 60 T/s. This is why stimulation is felt peripherally (shoulders, nose, buttocks) rather than at isocentre, where dB/dt is zero. Dividing instead of multiplying gives the wrong small value.",
+   "ref": "s13-4-1-3"
+  },
+  {
+   "id": "PHY34-011",
+   "kind": "calculation",
+   "topic": "Acoustic noise",
+   "stem": "An echo-planar sequence at 3 T produces 112 dB(A) at the patient's ear. The patient wears foam earplugs that attenuate 10 dB. How does this compare with the FDA significant-risk criterion for noise?",
+   "options": [
+    "Acceptable, because the level is below the 140 dB peak criterion",
+    "Exceeds it, because 102 dB(A) with protection is above 99 dB(A)",
+    "Acceptable, because 102 dB(A) is below the 120 dB(A) criterion",
+    "Exceeds it only if the scan lasts longer than 15 minutes in total"
+   ],
+   "answer": 1,
+   "explain": "Significant risk is an A-weighted level above 99 dB(A) with hearing protection in place, or above 140 dB peak unweighted. 112 − 10 = 102 dB(A), which is too high, so better protection, such as earplugs plus muffs, is needed. The 140 dB figure is the separate peak criterion, not a reason to accept the rms level.",
+   "ref": "s13-4-1-3"
+  },
+  {
+   "id": "PHY34-012",
+   "kind": "calculation",
+   "topic": "Specific energy dose",
+   "stem": "A long research protocol runs for 40 minutes at an average whole-body SAR of 3 W/kg in First Level Mode. How does the specific energy dose compare with the current IEC provisions?",
+   "options": [
+    "7.2 W·min/kg, far below the level that triggers any warning",
+    "120 W/kg, which exceeds the First Level whole-body SAR limit",
+    "Over the 14.4 kJ/kg hard stop, so the scanner must end the scan",
+    "120 W·min/kg (7.2 kJ/kg), the level at which IEC proposes a warning"
+   ],
+   "answer": 3,
+   "explain": "Specific energy dose (specific absorption) is SAR × time: 3 W/kg × 40 min = 120 W·min/kg = 7.2 kJ/kg. The 2022 IEC edition removed the old 14.4 kJ/kg hard stop; IEC now proposes a warning at 120 W·min/kg, and manufacturers set their own alerts. The SAR itself (3 W/kg) is within the 4 W/kg First Level limit.",
+   "ref": "s13-4-1-2"
+  }
+ ]
+}

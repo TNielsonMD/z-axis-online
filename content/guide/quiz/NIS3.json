@@ -1,0 +1,605 @@
+{
+  "slot": "NIS3",
+  "questions": [
+    {
+      "id": "NIS3-001",
+      "kind": "scenario",
+      "topic": "Daily Management",
+      "stem": "Each morning, all frontline technologists and nurses on service in the CT section meet for 10 minutes at a white board to review what happened yesterday, the section’s current status, and what is expected today. The CT supervisor then joins a similar meeting with other modality leaders, whose leaders in turn meet with the executive team. What is this structure?",
+      "options": [
+        "Tiered huddles within a daily management system",
+        "A series of planned tests of change in a PDSA cycle",
+        "A multidisciplinary root cause analysis review",
+        "A project sponsor’s steering committee meeting"
+      ],
+      "answer": 0,
+      "explain": "A huddle is a brief structured meeting in which participants review recent events, the unit’s current status, and what is anticipated; first-tier huddles involve all frontline staff, and unit leaders then attend higher-tier huddles up to the executive team. Huddles usually take place at a visibility board. A PDSA cycle is a method for testing process changes within an improvement project, not a daily operating meeting structure.",
+      "ref": "s3-1-1-tiered-huddles"
+    },
+    {
+      "id": "NIS3-002",
+      "kind": "concept",
+      "topic": "Daily Management",
+      "stem": "Which four topics are typically reviewed in the daily readiness assessment at a daily management huddle?",
+      "options": [
+        "Plan, do, study, and act",
+        "People, policies, processes, and technology",
+        "Methods, equipment, supplies, and associates",
+        "Metrics, errors, complaints, and budget variances"
+      ],
+      "answer": 2,
+      "explain": "The daily readiness assessment reviews 1) methods (protocols and plans, especially for patients with special needs), 2) equipment (operational, with trained staff), 3) supplies, and 4) associates (appropriate staffing, with shortages accommodated). People, policies, processes, and technology resemble the cause categories of a fishbone diagram, a project tool rather than part of the daily readiness check.",
+      "ref": "s3-1-1-readiness"
+    },
+    {
+      "id": "NIS3-003",
+      "kind": "scenario",
+      "topic": "Daily Management",
+      "stem": "At the morning MRI huddle, the charge technologist confirms that the proper protocol and plan are in place for a patient with special needs scheduled that afternoon. Which category of the daily readiness assessment does this address?",
+      "options": [
+        "Equipment",
+        "Supplies",
+        "Associates",
+        "Methods"
+      ],
+      "answer": 3,
+      "explain": "In the daily readiness assessment, “methods” means ensuring that the proper protocols and plans are in place to accommodate patients, especially those with special needs. “Associates” refers to having appropriate staff in place and accommodating shortages, and “equipment” refers to operational equipment and staff training.",
+      "ref": "s3-1-1-readiness"
+    },
+    {
+      "id": "NIS3-004",
+      "kind": "management",
+      "topic": "Daily Management",
+      "stem": "During a first-tier huddle, an ultrasound technologist reports that the gel warmer in room 3 keeps failing. Under a daily management system, what should be documented on the visibility board along with the problem?",
+      "options": [
+        "An owner of the problem and an expected resolution date",
+        "The name of the staff member who caused the equipment failure",
+        "An aim statement and a baseline run chart",
+        "The project sponsor and the project coach"
+      ],
+      "answer": 0,
+      "explain": "In the problem management and accountability cycle, staff identify problems at the daily huddle, and each problem is documented on the visibility board with an “owner” and an expected resolution date. More complex problems go on a separate board with the date first identified and a date for a progress report. Aim statements, sponsors, and coaches belong to dedicated improvement projects, not routine daily problem solving.",
+      "ref": "s3-1-1-problem-management"
+    },
+    {
+      "id": "NIS3-005",
+      "kind": "pitfall",
+      "topic": "Daily Management",
+      "stem": "A new department chair decides to spend less time in closed-door meetings and an hour each day in the reading rooms and scanner bays. Which behavior during these visits is consistent with the guide?",
+      "options": [
+        "Fixing workflow problems on the spot to show engagement",
+        "Directing technologists on how to shorten their protocols",
+        "Respectfully observing and asking questions to learn the work",
+        "Noting individual staff errors to report at the next day’s huddle"
+      ],
+      "answer": 2,
+      "explain": "A core tenet of effective management is that one must see the workplace to understand it, and visitors are expected to respectfully observe and ask questions to learn about the work. The guide states they should not give direction, solve problems, or otherwise interfere with the work during the visit. Fixing problems on the spot may feel like good leadership, but it is exactly what the guide says to avoid.",
+      "ref": "s3-1-1-workplace-visits"
+    },
+    {
+      "id": "NIS3-006",
+      "kind": "numbers",
+      "topic": "Quality Improvement",
+      "stem": "In the guide’s example of an annotated run chart tracking mean daily examination completion time, what were the approximate baseline mean and the project goal?",
+      "options": [
+        "About 60 minutes, with a goal of 20 minutes",
+        "About 120 minutes, with a goal of 30 minutes",
+        "About 120 minutes, with a goal of 60 minutes",
+        "About 160 minutes, with a goal of 40 minutes"
+      ],
+      "answer": 1,
+      "explain": "The goal of the hypothetical project in Figure 3.1 was to decrease mean daily examination completion time from 120 minutes to 30 minutes. The chart shows the pre-project mean of about 120 minutes, the 30-minute goal line, and four numbered interventions, the last being data review in the daily huddle with technologists and radiologists. A 60-minute goal would only halve the baseline, which is not what the example states.",
+      "ref": "s3-1-2-measuring-performance"
+    },
+    {
+      "id": "NIS3-007",
+      "kind": "concept",
+      "topic": "Quality Improvement",
+      "stem": "Before launching a dedicated improvement project, what should leaders first make sure of?",
+      "options": [
+        "That the sponsor has already identified the best solution to the problem",
+        "That it targets a problem of high importance to the organization",
+        "That the problem is small enough to be fixed in a single test of change",
+        "That supervisors rather than front-line staff will make up the team"
+      ],
+      "answer": 1,
+      "explain": "Leaders should make sure the project addresses a problem of high importance to the organization so that it will receive needed support when challenges arise. Clearly defining the problem is the first step in solving it. Solutions are developed later through iterative testing, and the guide favors front-line staff over supervisors as participants.",
+      "ref": "s3-1-2-identifying-problem"
+    },
+    {
+      "id": "NIS3-008",
+      "kind": "scenario",
+      "topic": "Quality Improvement",
+      "stem": "The vice president for imaging sponsors a project to shorten inpatient MRI wait times. She secures resources and resolves a conflict between radiology and nursing, but she has started running team meetings and assigning tasks herself. What is the main concern?",
+      "options": [
+        "A project may have only one sponsor, so a co-sponsor is needed",
+        "The project coach has failed to perform the participants’ tasks",
+        "The sponsor is overstepping and assuming the project leader’s role",
+        "A sponsor should not have authority to resolve interpersonal conflicts"
+      ],
+      "answer": 2,
+      "explain": "The project sponsor provides organizational oversight, removes barriers, and should have the authority to provide resources and resolve interpersonal conflicts. While sponsors may give general guidance, they should avoid overstepping their bounds and assuming the project leader’s role, which is to direct and coordinate project activities and delegate assignments. Projects may in fact have more than one sponsor.",
+      "ref": "s3-1-2-forming-team"
+    },
+    {
+      "id": "NIS3-009",
+      "kind": "management",
+      "topic": "Quality Improvement",
+      "stem": "A member of a CT improvement team visits the scanner once for 20 minutes on a Tuesday morning and then drafts the process map alone. What is the best correction?",
+      "options": [
+        "Base the process map on the supervisor’s description, which is faster and more complete than observation",
+        "Observe for several hours across shifts and days, then map and revalidate with the team",
+        "Begin testing solutions right away, returning to observe the workflow only if those first tests fail",
+        "Replace direct observation with a structured survey of department managers and section leaders"
+      ],
+      "answer": 1,
+      "explain": "Team members are expected to spend at least several hours quietly observing and taking notes, observing all steps at different times of day and days of the week. They should then convene, discuss observations, map the process, and revisit the workplace to validate it. Relying on a supervisor’s description skips the direct observation the guide requires.",
+      "ref": "s3-1-2-assessing-performance"
+    },
+    {
+      "id": "NIS3-010",
+      "kind": "concept",
+      "topic": "Quality Improvement",
+      "stem": "A radiology QI team chooses several performance measures. Which one is a process measure rather than an outcome measure?",
+      "options": [
+        "Patient satisfaction scores",
+        "Rate of procedural morbidity",
+        "Adherence to standard work",
+        "Departmental error rates"
+      ],
+      "answer": 2,
+      "explain": "The guide lists adherence to standard work, equipment utilization rates, and times for each process step as process measures. Morbidity, patient satisfaction, and costs are end outcome measures, while service times, error rates, and supply utilization are intermediate outcome measures. Error rates may sound process-related, but the guide classifies them as intermediate outcomes.",
+      "ref": "s3-1-2-measuring-performance"
+    },
+    {
+      "id": "NIS3-011",
+      "kind": "concept",
+      "topic": "Quality Improvement",
+      "stem": "What distinguishes an annotated run chart from a standard run chart?",
+      "options": [
+        "It also marks when and what interventions were made",
+        "It ranks causes of a problem from most to least frequent",
+        "It sorts possible causes into categories along branching lines",
+        "It replaces the performance goal with a mean for each week"
+      ],
+      "answer": 0,
+      "explain": "A run chart displays data over time, including the mean before and at the end of the project and the performance goal; an annotated run chart also indicates the dates and nature of interventions implemented. Ranking causes by frequency describes a Pareto chart, and categorizing causes along branches describes a fishbone diagram.",
+      "ref": "s3-1-2-measuring-performance"
+    },
+    {
+      "id": "NIS3-012",
+      "kind": "scenario",
+      "topic": "Quality Improvement",
+      "stem": "A team’s draft aim statement reads, “We will improve ultrasound report turnaround as much as possible.” Which revision best meets the guide’s criteria for a goal?",
+      "options": [
+        "“We will make ultrasound turnaround a top departmental priority this year.”",
+        "“We will reduce ultrasound turnaround time significantly by year end.”",
+        "“We will decrease ultrasound turnaround time to 45 minutes.”",
+        "“Cut mean ultrasound turnaround from 90 to 45 minutes by June 30.”"
+      ],
+      "answer": 3,
+      "explain": "A goal should be SMART (specific, measurable, achievable, relevant, and time-bound) and state the beginning performance, the end performance, and the date: “from what, to what, by when.” The version with a target of 45 minutes but no baseline or deadline is measurable but lacks the starting point and the date.",
+      "ref": "s3-1-2-specific-goal"
+    },
+    {
+      "id": "NIS3-013",
+      "kind": "scenario",
+      "topic": "Quality Improvement",
+      "stem": "After observing the workflow, a QI team wants to document and group the possible contributing causes of over-ordering of CT scans in the emergency department under headings such as people, policies, and technology. Which tool fits this step?",
+      "options": [
+        "Annotated run chart of turnaround times",
+        "Pareto chart of cause frequency",
+        "Tally sheet of each occurrence",
+        "Cause-and-effect (fishbone) diagram"
+      ],
+      "answer": 3,
+      "explain": "A cause-and-effect diagram, also called a fishbone diagram, is the tool for documenting causes of problems; the guide’s example (Figure 3.2) categorizes causes of CT over-ordering in the ED into people, policies and practice, materials and technology, and processes/procedures. A tally sheet and Pareto chart come next, to measure how often each documented cause occurs.",
+      "ref": "s3-1-2-identifying-causes"
+    },
+    {
+      "id": "NIS3-014",
+      "kind": "management",
+      "topic": "Quality Improvement",
+      "stem": "For four weeks, staff record every unhelpful ED imaging exam and its cause on a tally sheet. What should the team do next to prioritize its problem-solving efforts?",
+      "options": [
+        "Address every documented cause at once with equal effort and resources",
+        "Plot them in a Pareto chart and target the most frequent causes",
+        "Start with the rarest causes because they are easiest to eliminate",
+        "Plot the tallies on a run chart against the performance goal"
+      ],
+      "answer": 1,
+      "explain": "Tally sheet data can be plotted in a Pareto chart, which shows which causes occur most frequently; by the Pareto principle (the “80/20 rule”), a few causes usually account for most problems, so efforts can be prioritized accordingly. In the guide’s example (Figure 3.3), multiple exams to evaluate the same anatomy was the most common type. A run chart tracks performance over time, not cause frequency.",
+      "ref": "s3-1-2-prioritizing"
+    },
+    {
+      "id": "NIS3-015",
+      "kind": "management",
+      "topic": "Quality Improvement",
+      "stem": "An improvement team designs a new scheduling process that it believes will reduce MRI wait times. How should the change first be tested?",
+      "options": [
+        "Department-wide at once, so the most data can be gathered as quickly as possible",
+        "Only after a full year of additional baseline data",
+        "In one large trial, abandoning the idea if it fails",
+        "On as small a scale as possible in a relatively protected environment"
+      ],
+      "answer": 3,
+      "explain": "Because the effects of process changes are not known in advance, initial changes are tested on as small a scale as possible in a relatively protected environment. Changes are tested on a larger scale only after they prove successful on a smaller scale. Department-wide rollout skips this step and exposes the whole operation to an unproven change.",
+      "ref": "s3-1-2-iterative-testing"
+    },
+    {
+      "id": "NIS3-016",
+      "kind": "pitfall",
+      "topic": "Quality Improvement",
+      "stem": "The first PDSA cycle testing a new patient-preparation checklist does not produce the desired improvement. A team member says the project has failed and should be stopped. Which response best reflects the guide?",
+      "options": [
+        "Expect many tests to fail; modify and retest or try another approach",
+        "Implement the checklist department-wide anyway, since the hypothesis was sound",
+        "Stop the project and restart from problem identification with a new team",
+        "Hand leadership to the project sponsor until results improve"
+      ],
+      "answer": 0,
+      "explain": "The guide states that many proposed changes are expected to be unsuccessful, which is why teams should brainstorm several potential changes. When a test does not give the desired outcome, the team may modify the approach and test it again or abandon it and try a different one. Changes are fully implemented only after the team is confident they will produce the desired improvement.",
+      "ref": "s3-1-2-iterative-testing"
+    },
+    {
+      "id": "NIS3-017",
+      "kind": "scenario",
+      "topic": "Quality Improvement",
+      "stem": "Six months after a project successfully reduced CT protocoling delays, the delays have drifted back to baseline. Which strategy is listed in the guide as a way to keep improvements from reverting?",
+      "options": [
+        "Stop performance tracking once the goal has been reached",
+        "Have the project leader personally recheck every case indefinitely",
+        "Establish regular measurement and feedback",
+        "Rotate a new manager into the process owner’s role"
+      ],
+      "answer": 2,
+      "explain": "Without deliberate mechanisms, performance usually reverts to the initial state. Strategies to sustain results include regular measurement and feedback, using handoffs to enforce standards, stopping the process and summoning supervisors when a problem occurs, embedding checks into the process, and using high-reliability solutions. Stopping measurement after reaching the goal removes the feedback that sustains the gain.",
+      "ref": "s3-1-2-sustaining"
+    },
+    {
+      "id": "NIS3-018",
+      "kind": "concept",
+      "topic": "Quality Improvement",
+      "stem": "Which ordering of process change types runs from lowest to highest consistency of outcome (reliability)?",
+      "options": [
+        "Standardization of procedures, then education and feedback, then infrastructure and culture changes",
+        "Infrastructure and culture changes, then standardization of procedures, then education and feedback",
+        "Education and feedback, then infrastructure and culture changes, then standardization of procedures",
+        "Education and feedback, then standardization of procedures, then infrastructure and culture changes"
+      ],
+      "answer": 3,
+      "explain": "Processes relying on education and feedback tend to give lower reliability than those relying on standardization of procedures, which in turn are less reliable than changes to infrastructure and organizational culture. High-reliability changes are more effective and need less effort from the process owner to sustain. Education feels like a strong fix, but it is the least reliable of the three.",
+      "ref": "s3-1-2-sustaining"
+    },
+    {
+      "id": "NIS3-019",
+      "kind": "concept",
+      "topic": "Quality Improvement",
+      "stem": "In QI project management, which activity is an example of progress tracking?",
+      "options": [
+        "Reminding people of deadlines and flagging missed milestones",
+        "Defining each task and setting expectations of who does what by when",
+        "Running several PDSA cycles in parallel or in rapid succession",
+        "Choosing voluntary front-line staff from every unit in the process"
+      ],
+      "answer": 0,
+      "explain": "Progress tracking means keeping people apprised of project progress, reminding individuals as deadlines approach, and alerting appropriate individuals when milestones are missed. Defining tasks and who does what by when is task management, a separate project management technique. The guide also lists conducting effective meetings and avoiding common QI mistakes.",
+      "ref": "s3-1-2-project-management"
+    },
+    {
+      "id": "NIS3-020",
+      "kind": "scenario",
+      "topic": "Patient Identification",
+      "stem": "Before a CT-guided lung biopsy on an inpatient, the technologist confirms the patient’s identity by checking the patient’s name and the room number on the transport slip. What is wrong with this approach?",
+      "options": [
+        "At least three identifiers are required before an invasive procedure",
+        "Room number is a transient factor and cannot serve as an identifier",
+        "Patient name cannot be used as an identifier for inpatients",
+        "Identifiers may be obtained only from the patient, never from records"
+      ],
+      "answer": 1,
+      "explain": "At least two patient identifiers should be used before every procedure, such as name, assigned identification number, telephone number, or another person-specific identifier like date of birth. Transient factors such as the patient’s location or room number cannot be used. Two identifiers, not three, is the stated minimum.",
+      "ref": "s3-2-1-patient-identifiers"
+    },
+    {
+      "id": "NIS3-021",
+      "kind": "management",
+      "topic": "Patient Identification",
+      "stem": "As an IR nurse verifies identity before a paracentesis, the date of birth the patient states does not match the date on the wristband, although the name matches. What is the next step?",
+      "options": [
+        "Proceed, because the hospital-issued wristband takes precedence",
+        "Proceed, because the name and medical record number on the wristband still match",
+        "Correct the wristband to the stated date of birth, then proceed",
+        "Stop and seek additional information to confirm identity before proceeding"
+      ],
+      "answer": 3,
+      "explain": "When there is a discrepancy between identifiers, the practitioner should stop and seek additional information to confirm the patient’s identity before proceeding. Proceeding because two other identifiers match ignores the conflict, which may signal the wrong patient or a wrong record.",
+      "ref": "s3-2-1-patient-identifiers"
+    },
+    {
+      "id": "NIS3-022",
+      "kind": "scenario",
+      "topic": "Sedation",
+      "stem": "During sedation for a biliary drainage, the patient cannot be easily aroused but responds purposefully after repeated painful stimulation. A jaw thrust is needed to keep the airway open, and blood pressure is stable. Which level of sedation has been reached?",
+      "options": [
+        "Moderate sedation/analgesia",
+        "Minimal sedation (anxiolysis)",
+        "Deep sedation/analgesia",
+        "General anesthesia"
+      ],
+      "answer": 2,
+      "explain": "Deep sedation/analgesia is a drug-induced depression of consciousness in which the patient cannot be easily aroused but responds purposefully after repeated or painful stimulation; the patient may need help maintaining a patent airway, and cardiovascular function is usually maintained. In moderate sedation the patient keeps an independent airway and can be aroused by physical or verbal stimulation. General anesthesia involves complete loss of protective reflexes and no appropriate response to painful stimulation.",
+      "ref": "s3-2-1-sedation"
+    },
+    {
+      "id": "NIS3-023",
+      "kind": "pitfall",
+      "topic": "Sedation",
+      "stem": "A radiologist plans only minimal sedation for an anxious patient undergoing an MRI-guided biopsy and suggests that formal monitoring is unnecessary because ventilation should be unaffected. Why is this incorrect?",
+      "options": [
+        "Sedation levels are a continuum, so all sedated patients need monitoring",
+        "Minimal sedation is legally equivalent to general anesthesia and requires an anesthesiologist",
+        "Monitoring is required only for minimal sedation, not deeper levels",
+        "Minimal sedation always impairs cardiovascular function"
+      ],
+      "answer": 0,
+      "explain": "The guide stresses that the four “levels” are actually a continuum: patients may rapidly move between levels and reach a deeper level than intended, with possible loss of protective reflexes. Therefore all sedated patients require monitoring regardless of the intended level. In minimal sedation itself, ventilatory and cardiovascular functions are unaffected, which is why the assumption is tempting.",
+      "ref": "s3-2-1-sedation"
+    },
+    {
+      "id": "NIS3-024",
+      "kind": "scenario",
+      "topic": "Sedation",
+      "stem": "A 70-year-old with severe systemic disease that is a constant threat to life is scheduled for a tunneled catheter placement under sedation by a radiologist. How should this patient be classified and handled?",
+      "options": [
+        "ASA III; the radiologist may proceed with sedation without any further consideration",
+        "ASA IV; anesthesiology consultation or anesthesia-provided sedation may be needed",
+        "ASA II; mild systemic disease, so no change in the sedation plan is needed",
+        "ASA VI; the procedure should be deferred to the organ procurement team"
+      ],
+      "answer": 1,
+      "explain": "ASA Class IV is a patient with severe systemic disease that is a constant threat to life. Patients in Classes III and IV, or with other significant risk factors, may require anesthesiology consultation or sedation by an anesthesiologist or anesthetist. Class III is severe systemic disease without the constant threat to life, and even Class III patients may need this consideration.",
+      "ref": "s3-2-1-sedation"
+    },
+    {
+      "id": "NIS3-025",
+      "kind": "regulation",
+      "topic": "Sedation",
+      "stem": "According to the guide, patients in which ASA Physical Status class should NOT be sedated by non-anesthesiologists?",
+      "options": [
+        "Class II, a patient with mild systemic disease",
+        "Class III, a patient with severe systemic disease",
+        "Class IV, severe systemic disease that is a constant threat to the patient’s life",
+        "Class V, a moribund patient not expected to survive without the operation"
+      ],
+      "answer": 3,
+      "explain": "The guide states that patients in Class V, moribund patients not expected to survive without the operation, should not be sedated by non-anesthesiologists. Class III and IV patients may require anesthesiology consultation or anesthesia-provided sedation, but this is not an absolute prohibition. The ASA classification has six levels, Class VI being a declared brain-dead organ donor.",
+      "ref": "s3-2-1-sedation"
+    },
+    {
+      "id": "NIS3-026",
+      "kind": "regulation",
+      "topic": "Sedation",
+      "stem": "A radiologist will supervise moderate sedation while performing a CT-guided liver biopsy. Which staffing arrangement does the guide require?",
+      "options": [
+        "The radiologist performing the biopsy, checking the monitor between needle passes",
+        "The CT technologist, who monitors vital signs while also operating the scanner",
+        "A separate qualified professional focused primarily on the patient",
+        "No one dedicated, as long as the pulse oximetry alarms are enabled"
+      ],
+      "answer": 2,
+      "explain": "When sedation is performed under a radiologist’s supervision, there must be a separate qualified healthcare professional whose primary focus is the monitoring, medicating, and care of the patient. The patient must have intravenous access, and continuous monitoring includes at a minimum level of consciousness, respiratory rate, pulse oximetry, blood pressure (as indicated), heart rate, and cardiac rhythm. A technologist running the scanner does not have monitoring as a primary focus.",
+      "ref": "s3-2-1-sedation"
+    },
+    {
+      "id": "NIS3-027",
+      "kind": "numbers",
+      "topic": "Sedation",
+      "stem": "After an oversedated patient receives a reversal agent and wakes up, how long should consciousness and vital signs remain at acceptable levels before monitoring ends and the patient is discharged?",
+      "options": [
+        "30 minutes from the time the patient wakes",
+        "2 hours from the time the reversal agent was given",
+        "1 hour from the time the reversal agent was given",
+        "4 hours from the end of the procedure"
+      ],
+      "answer": 1,
+      "explain": "A reversal agent’s duration of effect may be shorter than that of the sedating agent, so the patient may relapse into deeper sedation. The guide recommends that consciousness and vital signs return to and stay at acceptable levels for two hours from the time the reversal agent was administered before monitoring ends and the patient is discharged. Timing from when the patient wakes is wrong because the clock starts at reversal agent administration.",
+      "ref": "s3-2-1-sedation"
+    },
+    {
+      "id": "NIS3-028",
+      "kind": "regulation",
+      "topic": "Informed Consent",
+      "stem": "Which statement about documenting informed consent for an image-guided procedure is consistent with the ACR-SIR practice parameter cited in the guide?",
+      "options": [
+        "A note in the medical record or a videotape recording may suffice",
+        "Only a signed consent form is acceptable documentation of consent",
+        "Consent must be witnessed and cosigned by two separate physicians",
+        "Verbal consent needs no documentation if the procedure is low risk"
+      ],
+      "answer": 0,
+      "explain": "The ACR-SIR parameter states that informed consent is a process, not the simple act of signing a formal document. Although a consent form is often used, consent can also be documented by a note in the medical record, a videotape recording, or a similar permanent modality. A signed form is common practice but not the only acceptable method.",
+      "ref": "s3-2-1-informed-consent"
+    },
+    {
+      "id": "NIS3-029",
+      "kind": "scenario",
+      "topic": "Informed Consent",
+      "stem": "An outpatient arrives for an elective thyroid nodule biopsy. To save time, the nurse gives IV midazolam before the radiologist arrives to discuss the procedure. What is the problem?",
+      "options": [
+        "Midazolam is not an appropriate sedative for image-guided biopsies",
+        "Consent for an elective biopsy must come from a family member present",
+        "Consent must be obtained before procedure-related sedation is given",
+        "The nurse, not the radiologist, should have obtained consent"
+      ],
+      "answer": 2,
+      "explain": "The patient must be able to understand the consent process for it to be valid, so consent must be obtained before procedure-related sedation is administered. Consent should come from the patient or legal representative and be obtained by a physician or other provider performing the procedure. A family member is needed only when the patient lacks capacity or has not reached the age of majority.",
+      "ref": "s3-2-1-informed-consent"
+    },
+    {
+      "id": "NIS3-030",
+      "kind": "regulation",
+      "topic": "Informed Consent",
+      "stem": "A fellow obtaining consent for a nephrostomy explains its purpose and nature, how it will be done, and its likely risks, complications, and benefits. Which further elements must the discussion include?",
+      "options": [
+        "Procedure cost, insurance coverage, and the billing codes that will be used",
+        "The fellow’s own case volume and personal complication rate",
+        "Catheter size, sedation drug doses, and the imaging parameters",
+        "Risks of not proceeding, reasonable alternatives, and the right to decline"
+      ],
+      "answer": 3,
+      "explain": "The six elements of informed consent are the purpose and nature of the procedure, the method, likely risks, complications, and expected benefits, the risks of not proceeding, reasonable alternatives, and the right to decline. Final responsibility for answering the patient’s questions rests with the physician performing or supervising the procedure. Cost and operator statistics are not among the listed elements.",
+      "ref": "s3-2-1-informed-consent"
+    },
+    {
+      "id": "NIS3-031",
+      "kind": "scenario",
+      "topic": "Informed Consent",
+      "stem": "An unconscious trauma patient with active pelvic hemorrhage arrives for emergent embolization. No family has been identified and the patient’s wishes are not documented. How should the interventional radiologist proceed?",
+      "options": [
+        "Delay embolization until a family member or guardian can be located",
+        "Proceed, since delay would jeopardize the patient’s health",
+        "Obtain consent from the trauma surgeon as the patient’s representative",
+        "Wait until the patient regains consciousness enough to give consent"
+      ],
+      "answer": 1,
+      "explain": "An exception to the consent process exists when a delay in treatment would jeopardize the health of a patient who cannot consent, such as an unconscious trauma patient whose family has not been identified. In such emergencies the physician may treat “to prevent serious disability or death or to alleviate great pain or suffering.” The treating surgeon is not the patient’s legal representative.",
+      "ref": "s3-2-1-informed-consent"
+    },
+    {
+      "id": "NIS3-032",
+      "kind": "numbers",
+      "topic": "Informed Consent",
+      "stem": "According to the guide, below what age have states and courts never allowed children to make their own medical decisions?",
+      "options": [
+        "12 years",
+        "14 years",
+        "16 years",
+        "10 years"
+      ],
+      "answer": 0,
+      "explain": "States and courts have never allowed children younger than 12 years to make medical decisions and exercise self-determination. Adolescents between 12 and 18 (or 19 in some states) gradually transition to self-determination. Age 14 appears in the guide as one piece of evidence of a minor’s maturity, not as the lower limit.",
+      "ref": "s3-2-1-minors-rights"
+    },
+    {
+      "id": "NIS3-033",
+      "kind": "numbers",
+      "topic": "Informed Consent",
+      "stem": "In judging whether an adolescent is mature enough to make his or her own medical decisions, which age does the guide cite as evidence of sufficient maturity?",
+      "options": [
+        "Older than 10 years",
+        "Older than 12 years",
+        "Older than 14 years",
+        "Older than 16 years"
+      ],
+      "answer": 2,
+      "explain": "Evidence that a child is mature enough to make his or her own decisions includes age greater than 14 years, the ability to understand the implications of treatment (risks, benefits, consequences, alternatives), and the ability to decide without coercion. Age 12 is the lower limit below which children have never been allowed to decide, and the age after which certain conditions such as mental health or substance abuse treatment exempt parental consent.",
+      "ref": "s3-2-1-minors-rights"
+    },
+    {
+      "id": "NIS3-034",
+      "kind": "regulation",
+      "topic": "Universal Protocol",
+      "stem": "Under the Universal Protocol, who must mark the procedure site for a lateralized percutaneous procedure?",
+      "options": [
+        "The circulating nurse who prepares the patient and the sterile field for the case",
+        "Any member of the procedure team, provided the patient agrees to it",
+        "The radiology technologist who positions the patient",
+        "A licensed independent practitioner who will be present for the procedure"
+      ],
+      "answer": 3,
+      "explain": "The site must be marked by a licensed independent practitioner who will be present when the procedure is performed, involving the patient if possible. In limited circumstances marking may be delegated to residents, PAs, or APRNs, but the licensed independent practitioner remains accountable. The mark must stay visible after skin preparation and draping.",
+      "ref": "s3-2-1-universal-protocol"
+    },
+    {
+      "id": "NIS3-035",
+      "kind": "regulation",
+      "topic": "Universal Protocol",
+      "stem": "During the preprocedure time out immediately before an invasive procedure, what must the team agree on at a minimum?",
+      "options": [
+        "Sedation plan, allergies, and expected blood loss",
+        "Correct patient identity, correct site, and procedure to be done",
+        "Consent form signature, imaging availability, and equipment count",
+        "Patient’s room number, attending name, and procedure time"
+      ],
+      "answer": 1,
+      "explain": "A standardized time out is conducted immediately before an invasive procedure or incision, started by the designated team member and involving the immediate team. At a minimum, the team must actively communicate and agree on correct patient identity, correct site, and the procedure to be done. Checking that information and equipment are available and matched to the patient belongs to the preprocedure verification.",
+      "ref": "s3-2-1-universal-protocol"
+    },
+    {
+      "id": "NIS3-036",
+      "kind": "scenario",
+      "topic": "Hand Hygiene",
+      "stem": "A radiologist finishes examining a patient with known Clostridium difficile infection in the fluoroscopy suite. Her hands are not visibly soiled. How should she clean her hands?",
+      "options": [
+        "Wash with soap and water",
+        "Use alcohol-based hand sanitizer, since hands are not visibly dirty",
+        "Remove her gloves; no further cleaning is needed",
+        "Use alcohol-based sanitizer foam instead of gel"
+      ],
+      "answer": 0,
+      "explain": "Alcohol-based hand sanitizers are the most effective products for reducing bacteria and are preferred when hands are not visibly dirty. However, soap and water are recommended when hands are visibly dirty, before eating, after using a restroom, or after known or suspected exposure to Clostridium difficile, norovirus, or Bacillus anthracis. Hand hygiene is also required after glove removal.",
+      "ref": "s3-2-2"
+    },
+    {
+      "id": "NIS3-037",
+      "kind": "numbers",
+      "topic": "Hand Hygiene",
+      "stem": "According to the guide, about how long does adequate hand cleansing take with either soap and water or alcohol-based hand sanitizer?",
+      "options": [
+        "About 5 seconds",
+        "About 60 seconds",
+        "About 20 seconds",
+        "About 2 minutes"
+      ],
+      "answer": 2,
+      "explain": "Adequate cleansing can be achieved in about 20 seconds via either route, provided the soap and water or the sanitizer covers all surfaces of the hands and fingers. Longer times such as 2 minutes are not required by the guide for routine hand hygiene.",
+      "ref": "s3-2-2"
+    },
+    {
+      "id": "NIS3-038",
+      "kind": "scenario",
+      "topic": "Root Cause Analysis",
+      "stem": "A nurse gives a full dose of heparin instead of a heparin flush. The RCA finds that both vials look virtually identical and are stocked side by side in the same cabinet. How is the vial storage best classified in RCA terms?",
+      "options": [
+        "An active error",
+        "A near miss",
+        "A sentinel event",
+        "A latent condition"
+      ],
+      "answer": 3,
+      "explain": "Latent conditions are hidden problems within healthcare systems that increase the likelihood of an adverse event, such as look-alike vials stocked together. Active errors occur at the point of interface between humans and a complex system; here, the nurse administering the wrong dose is the active error. RCA aims to identify both.",
+      "ref": "s3-2-3"
+    },
+    {
+      "id": "NIS3-039",
+      "kind": "pitfall",
+      "topic": "Root Cause Analysis",
+      "stem": "Right after a serious contrast-related adverse event, a department places warning labels on the contrast cabinet. How does the guide view such immediate fixes?",
+      "options": [
+        "They address the root cause and so make a formal RCA unnecessary",
+        "They are placeholders until sustainable solutions are developed",
+        "They should be avoided until the full RCA has been completed",
+        "They become the permanent standard once the event is reported"
+      ],
+      "answer": 1,
+      "explain": "Immediate interventions may be implemented after a serious adverse event to quickly reduce the risk of recurrence. However, these quick solutions typically do not address the root cause and should only serve as placeholders until more reliable and sustainable solutions are developed, tested, and implemented. They are not to be avoided, but they do not replace the RCA.",
+      "ref": "s3-2-3"
+    },
+    {
+      "id": "NIS3-040",
+      "kind": "concept",
+      "topic": "Root Cause Analysis",
+      "stem": "Which statement best describes how a root cause analysis should be conducted?",
+      "options": [
+        "Build an objective narrative, then analyze it with a multidisciplinary team",
+        "Identify the single individual responsible and assign retraining",
+        "Have the involved physician write the narrative, then close the case once a single cause is found",
+        "Skip interviews and rely on the incident report to avoid bias"
+      ],
+      "answer": 0,
+      "explain": "RCAs generally begin with data collection to create an objective narrative from the medical record and interviews, followed by multidisciplinary analysis of the sequence of events to find active errors and latent conditions. Serious adverse events are almost never the result of a single cause, and the RCA should end with a plan that includes a timeline and individual responsibility. Searching for a single culprit misses the contributing factors.",
+      "ref": "s3-2-3"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slot": "CA07",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 52-year-old man with poorly controlled hypertension has sudden tearing chest pain radiating to the back. An unenhanced axial CT image of the chest is shown. What does the finding at the arrow most suggest?",
+      "image": { "src": "6837812/SAJR-22-1309-g001.webp", "crop": null, "alt": "Axial unenhanced CT of the chest, mediastinal window" },
+      "options": ["Aortic dissection", "Normal atherosclerotic wall calcification", "Calcified paraesophageal lymph node", "Esophageal foreign body", "Healed aortitis"],
+      "answer": 0,
+      "explain": "Intimal calcification normally sits at the outer edge of the aortic lumen. Here a calcification lies inside the descending aorta, displaced away from the wall, which on unenhanced CT suggests the intima has been separated from the outer wall, as in dissection. An intramural hematoma also displaces calcification inward, so the next step is to look for a hyperdense crescent on the unenhanced images and then for a flap on the contrast phase. Calcification in its normal peripheral position is ordinary atherosclerosis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 61-year-old man has acute chest pain. CT angiography shows an intimal flap that begins in the ascending aorta and extends through the arch; an image at the level of the arch is shown. How is this dissection classified?",
+      "image": { "src": "6837812/SAJR-22-1309-g002.webp", "crop": null, "alt": "Axial contrast-enhanced CT angiography of the thoracic aorta" },
+      "options": ["Stanford type A", "Stanford type B", "DeBakey type IIIa", "DeBakey type IIIb"],
+      "answer": 0,
+      "explain": "Any dissection involving the ascending aorta is Stanford type A (DeBakey I if it extends beyond the arch, DeBakey II if confined to the ascending aorta), whatever its distal extent. Type A dissections need urgent surgical repair because of lethal complications such as rupture into the pericardium. Stanford type B (DeBakey III) starts distal to the left subclavian artery origin, spares the ascending aorta, and may be managed medically if uncomplicated.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old man has a known descending thoracic aortic dissection. A contrast-enhanced axial CT image at the level of the heart is shown. What does the arrow indicate?",
+      "image": { "src": "6837812/SAJR-22-1309-g003.webp", "crop": [0.02, 0.51, 0.98, 0.958], "alt": "Axial contrast-enhanced CT of the chest at the level of the heart" },
+      "options": ["Beak sign of the false lumen", "Cobweb sign in the false lumen", "Internally displaced intimal calcification", "Penetrating atherosclerotic ulcer", "Crescent of intramural hematoma"],
+      "answer": 0,
+      "explain": "The arrow marks an acute angle where the dissection flap meets the outer aortic wall, a wedge of hematoma at the leading edge of the false lumen called the beak sign. It identifies the false lumen, which matters when planning endovascular repair. Other false lumen clues are larger caliber, slower enhancement in the arterial phase, and the cobweb sign (thin strands of residual media inside the lumen). The true lumen is usually smaller, continuous with the undissected aorta, and surrounded by any intimal calcification.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 72-year-old woman has acute severe chest pain. An unenhanced axial CT image through the ascending aorta is shown. What is the most likely diagnosis?",
+      "image": { "src": "6837812/SAJR-22-1309-g006.webp", "crop": [0.02, 0.02, 0.98, 0.5], "alt": "Axial unenhanced CT of the chest, mediastinal window" },
+      "options": ["Intramural hematoma", "Atherosclerotic mural thrombus", "Aortitis", "Penetrating atherosclerotic ulcer", "Pericardial effusion"],
+      "answer": 0,
+      "explain": "A crescent of high-attenuation thickening in the ascending aortic wall on unenhanced CT is the key sign of acute intramural hematoma, blood within the media. This is why unenhanced images come first in suspected acute aortic syndrome: after contrast, the bright lumen makes the hyperdense crescent hard to see. Mural thrombus and aortitis also thicken the wall but are not hyperdense to blood, and thrombus usually has an irregular inner surface in an aneurysmal aorta.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 66-year-old woman has acute chest pain. Contrast-enhanced axial CT through the ascending aorta is shown; no intimal flap is identified on any image, and the abnormality was hyperdense on the unenhanced series. What is the next best step?",
+      "image": { "src": "6837812/SAJR-22-1309-g007.webp", "crop": [0.02, 0.02, 0.98, 0.5], "alt": "Axial contrast-enhanced CT of the chest" },
+      "options": ["Emergent cardiothoracic surgical repair", "Blood pressure control and CT in 6 months", "Anticoagulation for mural thrombus", "Endovascular stent graft of the descending aorta", "Corticosteroids for aortitis"],
+      "answer": 0,
+      "explain": "A non-enhancing crescent along the ascending aortic wall, hyperdense before contrast, is a Stanford type A intramural hematoma. Intramural hematoma is managed like dissection: type A lesions go to surgery, whereas uncomplicated type B lesions are treated medically with imaging follow-up. Treating it as mural thrombus with anticoagulation is the dangerous error. A thrombosed false lumen can look similar on contrast CT, but intramural hematoma keeps a constant circumferential relation to the wall instead of spiraling.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 81-year-old man with extensive atherosclerosis presents with acute chest pain and hypotension. A contrast-enhanced axial CT image is shown. What is the most likely diagnosis?",
+      "image": { "src": "6837812/SAJR-22-1309-g010.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the chest" },
+      "options": ["Ruptured penetrating atherosclerotic ulcer", "Uncomplicated type B aortic dissection", "Aneurysm with intraluminal thrombus", "Traumatic aortic isthmus injury", "Mediastinal lymphoma encasing the aorta"],
+      "answer": 0,
+      "explain": "A contrast-filled outpouching that extends beyond the expected aortic wall in an elderly atherosclerotic patient is a penetrating atherosclerotic ulcer; here it is accompanied by hyperdense wall thickening (intramural hematoma) and a large contained hematoma in the left pleural space, indicating rupture. Ulcers favor the arch and descending aorta and can progress to saccular aneurysm or rupture. Rupture, hemodynamic instability and persistent pain call for intervention, whereas stable type B ulcers can be followed medically.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 70-year-old woman is referred from the emergency department with suspected acute aortic syndrome. Which CT protocol is most appropriate?",
+      "options": ["Unenhanced CT followed by contrast-enhanced CT angiography", "Single contrast-enhanced arterial phase only", "Single portal venous phase only", "Triple-rule-out CT angiography for all patients", "Unenhanced CT alone"],
+      "answer": 0,
+      "explain": "The unenhanced series is essential for intramural hematoma: the hyperdense crescent is easy to see before contrast and is masked by a bright lumen afterward. It also shows displaced intimal calcification and acute hemorrhage. Contrast-enhanced CT angiography, ideally ECG-gated for the root and ascending aorta, then shows flaps, ulcers, branch involvement and complications. Triple-rule-out CT carries higher radiation and contrast doses and is technically demanding, so it is reserved for selected patients.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 64-year-old man has chest pain. Non-gated CT angiography shows a curvilinear lucency in the aortic root and proximal ascending aorta that is blurred and not seen on adjacent slices. The descending aorta is normal. Which change best helps distinguish a true flap from artifact?",
+      "options": ["Repeat with ECG-gated CT angiography", "Repeat in the portal venous phase", "Increase the contrast injection rate", "Reconstruct with thicker slices", "Place the bolus-tracking region in the descending aorta"],
+      "answer": 0,
+      "explain": "Cardiac pulsation in the root and ascending aorta can create curvilinear motion artifacts that mimic a dissection flap on non-gated scans. ECG gating freezes this motion and is advised whenever the ascending aorta and arch are being assessed; prospective gating with a slow, regular heart rate also lowers dose. A real flap is a sharp linear structure that persists across slices and phases, whereas thicker slices or a later phase do not remove motion artifact.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 74-year-old man has a dilated descending thoracic aorta with a crescent of non-enhancing material along one side of the lumen on contrast-enhanced CT. Which finding favors aortic dissection with a thrombosed false lumen over an aneurysm with mural thrombus?",
+      "options": ["Intimal calcification displaced centrally, inside the material", "Intimal calcification at the outer periphery of the material", "An irregular inner surface of the material", "Aortic dilation", "Atherosclerotic plaque elsewhere in the aorta"],
+      "answer": 0,
+      "explain": "In dissection, the calcified intima is peeled inward, so calcification lies centrally between the lumen and the thrombosed false lumen, and the flap has a smooth contour. In an aneurysm with mural thrombus, the thrombus sits inside the calcified wall, so calcification stays at the periphery and the luminal surface of the thrombus is usually irregular. Aortic dilation and atherosclerosis are common to both and do not discriminate.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 57-year-old man with hypertension has back pain. CT angiography shows a dissection beginning distal to the left subclavian artery origin and extending to the iliac arteries. The ascending aorta is normal, there is no malperfusion or rupture, and his pain resolves with medication. What is the most appropriate management?",
+      "options": ["Medical therapy with blood pressure and heart rate control", "Emergent open repair of the ascending aorta", "Emergent aortic valve replacement", "Immediate pericardiocentesis", "Systemic thrombolysis"],
+      "answer": 0,
+      "explain": "Sparing of the ascending aorta makes this a Stanford type B (DeBakey III) dissection, and uncomplicated type B dissections are managed medically with strict control of blood pressure and heart rate plus imaging follow-up. Intervention, usually endovascular, is reserved for complications such as malperfusion, rupture, expansion or refractory pain. Emergent open surgery is the standard for type A dissection, where the risk of rupture into the pericardium and coronary or valve involvement is high.",
+      "ref": "s3"
+    }
+  ]
+}

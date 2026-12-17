@@ -1,0 +1,234 @@
+<section><h2 id="s13-1">13.1 Underlying Technology and Physics Principles</h2>
+<p>MRI makes pictures from hydrogen nuclei acting as tiny magnets in a strong field. This chapter builds the signal from the ground up: how materials respond to a field, why protons precess at the Larmor frequency, how an RF pulse tips the magnetization, and how T1, T2 and T2* decide what is bright. Pulse sequences are Chapter 30, encoding and hardware Chapter 31, contrast agents Chapter 32, artifacts Chapter 33 and safety Chapter 34.</p>
+
+<section><h3 id="s13-1-1">13.1.1 Magnetism and Magnetic Fields</h3>
+<p>Every magnetic field comes from moving charge: a current in a wire, or electrons orbiting and spinning in atoms. Each electron carries a magnetic moment, and so do protons and neutrons, though theirs are hundreds of times weaker. How a material responds to a magnet depends mostly on whether its electrons are paired, because paired electrons cancel each other's moments.</p>
+
+<h4 id="s13-1-1-1">13.1.1.1 Magnetic Susceptibility (Diamagnetic, Paramagnetic, Ferromagnetic)</h4>
+<p><strong>Magnetic susceptibility</strong> (χ) measures how strongly a material magnetizes itself in an applied field. Positive χ reinforces the field locally; negative χ weakens it. Tissue values are tiny and quoted in parts per million (ppm). Four classes matter (<a class="xref" href="#x-phy29-t1">Table 29.1</a>):</p>
+<ul>
+<li><strong>Diamagnetic</strong>: all electrons paired; χ small and negative. Water, fat, most soft tissue, oxyhemoglobin and calcium.</li>
+<li><strong>Paramagnetic</strong>: unpaired electrons align partly with the field and lose the alignment when it is removed; χ small and positive. Gadolinium (Gd<sup>3+</sup>, seven unpaired electrons), deoxyhemoglobin, methemoglobin, manganese and oxygen.</li>
+<li><strong>Superparamagnetic</strong>: iron oxide crystals too small to hold more than one magnetic domain magnetize strongly but keep nothing afterward. Ferritin, hemosiderin and ferumoxytol.</li>
+<li><strong>Ferromagnetic</strong>: domains lock together, so χ is huge, the material is pulled hard into the field and can stay magnetized. Iron, nickel, cobalt and many steels become projectiles (Chapter 34).</li>
+</ul>
+<p>Where χ changes abruptly (air against tissue, bone, metal, blood products) the local field is distorted, protons precess at the wrong frequencies, and signal is lost or misplaced (<a class="xref" href="#ref-6">6</a>, <a class="xref" href="#ref-2">2</a>).</p>
+<figure class="tbl" id="x-phy29-t1"><figcaption><b class="cap-label">Table 29.1.</b> <span class="cap-title">Classes of magnetic susceptibility</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Class</th><th>χ (approximate)</th><th>Examples</th><th>MRI consequence</th></tr></thead>
+<tbody>
+<tr><td>Diamagnetic</td><td>About −9 ppm (water, soft tissue)</td><td>Water, fat, oxyhemoglobin, calcium</td><td>Reference background</td></tr>
+<tr><td>Paramagnetic</td><td>Small positive (air about +0.4 ppm; titanium about +180 ppm)</td><td>Gd<sup>3+</sup>, deoxyhemoglobin, methemoglobin, Mn<sup>2+</sup></td><td>T1 and T2 shortening; T2* loss where concentrated</td></tr>
+<tr><td>Superparamagnetic</td><td>Large positive, no remanence</td><td>Ferritin, hemosiderin, iron oxide particles</td><td>Strong T2* loss, blooming</td></tr>
+<tr><td>Ferromagnetic</td><td>Very large positive, remanence</td><td>Iron, nickel, cobalt, many steels</td><td>Projectile and torque hazard; large voids</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>SI volume susceptibilities, from Schenck (<a class="xref" href="#ref-6">6</a>).</p></div>
+</figure>
+</section>
+
+<section><h3 id="s13-1-2">13.1.2 Magnetic Fields (B)</h3>
+
+<h4 id="s13-1-2-1">13.1.2.1 Units for Magnetic Field Strength</h4>
+<p>What MRI calls "field strength" is the <strong>magnetic flux density</strong> B, measured in <strong>tesla</strong> (T). The older unit is the <strong>gauss</strong> (G): <strong>1 T = 10,000 G</strong> and 1 mT = 10 G (<a class="xref" href="#ref-14">14</a>). The Earth's field is about 0.05 mT (0.5 G), so 1.5 T is roughly 30,000 times stronger (<a class="xref" href="#ref-13">13</a>).</p>
+<p>Most clinical scanners are 1.5 T or 3 T, with low-field systems (0.55 T and below) at one end and 7 T, cleared for head and extremity imaging in 2017, at the other (<a class="xref" href="#ref-12">12</a>). Fringe-field safety lines are drawn in gauss: the historical 5 G (0.5 mT) line and the 9 G (0.9 mT) line in current ACR guidance (Chapter 34). Gradients are given in mT/m; spatial field gradients on implant labels in T/m or G/cm (1 T/m = 100 G/cm); the RF field B<sub>1</sub> in microtesla.</p>
+<p class="callout"><strong>Exam point.</strong> 1 T = 10,000 G; 1 mT = 10 G; 1 T/m = 100 G/cm. A 3 T scanner is 30,000 G; the 5 G line is 0.5 mT and the 9 G line 0.9 mT.</p>
+
+<h4 id="s13-1-2-2">13.1.2.2 Magnetic Dipole</h4>
+<p>A <strong>magnetic dipole</strong> is the simplest magnet: a north and a south pole, like a bar magnet or a current loop. Isolated poles do not exist, so field lines form closed loops. Far from a dipole the field falls steeply, as 1/r<sup>3</sup>. In a <em>uniform</em> field a dipole feels torque but no net pull; it is pulled only where the field changes with position. Hence torque is greatest at isocenter and projectile force near the bore entrance (Chapter 34).</p>
+
+<h4 id="s13-1-2-3">13.1.2.3 Magnetic Moment</h4>
+<p>The <strong>magnetic moment</strong> (μ) is the vector giving a dipole's strength and direction; for a current loop it is current × area (A·m², or J/T). Its energy is lowest when μ points along B and highest against it. A proton's moment is about 1.4 × 10<sup>−26</sup> J/T; an electron's is about 658 times larger, which is why a few unpaired electrons in gadolinium dominate the protons around them.</p>
+
+<h4 id="s13-1-2-4">13.1.2.4 Nuclear Magnetism</h4>
+<p>A nucleus has a magnetic moment only if it has net spin, which needs an odd number of protons or of neutrons. <sup>12</sup>C and <sup>16</sup>O have none and are MR-invisible. The hydrogen nucleus, a single spin-½ proton, is ideal: it has the highest gyromagnetic ratio (γ) of any stable nucleus, it is 99.99% of natural hydrogen, and pure water holds about 110 moles of it per liter (<a class="xref" href="#x-phy29-t2">Table 29.2</a>). Other nuclei (<sup>31</sup>P, <sup>23</sup>Na, <sup>13</sup>C, <sup>19</sup>F) are used in spectroscopy and research; each needs its own coil frequency, and their signals are thousands of times weaker because of lower γ and far lower concentration.</p>
+<figure class="tbl" id="x-phy29-t2"><figcaption><b class="cap-label">Table 29.2.</b> <span class="cap-title">MR-active nuclei of biological interest</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Nucleus</th><th>Spin</th><th>γ/2π (MHz/T)</th><th>Natural abundance</th><th>Sensitivity vs <sup>1</sup>H (equal numbers)</th></tr></thead>
+<tbody>
+<tr><td><sup>1</sup>H</td><td>½</td><td>42.58</td><td>99.99%</td><td>1</td></tr>
+<tr><td><sup>19</sup>F</td><td>½</td><td>40.08</td><td>100%</td><td>0.83</td></tr>
+<tr><td><sup>31</sup>P</td><td>½</td><td>17.25</td><td>100%</td><td>0.066</td></tr>
+<tr><td><sup>23</sup>Na</td><td>3/2</td><td>11.27</td><td>100%</td><td>0.093</td></tr>
+<tr><td><sup>13</sup>C</td><td>½</td><td>10.71</td><td>1.1%</td><td>0.016</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>γ/2π and abundance from CODATA and IUPAC (<a class="xref" href="#ref-4">4</a>, <a class="xref" href="#ref-5">5</a>). Sensitivity per nucleus at fixed field scales as γ<sup>3</sup>I(I + 1).</p></div>
+</figure>
+</section>
+
+<section><h3 id="s13-1-3">13.1.3 Magnetic Moment Interaction with the External Field (B<sub>0</sub>)</h3>
+
+<h4 id="s13-1-3-1">13.1.3.1 Alignment: Low- and High-Energy States</h4>
+<p>With no field, proton moments point randomly and cancel (<a class="xref" href="#x-phy29-d1">Figure 29.1</a>a). In B<sub>0</sub>, a spin-½ nucleus has two allowed states: <strong>parallel</strong> (lower energy) and <strong>antiparallel</strong> (higher energy), separated by ΔE = hf<sub>0</sub>, which grows with B<sub>0</sub>.</p>
+<p>Thermal energy keeps the populations almost equal. The Boltzmann excess in the lower state is about hf<sub>0</sub>/2kT: roughly <strong>3.3 per million per tesla</strong> at body temperature, so about 5 per million at 1.5 T and 10 per million at 3 T. A milliliter of water holds about 6.7 × 10<sup>22</sup> protons, so even that small fraction is around 3 × 10<sup>17</sup> spins at 1.5 T. All MR signal comes from this surplus.</p>
+<figure class="fig" id="x-phy29-d1"><img src="/physics/img/PHY29-d1.svg" width="880" height="430" alt="Four panels: randomly pointing proton moments with no field; one proton precessing on a cone about B0; two energy levels with one more spin in the lower parallel state; many precessing spins with random phase summing to a net vector M0 along B0"><figcaption><b class="cap-label">Figure 29.1.</b> <span class="cap-p"><strong>From single spins to M<sub>0</sub>.</strong> (a) Without a field the moments cancel. (b) In B<sub>0</sub> each moment precesses about the field at the Larmor frequency. (c) The parallel state lies lower by hf<sub>0</sub> and is very slightly more populated. (d) Random precession phases cancel the transverse parts, and the excess sums to M<sub>0</sub> along B<sub>0</sub>.</span></figcaption></figure>
+
+<h4 id="s13-1-3-2">13.1.3.2 Precession Frequency</h4>
+<p>A proton has angular momentum as well as a magnetic moment. When B<sub>0</sub> exerts torque on it, the moment does not swing into line; like a tilted spinning top, it sweeps around the field on a cone. This is <strong>precession</strong> (<a class="xref" href="#x-phy29-d1">Figure 29.1</a>b). Its rate depends only on the nucleus and the field it actually feels.</p>
+
+<h4 id="s13-1-3-3">13.1.3.3 Larmor Equation and Resonance</h4>
+<p>The <strong>Larmor equation</strong>: ω<sub>0</sub> = γB<sub>0</sub>, or f<sub>0</sub> = (γ/2π) × B<sub>0</sub>. For protons γ/2π = <strong>42.58 MHz/T</strong> (<a class="xref" href="#ref-4">4</a>), so f<sub>0</sub> is 23.4 MHz at 0.55 T, 63.9 MHz (64) at 1.5 T, 127.7 MHz (128) at 3 T and 298 MHz at 7 T. These are radio frequencies, hence the RF-shielded (Faraday) scan room.</p>
+<p><strong>Resonance</strong> means energy is absorbed efficiently only at f<sub>0</sub>: an RF pulse at the Larmor frequency matches the energy gap and tips the magnetization, while a pulse a few kilohertz away does almost nothing. Because frequency follows the local field, it carries information:</p>
+<ul>
+<li><strong>Gradients.</strong> A 10 mT/m gradient adds 1 mT at 10 cm from isocenter, shifting f<sub>0</sub> by about 42.6 kHz; position becomes frequency (Chapter 31).</li>
+<li><strong>Chemical shift.</strong> Electron shielding makes fat protons resonate about 3.5 ppm below water: about 224 Hz at 1.5 T, double that at 3 T (<a class="xref" href="#ref-1">1</a>, <a class="xref" href="#ref-3">3</a>). This underlies in-phase and opposed-phase imaging, Dixon and chemical-shift artifact (Chapters 32 and 33).</li>
+<li><strong>Susceptibility.</strong> Local field distortions shift frequencies and cause dephasing (13.1.6.3).</li>
+</ul>
+<p class="callout"><strong>Exam point.</strong> f<sub>0</sub> = 42.58 MHz/T × B<sub>0</sub>: 64 MHz at 1.5 T, 128 MHz at 3 T. Doubling B<sub>0</sub> doubles the Larmor frequency, the energy gap and the fat–water shift in hertz.</p>
+</section>
+
+<section><h3 id="s13-1-4">13.1.4 Net Magnetization Due to B<sub>0</sub></h3>
+
+<h4 id="s13-1-4-1">13.1.4.1 Equilibrium Magnetization (M<sub>0</sub>)</h4>
+<p>MR physics follows the vector sum of all moments per unit volume, the <strong>net magnetization</strong> M. At equilibrium, random phases cancel the transverse components and the population excess adds along B<sub>0</sub>, giving <strong>M<sub>0</sub></strong> along z (<a class="xref" href="#x-phy29-d1">Figure 29.1</a>d). M<sub>0</sub> is proportional to proton density and to B<sub>0</sub>, and inversely to temperature. It is static and minute beside B<sub>0</sub>, so it cannot be measured until it is tipped.</p>
+
+<h4 id="s13-1-4-2">13.1.4.2 Longitudinal Magnetization (M<sub>z</sub>)</h4>
+<p>The component along B<sub>0</sub> is the <strong>longitudinal magnetization</strong> M<sub>z</sub>: M<sub>0</sub> at rest, zero after a 90° pulse, −M<sub>0</sub> after a 180° pulse, then regrowing by T1 relaxation. It is never measured directly, but whatever M<sub>z</sub> has recovered when the next pulse arrives sets the signal that pulse can produce. That is the origin of T1 weighting.</p>
+
+<h4 id="s13-1-4-3">13.1.4.3 Transverse Magnetization (M<sub>xy</sub>)</h4>
+<p>The component perpendicular to B<sub>0</sub> is the <strong>transverse magnetization</strong> M<sub>xy</sub>. It exists only while spins precess <em>in phase</em>, it rotates at f<sub>0</sub>, and by Faraday's law it induces an oscillating voltage in the receive coil. M<sub>xy</sub> is the only thing the scanner measures. It decays by T2 and T2* processes.</p>
+
+<h4 id="s13-1-4-4">13.1.4.4 Proton Density (Spin-Density)</h4>
+<p><strong>Proton density</strong> (PD) is the number of hydrogen nuclei per unit volume mobile enough to give usable signal. It sets M<sub>0</sub>, the ceiling on any voxel's signal. Cortical bone, tendon, calcification and air have few such protons and are dark on conventional sequences. Soft tissues differ modestly: white matter has roughly 70% and gray matter roughly 80% of the PD of CSF.</p>
+
+<h4 id="s13-1-4-5">13.1.4.5 Field Strength Dependence</h4>
+<p>M<sub>0</sub> rises in proportion to B<sub>0</sub>. The induced voltage also depends on how fast M rotates, so raw signal grows about as B<sub>0</sub><sup>2</sup>; noise at clinical fields comes mainly from the patient and grows about as B<sub>0</sub>. Net: <strong>SNR rises roughly in proportion to B<sub>0</sub></strong>, about twice as much at 3 T as at 1.5 T (<a class="xref" href="#ref-10">10</a>). Because SNR grows only as the square root of averages, that doubling could instead buy a fourfold shorter scan.</p>
+<p>The gain has costs (<a class="xref" href="#x-phy29-t3">Table 29.3</a>): larger chemical shift and susceptibility effects, longer T1, four times the SAR, and at 128 MHz an RF wavelength in tissue comparable to the abdomen, which causes dielectric shading (Chapters 33 and 34). Since the 2018 curriculum, practice has also moved the other way: high-performance 0.55 T systems offer lower SAR, less device heating and smaller metal and air artifacts (<a class="xref" href="#ref-11">11</a>), with deep-learning reconstruction recovering part of the SNR.</p>
+<figure class="tbl" id="x-phy29-t3"><figcaption><b class="cap-label">Table 29.3.</b> <span class="cap-title">What changes from 1.5 T to 3 T</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>Scaling</th><th>1.5 T → 3 T</th></tr></thead>
+<tbody>
+<tr><td>Larmor frequency</td><td>∝ B<sub>0</sub></td><td>64 → 128 MHz</td></tr>
+<tr><td>Population excess, M<sub>0</sub></td><td>∝ B<sub>0</sub></td><td>×2</td></tr>
+<tr><td>SNR (same sequence)</td><td>≈ ∝ B<sub>0</sub></td><td>About ×2</td></tr>
+<tr><td>Fat–water shift</td><td>∝ B<sub>0</sub></td><td>About 224 → 447 Hz</td></tr>
+<tr><td>Susceptibility field offsets</td><td>∝ B<sub>0</sub></td><td>×2</td></tr>
+<tr><td>Tissue T1</td><td>Lengthens</td><td>Typically about 15–40% longer</td></tr>
+<tr><td>Tissue T2</td><td>Little change</td><td>Similar or slightly shorter</td></tr>
+<tr><td>SAR (same flip angles)</td><td>∝ B<sub>0</sub><sup>2</sup></td><td>×4</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h3 id="s13-1-5">13.1.5 Nuclear Magnetic Resonance and Excitation</h3>
+
+<h4 id="s13-1-5-1">13.1.5.1 Radiofrequency (RF) Field (B<sub>1</sub>)</h4>
+<p>To tip M, a transmit coil produces <strong>B<sub>1</sub></strong>, a weak field perpendicular to B<sub>0</sub> rotating at f<sub>0</sub>. Picture it in the <strong>rotating frame</strong>, a viewpoint spinning about z at the Larmor frequency: precession disappears, B<sub>0</sub> effectively vanishes, and B<sub>1</sub> looks stationary along x′. M then simply rotates about B<sub>1</sub>, away from z (<a class="xref" href="#x-phy29-d2">Figure 29.2</a>). Off resonance, frame and RF drift apart and tipping fails.</p>
+<p>B<sub>1</sub> is small: a 1 ms rectangular 90° pulse needs B<sub>1</sub> = 0.25 cycle ÷ (42.58 MHz/T × 1 ms) ≈ 5.9 μT, about 1/250,000 of 1.5 T. Deposited power goes as B<sub>1</sub><sup>2</sup>, which is why RF heating is tracked as SAR and B<sub>1</sub><sup>+rms</sup> (Chapter 34).</p>
+
+<h4 id="s13-1-5-2">13.1.5.2 Flip Angle</h4>
+<p>The <strong>flip angle</strong> θ is how far M is tipped from z. For a rectangular pulse θ = γB<sub>1</sub>τ: proportional to RF amplitude × duration. Afterward M<sub>z</sub> = M<sub>0</sub> cos θ and M<sub>xy</sub> = M<sub>0</sub> sin θ.</p>
+<ul>
+<li><strong>90°</strong> converts all of M<sub>z</sub> into M<sub>xy</sub>: maximum signal, nothing left longitudinally.</li>
+<li><strong>180°</strong> inverts M<sub>z</sub> to −M<sub>0</sub> and makes no signal. After excitation it refocuses spins into a spin echo; given first, it is the inversion pulse of STIR and FLAIR (Chapter 30).</li>
+<li><strong>Small angles</strong> keep most of M<sub>z</sub>: 30° gives M<sub>xy</sub> = 0.50 M<sub>0</sub> yet leaves M<sub>z</sub> = 0.87 M<sub>0</sub>, which lets gradient-echo sequences repeat every few milliseconds.</li>
+</ul>
+<p>To double θ, double B<sub>1</sub> (four times the power) or double the duration. A 180° pulse as long as a 90° pulse therefore deposits four times the energy, which is why sequences with many refocusing pulses dominate SAR budgets.</p>
+<figure class="fig" id="x-phy29-d2"><img src="/physics/img/PHY29-d2.svg" width="880" height="440" alt="Three rotating-frame diagrams with B1 along x prime, showing magnetization tipped 30, 90 and 180 degrees from the z axis, with its longitudinal and transverse components drawn and their values listed below"><figcaption><b class="cap-label">Figure 29.2.</b> <span class="cap-p"><strong>Flip angle in the rotating frame.</strong> B<sub>1</sub> (out of the page, along x′) rotates M away from z by θ. The longitudinal part (green) is M<sub>0</sub> cos θ; the measurable transverse part (red) is M<sub>0</sub> sin θ. A 30° pulse gives half the maximum signal yet keeps 87% of M<sub>z</sub>.</span></figcaption></figure>
+
+<h4 id="s13-1-5-3">13.1.5.3 Free-Induction Decay (FID)</h4>
+<p>When the RF stops, M<sub>xy</sub> keeps precessing and induces a sinusoidal voltage that dies away as the spins lose phase. This is the <strong>free-induction decay</strong>: "free" because no RF is applied, "induction" because Faraday induction detects it (<a class="xref" href="#x-phy29-d3">Figure 29.3</a>). Its envelope falls as e<sup>−t/T2*</sup>. Imaging rarely samples the FID itself, because encoding takes time; instead the signal is recreated later as an <strong>echo</strong>, by a 180° pulse (spin echo) or a gradient reversal (gradient echo; Chapter 30).</p>
+<figure class="fig" id="x-phy29-d3"><img src="/physics/img/PHY29-d3.svg" width="880" height="440" alt="Timing plot with a 90 degree RF pulse at time zero and a 180 degree pulse at 30 milliseconds; an oscillating signal decays quickly along a red T2-star envelope, then regrows into an echo at 60 milliseconds whose peak touches a slower dashed blue T2 envelope"><figcaption><b class="cap-label">Figure 29.3.</b> <span class="cap-p"><strong>FID, T2* and T2.</strong> The FID (violet; oscillation drawn far slower than the true 64 MHz) decays along the T2* envelope (red). A 180° pulse at TE/2 reverses the static dephasing, and the spins regroup into a spin echo at TE whose height lies on the slower T2 curve (blue). T2 = 80 ms, T2* = 20 ms.</span></figcaption></figure>
+</section>
+
+<section><h3 id="s13-1-6">13.1.6 Magnetic Resonance Signal Properties</h3>
+<p>Three tissue properties set each voxel's brightness: proton density, T1 and T2 (T2* in gradient echo). TR, TE, flip angle and inversion time decide which dominates. For a 90° spin echo, S ∝ PD × (1 − e<sup>−TR/T1</sup>) × e<sup>−TE/T2</sup> (Chapter 30).</p>
+
+<h4 id="s13-1-6-1">13.1.6.1 Proton Density (Spin Density)</h4>
+<p>With long TR (T1 effects removed) and short TE (T2 effects removed), signal is proportional to mobile proton density. PD-weighted images have high SNR but modest contrast and are used for cartilage, menisci and ligaments.</p>
+
+<h4 id="s13-1-6-2">13.1.6.2 (Transverse) Relaxation</h4>
+<p><strong>T2 relaxation</strong> (transverse or spin-spin relaxation) is the irreversible loss of phase coherence, and with it of M<sub>xy</sub>.</p>
+
+<h4 id="s13-1-6-2-1">13.1.6.2.1 Intrinsic Spin-Spin Interactions</h4>
+<p>Neighboring protons are small magnets. As molecules move, each proton feels a slightly different, changing local field and drifts out of phase. The process is random, so no refocusing pulse undoes it. Free water tumbles so fast that the local fields average out: T2 is long. In large molecules, bound water and solids, slow motion lets the fields persist: T2 is short (<a class="xref" href="#x-phy29-d5">Figure 29.7</a>). Anything that relaxes M<sub>z</sub> also destroys phase, so T2 never exceeds T1.</p>
+
+<h4 id="s13-1-6-2-2">13.1.6.2.2 Transverse Magnetization Decay</h4>
+<p>M<sub>xy</sub>(t) = M<sub>0</sub> e<sup>−t/T2</sup>. <strong>T2 is the time for M<sub>xy</sub> to fall to 37%</strong>; after 2 T2, 14% remains; after 3 T2, 5%. At TE = 100 ms (<a class="xref" href="#x-phy29-d4">Figure 29.4</a>b), CSF (T2 ≈ 2000 ms) keeps e<sup>−0.05</sup> = 95%, fat (T2 ≈ 70 ms) 24% and liver (T2 ≈ 46 ms) 11%. A long TE makes fluid bright and short-T2 tissue dark: T2 weighting.</p>
+<figure class="fig" id="x-phy29-d4"><img src="/physics/img/PHY29-d4.svg" width="880" height="440" alt="Two graphs: longitudinal recovery curves for fat, liver and CSF over 5000 milliseconds with values at TR 500 milliseconds marked, and transverse decay curves for CSF, fat and liver over 300 milliseconds with values at TE 100 milliseconds marked"><figcaption><b class="cap-label">Figure 29.4.</b> <span class="cap-p"><strong>T1 recovery and T2 decay.</strong> (a) At TR = 500 ms fat has recovered 85% of M<sub>z</sub>, liver 58% and CSF 12%: short T1 is bright on T1-weighted images. (b) At TE = 100 ms CSF retains 95% of M<sub>xy</sub>, fat 24% and liver 11%: long T2 is bright on T2-weighted images. Note the different time scales.</span></figcaption></figure>
+
+<h4 id="s13-1-6-2-3">13.1.6.2.3 Long and Short T2 Tissues</h4>
+<p><strong>Long T2</strong> (bright on T2-weighted images): CSF, urine, bile, cysts, edema, inflammation and most tumors, all rich in free water. <strong>Short T2</strong> (dark): muscle, liver, fibrous tissue, tendons and ligaments (a few milliseconds or less), cortical bone (under 1 ms) and iron-laden tissue. Fat is intermediate (60–80 ms at 1.5 T) but stays fairly bright on fast spin-echo T2-weighted images (Chapter 30). Water lengthens T2; macromolecules, fibrosis and iron shorten it (<a class="xref" href="#x-phy29-t4">Table 29.4</a>).</p>
+
+<h4 id="s13-1-6-3">13.1.6.3 T2* Relaxation</h4>
+<p>Spins also dephase because the field is not perfectly uniform. The observed decay constant <strong>T2*</strong> combines both: 1/T2* = 1/T2 + 1/T2′, where T2′ reflects field inhomogeneity in the voxel. Rates add, so T2* is always shorter than T2. With T2 = 80 ms and T2′ ≈ 27 ms, 1/T2* ≈ 0.0125 + 0.037 = 0.05 ms<sup>−1</sup>, and T2* ≈ 20 ms (<a class="xref" href="#x-phy29-d3">Figure 29.3</a>). Inhomogeneity is <em>static</em>: each proton keeps the same wrong frequency, so a 180° pulse reverses its phase error and the spins realign at the echo. Spin echo shows T2 decay; gradient echo, with no refocusing pulse, shows T2*.</p>
+<p class="callout"><strong>Exam point.</strong> T2* ≤ T2 ≤ T1. Spin echo refocuses static inhomogeneity; gradient echo does not, so gradient echo shows susceptibility, iron and blood products best and suffers most near metal and air.</p>
+
+<h4 id="s13-1-6-3-1">13.1.6.3.1 Dependence on Field Inhomogeneity</h4>
+<p>Inhomogeneity comes from the magnet (corrected by shimming, Chapter 31), from the patient's shape and air spaces, and from microscopic sources in tissue. A field spread ΔB in a voxel spreads frequencies by (γ/2π)ΔB, and spins drift apart by Δf × TE cycles. A 1 ppm spread at 1.5 T is 64 Hz; by TE = 10 ms the extreme spins differ by 0.64 cycle, enough to cancel much of the signal. At TE = 5 ms that halves; at 3 T it doubles. T2* effects therefore grow with <strong>TE</strong>, <strong>field strength</strong> and <strong>voxel size</strong>.</p>
+<p>Short T2* is a marker of iron. Ferritin and hemosiderin create microscopic field gradients, so an iron-loaded liver darkens with each longer echo (<a class="xref" href="#x-phy29-p1">Figure 29.5</a>) (<a class="xref" href="#ref-1">1</a>). R2* = 1/T2* quantifies liver iron, and a myocardial T2* below 20 ms at 1.5 T indicates cardiac iron loading (<a class="xref" href="#ref-15">15</a>). On dual-echo imaging at 1.5 T (opposed phase 2.3 ms, in phase 4.6 ms), iron makes the liver darker on the later in-phase echo, whereas fat darkens it on the opposed-phase echo (<a class="xref" href="#ref-3">3</a>; Chapter 32).</p>
+<figure class="fig" id="x-phy29-p1"><img src="/api/img?k=phys/PHY29-p1.webp" width="1000" height="1058" alt="Six axial gradient-echo images of the upper abdomen at increasing echo times, in which the liver becomes progressively darker while the spleen and vessels change less"><figcaption><b class="cap-label">Figure 29.5.</b> <span class="cap-p"><strong>T2* decay in an iron-overloaded liver.</strong> Gradient-echo images at 1.5 T with TE 2.3, 4.6, 6.9, 9.2, 11.5 and 13.8 ms (a–f), alternating opposed phase (a, c, e) and in phase (b, d, f). Liver signal falls with each longer TE because excess iron shortens T2*. <span class="cap-src">Source: Cassidy FH et al, RadioGraphics 2009, Figure 22.</span></span></figcaption></figure>
+
+<h4 id="s13-1-6-3-2">13.1.6.3.2 Susceptibility-Induced Dephasing</h4>
+<p>Where materials of different susceptibility meet, the field bends. Air (about +0.4 ppm) against tissue (about −9 ppm) is a jump of roughly 9 ppm, which explains signal loss and distortion at the skull base, sinuses, lung bases and gas-filled bowel. Metal causes far larger jumps, and all these effects scale with B<sub>0</sub> (<a class="xref" href="#ref-2">2</a>).</p>
+<p>The result is <strong>blooming</strong>, a void larger than the object that grows with TE, plus distortion along the frequency-encoding direction. Near an aortic stent-graft, gradient echo loses signal across a wide area while fast spin echo shows a small void (<a class="xref" href="#x-phy29-p2">Figure 29.6</a>) (<a class="xref" href="#ref-2">2</a>). Remedies follow from the physics: spin echo, shorter TE, higher receiver bandwidth, smaller voxels or lower field (Chapter 33). Susceptibility is also used on purpose: blooming on the longer-TE in-phase echo flags hemosiderin, gas and metal (<a class="xref" href="#ref-3">3</a>); paramagnetic deoxyhemoglobin underlies susceptibility-weighted imaging and BOLD fMRI, and gadolinium's susceptibility effect underlies dynamic susceptibility contrast perfusion (Chapter 32).</p>
+<figure class="fig" id="x-phy29-p2"><img src="/api/img?k=phys/PHY29-p2.webp" width="1000" height="347" alt="Two axial abdominal MR images at the level of an aortic stent-graft: a gradient-echo image with a large dark void over the central abdomen, and a fast spin-echo image with a much smaller dark area around the aorta"><figcaption><b class="cap-label">Figure 29.6.</b> <span class="cap-p"><strong>Spin echo resists susceptibility dephasing.</strong> (b) Gradient echo after endovascular aneurysm repair: the metal graft wipes out signal across the central abdomen (arrow). (c) T2-weighted fast spin echo at the same level: refocusing pulses recover the static dephasing and the void (arrow) shrinks. <span class="cap-src">Source: Huang SY et al, RadioGraphics 2015, Figure 2.</span></span></figcaption></figure>
+
+<h4 id="s13-1-6-4">13.1.6.4 T1 (Longitudinal) Relaxation</h4>
+<p><strong>T1 relaxation</strong> (longitudinal or spin-lattice relaxation) is the regrowth of M<sub>z</sub> as excited spins hand energy back to their surroundings.</p>
+
+<h4 id="s13-1-6-4-1">13.1.6.4.1 Spin-Lattice Interactions</h4>
+<p>To return to the low-energy state, a proton must give a quantum hf<sub>0</sub> to its surroundings (the "lattice"). That needs a fluctuating magnetic field with components <em>at the Larmor frequency</em>, supplied by molecular motion. Relaxation theory (<a class="xref" href="#ref-7">7</a>) gives the pattern in <a class="xref" href="#x-phy29-d5">Figure 29.7</a>:</p>
+<ul>
+<li><strong>Free water</strong> tumbles far faster than f<sub>0</sub>: T1 long, T1 ≈ T2.</li>
+<li><strong>Medium-sized molecules</strong> and water bound to proteins move near f<sub>0</sub>: efficient transfer, short T1. Fat is the classic example.</li>
+<li><strong>Solids</strong> move too slowly: T1 lengthens again while T2 keeps falling.</li>
+</ul>
+<p>Paramagnetic ions add a powerful route. Water touching a Gd<sup>3+</sup> ion feels its large electron moment and relaxes quickly, so gadolinium shortens T1 (and T2) and enhancing tissue turns bright on T1-weighted images (Chapter 32). Methemoglobin, melanin and manganese act similarly.</p>
+<figure class="fig" id="x-phy29-d5"><img src="/physics/img/PHY29-d5.svg" width="860" height="430" alt="Log-log plot of relaxation time against molecular correlation time: T1 falls to a minimum where motion matches the Larmor frequency and then rises, with the 3 tesla curve higher and its minimum shifted left; T2 falls continuously; shaded bands mark free water, fat and bound water, and solids"><figcaption><b class="cap-label">Figure 29.7.</b> <span class="cap-p"><strong>Why tissues differ in T1 and T2.</strong> Qualitative relaxation theory: T1 is shortest when molecular motion is near the Larmor frequency. Free water has long T1 and T2; fat and bound water sit near the T1 minimum; solids have very short T2. At 3 T (dashed) the minimum shifts to faster motion and rises, so most tissue T1 values lengthen.</span></figcaption></figure>
+
+<h4 id="s13-1-6-4-2">13.1.6.4.2 Longitudinal Recovery</h4>
+<p>After a 90° pulse, M<sub>z</sub>(t) = M<sub>0</sub>(1 − e<sup>−t/T1</sup>). <strong>T1 is the time to recover 63% of M<sub>0</sub></strong>; 86% at 2 T1, 95% at 3 T1, over 99% at 5 T1. If the next pulse comes at TR before recovery is complete, each tissue starts with only part of its M<sub>z</sub>. This <strong>partial saturation</strong> creates T1 contrast. At TR = 500 ms (<a class="xref" href="#x-phy29-d4">Figure 29.4</a>a), fat (T1 ≈ 260 ms) has recovered 1 − e<sup>−1.92</sup> = 85%, liver (T1 ≈ 580 ms) 58% and CSF (T1 ≈ 4000 ms) 12%. With TR = 5000 ms all would be nearly recovered and the T1 differences would vanish.</p>
+<p>After a 180° inversion, M<sub>z</sub>(t) = M<sub>0</sub>(1 − 2e<sup>−t/T1</sup>), crossing zero at T1 × ln 2 ≈ 0.69 T1. This is how inversion recovery nulls a chosen tissue (Chapter 30).</p>
+
+<h4 id="s13-1-6-4-3">13.1.6.4.3 Long and Short T1 Tissues</h4>
+<p><strong>Short T1</strong> (bright on T1-weighted images): fat, gadolinium-enhanced tissue, methemoglobin (subacute blood), melanin, proteinaceous fluid and manganese. <strong>Long T1</strong> (dark): CSF, urine, cysts, edema and most tumors. At 1.5 T the order is roughly fat &lt; liver &lt; white matter &lt; muscle ≈ gray matter &lt; blood &lt; CSF (<a class="xref" href="#x-phy29-t4">Table 29.4</a>); gray matter's longer T1 makes it darker than white matter on T1-weighted brain images. Pathology usually adds water, so most lesions are dark on T1 and bright on T2.</p>
+<figure class="tbl" id="x-phy29-t4"><figcaption><b class="cap-label">Table 29.4.</b> <span class="cap-title">Approximate relaxation times (ms)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Tissue</th><th>T1 at 1.5 T</th><th>T1 at 3 T</th><th>T2 at 1.5 T</th><th>T2 at 3 T</th></tr></thead>
+<tbody>
+<tr><td>Fat</td><td>260–340</td><td>380</td><td>60–80</td><td>70</td></tr>
+<tr><td>Liver</td><td>580</td><td>810</td><td>46</td><td>34–42</td></tr>
+<tr><td>White matter</td><td>780–880</td><td>1080</td><td>70–90</td><td>69</td></tr>
+<tr><td>Skeletal muscle</td><td>870–1010</td><td>900–1410</td><td>44</td><td>29–50</td></tr>
+<tr><td>Gray matter</td><td>920–1120</td><td>1820</td><td>95–100</td><td>99</td></tr>
+<tr><td>Blood</td><td>1440</td><td>1930</td><td>290</td><td>275</td></tr>
+<tr><td>CSF</td><td>3500–4500</td><td>3500–4500</td><td>1500–2000+</td><td>1500–2000+</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Values vary with method; ranges reflect that. Stanisz values are in vitro; in vivo 3 T brain values run shorter. From Stanisz (<a class="xref" href="#ref-8">8</a>), de Bazelaire (<a class="xref" href="#ref-9">9</a>) and textbook values (<a class="xref" href="#ref-16">16</a>).</p></div>
+</figure>
+
+<h4 id="s13-1-6-4-4">13.1.6.4.4 Field-Strength Dependence</h4>
+<p>Raising B<sub>0</sub> raises the Larmor frequency, fewer molecular motions match it, and <strong>T1 lengthens</strong> for most tissues, typically by about 15–40% from 1.5 T to 3 T (<a class="xref" href="#ref-8">8</a>, <a class="xref" href="#ref-9">9</a>, <a class="xref" href="#ref-10">10</a>). <strong>T2 changes little.</strong> At 3 T, T1-weighted spin echo needs a longer TR to keep its contrast, and inversion times must lengthen to null the same tissue. In exchange, longer background T1 makes gadolinium enhancement, time-of-flight angiography and arterial spin labeling more conspicuous (Chapter 32).</p>
+<p class="callout"><strong>Exam point.</strong> T1 = 63% recovered; T2 = 37% remaining. Short T1 is bright on T1-weighted images (fat, gadolinium, methemoglobin, melanin, protein); long T2 is bright on T2-weighted images (water, edema). At higher field T1 lengthens and T2 barely changes.</p>
+</section>
+</section>
+
+<section><h2 id="phy29-key">Key Points</h2>
+<ul>
+<li>Diamagnetic: χ slightly negative (water, tissue, calcium). Paramagnetic: slightly positive (Gd<sup>3+</sup>, deoxyhemoglobin, methemoglobin). Superparamagnetic: large, no remanence (ferritin, hemosiderin). Ferromagnetic: very large, remanence (iron, steel).</li>
+<li>1 T = 10,000 G; 1 mT = 10 G; Earth's field is about 0.05 mT.</li>
+<li>Nuclei need an odd number of protons or neutrons for spin; <sup>1</sup>H is used for its abundance and high γ.</li>
+<li>f<sub>0</sub> = 42.58 MHz/T × B<sub>0</sub>: 64 MHz at 1.5 T, 128 MHz at 3 T. RF must be at f<sub>0</sub> to excite.</li>
+<li>Population excess is about 3.3 per million per tesla; M<sub>0</sub> ∝ PD × B<sub>0</sub>. Only phase-coherent M<sub>xy</sub> gives signal.</li>
+<li>SNR ∝ about B<sub>0</sub>; SAR ∝ B<sub>0</sub><sup>2</sup>; chemical shift and susceptibility offsets in hertz ∝ B<sub>0</sub>.</li>
+<li>θ = γB<sub>1</sub>τ; M<sub>xy</sub> = M<sub>0</sub> sin θ, M<sub>z</sub> = M<sub>0</sub> cos θ. Doubling B<sub>1</sub> doubles θ and quadruples RF power.</li>
+<li>The FID decays with T2*; a 180° pulse refocuses static dephasing into a spin echo that follows T2.</li>
+<li>T1: 63% recovery, full after about 5 T1. T2: 37% remaining. 1/T2* = 1/T2 + 1/T2′; T2* ≤ T2 ≤ T1.</li>
+<li>Susceptibility blooming grows with TE, field strength and voxel size; spin echo, short TE and high bandwidth reduce it.</li>
+<li>T1 is shortest when molecular motion is near f<sub>0</sub>: fat short, free water long. From 1.5 T to 3 T, T1 lengthens about 15–40%; T2 barely changes.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="phy29-refs">References</h2><ol>
+<li id="ref-1">Cassidy FH, Yokoo T, Aganovic L, et al. Fatty liver disease: MR imaging techniques for the detection and quantification of liver steatosis. RadioGraphics 2009;29(1):231–260. doi:10.1148/rg.291075123</li>
+<li id="ref-2">Huang SY, Seethamraju RT, Patel P, Hahn PF, Kirsch JE, Guimaraes AR. Body MR imaging: artifacts, k-space, and solutions. RadioGraphics 2015;35(5):1439–1460. doi:10.1148/rg.2015140289</li>
+<li id="ref-3">Shetty AS, Sipe AL, Zulfiqar M, et al. In-phase and opposed-phase imaging: applications of chemical shift and magnetic susceptibility in the chest and abdomen. RadioGraphics 2019;39(1):115–135. doi:10.1148/rg.2019180043</li>
+<li id="ref-4">National Institute of Standards and Technology. CODATA 2022 recommended values: proton gyromagnetic ratio in MHz/T. https://physics.nist.gov/cgi-bin/cuu/Value?gammapbar</li>
+<li id="ref-5">Harris RK, Becker ED, Cabral de Menezes SM, Goodfellow R, Granger P. NMR nomenclature: nuclear spin properties and conventions for chemical shifts (IUPAC Recommendations 2001). Pure Appl Chem 2001;73(11):1795–1818. doi:10.1351/pac200173111795</li>
+<li id="ref-6">Schenck JF. The role of magnetic susceptibility in magnetic resonance imaging: MRI magnetic compatibility of the first and second kinds. Med Phys 1996;23(6):815–850. doi:10.1118/1.597854</li>
+<li id="ref-7">Bloembergen N, Purcell EM, Pound RV. Relaxation effects in nuclear magnetic resonance absorption. Phys Rev 1948;73(7):679–712. doi:10.1103/PhysRev.73.679</li>
+<li id="ref-8">Stanisz GJ, Odrobina EE, Pun J, et al. T1, T2 relaxation and magnetization transfer in tissue at 3T. Magn Reson Med 2005;54(3):507–512. doi:10.1002/mrm.20605</li>
+<li id="ref-9">de Bazelaire CMJ, Duhamel GD, Rofsky NM, Alsop DC. MR imaging relaxation times of abdominal and pelvic tissues measured in vivo at 3.0 T: preliminary results. Radiology 2004;230(3):652–659. doi:10.1148/radiol.2303021331</li>
+<li id="ref-10">Lu H, Nagae-Poetscher LM, Golay X, Lin D, Pomper M, van Zijl PCM. Routine clinical brain MRI sequences for use at 3.0 Tesla. J Magn Reson Imaging 2005;22(1):13–22. doi:10.1002/jmri.20356</li>
+<li id="ref-11">Campbell-Washburn AE, Ramasawmy R, Restivo MC, et al. Opportunities in interventional and diagnostic imaging by using high-performance low-field-strength MRI. Radiology 2019;293(2):384–393. doi:10.1148/radiol.2019190452</li>
+<li id="ref-12">U.S. Food and Drug Administration. FDA clears first 7T magnetic resonance imaging device. Press release, October 12, 2017. https://www.fda.gov/news-events/press-announcements/fda-clears-first-7t-magnetic-resonance-imaging-device</li>
+<li id="ref-13">NOAA National Centers for Environmental Information. Geomagnetism frequently asked questions. https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions</li>
+<li id="ref-14">American College of Radiology. ACR Manual on MR Safety. 2024 edition, updated March 2026. Chapter 8.</li>
+<li id="ref-15">Anderson LJ, Holden S, Davis B, et al. Cardiovascular T2-star (T2*) magnetic resonance for the early diagnosis of myocardial iron overload. Eur Heart J 2001;22(23):2171–2179. doi:10.1053/euhj.2001.2822</li>
+<li id="ref-16">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 12 (Magnetic Resonance Basics).</li>
+</ol></section>

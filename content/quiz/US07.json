@@ -1,0 +1,90 @@
+{
+  "slot": "US07",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old woman has chronic dysmenorrhea and 2 years of infertility. A left adnexal cyst is unchanged in size on repeat scanning 8 weeks later and has no internal vascularity on Doppler. Transvaginal ultrasound of the left ovary is shown. What is the most likely diagnosis?",
+      "image": { "src": "6808616/rb-52-05-0337-g02.webp", "crop": [0.5, 0, 1, 0.45], "alt": "Transvaginal grayscale ultrasound of the left ovary" },
+      "options": ["Endometrioma", "Hemorrhagic corpus luteum cyst", "Mature cystic teratoma", "Mucinous cystadenoma", "Simple follicular cyst"],
+      "answer": 0,
+      "explain": "A unilocular cyst filled with homogeneous low-level (ground-glass) echoes, without internal vascularity, rimmed by residual ovarian parenchyma with follicles, is an endometrioma. A hemorrhagic cyst is the main mimic, but it usually has a lacy or reticular pattern or a retracting clot and resolves on follow-up, unlike this persistent lesion. A simple follicular cyst is anechoic.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 34-year-old woman has dysmenorrhea and painful defecation during menses. Transvaginal ultrasound of the rectosigmoid, performed after bowel preparation, is shown. What is the most likely diagnosis?",
+      "image": { "src": "6808616/rb-52-05-0337-g04.webp", "crop": [0.33, 0.04, 0.88, 0.76], "alt": "Transvaginal ultrasound of the rectosigmoid wall" },
+      "options": ["Deep endometriosis of the bowel wall", "Rectal adenocarcinoma", "Gastrointestinal stromal tumor", "Normal rectal wall", "Rectal lymphoma"],
+      "answer": 0,
+      "explain": "An irregular hypoechoic thickening of the muscularis propria, with the bright submucosal line still intact, is the typical appearance of bowel endometriosis; invasion of the muscularis propria is what defines intestinal deep endometriosis. Endometriosis grows from the serosa inward, whereas adenocarcinoma arises from the mucosa and destroys the inner layers first. Cyclic bowel symptoms in a young woman also favor endometriosis.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 29-year-old woman has deep dyspareunia and dysmenorrhea. Transvaginal ultrasound of the posterior cervix is shown. What do the arrows indicate?",
+      "image": { "src": "6808616/rb-52-05-0337-g09.webp", "crop": [0.36, 0.08, 0.92, 0.86], "alt": "Transvaginal ultrasound of the posterior cervical region" },
+      "options": ["Hypoechoic nodule interrupting the posterior uterine serosa", "Normal continuous posterior uterine serosa", "Nabothian cyst", "Free fluid in the pouch of Douglas", "Shadowing from rectal gas"],
+      "answer": 0,
+      "explain": "The posterior uterine serosa normally appears as a continuous echogenic line behind the cervix. Here an irregular hypoechoic infiltrating lesion cuts across that line, the sign of retrocervical deep endometriosis. Free fluid would be anechoic and conform to the pouch rather than interrupt the serosa, and a Nabothian cyst lies within the cervical stroma as a round anechoic cyst.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 31-year-old woman has suprapubic pain and dysuria that occur only during menses. Sagittal transabdominal ultrasound of the pelvis with a full bladder is shown. What is the most likely diagnosis?",
+      "image": { "src": "6808616/rb-52-05-0337-g12.webp", "crop": [0, 0, 1, 0.81], "alt": "Sagittal transabdominal ultrasound of the bladder and uterus" },
+      "options": ["Bladder endometriosis", "Urothelial carcinoma", "Adherent blood clot", "Ureterocele", "Bladder diverticulum"],
+      "answer": 0,
+      "explain": "A solid hypoechoic nodule in the vesicouterine pouch that bulges into the posterior bladder wall, in a woman with cyclic urinary symptoms, is bladder endometriosis. A full bladder helps show the nodule on both transabdominal and transvaginal scans. Urothelial carcinoma is a mucosal lesion of older patients, usually with painless hematuria, and a clot is mobile and avascular rather than arising from the serosal side of the wall.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 42-year-old woman has heavy menstrual bleeding and progressive dysmenorrhea. The uterus is globular and enlarged with asymmetric wall thickness. Transvaginal ultrasound of the uterus is shown. What is the most likely diagnosis?",
+      "image": { "src": "6808616/rb-52-05-0337-g14.webp", "crop": [0, 0.07, 0.85, 1], "alt": "Transvaginal grayscale ultrasound of the uterus" },
+      "options": ["Adenomyosis", "Intramural leiomyoma", "Endometrial carcinoma", "Endometrial polyp", "Normal myometrium"],
+      "answer": 0,
+      "explain": "A heterogeneous, poorly defined myometrium with fan-shaped linear shadowing (the venetian-blind or sun-ray appearance) and asymmetric wall thickening is typical of adenomyosis, from ectopic endometrial glands and stroma that cause surrounding muscle hypertrophy. A leiomyoma is a well-circumscribed mass with a pseudocapsule that displaces vessels, and its shadowing originates from within that discrete mass.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "During transvaginal ultrasound for chronic pelvic pain, gentle pressure on the cervix with the probe shows that the anterior rectal wall does not glide over the posterior cervix and posterior vaginal wall. What does this finding indicate?",
+      "options": ["Obliteration of the pouch of Douglas by adhesions", "Normal peristalsis of the rectum", "Free fluid in the pouch of Douglas", "Ovarian torsion", "Uterine retroversion only"],
+      "answer": 0,
+      "explain": "The sliding sign is positive (normal) when the rectum glides freely over the posterior cervix and vagina with probe pressure. A negative sliding sign means the rectum is tethered to the posterior uterus, indicating obliteration of the pouch of Douglas, which is typically caused by deep endometriosis. A retroverted uterus can make the assessment harder but does not by itself stop the rectum from sliding.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 27-year-old woman with dysmenorrhea is found to have a 4-cm right ovarian endometrioma on transvaginal ultrasound. What is the most appropriate next step during the same examination?",
+      "options": ["Systematically search the other compartments for deep endometriosis", "Report the endometrioma and end the study", "Recommend repeat ultrasound in 6 weeks", "Perform ultrasound-guided aspiration of the cyst", "Recommend CT of the abdomen and pelvis"],
+      "answer": 0,
+      "explain": "An ovarian endometrioma rarely occurs in isolation and is a marker of more extensive, often deep, pelvic endometriosis. Its discovery should prompt a systematic search for bladder, retrocervical, rectovaginal and bowel lesions, because their presence changes surgical planning and the management of pain and infertility. Simply reporting the cyst misses disease that drives symptoms and surgical decisions.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 36-year-old woman with deep endometriosis has a 4-cm hypoechoic nodule in the rectovaginal septum on transvaginal ultrasound. She has no urinary symptoms. Which additional evaluation is most important?",
+      "options": ["Ultrasound of the kidneys and ureters", "Colonoscopy", "Pelvic CT angiography", "Tumor marker panel", "Hysterosalpingography"],
+      "answer": 0,
+      "explain": "Ureteral endometriosis is rare and often silent, but it can obstruct the ureter and progress to loss of renal function without symptoms. Large deep nodules, especially over 3 cm in the rectovaginal septum, call for evaluation of the urinary tract, starting with renal ultrasound to look for hydronephrosis. Colonoscopy sees only the mucosa and usually misses endometriosis, which infiltrates from the serosa.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 33-year-old woman with known rectal and ovarian endometriosis has a small solid hypoechoic nodule along the course of the right round ligament on transvaginal ultrasound. Which lesion is the main differential diagnosis to consider?",
+      "options": ["Subserosal leiomyoma", "Ovarian fibroma", "Hydrosalpinx", "Paraovarian cyst", "Inguinal lymph node"],
+      "answer": 0,
+      "explain": "A solid hypoechoic nodule next to the uterus along the round ligament can be endometriosis or a pedunculated or subserosal leiomyoma, which is the main mimic. The context helps: in a patient with endometriosis at other sites, a round ligament nodule is more likely an implant. Hydrosalpinx and paraovarian cysts are fluid-filled, not solid.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A transvaginal ultrasound is scheduled to map suspected deep endometriosis, including the rectosigmoid. Which preparation most improves evaluation of the bowel wall?",
+      "options": ["Bowel preparation with a laxative and a pre-scan enema", "Fasting for 6 hours", "An empty bladder only", "Oral positive contrast the night before", "Intravenous antispasmodic only"],
+      "answer": 0,
+      "explain": "Clearing feces and gas from the rectosigmoid lets the bowel wall layers be seen clearly, so a laxative the evening before and an enema about an hour before scanning are used. This makes it easier to see whether a hypoechoic lesion involves the muscularis propria. Fasting helps upper abdominal imaging, not pelvic bowel assessment.",
+      "ref": "s3"
+    }
+  ]
+}

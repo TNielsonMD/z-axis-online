@@ -1,0 +1,110 @@
+{
+  "slot": "GU03",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 25-year-old man has microscopic hematuria after a fall. Contrast-enhanced CT shows a small, nonexpanding subcapsular hematoma of the right kidney with no parenchymal laceration and no perinephric blood. What is the AAST grade?",
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV", "Grade V"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "Grade I includes contusion and nonexpanding subcapsular hematoma without parenchymal laceration, and it is the most common renal injury. A contusion appears as an ill-defined, round or ovoid area of decreased enhancement. Grade II requires a perirenal hematoma confined within Gerota's fascia or a superficial laceration under 1 cm.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 47-year-old man is imaged after blunt abdominal trauma. Contrast-enhanced CT is shown. Which finding is indicated by the arrow?",
+      "image": { "src": "3908505/poljradiol-78-4-27-g003.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the abdomen at the level of the kidneys" },
+      "options": ["Subsegmental renal infarction", "Renal contusion", "Superficial cortical laceration", "Subcapsular hematoma", "Perinephric hematoma"],
+      "answer": 0,
+      "explain": "A sharply demarcated, wedge-shaped area of decreased enhancement with its base at the capsule is a (sub)segmental infarct, usually from stretching and thrombosis of an accessory, capsular, or intrarenal branch artery. A contusion is the main differential, but it is ill-defined and round or ovoid rather than geometric. Subsegmental infarcts can later leave a cortical scar.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 30-year-old woman is injured in a motor vehicle collision. CT shows a 6-mm-deep cortical laceration of the right kidney (arrow) and a small perinephric hematoma confined within Gerota's fascia (arrowhead). Delayed images show no urinary extravasation. What is the AAST grade?",
+      "image": { "src": "3908505/poljradiol-78-4-27-g004.webp", "crop": [0.08, 0, 1, 0.96], "alt": "Axial contrast-enhanced CT of the abdomen at the level of the kidneys" },
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV", "Grade V"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "Grade II covers a nonexpanding perirenal hematoma confined to the retroperitoneum and a superficial cortical laceration less than 1 cm deep without collecting system involvement. Perinephric blood lies between the kidney and Gerota's fascia and is typically ill-defined and hyperattenuating (about 45-90 HU). Grade I would have no laceration, and grade III requires a laceration deeper than 1 cm.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 32-year-old man is injured in a motor vehicle collision. CT shows a subcapsular hematoma and a laceration (arrow) extending more than 1 cm through the cortex into the medulla of the right kidney. Excretory-phase images show no extravasation of contrast-opacified urine. What is the AAST grade?",
+      "image": { "src": "3908505/poljradiol-78-4-27-g006.webp", "crop": [0.505, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the abdomen at the level of the kidneys" },
+      "options": ["Grade I", "Grade II", "Grade III", "Grade IV", "Grade V"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "A laceration deeper than 1 cm without collecting system rupture is grade III. The excretory phase is what separates it from grade IV: once the laceration reaches the collecting system, contrast-opacified urine leaks into the tear or around the kidney. Always obtain or review delayed images before assigning grade III to a deep laceration.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 43-year-old man has blunt abdominal trauma. Delayed excretory-phase CT of the right kidney is shown; the dense material at the arrow was not present on the portal venous phase. What does the arrow indicate?",
+      "image": { "src": "3908505/poljradiol-78-4-27-g009.webp", "crop": [0.5, 0, 1, 1], "alt": "Axial excretory-phase contrast-enhanced CT of the abdomen" },
+      "options": ["Extravasation of contrast-opacified urine", "Active arterial hemorrhage", "Renal pelvic calculus", "Clot in the renal pelvis", "Normal excretion into the renal pelvis"],
+      "answer": 0,
+      "explain": "Dense contrast that appears only on the excretory phase and lies outside the normal collecting system is extravasated urine, indicating injury to the collecting system. Active arterial bleeding would already be visible as a dense blush on the earlier phases and would enlarge in later phases. Delayed scanning (roughly 10-15 minutes after injection in selected patients) shows the extent of urinary leak.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 22-year-old man is injured in a high-speed motor vehicle collision. He has no hematuria. Contrast-enhanced CT is shown; the left kidney is marked by the arrowhead. What is the most likely diagnosis?",
+      "image": { "src": "3908505/poljradiol-78-4-27-g008.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial contrast-enhanced CT of the abdomen at the level of the kidneys" },
+      "options": ["Traumatic main renal artery occlusion", "Renal contusion", "Subcapsular hematoma", "Shattered kidney", "Renal vein laceration"],
+      "answer": 0,
+      "explain": "The left kidney fails to enhance, which in a deceleration injury indicates thrombosis of the main renal artery: the intima tears, an intimal flap forms, and thrombus propagates distally. Classic CT signs are an absent nephrogram, abrupt truncation of the renal artery, and sometimes a cortical rim sign from capsular collaterals. Hematuria can be absent in a substantial minority of these patients, so its absence must not stop the search.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 45-year-old man has persistent hematuria after percutaneous nephrolithotomy. Selective right renal angiography shows early filling of the renal vein from a segmental artery branch. What is the most appropriate next step?",
+      "image": { "src": "3908505/poljradiol-78-4-27-g013.webp", "crop": [0, 0, 0.495, 1], "alt": "Selective right renal digital subtraction angiogram" },
+      "options": ["Superselective transcatheter embolization", "Emergency nephrectomy", "Ureteral stent placement", "Repeat CT in 6 months", "Inferior vena cava filter"],
+      "answer": 0,
+      "explain": "Early opacification of the renal vein during the arterial phase indicates an arteriovenous fistula, a recognized complication of biopsy, nephrostomy, and nephrolithotomy. Superselective transcatheter embolization (for example with coils) closes the fistula while preserving most of the kidney and is the established treatment for iatrogenic and traumatic renal hemorrhage. Nephrectomy sacrifices the whole kidney for a lesion that can be treated through a catheter.",
+      "ref": "s15"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 49-year-old man develops left flank pain and a falling hemoglobin several hours after a percutaneous left renal biopsy. Contrast-enhanced CT is shown. Click the abnormality.",
+      "image": { "src": "3908505/poljradiol-78-4-27-g014.webp", "crop": [0, 0, 0.332, 0.35], "alt": "Axial contrast-enhanced CT of the lower abdomen" },
+      "spot": [0.57, 0.04, 0.99, 0.7],
+      "explain": "A large hematoma surrounds and compresses the left kidney after biopsy, with an associated corticomedullary laceration. Iatrogenic injuries (biopsy, nephrostomy, lithotripsy, surgery) can cause hematoma, laceration, pseudoaneurysm, and arteriovenous fistula. With ongoing blood loss, angiography and superselective embolization of the bleeding segmental artery is the preferred treatment.",
+      "ref": "s15"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 19-year-old man has a rapid deceleration injury. His urinalysis shows no blood. Which statement about hematuria in renal trauma is most accurate?",
+      "options": ["Its absence does not exclude renal pedicle injury", "Its severity predicts the depth of injury", "Its absence excludes collecting system injury", "Microscopic hematuria alone mandates CT", "Gross hematuria indicates a grade V injury"],
+      "answer": 0,
+      "explain": "Hematuria correlates poorly with the severity of renal injury, and it may be absent in serious injuries such as renal artery thrombosis and pelvi-ureteric junction disruption. Imaging is indicated by mechanism and associated findings as well as by hematuria, for example rapid deceleration, flank contusion, and fractures of the lower ribs, transverse processes, or thoracolumbar spine. Microscopic hematuria in a stable patient without other risk factors does not by itself mandate CT.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "Two days after a motor vehicle collision, CT shows a nonenhancing left kidney except for a thin rim of enhancement along its outer cortex. What does the peripheral rim of enhancement represent?",
+      "options": ["Collateral capsular perfusion after arterial occlusion", "Contrast extravasation from a capsular artery", "Subcapsular hematoma compressing the cortex", "Contrast-opacified urine in the subcapsular space", "Diffuse renal contusion"],
+      "answer": 0,
+      "explain": "The cortical rim sign is thin capsular or subcapsular enhancement supplied by collaterals from capsular, peripelvic, and periureteric vessels when the main renal artery is occluded. It usually appears from about 8 hours to several days after injury, so an early scan may show a completely absent nephrogram. Subcapsular hematoma, by contrast, is a nonenhancing crescent that flattens the underlying parenchyma.",
+      "ref": "s12"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 30-year-old man sustains a relatively minor blow to the abdomen but has a renal laceration with a large hematoma on CT. Which preexisting anatomic variant most increases susceptibility to renal injury?",
+      "options": ["Horseshoe kidney", "Retroaortic left renal vein", "Hypertrophied column of Bertin", "Persistent fetal lobulation", "Dromedary hump"],
+      "answer": 0,
+      "explain": "Preexisting abnormalities such as horseshoe or ectopic kidneys, hydronephrosis with an obstructed pelvi-ureteric junction, cysts, polycystic kidneys, and tumors increase the risk of injury and lower the chance of renal salvage. A horseshoe isthmus lies low and anterior over the spine, where it is exposed to compression. These kidneys are not covered by the AAST scale, so the underlying abnormality should be described explicitly in the report.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old man had a grade IV renal injury with devascularized parenchymal fragments treated nonoperatively. Which complication is characteristically a late (delayed) complication rather than an early one?",
+      "options": ["Hydronephrosis", "Urinoma", "Perinephric abscess", "Delayed hemorrhage", "Infected urinoma"],
+      "answer": 0,
+      "explain": "Early complications, usually within about 4 weeks, include urinoma, delayed bleeding, infected urinoma, perinephric abscess, sepsis, pseudoaneurysm, and arteriovenous fistula. Late complications include hydronephrosis, hypertension, stone formation, and chronic pyelonephritis. Devascularized fragments make late complications more likely, which is why these patients merit follow-up.",
+      "ref": "s16"
+    }
+  ]
+}

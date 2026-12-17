@@ -1,0 +1,106 @@
+<!--title: Windowing, filtering, measurement and reconstruction-->
+<section><h2 id="s5-5-3">Segmentation and the region of interest</h2>
+<p><strong>Segmentation</strong> identifies the pixels belonging to a structure, by thresholding, region growing from a seed, edge detection, atlas fitting or, now mostly, deep learning. A <strong>region of interest (ROI)</strong> yields a mean (an adrenal nodule's HU), a standard deviation (noise plus real heterogeneity), an area and, across slices, a volume. Keep the ROI inside the structure to avoid partial-volume bias, and make it large enough for a precise mean, because uncertainty falls with the square root of the number of pixels.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Manual outlining is slow and reader-dependent, and semi-automated tools keep a human check. Fully automated methods are fast and repeatable but can fail silently on unusual anatomy or a new scanner, so their output is reviewed.</p>
+</section>
+
+<section><h2 id="s5-5-4">Look-up tables</h2>
+<p>A <strong>look-up table (LUT)</strong> maps each stored value to an output value. DICOM chains three: a <strong>modality LUT</strong> (for CT, HU = stored value × rescale slope + rescale intercept, usually −1024), a <strong>value-of-interest (VOI) LUT</strong> (window and level, or a curve) and a <strong>presentation LUT</strong> for a display calibrated to the grayscale standard display function (Lesson 17). LUTs change only the display. The stored data are untouched.</p>
+
+<h3 id="s5-5-4-1">Window and level</h3>
+<p>The <strong>level (L)</strong> is the value shown as mid-gray, and the <strong>width (W)</strong> is the range spread from black to white. Values below L − W/2 are black, values above L + W/2 are white, and the mapping is linear in between (<a class="xref" href="#x-phy07-d2">Figure 16.1</a>).</p>
+
+<figure class="fig" id="x-phy07-d2"><img src="/physics/img/PHY07-d2.svg" width="820" height="450" alt="Graph of displayed gray level against CT number for lung, soft tissue and brain windows, each a ramp from black to white whose slope increases as the window narrows"><figcaption><b class="cap-label">Figure 16.1.</b> <span class="cap-p"><strong>Window and level as a look-up table.</strong> The narrow brain window is a steep ramp (high display contrast), and the wide lung window is a shallow one.</span></figcaption></figure>
+
+<p>A brain window (W 80, L 40) spreads 256 display levels over 0–80 HU, about 3 levels per HU, so a 6 HU infarct difference spans about 19 levels and is visible. A lung window (W 1500, L −600, −1350 to +150 HU) gives about 6 HU per level, so the same difference is one level and invisible. A soft-tissue window (W 400, L 40) shows −160 to +240 HU.</p>
+<p>A narrower window raises display contrast but also makes noise more conspicuous and clips more values to black or white. A wider window shows more tissues at lower contrast, with quieter-looking noise. Windowing stretches signal differences and noise equally, so it cannot change the contrast-to-noise ratio (CNR) of the data (Lesson 14). If the CNR is too low, only acquisition or reconstruction can fix it.</p>
+<p class="callout"><strong>What they ask.</strong> Width sets contrast (narrow means high), and level sets brightness (higher means darker). The displayed range is L ± W/2. A 2 HU window makes nearly every pixel black or white, so widen it.</p>
+
+<h3 id="s5-5-4-3">Curves, histograms and equalization</h3>
+<p>Film responded along an S-shaped <strong>characteristic (H&amp;D) curve</strong>, with a steep middle and a compressed toe and shoulder, and digital radiography applies a similar sigmoid VOI LUT for a film-like look.</p>
+<p>A <strong>histogram</strong> counts the pixels at each value. A chest CT shows peaks near −1000 to −850 HU (air and lung), −100 HU (fat) and +40 HU (soft tissue). <strong>Histogram equalization</strong> remaps values so that each display level holds about equal numbers of pixels: crowded ranges gain contrast, and sparse ones lose it. It uses the display fully, but it distorts value–brightness relationships and can exaggerate noise.</p>
+
+<h3 id="s5-5-4-3-1">Values of interest</h3>
+<p>Raw radiograph values vary with technique, patient and collimation, so the system analyzes the histogram to find the <strong>values of interest</strong>: it detects collimation, excludes raw beam and metal, and maps the anatomy's range to standard brightness and contrast. The exposure index is calculated from the same region. The body part and view you select set the expected histogram, LUT and frequency processing, so the wrong menu, or settings tuned for a wide field used on a tight cone, can clip detail.</p>
+<p>The image looks correct over a wide dose range, so overexposure is not seen as a dark image, which is how dose creep happens. When the analysis fails, a well-exposed image can look wrong (<a class="xref" href="#x-phy07-p3">Figure 16.2</a>).</p>
+
+<figure class="fig" id="x-phy07-p3"><img src="/api/img?k=phys/PHY07-p3.webp" width="934" height="629" alt="Two versions of the same sunrise patella radiograph: the upper one gray and washed out with a large raw-beam area, the lower one with a black background and good bone contrast after reprocessing"><figcaption><b class="cap-label">Figure 16.2.</b> <span class="cap-p"><strong>Values-of-interest failure.</strong> Top: raw beam was included in the analysis, so the patellae look underpenetrated despite generous exposure. Bottom: the same data reprocessed after shuttering. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 14.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> When a radiograph looks washed out and a large area of raw beam surrounds the anatomy, reshutter and reprocess the existing image. Repeating the exposure adds dose and will likely repeat the error.</p>
+</section>
+
+<section><h2 id="s5-5-5">Frequency processing</h2>
+<p>A filter changes the strength of spatial frequencies. In pixel space it is a small <strong>kernel</strong> of weights convolved with the image, and in frequency space it multiplies each frequency by a gain. <strong>Low-pass</strong> filters smooth. <strong>High-pass</strong> filters sharpen and, in the extreme, leave only edges. Radiography uses multiscale processing, which adjusts several frequency bands separately, and CT kernels apply the same idea during reconstruction (Lesson 49).</p>
+
+<h3 id="s5-5-5-1-1">Edge enhancement and unsharp masking</h3>
+<p>Edge enhancement boosts the frequencies that define borders, which makes trabeculae, lines and tubes more conspicuous. It cannot recover detail the detector never recorded, and it always amplifies high-frequency noise. <strong>Unsharp masking</strong> blurs a copy with a large kernel (the <strong>mask</strong>), subtracts it from the original to isolate the detail, and adds that detail back with weight k: <strong>enhanced = original + k × (original − blurred)</strong>. The weight k sets the strength, and the kernel size sets which frequencies are boosted.</p>
+<p>Every edge overshoots on the bright side and undershoots on the dark side (<a class="xref" href="#x-phy07-d3">Figure 16.3</a>). Strong settings create a <strong>halo</strong> (rebound) artifact, a dark band beside dense objects that can mimic loosening around a prosthesis (<a class="xref" href="#x-phy07-p4">Figure 16.4</a>). The fix is to reprocess the raw data, not to repeat the exposure.</p>
+
+<figure class="fig" id="x-phy07-d3"><img src="/physics/img/PHY07-d3.svg" width="860" height="420" alt="Line profiles across an edge: the original and a blurred mask on the left; on the right the enhanced profile overshoots above and undershoots below the edge and a small detail is amplified"><figcaption><b class="cap-label">Figure 16.3.</b> <span class="cap-p"><strong>Unsharp masking.</strong> A: the original edge and a small detail (blue) with the blurred mask (amber). B: adding back the difference sharpens both, but adds overshoot and a dark undershoot.</span></figcaption></figure>
+<figure class="fig" id="x-phy07-p4"><img src="/api/img?k=phys/PHY07-p4.webp" width="1000" height="455" alt="Two frontal knee radiographs with a total knee arthroplasty; the left inset shows a thin false lucency along the metal-bone interface which is absent on the right after reprocessing"><figcaption><b class="cap-label">Figure 16.4.</b> <span class="cap-p"><strong>Edge-enhancement halo.</strong> Left: excessive edge enhancement creates a false lucency under the tibial component (arrow). Right: the same raw data reprocessed, with the lucency gone. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 16.</span></span></figcaption></figure>
+
+<h3 id="s5-5-5-2">Smoothing</h3>
+<p>Smoothing averages neighbors. For uncorrelated noise, a 3 × 3 mean filter averages 9 pixels and cuts noise by √9 = 3 (a 5 × 5 filter, by 5), at the cost of blur. A <strong>median filter</strong> removes isolated bad pixels and speckle while preserving edges better. Smoothing suits large low-contrast lesions, which are low-frequency objects: the noise falls, their contrast does not, and detectability improves. It would erase a microcalcification.</p>
+
+</section>
+
+<section><h2 id="s5-5-6">Digital magnification (zoom)</h2>
+<p>Zoom enlarges the display by <strong>interpolating</strong> new pixels. Nearest-neighbor interpolation looks blocky, and bilinear and bicubic look smoother. None adds information, because resolution is fixed at acquisition. Zoom helps the eye (mammograms are reviewed at full resolution and magnified), but it enlarges the noise grain. A <strong>targeted CT reconstruction</strong> at a smaller FOV is different: it truly shrinks the pixels and can show more detail, up to the detector and kernel limit. MRI zero-filling smooths the look without adding true resolution.</p>
+</section>
+
+<section><h2 id="s5-5-7">Quantitative analysis</h2>
+<p>Length is pixel count × pixel spacing, so accuracy depends on the spacing in the header. In cross-sectional images the caliper error is about a pixel at each end, so with 0.7 mm pixels a 5 mm nodule carries about ±1 mm uncertainty. Radiographs are magnified by SID/SOD, and the default calibration refers to the detector plane. With an SID of 100 cm and the object 80 cm from the source, the magnification is 100/80, so a 40 mm object measures 50 mm unless it is corrected with a marker (true size = measured size ÷ magnification).</p>
+<p>Blurred edges move with the window. Measure with the level halfway between object and background, which is the logic of FWHM. A level near the background makes a bright object look larger. Volume scales with the cube of diameter, so a 26% increase in diameter (1.26<sup>3</sup> ≈ 2.0) doubles a sphere's volume. Volumetry therefore detects growth earlier, and small caliper errors matter.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Shape and texture features, in large sets called <strong>radiomics</strong>, shift with noise, slice thickness, kernel and reconstruction method, so they reproduce poorly across scanners. Doppler and phase-contrast MRI measure velocity and flow, and speckle tracking and MR tagging measure myocardial strain.</p>
+</section>
+
+<section><h2 id="s5-5-8">Reconstruction</h2>
+<p>CT, SPECT, PET and tomosynthesis measure <strong>projections</strong>, which are line integrals along many rays and angles, and must compute the cross-section that produced them (<a class="xref" href="#x-phy07-d4">Figure 16.5</a>).</p>
+
+<figure class="fig" id="x-phy07-d4"><img src="/physics/img/PHY07-d4.svg" width="880" height="330" alt="Four panels: a point object with x-rays producing a spike on the detector; a sinogram with a sine-shaped trace; simple back-projection producing a star of lines through the point; and a ramp-filtered profile with negative side lobes"><figcaption><b class="cap-label">Figure 16.5.</b> <span class="cap-p"><strong>From projections to image.</strong> A: each view gives a profile. B: profiles stacked by angle form the sinogram. C: simple back-projection leaves a star and 1/r blur. D: ramp filtering adds negative side lobes that cancel the blur (FBP).</span></figcaption></figure>
+
+<p>In <strong>simple back-projection</strong>, each profile value is smeared back along its ray and all views are summed. Every view deposits signal along the whole ray, so a point becomes a star that merges into a blur falling off as 1/r. It is not used clinically. It is used on exams.</p>
+
+<h3 id="s5-5-8-2">Filtered back-projection</h3>
+<p><strong>Filtered back-projection (FBP)</strong> first multiplies each projection's frequencies by their magnitude |f|, which is the <strong>ramp filter</strong>. That gives each spike negative side lobes, which cancel the 1/r blur when back-projected. FBP is fast, linear and predictable. The ramp amplifies high-frequency noise, so it is rolled off by a window function, the <strong>kernel</strong>. Sharp (bone, lung) kernels keep both resolution and noise, and soft kernels suppress both. FBP assumes complete, consistent data, so photon starvation, metal and too few views cause streaks.</p>
+
+<h3 id="s5-5-8-3">Iterative and deep-learning reconstruction</h3>
+<p>Iterative reconstruction fits a model: from an initial guess it computes the projections that guess would produce (<strong>forward projection</strong>), compares them with the measured data, back-projects the difference as a correction, and repeats. Modeling photon statistics (noisy rays are weighted less), geometry and a noise penalty gives lower noise and fewer streaks at the same dose, or similar noise at lower dose. Nuclear medicine adopted statistical methods (MLEM, OSEM) long ago (Lesson 83).</p>
+<p>Because the methods are nonlinear, noise texture shifts to lower frequencies, which gives a blotchy or “plastic” look at high strength. Resolution also depends on contrast and dose: high-contrast edges stay sharp while low-contrast detail can be smoothed away.</p>
+<p><strong>Deep-learning reconstruction</strong> uses a network trained to map low-dose data to high-quality references. Most major CT vendors now offer it, with a texture closer to FBP than strong iterative reconstruction.</p>
+<p class="callout"><strong>What they ask.</strong> Iterative and deep-learning methods cut noise at a given dose but change the texture. The noise reduction overstates the gain in low-contrast detectability, so lower noise alone does not prove equal low-contrast performance.</p>
+
+<h3 id="s5-5-8-4">Sinogram</h3>
+<p>The <strong>sinogram</strong> stores the raw projections as an image, with one row per angle and one column per detector position. An off-center point traces a sine whose amplitude is its distance from isocenter. A dead or miscalibrated channel sits at the same position at every angle, so it is a vertical line in the sinogram and a <strong>ring</strong> in the image. Motion breaks the sine traces and causes streaks. Metal-artifact reduction often replaces the metal traces by interpolation in the sinogram before reconstructing again.</p>
+</section>
+
+<section><h2 id="s5-5-9">CAD, machine learning and deep learning</h2>
+<p><strong>CADe</strong> marks possible abnormalities for review, <strong>CADx</strong> characterizes a finding (such as a malignancy likelihood), and <strong>CADt</strong> triages studies with suspected urgent findings such as large-vessel occlusion. <strong>Machine learning</strong> learns the rule from labeled examples. <strong>Deep learning</strong> uses many-layered (mostly convolutional) networks that learn the features themselves.</p>
+<p>A model needs separate <strong>training</strong>, <strong>validation</strong> (tuning) and independent <strong>test</strong> sets. <strong>Overfitting</strong> is good performance on the training data and poor performance on new data. <strong>Domain shift</strong> is a fall in performance at a new site, scanner or population, and it calls for local verification and monitoring. Performance is reported as sensitivity, specificity, false marks per image and ROC area (Lesson 18). Readers may over-trust the tools, which is <strong>automation bias</strong>. Mammography CAD is the cautionary tale: a large US registry study of screening mammograms found no gain in accuracy.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> In 2020 the FDA moved CADe for mammography, breast ultrasound, radiograph lung nodules and dental caries from class III to class II. Its list of AI-enabled devices passed 1,600 in 2026, about three-quarters of them radiology tools, each cleared for a specific intended use.</p>
+</section>
+
+<section><h2 id="pl16-key">If you remember nothing else</h2>
+<ul>
+<li>Width sets contrast, level sets brightness, the displayed range is L ± W/2, and windowing cannot change CNR.</li>
+<li>When raw beam washes out a radiograph, reshutter and reprocess it instead of repeating the exposure.</li>
+<li>Unsharp masking sharpens edges, boosts noise and leaves dark halos that mimic loosening.</li>
+<li>A 3 × 3 mean filter cuts uncorrelated noise threefold, and display zoom adds no resolution.</li>
+<li>Radiographs magnify by SID/SOD, and a 26% increase in diameter doubles a sphere's volume.</li>
+<li>FBP removes the 1/r blur with a ramp filter, and a sharp kernel gives better resolution with more noise.</li>
+<li>Iterative reconstruction cuts noise but changes its texture, so lower noise overstates the gain in low-contrast detectability.</li>
+<li>A dead detector channel is a vertical line in the sinogram and a ring in the image.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl16-refs">Sources</h2>
+<ol>
+<li>National Electrical Manufacturers Association. DICOM PS3.3, Information Object Definitions: Image Pixel Module (C.7.6.3), Modality LUT and VOI LUT Modules (C.11.1, C.11.2). https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.html</li>
+<li>Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. https://pmc.ncbi.nlm.nih.gov/articles/PMC3908678</li>
+<li>Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li>Canon Medical Systems USA. Canon Medical receives FDA clearance for AiCE deep learning reconstruction (press release, 18 June 2019). https://us.medical.canon/news/press-releases/2019/06/18/3187</li>
+<li>Lehman CD, Wellman RD, Buist DSM, Kerlikowske K, Tosteson ANA, Miglioretti DL. Diagnostic accuracy of digital screening mammography with and without computer-aided detection. JAMA Intern Med 2015;175(11):1828–1837. doi:10.1001/jamainternmed.2015.5231</li>
+<li>U.S. Food and Drug Administration. Radiology devices; reclassification of medical image analyzers (final order). Federal Register 2020;85(14):3545–3548 (22 January 2020); 21 CFR 892.2070. https://www.govinfo.gov/content/pkg/FR-2020-01-22/html/2020-00494.htm</li>
+<li>U.S. Food and Drug Administration. Artificial Intelligence-Enabled Medical Devices (list, updated 2026). https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices</li>
+</ol></section>

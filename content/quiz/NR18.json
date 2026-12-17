@@ -1,0 +1,107 @@
+{
+  "slot": "NR18",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 45-year-old man has progressive neck pain and hand numbness. Sagittal T2-weighted MRI of the cervical spine shows a well-defined, centrally located intramedullary mass. What does the arrow indicate?",
+      "image": { "src": "11705043/PJR-89-192424-g001.webp", "crop": [0, 0, 0.225, 0.93], "alt": "Sagittal T2-weighted MRI of the cervical spine" },
+      "options": ["Hemosiderin rim from prior hemorrhage", "Flow void from a dilated vessel", "CSF pulsation artifact", "Calcified dural plaque", "Fluid-filled syrinx cavity"],
+      "answer": 0,
+      "explain": "The dark T2 rim capping the pole of a central, well-circumscribed intramedullary mass is hemosiderin from prior hemorrhage (the cap sign). It is considered highly characteristic of ependymoma, although it is seen in only a minority of cases, and SWI makes it more conspicuous. A syrinx would be bright on T2 like CSF, and flow voids are serpiginous vessels along the cord surface rather than a cap on a tumor pole.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has progressive paraparesis over several months. Sagittal contrast-enhanced T1-weighted MRI is shown; axial images confirm the lesion sits in the center of the cord with sharp margins. What is the most likely diagnosis?",
+      "image": { "src": "11705043/PJR-89-192424-g002.webp", "crop": [0.265, 0, 0.49, 0.93], "alt": "Sagittal contrast-enhanced T1-weighted MRI of the cervical spine" },
+      "options": ["Ependymoma", "Astrocytoma", "Hemangioblastoma", "Multiple sclerosis plaque", "Spinal cord infarct"],
+      "answer": 0,
+      "explain": "A well-defined, centrally located, avidly enhancing intramedullary mass in the cervical cord of an adult is most typical of ependymoma, the most common intramedullary tumor in adults. Astrocytoma tends to be eccentric, ill-defined, longer, and irregularly enhancing, and is the most common cord tumor in children. A demyelinating plaque usually causes little or no cord expansion and enhances only when active.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 6-year-old boy has progressive gait difficulty and leg weakness. Sagittal T2-weighted MRI shows an eccentric, poorly marginated lesion expanding the cervical cord over several segments, with no hemosiderin. What is the most likely diagnosis?",
+      "image": { "src": "11705043/PJR-89-192424-g007.webp", "crop": [0, 0, 0.255, 0.92], "alt": "Sagittal T2-weighted MRI of the cervical spine" },
+      "options": ["Astrocytoma", "Ependymoma", "Hemangioblastoma", "Dermoid cyst", "Transverse myelitis"],
+      "answer": 0,
+      "explain": "Astrocytoma is the most common intramedullary tumor in children and classically appears as an ill-defined, eccentric, multisegment expansion of the cord, often with intratumoral cysts (arrow) and irregular enhancement, but without hemorrhage. Ependymoma is the main alternative but is rare in children and tends to be central, sharply marginated, and may show a hemosiderin cap. Transverse myelitis can expand the cord but has a faster clinical course and does not contain tumor cysts.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 28-year-old woman has progressive arm weakness. Sagittal contrast-enhanced T1-weighted MRI shows a well-circumscribed enhancing intramedullary mass in the cervical cord (arrow) and several enhancing intradural extramedullary nodules elsewhere in the canal (arrowhead). Which syndrome is most likely?",
+      "image": { "src": "11705043/PJR-89-192424-g005.webp", "crop": [0.497, 0, 0.735, 1], "alt": "Sagittal contrast-enhanced T1-weighted MRI of the cervical and thoracic spine" },
+      "options": ["Neurofibromatosis type 2", "Neurofibromatosis type 1", "Von Hippel-Lindau disease", "Tuberous sclerosis complex", "Li-Fraumeni syndrome"],
+      "answer": 0,
+      "explain": "An intramedullary ependymoma together with multiple intradural extramedullary schwannomas and meningiomas is the spinal signature of neurofibromatosis type 2, and brain MRI should look for bilateral vestibular schwannomas. NF1 is associated with intramedullary astrocytoma rather than ependymoma, along with neurofibromas and optic pathway gliomas. Von Hippel-Lindau disease gives cystic hemangioblastomas with enhancing mural nodules.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 34-year-old man with a history of a resected cerebellar tumor has new arm numbness. Sagittal T2-weighted MRI shows a large cystic cavity expanding the cervical cord. Axial contrast-enhanced T1-weighted MRI at its lower margin is shown. What is the most likely diagnosis?",
+      "image": { "src": "11705043/PJR-89-192424-g011.webp", "crop": [0.69, 0.5, 1, 0.92], "alt": "Axial contrast-enhanced T1-weighted MRI of the cervical spine" },
+      "options": ["Hemangioblastoma", "Ependymoma", "Astrocytoma", "Idiopathic syringomyelia", "Cavernous malformation"],
+      "answer": 0,
+      "explain": "A large cyst with a small, intensely enhancing nodule at the cord surface (arrowhead) is the classic appearance of hemangioblastoma, the third most common intramedullary tumor in adults. A history of a cerebellar tumor raises von Hippel-Lindau disease, where multiple cyst-and-nodule lesions in the cerebellum and cord are almost pathognomonic. Idiopathic syringomyelia does not enhance, which is why contrast is mandatory whenever a cord cavity is found.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 64-year-old man has a year of slowly progressive spastic paraparesis that worsens with walking. Sagittal T2-weighted MRI of the thoracic spine shows a long segment of cord expansion and T2 hyperintensity. What is the most likely diagnosis?",
+      "image": { "src": "11705043/PJR-89-192424-g016.webp", "crop": [0.385, 0, 0.69, 1], "alt": "Sagittal T2-weighted MRI of the thoracic spine" },
+      "options": ["Spinal dural arteriovenous fistula", "Intramedullary astrocytoma", "Spinal cord infarction", "Transverse myelitis", "Intramedullary metastasis"],
+      "answer": 0,
+      "explain": "Long-segment cord swelling and T2 hyperintensity from venous hypertension, with small serpiginous flow voids along the dorsal surface of the cord (arrow), is the pattern of a spinal dural arteriovenous fistula, the most common spinal vascular malformation. Because it can mimic an infiltrating tumor, the dorsal cord surface must be searched for flow voids whenever the cord is diffusely swollen, and MRA, CTA, or catheter angiography confirms the diagnosis. Cord infarction presents abruptly with severe paraplegia and involves the anterior cord.",
+      "ref": "s8"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 22-year-old woman has low back pain and urinary urgency. Sagittal T2-weighted MRI of the lumbar spine is shown. Click the abnormality.",
+      "image": { "src": "11705043/PJR-89-192424-g013.webp", "crop": [0, 0, 0.5, 0.95], "alt": "Sagittal T2-weighted MRI of the lumbar spine" },
+      "spot": [0.45, 0.23, 0.65, 0.38],
+      "explain": "There is a well-defined oval mass at the conus medullaris with layered internal signal. At the conus or cauda equina, the differential includes myxopapillary ependymoma, paraganglioma, and dermoid cyst; a focus that is bright on T1 and suppresses on fat-saturated images indicates fat and points to a dermoid (this one proved to be a dermoid). Always follow the conus to its tip on a lumbar study, because lesions here are easily overlooked when attention is on the discs.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 50-year-old man has an intramedullary cervical cord tumor that may be an ependymoma. Which supplementary MRI sequence is most useful to show small hemorrhagic foci within it?",
+      "options": ["Susceptibility-weighted imaging", "Diffusion tensor imaging", "Short tau inversion recovery", "Time-of-flight MR angiography", "MR spectroscopy"],
+      "answer": 0,
+      "explain": "Susceptibility-weighted imaging is very sensitive to hemosiderin and other blood products, so it accentuates the small hemorrhagic foci and hemosiderin rim that favor ependymoma. Diffusion tensor imaging is the most promising advanced technique for showing whether a tumor displaces or infiltrates the cord tracts, but it does not detect blood. The core protocol still rests on sagittal T1 and T2, axial T2, and contrast-enhanced T1 in all three planes.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man has chronic low back pain and sciatica. MRI shows an intensely enhancing, heterogeneous intradural mass with cystic and hemorrhagic areas at the level of the conus and filum terminale. Which tumor characteristically arises at this site from ependymal cells?",
+      "options": ["Myxopapillary ependymoma", "Pilocytic astrocytoma", "Hemangioblastoma", "Epidermoid cyst", "Intramedullary lipoma"],
+      "answer": 0,
+      "explain": "Myxopapillary ependymoma arises from ependymal cells of the filum terminale, so it sits at the conus medullaris and cauda equina, typically enhances intensely, and is often heterogeneous from hemorrhage and cysts. Paraganglioma is the main lookalike at the filum and is suggested by prominent flow voids in and above the mass. Astrocytomas favor the cervical and cervicothoracic cord.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 40-year-old woman has a T2 hyperintense, CSF-signal cavity expanding the cervical cord from C4 to T1 on non-contrast MRI. The cerebellar tonsils are normally positioned and there is no history of trauma. What is the next best step?",
+      "options": ["Contrast-enhanced MRI of the spine", "Diagnose idiopathic syringomyelia", "CT myelography", "Lumbar puncture for CSF analysis", "Repeat non-contrast MRI in 12 months"],
+      "answer": 0,
+      "explain": "Syringohydromyelia commonly accompanies intramedullary tumors because the tumor occludes the central canal, so an unexplained cord cavity needs contrast-enhanced MRI to look for an enhancing tumor or nodule. Other causes such as Chiari I malformation, dysraphism, prior trauma, or infection do not enhance. Calling the cavity idiopathic without contrast risks missing a tumor such as an ependymoma or hemangioblastoma.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 31-year-old woman has intermittent leg numbness. Cervical MRI shows several short, T2 hyperintense cord lesions without cord expansion or enhancement. Which diagnosis is most likely?",
+      "options": ["Demyelinating disease", "Intramedullary ependymoma", "Intramedullary astrocytoma", "Hemangioblastomas", "Intramedullary metastases"],
+      "answer": 0,
+      "explain": "Multiple lesions that cause no mass effect and do not enhance favor demyelination such as multiple sclerosis; brain and orbital MRI, CSF, and clinical findings support the diagnosis. Intramedullary tumors usually expand the cord and nearly always enhance. The trap is that an early active demyelinating plaque can enhance (often in a ring) and swell slightly, so multiplicity and the clinical picture matter.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 38-year-old man has an intradural cystic lesion at the conus that matches CSF signal on T1- and T2-weighted MRI. Which sequence best distinguishes an epidermoid cyst from an arachnoid cyst?",
+      "options": ["Diffusion-weighted imaging", "Fat-suppressed T1-weighted imaging", "Contrast-enhanced T1-weighted imaging", "Gradient-echo T2* imaging", "Phase-contrast CSF flow imaging"],
+      "answer": 0,
+      "explain": "Epidermoid cysts can look identical to CSF on T1 and T2 but show restricted diffusion (bright on DWI, low ADC), whereas arachnoid cysts follow CSF on every sequence. Fat-suppressed T1 is the key sequence for a dermoid cyst, which contains fat, not for an epidermoid. Neither lesion is expected to enhance meaningfully.",
+      "ref": "s7"
+    }
+  ]
+}

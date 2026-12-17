@@ -1,0 +1,114 @@
+<!--title: CT dose: CTDI, DLP, SSDE, reference levels and QC-->
+<section><h2 id="s11-4">CT dose and quality management</h2>
+<p>Dose descriptors are among the most tested CT topics on the Core exam, and most of the questions are one-line arithmetic. The second half is quality management, which is mostly a list of numbers and of who checks them.</p>
+
+<h3 id="s11-4-1">Dose descriptors</h3>
+<p>CTDI<sub>vol</sub> and DLP are measured on standard phantoms, and SSDE, organ dose and effective dose are patient estimates derived from them. CTDI<sub>vol</sub> and DLP describe <strong>scanner output</strong> in a plastic cylinder, not the dose to a particular patient.</p>
+<h4 id="s11-4-1-1">CTDI</h4>
+<p>The phantoms are polymethyl methacrylate (PMMA) cylinders, 16 cm for the <strong>head</strong> and 32 cm for the <strong>body</strong>, with holes at the center and 1 cm below the surface (<a class="xref" href="#x-phy24-d2">Figure 53.1</a>). A 100 mm pencil ion chamber integrates the dose profile of one axial rotation, scatter tails included, and dividing by the nominal beam width (N × T) gives <strong>CTDI<sub>100</sub></strong>.</p>
+<p>Dose is higher at the periphery, so the two positions are weighted: <strong>CTDI<sub>w</sub> = ⅓ CTDI<sub>100,center</sub> + ⅔ CTDI<sub>100,periphery</sub></strong>. For helical scans, <strong>CTDI<sub>vol</sub> = CTDI<sub>w</sub> / pitch</strong>. With 9 mGy at the center and 18 mGy at the periphery, CTDI<sub>w</sub> is 15 mGy, and at a pitch of 1.5 the CTDI<sub>vol</sub> is 10 mGy. The classic errors are forgetting the pitch and multiplying by it. Scanners that hold "effective mAs" constant raise the mA with pitch, so their CTDI<sub>vol</sub> does not fall.</p>
+<p>CTDI<sub>vol</sub> is independent of scan length: scanning twice as far doubles the DLP and leaves CTDI<sub>vol</sub> alone. It does depend on the phantom: the same technique gives about 2–2.5 times higher CTDI<sub>vol</sub> in the 16 cm phantom than in the 32 cm phantom. Heads are reported in the 16 cm phantom and adult bodies in the 32 cm phantom, but for pediatric bodies it depends on the vendor, so check before comparing two scanners. And for repeated scans of one slab, as in brain perfusion, the displayed CTDI<sub>vol</sub> is cumulative over the repeats, typically a few hundred mGy.</p>
+<figure class="fig" id="x-phy24-d2"><img src="/physics/img/PHY24-d2.svg" width="880" height="480" alt="Left: cross-sections of the 16 cm head and 32 cm body PMMA phantoms with a central hole and four peripheral holes. Right: flow chart from CTDI100 to CTDIw, CTDIvol, DLP, effective dose and SSDE with a worked example"><figcaption><b class="cap-label">Figure 53.1.</b> <span class="cap-p"><strong>From CTDI to DLP.</strong> (a) Phantoms with central (C) and peripheral (P) chamber positions. (b) The chain worked for a 40 cm abdomen–pelvis scan: CTDI<sub>vol</sub> 10 mGy, DLP 400 mGy·cm, effective dose about 6 mSv, and SSDE 12.3 mGy for a 30 cm patient.</span></figcaption></figure>
+
+<h4 id="s11-4-1-2">Dose-length product</h4>
+<p><strong>DLP = CTDI<sub>vol</sub> × irradiated length</strong>, in mGy·cm, summed over the series of the exam. A CTDI<sub>vol</sub> of 10 mGy over 40 cm gives 400 mGy·cm, and a 20 cm delayed phase at the same CTDI<sub>vol</sub> adds 200. Helical <strong>overranging</strong> irradiates extra tissue at each end, proportionally more for short scans, and adaptive collimators block part of it. Limiting the scan range is the simplest way to reduce DLP.</p>
+
+<h4 id="s11-4-1-3">Organ dose</h4>
+<p>Organ doses (in mGy) are what risk models use. They are estimated by Monte Carlo simulation on size-matched computational phantoms, for pregnant patients and research. The number to keep is that a single-phase abdomen–pelvis CT typically gives the conceptus 10–25 mGy.</p>
+
+<h4 id="s11-4-1-4">Size-specific dose estimate</h4>
+<p>For the same output, a small patient absorbs more dose than the 32 cm phantom and a large patient less. AAPM Report 204 corrects for this: <strong>SSDE = f × CTDI<sub>vol</sub>(32 cm)</strong>, with f taken from the <strong>effective diameter</strong>, √(AP × lateral). Report 220 prefers the <strong>water-equivalent diameter</strong>, computed from the CT numbers and area on the images, because it accounts for low-density lung.</p>
+<p>The factor falls with size (<a class="xref" href="#x-phy24-d3">Figure 53.2</a>): 2.76 at 8 cm, 2.06 at 16 cm, 1.23 at 30 cm, 0.99 at 36 cm and 0.71 at 45 cm. A 16 cm child at a CTDI<sub>vol</sub> of 4 mGy has an SSDE of about 8.2 mGy, and a 45 cm adult at 20 mGy has an SSDE of about 14 mGy. You multiply by f, and dividing by it is the common error. SSDE is a better patient estimate than CTDI<sub>vol</sub>, but it is not organ dose and it is not used for effective dose.</p>
+<figure class="fig" id="x-phy24-d3"><img src="/physics/img/PHY24-d3.svg" width="760" height="420" alt="Graph of SSDE conversion factor against patient effective diameter from 8 to 45 cm, falling exponentially from 2.76 to 0.71 and crossing 1.0 near 36 cm"><figcaption><b class="cap-label">Figure 53.2.</b> <span class="cap-p"><strong>SSDE conversion factors</strong> for CTDI<sub>vol</sub> referenced to the 32 cm phantom. The factor is above 1 for children and small adults and near 1 at about 36 cm.</span></figcaption></figure>
+
+<h4 id="s11-4-1-5">Effective dose and k-factors</h4>
+<p>Effective dose (E, in mSv) weights organ doses by tissue weighting factors to give the whole-body dose with the same stochastic detriment for a reference person (Lesson 7). For CT, <strong>E ≈ k × DLP</strong>, with the AAPM Report 96 factors: adult head 0.0021, neck 0.0059, chest 0.014 and abdomen–pelvis 0.015 mSv/(mGy·cm). A head DLP of 1000 mGy·cm gives about 2.1 mSv, a chest DLP of 400 mGy·cm gives 5.6 mSv, and an abdomen–pelvis DLP of 600 mGy·cm gives 9 mSv.</p>
+<p>Pediatric factors are larger (head 0.0067 at 1 year, abdomen–pelvis 0.020 at 5 years). Report 96 states that they assume a DLP referenced to the 16 cm phantom, so check which phantom the console used before converting.</p>
+<p>Effective dose compares exams and populations. It is not an individual's risk. It assumes a reference adult averaged over age and sex, its tissue weights have changed (ICRP 60 to 103), and its uncertainty is about ±40% even for a standard patient. Quote it as an order of magnitude beside U.S. natural background, about 3.1 mSv a year. A 9 mSv abdomen–pelvis CT is about three years of background.</p>
+<p class="callout"><strong>What they ask.</strong> CTDI<sub>vol</sub> (mGy) is output per unit length and is independent of scan length. DLP (mGy·cm) = CTDI<sub>vol</sub> × length. E ≈ k × DLP, and k applies to DLP, not to SSDE. SSDE = f × CTDI<sub>vol</sub>, with f above 1 for small patients.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The 100 mm chamber misses scatter from beams wider than about 40 mm, and the IEC standard specifies a correction. Head CT has its own SSDE factors (AAPM Report 293).</p>
+
+<h3 id="s11-4-2">Typical dose values</h3>
+<p><a class="xref" href="#x-phy24-t2">Table 53.1</a> lists U.S. <strong>diagnostic reference levels</strong> (DRLs, the 75th percentile of facility medians) and <strong>achievable doses</strong> (ADs, the median) for a standard-size adult, with typical effective doses. A 2026 update found adult CTDI<sub>vol</sub> DRLs about 22% lower on average, most for chest and almost unchanged for head.</p>
+<figure class="tbl" id="x-phy24-t2"><figcaption><b class="cap-label">Table 53.1.</b> <span class="cap-title">Typical adult CT doses (U.S. registry, 2014 data)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Exam</th><th>CTDI<sub>vol</sub> DRL / AD (mGy)</th><th>DLP DRL / AD (mGy·cm)</th><th>Effective dose (mSv)</th></tr></thead>
+<tbody>
+<tr><td>Head, noncontrast (16 cm phantom)</td><td>56 / 49</td><td>962 / 811</td><td>1–2</td></tr>
+<tr><td>Chest, noncontrast</td><td>12 / 9</td><td>443 / 334</td><td>5–7</td></tr>
+<tr><td>Abdomen–pelvis, contrast</td><td>15 / 12</td><td>755 / 608</td><td>8–14</td></tr>
+<tr><td>Coronary CT angiography</td><td>n/a</td><td>n/a</td><td>5–15</td></tr>
+<tr><td>Low-dose lung screening</td><td>n/a</td><td>n/a</td><td>about 1.5</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Body values use the 32 cm phantom.</p></div>
+</figure>
+<p>Brain perfusion, at a few hundred mGy, has the highest routine CTDI<sub>vol</sub>. Pediatric head DRLs rise with age, from 27 mGy at 1–2 years to 55 mGy at 6–18 years. Transient erythema needs about 2 Gy, so a correctly performed diagnostic CT never causes it. The hair loss after brain perfusion studies in 2008–2009 came from protocol errors.</p>
+<p class="callout"><strong>What they ask.</strong> A DRL is the 75th percentile of facility medians. A practice above it reviews its protocol, and that is all: a DRL is never a limit for a patient. The median is the achievable dose.</p>
+
+<h3 id="s11-4-3">Protocol review and optimization</h3>
+<p>Optimization starts with <strong>justification</strong>: the lowest-dose CT is the one not performed. Each protocol is then tailored to the indication, region and size by a radiologist, a technologist and a medical physicist, and reviewed regularly against DRLs and local dose data. Match the dose to the task: nodule follow-up, stones and sinuses are high-contrast tasks that tolerate noise, and liver and pancreas lesions are not. Limit coverage and phases: start a stone scan at the top of the kidneys, drop routine unenhanced phases, and confine extra liver phases to the liver. Use automatic exposure control, kV selection and modern reconstruction (Lesson 50).</p>
+<p><strong>Pediatric.</strong> Children are more radiosensitive but small, so equal image quality needs far less output. Never use adult protocols. Use size-based technique charts, lower kV (70–100), fast rotation and high pitch to avoid sedation, single-phase scans, and ultrasound or MRI when they suffice. Compare children by SSDE, not CTDI<sub>vol</sub>.</p>
+<p><strong>Bariatric.</strong> Large patients may exceed the tube's output at low kV. Raise the kV (120–140), lengthen the rotation or lower the pitch to raise the mAs, accept thicker reconstructions, check the table weight and bore limits, and use extended-FOV reconstruction for truncation (Lesson 52). Their CTDI<sub>vol</sub> appropriately exceeds the DRL.</p>
+
+<h3 id="s11-4-4">Quality control</h3>
+<p>A CT quality program has three layers, and the exam asks who does what and how often. A medical physicist performs <strong>acceptance testing</strong> on new or repaired scanners. <strong>Technologists</strong>, following the ACR CT Quality Control Manual, scan a water phantom daily for water CT number, standard deviation (noise) and artifacts, and complete a monthly visual checklist and display monitor check. Detector air calibrations are run on the manufacturer's schedule. The <strong>annual physicist survey</strong>, no more than 14 months apart, covers the rest: dosimetry, spatial resolution, low-contrast performance, CT number accuracy and uniformity, artifacts, beam width, table travel, localizer and alignment light accuracy, display calibration and participation in protocol review.</p>
+<p>The ACR CT phantom has four 4 cm modules: CT number accuracy (bone, polyethylene, water, acrylic, air) with slice-width ramps; low-contrast rods of 2–6 mm at 6 HU; a uniform module for noise and uniformity; and bar patterns of 4–12 lp/cm (criteria in <a class="xref" href="#x-phy24-t3">Table 53.2</a>).</p>
+
+<h3 id="s11-4-5">Dose monitoring and reporting</h3>
+<p>Scanners record CTDI<sub>vol</sub> and DLP per series on a dose page and in a DICOM radiation dose structured report. Dose-monitoring software collects them, flags exams outside each protocol's expected range and supports audits. The <strong>ACR Dose Index Registry</strong> compares a practice's protocols with national data.</p>
+<p><strong>Dose Check</strong> (NEMA XR 25) works before the scan. A <strong>notification value</strong> is a per-series CTDI<sub>vol</sub> or DLP that makes the operator confirm. AAPM suggests 80 mGy for adult head, 50 mGy for adult torso and 600 mGy for brain perfusion. An <strong>alert value</strong> applies to the cumulative CTDI<sub>vol</sub> at any location. The FDA-suggested 1000 mGy is about half the dose for transient erythema, and proceeding requires the operator's name, which is logged. Dose Check never blocks the scan or requires a physicist.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Since 2016 Medicare has cut payment for CT on scanners lacking NEMA XR 29 features (dose report, Dose Check, automatic exposure control, reference protocols). A CMS measure scoring CT exams for excessive dose or inadequate image quality remains voluntary in 2026.</p>
+
+<h3 id="s11-4-6">Accreditation and regulation</h3>
+<p>No federal rule limits CT patient dose. States register and inspect scanners, the FDA regulates manufacturers, Medicare requires accreditation for payment, and accrediting bodies set the practical standards. FDA standards include, for example, laser alignment within 5 mm of the scan plane and table increment accuracy within 1 mm.</p>
+<h4 id="s11-4-6-1">American College of Radiology</h4>
+<p>Since 2012, imaging centers and offices billing Medicare for CT under the physician fee schedule must be accredited by a CMS-approved body, most often the ACR (Lesson 26). ACR CT accreditation is renewed every three years. It reviews personnel qualifications, clinical and phantom images and dose measurements, and requires technologist QC and an annual physicist survey. Measured CTDI<sub>vol</sub> must be below a pass/fail value, and exceeding the lower <strong>reference value</strong> prompts physicist review but does not fail the unit (<a class="xref" href="#x-phy24-t3">Table 53.2</a>).</p>
+<figure class="tbl" id="x-phy24-t3"><figcaption><b class="cap-label">Table 53.2.</b> <span class="cap-title">ACR CT accreditation: dose and phantom criteria</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Item</th><th>Criterion</th></tr></thead>
+<tbody>
+<tr><td>Adult head CTDI<sub>vol</sub> (16 cm)</td><td>Reference 75 mGy; pass/fail 80 mGy</td></tr>
+<tr><td>Adult abdomen CTDI<sub>vol</sub> (32 cm)</td><td>Reference 25 mGy; pass/fail 30 mGy</td></tr>
+<tr><td>Pediatric head, 1 year (16 cm)</td><td>Reference 35 mGy; pass/fail 40 mGy</td></tr>
+<tr><td>Pediatric abdomen, 5 years</td><td>16 cm: 15 / 20 mGy; 32 cm: 7.5 / 10 mGy</td></tr>
+<tr><td>Water CT number</td><td>−7 to +7 HU</td></tr>
+<tr><td>Uniformity</td><td>Edges within ±5 HU of center</td></tr>
+<tr><td>Low-contrast CNR</td><td>Adult &gt; 1.0; pediatric head &gt; 0.7; pediatric abdomen &gt; 0.4</td></tr>
+<tr><td>Slice thickness</td><td>Within 1.5 mm of the stated value</td></tr>
+<tr><td>High-contrast (spatial) resolution, annual survey</td><td>≥ 6 lp/cm adult abdomen; ≥ 8 lp/cm high-resolution chest (sharp kernel)</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Older sources quote 5 and 6 lp/cm for the resolution criteria.</p></div>
+</figure>
+<h4 id="s11-4-6-2">The Joint Commission</h4>
+<p>Since July 2015, organizations accredited by The Joint Commission (TJC) must record CTDI<sub>vol</sub>, DLP or SSDE for every CT exam, review protocols with input from an interpreting radiologist, a medical physicist and the lead technologist, and review exams that exceed a protocol's expected dose range and compare them with external benchmarks. A physicist must evaluate each scanner at least annually and confirm that the measured CTDI<sub>vol</sub> is within 20% of the displayed value for the adult brain, adult abdomen, pediatric brain and pediatric abdomen protocols.</p>
+<p class="callout"><strong>What they ask.</strong> ACR reference levels are 75 mGy for adult head and 25 mGy for adult abdomen, with pass/fail values of 80 and 30, so a head protocol measuring 78 mGy passes and gets reviewed. Technologists scan the water phantom daily, and the physicist surveys annually. Dose Check notifies at 80 mGy for adult head and 50 mGy for adult torso and alerts at 1000 mGy cumulative.</p>
+</section>
+<section><h2 id="pl53-key">If you remember nothing else</h2>
+<ul>
+<li>CTDI<sub>w</sub> is ⅓ center + ⅔ periphery, CTDI<sub>vol</sub> is CTDI<sub>w</sub> divided by pitch, and DLP is CTDI<sub>vol</sub> × length.</li>
+<li>CTDI<sub>vol</sub> and DLP describe phantom output, not patient dose, and the 16 cm phantom reads about twice the 32 cm phantom.</li>
+<li>SSDE is f × CTDI<sub>vol</sub>(32 cm), with f about 2 at 16 cm and about 1 at 36 cm.</li>
+<li>E ≈ k × DLP, with k of 0.0021 for head, 0.014 for chest and 0.015 for abdomen–pelvis, and typical effective doses are 1–2, 5–7 and 8–14 mSv for those three exams.</li>
+<li>A DRL is the 75th percentile of facility medians and triggers protocol review; it is never a limit.</li>
+<li>ACR CTDI<sub>vol</sub> reference and pass/fail values are 75/80 mGy for adult head and 25/30 mGy for adult abdomen, and TJC wants measured CTDI<sub>vol</sub> within 20% of displayed.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl53-refs">Sources</h2>
+<ol>
+<li>Kalra MK, Sodickson AD, Mayo-Smith WW. CT radiation: key concepts for gentle and wise use. RadioGraphics 2015;35(6):1706–1721. doi:10.1148/rg.2015150118</li>
+<li>American Association of Physicists in Medicine. The measurement, reporting, and management of radiation dose in CT. AAPM Report No. 96. College Park, MD: AAPM; 2008. https://www.aapm.org/pubs/reports/RPT_96.pdf</li>
+<li>American Association of Physicists in Medicine. AAPM recommendations regarding notification and alert values for CT scanners: guidelines for use of the NEMA XR 25 CT dose-check standard, version 1.0. 27 April 2011. https://www.aapm.org/pubs/CTProtocols/documents/NotificationLevelsStatement.pdf</li>
+<li>ACR–SPR Practice Parameter for Imaging Pregnant or Potentially Pregnant Patients with Ionizing Radiation (revised 2023, Resolution 31). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=23</li>
+<li>American Association of Physicists in Medicine. Size-specific dose estimates (SSDE) in pediatric and adult body CT examinations. AAPM Report No. 204. College Park, MD: AAPM; 2011. https://www.aapm.org/pubs/reports/RPT_204.pdf</li>
+<li>American Association of Physicists in Medicine. Use of water equivalent diameter for calculating patient size and size-specific dose estimates (SSDE) in CT. AAPM Report No. 220. College Park, MD: AAPM; 2014. https://www.aapm.org/pubs/reports/RPT_220.pdf</li>
+<li>Verdun FR, Bochud F, Gudinchet F, Aroua A, Schnyder P, Meuli R. Radiation risk: what you should know to tell your patient. RadioGraphics 2008;28(7):1807–1816. doi:10.1148/rg.287085042</li>
+<li>ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-Ray Imaging (revised 2023, Resolution 22). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li>Kanal KM, Frush DP, Gingold E, et al. A decade of change in adult CT radiation doses: 2025 U.S. diagnostic reference levels. Radiology 2026;320(1). doi:10.1148/radiol.260322</li>
+<li>RadiologyInfo.org (ACR and RSNA). Radiation dose from x-ray and CT exams (reviewed 15 April 2025). https://www.radiologyinfo.org/en/info/safety-xray</li>
+<li>Nagayama Y, Oda S, Nakaura T, et al. Radiation dose reduction at pediatric CT: use of low tube voltage and iterative reconstruction. RadioGraphics 2018;38(5):1421–1440. doi:10.1148/rg.2018180041</li>
+<li>American College of Radiology. 2017 Computed Tomography Quality Control Manual. Reston, VA: ACR; 2017. Summary of required tests: Quality control: CT (rev. 3-21-2025), ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056188-quality-control-ct</li>
+<li>American College of Radiology. Overview of the CT phantom. ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000053945-overview-of-the-ct-phantom</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.33, Computed tomography (CT) equipment. https://www.ecfr.gov/current/title-21/section-1020.33</li>
+<li>Centers for Medicare &amp; Medicaid Services. Excessive radiation dose or inadequate image quality for diagnostic computed tomography in adults (CMS1206, outpatient). eCQI Resource Center, 2026. https://ecqi.healthit.gov/ecqm/hosp-outpt/2026/cms1206v3</li>
+<li>American College of Radiology. Radiation dosimetry: CT (rev. 6-4-2025). ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056198-radiation-dosimetry-ct</li>
+<li>American College of Radiology. Phantom testing: CT (rev. 11-9-2022) and CT phantom scoring (rev. 8-26-2024). ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056197-phantom-testing-ct</li>
+<li>The Joint Commission. Diagnostic imaging requirements (report on revised standards effective 1 July 2015). https://mriquestions.com/uploads/3/4/5/7/34572113/safety_tjc_ahc_diagimagingrpt_mk_20150806__2_.pdf</li>
+</ol></section>

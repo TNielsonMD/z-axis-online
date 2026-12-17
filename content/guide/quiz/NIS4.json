@@ -1,0 +1,1205 @@
+{
+  "slot": "NIS4",
+  "questions": [
+    {
+      "id": "NIS4-001",
+      "kind": "concept",
+      "topic": "MR Safety",
+      "stem": "Which component of an MRI scanner is housed in the helium-cooled cryogenic assembly?",
+      "options": [
+        "The x, y, and z gradient coils that produce dB/dt",
+        "The RF transmit coil that produces B1",
+        "The superconducting main coil that produces B0",
+        "The portable surface coil that receives the signal"
+      ],
+      "answer": 2,
+      "explain": "The guide states that the superconducting main coil sits in a helium-cooled cryogenic assembly. The gradient and RF transmit coils are in a separate non-cryogenic assembly cooled by chilled water. The surface receive coil is a portable coil placed on the patient, separate from the scanner.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "NIS4-002",
+      "kind": "regulation",
+      "topic": "MR Safety",
+      "stem": "A hospital is opening a new MRI suite. Which MR safety role assumes ultimate responsibility for the site’s operational MR safety and appoints the MRSOs and MRSEs?",
+      "options": [
+        "The MR safety officer (MRSO)",
+        "The MR Medical Director (MRMD)",
+        "The MR safety expert (MRSE)",
+        "The lead Level 2 MR technologist"
+      ],
+      "answer": 1,
+      "explain": "The MRMD, a designated physician, has ultimate responsibility for operational MR safety and safe execution of all MR exams. The MRMD also appoints MRSOs and MRSEs, maintains policies, and investigates adverse events. The MRSO (usually a technologist) makes sure policies are followed but does not hold ultimate responsibility.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "NIS4-003",
+      "kind": "scenario",
+      "topic": "MR Safety",
+      "stem": "A technologist needs advice on appropriate scanning conditions for a patient with an unusual implanted device. Which MR safety role is designated to provide expertise on the safe use of MR equipment and recommend scanning conditions for implanted devices?",
+      "options": [
+        "The MR safety expert (MRSE)",
+        "The MR safety officer (MRSO)",
+        "The MR Medical Director (MRMD)",
+        "A Level 1 MR staff member"
+      ],
+      "answer": 0,
+      "explain": "The MRSE, typically an MR physicist, is a resource for the MRMD and MRSOs. The MRSE gives expertise on the safe use of MR equipment and recommends scanning conditions for patients with implanted devices. The MRSO enforces policies, emergency procedures, and education but is not the designated technical expert.",
+      "ref": "s4-1"
+    },
+    {
+      "id": "NIS4-004",
+      "kind": "regulation",
+      "topic": "MR Zoning",
+      "stem": "Which statement correctly describes access to Zone III of an MRI suite?",
+      "options": [
+        "Open to screened visitors without supervision once they have changed into gowns",
+        "Restricted only while a scan is running and open between patients",
+        "Strictly restricted and supervised by MR personnel, with locks or passkey systems",
+        "Unrestricted, provided the 5 Gauss line is marked on the floor"
+      ],
+      "answer": 2,
+      "explain": "Zone III is a strictly controlled area near the scanner where unscreened people or ferromagnetic objects could interact with the magnetic field. Access must be strictly restricted and supervised by MR personnel, with physical restriction such as locks or passkey systems. The scanner control room is typically in Zone III.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-005",
+      "kind": "scenario",
+      "topic": "MR Zoning",
+      "stem": "During an MRI exam, a patient in the magnet room becomes unresponsive and pulseless. Which response follows the guide?",
+      "options": [
+        "The hospital code team brings its crash cart into Zone IV and resuscitates at the scanner",
+        "Staff initiate a quench first and begin CPR once the magnetic field has dropped",
+        "Start CPR while urgently moving the patient out of Zone IV, then secure the door",
+        "Staff keep the patient on the table in the bore and defibrillate there to avoid delay"
+      ],
+      "answer": 2,
+      "explain": "In a medical emergency, MR-trained and certified personnel should begin basic life support or CPR in Zone IV if required while urgently moving the patient to a magnetically safe location. Others can then help in a safe environment outside the scan room, and the Zone IV door is secured to prevent inadvertent entry. Bringing the code team and its equipment into Zone IV creates a projectile risk.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-006",
+      "kind": "regulation",
+      "topic": "MR Zoning",
+      "stem": "Which statement about Level 1 MR personnel is correct?",
+      "options": [
+        "They may independently supervise patients in Zone IV after a year of MR experience",
+        "Basic MR safety trained, but not independently responsible for others in Zone IV",
+        "They are trained in RF-induced heating and may operate the scanner alone",
+        "They are non-MR staff who must be rescreened each time they enter Zone III"
+      ],
+      "answer": 1,
+      "explain": "Level 1 personnel have passed the facility’s basic MR safety education so they are not a danger to themselves or others. They are not to be independently responsible for the safety of others in Zone IV. More extensive training, including RF-induced heating, defines Level 2 personnel, who can take that responsibility.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-007",
+      "kind": "scenario",
+      "topic": "MR Zoning",
+      "stem": "A Level 2 MR technologist is scheduled to cover the scanner alone on a night shift. According to the ACR Manual on MR Safety, what minimum staffing is required?",
+      "options": [
+        "An additional MR-trained person (Level 1 or Level 2) present in Zone III",
+        "A second Level 2 technologist inside Zone IV during every scan",
+        "No additional staff, because Level 2 personnel may work independently",
+        "An on-site radiologist present in Zone II for the entire shift"
+      ],
+      "answer": 0,
+      "explain": "The ACR Manual on MR Safety says a technologist should not work alone. There should always be at least one Level 2 technologist assisted by an additional MR-trained individual, either Level 1 or Level 2, present in Zone III. A Level 2 technologist can be responsible for others in Zone IV, but that does not mean working alone.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-008",
+      "kind": "concept",
+      "topic": "MR Safety",
+      "stem": "In the MR labeling conventions, what does a yellow triangle containing the letters “MR” indicate?",
+      "options": [
+        "MR Safe: contains no metal; nonconductive, nonmetallic, and nonmagnetic",
+        "MR Unsafe: must be kept outside the MR scanner room at all times",
+        "Ferromagnetic, but cleared for tethered use in Zone III",
+        "MR Conditional: may be used only under clearly specified conditions"
+      ],
+      "answer": 3,
+      "explain": "Figure 4.4 shows the yellow triangle as the MR Conditional label, for devices that may be used only under clearly specified conditions. The green square labels mean MR Safe (no metal; nonconductive, nonmetallic, nonmagnetic). The red circle-slash label means MR Unsafe, and those items must stay out of the scanner room.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-009",
+      "kind": "numbers",
+      "topic": "MR Safety",
+      "stem": "All MR sites should have a handheld magnet for ferromagnetic screening. What minimum strength does the guide specify?",
+      "options": [
+        "≥ 100 Gauss",
+        "≥ 500 Gauss",
+        "≥ 10,000 Gauss",
+        "≥ 1000 Gauss"
+      ],
+      "answer": 3,
+      "explain": "The guide states that all MR sites should have a handheld magnet of ≥ 1000 Gauss. Together with wall-mounted or handheld ferromagnetic detectors, it helps find unknown ferromagnetic objects concealed on a patient and some superficial implants such as pacemakers.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-010",
+      "kind": "scenario",
+      "topic": "MR Safety",
+      "stem": "A nurse plans to carry an oxygen cylinder slowly toward the scanner, reasoning that she will feel the magnetic pull build gradually and can stop in time. Why is this reasoning dangerous?",
+      "options": [
+        "Pull rises very steeply near the magnet, so it can be torn from her grasp suddenly",
+        "The pull is strongest at the Zone IV door and weakens as one approaches the bore",
+        "The pull rises linearly, but the cylinder’s mass makes it impossible to stop in time",
+        "The cylinder is attracted only while the scanner is actively acquiring images"
+      ],
+      "answer": 0,
+      "explain": "Magnetic attraction does NOT increase linearly toward the magnet. The spatial gradient field increases very steeply close to the magnet, so a person may feel very little pull and then, a short distance closer, have the object ripped from their grasp. This is why the ACR now recommends pocketless attire for staff who work in Zone IV daily. The static field is always on, not only during imaging.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-011",
+      "kind": "scenario",
+      "topic": "MR Safety",
+      "stem": "An intubated, unconscious trauma patient needs an urgent brain MRI, and no history can be obtained from the patient. Which screening approach does the guide recommend?",
+      "options": [
+        "Proceed, because a negative ferromagnetic detector screen is definitive on its own",
+        "Cancel, because MRI is contraindicated without a history from the patient himself",
+        "Proceed at 1.5T, because the lower field strength removes the projectile risk",
+        "Gather history from family, records, and prior imaging; examine for surgical scars"
+      ],
+      "answer": 3,
+      "explain": "When a patient cannot give a reliable history, screening information should be obtained from other sources such as family members, the medical record, and prior imaging. Trained MR personnel should do a physical exam for surgical scars that may need further evaluation. The urgency of the exam is weighed against the uncertainty of the screening, so the exam is not automatically cancelled. Detectors only add to screening and do not replace it.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-012",
+      "kind": "scenario",
+      "topic": "MR Safety",
+      "stem": "A welder scheduled for MRI reports a past eye injury from metal and is unsure whether any fragment remains. What is recommended before scanning?",
+      "options": [
+        "Proceeding at 1.5T rather than 3T without further evaluation",
+        "Screening with a wall-mounted ferromagnetic detector alone",
+        "Imaging such as orbital radiographs or thin-section head CT",
+        "Asking the patient to sign a waiver accepting the risk"
+      ],
+      "answer": 2,
+      "explain": "If there is a documented history of eye injury from metal and uncertainty about retained intraocular metal, imaging is recommended. This may be orbital X-rays or thin-section head CT. A lower field strength or a ferromagnetic detector does not reliably exclude a retained intraocular fragment.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-013",
+      "kind": "scenario",
+      "topic": "MR Safety",
+      "stem": "A site has long marked the 5 Gauss line around its scanner. The IEC has now moved the demarcation to the 9 Gauss line, and the ACR endorsed this change in 2024. What does the site need to do?",
+      "options": [
+        "Nothing more; the 9 Gauss line lies inside the 5 Gauss line, so the site is compliant",
+        "Move the marking farther out, because the 9 Gauss line lies outside the 5 Gauss line",
+        "Remove the markings, because the 9 Gauss line always stays inside the scan room",
+        "Re-mark the line, because cardiac devices are immune only up to 5 Gauss"
+      ],
+      "answer": 0,
+      "explain": "Cardiac implantable device makers must show immunity to static fields up to 10 Gauss, so the 5 Gauss line had a large margin. The 9 Gauss line is closer to the magnet (within the 5 Gauss line) and still leaves a 1 Gauss tolerance. Sites that followed the 5 Gauss recommendation are therefore already compliant. The line should still be marked, especially where it extends beyond the scan room walls.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-014",
+      "kind": "regulation",
+      "topic": "MR Safety",
+      "stem": "An outpatient asks to keep her athletic leggings and top on for a knee MRI. What does the ACR Committee on MR Safety now recommend?",
+      "options": [
+        "She may keep them on if a handheld magnet shows no attraction",
+        "All MR patients should change into MR safe gowns or scrubs",
+        "Only patients with visible metal on their clothing need to change",
+        "Clothing may stay on for extremity exams done outside the body coil"
+      ],
+      "answer": 1,
+      "explain": "The ACR Committee on MR Safety now recommends that all MR patients change into MR safe gowns or scrubs. This lowers the risk of unsafe items entering Zone IV and of burns from metallic fibers in clothing. Clothing next to the skin is a particular heating risk, and a magnet test will not detect nonferromagnetic conductive fibers.",
+      "ref": "s4-1-1"
+    },
+    {
+      "id": "NIS4-015",
+      "kind": "scenario",
+      "topic": "MR Implants",
+      "stem": "A patient with an intracranial aneurysm clip says she had an uneventful MRI at another hospital last year, but the clip model is unknown. What is the appropriate course?",
+      "options": [
+        "Do not scan until each clip’s manufacturer, model, type, and MR conditions are identified",
+        "Scan at the same field strength, since the earlier uneventful MRI shows the clip is conditional",
+        "Scan if a ferromagnetic detector held over the head does not alarm",
+        "Scan with the head outside the coil to reduce torque on the clip"
+      ],
+      "answer": 0,
+      "explain": "MRI should not be performed until the manufacturer, model, and type of each aneurysm clip are definitively identified, along with its MR safety conditions. A prior MRI without known complications is not enough to conclude that the clip is MR conditional. At least one death has occurred from rotation of an MR unsafe ferromagnetic aneurysm clip in the scanner.",
+      "ref": "s4-1-2"
+    },
+    {
+      "id": "NIS4-016",
+      "kind": "concept",
+      "topic": "MR Implants",
+      "stem": "How are metal-containing implants such as a nitinol stent or a titanium aneurysm clip classified for MRI?",
+      "options": [
+        "MR Conditional",
+        "MR Safe",
+        "MR Unsafe",
+        "Exempt from MR labeling"
+      ],
+      "answer": 0,
+      "explain": "All metal-containing implants are either MR unsafe (such as a ferromagnetic aneurysm clip) or MR conditional (such as a titanium aneurysm clip, a nitinol stent, or an MR conditional pacemaker system). They are never considered MR safe. MR Safe is reserved for items with no metal that are nonhazardous in all MR environments.",
+      "ref": "s4-1-2"
+    },
+    {
+      "id": "NIS4-017",
+      "kind": "regulation",
+      "topic": "MR Implants",
+      "stem": "A center scans patients whose cardiac implantable electronic devices are not labeled MR conditional, following Heart Rhythm Society and ACR guidelines. Which of the following is a required element?",
+      "options": [
+        "A defibrillator/monitor positioned inside Zone IV beside the magnet bore",
+        "No need to establish medical necessity once the patient has given consent",
+        "No change to device programming after the MRI is complete",
+        "A defibrillator/monitor with external pacing available outside Zone IV"
+      ],
+      "answer": 3,
+      "explain": "Required elements include an institutional protocol with a responsible MRMD and CIED MD, established medical necessity, ECG and pulse oximetry monitoring, and a defibrillator/monitor with external pacing available outside Zone IV. ACLS personnel must attend the exam, and the CIED must be reprogrammed appropriately after the MRI. Resuscitation equipment belongs outside Zone IV because of the projectile hazard.",
+      "ref": "s4-1-2"
+    },
+    {
+      "id": "NIS4-018",
+      "kind": "scenario",
+      "topic": "MR Implants",
+      "stem": "A patient with a spinal cord stimulator is referred for lumbar spine MRI. The implanted pulse generator model is documented, but the lead model is not. What should happen?",
+      "options": [
+        "Scan under the pulse generator’s MR conditions, since the leads do not change the risk",
+        "Turn the stimulator off and scan, since an inactive device is MR safe",
+        "Identify the make and model of every component, including the leads, before scanning",
+        "Scan with a receive-only coil to avoid heating the unidentified leads"
+      ],
+      "answer": 2,
+      "explain": "There must be precise identification of the make and model of each component of an implanted device system. For a spinal cord stimulator, this includes the implanted pulse generator and the leads. If the system is MR conditional, its conditions must be followed strictly. Turning a device off does not make a metal-containing implant MR safe.",
+      "ref": "s4-1-2"
+    },
+    {
+      "id": "NIS4-019",
+      "kind": "scenario",
+      "topic": "MR Safety",
+      "stem": "A patient in her first trimester is referred for a noncontrast MRI at 1.5T in normal operating mode. What does the guide recommend?",
+      "options": [
+        "No special consideration, though delaying the exam may be weighed",
+        "Defer all MRI until the second trimester to protect organogenesis",
+        "Scan only at 3T, since shorter scan times reduce fetal exposure",
+        "Obtain written consent citing a proven risk of fetal tissue heating"
+      ],
+      "answer": 0,
+      "explain": "MRI without gadolinium has not been shown to harm the developing fetus. No special consideration is recommended in pregnancy for noncontrast MRI up to 3T at normal operating mode. Because no risk can be completely eliminated, patients and clinicians should consider whether it is safe to delay the exam until the end of pregnancy.",
+      "ref": "s4-1-3"
+    },
+    {
+      "id": "NIS4-020",
+      "kind": "regulation",
+      "topic": "MR Safety",
+      "stem": "An MR technologist tells her supervisor that she is pregnant. What does the guide say about her work in the MRI environment?",
+      "options": [
+        "She must be reassigned away from MRI work for the first trimester",
+        "She may stay in Zone IV during scanning if she keeps out of the bore",
+        "She may work at all stages but should not stay in Zone IV during scanning",
+        "She may work in Zone III only after 20 weeks of gestation"
+      ],
+      "answer": 2,
+      "explain": "Pregnant healthcare workers may work in an MRI environment during all stages of pregnancy. They should not remain in Zone IV during data acquisition or scanning. There is no requirement to be reassigned in the first trimester.",
+      "ref": "s4-1-3"
+    },
+    {
+      "id": "NIS4-021",
+      "kind": "scenario",
+      "topic": "MR Burns",
+      "stem": "A large patient’s arms touch the inner surface of the bore. The technologist proposes tightly wedging a folded sheet between the skin and the bore. What is the best response?",
+      "options": [
+        "Accept the sheet, since any fabric layer prevents proximity burns",
+        "Use insulating pads to keep the skin at least 1 to 2 cm from the bore",
+        "Accept the sheet only if a receive-only surface coil is used",
+        "Remove all padding so the patient can report heating sooner"
+      ],
+      "answer": 1,
+      "explain": "The RF coil is closest to the patient, and contact with the bore can cause proximity burns. Insulating pads are needed to keep skin at least 1 to 2 centimeters from the scanner surface. A tightly wedged sheet does not keep this distance and is specifically recommended against in the ACR Manual on MR Safety.",
+      "ref": "s4-1-4"
+    },
+    {
+      "id": "NIS4-022",
+      "kind": "concept",
+      "topic": "MR Burns",
+      "stem": "Why can a small area of skin-to-skin contact between a patient’s inner thighs cause an RF burn during MRI?",
+      "options": [
+        "A closed loop concentrates induced current at the small contact, heating tissue",
+        "The contact traps heat from the gradient coils, which run hotter than the RF coil",
+        "The static field drives a constant direct current across the contact point",
+        "Moist skin raises the whole-body specific absorption rate above limits"
+      ],
+      "answer": 0,
+      "explain": "RF fields can induce currents in the body, especially when a closed loop forms, as with skin-to-skin contact at the inner thighs. When the contact area is small, the concentrated current density and resistive heating can cause burns. Padding, including commercial pads with notches that keep the thighs apart, prevents this. Burns in MRI are mainly due to RF fields, not the static or gradient fields.",
+      "ref": "s4-1-4"
+    },
+    {
+      "id": "NIS4-023",
+      "kind": "management",
+      "topic": "MR Burns",
+      "stem": "Before an MRI, a nurse removes a patient’s foil-backed clonidine transdermal patch. What additional step is most important?",
+      "options": [
+        "Put a cold pack on the patch site throughout the scan",
+        "Reapply the same patch over the gown during scanning",
+        "Communicate clearly so the medication is replaced after the MRI",
+        "Document the removal; replacement is unneeded for short scans"
+      ],
+      "answer": 2,
+      "explain": "Foil-backed medication patches can heat in the RF field, so they are removed. When patches are removed, there must be a clear line of communication so the medication is replaced after the MRI, particularly for critical medications such as clonidine. Putting a metal-backed patch back on during the scan would bring back the burn risk.",
+      "ref": "s4-1-4"
+    },
+    {
+      "id": "NIS4-024",
+      "kind": "scenario",
+      "topic": "MR Quench",
+      "stem": "An MRI aide is pinned against the magnet by a ferromagnetic gurney and cannot be freed. What must be done to eliminate the magnetic field?",
+      "options": [
+        "Switch off the scanner at the main electrical power panel",
+        "Stop the pulse sequence at the operator console",
+        "Shut off the chilled-water supply so the magnet warms slowly",
+        "Initiate an emergency magnet shutoff (quench)"
+      ],
+      "answer": 3,
+      "explain": "When the magnetic field poses an immediate risk to life or health, such as a person pinned by a ferromagnetic gurney, the field must be eliminated with an emergency magnet shutoff. The superconducting main coil is always on and cannot simply be switched off. A quench, in which the coil abruptly loses superconductivity, is the only way to turn off the main field.",
+      "ref": "s4-1-5"
+    },
+    {
+      "id": "NIS4-025",
+      "kind": "numbers",
+      "topic": "MR Quench",
+      "stem": "During a quench, liquid helium boils violently into gas. By approximately what factor does its volume expand?",
+      "options": [
+        "76",
+        "760",
+        "160",
+        "7,600"
+      ],
+      "answer": 1,
+      "explain": "In normal operation the coils sit in about 1500 to 2000 L of liquid helium at approximately −269°C (4 K). During a quench, rising coil temperature causes a self-reinforcing loss of superconductivity, and the helium boils into gas, expanding its volume by a factor of approximately 760. A dedicated quench pipe vents this gas to the outside atmosphere.",
+      "ref": "s4-1-5"
+    },
+    {
+      "id": "NIS4-026",
+      "kind": "scenario",
+      "topic": "MR Quench",
+      "stem": "A quench occurs, the vent pipe is obstructed, and a dense fog fills the magnet room. What should emergency procedures call for?",
+      "options": [
+        "Immediate evacuation of Zone IV",
+        "Staying low near the floor until the fog clears",
+        "Closing the door with staff inside to contain the gas",
+        "Pressing the quench button again to restart venting"
+      ],
+      "answer": 0,
+      "explain": "If the quench pipe fails, helium can be released into Zone IV. It rapidly displaces oxygen, particularly near the floor, causing a risk of hypoxia and asphyxiation, and the cold gas causes dense fog that limits visibility. Emergency procedures should always include immediate evacuation of Zone IV. Inward-swinging doors can also trap people through positive pressure, which is why many installations include pressure-equalization mechanisms.",
+      "ref": "s4-1-5"
+    },
+    {
+      "id": "NIS4-027",
+      "kind": "concept",
+      "topic": "Iodinated Contrast",
+      "stem": "Which property distinguishes ionic from nonionic iodinated contrast media?",
+      "options": [
+        "Ionic agents contain two benzene rings; nonionic agents contain only one",
+        "Ionic agents dissociate into two particles in solution; nonionic agents do not",
+        "Ionic agents are water-insoluble, like Lipiodol; nonionic agents are soluble",
+        "Nonionic agents need sodium or meglumine cations to dissolve in water"
+      ],
+      "answer": 1,
+      "explain": "Ionic media dissociate into two particles: an anion containing the tri-iodinated benzene ring and a cation of sodium or meglumine. Nonionic media are hydrophilic, do not need cations to be water soluble, and do not dissociate. The number of benzene rings defines monomers versus dimers, not ionicity.",
+      "ref": "s4-2-1-types"
+    },
+    {
+      "id": "NIS4-028",
+      "kind": "numbers",
+      "topic": "Iodinated Contrast",
+      "stem": "At standard iodine concentrations, approximately what is the osmolality of a nonionic monomeric contrast agent relative to serum?",
+      "options": [
+        "About four times that of serum",
+        "Similar to that of serum",
+        "About twice that of serum",
+        "About eight times that of serum"
+      ],
+      "answer": 2,
+      "explain": "Ionic monomers (high-osmolality media) are roughly four times the osmolality of serum. Nonionic monomers have about half that, or roughly twice serum. Nonionic dimers have similar osmolality to plasma and are called iso-osmolality media.",
+      "ref": "s4-2-1-types"
+    },
+    {
+      "id": "NIS4-029",
+      "kind": "pitfall",
+      "topic": "Contrast Reactions",
+      "stem": "A patient who has never received contrast develops hives minutes after her first iodinated contrast injection. The referring clinician says a reaction is impossible without prior sensitization. Which statement is correct?",
+      "options": [
+        "The reaction must be physiologic, since allergic-like reactions need prior exposure",
+        "Most allergic-like reactions are not IgE-mediated, so prior exposure is not required",
+        "It is a true IgE allergy, so an earlier unrecognized exposure must have occurred",
+        "Hives are dose related and reflect a direct toxic effect of contrast"
+      ],
+      "answer": 1,
+      "explain": "In most patients, allergic-like contrast reactions, especially mild or moderate ones, do not involve the antigen-IgE antibody response of true allergies. Prior sensitization is therefore not required, and these reactions can occur after any volume. Physiologic reactions, by contrast, are dose related and reflect direct toxic effects.",
+      "ref": "s4-2-1-adverse"
+    },
+    {
+      "id": "NIS4-030",
+      "kind": "scenario",
+      "topic": "Contrast Reactions",
+      "stem": "After IV iodinated contrast, a patient develops diffuse hives and facial edema without dyspnea. Vital signs are stable. How is this reaction classified?",
+      "options": [
+        "Moderate allergic-like",
+        "Mild allergic-like",
+        "Severe allergic-like",
+        "Moderate physiologic"
+      ],
+      "answer": 0,
+      "explain": "Diffuse hives, diffuse erythema with stable vital signs, facial edema without dyspnea, and wheezing with mild or no hypoxia are moderate allergic-like reactions. Mild allergic-like reactions are limited, such as a few hives or limited cutaneous edema. Facial edema becomes severe when it comes with dyspnea.",
+      "ref": "s4-2-1-adverse"
+    },
+    {
+      "id": "NIS4-031",
+      "kind": "scenario",
+      "topic": "Contrast Reactions",
+      "stem": "Shortly after a contrast-enhanced CT, a patient becomes pale, bradycardic, and hypotensive. The vasovagal reaction does not respond to treatment. How is this reaction classified?",
+      "options": [
+        "Severe physiologic",
+        "Moderate physiologic",
+        "Severe allergic-like",
+        "Mild physiologic"
+      ],
+      "answer": 0,
+      "explain": "A vasovagal reaction resistant to treatment is a severe physiologic reaction. A vasovagal reaction that needs and responds to treatment is moderate, and one that resolves on its own is mild. Severe allergic-like hypotension usually comes with tachycardia rather than bradycardia.",
+      "ref": "s4-2-1-adverse"
+    },
+    {
+      "id": "NIS4-032",
+      "kind": "numbers",
+      "topic": "Contrast Reactions",
+      "stem": "Severe, life-threatening allergic-like reactions to iodinated contrast are estimated to occur in what proportion of injected patients?",
+      "options": [
+        "0.6% to 1%",
+        "0.01% to 0.04%",
+        "Up to 3%",
+        "0.1% to 1.2%"
+      ],
+      "answer": 1,
+      "explain": "The guide estimates the incidence of severe life-threatening allergic-like reactions at 0.01% to 0.04% of injected patients. Allergic-like reactions of any severity occur in < 1% (0.6% in one recent series of low-osmolality media), and adverse reactions of any type have been reported in up to 3% with nonionic contrast.",
+      "ref": "s4-2-1-adverse"
+    },
+    {
+      "id": "NIS4-033",
+      "kind": "numbers",
+      "topic": "Contrast Reactions",
+      "stem": "A patient had a prior allergic-like reaction to iodinated contrast. Compared with the general population, approximately how much higher is her risk of another allergic-like reaction to iodinated contrast?",
+      "options": [
+        "About two to three times",
+        "About ten times",
+        "About one and a half times",
+        "About five times"
+      ],
+      "answer": 3,
+      "explain": "Patients with a prior allergic-like reaction to the same class of contrast media are believed to have approximately five times the risk of the general population. Patients with other allergies or asthma are about two to three times as likely to react, which is the most tempting wrong answer.",
+      "ref": "s4-2-1-risk-factors"
+    },
+    {
+      "id": "NIS4-034",
+      "kind": "pitfall",
+      "topic": "Contrast Reactions",
+      "stem": "Before a contrast-enhanced CT, a patient reports a severe shellfish allergy. How does this affect her risk of an allergic-like reaction to iodinated contrast?",
+      "options": [
+        "It raises her risk about fivefold, like a prior contrast reaction",
+        "It makes iodinated contrast absolutely contraindicated",
+        "It shows iodine sensitization that requires premedication",
+        "It raises her risk no more than any other allergy does"
+      ],
+      "answer": 3,
+      "explain": "Allergies to shellfish or other iodine-containing products such as povidone-iodine are not believed to increase the risk of an allergic-like contrast reaction beyond that of other allergies. The roughly fivefold increase applies to a prior allergic-like reaction to the same class of contrast media. The ACR does not recommend routine premedication for allergies to substances other than contrast media.",
+      "ref": "s4-2-1-risk-factors"
+    },
+    {
+      "id": "NIS4-035",
+      "kind": "numbers",
+      "topic": "Iodinated Contrast",
+      "stem": "A patient with hyperthyroidism had a contrast-enhanced CT and is now being considered for radioactive iodine therapy. What washout period after iodinated contrast is suggested?",
+      "options": [
+        "6 weeks",
+        "48 hours",
+        "3 to 4 weeks",
+        "12 weeks"
+      ],
+      "answer": 2,
+      "explain": "Iodinated contrast can interfere with uptake of the therapeutic or diagnostic radioiodine dose. The suggested washout periods are 3 to 4 weeks for patients with hyperthyroidism and 6 weeks for patients with hypothyroidism.",
+      "ref": "s4-2-1-risk-factors"
+    },
+    {
+      "id": "NIS4-036",
+      "kind": "scenario",
+      "topic": "Premedication",
+      "stem": "A patient had a moderate allergic-like reaction to gadolinium-based contrast last year and now needs a contrast-enhanced CT. Per the ACR, what is appropriate regarding premedication?",
+      "options": [
+        "Premedicate, because a gadolinium reaction raises iodinated risk about fivefold",
+        "No routine premedication, because the prior reaction was to a different class",
+        "Avoid iodinated contrast entirely and substitute MRI",
+        "Give the rapid IV hydrocortisone regimen before the CT"
+      ],
+      "answer": 1,
+      "explain": "The ACR does NOT recommend routine premedication for patients whose allergic-like reaction was to another class of contrast media, such as iodinated contrast after a reaction to gadolinium-based contrast. A prior GBCM reaction is not believed to raise iodinated contrast risk beyond that of other allergies. The fivefold risk applies only to a reaction to the same class.",
+      "ref": "s4-2-1-premedication"
+    },
+    {
+      "id": "NIS4-037",
+      "kind": "regulation",
+      "topic": "Premedication",
+      "stem": "According to the ACR Manual on Contrast Media (2024), which patient should be considered for premedication before iodinated contrast?",
+      "options": [
+        "A patient with severe asthma but no prior reaction to any contrast",
+        "A patient with multiple food, drug, and latex allergies",
+        "A patient taking metformin with normal renal function",
+        "A patient with a prior unknown-type reaction to iodinated contrast"
+      ],
+      "answer": 3,
+      "explain": "The ACR suggests considering premedication only for patients with a prior allergic-like or unknown-type reaction to the same class of contrast media to be given. It does NOT recommend routine premedication for asthma or for allergies to substances other than contrast media. Metformin has nothing to do with allergic-like risk.",
+      "ref": "s4-2-1-premedication"
+    },
+    {
+      "id": "NIS4-038",
+      "kind": "concept",
+      "topic": "Premedication",
+      "stem": "What is the only proven benefit of corticosteroid premedication before contrast administration?",
+      "options": [
+        "A reduction in severe and life-threatening reactions",
+        "Elimination of breakthrough reactions",
+        "A reduction in the number of mild reactions",
+        "A reduction in contrast-induced acute kidney injury"
+      ],
+      "answer": 2,
+      "explain": "The only proven benefit of corticosteroid premedication is fewer mild reactions. The studies did not include enough moderate, severe, or life-threatening reactions to show a significant effect on them, although a positive effect is usually assumed. Premedication reduces but does not eliminate reactions.",
+      "ref": "s4-2-1-premedication"
+    },
+    {
+      "id": "NIS4-039",
+      "kind": "numbers",
+      "topic": "Premedication",
+      "stem": "Which of the following is a common adult oral premedication regimen described in the guide?",
+      "options": [
+        "Methylprednisolone 32 mg orally 2 and 1 hours before contrast",
+        "Prednisone 50 mg orally as a single dose 1 hour before contrast",
+        "Hydrocortisone 200 mg orally 13, 7, and 1 hours before contrast",
+        "Methylprednisolone 32 mg orally 12 and 2 hours before contrast"
+      ],
+      "answer": 3,
+      "explain": "One common adult regimen is methylprednisolone 32 mg orally 12 and 2 hours before injection. The other is prednisone 50 mg orally 13, 7, and 1 hours before, plus diphenhydramine 50 mg 1 hour before. Accepted preps start the first steroid dose 12 to 13 hours ahead, and 1- or 2-hour oral regimens have been shown to be ineffective.",
+      "ref": "s4-2-1-premedication-regimens"
+    },
+    {
+      "id": "NIS4-040",
+      "kind": "management",
+      "topic": "Premedication",
+      "stem": "An emergency department patient with a prior moderate allergic-like reaction to iodinated contrast needs a contrast-enhanced CT within a few hours. Which premedication approach does the guide describe?",
+      "options": [
+        "Prednisone 50 mg orally 13, 7, and 1 hours before, delaying the CT overnight",
+        "Methylprednisolone 32 mg orally 12 and 2 hours before, delaying the CT",
+        "Diphenhydramine 50 mg alone, because steroids are not used in urgent settings",
+        "Hydrocortisone 200 mg IV every 4 hours plus diphenhydramine 50 mg 1 hour before"
+      ],
+      "answer": 3,
+      "explain": "When waiting 12 or more hours could seriously harm the patient, the ACR suggests a rapid regimen for inpatients and Emergency Room patients. A common rapid prep is hydrocortisone 200 mg IV every 4 hours until the study, preferably after at least two doses, plus diphenhydramine 50 mg 1 hour before contrast. The 12- to 13-hour oral regimens would cause the delay the rapid prep is meant to avoid.",
+      "ref": "s4-2-1-premedication-regimens"
+    },
+    {
+      "id": "NIS4-041",
+      "kind": "pitfall",
+      "topic": "Premedication",
+      "stem": "A resident proposes giving a single dose of oral prednisone 1 hour before contrast to a high-risk outpatient as premedication. What does the evidence show?",
+      "options": [
+        "A 1- or 2-hour oral regimen has been proven ineffective",
+        "It works as well as a 13-hour regimen when diphenhydramine is added",
+        "It is the preferred regimen for outpatients without time pressure",
+        "It prevents severe reactions but not mild ones"
+      ],
+      "answer": 0,
+      "explain": "A 12- or 13-hour oral regimen has been proven effective, and a 1- or 2-hour oral regimen has been proven ineffective. The exact minimum effective time is not known. For urgent cases the guide describes an IV hydrocortisone rapid prep instead.",
+      "ref": "s4-2-1-premedication-regimens"
+    },
+    {
+      "id": "NIS4-042",
+      "kind": "concept",
+      "topic": "Premedication",
+      "stem": "What does the guide identify as probably the greatest risk of corticosteroid premedication to patient health?",
+      "options": [
+        "Clinically significant hyperglycemia from the steroid doses",
+        "Steroid psychosis after a short corticosteroid burst",
+        "Exacerbation of peptic ulcer disease and infection",
+        "The delay it causes in performing the imaging study"
+      ],
+      "answer": 3,
+      "explain": "The greatest risk is probably the delay in imaging, which can delay diagnosis, increase cost, and expose inpatients to hospital-acquired infections for longer. Transient hyperglycemia is usually mild and rarely clinically significant. Steroid psychosis, peptic ulcer exacerbation, infection, and tumor lysis have been reported but are very rare.",
+      "ref": "s4-2-1-premedication-regimens"
+    },
+    {
+      "id": "NIS4-043",
+      "kind": "numbers",
+      "topic": "Premedication",
+      "stem": "When a breakthrough reaction occurs despite premedication, approximately how often is it of similar severity to the patient’s initial reaction?",
+      "options": [
+        "About 50% of the time",
+        "About 10% of the time",
+        "About 80% of the time",
+        "About 95% of the time"
+      ],
+      "answer": 2,
+      "explain": "Breakthrough reactions are of similar severity to the initial reaction about 80% of the time, less severe about 10% of the time, and more severe about 10% of the time. They occur in a small number of high-risk patients even with an accepted regimen.",
+      "ref": "s4-2-1-breakthrough"
+    },
+    {
+      "id": "NIS4-044",
+      "kind": "scenario",
+      "topic": "Premedication",
+      "stem": "A patient had a mild breakthrough reaction to iodinated contrast despite a 13-hour prednisone regimen. Two years later, a contrast-enhanced CT is clinically required. What is appropriate?",
+      "options": [
+        "Do not reinject, because iodinated contrast is now absolutely contraindicated",
+        "Reinject without premedication, because it failed the first time",
+        "Reinject only after the rapid IV regimen, which prevents breakthrough",
+        "Premedicate again and reinject; any repeat reaction will most likely be mild"
+      ],
+      "answer": 3,
+      "explain": "A patient with a breakthrough reaction can be premedicated again and reinjected if clinically needed. Many will not react again. If they do, the reaction will most likely be the same severity as the previous breakthrough reaction, which here was mild. No regimen eliminates breakthrough reactions.",
+      "ref": "s4-2-1-breakthrough"
+    },
+    {
+      "id": "NIS4-045",
+      "kind": "concept",
+      "topic": "Kidney Injury",
+      "stem": "Which statement correctly distinguishes contrast-induced AKI (CI-AKI) from contrast-associated AKI (CA-AKI)?",
+      "options": [
+        "CA-AKI is the subset of CI-AKI that appears within 48 hours",
+        "CI-AKI is the subset of CA-AKI in which contrast is proven to be the cause",
+        "CI-AKI follows IV injection, whereas CA-AKI follows intra-arterial injection",
+        "The two terms are synonyms and can be used interchangeably"
+      ],
+      "answer": 1,
+      "explain": "CA-AKI is any sudden deterioration in renal function after intravascular iodinated contrast, whether or not contrast caused it; it is a correlative diagnosis. CI-AKI is the subset in which contrast is proven or known to be the cause. CI-AKI is largely a statistical concept, because individual cases usually cannot be attributed to contrast.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-046",
+      "kind": "pitfall",
+      "topic": "Kidney Injury",
+      "stem": "Older literature suggested that contrast-induced AKI was common. What is the main reason those estimates were inflated?",
+      "options": [
+        "They measured eGFR rather than serum creatinine to define kidney injury",
+        "Most lacked control groups without contrast, and many studied arteriography",
+        "They studied only iso-osmolality agents given by intra-arterial injection",
+        "They excluded patients with severe CKD, who are at highest risk"
+      ],
+      "answer": 1,
+      "explain": "Most earlier studies did not include control groups of patients who did not receive contrast, so CI-AKI could not be separated from CA-AKI, and all CA-AKI was counted as CI-AKI. Many studied arteriography, which adds risks such as atheroemboli and exposes the kidneys to more concentrated contrast. Large propensity-adjusted controlled studies now show that true CI-AKI is much less common.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-047",
+      "kind": "scenario",
+      "topic": "Kidney Injury",
+      "stem": "A stable outpatient with an eGFR of 38 mL/min/1.73 m² and no acute kidney injury needs a contrast-enhanced CT. What does the guide advise?",
+      "options": [
+        "No special precautions; use the lowest diagnostic contrast dose",
+        "Required IV volume expansion before and after the contrast injection",
+        "Avoiding contrast and performing an unenhanced CT instead",
+        "Oral N-acetylcysteine given before and after the scan"
+      ],
+      "answer": 0,
+      "explain": "CI-AKI is very unlikely with an eGFR of 45 or higher and questionable between 30 and 45 mL/min/1.73 m². Special precautions for IV iodinated contrast are advised only for severe CKD (eGFR < 30) or AKI. The guide advises always using the lowest dose needed for a diagnostic exam. N-acetylcysteine has been discredited.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-048",
+      "kind": "numbers",
+      "topic": "Kidney Injury",
+      "stem": "Two days after a contrast-enhanced CT, a patient’s serum creatinine has risen from 0.9 to 1.2 mg/dL; urine output is normal. By KDIGO criteria, how should this be classified?",
+      "options": [
+        "Not AKI, because the rise is less than 50% above baseline",
+        "Not AKI, unless urine output falls below 0.5 mL/kg/h",
+        "AKI, because the absolute rise is at least 0.3 mg/dL",
+        "AKI only if contrast is proven to be the cause"
+      ],
+      "answer": 2,
+      "explain": "KDIGO defines AKI, regardless of cause, as an absolute creatinine rise of at least 0.3 mg/dL, a rise of at least 50% (1.5-fold above baseline), or urine output reduced to 0.5 mL/kg/h for at least 6 hours. Any one criterion is enough. Here the absolute rise is 0.3 mg/dL, even though the percentage rise is only about 33%.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-049",
+      "kind": "numbers",
+      "topic": "Kidney Injury",
+      "stem": "What is the usual clinical course of serum creatinine in contrast-associated AKI?",
+      "options": [
+        "Rises within 24 hours, peaks near day 4, back to baseline by 7 to 10 days",
+        "Rises after 72 hours, peaks at 2 weeks, and often stays elevated",
+        "Rises within 6 hours, peaks at 24 hours, and normalizes by day 3",
+        "Rises within 48 hours and usually progresses to permanent dysfunction"
+      ],
+      "answer": 0,
+      "explain": "In CA-AKI (including CI-AKI), serum creatinine usually starts rising within 24 hours, peaks at about 4 days, and returns to baseline by 7 to 10 days. Most patients are not oliguric. It is extremely rare for IV iodinated contrast to cause permanent renal dysfunction.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-050",
+      "kind": "scenario",
+      "topic": "Kidney Injury",
+      "stem": "A patient with end-stage renal disease on chronic hemodialysis needs a contrast-enhanced CT. His next dialysis session is in 2 days. What does the guide say about timing dialysis?",
+      "options": [
+        "Dialysis need not be timed immediately before or after the contrast",
+        "Dialysis must follow within 1 hour to remove the contrast",
+        "Contrast is contraindicated in patients on chronic hemodialysis",
+        "Dialysis must be done immediately before the contrast injection"
+      ],
+      "answer": 0,
+      "explain": "Iodinated contrast has no significant toxicity if retained in the body, so chronic hemodialysis does not need to be timed right before or after the injection. Many nephrologists agree to contrast when it is needed. The main cautions are a theoretical loss of residual urine output and possible fluid overload if fluid status is brittle.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-051",
+      "kind": "numbers",
+      "topic": "Kidney Injury",
+      "stem": "A stable outpatient with diabetes and hypertension is scheduled for a contrast-enhanced CT. Her most recent serum creatinine was drawn 3 weeks ago. Is this value adequate for renal screening?",
+      "options": [
+        "Yes; for a stable at-risk patient, a value within 30 days suffices",
+        "No; a value obtained within 24 hours of the scan is required",
+        "No; a value obtained within 7 days of the scan is required",
+        "Not applicable; screening is indicated only for dialysis patients"
+      ],
+      "answer": 0,
+      "explain": "Suggested indications for checking creatinine include a history of renal disease, hypertension, and diabetes mellitus. If a potentially at-risk patient is stable, a creatinine value within 30 days of contrast administration is generally considered sufficient.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-052",
+      "kind": "management",
+      "topic": "Kidney Injury",
+      "stem": "An inpatient with an eGFR of 24 mL/min/1.73 m² needs a contrast-enhanced CT that cannot be replaced by another test. Which prophylactic measure is most widely accepted?",
+      "options": [
+        "Oral N-acetylcysteine given before and after the contrast",
+        "IV furosemide after the contrast injection to speed excretion",
+        "IV sodium bicarbonate, which has proven superior to saline",
+        "IV volume expansion with isotonic fluid such as 0.9% saline"
+      ],
+      "answer": 3,
+      "explain": "The most widely accepted strategy for at-risk patients (AKI or eGFR < 30) is IV volume expansion with isotonic fluids such as 0.9% saline or Lactated Ringer’s. An example is 100 mL/h for 6 to 12 hours before and 4 to 12 hours after contrast. Sodium bicarbonate has not been shown to be more effective, and N-acetylcysteine, mannitol, furosemide, and theophylline have been discredited.",
+      "ref": "s4-2-1-aki"
+    },
+    {
+      "id": "NIS4-053",
+      "kind": "management",
+      "topic": "Metformin",
+      "stem": "A diabetic patient taking metformin has an eGFR of 65 mL/min/1.73 m² and no AKI. She is having a contrast-enhanced CT. What should be done about her metformin?",
+      "options": [
+        "Withhold it for 48 hours after contrast, then recheck renal function",
+        "No precautions are needed; metformin can be continued",
+        "Withhold it for 48 hours before the scan",
+        "Stop it permanently after any iodinated contrast exposure"
+      ],
+      "answer": 1,
+      "explain": "There is no direct interaction between iodinated contrast and metformin. The ACR Committee on Drugs and Contrast Media recommends no precautions unless the patient has eGFR < 30, has AKI, or is having arterial catheterization with a risk of renal artery emboli. Only in those cases is metformin withheld for 48 hours after contrast.",
+      "ref": "s4-2-1-metformin"
+    },
+    {
+      "id": "NIS4-054",
+      "kind": "regulation",
+      "topic": "Metformin",
+      "stem": "A patient on metformin with normal baseline renal function is having arterial catheterization with a risk of emboli to the renal arteries. What does the ACR recommend?",
+      "options": [
+        "Continue metformin, because contrast and metformin do not directly interact",
+        "Withhold metformin 12 hours before and resume right after the procedure",
+        "Withhold for 48 hours after contrast; restart once renal function is acceptable",
+        "Withhold metformin for 7 days after contrast, regardless of renal function"
+      ],
+      "answer": 2,
+      "explain": "When the patient has eGFR < 30, has AKI, or is having arterial catheterization with renal emboli risk, metformin should be withheld for 48 hours after contrast. It is restarted only if renal function is reassessed and found acceptable. Metformin is not a risk factor for CI-AKI, but a patient who develops renal failure while taking it is at risk of lactic acidosis.",
+      "ref": "s4-2-1-metformin"
+    },
+    {
+      "id": "NIS4-055",
+      "kind": "scenario",
+      "topic": "Pregnancy & Lactation",
+      "stem": "A breastfeeding mother asks whether she must stop nursing after a contrast-enhanced CT. What is the best counsel?",
+      "options": [
+        "She must pump and discard all breast milk for 48 hours after the scan",
+        "No precautions needed; if worried, pause 12 to 24 hours and pump and discard",
+        "She must stop nursing for 1 week because of the infant thyroid risk",
+        "She should have a gadolinium-enhanced MRI instead of the CT"
+      ],
+      "answer": 1,
+      "explain": "Only 1% of the maternal contrast dose enters breast milk, and only 1% of that is absorbed by the infant, which is less than 1% of a permitted infant dose. There is no evidence of harm, and it is generally accepted that no precautions are needed. The mother should be told that data are limited; if concerned, she can abstain for 12 to 24 hours and pump and discard.",
+      "ref": "s4-2-1-breastfeeding"
+    },
+    {
+      "id": "NIS4-056",
+      "kind": "regulation",
+      "topic": "Iodinated Contrast",
+      "stem": "For children under age 3 who receive intravascular iodinated contrast media, what is the FDA’s current recommendation on thyroid function monitoring?",
+      "options": [
+        "Routine thyroid testing for every child within 3 weeks of exposure",
+        "No monitoring at all, a position endorsed by the ACR committee",
+        "Monitoring only after injection of iso-osmolality agents",
+        "Individualized assessment of risk factors such as prematurity"
+      ],
+      "answer": 3,
+      "explain": "The FDA now recommends that decisions to monitor thyroid function in children under 3 be based on an individualized assessment. Risk factors include prematurity, very low birth weight, and other conditions that could affect thyroid function. These guidelines remain controversial and have not been endorsed by the ACR Committee on Drugs and Contrast Media.",
+      "ref": "s4-2-1-children"
+    },
+    {
+      "id": "NIS4-057",
+      "kind": "management",
+      "topic": "Extravasation",
+      "stem": "A patient has a contrast extravasation in the forearm during CT, with mild swelling and stable discomfort. Which management is recommended?",
+      "options": [
+        "Aspirate the extravasated contrast back through the catheter",
+        "Inject hyaluronidase into the site to speed dispersion",
+        "Inject corticosteroids around the site to limit inflammation",
+        "Elevate the arm above heart level; apply cold or warm compresses"
+      ],
+      "answer": 3,
+      "explain": "Little can be done once extravasation occurs. Elevating the extremity above the heart lowers capillary hydrostatic pressure and may help resorption, and cold or warm compresses can be applied. Attempted aspiration and injection of medications such as corticosteroids or hyaluronidase are ineffective.",
+      "ref": "s4-2-1-extravasation"
+    },
+    {
+      "id": "NIS4-058",
+      "kind": "concept",
+      "topic": "Extravasation",
+      "stem": "After a contrast extravasation, which finding is generally the earliest and most reliable sign of a severe injury?",
+      "options": [
+        "Mild erythema at the injection site",
+        "Severe or progressive pain",
+        "Stinging felt at the moment of injection",
+        "Swelling that stays stable over several hours"
+      ],
+      "answer": 1,
+      "explain": "In general, the earliest and most reliable sign of a severe extravasation injury is severe or progressive pain. Other signs that call for prompt surgical consultation are progressive swelling, decreased range of motion, decreased capillary refill, change in sensation or paresthesia, and skin ulceration or blistering. Stinging, mild erythema, and stable swelling are common and usually resolve.",
+      "ref": "s4-2-1-extravasation"
+    },
+    {
+      "id": "NIS4-059",
+      "kind": "scenario",
+      "topic": "Extravasation",
+      "stem": "A 150 mL contrast extravasation occurs in the upper arm. The tissues are soft, capillary refill and sensation are normal, and the discomfort is mild and stable. A colleague insists surgical consultation is mandatory because of the volume. Which statement is correct?",
+      "options": [
+        "Consultation is mandatory for any extravasation larger than 100 mL in volume",
+        "Consultation is mandatory for any extravasation above 50 mL in an extremity",
+        "No volume threshold mandates it; monitor and give clear discharge instructions",
+        "Consultation is needed only if injected hyaluronidase fails to reduce swelling"
+      ],
+      "answer": 2,
+      "explain": "The guide states there is no extravasation volume above which surgical consultation is mandatory. Even large-volume extravasations most often resolve without harm. Consultation is driven by concern for compartment syndrome or tissue necrosis. Stable or improving patients should be monitored and discharged with clear instructions on warning symptoms and where to seek care.",
+      "ref": "s4-2-1-extravasation"
+    },
+    {
+      "id": "NIS4-060",
+      "kind": "concept",
+      "topic": "Gadolinium",
+      "stem": "Which class of gadolinium-based contrast media has the least stable binding of gadolinium within its chelate?",
+      "options": [
+        "Linear nonionic agents",
+        "Linear ionic agents",
+        "Macrocyclic ionic agents",
+        "Macrocyclic nonionic agents"
+      ],
+      "answer": 0,
+      "explain": "Macrocyclic GBCM, with gadolinium surrounded by a chelate ring, bind gadolinium more stably than linear agents. Among linear agents, nonionic agents are less stable than ionic agents. Lower stability is thought to allow transmetallation, which releases toxic gadolinium and is one proposed mechanism of NSF.",
+      "ref": "s4-2-2-classification"
+    },
+    {
+      "id": "NIS4-061",
+      "kind": "concept",
+      "topic": "Gadolinium",
+      "stem": "According to Table 4.1, which gadolinium-based contrast agent is ionic and macrocyclic?",
+      "options": [
+        "Gadobutrol (Gadavist®)",
+        "Gadobenate dimeglumine (MultiHance®)",
+        "Gadoterate meglumine (Dotarem®)",
+        "Gadodiamide (Omniscan®)"
+      ],
+      "answer": 2,
+      "explain": "Gadoterate meglumine (Dotarem®, Clariscan®) is the ionic macrocyclic agent in Table 4.1. Gadobutrol, gadoteridol, and gadopiclenol are nonionic macrocyclic agents. Gadobenate dimeglumine is ionic linear, and gadodiamide is nonionic linear.",
+      "ref": "s4-2-2-classification"
+    },
+    {
+      "id": "NIS4-062",
+      "kind": "numbers",
+      "topic": "Gadolinium",
+      "stem": "Gadopiclenol (Elucirem®, Vueway®) was approved at a lower gadolinium dose than most other GBCM, which are dosed at 0.1 mmol/kg. What is its approved dose?",
+      "options": [
+        "0.05 mmol/kg",
+        "0.025 mmol/kg",
+        "0.1 mmol/kg",
+        "0.2 mmol/kg"
+      ],
+      "answer": 0,
+      "explain": "Gadopiclenol, a macrocyclic agent approved by the FDA in 2022, has the highest relaxivity of any GBCM approved in the US. Based on non-inferiority trials, it was approved at 0.05 mmol/kg, a 50% reduction from the 0.1 mmol/kg used for most other GBCM. It is in the lower-risk group for NSF.",
+      "ref": "s4-2-2-nsf"
+    },
+    {
+      "id": "NIS4-063",
+      "kind": "scenario",
+      "topic": "Gadolinium",
+      "stem": "During a liver MRI with gadoxetate disodium (Eovist®), the arterial-phase images are degraded by respiratory motion. Which known side effect most likely explains this?",
+      "options": [
+        "Laryngeal edema from an unrecognized allergic-like reaction",
+        "Bronchospasm, which is the most frequent GBCM reaction",
+        "Transient tachypnea, especially with high-volume off-label doses",
+        "Anxiety caused by coldness felt at the injection site"
+      ],
+      "answer": 2,
+      "explain": "A unique physiologic side effect of gadoxetate disodium is transient tachypnea, which can cause motion artifact on arterial-phase MRI. It is more common with high-volume, off-label administration. Most GBCM reactions are mild and physiologic, and rash, hives, and urticaria are the most frequent allergic-like symptoms, not bronchospasm.",
+      "ref": "s4-2-2-classification"
+    },
+    {
+      "id": "NIS4-064",
+      "kind": "regulation",
+      "topic": "Gadolinium",
+      "stem": "A patient developed hives after receiving gadobutrol last year. Which GBCM has an FDA-approved package insert that specifically contraindicates its use in this patient?",
+      "options": [
+        "Gadoterate meglumine (Dotarem®)",
+        "Gadobenate dimeglumine (MultiHance®)",
+        "Gadoteridol (ProHance®)",
+        "Gadopiclenol (Vueway®)"
+      ],
+      "answer": 1,
+      "explain": "The FDA-approved package insert for gadobenate dimeglumine (MultiHance®) states it is contraindicated in patients with a prior allergic-like reaction to ANY GBCM. Using a different gadolinium compound is otherwise one preventive option. Premedication with the same regimen used for iodinated contrast is another, although its effectiveness before GBCM has not been established.",
+      "ref": "s4-2-2-classification"
+    },
+    {
+      "id": "NIS4-065",
+      "kind": "concept",
+      "topic": "Pregnancy & Lactation",
+      "stem": "Why does the guide say GBCM should be given to pregnant patients only in carefully selected situations where benefit outweighs risk?",
+      "options": [
+        "GBCM has been proven teratogenic in adequate, well-controlled human studies",
+        "GBCM does not cross the placenta but reduces placental blood flow",
+        "Agent in amniotic fluid may linger and theoretically release free gadolinium",
+        "GBCM suppresses the fetal thyroid gland, as iodinated agents can"
+      ],
+      "answer": 2,
+      "explain": "GBCM cross the placenta, are filtered by the fetal kidneys, and are excreted into the amniotic fluid, where they may stay for a long time. This prolonged presence could theoretically increase dissociation of toxic gadolinium from the chelate. The FDA classifies GBCM as pregnancy class C: no adequate human studies, with adverse fetal effects in animal studies.",
+      "ref": "s4-2-2-pregnancy"
+    },
+    {
+      "id": "NIS4-066",
+      "kind": "numbers",
+      "topic": "Pregnancy & Lactation",
+      "stem": "Approximately what fraction of an administered GBCM dose is excreted into the breast milk of a nursing mother?",
+      "options": [
+        "About 1%",
+        "About 0.04%",
+        "About 4%",
+        "About 10%"
+      ],
+      "answer": 1,
+      "explain": "Only about 0.04% of administered GBCM enters breast milk, and only about 1% of that is absorbed by the infant’s gut. There is no need to stop breastfeeding, though a concerned mother may pump and discard for 12 to 24 hours. The 1% figure for milk excretion applies to iodinated contrast, not GBCM.",
+      "ref": "s4-2-2-breastfeeding"
+    },
+    {
+      "id": "NIS4-067",
+      "kind": "scenario",
+      "topic": "NSF",
+      "stem": "A patient with an eGFR of 22 mL/min/1.73 m² needs a contrast-enhanced MRI. Which agent must be avoided?",
+      "options": [
+        "Gadobutrol (Gadavist®)",
+        "Gadoteridol (ProHance®)",
+        "Gadoterate meglumine (Dotarem®)",
+        "Gadodiamide (Omniscan®)"
+      ],
+      "answer": 3,
+      "explain": "NSF occurs almost exclusively in patients with severe CKD (eGFR < 30) or AKI. It has been linked almost entirely to the high-risk linear agents gadodiamide (Omniscan®), gadoversetamide (OptiMark®), and gadopentetate dimeglumine (Magnevist®). The most important precaution is avoiding these agents in such patients. Gadobutrol, gadoteridol, and gadoterate are lower-risk macrocyclic agents.",
+      "ref": "s4-2-2-nsf"
+    },
+    {
+      "id": "NIS4-068",
+      "kind": "regulation",
+      "topic": "NSF",
+      "stem": "Below what eGFR does the FDA absolutely contraindicate the three high-risk GBCM?",
+      "options": [
+        "45 mL/min/1.73 m²",
+        "30 mL/min/1.73 m²",
+        "60 mL/min/1.73 m²",
+        "15 mL/min/1.73 m²"
+      ],
+      "answer": 1,
+      "explain": "The three high-risk GBCM (gadodiamide, gadoversetamide, and gadopentetate dimeglumine) are absolutely contraindicated by the FDA when the eGFR is less than 30 mL/min/1.73 m². This matches the severe CKD threshold below which nearly all NSF cases occur.",
+      "ref": "s4-2-2-nsf"
+    },
+    {
+      "id": "NIS4-069",
+      "kind": "pitfall",
+      "topic": "NSF",
+      "stem": "A patient on hemodialysis was given gadopentetate dimeglumine by mistake. A colleague asks for immediate post-MRI dialysis to prevent NSF. What does the guide state?",
+      "options": [
+        "Dialysis within 2 hours of the injection eliminates the risk of NSF",
+        "The FDA mandates three consecutive daily dialysis sessions",
+        "Dialysis is contraindicated after any GBCM exposure",
+        "No proof exists that immediate post-MRI dialysis reduces NSF risk"
+      ],
+      "answer": 3,
+      "explain": "The guide states there is no proof that immediate post-MRI dialysis reduces the risk of NSF in any patient exposed to high-risk GBCM. The effective precaution is prevention: avoid high-risk agents in patients who might have severe CKD or AKI. NSF has no known effective treatment.",
+      "ref": "s4-2-2-nsf"
+    },
+    {
+      "id": "NIS4-070",
+      "kind": "concept",
+      "topic": "Gadolinium",
+      "stem": "Which statement about gadolinium retention in the brain is supported by the guide?",
+      "options": [
+        "It occurs only in severe CKD and is greater with macrocyclic agents",
+        "It occurs even with normal renal function and is greater with linear agents",
+        "It has been shown to cause progressive neurologic symptoms over time",
+        "It does not depend on the total amount of GBCM a patient has received"
+      ],
+      "answer": 1,
+      "explain": "Gadolinium is retained in the brain, particularly the globus pallidus and dentate nucleus, even in patients with normal renal function. Retention is proportional to the amount of GBCM received and is greater with linear than macrocyclic agents. There is no evidence of adverse neurologic effects, although long-term effects need further study.",
+      "ref": "s4-2-2-retention"
+    },
+    {
+      "id": "NIS4-071",
+      "kind": "concept",
+      "topic": "Reaction Treatment",
+      "stem": "A code cart stocks epinephrine as 1 mg/mL in a 1 mL vial and as 1 mg/10 mL in a 10 mL vial. Which statement is correct?",
+      "options": [
+        "1 mg/mL is for IV push; 1 mg/10 mL is for intramuscular injection",
+        "1 mg/mL is for IM use only; 1 mg/10 mL may go slowly into running IV fluids",
+        "Either may be given IV push, because both vials contain the same 1 mg",
+        "1 mg/10 mL is reserved for pediatric intramuscular dosing only"
+      ],
+      "answer": 1,
+      "explain": "Both vials contain 1 mg, which often causes confusion. The concentrated 1 mg/mL form is for IM injection only. The dilute 1 mg/10 mL form can be given as a slow IV push into a running infusion. IM epinephrine is first-line in emergencies without IV access, and IV epinephrine is reserved for severely unstable patients with a running line.",
+      "ref": "s4-2-3"
+    },
+    {
+      "id": "NIS4-072",
+      "kind": "management",
+      "topic": "Reaction Treatment",
+      "stem": "A few minutes after contrast, a patient develops several itchy hives and asks for relief. Vital signs are normal. Which treatment is appropriate?",
+      "options": [
+        "Epinephrine IM 0.3 mg (1 mg/mL)",
+        "Hydrocortisone 5 mg/kg IV over 1 to 2 minutes",
+        "Diphenhydramine 25 to 50 mg PO, IM, or IV",
+        "Albuterol 2 puffs, repeated up to three times"
+      ],
+      "answer": 2,
+      "explain": "Hives usually need no treatment. If symptomatic, give diphenhydramine 25 to 50 mg PO, IM, or IV, or fexofenadine 180 mg PO. Epinephrine is for laryngeal edema, severe bronchospasm, or refractory hypotension. IV corticosteroids do not help in acute treatment.",
+      "ref": "s4-2-3-hives"
+    },
+    {
+      "id": "NIS4-073",
+      "kind": "scenario",
+      "topic": "Reaction Treatment",
+      "stem": "Minutes after contrast, a patient develops stridor and hoarseness. Oxygen at 6 to 10 L/min by mask has been started. Blood pressure is normal, and no IV infusion is running. What is the next treatment?",
+      "options": [
+        "Epinephrine IV push of 0.3 mL of the 1 mg/mL solution",
+        "Diphenhydramine 50 mg IV",
+        "Epinephrine IM 0.3 mL (0.3 mg) of the 1 mg/mL solution",
+        "Atropine 0.6 mg IV"
+      ],
+      "answer": 2,
+      "explain": "For laryngeal edema, give epinephrine IM (1 mg/mL) 0.3 mL (0.3 mg) or an EpiPen®, or, especially if the patient is hypotensive, epinephrine IV (1 mg/10 mL) 1 mL (0.1 mg) slowly into running IV fluids. Repeat as needed up to 1 mg. The concentrated 1 mg/mL solution must never be pushed IV.",
+      "ref": "s4-2-3-laryngeal"
+    },
+    {
+      "id": "NIS4-074",
+      "kind": "management",
+      "topic": "Reaction Treatment",
+      "stem": "After contrast, a patient develops wheezing with mild hypoxia. IV access is preserved and oxygen at 6 to 10 L/min is started. What is the first-line medication?",
+      "options": [
+        "Albuterol inhaler, 2 puffs (90 mcg per puff)",
+        "Epinephrine IV 1 mL (0.1 mg) of 1 mg/10 mL as the initial drug",
+        "Diphenhydramine 50 mg IV",
+        "Methylprednisolone 1 mg/kg IV over 1 to 2 minutes"
+      ],
+      "answer": 0,
+      "explain": "For bronchospasm, give the beta-agonist albuterol, 2 puffs (90 mcg per puff), which can be repeated up to three times. Epinephrine IM or IV is added if bronchospasm is severe or does not respond to the inhaler. Antihistamines and corticosteroids are not acute treatments for bronchospasm.",
+      "ref": "s4-2-3-bronchospasm"
+    },
+    {
+      "id": "NIS4-075",
+      "kind": "scenario",
+      "topic": "Reaction Treatment",
+      "stem": "After contrast, a patient is pale and diaphoretic, with a blood pressure of 80/50 mm Hg and a pulse of 48 bpm. Leg elevation, oxygen, and 1 L of IV fluid do not help. What is the next step?",
+      "options": [
+        "Atropine 0.2 mg IV, titrated slowly to avoid tachycardia",
+        "Epinephrine IM 0.3 mg as the first-line drug",
+        "Diphenhydramine 50 mg IV",
+        "Atropine 0.6 to 1.0 mg IV, up to 3 mg total"
+      ],
+      "answer": 3,
+      "explain": "Hypotension with bradycardia (pulse < 60 bpm) is a vagal reaction. If it is severe and unresponsive to leg elevation of at least 60 degrees, oxygen, and IV fluids, give atropine 0.6 to 1.0 mg IV into a running infusion, repeated up to 3 mg total. Lower atropine doses may worsen bradycardia.",
+      "ref": "s4-2-3-bradycardia"
+    },
+    {
+      "id": "NIS4-076",
+      "kind": "scenario",
+      "topic": "Reaction Treatment",
+      "stem": "After contrast, a patient has a blood pressure of 76/40 mm Hg and a pulse of 126 bpm. Hypotension persists despite leg elevation, oxygen, IV fluids, and two IM epinephrine doses. An IV infusion is running. What is the next step?",
+      "options": [
+        "Epinephrine IV push of 1 mL (1 mg) of the concentrated 1 mg/mL solution",
+        "Epinephrine IV 1 mL (0.1 mg) of 1 mg/10 mL, slowly into running fluids",
+        "Atropine 0.6 to 1.0 mg IV into the running fluids, up to 3 mg",
+        "Hydrocortisone 5 mg/kg IV over 1 to 2 minutes as definitive treatment"
+      ],
+      "answer": 1,
+      "explain": "Hypotension with tachycardia (pulse > 100 bpm) suggests an allergic-like reaction. After basic hypotension measures, give IM epinephrine 0.3 mg, repeatable up to 1 mg. If the patient does not respond to IM doses, give IV epinephrine (1 mg/10 mL) 1 mL (0.1 mg) slowly into running fluids, repeated up to 10 mL (1 mg). Atropine is for the bradycardic vagal pattern.",
+      "ref": "s4-2-3-tachycardia"
+    },
+    {
+      "id": "NIS4-077",
+      "kind": "management",
+      "topic": "Reaction Treatment",
+      "stem": "After contrast, a patient develops diffuse erythema. Blood pressure is normal. IV access is preserved, vitals are monitored, and oxygen is given. What else is usually appropriate?",
+      "options": [
+        "Rapid infusion of 1 L of IV fluid, given routinely to every such patient",
+        "Epinephrine IM 0.3 mg, given routinely to prevent progression to shock",
+        "Diphenhydramine 50 mg IV, given routinely to prevent progression",
+        "Usually none; give antihistamines cautiously, as they may worsen hypotension"
+      ],
+      "answer": 3,
+      "explain": "For diffuse erythema in a normotensive patient, no further treatment is usually needed. Antihistamines should be given with caution because they may worsen existing or developing hypotension. IV fluids are given if the patient is hypotensive, and epinephrine is considered only for profound or fluid-unresponsive hypotension.",
+      "ref": "s4-2-3-erythema"
+    },
+    {
+      "id": "NIS4-078",
+      "kind": "concept",
+      "topic": "Reaction Treatment",
+      "stem": "What is the role of IV corticosteroids in managing an acute contrast reaction?",
+      "options": [
+        "First-line treatment for laryngeal edema with stridor and hoarseness",
+        "Rapid correction of contrast-related hypotension within minutes",
+        "Not useful acutely; may prevent short-term recurrence before ED transfer",
+        "A required step before any dose of epinephrine is given"
+      ],
+      "answer": 2,
+      "explain": "IV corticosteroids are not useful in the acute treatment of any reaction. They do help prevent short-term recurrence of an allergic-like reaction and may be considered for a severe allergic-like reaction before transport to the emergency department. Options are hydrocortisone 5 mg/kg IV or methylprednisolone 1 mg/kg IV over 1 to 2 minutes.",
+      "ref": "s4-2-3-rebound"
+    },
+    {
+      "id": "NIS4-079",
+      "kind": "numbers",
+      "topic": "Pediatric Dosing",
+      "stem": "A 22-kg child develops laryngeal edema after contrast. Which IM epinephrine dose is appropriate?",
+      "options": [
+        "An adult EpiPen® autoinjector, single dose of 0.3 mg",
+        "0.1 mL/kg of the 1 mg/mL solution",
+        "1 mg of the 1 mg/mL solution as one dose",
+        "An EpiPen Jr® autoinjector, single dose of 0.15 mg"
+      ],
+      "answer": 3,
+      "explain": "For children up to 30 kg, the IM dose is an EpiPen Jr® autoinjector, a single dose of 0.15 mg. Over 30 kg, use the adult autoinjector or 0.01 mL/kg (0.01 mg/kg) of 1 mg/mL, with a maximum single dose of 0.3 mg. 0.1 mL/kg is the IV volume of the dilute 1 mg/10 mL solution, not the IM volume of 1 mg/mL.",
+      "ref": "s4-2-3-pediatric"
+    },
+    {
+      "id": "NIS4-080",
+      "kind": "concept",
+      "topic": "Reaction Treatment",
+      "stem": "Why should a patient who has only mild symptoms after contrast injection be monitored until the symptoms improve?",
+      "options": [
+        "Some moderate or severe reactions begin with only mild symptoms",
+        "Mild reactions usually persist for 2 to 4 hours before resolving",
+        "Every mild reaction requires antihistamine treatment",
+        "Monitoring is required only to document reaction rates"
+      ],
+      "answer": 0,
+      "explain": "Mild reactions usually resolve within 20 to 30 minutes without medical treatment. However, some patients with moderate or severe reactions first develop only mild symptoms, so all patients should be monitored until their symptoms improve.",
+      "ref": "s4-2-3"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slot": "PD04",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 23-week fetus undergoes a routine anatomy scan. The axial transcerebellar view is shown, and the arrow marks fluid in the posterior fossa. What is the next best step to characterize this finding?",
+      "image": { "src": "7007051/rb-52-06-0380-g06.webp", "crop": [0, 0, 0.86, 1], "alt": "Axial transcerebellar fetal ultrasound" },
+      "options": ["Multiplanar neurosonography including the midsagittal plane", "Counsel the parents for Dandy-Walker malformation", "Reassure the parents with no further imaging", "Repeat the axial view only at 36 weeks", "Measure the nuchal fold thickness"],
+      "answer": 0,
+      "explain": "The axial view shows an apparent communication between the fourth ventricle and the cisterna magna. Dandy-Walker malformation, vermian hypoplasia and Blake pouch cyst all look alike in this plane. The midsagittal plane is the key view, because it shows the size and shape of the vermis, the fastigium and the position of the tentorium. Labeling it Dandy-Walker from the axial view alone risks serious overcounseling, since a Blake pouch cyst may be a normal variant.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 22-week fetus has an apparent communication between the fourth ventricle and the cisterna magna on the axial view. A midsagittal neurosonographic image is shown; the arrow marks the tentorium. What is the most likely diagnosis?",
+      "image": { "src": "7007051/rb-52-06-0380-g07.webp", "crop": [0.505, 0, 1, 1], "alt": "Midsagittal fetal neurosonography of the posterior fossa" },
+      "options": ["Dandy-Walker malformation", "Blake pouch cyst", "Mega cisterna magna", "Posterior fossa arachnoid cyst", "Vermian hypoplasia"],
+      "answer": 0,
+      "explain": "A large cystic fourth ventricle filling an enlarged posterior fossa, a small upwardly rotated vermis and an elevated tentorium make up Dandy-Walker malformation. Vermian hypoplasia also has a small vermis with an abnormal fastigium, but the tentorium stays in its normal position. Dandy-Walker malformation is often associated with other CNS anomalies, such as corpus callosum abnormalities.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 24-week fetus has an apparent communication between the fourth ventricle and the cisterna magna on the axial view. On this midsagittal image, the calipers show vermian craniocaudal and anteroposterior diameters that are small for gestational age, the fastigium is abnormal, and the arrow marks the tentorium in its normal position. What is the most likely diagnosis?",
+      "image": { "src": "7007051/rb-52-06-0380-g08.webp", "crop": [0.5, 0, 0.965, 0.9], "alt": "Midsagittal fetal neurosonography of the posterior fossa" },
+      "options": ["Vermian hypoplasia", "Dandy-Walker malformation", "Blake pouch cyst", "Mega cisterna magna", "Rhombencephalosynapsis"],
+      "answer": 0,
+      "explain": "A vermis that is normally shaped but small, with an abnormal fastigium and a normally positioned tentorium, is vermian hypoplasia. Tentorial elevation is the feature that would push the diagnosis to Dandy-Walker malformation. A Blake pouch cyst has a normal-sized vermis and a normal fastigium.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 30-week fetus is referred for an enlarged cisterna magna, which measures 16 mm on the axial transcerebellar view shown. The transcerebellar diameter is below the 3rd percentile for gestational age, and there is no communication between the fourth ventricle and the cisterna magna. What is the most likely diagnosis?",
+      "image": { "src": "7007051/rb-52-06-0380-g09.webp", "crop": [0, 0.05, 1, 0.87], "alt": "Axial transcerebellar fetal ultrasound with calipers" },
+      "options": ["Cerebellar hypoplasia", "Mega cisterna magna", "Blake pouch cyst", "Dandy-Walker malformation", "Posterior fossa arachnoid cyst"],
+      "answer": 0,
+      "explain": "A transcerebellar diameter below the 10th percentile defines cerebellar hypoplasia, which is usually diagnosed in the third trimester. The small cerebellum leaves extra room, so the cisterna magna falsely appears enlarged. Mega cisterna magna also has a cisterna magna of 10 mm or more, but it requires a cerebellum and vermis of normal size, so biometry of the cerebellum prevents this misdiagnosis.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A midsagittal neurosonographic image of a normal 26-week fetal posterior fossa is shown (T = tentorium, V = vermis, BS = brainstem). What does the white arrow indicate?",
+      "image": { "src": "7007051/rb-52-06-0380-g03.webp", "crop": [0, 0, 0.93, 1], "alt": "Midsagittal fetal neurosonography of the posterior fossa" },
+      "options": ["Fastigium of the fourth ventricle", "Primary fissure of the vermis", "Cerebral aqueduct", "Torcular herophili", "Foramen of Magendie"],
+      "answer": 0,
+      "explain": "The white arrow points to the fastigium, the dorsal peak of the fourth ventricle that indents the anterior surface of the vermis. A normal fastigium is a key marker in the midsagittal plane, and it is abnormal in Dandy-Walker malformation and vermian hypoplasia. The yellow arrow marks the primary fissure, which divides the vermis into its superior and inferior parts.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A coronal transcerebellar neurosonographic view of a normal fetal posterior fossa is shown. What structure does the yellow arrow indicate?",
+      "image": { "src": "7007051/rb-52-06-0380-g02.webp", "crop": null, "alt": "Coronal transcerebellar fetal neurosonography" },
+      "options": ["Cerebellar vermis", "Fourth ventricle", "Cisterna magna", "Pons", "Tentorium"],
+      "answer": 0,
+      "explain": "The yellow arrow marks the vermis, which is more echogenic than the cerebellar hemispheres on either side. The coronal transcerebellar plane is useful for telling the vermis apart from the hemispheres. That helps diagnose vermian agenesis and rhombencephalosynapsis, in which the hemispheric folia continue across the midline without an intervening vermis.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 22-week fetus has an apparent communication between the fourth ventricle and the cisterna magna on the axial view. On the midsagittal view, the vermis is normal in size and shape with a normal fastigium and only mild upward rotation, and the tentorium is in its normal position. What is the most likely diagnosis?",
+      "options": ["Blake pouch cyst", "Dandy-Walker malformation", "Vermian hypoplasia", "Mega cisterna magna", "Cerebellar hypoplasia"],
+      "answer": 0,
+      "explain": "A Blake pouch cyst shows an apparent communication between the fourth ventricle and the cisterna magna with a normal vermis and fastigium, mild upward vermian rotation and a normal tentorium. Many consider it delayed closure of the fourth ventricle, which may be a normal variant. Dandy-Walker malformation would show vermian hypoplasia or agenesis, an abnormal fastigium and an elevated tentorium.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "At 25 weeks, the transverse diameter of the cisterna magna measures 12 mm. There is no communication with the fourth ventricle, and on the midsagittal view the vermis, fastigium and tentorium are all normal, with no mass effect on the cerebellum. What is the most likely diagnosis?",
+      "options": ["Mega cisterna magna", "Blake pouch cyst", "Posterior fossa arachnoid cyst", "Dandy-Walker malformation", "Vermian hypoplasia"],
+      "answer": 0,
+      "explain": "Mega cisterna magna is a cisterna magna of 10 mm or more with every other posterior fossa structure normal and no communication with the fourth ventricle. A posterior fossa arachnoid cyst also enlarges the retrocerebellar space but compresses the cerebellum, often making the hemispheres asymmetric. A Blake pouch cyst shows communication with the fourth ventricle.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "At an 18-week scan, the axial transcerebellar view shows a small communication between the fourth ventricle and the cisterna magna. The cerebellar diameter is normal for dates and there are no other anomalies. What is the most appropriate interpretation?",
+      "options": ["Likely normal for gestational age; reassess after 20 weeks", "Diagnostic of Dandy-Walker malformation", "Diagnostic of vermian hypoplasia", "Indicates rhombencephalosynapsis", "Requires immediate fetal MRI for Chiari II"],
+      "answer": 0,
+      "explain": "Blake's pouch normally fenestrates and the fourth ventricle closes at about 16–18 weeks, but a communication with the cisterna magna can still be seen on ultrasound up to about 20 weeks. An apparently open fourth ventricle before then can be normal development and should be reassessed later. Vermian maturation continues for weeks after this, so diagnosing a vermian anomaly this early risks a false-positive diagnosis.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "On the midsagittal neurosonographic view, the primary fissure divides the vermis into superior and inferior portions and is a marker of normal vermian development. After approximately which gestational age should it be identified in all normal fetuses?",
+      "options": ["14 weeks", "18 weeks", "24 weeks", "32 weeks"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Vermian fissures and folia form from the fifth month of gestation, and the primary fissure is seen in all normal fetuses only after about 24 weeks. Its absence before then is not diagnostic, which is one reason early diagnosis of vermian anomalies is difficult. Normally, the superior portion is about half the size of the inferior portion (ratio about 1:2).",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 27-week fetus has a triangular-shaped cerebellum on the axial view. On the coronal view, the folia of the cerebellar hemispheres continue across the midline, and no vermis is seen. What is the most likely diagnosis?",
+      "options": ["Rhombencephalosynapsis", "Pontocerebellar hypoplasia", "Dandy-Walker malformation", "Unilateral cerebellar hemorrhage", "Blake pouch cyst"],
+      "answer": 0,
+      "explain": "Rhombencephalosynapsis is fusion of the cerebellar hemispheres with varying degrees of vermian hypoplasia or agenesis. On the coronal view, the hemispheric folia run continuously across the midline, and on the axial view the cerebellum often looks triangular. Pontocerebellar hypoplasia instead has a small cerebellum with a flat, thin pons, and the cisterna magna is not enlarged in either condition.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 2-year-old has hypotonia, ataxia and developmental delay. Earlier fetal imaging had suggested absence of the cerebellar vermis with a normal-sized cisterna magna. Which autosomal recessive syndrome is most closely associated with these findings?",
+      "options": ["Joubert syndrome", "Chiari II malformation", "Tuberous sclerosis complex", "Neurofibromatosis type 1", "Down syndrome"],
+      "answer": 0,
+      "explain": "Joubert syndrome is an autosomal recessive disorder with vermian agenesis (or severe hypoplasia), ataxia and intellectual disability, and it belongs to the posterior fossa malformations without cisterna magna enlargement. Chiari II malformation is tied to open spina bifida and shows a small posterior fossa with hindbrain herniation, not isolated vermian absence. Tuberous sclerosis and NF1 are autosomal dominant.",
+      "ref": "s6"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+ "slot": "PL35",
+ "questions": [
+  {
+   "id": "PHY16-003",
+   "kind": "numbers",
+   "topic": "Fetal Dose",
+   "stem": "A patient 12 weeks pregnant needs a single AP abdominal radiograph after trauma. Which statement about the conceptus dose is best?",
+   "options": [
+    "Typically about 0.1–3 mGy, far below the 50 mGy level below which no deterministic effect is expected",
+    "Typically about 20–50 mGy, close to the threshold for malformation",
+    "About 0.001 mGy, the same as a two-view chest radiograph",
+    "About 100 mGy, high enough to discuss termination"
+   ],
+   "answer": 0,
+   "explain": "ACOG lists abdominal radiography at 0.1–3.0 mGy to the conceptus, well under 50 mGy. A chest radiograph gives about 0.0005–0.01 mGy, and doses near 100 mGy are not reached by single radiographs.",
+   "ref": "s8-4-2-6"
+  },
+  {
+   "id": "PHY16-009",
+   "kind": "numbers",
+   "topic": "Typical effective doses",
+   "stem": "A patient asks how the radiation from a lumbar spine radiograph series compares with that from a PA chest radiograph. Using typical adult effective doses, which comparison is closest?",
+   "options": [
+    "About the same, since both are plain radiographs",
+    "About 5 times the chest dose",
+    "About 75 times the chest dose",
+    "About 1,000 times the chest dose"
+   ],
+   "answer": 2,
+   "explain": "Typical adult effective doses are about 1.5 mSv for a lumbar spine series and 0.02 mSv for a PA chest, a ratio of about 75. The spine is thicker, needs far more entrance air kerma and irradiates more radiosensitive tissue. A factor of 1,000 is closer to the ratio between a lumbar spine series and an extremity radiograph (0.001 mSv).",
+   "ref": "s8-4-2-6"
+  },
+  {
+   "id": "PHY16-020",
+   "kind": "scenario",
+   "topic": "AEC",
+   "stem": "An AP abdomen is taken under AEC. A lead shield has been placed so that it lies over the central AEC sensor. What is the most likely result?",
+   "options": [
+    "The exposure ends early, giving a noisy image",
+    "The exposure is unaffected because the AEC measures entrance air kerma",
+    "The exposure runs long, overexposing the patient, possibly until the backup limit",
+    "The grid compensates, so dose is unchanged"
+   ],
+   "answer": 2,
+   "explain": "The AEC ends the exposure when its sensor, behind the patient, receives a preset air kerma. A shield over the sensor starves it, so the beam stays on until the sensor is satisfied or the backup (at most 600 mAs) stops it.",
+   "ref": "s8-4-1-3"
+  },
+  {
+   "id": "PHY16-021",
+   "kind": "calculation",
+   "topic": "Entrance Skin Air Kerma",
+   "stem": "A tube delivers 0.04 mGy/mAs at 100 cm. A radiograph uses 10 mAs with the skin entrance 80 cm from the focal spot, and the backscatter factor is 1.3. What is the entrance skin air kerma?",
+   "options": [
+    "0.40 mGy",
+    "0.81 mGy",
+    "0.52 mGy",
+    "0.63 mGy"
+   ],
+   "answer": 1,
+   "explain": "Incident air kerma = 0.04 × 10 × (100/80)² = 0.4 × 1.56 = 0.63 mGy; × 1.3 backscatter = 0.81 mGy. Omitting backscatter gives 0.63 mGy, and omitting the inverse-square correction gives 0.40 or 0.52 mGy.",
+   "ref": "s8-4-2-1"
+  },
+  {
+   "id": "PHY16-022",
+   "kind": "calculation",
+   "topic": "Kerma-Area Product",
+   "stem": "A 35 × 43 cm field is collimated to 17.5 × 21.5 cm with the same kV and mAs. What happens to the kerma-area product?",
+   "options": [
+    "It is unchanged",
+    "It falls to 75% of the original",
+    "It falls to 50% of the original",
+    "It falls to 25% of the original"
+   ],
+   "answer": 3,
+   "explain": "Air kerma on the axis is unchanged, but the area is halved in each dimension, a quarter of the original. KAP therefore falls to 25%, and scatter falls with it.",
+   "ref": "s8-4-2-2"
+  },
+  {
+   "id": "PHY16-023",
+   "kind": "concept",
+   "topic": "Dose Reference Levels",
+   "stem": "A facility's median incident air kerma for an AP abdomen on a standard phantom is 4.0 mGy; the US DRL is 3.4 mGy. What follows?",
+   "options": [
+    "Review the technique and equipment, since the DRL is an investigation trigger",
+    "The facility has broken a federal dose limit and must stop the exam",
+    "Every patient above 3.4 mGy must be reported",
+    "Nothing, because DRLs apply only to CT"
+   ],
+   "answer": 0,
+   "explain": "A DRL is the 75th percentile of facility medians and prompts a review when a facility's typical dose exceeds it. It is not a legal limit, is never applied to an individual patient, and exists for radiography as well as CT.",
+   "ref": "s8-4-2-5"
+  },
+  {
+   "id": "PHY16-024",
+   "kind": "regulation",
+   "topic": "Patient Shielding",
+   "stem": "What is the current professional guidance on gonadal shielding for AP pelvis radiography?",
+   "options": [
+    "Shield all patients of reproductive age; the AEC compensates",
+    "Shield only when the AEC is not in use",
+    "Routine shielding is not recommended; check local state rules",
+    "Shield all patients under 50 with 0.5 mm lead in the beam"
+   ],
+   "answer": 2,
+   "explain": "AAPM and NCRP concluded that gonadal and fetal shielding saves negligible dose, does not block internal scatter, and can hide anatomy or drive the AEC to a higher exposure. Some state rules still mention shielding, so they must be checked.",
+   "ref": "s8-4-1-2"
+  }
+ ]
+}

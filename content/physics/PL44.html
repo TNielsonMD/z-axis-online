@@ -1,0 +1,96 @@
+<!--title: Protocol optimization: the controls that move dose-->
+<section><h2 id="s10-2-4-1">Technique: kV, mA and pulse rate</h2>
+<p>Optimization means the lowest dose that gives an image good enough for the task. This lesson goes through the controls that get you there, and <a class="xref" href="#x-phy20-t2">Table 44.1</a> is the summary. For each control the exam wants to know which way the entrance dose moves and what happens to the image.</p>
+
+<figure class="tbl" id="x-phy20-t2"><figcaption><b class="cap-label">Table 44.1.</b> <span class="cap-title">What each control does to dose and to the image</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Action</th><th>Patient entrance dose</th><th>Image effect</th></tr></thead>
+<tbody>
+<tr><td>Lower pulse rate</td><td>Falls (in proportion if dose per pulse is fixed)</td><td>Choppier motion</td></tr>
+<tr><td>Higher kV, lower mA</td><td>Falls</td><td>Less contrast, especially iodine</td></tr>
+<tr><td>Add copper filtration</td><td>Falls (58% for 0.35 mm Cu on a phantom)</td><td>Slightly less contrast; more tube loading</td></tr>
+<tr><td>Raise table, lower detector</td><td>Falls (inverse square)</td><td>Less magnification blur</td></tr>
+<tr><td>Electronic magnification</td><td>Rises: up to (FOV ratio)² on an image intensifier, about the FOV ratio on flat panels</td><td>Larger display; better resolution on an image intensifier</td></tr>
+<tr><td>Collimate tightly</td><td>Similar at field center; KAP falls</td><td>Better contrast; less staff scatter</td></tr>
+<tr><td>Fluoro store instead of spot</td><td>No added dose</td><td>Noisier record</td></tr>
+</tbody></table></div>
+</figure>
+
+<p>Under automatic exposure rate control (AERC, Lesson 40) the detector target is fixed, and the system moves kV, tube current, pulse width and filtration along a programmed curve to reach it. A higher kV penetrates better, so fewer photons have to enter the patient for the same detector signal. <strong>High kV with low mA gives the lowest skin dose</strong>, at the cost of contrast. Low kV with high mA gives the best contrast and the highest dose. A fixed detector signal does not fix the entrance dose, because the entrance dose depends on how much the beam is attenuated on the way through.</p>
+<p>Your own levers are the dose level (low, normal or high detector targets, and low is often enough for wire work) and the pulse rate (7.5 pulses/s or less for slow work).</p>
+<p class="callout"><strong>What they ask.</strong> At the same detector signal, a higher kV with a lower mA gives a lower entrance dose rate and lower contrast, especially iodine contrast.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> One interventional program, followed by an AAPM task group on an acrylic phantom of growing thickness, shows how the curve is built. It ran at about 60 kV with 0.9 mm of copper when the phantom was thin, and the copper then stepped down through 0.6, 0.3 and 0.2 to 0.1 mm as the kV climbed toward 120 kV and the pulse lengthened from 6 to 16 ms. Filtration is used where tube output is plentiful and removed when the tube runs short.</p>
+</section>
+
+<section><h2 id="s10-2-4-2">Contrast media</h2>
+<p>Iodine's K-shell binding energy is <strong>33.2 keV</strong>. That is just below the mean energy of a filtered beam at 60–80 kV, so many of the beam's photons sit just above the edge, where iodine absorbs strongly. Iodine studies are therefore best at about <strong>60–80 kV</strong> with copper filtration, which strips the low-energy photons that would only be absorbed in skin.</p>
+<p>Raising the kV for a large patient moves more of the spectrum well above the edge, and iodine contrast falls. You then have to accept more noise, more contrast volume or more dose. Barium (K-edge 37.4 keV) is dense and concentrated, so barium studies can run at high kV without losing the contrast of the column. DSA makes dilute iodine visible, which allows smaller volumes, and carbon dioxide gives negative contrast in selected patients.</p>
+</section>
+
+<section><h2 id="s10-2-4-3">Patient positioning and geometry</h2>
+<p>With the detector air kerma fixed by the AERC, the entrance skin kerma scales as <strong>(SID/SSD)²</strong>, where SID is the source-to-image distance and SSD is the source-to-skin distance. In practice, keep the patient far from the tube and the detector close to the patient (<a class="xref" href="#x-phy20-d4">Figure 44.1</a>).</p>
+<p>Take a 25 cm patient whose skin is 45 cm from the focal spot, with the detector at 100 cm: (100/45)² = 4.9. Now raise the table to put the skin at 65 cm and lower the detector to 92 cm: (92/65)² = 2.0. The entrance skin kerma falls by 59% for the same image. The irradiated skin area grows as the patient moves away from the tube, so the kerma-area product (KAP) changes much less. The gain is in peak skin dose, which is what causes injury. In a calculation, square the ratio, because the unsquared answer will be among the options.</p>
+
+<figure class="fig" id="x-phy20-d4"><img src="/physics/img/PHY20-d4.svg" width="860" height="600" alt="Two under-table C-arm diagrams comparing a low table with a high detector against a raised table with a lowered detector, with source-to-image and source-to-skin distances marked"><figcaption><b class="cap-label">Figure 44.1.</b> <span class="cap-p"><strong>Table up, detector down.</strong> At the same detector air kerma, moving the skin from 45 to 65 cm from the focal spot and the detector from 100 to 92 cm cuts the entrance skin kerma by 59%.</span></figcaption></figure>
+
+<p>Avoid <strong>geometric magnification</strong> (patient near the tube, large air gap), which raises skin dose and focal spot blur. Keep the arms out of lateral beams, where they take the entrance dose and drive the output up. In long cases <strong>change the gantry angle</strong> so that the entrance field moves to fresh skin. Steep obliques and laterals in large patients push the system to its highest rates.</p>
+<p class="callout"><strong>What they ask.</strong> To minimize skin dose, put the patient as far from the tube and the detector as close to the patient as possible. Entrance kerma ∝ (SID/SSD)² at constant detector dose.</p>
+</section>
+
+<section><h2 id="s10-2-4-4">Filtration</h2>
+<p>Copper (spectral) filtration removes low-energy photons that add skin dose but almost nothing to the image. In one study, 0.35 mm of copper cut the entrance dose to a 22 cm water phantom by a mean <strong>58%</strong> across eight fluoroscope models, with <strong>29%</strong> more tube loading, and the effect on image quality in cardiac procedures was judged insignificant. The tube works harder, but the skin dose still falls, because the photons removed would have been absorbed there.</p>
+<p>Interventional systems choose among about 0.1–0.9 mm Cu automatically, and high-output fluoroscopes made since 2006 must offer added filtration (Lesson 40). The limit is tube output, so filtration is generous on thin patients and reduced on large ones. <strong>Wedge</strong> and semitransparent filters placed over lung or body edges do a different job: they stop lightly attenuated beam from saturating the detector and misleading the AERC.</p>
+</section>
+
+<section><h2 id="s10-2-4-5">Acquisition mode</h2>
+<p>Choose the lowest-dose mode that answers the question. In order, the choices are last-image hold (LIH) and fluoro store, then a fluoroscopy loop, a spot image, a low-rate run, and finally DSA or cine. Use variable frame-rate programs, keep runs to the phase of interest, and coach the patient before the run so that motion does not force a repeat. There is one exception: a single cone-beam CT may replace several oblique DSA runs, so the mode with the larger single dose can lower the total.</p>
+</section>
+
+<section><h2 id="s10-2-4-6">Beam-on time</h2>
+<p>Dose is proportional to beam-on time, and the cheapest dose reduction in the room is taking your foot off the pedal. Step on it only while you are watching the monitor and when the image will change a decision. Plan on the LIH image, and show colleagues stored frames rather than fluoroscoping again. Fluoroscopes made since 2006 display the fluoroscopy time and sound an alarm every 5 minutes (Lesson 46).</p>
+<p>Time alone is a weak predictor of dose, because it ignores dose rate, runs and geometry. NCRP Report 168 includes 60 minutes among its substantial-dose triggers, but it is the weakest of them, and it is not a threshold for skin injury. A short fluoroscopy time therefore does not show that the skin dose was low, and the number to check is the displayed reference air kerma.</p>
+</section>
+
+<section><h2 id="s10-2-4-7">Image processing</h2>
+<p>Processing can stand in for dose. Stronger temporal filtering and spatial noise reduction let the system run at a lower detector dose per frame, provided the lag and smoothing suit the task. In neuroangiography, a quarter-dose DSA program with real-time noise reduction gave a mean dose-area product 25.3% of the reference with no loss of image quality, and in a population study of 614 patients the approach cut total dose-area product by about 60%. Newer systems add motion-compensated and deep-learning denoising.</p>
+<p>The rule is that processing saves dose only if the detector target is actually lowered. Noise-reduction software installed on top of unchanged dose targets gives cleaner images at the same patient dose, which is a pleasant upgrade and not a dose reduction.</p>
+</section>
+
+<section><h2 id="s10-2-4-8">Electronic magnification</h2>
+<p>Choosing a smaller field of view (FOV) spreads a smaller part of the detector across the monitor (<a class="xref" href="#x-phy20-p1">Figure 44.2</a>). It costs dose, and how much depends on the detector (<a class="xref" href="#x-phy20-p2">Figure 44.3</a>).</p>
+<p>On an <strong>image intensifier</strong>, minification gain falls as FOV², so to keep brightness and noise the input dose must rise, in principle by (FOV<sub>large</sub>/FOV<sub>small</sub>)². Going from 32 to 16 cm quadruples the entrance dose rate. Measured increases are often 1.4–2 times per step, but the exam rule is the square. Spatial resolution improves.</p>
+<p>On a <strong>flat panel</strong>, each detector element sees the same flux at any FOV, so no increase is physically required. Vendors raise the dose anyway, roughly as 1/FOV, to offset the more visible noise of a magnified display, so halving the FOV about doubles the rate. Resolution is fixed by the element size, except where large fields are binned (Lesson 41).</p>
+
+<figure class="fig" id="x-phy20-p1"><img src="/api/img?k=phys/PHY20-p1.webp" width="679" height="682" alt="Abdominal digital subtraction angiogram with nested squares marking 40, 32, 20 and 16 centimetre fields of view on a flat-panel detector"><figcaption><b class="cap-label">Figure 44.2.</b> <span class="cap-p"><strong>Fields of view on a flat panel.</strong> This abdominal DSA image was acquired at the full 40 cm field, and the 32, 20 and 16 cm fields are drawn on it as nested squares. Choosing a smaller field narrows the beam to the inner square, and that region is then enlarged to fill the monitor. <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 13.</span></span></figcaption></figure>
+<figure class="fig" id="x-phy20-p2"><img src="/api/img?k=phys/PHY20-p2.webp" width="648" height="482" alt="Graph of phantom entrance dose rate against field of view for an image intensifier and a flat-panel fluoroscope, both rising as the field shrinks, the image intensifier more steeply"><figcaption><b class="cap-label">Figure 44.3.</b> <span class="cap-p"><strong>Magnification costs dose.</strong> The phantom entrance dose rate at 15 pulses/s rises as the field shrinks. It rises steeply for the image intensifier (dashed) and roughly as 1/FOV for the flat panel (solid). <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 9.</span></span></figcaption></figure>
+
+<p>Because the field area shrinks as the entrance kerma rises, KAP changes far less than skin dose does, but that dose is concentrated on a smaller patch of skin. Magnify only when you need the detail. Enlarging the LIH image digitally costs nothing.</p>
+<p class="callout"><strong>What they ask.</strong> On an image intensifier the entrance dose rate rises as (FOV ratio)², so 32 to 16 cm gives 4 times. Flat panels usually rise about as the FOV ratio. Collimation, not magnification, is the dose-saving way to concentrate on a small area.</p>
+</section>
+
+<section><h2 id="s10-2-4-9">Collimation</h2>
+<p>Collimation is the one control that improves the image and lowers dose for everyone in the room. KAP is proportional to field area. Closing a 20 × 20 cm field to 14 × 14 cm cuts the area from 400 to 196 cm², which about halves the KAP and the energy imparted to the patient. KAP follows the area and not the side length. A smaller irradiated volume makes less scatter, so contrast improves and staff dose falls.</p>
+<p>The entrance kerma at the field center barely changes, so peak skin dose is little affected, but the beam is kept off skin and organs that do not need it, such as the eyes, breast and thyroid. The blades can often be set on the LIH image without radiation, and a visible collimator edge proves that the field is no larger than the image.</p>
+</section>
+
+<section><h2 id="pl44-key">If you remember nothing else</h2>
+<ul>
+<li>Under AERC, high kV with low mA gives the lowest skin dose and the least contrast, and iodine (K-edge 33.2 keV) is imaged best at about 60–80 kV.</li>
+<li>Entrance skin kerma scales as (SID/SSD)² at constant detector dose, so raise the table and lower the detector.</li>
+<li>Copper filtration cuts skin dose substantially (58% for 0.35 mm Cu on a phantom) at the cost of more tube loading.</li>
+<li>Choose the lowest-dose mode that answers the question, which means fluoro store before a spot image and a low-rate run before DSA or cine.</li>
+<li>Fluoroscopy time is the weakest dose indicator because it ignores dose rate, runs and geometry, so check the reference air kerma instead.</li>
+<li>Processing saves dose only if the detector dose target is actually lowered.</li>
+<li>Electronic magnification raises the entrance dose rate by (FOV ratio)² on an image intensifier and by about the FOV ratio on a flat panel.</li>
+<li>Collimation lowers KAP in proportion to field area, improves contrast and lowers staff dose, but barely changes the entrance kerma at the field center.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl44-refs">Sources</h2>
+<ol>
+<li>Lin PJP, Rauch P, Balter S, et al. Functionality and operation of fluoroscopic automatic brightness control/automatic dose rate control logic in modern cardiovascular and interventional angiography systems. AAPM Report No. 125 (Task Group 125). College Park, MD: American Association of Physicists in Medicine; 2012. https://www.aapm.org/pubs/reports/RPT_125.pdf</li>
+<li>Lawrence Berkeley National Laboratory. X-Ray Data Booklet, Table 1-1: Electron binding energies. https://xdb.lbl.gov/Section1/Table_1-1b.htm</li>
+<li>Nicholson R, Tuffee F, Uthappa MC. Skin sparing in interventional radiology: the effect of copper filtration. Br J Radiol 2000;73(865):36–42. doi:10.1259/bjr.73.865.10721318</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Report No. 168: Radiation dose management for fluoroscopically-guided interventional medical procedures. Bethesda, MD: NCRP; 2010.</li>
+<li>Söderman M, Holmin S, Andersson T, Palmgren C, Babic D, Hoornaert B. Image noise reduction algorithm for digital subtraction angiography: clinical results. Radiology 2013;269(2):553–560. doi:10.1148/radiol.13121262</li>
+<li>Söderman M, Mauti M, Boon S, et al. Radiation dose in neuroangiography using image noise reduction technology: a population study based on 614 patients. Neuroradiology 2013;55(11):1365–1372. doi:10.1007/s00234-013-1276-0</li>
+<li>Nickoloff EL. AAPM/RSNA physics tutorial for residents: physics of flat-panel fluoroscopy systems. Survey of modern fluoroscopy imaging: flat-panel detectors versus image intensifiers and more. RadioGraphics 2011;31(2):591–602. doi:10.1148/rg.312105185</li>
+</ol></section>

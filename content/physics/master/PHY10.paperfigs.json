@@ -1,0 +1,4 @@
+[
+  { "file": "PHY10-p1", "pdf": "verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.pdf", "page": 3, "figure": "Figure 1", "panels": "all", "crop": [0.122, 0.058, 0.590, 0.292], "note": "excess relative risk of solid cancer death in low-dose atomic bomb survivor groups with LNT line and CT doses marked" },
+  { "file": "PHY10-p2", "pdf": "verdun-et-al-2008-quality-initiatives-radiation-risk-what-you-should-know-to-tell-your-patient.pdf", "page": 6, "figure": "Figure 3", "panels": "all", "crop": [0.368, 0.060, 0.884, 0.312], "note": "natural cancer death probability by age with and without 100 mSv at age 40" }
+]

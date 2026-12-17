@@ -1,0 +1,108 @@
+{
+  "slot": "MK03",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 38-year-old man was the restrained driver in a high-speed head-on collision; his left leg is shortened, flexed, and internally rotated. AP pelvic radiograph is shown. What is the next best step in management?",
+      "image": { "src": "4512960/12245_2015_76_Fig1_HTML.webp", "crop": [0, 0, 0.555, 0.59], "alt": "AP radiograph of the pelvis" },
+      "options": ["Emergent reduction of the hip", "Nonemergent MRI of the left hip", "Protected weight bearing with repeat radiographs in 1 week", "Bone scintigraphy", "Elective total hip arthroplasty"],
+      "answer": 0,
+      "explain": "The left femoral head is dislocated posterosuperiorly (arrow) and a femoral head fragment remains in the acetabulum (arrowheads): a hip fracture-dislocation. This is an emergency because prompt reduction lowers the risk of femoral head osteonecrosis. CT is obtained after closed reduction (or before open reduction if it is irreducible) to show fragments, comminution and joint congruity; MRI and delayed follow-up have no place in the acute setting.",
+      "ref": "s3"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 38-year-old man has left hip pain and deformity after a motor vehicle collision. Axial CT of the pelvis in bone window is shown. Click the abnormality.",
+      "image": { "src": "4512960/12245_2015_76_Fig1_HTML.webp", "crop": [0.565, 0.5, 1, 1], "alt": "Axial CT of the pelvis, bone window" },
+      "spot": [0.63, 0.36, 0.96, 0.68],
+      "explain": "The left femoral head lies posterior to the acetabulum, with a fracture of the head: a posterior hip fracture-dislocation (Pipkin femoral head fracture). Posterior dislocation is by far the most common direction, typically from a dashboard impact on a flexed knee. Look for a retained head fragment in the joint and an associated acetabular rim or femoral neck fracture, which change the Pipkin type and the treatment.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 24-year-old woman twisted her knee while pivoting during a basketball game and heard a pop. AP radiograph of the knee is shown. Which injury is most strongly associated with the finding at the arrow?",
+      "image": { "src": "4512960/12245_2015_76_Fig2_HTML.webp", "crop": [0, 0, 0.49, 0.53], "alt": "AP radiograph of the knee" },
+      "options": ["Anterior cruciate ligament tear", "Posterior cruciate ligament tear", "Medial collateral ligament tear", "Patellar tendon rupture", "Quadriceps tendon rupture"],
+      "answer": 0,
+      "explain": "A small vertical crescentic avulsion from the lateral tibia just below the plateau is a Segond fracture, from varus stress on an internally rotated knee. It is strongly associated with ACL tear (most cases) and meniscal tears, so it should prompt MRI. The mirror-image reverse Segond fracture of the medial tibial plateau is the one linked to PCL injury.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 30-year-old man twisted his ankle playing soccer. Ankle radiographs showed a small medial malleolar avulsion and no distal fibular fracture. A full-length radiograph of the leg is shown. Which associated injury does this combination imply?",
+      "image": { "src": "4512960/12245_2015_76_Fig3_HTML.webp", "crop": [0, 0, 0.565, 1], "alt": "AP radiograph of the tibia and fibula" },
+      "options": ["Distal tibiofibular syndesmosis disruption", "Isolated anterior talofibular ligament tear", "Achilles tendon rupture", "Lisfranc ligament disruption", "Posterior tibial tendon tear"],
+      "answer": 0,
+      "explain": "A proximal fibular shaft fracture with a medial ankle injury is a Maisonneuve fracture, which implies disruption of the distal tibiofibular syndesmosis and an unstable ankle even when the mortise looks normal. Non-weight-bearing ankle views may not show mortise widening, so medial malleolar injury or tibiofibular widening without a distal fibular fracture should prompt full-length leg and stress views. An isolated ATFL tear is a stable lateral sprain and does not explain the fibular fracture.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 27-year-old man has posterior ankle pain after a forced plantar flexion injury while playing football. Lateral radiograph of the ankle is shown. What is the most likely diagnosis of the finding at the arrow?",
+      "image": { "src": "4512960/12245_2015_76_Fig4_HTML.webp", "crop": null, "alt": "Lateral radiograph of the ankle and hindfoot" },
+      "options": ["Fracture of the lateral tubercle of the posterior talar process", "Os trigonum", "Calcaneal tuberosity avulsion fracture", "Tillaux fracture", "Lateral talar process fracture"],
+      "answer": 0,
+      "explain": "A sharply marginated, irregular lucent line through the lateral tubercle of the posterior talar process is a Shepherd fracture, often from forced plantar flexion or avulsion by the posterior talofibular ligament. The key mimic is an os trigonum, a normal accessory ossicle that is rounded or oval with smooth corticated margins. When it is equivocal, CT (or MRI or bone scan) helps, and CT is also useful because radiographs miss many talar fractures.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 33-year-old man was in a motor vehicle collision and has midfoot pain and swelling and cannot bear weight. AP radiograph of the foot is shown. What is the most likely diagnosis?",
+      "image": { "src": "4512960/12245_2015_76_Fig5_HTML.webp", "crop": [0, 0, 0.355, 1], "alt": "AP radiograph of the foot" },
+      "options": ["Lisfranc fracture-dislocation", "Chopart fracture-dislocation", "Jones fracture", "March (metatarsal stress) fracture", "Navicular body fracture"],
+      "answer": 0,
+      "explain": "The first-second metatarsal base interspace is widened (arrowheads), the second metatarsal base is out of line with the middle cuneiform (black arrow), and the bases of the lateral metatarsals are fractured: a Lisfranc (tarsometatarsal) fracture-dislocation. The medial margin of the second metatarsal base should line up with the medial margin of the middle cuneiform. A Chopart injury is one joint more proximal, at the talonavicular and calcaneocuboid joints.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman has a posterior hip dislocation after a car crash. Post-reduction CT shows a femoral head fracture with the fragment superior to the fovea capitis, plus a fracture of the posterior acetabular rim. What is the Pipkin type?",
+      "options": ["Type I", "Type II", "Type III", "Type IV"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Pipkin types I and II are isolated femoral head fractures below and above the fovea, respectively. A type I or II fracture plus a femoral neck fracture is type III, and plus an acetabular rim fracture is type IV. The superior fragment tempts type II, but the acetabular rim fracture makes it type IV.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 14-year-old girl has ankle pain after an external rotation injury. Radiographs show a vertical fracture through the anterolateral distal tibial epiphysis extending to the articular surface, with the medial part of the physis already closed. What is the Salter-Harris type?",
+      "options": ["Type I", "Type II", "Type III", "Type IV", "Type V"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "This is a juvenile Tillaux fracture: the anteroinferior tibiofibular ligament avulses the anterolateral epiphysis, which is still open while the rest of the physis has closed. The fracture runs through the epiphysis and physis without crossing the metaphysis, so it is Salter-Harris III. A fracture that also crossed the metaphysis would be type IV (as in a triplane fracture). CT best measures displacement; more than 2 mm is an indication for open reduction.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 25-year-old soccer player has midfoot pain after a low-energy twisting injury. Non-weight-bearing foot radiographs show a tiny bone fleck in the first-second metatarsal interspace and equivocal alignment at the second tarsometatarsal joint. What is the next best step?",
+      "options": ["Weight-bearing radiographs of both feet", "Reassurance and return to play", "Bone scintigraphy", "Ultrasound of the plantar fascia", "Repeat non-weight-bearing radiographs in 6 weeks"],
+      "answer": 0,
+      "explain": "A fleck sign at the first-second metatarsal interspace may be the only sign of a Lisfranc injury. In equivocal cases, weight-bearing or stress radiographs show diastasis or step-off that is not seen on resting views; a C1-M2 gap of 2 mm or more suggests instability. MRI is the choice for low-grade midfoot sprains when ligament detail is needed. Bone scintigraphy is reserved for cases where radiographs, CT and MRI remain equivocal.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 31-year-old man has knee pain after a dashboard injury. AP radiograph shows a small crescentic avulsion fragment arising from the medial tibial plateau margin. Which ligament injury is most associated with this finding?",
+      "options": ["Posterior cruciate ligament tear", "Anterior cruciate ligament tear", "Lateral collateral ligament tear", "Patellar retinaculum tear", "Popliteus tendon tear"],
+      "answer": 0,
+      "explain": "A mirror-image avulsion of the medial tibial plateau is a reverse Segond fracture, associated with PCL injury and medial meniscal tears, and it should prompt MRI. The classic (lateral) Segond fracture is the one tied to ACL tear, the tempting wrong answer.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 22-year-old dancer has lateral foot pain. Radiographs show a transverse fracture of the fifth metatarsal at the metaphyseal-diaphyseal junction, not extending beyond the fourth-fifth intermetatarsal articulation. Compared with an avulsion fracture of the fifth metatarsal tuberosity, this fracture is more prone to which outcome?",
+      "options": ["Delayed union or nonunion", "Avascular necrosis of the metatarsal head", "Peroneus longus tendon rupture", "Sesamoiditis", "Complex regional pain syndrome"],
+      "answer": 0,
+      "explain": "This is a Jones fracture, which lies in a vascular watershed of the proximal fifth metatarsal and has high rates of delayed union, nonunion and refracture, so it is often treated with non-weight-bearing casting or an intramedullary screw. A tuberosity avulsion (pseudo-Jones or dancer's fracture) is more proximal and usually heals well. Mislabeling one as the other changes management.",
+      "ref": "s12"
+    },
+    {
+      "kind": "management",
+      "stem": "A 40-year-old man fell from a ladder and has severe midfoot pain and deformity. Radiographs show incongruity at the talonavicular and calcaneocuboid joints but no clear fracture. Which imaging study is most appropriate next?",
+      "options": ["CT of the foot", "Weight-bearing radiographs", "Ultrasound of the midfoot", "Bone scintigraphy", "Repeat radiographs in 2 weeks"],
+      "answer": 0,
+      "explain": "Malalignment at the talonavicular and calcaneocuboid joints is a Chopart (midtarsal) fracture-dislocation, which is often accompanied by navicular, cuboid, calcaneal or talar fractures. Radiographs are insensitive for midfoot fractures, so CT is recommended to characterize them, and the dislocation needs urgent reduction. Weight-bearing views suit subtle Lisfranc injuries, not an obvious high-energy dislocation.",
+      "ref": "s11"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "slot": "IR11",
+  "questions": [
+    {
+      "kind": "management",
+      "stem": "A 57-year-old man with sigmoid diverticulitis has a 2.5-cm pericolic abscess on CT. He is hemodynamically stable and his fever is improving on IV antibiotics. The surgical team requests a drain. What is the most appropriate management?",
+      "options": ["Continue IV antibiotics alone", "Place a 12-Fr percutaneous drain now", "Place a 24-Fr surgical-style sump drain", "Instill tPA through a new drain", "Emergency sigmoid colectomy"],
+      "answer": 0,
+      "explain": "Most diverticular, postoperative, appendiceal and pyogenic hepatic abscesses smaller than about 3 cm respond to antibiotics, with needle aspiration added if they are refractory, so catheter drainage adds discomfort and risk without clear benefit. Catheter drainage is favored for larger collections (above roughly 5 cm), multiloculated or fistulized collections, difficult organisms, and cases that fail the conservative approach, as judged by persistent fever and leukocytosis.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 70-year-old woman has diffuse peritonitis and large-volume free intraperitoneal air from a perforated sigmoid colon, with several small ill-defined fluid pockets and no enhancing walls. Surgery requests percutaneous drainage. What is the most appropriate response?",
+      "options": ["Recommend surgical management instead", "Drain each pocket with 8-Fr catheters", "Drain the largest pocket only", "Needle-aspirate all pockets and repeat CT", "Place a drain and instill a fibrinolytic"],
+      "answer": 0,
+      "explain": "A grossly perforated viscus, generalized peritonitis and collections without a mature wall are poor indications for percutaneous drainage: the source is not controlled and drains add risk (bleeding, spread of infection, organ injury) without clear benefit. These patients need surgical source control. Percutaneous drainage works best for walled-off collections.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 34-year-old man who recently returned from Mexico has right upper quadrant pain and fever. CT shows a 4-cm solitary hepatic abscess, and serology for Entamoeba histolytica is positive. What is the most appropriate initial treatment?",
+      "options": ["Amebicidal drug therapy alone", "Percutaneous catheter drainage", "PAIR with a scolicidal agent", "Surgical unroofing of the abscess", "Transarterial embolization"],
+      "answer": 0,
+      "explain": "Most amebic liver abscesses resolve with amebicidal medication (metronidazole) alone, even when large. Needle aspiration, repeated as needed, is reserved for refractory or very large abscesses (for example, impending rupture). PAIR is a technique for echinococcal cysts, not amebic abscesses.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman has a 7-cm postoperative pelvic abscess containing thick, viscous pus. A colleague insists on a 20-Fr catheter because the fluid is viscous. Which statement best reflects the evidence on catheter size?",
+      "options": ["Small-bore catheters succeed in most viscous abscesses", "Catheters under 14 Fr usually occlude with viscous pus", "Initial catheter size determines drainage time", "Large-bore catheters lower the need for surgery", "Viscous pus requires a sump drain from the outset"],
+      "answer": 0,
+      "explain": "Retrospective series over four decades show that roughly 6–10 Fr catheters treat most abdominal abscesses, including viscous ones, with upsizing needed only in a small minority; neither initial catheter size nor viscosity predicts drainage time. Initial large-bore catheters are reasonable mainly for collections containing organizing hematoma or fecal material.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 84-year-old man who is a poor surgical candidate has an 8-Fr percutaneous cholecystostomy tube for acute calculous cholecystitis. Before the tube is removed or exchanged, why is it important that the percutaneous tract has matured?",
+      "options": ["To prevent bile peritonitis", "To prevent hemobilia", "To prevent tract seeding", "To prevent gallstone recurrence", "To prevent catheter-related pneumothorax"],
+      "answer": 0,
+      "explain": "Before removal or exchange, a mature fibrous tract is needed so that bile does not leak freely into the peritoneal cavity and cause bile peritonitis. Small-bore catheters (under 9 Fr) are well documented to treat acute cholecystitis and to form a tract suitable for removal, so a large-bore catheter is not required for this purpose.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 66-year-old woman has right upper quadrant pain and fever 1 month after cholecystectomy. Contrast-enhanced CT is shown. Colon and duodenum lie anterior and medial to the collection. Which percutaneous route is most appropriate for catheter drainage?",
+      "image": { "src": "11631372/10-1055-s-0044-1791719-i001574-1.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Transhepatic", "Transgastric", "Transduodenal", "Posterior transrenal", "Transcolonic"],
+      "answer": 0,
+      "explain": "The abscess sits in the gallbladder fossa with bowel blocking an anterior approach, so the safe window is through the liver. A transhepatic route is safe and effective for otherwise inaccessible collections and is used most often for abscesses in the gallbladder bed after cholecystectomy. Crossing bowel or the kidney risks contamination, fistula and bleeding.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 29-year-old woman has a 6-cm complex tubo-ovarian abscess deep in the pelvis that has not responded to 72 hours of IV antibiotics. On CT, bowel loops and the bladder lie between the abscess and the anterior abdominal wall. Which drainage approach is most appropriate?",
+      "options": ["Transvaginal catheter drainage", "Transabdominal drainage through small bowel", "Transvesical catheter drainage", "Continued antibiotics for 4 more weeks", "Transgluteal drainage through the piriformis"],
+      "answer": 0,
+      "explain": "Deep pelvic abscesses without an anterior window, such as tubo-ovarian abscesses, are commonly drained transvaginally or transrectally, with high clinical success; the transvaginal route is preferred by some to avoid contamination by colonic flora. The urinary bladder should not be crossed because of the risk of infection and injury, and crossing bowel risks a fistula.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man has a loculated, viscous postoperative abscess that is draining poorly through a correctly positioned catheter. The surgical team asks about adding intracavitary tPA. Which statement best reflects the evidence?",
+      "options": ["Randomized trials show no consistent benefit, but the risk is low", "tPA is contraindicated owing to frequent major hemorrhage", "Randomized trials show large gains in cure rate", "tPA reliably closes an associated enteric fistula", "tPA should replace catheter upsizing in all cases"],
+      "answer": 0,
+      "explain": "Early retrospective series reported high success with fibrinolytic instillation, but larger prospective randomized trials comparing fibrinolytic with saline found no consistent difference in clinical success. Bleeding complications were essentially absent across studies, so the therapy is low risk if used. Fistulas were a common cause of failure, and fibrinolytics do not treat them.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 60-year-old woman has increasing abdominal distension and tachypnea. Coronal contrast-enhanced CT is shown; no tissue diagnosis exists. The referring team requests catheter drainage of the large cystic component. What is the next best step?",
+      "image": { "src": "11631372/10-1055-s-0044-1791719-i001574-2.webp", "crop": [0, 0, 0.497, 1], "alt": "Coronal contrast-enhanced CT of the abdomen and pelvis" },
+      "options": ["Needle biopsy of the nodular component", "Immediate large-bore catheter drainage", "Transvaginal catheter drainage", "Intracavitary fibrinolytic instillation", "Repeat CT in 3 months"],
+      "answer": 0,
+      "explain": "A large cystic mass with enhancing mural nodules (arrows) may be malignant (for example, ovarian), and draining it before diagnosis risks tract seeding and peritoneal spread that can upstage early disease; potentially curable tumors should be resected. Obtain tissue first by needle aspiration or biopsy, discuss the risks with the referring team, and document the decision. Palliative drainage can then be considered if appropriate.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 48-year-old woman has a 5-cm cystic right lower quadrant mass arising from the appendix with mild surrounding stranding and low-grade fever. A drain is requested for a presumed appendiceal abscess. Which complication is the main reason to avoid percutaneous drainage before a diagnosis is made?",
+      "options": ["Pseudomyxoma peritonei", "Enterocutaneous fistula from the cecum", "Septic thrombophlebitis of the portal vein", "Inferior epigastric artery injury", "Retained catheter fragment"],
+      "answer": 0,
+      "explain": "A cystic appendiceal mass may be a mucinous neoplasm, and puncturing or draining it can spill mucin and tumor cells into the peritoneum, producing pseudomyxoma peritonei, which is difficult to manage and markedly worsens prognosis. Tissue diagnosis, appropriate imaging and surgical consultation should come first. Fistula and vessel injury are general procedural risks, not the specific reason for caution here.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 74-year-old woman with unresectable recurrent endometrial carcinosarcoma has right lower quadrant pain, fever and leukocytosis that persist despite several days of IV antibiotics and supportive care. Contrast-enhanced CT is shown. What is the most appropriate next step?",
+      "image": { "src": "11631372/10-1055-s-0044-1791719-i001574-3.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial contrast-enhanced CT of the lower abdomen" },
+      "options": ["Palliative percutaneous catheter drainage", "Curative en bloc surgical resection", "Indefinite oral antibiotics alone", "Transarterial chemoembolization", "Fine-needle aspiration only"],
+      "answer": 0,
+      "explain": "The mass has cystic (large arrow) and solid (small arrow) components consistent with an infected necrotic tumor. When a known tumor becomes infected, cannot be resected, and sepsis persists despite antibiotics, percutaneous drainage is appropriate for palliation after the risks have been discussed and documented. Needle aspiration alone rarely controls a mixture of necrotic tumor and pus.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-association",
+      "stem": "The same patient has a drain placed in her infected necrotic pelvic tumor, as shown. Compared with drainage of an ordinary postoperative abscess, what should she and her team expect?",
+      "image": { "src": "11631372/10-1055-s-0044-1791719-i001574-3.webp", "crop": [0.503, 0, 1, 1], "alt": "Axial CT of the lower abdomen after an intervention" },
+      "options": ["Prolonged or permanent catheterization", "Catheter removal within 1 week", "A higher rate of tract maturation", "Routine conversion to an internal stent", "No risk of reaccumulation once drained"],
+      "answer": 0,
+      "explain": "Drainage of infected tumors often requires months of catheterization or a permanent catheter because the cavity recurs, the tract forms poorly, and the tract can be seeded by tumor. Sepsis and pain are usually palliated well, but these features distinguish neoplastic from nonneoplastic abscess drainage and should be discussed before the procedure.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old man has fever and leukocytosis 2 weeks after Y-90 radioembolization of the right hepatic lobe for hepatocellular carcinoma. He had a prior biliary-enteric anastomosis. Nonenhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "11631372/10-1055-s-0044-1791719-i001574-4.webp", "crop": [0, 0, 0.33, 1], "alt": "Axial nonenhanced CT of the liver" },
+      "options": ["Hepatic abscess", "Biloma", "Hepatic infarct", "Portal venous gas", "Radiation-induced liver disease"],
+      "answer": 0,
+      "explain": "A complex collection with multiple gas bubbles in the treated lobe in a febrile patient is a hepatic abscess, a recognized complication of radioembolization and thermal ablation that is more likely after prior biliary intervention. A biloma is a simple fluid collection without gas, and portal venous gas branches to the liver periphery rather than forming a focal collection.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "In the same patient, the hepatic collection is punctured and contrast is injected through the needle. What does the small arrow show?",
+      "image": { "src": "11631372/10-1055-s-0044-1791719-i001574-4.webp", "crop": [0.336, 0, 0.664, 1], "alt": "Fluoroscopic image of the right upper quadrant during contrast injection" },
+      "options": ["Fistula to the biliary tree", "Opacified portal vein branches", "Opacified hepatic veins", "Contrast in the duodenal bulb", "Hepatic lymphatic channels"],
+      "answer": 0,
+      "explain": "Contrast passes from the abscess cavity (large arrow) into thin branching tubular structures converging toward the hilum, the bile ducts, indicating a cavity-biliary fistula. Fistulas (biliary, enteric, bronchopleural) are common in post-ablation and post-radioembolization abscesses and make drainage protracted, sometimes permanent. Portal and hepatic veins would wash out rapidly and are not opacified from an abscess cavity.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 9-year-old boy has fever and left upper quadrant pain. CT shows a single 4-cm unilocular splenic abscess. Blood cultures grow a gram-positive coccus and he is hemodynamically stable. Antibiotics have been started. What is the most appropriate additional management?",
+      "options": ["Percutaneous aspiration or catheter drainage", "Urgent splenectomy", "Splenic artery embolization", "Intracavitary fibrinolytic therapy", "Partial splenectomy with omental patch"],
+      "answer": 0,
+      "explain": "Simple, unilocular splenic abscesses respond well to percutaneous aspiration or drainage, which preserves the immune function of the spleen, a particular priority in children. Splenectomy is reserved for refractory, complex or multilocular abscesses and for poor prognostic features such as multiple abscesses or gram-negative infection. Fibrinolysis for splenic abscesses is supported only by case reports.",
+      "ref": "s7"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+<!--title: Fluoroscopy dose metrics and FDA limits-->
+<section><h2 id="s10-4-2">Quality control</h2>
+<p>This lesson is about two sets of numbers: the ones in the federal rules and the ones on the console. Both are tested reliably, and both come down to memorizing a short table and knowing what each number does and does not tell you. Quality control comes first because it is short.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Every fluoroscope needs acceptance testing and an evaluation by a qualified medical physicist at least annually, and The Joint Commission (TJC) requires the annual evaluation in the hospitals it accredits. The physicist measures typical and maximum entrance air kerma rates, half-value layer (HVL), kV accuracy, collimation, high-contrast resolution, low-contrast sensitivity, artifacts, display performance and the accuracy of the displayed dose metrics.</p>
+</section>
+
+<section><h2 id="s10-4-3">Dose quantities and where they are measured</h2>
+<p>Three quantities are easy to confuse. <strong>Air kerma</strong> (Gy) is what instruments measure and what the console displays. <strong>Absorbed dose to skin</strong> (Gy) is what causes tissue reactions. <strong>Effective dose</strong> (Sv) is a risk-weighted whole-body quantity for stochastic risk in populations (Lesson 7).</p>
+<p>The console gets its numbers from two places (<a class="xref" href="#x-phy21-d2">Figure 46.1</a>). A <strong>kerma-area product (KAP) meter</strong> is a flat ionization chamber at the collimator exit that integrates air kerma over the whole field, although many systems calculate KAP from the technique factors and collimator settings instead. The <strong>reference air kerma</strong> (K<sub>a,r</sub>) is the air kerma at the interventional reference point (IRP), which is defined below.</p>
+<p>KAP does not depend on distance from the source, because air kerma falls as 1/d² while the field area grows as d². Skin dose does depend on distance, so KAP alone cannot give you skin dose.</p>
+
+<figure class="fig" id="x-phy21-d2"><img src="/physics/img/PHY21-d2.svg" width="860" height="560" alt="Side-view diagram of a C-arm with the x-ray tube below the table, the KAP chamber at the collimator, the patient on the table, the isocentre, the interventional reference point 15 cm toward the source, and the image receptor above"><figcaption><b class="cap-label">Figure 46.1.</b> <span class="cap-p"><strong>Where the displayed numbers come from.</strong> The KAP chamber sits at the collimator. K<sub>a,r</sub> is reported free in air at the IRP, 15 cm from the isocenter toward the tube. Skin dose differs from K<sub>a,r</sub> by the inverse-square distance to the real skin, table and pad attenuation, backscatter and the air-to-tissue factor.</span></figcaption></figure>
+</section>
+
+<section><h2 id="s10-4-4">Federal regulations</h2>
+<p>The FDA standard, 21 CFR 1020.30–1020.32, binds manufacturers. States regulate the users (registration, inspection, operator rules and occupational limits), and TJC adds accreditation requirements. <a class="xref" href="#x-phy21-t2">Table 46.1</a> collects the federal numbers, and it is worth memorizing whole.</p>
+
+<h3 id="s10-4-4-1">Dose rate limits</h3>
+<p>The air kerma rate (AKR) may not exceed <strong>88 mGy/min (10 R/min)</strong> in normal fluoroscopy on a unit with automatic exposure rate control (AERC). Units without AERC are limited to 44 mGy/min. Optional <strong>high-level control</strong> may reach <strong>176 mGy/min (20 R/min)</strong>, but it needs a separate activation and continuous pressure, and it sounds a continuous audible signal for as long as it is on. The awkward SI values are only conversions of 10 and 20 R/min: 10 R/min × 8.76 mGy/R ≈ 88 mGy/min.</p>
+<p>Recorded acquisitions (cine, DSA and digital runs) are <strong>exempt</strong> from these limits. A DSA run measured at 400 mGy/min does not violate them.</p>
+<p>The AKR is measured 1 cm above the tabletop for an under-table tube, 30 cm above it for an over-table tube, and 30 cm from the receptor for a C-arm. These compliance points are not the IRP, and they turn up as wrong answers to questions about the IRP.</p>
+<p class="callout"><strong>What they ask.</strong> The limit is 88 mGy/min (10 R/min) in normal mode with AERC and 176 mGy/min (20 R/min) with high-level control, which sounds a continuous signal. Cine and DSA are exempt. Watch the units: 10 is the limit in R/min, not in mGy/min.</p>
+
+<h3 id="s10-4-4-2">Audible alarms</h3>
+<p>Fluoroscopes built since June 2006 display the fluoroscopy time and sound an <strong>audible signal after every 5 minutes</strong> of beam-on time. Older units had a 5-minute timer that sounded until someone reset it. The alarm is a reminder, not a dose limit. The same rule requires <strong>last-image hold</strong> and a display of the AKR and the cumulative air kerma.</p>
+
+<h3 id="s10-4-4-3">Minimum source-to-skin distance</h3>
+<p>A spacer cone or the tube housing keeps the skin at least <strong>38 cm</strong> from the focal spot on stationary units and <strong>30 cm</strong> on mobile units. The minimum is 20 cm for special surgical use and 19 cm on mini C-arms labeled for extremities. Removing the spacer from a C-arm defeats a safety device.</p>
+
+<h3 id="s10-4-4-4">Interventional reference point</h3>
+<p>For an isocentric C-arm the reference point lies on the central ray <strong>15 cm from the isocenter toward the tube</strong>. That is where the entrance skin of an average adult would sit with the target at the isocenter. The displayed values must be accurate within <strong>±35%</strong>, which is a generous tolerance for a number you are about to make decisions with.</p>
+<p>The FDA does not require a KAP display. IEC 60601-2-43, the international standard for interventional equipment, does, and modern interventional systems show K<sub>a,r</sub>, its rate and KAP.</p>
+<p class="callout"><strong>What they ask.</strong> K<sub>a,r</sub> is defined at the IRP, 15 cm from the isocenter toward the tube, and not at the isocenter. The display may be off by ±35%.</p>
+
+<h3 id="s10-4-4-5">Table attenuation and HVL</h3>
+<p>The HVL rule is a <strong>minimum</strong>, not a maximum: at least 2.9 mm Al at 80 kV on equipment made since June 2006. The rule exists so that low-energy photons, which dose the skin, are filtered out. High-output units must also offer extra selectable filtration, which in practice is copper.</p>
+<p>With an under-table tube, the table and pad lie between the tube and the patient. They do not raise skin dose. They remove about 15–50% of the beam before it reaches the skin, which is one reason K<sub>a,r</sub>, reported free in air, overstates skin dose.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The FDA also caps the aluminum equivalent of anything placed between the patient and the image receptor, measured at 100 kV. The cap is 1.2 mm for a fixed tabletop, 1.7 mm for a movable one or one with a single articulated joint, and 2.3 mm for cradles, cantilevered tabletops and those with two or more joints.</p>
+
+<figure class="tbl" id="x-phy21-t2"><figcaption><b class="cap-label">Table 46.1.</b> <span class="cap-title">FDA requirements for fluoroscopes (21 CFR 1020.30–1020.32)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Requirement</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td>Maximum AKR, normal mode with AERC</td><td>88 mGy/min (10 R/min)</td></tr>
+<tr><td>Maximum AKR, high-level control</td><td>176 mGy/min (20 R/min), continuous audible signal</td></tr>
+<tr><td>Recorded acquisitions (cine, DSA)</td><td>Exempt from AKR limits</td></tr>
+<tr><td>Fluoroscopy timer</td><td>Audible signal every 5 min</td></tr>
+<tr><td>Dose display (built since June 2006)</td><td>AKR and cumulative air kerma, ±35%</td></tr>
+<tr><td>C-arm reference point</td><td>15 cm from isocenter toward the source</td></tr>
+<tr><td>Minimum source-to-skin distance</td><td>38 cm stationary; 30 cm mobile; 20 cm special surgical</td></tr>
+<tr><td>Minimum HVL at 80 kV</td><td>2.9 mm Al (2.3 mm Al before June 2006)</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>A KAP display is required by IEC 60601-2-43, not by the FDA.</p></div>
+</figure>
+</section>
+
+<section><h2 id="s10-4-5">Dose metrics</h2>
+<p>Each number on the console answers a different question, and the exam tests which number goes with which risk (<a class="xref" href="#x-phy21-t3">Table 46.2</a>).</p>
+
+<h3 id="s10-4-5-1">Peak skin dose</h3>
+<p><strong>Peak skin dose (PSD)</strong> is the highest absorbed dose at any point of the skin, including backscatter. It is the number that predicts erythema, epilation and necrosis, and it is rarely measured. It is estimated from K<sub>a,r</sub> and the geometry, from skin-dose mapping software, or from film, and even good estimates are uncertain by about ±50%.</p>
+
+<h3 id="s10-4-5-2">Entrance air kerma</h3>
+<p>Entrance air kerma is the air kerma where the central ray enters the patient. To get it from K<sub>a,r</sub>, correct for the inverse-square distance to the real skin and for the transmission of the table and pad (about 0.5–0.85). To turn that into skin dose, multiply by the backscatter factor (about 1.0–1.5) and by the air-to-tissue factor (≈ 1.06).</p>
+<p>Here is the calculation once with real numbers. K<sub>a,r</sub> is 4.0 Gy at an IRP 60 cm from the source, but the skin is 65 cm away. The skin air kerma is 4.0 × (60/65)<sup>2</sup> × 0.75 = 2.55 Gy. Multiplying by 1.35 and 1.06 gives a skin dose of about <strong>3.7 Gy</strong>, provided the beam never moved.</p>
+<p>That last condition matters, because spreading the same K<sub>a,r</sub> over several angles lowers the PSD. For non-isocentric work, PSD/K<sub>a,r</sub> is near 1. For isocentric work, it exceeds 1 with one fixed projection and falls below 1 with many angles.</p>
+
+<h3 id="s10-4-5-3">Kerma-area product</h3>
+<p>KAP, formerly called dose-area product (DAP), is air kerma × field area, in Gy·cm². It tracks the total energy delivered to the patient, so it correlates best with <strong>stochastic risk and effective dose</strong>, and with the scatter reaching staff.</p>
+<p>KAP says nothing about where the energy went. A KAP of 300 Gy·cm² is 3 Gy of skin air kerma through one 10 × 10 cm field, but only 0.75 Gy through a 20 × 20 cm field. To get the air kerma, divide the KAP by the field area at the skin. Tighter collimation lowers KAP but barely changes K<sub>a,r</sub>.</p>
+
+<h3 id="s10-4-5-4">Cumulative air kerma</h3>
+<p><strong>Cumulative air kerma</strong> is now called K<sub>a,r</sub>, and the older term is “cumulative dose”. It is the total air kerma at the IRP for the whole procedure, fluoroscopy plus acquisitions, counted as if every exposure went through the same skin. It is the best real-time indicator of skin risk on modern units, but it ignores beam motion, the table, backscatter and where the skin really is. Lesson 47 covers how far off that can put it.</p>
+
+<h3 id="s10-4-5-5">Beam-on time and number of runs</h3>
+<p><strong>Fluoroscopy time</strong> is easy to record, and that is the only thing in its favor. It is the worst predictor of dose because it ignores dose rate, patient size, magnification, angle and every acquisition run, and the runs may contribute most of the dose. Record the <strong>number of runs and frames</strong> as well. NCRP Report 168 still lists a 60-minute fluoroscopy-time trigger but calls it the weakest indicator.</p>
+
+<figure class="tbl" id="x-phy21-t3"><figcaption><b class="cap-label">Table 46.2.</b> <span class="cap-title">Fluoroscopy dose metrics and what they predict</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Metric</th><th>Unit</th><th>Best indicator of</th><th>Main limitation</th></tr></thead>
+<tbody>
+<tr><td>Peak skin dose</td><td>Gy</td><td>Skin injury</td><td>Rarely measured; ±50%</td></tr>
+<tr><td>K<sub>a,r</sub></td><td>Gy</td><td>Skin risk, real time</td><td>Assumes one fixed field, free in air</td></tr>
+<tr><td>KAP</td><td>Gy·cm²</td><td>Stochastic risk, staff scatter</td><td>No dose distribution</td></tr>
+<tr><td>Fluoroscopy time</td><td>min</td><td>Operator activity</td><td>Ignores dose rate and runs</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> KAP (Gy·cm²) goes with stochastic risk and staff scatter. Peak skin dose goes with skin injury. K<sub>a,r</sub> at the IRP is the practical real-time indicator of skin risk. Fluoroscopy time is the weakest metric.</p>
+</section>
+
+<section><h2 id="pl46-key">If you remember nothing else</h2>
+<ul>
+<li>The FDA limits the air kerma rate to 88 mGy/min (10 R/min) in normal mode with AERC and 176 mGy/min (20 R/min) with high-level control, and recorded acquisitions are exempt.</li>
+<li>The audible signal after every 5 minutes of beam-on time is a reminder, not a dose limit.</li>
+<li>The minimum source-to-skin distance is 38 cm on stationary units and 30 cm on mobile units.</li>
+<li>K<sub>a,r</sub> is reported free in air at the IRP, 15 cm from the isocenter toward the tube, and the display may be off by ±35%.</li>
+<li>KAP (Gy·cm²) does not depend on distance and tracks stochastic risk and staff scatter, but it cannot tell you skin dose.</li>
+<li>Peak skin dose predicts skin injury, and K<sub>a,r</sub> is the best real-time indicator of skin risk on the console.</li>
+<li>Skin dose is K<sub>a,r</sub> corrected for inverse-square distance and table transmission, then multiplied by the backscatter factor (about 1.0–1.5) and the air-to-tissue factor (≈ 1.06).</li>
+<li>Fluoroscopy time is the weakest dose metric because it ignores dose rate and acquisition runs.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl46-refs">Sources</h2>
+<ol>
+<li>Fisher RF, Applegate KE, Berkowitz LK, et al. AAPM Medical Physics Practice Guideline 12.a: Fluoroscopy dose management. J Appl Clin Med Phys 2022;23(3):e13526. doi:10.1002/acm2.13526</li>
+<li>American College of Radiology, American Association of Physicists in Medicine. ACR–AAPM Technical Standard for Diagnostic Medical Physics Performance Monitoring of Fluoroscopic Equipment (revised 2026). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=117</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.32, Fluoroscopic equipment. https://www.ecfr.gov/current/title-21/section-1020.32</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30, Diagnostic x-ray systems and their major components (paragraphs (m) and (n)). https://www.ecfr.gov/current/title-21/section-1020.30</li>
+<li>DeLorenzo MC, Goode AR. Evaluation of skin dose calculation factors in interventional fluoroscopy. J Appl Clin Med Phys 2019;20(12):159–168. doi:10.1002/acm2.12725</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Report No. 168, Radiation dose management for fluoroscopically-guided interventional medical procedures. Bethesda, MD: NCRP, 2010.</li>
+</ol></section>

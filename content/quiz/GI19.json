@@ -1,0 +1,108 @@
+{
+  "slot": "GI19",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 63-year-old man with hepatitis B cirrhosis undergoes gadoxetate-enhanced liver MRI for HCC surveillance. The lesion at the arrow does not wash out on the portal phase, does not restrict diffusion, and is only faintly hypointense on the hepatobiliary phase. What does the arrow indicate?",
+      "image": { "src": "6385906/CLD-12-50-g001.webp", "crop": [0, 0, 1, 0.475], "alt": "Axial arterial-phase T1-weighted gadoxetate-enhanced MRI of the upper abdomen" },
+      "options": ["Arterioportal shunt", "Small hepatocellular carcinoma", "Flash-filling hemangioma", "Focal nodular hyperplasia", "Hypervascular metastasis"],
+      "answer": 0,
+      "explain": "A peripheral, ill-defined, wedge-shaped focus of arterial enhancement that fades on later phases is a transient hepatic intensity difference from an arterioportal shunt. Most shunts are invisible on the hepatobiliary phase, but a minority appear as a defect and can mimic a small HCC. Unlike the nodular HCC marked by the arrowheads, the shunt is wedge-shaped and subcapsular, lacks washout and diffusion restriction, and has lower lesion-to-liver contrast on the hepatobiliary phase.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old man has painless jaundice and a central hilar mass. T2-weighted images show dilated intrahepatic bile ducts in the left lobe only. A hepatobiliary-phase gadoxetate image is shown. What is the most likely explanation for the lower signal of the left lobe (arrows)?",
+      "image": { "src": "6385906/CLD-12-50-g003.webp", "crop": [0, 0.51, 1, 1], "alt": "Axial hepatobiliary-phase T1-weighted gadoxetate-enhanced MRI of the liver" },
+      "options": ["Hepatocyte dysfunction from segmental biliary obstruction", "Diffuse infiltrative tumor throughout the left lobe", "Focal fat deposition in the left lobe", "Focal confluent fibrosis", "Sinusoidal obstruction syndrome"],
+      "answer": 0,
+      "explain": "Sustained bile duct obstruction causes hepatocellular edema and dysfunction, so the obstructed segment takes up and excretes less gadoxetate and looks hypointense on the hepatobiliary phase. The affected segment can also be bright on T1 and T2 and may show arterial hyperenhancement. A lobar distribution that exactly matches the dilated ducts favors this functional change over diffuse tumor infiltration, which would usually produce mass effect and an abnormal parenchymal texture.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 72-year-old man with cirrhosis had stereotactic body radiation therapy for a small HCC in the left lobe four months ago. The treated region is hyperenhancing on the arterial phase without washout, has no diffusion restriction, and exerts no mass effect on vessels. The hepatobiliary-phase image is shown. What is the most likely diagnosis for the area at the arrows?",
+      "image": { "src": "6385906/CLD-12-50-g004.webp", "crop": [0.25, 0.68, 0.755, 1], "alt": "Axial hepatobiliary-phase T1-weighted gadoxetate-enhanced MRI of the liver" },
+      "options": ["Radiation-induced parenchymal change", "Recurrent hepatocellular carcinoma", "Hepatic abscess", "Intrahepatic cholangiocarcinoma", "Portal vein tumor thrombus"],
+      "answer": 0,
+      "explain": "After SBRT the irradiated liver develops veno-occlusive change with compensatory arterial hyperperfusion, so it enhances on the arterial phase and is hypointense on the hepatobiliary phase because of edema and hepatocyte dysfunction. Its irregular border conforms to the radiation field rather than to a mass. Residual or recurrent HCC is suggested by washout, diffusion restriction, and mass effect, whereas radiation change lacks these and shows volume loss on follow-up.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 59-year-old man with a hypervascular 4-cm HCC in the right lobe (arrow) is being evaluated for resection. The hepatobiliary-phase gadoxetate image is shown. The irregular, flame-like hypointensity just outside the tumor margin (arrowheads) is a predictor of which feature?",
+      "image": { "src": "6385906/CLD-12-50-g005.webp", "crop": [0, 0.337, 1, 0.662], "alt": "Axial hepatobiliary-phase T1-weighted gadoxetate-enhanced MRI of the liver" },
+      "options": ["Microvascular invasion", "Fibrolamellar subtype", "Intratumoral fat", "Tumor capsule", "Satellite hemangioma"],
+      "answer": 0,
+      "explain": "Peritumoral hepatobiliary-phase hypointensity is a recognized predictor of microvascular invasion. Tumor thrombi in minute portal branches alter perfusion of the adjacent parenchyma, which then takes up less gadoxetate. The peritumoral zone is darker than background liver but less dark than the tumor itself, which helps separate it from direct tumor extension.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old woman is receiving oxaliplatin-based chemotherapy for colon cancer. Restaging MRI shows a new peripheral right-lobe lesion that is nearly indiscernible on the portal phase, has no rim enhancement, shows little diffusion restriction, and is ill-defined and heterogeneous on the hepatobiliary phase. The T2-weighted image is shown. What is the most likely diagnosis?",
+      "image": { "src": "6385906/CLD-12-50-g006.webp", "crop": [0, 0, 1, 0.32], "alt": "Axial fat-suppressed T2-weighted MRI of the upper abdomen" },
+      "options": ["Focal sinusoidal obstruction syndrome", "Colorectal liver metastasis", "Pyogenic hepatic abscess", "Hepatic hemangioma", "Focal fat deposition"],
+      "answer": 0,
+      "explain": "Oxaliplatin can injure the sinusoidal endothelium and cause sinusoidal obstruction syndrome, which occasionally forms a focal lesion that mimics a metastasis. Clues to focal SOS are a nonspherical, ill-defined margin with heterogeneous internal signal, no rim enhancement, and less diffusion restriction than a metastasis would show. Colorectal metastases are typically round with rim (target) enhancement and clear diffusion restriction.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 61-year-old man with alcohol-related cirrhosis has a lesion (arrows) in the right anterior segment that is mildly T2 hyperintense, shows delayed enhancement on the transitional phase, and has become smaller compared with an MRI one year ago. The hepatobiliary-phase image is shown. What is the most likely diagnosis?",
+      "image": { "src": "6385906/CLD-12-50-g009.webp", "crop": [0.25, 0.68, 0.755, 1], "alt": "Axial hepatobiliary-phase T1-weighted gadoxetate-enhanced MRI of the liver" },
+      "options": ["Focal confluent fibrosis", "Infiltrative hepatocellular carcinoma", "Intrahepatic cholangiocarcinoma", "Arterioportal shunt", "Focal fat deposition"],
+      "answer": 0,
+      "explain": "Focal confluent fibrosis is a wedge-shaped area radiating from the porta hepatis with retraction or flattening of the overlying capsule, typically in the anterior right lobe or medial left lobe of a cirrhotic liver. Fibrosis replaces hepatocytes, so it is hypointense on the hepatobiliary phase and shows delayed enhancement. Intrahepatic cholangiocarcinoma can also retract the capsule and enhance late, but it is a mass that grows, whereas confluent fibrosis loses volume over time.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has an incidental lesion (arrows) in the anterior portion of segment IV near the falciform ligament. It is not visible on the in-phase image, does not displace vessels, and is mildly hypointense on the hepatobiliary phase. The opposed-phase (out-of-phase) T1-weighted image is shown. What is the most likely diagnosis?",
+      "image": { "src": "6385906/CLD-12-50-g010.webp", "crop": [0, 0.35, 1, 0.668], "alt": "Axial opposed-phase T1-weighted gradient-echo MRI of the upper abdomen" },
+      "options": ["Focal fat deposition", "Hepatocellular adenoma", "Hepatic metastasis", "Focal nodular hyperplasia", "Peliosis hepatis"],
+      "answer": 0,
+      "explain": "Signal loss on the opposed-phase image indicates intravoxel fat, and the anterior segment IV next to the falciform ligament is a classic site of focal fat deposition. The absence of mass effect on vessels and poorly defined margins also argue against a tumor. Focal fat is usually isointense on the hepatobiliary phase, but some areas are hypointense because of fat-related hepatocyte dysfunction; a fat-containing adenoma would be a well-defined mass and not tied to this typical location.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old man with HCC has thrombus in several segment VIII portal vein branches. On the hepatobiliary phase there is a hypointense area in the corresponding parenchyma. Which feature best favors a perfusion-related defect over tumor infiltration?",
+      "options": ["Wedge shape with its apex pointing to the hilum", "Round shape with a hypointense rim", "Restricted diffusion with mass effect", "Washout on the portal venous phase", "Intralesional signal drop on opposed-phase imaging"],
+      "answer": 0,
+      "explain": "When portal flow is lost and arterial compensation is insufficient, the territory of the occluded branch becomes congested and fibrotic and appears as a geographic or wedge-shaped defect on the hepatobiliary phase, often with arterial-phase THID. The defect follows the portal segment: its apex points to the hepatic hilum and its straight border meets the corresponding hepatic vein branch. Washout, restriction, and mass effect would instead suggest tumor.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "Why do metastases and most hepatocellular carcinomas appear hypointense to liver on the hepatobiliary phase of gadoxetate-enhanced MRI?",
+      "options": ["They lack functioning hepatocytes that take up the agent", "They have a higher extracellular volume than liver", "They contain paramagnetic iron that shortens T2*", "They are supplied by the hepatic artery rather than the portal vein", "They retain the agent in dilated sinusoids"],
+      "answer": 0,
+      "explain": "Gadoxetate first behaves like an extracellular agent and then is progressively taken up by hepatocytes and excreted into bile, so normal liver becomes bright in the hepatobiliary phase. Lesions without hepatocytes (metastases, cholangiocarcinoma) or with poorly functioning hepatocytes (most HCCs, many adenomas) cannot accumulate the agent and appear dark. The pitfall is that any process that injures hepatocytes or reduces their number can create the same hypointensity without a tumor.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 44-year-old man with no history of malignancy has peripheral blood eosinophilia. Gadoxetate MRI shows two small nonspherical liver lesions with fuzzy, ill-defined margins that are heterogeneously hypointense on the hepatobiliary phase. What is the most appropriate next step?",
+      "options": ["Follow-up imaging", "Surgical resection", "Radiofrequency ablation", "Transarterial chemoembolization", "Systemic chemotherapy"],
+      "answer": 0,
+      "explain": "Focal eosinophilic infiltration is a nonspherical, ill-defined, hepatobiliary-phase hypointense lesion that occurs with peripheral eosinophilia. When the appearance is typical and the clinical setting fits, imaging follow-up is appropriate; the lesions may change location or resolve, which itself supports the diagnosis. Biopsy is reserved for uncertain cases, especially in patients with a known malignancy, where metastasis is the key alternative.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 31-year-old male bodybuilder who uses anabolic steroids has a peripheral liver lesion with ill-defined margins, little mass effect, centripetal enhancement, and mild hypointensity on the hepatobiliary phase. What is the most likely diagnosis?",
+      "options": ["Peliosis hepatis", "Fibrolamellar carcinoma", "Hepatic abscess", "Focal nodular hyperplasia", "Hepatic angiosarcoma"],
+      "answer": 0,
+      "explain": "Peliosis hepatis consists of blood-filled lacunar spaces with sinusoidal dilatation and is associated with anabolic steroids, oral contraceptives, corticosteroids, chronic wasting diseases, and long-standing HIV infection. Because the cavities lack functioning hepatocytes, it is hypointense on the hepatobiliary phase, and its enhancement varies with the age of the blood. Ill-defined margins and little mass effect favor peliosis over a neoplasm; focal nodular hyperplasia, by contrast, contains functioning hepatocytes and is typically iso- to hyperintense on the hepatobiliary phase.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old woman develops jaundice and hepatomegaly after myeloablative conditioning for hematopoietic stem cell transplantation. Gadoxetate MRI is performed. Which hepatobiliary-phase pattern is most characteristic of the likely diagnosis?",
+      "options": ["Diffuse hypointensity with a reticular pattern", "Multiple well-defined round defects with rims", "Segmental wedge-shaped defect pointing to the hilum", "Uniform hyperintensity with biliary excretion", "Peripheral wedge-shaped defect with capsular retraction"],
+      "answer": 0,
+      "explain": "Cytoreductive therapy before stem cell transplantation (and oxaliplatin chemotherapy) can cause sinusoidal obstruction syndrome, with endothelial injury, sinusoidal dilatation and fibrosis, and pericentral hepatocyte necrosis. On the hepatobiliary phase it most often produces diffuse hypointensity in a reticular pattern. A segmental wedge pointing to the hilum suggests portal venous obstruction, and a wedge with capsular retraction suggests confluent fibrosis.",
+      "ref": "s7"
+    }
+  ]
+}

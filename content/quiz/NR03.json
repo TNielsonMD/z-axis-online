@@ -1,0 +1,296 @@
+{
+  "slot": "NR03",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 63-year-old man with long-standing poorly controlled hypertension is found obtunded with right hemiplegia. Axial non-contrast head CT is shown. What is the most likely cause of the hemorrhage?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig1_HTML.webp",
+        "crop": [
+          0.502,
+          0,
+          0.744,
+          0.497
+        ],
+        "alt": "Axial non-contrast CT of the brain at the level of the basal ganglia"
+      },
+      "options": [
+        "Hypertensive small-vessel arteriopathy",
+        "Cerebral amyloid angiopathy",
+        "Ruptured anterior communicating artery aneurysm",
+        "Hemorrhagic transformation of an embolic infarct",
+        "Cortical venous thrombosis"
+      ],
+      "answer": 0,
+      "explain": "A large hematoma centered in the left basal ganglia (striatocapsular region) with rupture into the ventricles is the classic deep location of hypertensive hemorrhage; the striatocapsular region is the most common site, followed by lobar, thalamic, cerebellar, and pontine locations. Amyloid angiopathy causes lobar (cortical-subcortical) hemorrhages and characteristically spares the basal ganglia.",
+      "ref": "s13"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old woman with hypertension has had right-sided weakness for 3 days. An axial gradient recalled echo (GRE) MR image is shown. What best explains the marked signal loss of the lesion indicated by the arrow?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig1_HTML.webp",
+        "crop": [
+          0.502,
+          0.53,
+          0.744,
+          1
+        ],
+        "alt": "Axial gradient recalled echo MRI of the brain"
+      },
+      "options": [
+        "Magnetic susceptibility from paramagnetic blood products",
+        "T1 shortening from extracellular methemoglobin",
+        "Flow void from high-velocity arterial flow",
+        "Restricted diffusion from cytotoxic edema",
+        "Chemical shift at a fat-water interface"
+      ],
+      "answer": 0,
+      "explain": "On GRE, paramagnetic deoxyhemoglobin and intracellular methemoglobin compartmentalized within intact red cells create local field inhomogeneity and dephasing, so the hematoma appears dark and 'blooms' beyond its true size. GRE lacks the 180-degree refocusing pulse of spin echo, which is why it is so sensitive to blood products. T1 shortening from methemoglobin makes blood bright on T1, not dark on GRE.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 79-year-old normotensive woman with progressive memory decline presents with sudden headache and right visual field loss. Axial non-contrast head CT is shown. GRE MRI later shows several additional small foci of signal loss in the cortex of both hemispheres. What is the most likely diagnosis?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig2_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.245,
+          0.497
+        ],
+        "alt": "Axial non-contrast CT of the brain at the level of the lateral ventricles"
+      },
+      "options": [
+        "Cerebral amyloid angiopathy",
+        "Hypertensive hemorrhage",
+        "Hemorrhagic glioblastoma",
+        "Ruptured middle cerebral artery aneurysm",
+        "Moyamoya disease"
+      ],
+      "answer": 0,
+      "explain": "A lobar (cortical-subcortical) parieto-occipital hemorrhage in an elderly normotensive patient, with multiple cortical hemorrhages of different ages on GRE, is typical of cerebral amyloid angiopathy, which spares the basal ganglia, thalami, and brainstem. Hypertensive hemorrhage favors deep structures (basal ganglia, thalamus, pons, cerebellum), and its microbleeds are also deep.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 52-year-old woman presents with the worst headache of her life and neck stiffness. She has no history of trauma. Axial non-contrast head CT is shown. What is the next best step?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig3_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.245,
+          0.497
+        ],
+        "alt": "Axial non-contrast CT of the brain at the level of the basal cisterns"
+      },
+      "options": [
+        "CT angiography of the head",
+        "Lumbar puncture",
+        "MRI of the brain with FLAIR",
+        "Repeat non-contrast CT in 6 hours",
+        "Contrast-enhanced CT of the head"
+      ],
+      "answer": 0,
+      "explain": "Diffuse hyperdense blood filling the basal cisterns and Sylvian fissures in a patient without trauma is subarachnoid hemorrhage, most often from a ruptured aneurysm. The next step is vascular imaging, and CT angiography is a fast noninvasive way to find even small aneurysms before catheter angiography or treatment. Lumbar puncture is reserved for suspected SAH with a negative CT; it adds nothing when blood is already visible.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 48-year-old woman presents with thunderclap headache and diffuse basal subarachnoid hemorrhage on CT. An axial CT angiogram is shown. What does the arrow indicate?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig3_HTML.webp",
+        "crop": [
+          0.258,
+          0,
+          0.484,
+          0.497
+        ],
+        "alt": "Axial CT angiogram of the head at the level of the circle of Willis"
+      },
+      "options": [
+        "Posterior communicating artery aneurysm",
+        "Normal cavernous ICA",
+        "MCA bifurcation aneurysm",
+        "Calcified anterior clinoid process",
+        "Basilar tip aneurysm"
+      ],
+      "answer": 0,
+      "explain": "The arrow marks a rounded outpouching arising from the posterior wall of the right supraclinoid ICA at the expected origin of the posterior communicating artery, which is a saccular aneurysm. Ruptured aneurysm is the most common cause of nontraumatic SAH. An MCA bifurcation aneurysm lies laterally in the Sylvian fissure, and a basilar tip aneurysm lies in the midline in the interpeduncular cistern.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 81-year-old man on warfarin fell at home 2 days ago and is now confused. Axial non-contrast head CT is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig3_HTML.webp",
+        "crop": [
+          0,
+          0.52,
+          0.238,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the brain at the level of the centrum semiovale"
+      },
+      "options": [
+        "Acute subdural hematoma",
+        "Acute epidural hematoma",
+        "Subarachnoid hemorrhage",
+        "Subgaleal hematoma",
+        "Hemorrhagic cortical contusion"
+      ],
+      "answer": 0,
+      "explain": "A crescentic hyperdense collection spreading along the left convexity, concave toward the brain, is a subdural hematoma; subdural blood can cross sutures but not the falx or tentorium. Elderly and anticoagulated patients are at risk after minor trauma from stretching of bridging veins. An epidural hematoma is biconvex (lentiform) and limited by sutures.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 19-year-old man is struck on the left side of the head by a baseball, briefly loses consciousness, recovers, and then deteriorates several hours later. Axial non-contrast head CT is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig3_HTML.webp",
+        "crop": [
+          0.258,
+          0.52,
+          0.484,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the brain at the level of the lateral ventricles"
+      },
+      "options": [
+        "Acute epidural hematoma",
+        "Acute subdural hematoma",
+        "Chronic subdural hematoma",
+        "Subdural hygroma",
+        "Hemorrhagic cortical contusion"
+      ],
+      "answer": 0,
+      "explain": "A biconvex (lentiform) extra-axial collection with mass effect after a blow to the temporoparietal region is an epidural hematoma, usually from a middle meningeal artery branch torn by a fracture; the lucid interval is classic. Mixed density within it can indicate active bleeding. A subdural hematoma is crescentic and spreads along the whole convexity rather than bulging focally.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old woman with subarachnoid hemorrhage centered in the right Sylvian fissure undergoes CT angiography. A 3D volume-rendered image (posterior view) is shown. Where is the lesion indicated by the arrow?",
+      "image": {
+        "src": "3075731/13311_2010_9_Fig4_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.515,
+          1
+        ],
+        "alt": "3D volume-rendered CT angiogram of the circle of Willis"
+      },
+      "options": [
+        "Right middle cerebral artery bifurcation",
+        "Anterior communicating artery",
+        "Right posterior communicating artery origin",
+        "Basilar artery tip",
+        "Right ophthalmic artery origin"
+      ],
+      "answer": 0,
+      "explain": "The arrow marks a saccular aneurysm at the far lateral end of the right M1 segment, where the MCA divides, which matches blood centered in the Sylvian fissure. 3D CTA is a good noninvasive tool to detect and characterize even small aneurysms. An anterior communicating aneurysm would sit in the midline between the A1-A2 junctions, and a posterior communicating aneurysm arises from the ICA medially.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man has a right thalamic hematoma that is hyperintense on T1-weighted and hypointense on T2-weighted MR images. What is the approximate age of the hemorrhage?",
+      "options": [
+        "Hyperacute (less than 12 hours)",
+        "Acute (12 hours to 2 days)",
+        "Early subacute (2 to 7 days)",
+        "Late subacute (8 days to 1 month)",
+        "Chronic (more than 1 month)"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Bright T1 with dark T2 indicates intracellular methemoglobin: methemoglobin shortens T1, while the intact red cell membranes compartmentalize it and shorten T2. That is the early subacute stage. Once the cells lyse in the late subacute stage, methemoglobin becomes extracellular and the hematoma turns bright on both T1 and T2.",
+      "ref": "s11"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 38-year-old woman has a sudden severe headache 3 days ago and is now imaged with MRI. Which conventional MRI sequence is most sensitive for detecting the subarachnoid hemorrhage?",
+      "options": [
+        "FLAIR",
+        "T1-weighted spin echo",
+        "T2-weighted fast spin echo",
+        "Diffusion-weighted imaging",
+        "Time-of-flight MR angiography"
+      ],
+      "answer": 0,
+      "explain": "Blood products and protein in the CSF prevent the CSF signal from being nulled on FLAIR, so the sulci and cisterns appear hyperintense; FLAIR is the most sensitive MRI sequence for SAH and is comparable to CT acutely. On T2, blood-tinged CSF stays bright and blends with normal CSF. GRE/SWI can help as a complement, but CT remains the first test in the acute setting.",
+      "ref": "s15"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 74-year-old woman with severe anemia from chronic GI bleeding falls and hits her head. Non-contrast CT shows a crescentic left convexity collection that is nearly isodense to the cortex, although the fall occurred only 2 hours earlier. What best explains the density of the collection?",
+      "options": [
+        "CT attenuation of blood depends on hemoglobin concentration",
+        "The collection is a chronic subdural hematoma",
+        "Beam-hardening artifact has lowered the measured attenuation",
+        "Hyperacute blood is always isodense to brain",
+        "Partial volume averaging with adjacent CSF"
+      ],
+      "answer": 0,
+      "explain": "The hyperdensity of acute blood comes mainly from its protein (hemoglobin) content, and attenuation rises roughly linearly with hematocrit. In severe anemia, acute hemorrhage can be isodense to brain and easily missed or misdated as subacute. The converse pitfall is polycythemia or the high hematocrit of neonates, where vessels and sinuses look abnormally dense.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 29-year-old woman has a first seizure. MRI shows a 1.5-cm right frontal lesion with a mixed-signal 'popcorn' core containing T1-hyperintense foci, a complete T2-hypointense rim that blooms on GRE, no surrounding edema, and no enlarged feeding vessels. What is the most likely diagnosis?",
+      "options": [
+        "Cavernous malformation",
+        "Arteriovenous malformation",
+        "Hemorrhagic metastasis",
+        "Developmental venous anomaly",
+        "Capillary telangiectasia"
+      ],
+      "answer": 0,
+      "explain": "Blood products of different ages in a well-circumscribed lesion with a complete hemosiderin rim and no edema are typical of a cavernous malformation, which is often occult on angiography. A hemorrhagic tumor tends to have an incomplete or absent hemosiderin rim, enhancing tissue, and persistent edema. An AVM shows a tangle of serpiginous flow voids with enlarged feeding arteries and draining veins.",
+      "ref": "s16"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 41-year-old man has an MRI for migraine. Post-contrast T1 images show multiple small linear enhancing veins near the frontal horn that converge in an umbrella-like pattern on a single enlarged vein crossing the white matter. What is the most likely diagnosis?",
+      "options": [
+        "Developmental venous anomaly",
+        "Arteriovenous malformation",
+        "Capillary telangiectasia",
+        "Cavernous malformation",
+        "Dural arteriovenous fistula"
+      ],
+      "answer": 0,
+      "explain": "Radially arranged medullary veins converging on a single transcerebral collector vein (the 'caput medusae' or umbrella pattern), usually near a ventricle, is a developmental venous anomaly, a variant of normal venous drainage that should not be resected. It is often associated with a cavernous malformation. An AVM has a nidus with enlarged arterial feeders and early venous drainage.",
+      "ref": "s16"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 66-year-old man has an acute right frontal intraparenchymal hematoma. Which feature on follow-up MRI most strongly suggests an underlying neoplasm rather than a benign hemorrhage?",
+      "options": [
+        "Enhancing nodular tissue at the hematoma margin",
+        "Complete hemosiderin rim at 1 month",
+        "Shrinking edema over 2 weeks",
+        "Orderly evolution of blood products",
+        "Fluid-fluid level in the first day"
+      ],
+      "answer": 0,
+      "explain": "Tumoral hemorrhage tends to show enhancing non-hemorrhagic tissue, delayed or disordered evolution of blood products (persistent deoxyhemoglobin), an incomplete or absent hemosiderin rim, and edema and mass effect that persist or increase. A benign hematoma evolves in an orderly way and develops a complete hemosiderin rim as edema resolves. A fluid level can be seen in tumor bleeds but also with coagulopathy, so it is less specific.",
+      "ref": "s14"
+    },
+    {
+      "kind": "management",
+      "stem": "A 34-year-old man with fever and a new heart murmur develops sudden headache. CT shows a small superficial hematoma in a distal right parietal cortical location with adjacent sulcal subarachnoid blood. CT angiography is unrevealing. What is the most appropriate next imaging step?",
+      "options": [
+        "Catheter cerebral angiography",
+        "Repeat non-contrast CT in 24 hours",
+        "MR spectroscopy of the hematoma",
+        "Contrast-enhanced MRI of the cervical spine",
+        "CT perfusion of the brain"
+      ],
+      "answer": 0,
+      "explain": "Small superficial hemorrhages in a patient with suspected infective endocarditis suggest septic (mycotic) aneurysms, which arise on distal arterial branches and may be too small for CTA. Catheter angiography is the most sensitive test and guides treatment. Repeat CT would only show the hemorrhage again without finding its cause.",
+      "ref": "s14"
+    }
+  ]
+}

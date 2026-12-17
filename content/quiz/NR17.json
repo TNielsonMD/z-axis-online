@@ -1,0 +1,108 @@
+{
+  "slot": "NR17",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 34-year-old man falls from a ladder onto his feet. CT shows the vertebral body injury depicted in the schematic (axial and lateral views); the posterior vertebral wall is intact and the posterior elements are normal. Which AO Spine thoracolumbar type is this?",
+      "image": { "src": "12391042/10.1177_21925682251366981-fig1.webp", "crop": [0.5, 0.67, 0.99, 0.97], "alt": "Schematic drawing of a thoracolumbar vertebral injury, axial and lateral views" },
+      "options": ["A2 split (pincer) fracture", "A1 wedge-compression fracture", "A3 incomplete burst fracture", "A4 complete burst fracture", "B2 posterior tension band injury"],
+      "answer": 0,
+      "explain": "A coronal split through the vertebral body involving both endplates without involvement of the posterior wall is an A2 split (pincer) fracture. A1 involves a single endplate, also without posterior wall involvement. Any involvement of the posterior wall makes it a burst fracture: A3 if one endplate is involved, A4 if both.",
+      "ref": "s18"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 41-year-old woman is injured in a high-speed motor vehicle collision and is neurologically intact. CT findings at L1 are depicted in the schematic. MRI shows an intact posterior ligamentous complex. Which AO Spine thoracolumbar type is this?",
+      "image": { "src": "12391042/10.1177_21925682251366981-fig2.webp", "crop": [0, 0.66, 1, 0.99], "alt": "Schematic drawings of a thoracolumbar vertebral injury, lateral, axial and posterior views" },
+      "options": ["A4 complete burst fracture", "A3 incomplete burst fracture", "B1 Chance fracture", "B2 posterior tension band injury", "C translation injury"],
+      "answer": 0,
+      "explain": "Comminution involving both endplates and the posterior wall is an A4 complete burst fracture. The vertical (sagittal) fracture of the lamina that often accompanies burst fractures does not count as a tension band failure, so it should not upgrade the injury to type B. An A3 incomplete burst fracture also involves the posterior wall but only one endplate.",
+      "ref": "s18"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 25-year-old restrained rear-seat passenger wearing only a lap belt is in a head-on collision and has abdominal wall bruising. The thoracolumbar injury on CT is depicted in the schematic (lateral and posterior views). Which AO Spine thoracolumbar type is this?",
+      "image": { "src": "12391042/10.1177_21925682251366981-fig3.webp", "crop": [0.04, 0.165, 0.465, 0.375], "alt": "Schematic drawings of a thoracolumbar spine injury, lateral and posterior views" },
+      "options": ["B1 transosseous tension band disruption", "B2 posterior tension band disruption", "B3 hyperextension injury", "A3 incomplete burst fracture", "C translation injury"],
+      "answer": 0,
+      "explain": "A horizontal fracture line passing through the spinous process, laminae, pedicles, and vertebral body at a single level is a pure osseous failure of the posterior tension band: the B1 Chance fracture. This flexion-distraction (seat belt) injury most often occurs at the thoracolumbar junction and should prompt a search for bowel and mesenteric injury. B2 describes posterior tension band disruption, bony or ligamentous, together with a type A vertebral body fracture.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 30-year-old man falls from a roof. CT shows a vertebral body fracture, and MRI shows rupture of the interspinous and supraspinous ligaments with facet capsule disruption at the same level. The patterns are depicted in the schematic. Which AO Spine thoracolumbar type is this?",
+      "image": { "src": "12391042/10.1177_21925682251366981-fig3.webp", "crop": [0.04, 0.54, 0.46, 0.995], "alt": "Schematic drawings of thoracolumbar spine injuries, lateral views" },
+      "options": ["B2 posterior tension band disruption", "B1 transosseous tension band disruption", "B3 hyperextension injury", "A4 complete burst fracture", "C translation injury"],
+      "answer": 0,
+      "explain": "Bony or ligamentous failure of the posterior tension band combined with a type A vertebral body fracture is a B2 injury; the type A component is also classified separately. Posterior ligamentous complex disruption changes the injury from a compression (type A) to a distraction (type B) injury, which makes operative management more likely. B1 is reserved for a purely osseous, monosegmental failure through bone (the classic Chance fracture).",
+      "ref": "s18"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 74-year-old man with ankylosing spondylitis falls backward from standing height and has new back pain. The CT findings in the lower thoracic spine are depicted in the schematic (lateral views). Which AO Spine thoracolumbar type is this?",
+      "image": { "src": "12391042/10.1177_21925682251366981-fig3.webp", "crop": [0.51, 0.44, 0.99, 0.75], "alt": "Schematic drawings of thoracic spine injuries, lateral views" },
+      "options": ["B3 hyperextension injury", "B1 transosseous tension band disruption", "B2 posterior tension band disruption", "A1 wedge-compression fracture", "C translation injury"],
+      "answer": 0,
+      "explain": "A fracture through the disk or vertebral body that opens anteriorly, with rupture of the anterior longitudinal ligament and a posterior hinge, is a B3 hyperextension injury, classically seen in ankylosed spines. These patients behave like long-bone fractures and often need long-segment fixation; ankylosing spondylitis is also recorded with the M2 patient-specific modifier. B1 and B2 injuries fail posteriorly under flexion-distraction, the opposite mechanism.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "The schematic shows several thoracolumbar injury configurations that all belong to a single AO Spine main type. Which AO Spine main type do they represent?",
+      "image": { "src": "12391042/10.1177_21925682251366981-fig4.webp", "crop": [0.03, 0.29, 0.97, 0.995], "alt": "Schematic drawings of thoracolumbar spine injuries, lateral and frontal views" },
+      "options": ["Type C", "Type B3", "Type B2", "Type A4", "Type A0"],
+      "answer": 0,
+      "explain": "Type C injuries are displacement or dislocation (translation) injuries in any plane; they have no subtypes and are the most unstable category, usually requiring surgical fixation. In the AO morphologic algorithm, displacement is assessed first, so a translated injury is type C even if it also has type A or B features. Type B injuries disrupt a tension band but do not translate.",
+      "ref": "s18"
+    },
+    {
+      "kind": "concept",
+      "stem": "A trauma surgeon uses the Denis three-column model to describe a thoracolumbar fracture. Which structures make up the middle column?",
+      "options": ["Posterior third of the vertebral body and disk with the PLL", "Anterior two-thirds of the vertebral body and disk with the ALL", "Pedicles, facets, laminae, and spinous process", "Interspinous and supraspinous ligaments with the ligamentum flavum", "Entire vertebral body with both longitudinal ligaments"],
+      "answer": 0,
+      "explain": "In the Denis model, the anterior column is the ALL with the anterior two-thirds of the vertebral body and disk, the middle column is the posterior third of the body and disk with the posterior longitudinal ligament, and the posterior column is the posterior elements and their ligaments. Injury to two or more columns was considered unstable. Middle column involvement (posterior wall) is what defines a burst fracture.",
+      "ref": "s17"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 28-year-old neurologically intact man has an L1 burst fracture with retropulsion of the posterior wall and an intact posterior ligamentous complex. Under the Denis model the injury would automatically be labeled unstable. What major shortcoming of that model does this illustrate?",
+      "options": ["It equates middle column injury with instability", "It ignores fracture morphology entirely", "It cannot classify compression fractures", "It requires MRI for every injury", "It weights neurologic status too heavily"],
+      "answer": 0,
+      "explain": "Because the Denis model calls any injury to two columns unstable, every burst fracture (anterior and middle column) is implied to be unstable, even though many neurologically intact patients with an intact posterior ligamentous complex do well without surgery. The model also does not incorporate neurologic status, so it cannot weigh it at all. The AO Spine system instead grades burst fractures (A3 versus A4) and adds tension band status, neurologic status, and modifiers.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A resident classifies a thoracolumbar injury using the AO Spine morphologic algorithm. Which feature should be assessed first?",
+      "options": ["Displacement or dislocation", "Anterior tension band injury", "Posterior tension band injury", "Posterior wall involvement", "Number of endplates fractured"],
+      "answer": 0,
+      "explain": "The algorithm works from the most to the least severe injury: first displacement or dislocation (type C), then tension band injury (anterior B3, posterior B1 or B2), then vertebral body fracture features (posterior wall and endplate involvement for A1 to A4). This hierarchy mirrors increasing instability and the increasing likelihood of operative management. Neurologic status and modifiers are added after the morphology is assigned.",
+      "ref": "s18"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old man has an L1 burst fracture. CT suggests possible posterior ligamentous injury, but MRI cannot be obtained and the tension band status remains uncertain. Which AO Spine modifier should be applied?",
+      "options": ["M1", "M2", "N1", "NX"],
+      "answer": 0,
+      "explain": "The M1 modifier designates an indeterminate injury to the tension band based on imaging, with or without MRI, and identifies stable-looking bony injuries with possible ligamentous insufficiency that may need surgery. M2 marks a patient-specific comorbidity, such as ankylosing spondylitis or burns over the operative site, that may argue for or against surgery. N codes describe neurologic status, and NX means the patient cannot be examined.",
+      "ref": "s18"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 37-year-old woman with an L1 burst fracture has saddle anesthesia, urinary retention, and partial weakness of both legs. Which AO Spine neurologic grade applies?",
+      "options": ["N1", "N2", "N3", "N4"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "N3 denotes an incomplete spinal cord injury or any degree of cauda equina injury, which includes saddle anesthesia and sphincter dysfunction. N1 is a transient deficit that has resolved, N2 is radicular symptoms only, and N4 is a complete spinal cord injury. Neurologic status is a major driver of operative management alongside morphology.",
+      "ref": "s18"
+    },
+    {
+      "kind": "concept",
+      "stem": "Compared with the earlier TLICS, the AO Spine thoracolumbar injury score weights burst fractures differently. In that scoring system, a complete (A4) burst fracture is considered closest in severity to which injury?",
+      "options": ["A type B tension band injury", "An A3 incomplete burst fracture", "An A1 wedge-compression fracture", "An A0 transverse process fracture", "An A2 split fracture"],
+      "answer": 0,
+      "explain": "The AO Spine score recognizes that not all burst fractures are equal: a complete A4 burst fracture receives substantially more points than an incomplete A3 burst fracture, placing it closer in severity to a type B tension band injury than to a single endplate fracture. This reflects the greater instability of a fracture involving both endplates and the posterior wall, and clinicians are more likely to fix A4 than A3 injuries. Management of burst fractures in neurologically intact patients remains an area of equipoise.",
+      "ref": "s17"
+    }
+  ]
+}

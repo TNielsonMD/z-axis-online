@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="430" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">Same patient, same SID (100 cm), same receptor air kerma under AERC</text>
+<text x="200" y="58" text-anchor="middle" font-size="15" font-weight="bold" fill="#059669">A. Table up, detector close</text>
+<polygon points="200,430 140,90.0 260,90.0" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<rect x="125" y="76.0" width="150" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="105" y="107.0" width="190" height="85.0" rx="10" fill="#d1fae5" fill-opacity="0.85" stroke="#dc2626" stroke-width="2"/>
+<rect x="95" y="192.0" width="210" height="7" fill="#9ca3af" stroke="#374151" stroke-width="1"/>
+<line x1="200" y1="430" x2="140" y2="90.0" stroke="#d97706" stroke-width="1.5"/><line x1="200" y1="430" x2="260" y2="90.0" stroke="#d97706" stroke-width="1.5"/>
+<rect x="170" y="430" width="60" height="22" rx="4" fill="#e5e7eb" stroke="#374151" stroke-width="2"/><circle cx="200" cy="430" r="4" fill="#dc2626"/>
+<line x1="325" y1="90.0" x2="325" y2="107.0" stroke="#374151" stroke-width="1.5"/>
+<line x1="319" y1="90.0" x2="331" y2="90.0" stroke="#374151" stroke-width="1.5"/><line x1="319" y1="107.0" x2="331" y2="107.0" stroke="#374151" stroke-width="1.5"/>
+<text x="335" y="103.5" font-size="13" fill="#1f2937">gap 5 cm</text>
+<line x1="325" y1="192.0" x2="325" y2="430.0" stroke="#374151" stroke-width="1.5"/>
+<line x1="319" y1="192.0" x2="331" y2="192.0" stroke="#374151" stroke-width="1.5"/><line x1="319" y1="430.0" x2="331" y2="430.0" stroke="#374151" stroke-width="1.5"/>
+<text x="335" y="316.0" font-size="13" fill="#1f2937">SSD 70 cm</text>
+<text x="60" y="146" text-anchor="middle" font-size="13" fill="#1f2937">patient</text><text x="60" y="163" text-anchor="middle" font-size="13" fill="#1f2937">25 cm</text>
+<text x="630" y="58" text-anchor="middle" font-size="15" font-weight="bold" fill="#dc2626">B. Table low, detector raised</text>
+<polygon points="630,430 570,90.0 690,90.0" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<rect x="555" y="76.0" width="150" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="535" y="192.0" width="190" height="85.0" rx="10" fill="#fee2e2" fill-opacity="0.85" stroke="#dc2626" stroke-width="2"/>
+<rect x="525" y="277.0" width="210" height="7" fill="#9ca3af" stroke="#374151" stroke-width="1"/>
+<line x1="630" y1="430" x2="570" y2="90.0" stroke="#d97706" stroke-width="1.5"/><line x1="630" y1="430" x2="690" y2="90.0" stroke="#d97706" stroke-width="1.5"/>
+<rect x="600" y="430" width="60" height="22" rx="4" fill="#e5e7eb" stroke="#374151" stroke-width="2"/><circle cx="630" cy="430" r="4" fill="#dc2626"/>
+<line x1="755" y1="90.0" x2="755" y2="192.0" stroke="#374151" stroke-width="1.5"/>
+<line x1="749" y1="90.0" x2="761" y2="90.0" stroke="#374151" stroke-width="1.5"/><line x1="749" y1="192.0" x2="761" y2="192.0" stroke="#374151" stroke-width="1.5"/>
+<text x="765" y="146.0" font-size="13" fill="#1f2937">gap 30 cm</text>
+<line x1="755" y1="277.0" x2="755" y2="430.0" stroke="#374151" stroke-width="1.5"/>
+<line x1="749" y1="277.0" x2="761" y2="277.0" stroke="#374151" stroke-width="1.5"/><line x1="749" y1="430.0" x2="761" y2="430.0" stroke="#374151" stroke-width="1.5"/>
+<text x="765" y="358.5" font-size="13" fill="#1f2937">SSD 45 cm</text>
+<text x="487" y="231" text-anchor="middle" font-size="13" fill="#1f2937">patient</text><text x="487" y="248" text-anchor="middle" font-size="13" fill="#1f2937">25 cm</text>
+<line x1="430" y1="50" x2="430" y2="460" stroke="#d1d5db" stroke-width="1.5"/>
+<g font-size="14" fill="#1f2937">
+<text x="200" y="482" text-anchor="middle">Entrance air kerma ∝ (SID/SSD)² = (100/70)² ≈ 2.0</text>
+<text x="200" y="502" text-anchor="middle">Magnification at mid-patient ≈ 1.2</text>
+<text x="630" y="482" text-anchor="middle">Entrance air kerma ∝ (100/45)² ≈ 4.9</text>
+<text x="630" y="502" text-anchor="middle">Magnification at mid-patient ≈ 1.7</text>
+<text x="430" y="538" text-anchor="middle" font-weight="bold">B gives about 2.4 times the skin dose of A (4.9/2.0) for the same image noise, and more scatter to staff.</text>
+</g>
+</svg>

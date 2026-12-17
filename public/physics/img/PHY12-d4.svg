@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<g font-family="Inter, Helvetica, Arial, sans-serif" fill="#1f2937">
+<text x="20" y="32" font-size="15" font-weight="600">Advisory bodies and standards writers: recommend, no legal force</text>
+<rect x="20" y="46" width="96" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="68" y="70" font-size="14" font-weight="600" text-anchor="middle">ICRP</text>
+<text x="68" y="86" font-size="13"  text-anchor="middle">System of</text>
+<text x="68" y="102" font-size="13"  text-anchor="middle">protection</text>
+<rect x="122" y="46" width="90" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="167" y="70" font-size="14" font-weight="600" text-anchor="middle">ICRU</text>
+<text x="167" y="86" font-size="13"  text-anchor="middle">Quantities</text>
+<text x="167" y="102" font-size="13"  text-anchor="middle">and units</text>
+<rect x="218" y="46" width="96" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="266" y="70" font-size="14" font-weight="600" text-anchor="middle">IAEA</text>
+<text x="266" y="86" font-size="13"  text-anchor="middle">Safety</text>
+<text x="266" y="102" font-size="13"  text-anchor="middle">standards</text>
+<rect x="320" y="46" width="96" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="368" y="70" font-size="14" font-weight="600" text-anchor="middle">NCRP</text>
+<text x="368" y="86" font-size="13"  text-anchor="middle">US reports</text>
+<text x="368" y="102" font-size="13"  text-anchor="middle">and limits</text>
+<rect x="422" y="46" width="104" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="474" y="70" font-size="14" font-weight="600" text-anchor="middle">CRCPD</text>
+<text x="474" y="86" font-size="13"  text-anchor="middle">Model state</text>
+<text x="474" y="102" font-size="13"  text-anchor="middle">rules (SSRCR)</text>
+<rect x="532" y="46" width="102" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="583" y="70" font-size="14" font-weight="600" text-anchor="middle">ACR</text>
+<text x="583" y="86" font-size="13"  text-anchor="middle">Practice</text>
+<text x="583" y="102" font-size="13"  text-anchor="middle">parameters, AC</text>
+<rect x="640" y="46" width="104" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="692" y="70" font-size="14" font-weight="600" text-anchor="middle">NEMA/MITA</text>
+<text x="692" y="86" font-size="13"  text-anchor="middle">DICOM, XR-25,</text>
+<text x="692" y="102" font-size="13"  text-anchor="middle">XR-29</text>
+<rect x="750" y="46" width="90" height="70" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="795" y="70" font-size="14" font-weight="600" text-anchor="middle">IEC</text>
+<text x="795" y="86" font-size="13"  text-anchor="middle">Device safety</text>
+<text x="795" y="102" font-size="13"  text-anchor="middle">standards</text>
+<line x1="430" y1="124" x2="430" y2="168" stroke="#374151" stroke-width="2" marker-end="url(#m)"/>
+<text x="442" y="150" font-size="13">adopted (often in part) into law</text>
+<text x="20" y="194" font-size="15" font-weight="600">Regulators: rules with legal force</text>
+<rect x="20" y="208" width="210" height="96" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="125" y="237" font-size="14" font-weight="600" text-anchor="middle">NRC or Agreement State</text>
+<text x="125" y="253" font-size="13"  text-anchor="middle">Radioactive material:</text>
+<text x="125" y="269" font-size="13"  text-anchor="middle">10 CFR 19, 20, 30, 32,</text>
+<text x="125" y="285" font-size="13"  text-anchor="middle">35, 37, 71, 110</text>
+<rect x="241.6" y="208" width="130" height="96" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="306.6" y="237" font-size="14" font-weight="600" text-anchor="middle">State programs</text>
+<text x="306.6" y="253" font-size="13"  text-anchor="middle">X-ray, CT, fluoro</text>
+<text x="306.6" y="269" font-size="13"  text-anchor="middle">machines: register,</text>
+<text x="306.6" y="285" font-size="13"  text-anchor="middle">inspect, credential</text>
+<rect x="383.2" y="208" width="140" height="96" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="453.2" y="237" font-size="14" font-weight="600" text-anchor="middle">FDA</text>
+<text x="453.2" y="253" font-size="13"  text-anchor="middle">Manufacturers</text>
+<text x="453.2" y="269" font-size="13"  text-anchor="middle">(21 CFR 1020), MQSA,</text>
+<text x="453.2" y="285" font-size="13"  text-anchor="middle">drugs, RDRC</text>
+<rect x="534.8" y="208" width="94" height="96" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="581.8" y="237" font-size="14" font-weight="600" text-anchor="middle">DOT</text>
+<text x="581.8" y="253" font-size="13"  text-anchor="middle">Shipping</text>
+<text x="581.8" y="269" font-size="13"  text-anchor="middle">(49 CFR):</text>
+<text x="581.8" y="285" font-size="13"  text-anchor="middle">labels, TI</text>
+<rect x="640.4" y="208" width="94" height="96" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="687.4" y="237" font-size="14" font-weight="600" text-anchor="middle">OSHA</text>
+<text x="687.4" y="253" font-size="13"  text-anchor="middle">Workplaces</text>
+<text x="687.4" y="269" font-size="13"  text-anchor="middle">not covered</text>
+<text x="687.4" y="285" font-size="13"  text-anchor="middle">by others</text>
+<rect x="746" y="208" width="94" height="96" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="793" y="237" font-size="14" font-weight="600" text-anchor="middle">OHRP</text>
+<text x="793" y="253" font-size="13"  text-anchor="middle">Human</text>
+<text x="793" y="269" font-size="13"  text-anchor="middle">research</text>
+<text x="793" y="285" font-size="13"  text-anchor="middle">(45 CFR 46)</text>
+<text x="20" y="350" font-size="15" font-weight="600">Accreditors and payers: conditions for operating and billing</text>
+<rect x="20" y="364" width="250" height="80" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="145" y="393" font-size="14" font-weight="600" text-anchor="middle">The Joint Commission</text>
+<text x="145" y="409" font-size="13"  text-anchor="middle">Hospital accreditation; CT dose</text>
+<text x="145" y="425" font-size="13"  text-anchor="middle">records, physicist review, sentinel events</text>
+<rect x="305" y="364" width="250" height="80" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="430" y="393" font-size="14" font-weight="600" text-anchor="middle">ACR accreditation</text>
+<text x="430" y="409" font-size="13"  text-anchor="middle">CT, MR, NM/PET, US, breast;</text>
+<text x="430" y="425" font-size="13"  text-anchor="middle">MQSA accrediting body</text>
+<rect x="590" y="364" width="250" height="80" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="715" y="385" font-size="14" font-weight="600" text-anchor="middle">CMS (Medicare)</text>
+<text x="715" y="401" font-size="13"  text-anchor="middle">Requires accredited advanced</text>
+<text x="715" y="417" font-size="13"  text-anchor="middle">imaging (MIPPA); grants TJC</text>
+<text x="715" y="433" font-size="13"  text-anchor="middle">deemed status</text>
+<text x="20" y="476" font-size="13">The same hospital answers to all three layers: an NRC or Agreement State materials license for nuclear medicine,</text>
+<text x="20" y="494" font-size="13">state registration for each x-ray unit, FDA-compliant equipment, and accreditation for payment.</text>
+</g>
+</svg>

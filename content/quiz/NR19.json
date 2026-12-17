@@ -1,0 +1,107 @@
+{
+  "slot": "NR19",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 67-year-old man with diabetes has six weeks of worsening neck pain and night sweats after a urinary tract infection. Lateral cervical spine radiograph is shown. What is the most likely diagnosis?",
+      "image": { "src": "10562850/gr1.webp", "crop": [0, 0, 0.495, 0.485], "alt": "Lateral radiograph of the cervical spine" },
+      "options": ["Pyogenic spondylodiscitis", "Degenerative disc disease", "Ankylosing spondylitis", "Vertebral metastasis", "Hyperflexion teardrop fracture"],
+      "answer": 0,
+      "explain": "Irregularity and erosion of both endplates bordering a narrowed disc space (arrowhead) in a febrile diabetic after a urinary infection is pyogenic discitis-osteomyelitis until proven otherwise; hematogenous seeding involves the disc and both adjacent endplates. Degenerative disease narrows the disc too, but the endplates stay well corticated and a vacuum disc is common. Metastases characteristically spare the disc space. Radiographs are insensitive early, so MRI is the next step.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old woman has severe neck pain, fever, and a raised CRP. Sagittal T2-weighted MRI of the cervical spine is shown. Which feature at the arrowhead most favors infection over degenerative disc disease?",
+      "image": { "src": "10562850/gr1.webp", "crop": [0.505, 0, 1, 0.485], "alt": "Sagittal T2-weighted MRI of the cervical spine" },
+      "options": ["High T2 signal within the disc space", "Loss of disc height", "Anterior osteophyte formation", "Low T2 signal of the disc", "Posterior disc bulge"],
+      "answer": 0,
+      "explain": "In discitis the infected disc and both adjacent endplates become hyperintense on T2 (and hypointense on T1), whereas a degenerated disc loses water and becomes dark on T2. Loss of disc height is not discriminating: it occurs in both, and in early infection disc height may be normal or even increased. Paraspinal or epidural inflammation and enhancement of the disc-endplate interface further support infection over Modic changes.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 42-year-old man who injects drugs has fever, back pain, and new bilateral leg weakness. Sagittal T2-weighted MRI of the whole spine is shown; contrast-enhanced T1 images show peripheral enhancement of the abnormality with a central fluid signal. What is the most likely diagnosis?",
+      "image": { "src": "10562850/gr2.webp", "crop": [0, 0, 0.2, 1], "alt": "Sagittal T2-weighted MRI of the whole spine" },
+      "options": ["Spinal epidural abscess", "Spinal epidural hematoma", "Epidural lipomatosis", "Leptomeningeal metastases", "Spinal dural arteriovenous fistula"],
+      "answer": 0,
+      "explain": "A long-segment T2 hyperintense collection in the epidural space (arrowheads) that rim-enhances around a fluid center, in a febrile IV drug user with neurologic deficit, is a spinal epidural abscess, usually from Staphylococcus aureus. Gadolinium-enhanced MRI is the gold standard; phlegmon enhances diffusely rather than in a rim, and DWI may show restricted diffusion in the pus. An epidural hematoma lacks fever and rim enhancement and is typically acute after anticoagulation or a procedure.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 55-year-old woman with diabetes has fever, low back pain, and leg numbness. Axial contrast-enhanced T1-weighted MRI of the lumbar spine shows a crescentic rim-enhancing collection; the thecal sac keeps its normal size and shape and the epidural fat is preserved. What is the most likely diagnosis?",
+      "image": { "src": "10562850/gr3.webp", "crop": [0.525, 0.545, 0.81, 1], "alt": "Axial contrast-enhanced T1-weighted MRI of the lumbar spine" },
+      "options": ["Spinal subdural abscess", "Spinal epidural abscess", "Adhesive arachnoiditis", "Epidural phlegmon", "Leptomeningeal carcinomatosis"],
+      "answer": 0,
+      "explain": "A crescentic collection with a thick, irregular enhancing wall lying inside the dura, with preserved thecal sac dimensions and epidural fat, indicates a subdural (intradural) abscess. An epidural abscess sits outside the dura, effaces the epidural fat, and compresses or deforms the thecal sac. Both share Staphylococcus aureus as the usual organism and similar risk factors, so the distinction rests on these compartment clues.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 74-year-old immunocompromised man has fever, neck pain, and right arm radiculopathy. Sagittal MRI shows T2 hyperintensity and enhancement centered on the right C4-C5 facet joint. Axial contrast-enhanced T1-weighted MRI is shown. What does the arrowhead indicate?",
+      "image": { "src": "10562850/gr4.webp", "crop": [0.5, 0.5, 0.875, 1], "alt": "Axial contrast-enhanced T1-weighted MRI of the cervical spine" },
+      "options": ["Paraspinal abscess", "Facet synovial cyst", "Normal paraspinal venous plexus", "Necrotic lymph node", "Intramuscular hematoma"],
+      "answer": 0,
+      "explain": "Septic facet arthritis, usually from hematogenous Staphylococcus aureus, often spreads into the adjacent paraspinal muscles: here they enhance diffusely (dashed circle) around a rim-enhancing fluid collection, a paraspinal abscess. A degenerative facet synovial cyst is a smooth, thin-walled cyst arising from the joint without surrounding muscle inflammation and without fever. Contrast-enhanced MRI is the modality of choice and can show synovitis within days of onset, while radiographs are often normal early.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 36-year-old man who recently emigrated from an endemic region has months of insidious mid-back pain and weight loss. Sagittal contrast-enhanced T1-weighted MRI of the thoracic spine is shown; axial images show a large multiloculated paraspinal abscess with a thin smooth wall. What is the most likely diagnosis?",
+      "image": { "src": "10562850/gr5.webp", "crop": [0.672, 0, 1, 0.44], "alt": "Sagittal contrast-enhanced T1-weighted MRI of the thoracic spine" },
+      "options": ["Tuberculous spondylodiscitis", "Pyogenic spondylodiscitis", "Vertebral metastases", "Modic type 1 endplate change", "Osteoporotic compression fracture"],
+      "answer": 0,
+      "explain": "Rim-enhancing intraosseous abscesses in two adjacent thoracic vertebral bodies with relative preservation of the disc, plus a large thin-walled paraspinal abscess and an insidious course, favor tuberculous spondylitis (Pott disease). Mycobacteria lack the proteolytic enzymes of pyogenic bacteria, so the disc is involved late and narrowing is minimal, whereas pyogenic infection is disc-centered with early disc destruction. Subligamentous spread over three or more levels is another clue to tuberculosis.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 19-year-old man with sickle cell disease has fever and focal lumbar tenderness. MRI shows L3-L4 discitis-osteomyelitis. Compared with the general population, infection with which organism is particularly increased in this patient group?",
+      "options": ["Salmonella species", "Pseudomonas aeruginosa", "Mycobacterium tuberculosis", "Streptococcus pneumoniae", "Candida albicans"],
+      "answer": 0,
+      "explain": "Staphylococcus aureus remains the most common cause of vertebral osteomyelitis overall, but sickle cell disease carries a notably increased incidence of Salmonella infection. Pseudomonas is the organism classically over-represented in intravenous drug users. The urinary tract is the most common source of hematogenous seeding, and the lumbar spine is the most common site.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 70-year-old woman has MRI findings typical of L2-L3 pyogenic spondylodiscitis. Repeated blood cultures are negative and she has not yet started antibiotics. What is the next best step?",
+      "options": ["CT-guided biopsy of the disc space", "Empiric antibiotics without sampling", "Technetium-99m bone scan", "Repeat MRI in 6 weeks", "CT myelography"],
+      "answer": 0,
+      "explain": "When blood cultures do not identify the organism, CT-guided biopsy of the disc or endplates is needed to obtain a microbiologic diagnosis and target antimicrobial therapy. A bone scan adds nothing once MRI is diagnostic, and repeating MRI delays treatment. CT also shows endplate erosion and bone quality better than MRI.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 63-year-old man with an MRI-incompatible cardiac device has fever, back pain, and new leg weakness, and spinal epidural abscess is suspected. Which imaging should be performed before considering CT myelography?",
+      "options": ["Contrast-enhanced CT of the spine", "Technetium-99m bone scan", "Non-contrast CT of the spine", "Lumbar spine radiographs", "Spinal angiography"],
+      "answer": 0,
+      "explain": "When MRI is not possible, contrast-enhanced CT is obtained first because it can show enhancing epidural and paraspinal disease without a dural puncture. CT myelography better shows compression of neural structures, but the needle may pass through an infected epidural space and seed the subarachnoid space. Non-contrast CT is inferior because the epidural and paraspinal inflammation is shown by enhancement.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 66-year-old man with a pacemaker has back pain and a positive technetium-99m MDP bone scan at L4-L5. Which additional nuclear medicine study is most useful to increase specificity for spondylodiscitis?",
+      "options": ["Gallium-67 citrate scintigraphy", "Technetium-99m sulfur colloid scan", "Iodine-123 MIBG scan", "Technetium-99m sestamibi scan", "Repeat technetium-99m MDP in 24 hours"],
+      "answer": 0,
+      "explain": "A technetium-99m diphosphonate bone scan is very sensitive for spondylodiscitis but not specific, because degenerative remodeling, fractures, tumors, and sterile inflammation also take up tracer. Gallium-67 accumulates at sites of infection and inflammation and adds specificity in the spine. Indium-111 labeled leukocyte imaging is less reliable in the spine, where infection may even appear photopenic, which is why gallium is the usual partner study.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old woman has chronic low back pain. Radiographs show L4-L5 disc space narrowing with endplate sclerosis. Which additional finding most favors degenerative disease over infection?",
+      "options": ["Gas within the disc space", "Endplate erosion", "Paraspinal soft tissue swelling", "Loss of the endplate cortical line", "Increased disc height"],
+      "answer": 0,
+      "explain": "The vacuum disc phenomenon (intradiscal gas) is a hallmark of degeneration and argues against infection. It does not exclude it, because gas-forming organisms and infections communicating with the aerodigestive tract can produce gas too. Endplate erosion, loss of the cortical line, and paraspinal swelling are features of infection, and early discitis can even increase apparent disc height through erosion or disc abscess.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 51-year-old man has had back pain and fever for 10 days. MRI of the lumbar spine shows an L4-L5 dorsal epidural abscess, and his ESR is 110 mm/h. What is the most appropriate additional imaging?",
+      "options": ["Contrast-enhanced MRI of the entire spine", "CT of the chest, abdomen, and pelvis", "CT myelography of the lumbar spine", "Repeat lumbar MRI in 2 weeks", "Technetium-99m bone scan"],
+      "answer": 0,
+      "explain": "Epidural abscesses can involve multiple noncontiguous levels, and symptoms for over a week, infection elsewhere, or a markedly raised ESR (over about 95 mm/h) are reasons to image the whole spine for skip lesions. Missing a second cervical or thoracic collection can be catastrophic because cord compression carries high morbidity. CT myelography adds dural puncture risk and is reserved for patients who cannot have MRI.",
+      "ref": "s3"
+    }
+  ]
+}

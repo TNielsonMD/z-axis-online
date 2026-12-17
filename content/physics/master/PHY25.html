@@ -1,0 +1,224 @@
+<section><h2 id="s12-1">12.1 Underlying Technology and Physics Principles</h2>
+<p>Every ultrasound image is a map of echoes: a short pressure pulse goes in, and the scanner records when echoes return and how strong they are. This chapter covers the wave itself and what tissue does to it: speed, wavelength, intensity, impedance, reflection, refraction, scattering and attenuation. Transducers and beams are Chapter 26, pulse-echo imaging and Doppler Chapter 27, artifacts and bioeffects Chapter 28. Almost every ultrasound question on the Core exam traces back to these ideas.</p>
+
+<section><h3 id="s12-1-1">12.1.1 Basic Sound Wave Concepts</h3>
+
+<h4 id="s12-1-1-1">Sound wave propagation</h4>
+<p>Sound is a <strong>mechanical wave</strong>: a disturbance passed from molecule to molecule. Only energy travels from transducer to reflector; each parcel of tissue is pushed, pushes its neighbor, and springs back. Sound therefore needs a medium and cannot cross a vacuum. Two properties of that medium control everything that follows: its stiffness (resistance to compression) and its density.</p>
+
+<h4 id="s12-1-1-2">Sound and ultrasound</h4>
+<p>Humans hear about 20 Hz to 20 kHz. Above 20 kHz is <strong>ultrasound</strong>, below 20 Hz infrasound; the physics is the same. Diagnostic imaging uses about 1–20 MHz: around 2–5 MHz for abdominal and obstetric curvilinear probes, 10–18 MHz or more for small-parts and musculoskeletal linear probes, and higher still for ophthalmic and intravascular probes. Megahertz frequencies are needed to make the wavelength a fraction of a millimeter.</p>
+
+<h4 id="s12-1-1-3">Longitudinal and transverse waves</h4>
+<p>In a <strong>longitudinal wave</strong> particles oscillate along the direction of travel, creating zones of crowding (compressions) and spreading (rarefactions) that march forward (<a class="xref" href="#x-phy25-d1">Figure 25.1</a>a). Imaging ultrasound in tissue is longitudinal, or compressional; liquids and gases carry only this kind.</p>
+<p>In a <strong>transverse (shear) wave</strong> particles move perpendicular to travel, like a flicked rope (<a class="xref" href="#x-phy25-d1">Figure 25.1</a>b). Shear waves need a material that resists shearing, so fluids carry none. Soft tissue resists shear only weakly: its shear waves travel about 1–10 m/s, against 1540 m/s for the compressional wave, and die out within centimeters. Shear wave elastography times them because their speed rises with stiffness; in liver up to about 1.3 m/s (≈ 5 kPa) is probably normal, and above about 2.1 m/s (≈ 13 kPa) is highly suggestive of compensated advanced chronic liver disease (<a class="xref" href="#ref-6">6</a>; Chapter 27).</p>
+<figure class="fig" id="x-phy25-d1"><img src="/physics/img/PHY25-d1.svg" width="880" height="560" alt="Top: rows of dots crowded together at compressions and spread apart at rarefactions, aligned with a sinusoidal pressure curve and a wavelength marked between two compressions. Bottom: a transverse wave with particles moving up and down while the wave travels to the right"><figcaption><b class="cap-label">Figure 25.1.</b> <span class="cap-p"><strong>Longitudinal and transverse waves.</strong> (a) In the compressional wave used for imaging, particles move along the axis of travel; compressions are zones of raised pressure and density. One wavelength separates two compressions. (b) In a shear wave, particles move perpendicular to travel.</span></figcaption></figure>
+</section>
+
+<section><h3 id="s12-1-2">12.1.2 Sound Wave Properties</h3>
+
+<h4 id="s12-1-2-1">Wavelength, frequency, period, speed and velocity</h4>
+<ul>
+<li><strong>Frequency</strong> (f), in hertz, is set by the transducer and does not change as the wave crosses tissues.</li>
+<li><strong>Period</strong> (T = 1/f) is the time per cycle: 0.2 µs at 5 MHz.</li>
+<li><strong>Speed</strong> (c) is set by the medium alone. Scanners assume 1540 m/s = 1.54 mm/µs.</li>
+<li><strong>Wavelength</strong> (λ) is the distance between repeating points, such as two compressions.</li>
+</ul>
+<p>They are linked by <strong>c = fλ</strong>. In soft tissue λ (mm) = 1.54/f (MHz): 0.51 mm at 3 MHz, 0.31 mm at 5 MHz, 0.15 mm at 10 MHz; at 2 MHz, 1540 m/s ÷ (2 × 10<sup>6</sup> Hz) = 0.77 mm. Because frequency is fixed and speed varies, λ changes between tissues: at 5 MHz it is 0.29 mm in fat (1450 m/s).</p>
+<p><strong>Speed</strong> is a magnitude; <strong>velocity</strong> adds direction. Keep three numbers apart: wave speed (1540 m/s), the oscillation velocity of tissue particles (under 1 m/s), and blood velocity measured by Doppler (Chapter 27).</p>
+<p>The <strong>range equation</strong> converts echo time to depth: depth = c × t/2, halving for the round trip. Each centimeter of depth takes 13 µs, so an echo at 65 µs is drawn at 5 cm.</p>
+<p class="callout"><strong>Exam point.</strong> λ = c/f; λ (mm) ≈ 1.54/f (MHz) in soft tissue. Frequency is fixed by the transducer, speed by the medium. Depth = ct/2: 13 µs per centimeter.</p>
+<p>The range equation is only as good as its assumed speed. Echoes from beneath fat (1450 m/s) return late and are drawn too deep by about 1540/1450 ≈ 1.06: a reflector at the bottom of a 3 cm fat layer appears about 3.2 cm deep. Such speed errors displace boundaries and bend needle images (<a class="xref" href="#ref-1">1</a>; Chapter 28).</p>
+
+<h4 id="s12-1-2-2">Density and pressure changes</h4>
+<p>As the wave passes, each point cycles between <strong>compression</strong> (pressure and density above ambient) and <strong>rarefaction</strong> (below ambient). Pressure is what the transducer senses. Peak pressures in diagnostic pulses are of the order of 1 MPa (about ten atmospheres), reaching a few megapascals at the focus. In the rarefaction phase, local pressure can drop enough to draw gas into bubbles, so <strong>peak rarefactional pressure</strong> feeds the mechanical index (Chapter 28). The density change is tiny because tissue is nearly incompressible.</p>
+
+<h4 id="s12-1-2-3">Particle motion and particle velocity</h4>
+<p>Particles oscillate about fixed rest positions and do not travel with the wave. Their oscillation speed, the <strong>particle velocity</strong>, is u = p/Z for a plane wave. A 1 MPa wave in tissue (Z ≈ 1.6 MRayl) gives u ≈ 0.6 m/s, over a thousand times slower than the wave, and a displacement u/(2πf) of about 20 nm at 5 MHz: far smaller than a cell.</p>
+
+<h4 id="s12-1-2-4">Compressibility and elasticity</h4>
+<p><strong>Compressibility</strong> (κ) is the fractional volume change per unit pressure; its reciprocal, the <strong>bulk modulus</strong> (B), measures stiffness. A stiff material springs back fast and passes a push quickly; a heavy one is slow to set moving. Hence</p>
+<p><strong>c = √(B/ρ) = 1/√(κρ)</strong></p>
+<p>For water, B ≈ 2.2 GPa and ρ = 1000 kg/m<sup>3</sup> give about 1480 m/s; soft tissue at 1540 m/s implies B ≈ 2.5 GPa. Air is about 800 times less dense than water but roughly 16,000 times more compressible, so sound in air is slow: about 340 m/s at room temperature (tables often list 330 m/s, the value near 0 °C). Bone is nearly twice as dense as soft tissue but far stiffer, so it is fastest (3500–4100 m/s). Stiffness, not density, drives the ranking; denser tissues are fast only because they are also much stiffer.</p>
+
+<h4 id="s12-1-2-5">Dependence of speed on the medium</h4>
+<p>Speed depends on the medium, not on frequency or intensity. Soft tissues lie within a few percent of 1540 m/s, which is why one assumed speed works; air and lung are much slower and bone much faster (<a class="xref" href="#x-phy25-t1">Table 25.1</a>) (<a class="xref" href="#ref-3">3</a>). Fat, at about 1450 m/s, is the important soft-tissue outlier. Speed in water rises with temperature, from about 1480 m/s at room temperature to about 1520–1530 m/s at 37 °C.</p>
+<p>Because lipid is slow, hepatic fat lowers liver speed of sound: a liver with 20% lipid averages about 1522 m/s (0.8 × 1540 + 0.2 × 1450). The mismatch with the assumed 1540 m/s defocuses the beam, and some scanners now estimate tissue speed as a fat biomarker, a technique newer than the 2018 curriculum; fibrosis raises speed and can mask fat (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="tbl" id="x-phy25-t1"><figcaption><b class="cap-label">Table 25.1.</b> <span class="cap-title">Acoustic properties of tissues (approximate textbook values)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Material</th><th>Density (kg/m<sup>3</sup>)</th><th>Speed (m/s)</th><th>Impedance (MRayl)</th><th>Attenuation (dB/cm/MHz)</th></tr></thead>
+<tbody>
+<tr><td>Air</td><td>1.2</td><td>330–343</td><td>0.0004</td><td>Very high</td></tr>
+<tr><td>Lung (aerated)</td><td>300</td><td>600</td><td>0.18</td><td>≈ 40</td></tr>
+<tr><td>Fat</td><td>925</td><td>1450</td><td>1.34</td><td>≈ 0.5–1.8</td></tr>
+<tr><td>Water</td><td>1000</td><td>1480</td><td>1.48</td><td>≈ 0.002 (rises as f<sup>2</sup>)</td></tr>
+<tr><td>Soft tissue (average)</td><td>1050</td><td>1540</td><td>1.63</td><td>0.5 (0.3–0.8)</td></tr>
+<tr><td>Liver</td><td>1060</td><td>1550</td><td>1.65</td><td>≈ 0.4–0.7</td></tr>
+<tr><td>Blood</td><td>1060</td><td>1570</td><td>1.65</td><td>≈ 0.15–0.2</td></tr>
+<tr><td>Muscle</td><td>1070</td><td>1580</td><td>1.71</td><td>≈ 1</td></tr>
+<tr><td>Bone (cortical, skull)</td><td>1900</td><td>3500–4080</td><td>≈ 6–7.8</td><td>≈ 13–26</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>From standard texts (<a class="xref" href="#ref-3">3</a>, <a class="xref" href="#ref-4">4</a>); values differ by a few percent between texts, and attenuation values vary widely. Use 1540 m/s and 0.5 dB/cm/MHz unless told otherwise.</p></div>
+</figure>
+</section>
+
+<section><h3 id="s12-1-3">12.1.3 Power and Intensity</h3>
+<p><strong>Acoustic power</strong> is energy delivered per second, in watts; diagnostic probes emit from under a milliwatt to a few hundred milliwatts. <strong>Intensity</strong> is power per unit area, I = P/A, in mW/cm<sup>2</sup> or W/cm<sup>2</sup>. Focusing concentrates the same power into a smaller area, so intensity peaks in the focal zone. Pulses are brief and separated by long listening times, so time-averaged intensity is far below intensity during the pulse. The intensity descriptors (I<sub>SPTA</sub>, I<sub>SPPA</sub> and others) and the thermal and mechanical indices are Chapter 28; for scale, the FDA's global ceiling is a derated I<sub>SPTA</sub> of 720 mW/cm<sup>2</sup>, with MI ≤ 1.9 or derated I<sub>SPPA</sub> ≤ 190 W/cm<sup>2</sup> (<a class="xref" href="#ref-5">5</a>).</p>
+
+<h4 id="s12-1-3-1">The decibel scale</h4>
+<p>Echoes range from nearly total reflection (tissue–air) to a few hundred-thousandths of the pulse (liver–kidney). Ultrasound therefore expresses ratios in <strong>decibels</strong>:</p>
+<p>dB = 10 log<sub>10</sub>(I<sub>2</sub>/I<sub>1</sub>) = 20 log<sub>10</sub>(p<sub>2</sub>/p<sub>1</sub>)</p>
+<p>A decibel compares two levels; it is not an absolute quantity. Positive values are gain, negative values loss. Losses in series add: 20 dB of attenuation, 20 dB at a weak reflector and 20 dB on the way back total 60 dB, one millionth of the intensity (<a class="xref" href="#x-phy25-t2">Table 25.2</a>).</p>
+<figure class="tbl" id="x-phy25-t2"><figcaption><b class="cap-label">Table 25.2.</b> <span class="cap-title">Decibels, intensity and amplitude</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>dB</th><th>Intensity ratio</th><th>Amplitude ratio</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>3</td><td>2</td><td>1.41</td><td>Half-intensity depth (−3 dB)</td></tr>
+<tr><td>6</td><td>4</td><td>2</td><td>Doubled pressure</td></tr>
+<tr><td>10</td><td>10</td><td>3.16</td><td>Round trip to 1 cm at 10 MHz</td></tr>
+<tr><td>20</td><td>100</td><td>10</td><td>Fat–liver echo (≈ −20 dB)</td></tr>
+<tr><td>30</td><td>1000</td><td>31.6</td><td>Crossing a tissue–air boundary</td></tr>
+<tr><td>60</td><td>10<sup>6</sup></td><td>1000</td><td>Example echo budget</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Negative values are reciprocals: −3 dB is half, −20 dB is 1/100.</p></div>
+</figure>
+
+<h4 id="s12-1-3-2">Intensity and pressure</h4>
+<p>Intensity is proportional to the <strong>square</strong> of pressure amplitude. For a plane sinusoid of peak pressure p in a medium of impedance Z, <strong>I = p<sup>2</sup>/(2Z)</strong>. A 1 MPa wave in soft tissue gives (10<sup>6</sup>)<sup>2</sup>/(2 × 1.63 × 10<sup>6</sup>) ≈ 3 × 10<sup>5</sup> W/m<sup>2</sup>, about 30 W/cm<sup>2</sup> during the pulse. Doubling pressure quadruples intensity (+6 dB). That is why decibels use 10 log for intensity but 20 log for pressure or voltage. Cavitation and the MI follow peak pressure; heating and the TI follow power and intensity.</p>
+</section>
+
+<section><h3 id="s12-1-4">12.1.4 Interactions of Ultrasound Waves with Matter</h3>
+<p>In tissue a pulse is reflected at boundaries, refracted when it crosses them obliquely, scattered by small structures and absorbed as heat. All of these start with acoustic impedance.</p>
+
+<h4 id="s12-1-4-1">Acoustic impedance</h4>
+<p><strong>Acoustic impedance</strong> (Z) is the pressure needed to produce a given particle velocity, Z = p/u. For a plane wave, <strong>Z = ρc</strong>, in rayls (kg·m<sup>−2</sup>·s<sup>−1</sup>); 1 MRayl = 10<sup>6</sup> rayl. Soft tissue: 1050 × 1540 ≈ 1.6 MRayl. Impedance is a material property, independent of frequency. Soft tissues span about 1.3 (fat) to 1.7 MRayl (muscle); air is about 4000 times lower and bone about 4–5 times higher (<a class="xref" href="#x-phy25-t1">Table 25.1</a>).</p>
+
+<h4 id="s12-1-4-2">Relationship to density, speed and compressibility</h4>
+<p>Substituting c = √(B/ρ) gives <strong>Z = √(ρB) = √(ρ/κ)</strong>. Impedance rises with both density and stiffness and falls with compressibility. Unlike speed, where density and stiffness pull in opposite directions, impedance increases with each. Bone, dense and stiff, has high Z; air, light and compressible, almost none. Two tissues with equal speeds but different densities still differ in impedance, and it is the impedance difference that makes an echo.</p>
+
+<h4 id="s12-1-4-3">Impedance changes at tissue interfaces</h4>
+<p>Wherever impedance changes, an echo arises. Between soft tissues the changes are small, so each boundary reflects a little and transmits nearly everything, letting the beam image layer after layer. At soft-tissue–bone and soft-tissue–gas boundaries the change is huge: most energy reflects and little reaches beyond (<a class="xref" href="#x-phy25-t3">Table 25.3</a>). That is why ultrasound images soft tissue well but cannot see through bowel gas, aerated lung or the adult skull.</p>
+<figure class="tbl" id="x-phy25-t3"><figcaption><b class="cap-label">Table 25.3.</b> <span class="cap-title">Reflection at normal incidence</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Interface (Z in MRayl)</th><th>Reflected, R</th><th>Echo level</th><th>Transmitted</th></tr></thead>
+<tbody>
+<tr><td>Liver → kidney (1.65 → 1.63)</td><td>0.004%</td><td>−44 dB</td><td>≈ 100%</td></tr>
+<tr><td>Gel → soft tissue (1.48 → 1.63)</td><td>0.23%</td><td>−26 dB</td><td>99.8%</td></tr>
+<tr><td>Fat → liver (1.34 → 1.65)</td><td>1.1%</td><td>−20 dB</td><td>98.9%</td></tr>
+<tr><td>Fat → muscle (1.34 → 1.71)</td><td>1.5%</td><td>−18 dB</td><td>98.5%</td></tr>
+<tr><td>Soft tissue → bone (1.63 → 7.8)</td><td>43%</td><td>−3.7 dB</td><td>57%</td></tr>
+<tr><td>Soft tissue → lung (1.63 → 0.18)</td><td>64%</td><td>−1.9 dB</td><td>36%</td></tr>
+<tr><td>Soft tissue → air (1.63 → 0.0004)</td><td>99.9%</td><td>≈ 0 dB</td><td>0.1%</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Calculated from R = [(Z<sub>2</sub> − Z<sub>1</sub>)/(Z<sub>2</sub> + Z<sub>1</sub>)]<sup>2</sup> with the impedances in Table 25.1 (gel taken as water, kidney as 1.63 MRayl, bone as 7.8 MRayl).</p></div>
+</figure>
+</section>
+
+<section><h3 id="s12-1-5">12.1.5 Reflection, Refraction, and Transmission</h3>
+<p>At a boundary part of the pulse returns, part continues, and at oblique angles the continuing part changes direction (<a class="xref" href="#x-phy25-d2">Figure 25.2</a>).</p>
+
+<h4 id="s12-1-5-1">Role of impedance</h4>
+<p>Impedance mismatch sets <em>how much</em> sound reflects; speed mismatch sets <em>how much</em> the transmitted beam bends. Equal impedances give no echo even if speeds differ, and equal speeds give no refraction even if impedances differ. Coupling gel matters because an air film between probe and skin would reflect 99.9% of the pulse. Matching layers on the transducer bridge the gap between the piezoelectric ceramic (roughly 30 MRayl) and skin (Chapter 26).</p>
+
+<h4 id="s12-1-5-2">Reflection coefficient</h4>
+<p>At normal incidence the pressure reflection coefficient is r = (Z<sub>2</sub> − Z<sub>1</sub>)/(Z<sub>2</sub> + Z<sub>1</sub>), and the <strong>intensity reflection coefficient</strong> is its square, <strong>R = [(Z<sub>2</sub> − Z<sub>1</sub>)/(Z<sub>2</sub> + Z<sub>1</sub>)]<sup>2</sup></strong>, with T = 1 − R transmitted. Fat to muscle: (1.71 − 1.34)/(1.71 + 1.34) = 0.12; squared, 1.5% reflects. Swapping the media leaves R unchanged but flips the sign of r: an echo from a lower-impedance medium (tissue to gas) is phase-inverted but equally strong.</p>
+<p class="callout"><strong>Exam point.</strong> Echo strength depends on the impedance <em>difference</em>. Soft-tissue boundaries reflect about 1% or less, bone about 40%, gas over 99%: hence gel, and hence shadows behind gas and bone.</p>
+
+<h4 id="s12-1-5-3">Normal and oblique incidence</h4>
+<p>At <strong>normal incidence</strong> the echo returns along the beam and the transmitted wave continues straight. At <strong>oblique incidence</strong> two things change.</p>
+<p>First, the echo leaves at an angle equal to the angle of incidence, like light from a mirror, and a large smooth reflector hit obliquely sends it away from the probe. The diaphragm, vessel walls and needles are brightest at 90°, and a tendon scanned obliquely looks falsely hypoechoic (anisotropy), mimicking a tear.</p>
+<p>Second, if speeds differ the transmitted beam <strong>refracts</strong> by <strong>Snell's law</strong>, sin θ<sub>t</sub>/sin θ<sub>i</sub> = c<sub>2</sub>/c<sub>1</sub>, bending away from the perpendicular into a faster medium. Example: from fat (1450 m/s) into muscle (1580 m/s) at 30°, the beam continues at sin<sup>−1</sup>(0.5 × 1580/1450) ≈ 33°. The scanner assumes straight paths, so a target 5 cm beyond the boundary is drawn about 2.6 mm (5 cm × sin 3°) from its true position. Beyond the <strong>critical angle</strong> (sin θ<sub>c</sub> = c<sub>1</sub>/c<sub>2</sub>, about 67° here) nothing is transmitted. Refraction causes misregistration, duplicated images through the rectus muscles and edge shadows beside cysts (<a class="xref" href="#ref-1">1</a>; Chapter 28).</p>
+<figure class="fig" id="x-phy25-d2"><img src="/physics/img/PHY25-d2.svg" width="880" height="470" alt="Left: an incident ray strikes a flat interface, a reflected ray leaves at the same angle on the other side of the normal, and a transmitted ray bends away from the normal into the faster second medium. Right: specular reflection from a smooth surface, diffuse reflection from a rough surface, and scattering from small particles in all directions"><figcaption><b class="cap-label">Figure 25.2.</b> <span class="cap-p"><strong>At a boundary.</strong> (a) Reflection angle equals incidence angle; the transmitted beam refracts by the speed ratio (dashed blue line: path without refraction). (b) Smooth surfaces much larger than λ reflect like mirrors, rough surfaces reflect diffusely, and structures at or below λ scatter in all directions.</span></figcaption></figure>
+
+<h4 id="s12-1-5-4">Specular and diffuse reflection</h4>
+<p><strong>Specular reflection</strong> comes from smooth interfaces much larger than λ (diaphragm, organ capsules, vessel walls, a needle shaft): strong, mirror-like and angle-dependent. <strong>Diffuse reflection</strong> comes from surfaces whose roughness is comparable to λ: sound leaves in many directions, each echo is weaker, but some returns whatever the angle, so such boundaries stay visible when the probe is not perpendicular. "Smooth" is judged against λ: a surface specular at 3 MHz (λ ≈ 0.5 mm) may be diffuse at 15 MHz (λ ≈ 0.1 mm).</p>
+
+<h4 id="s12-1-5-5">Transmission</h4>
+<p>What is not reflected is transmitted, T = 1 − R, and only transmitted energy can image deeper structures. Soft-tissue boundaries pass 98–99%. A tissue–gas boundary passes 0.1% (−30 dB), and any deeper echo must cross it again (another −30 dB), so the region beyond is blank. At bone 57% enters, but bone absorbs most of it within millimeters. Hence acoustic windows (full bladder, liver, an infant's open fontanelle), avoiding gas and ribs, and gel. Transmission losses add in decibels, like attenuation.</p>
+</section>
+
+<section><h3 id="s12-1-6">12.1.6 Scattering, Absorption, and Attenuation</h3>
+<p>Most of the image is not specular echoes but <strong>scatter</strong> from tissue microstructure: cells, septa, lipid droplets, small vessels. Scatter gives organs their texture and, with absorption, drains energy from the beam.</p>
+
+<h4 id="s12-1-6-1">Hyperechoic, hypoechoic, isoechoic and anechoic</h4>
+<p><strong>Echogenicity</strong> is brightness relative to a reference, usually surrounding tissue or a comparison organ at the same depth:</p>
+<ul>
+<li><strong>Hyperechoic</strong>: brighter (fibrous or fat-laden tissue, calcification, gas).</li>
+<li><strong>Hypoechoic</strong>: darker but with echoes (many solid masses, lymph nodes, complex fluid).</li>
+<li><strong>Isoechoic</strong>: equally bright; seen only by rim, mass effect or vessel displacement.</li>
+<li><strong>Anechoic</strong>: no echoes; simple fluid has no scatterers.</li>
+</ul>
+<p>Brightness depends on the number of scatterers, their size relative to λ and their impedance contrast, and also on gain, frequency and dynamic range, so comparisons are made within one image at matched depth. In steatosis, lipid droplets raise backscatter (<a class="xref" href="#x-phy25-p1">Figure 25.3</a>) and the liver becomes hyperechoic to the right renal cortex; the hepatorenal index expresses this as a brightness ratio (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy25-p1"><img src="/api/img?k=phys/PHY25-p1.webp" width="784" height="391" alt="Two liver ultrasound images obtained with the same convex probe at 3 MHz: a normal liver of medium gray echogenicity and a steatotic liver that is uniformly brighter"><figcaption><b class="cap-label">Figure 25.3.</b> <span class="cap-p"><strong>Echogenicity reflects backscatter.</strong> Same scanner and 3 MHz probe: the steatotic liver (right) is brighter than the normal liver (left) because lipid droplets add scattering interfaces. <span class="cap-src">Source: Fetzer DT et al, RadioGraphics 2023, Figure 6.</span></span></figcaption></figure>
+
+<h4 id="s12-1-6-2">Frequency and scatterer size</h4>
+<p>How a structure returns sound depends on its size relative to λ (<a class="xref" href="#x-phy25-d2">Figure 25.2</a>b): much larger gives specular reflection; comparable gives complex, direction-dependent scatter, the source of much parenchymal echo; much smaller gives weak Rayleigh scatter in all directions. Tissue backscatter grows with frequency, between the first and fourth power depending on scatterer size. Higher frequency therefore brightens parenchyma and fine detail, but raises attenuation and darkens the deep image. Echo strength also scales with scatterer impedance contrast and number per resolution cell.</p>
+
+<h4 id="s12-1-6-3">Rayleigh scattering by blood</h4>
+<p>A red cell (about 7–8 µm) is some 40 times smaller than the 0.3 mm wavelength at 5 MHz, and its impedance is close to plasma's. In this <strong>Rayleigh</strong> regime scattered intensity rises with the <strong>fourth power of frequency</strong> and the sixth power of scatterer diameter: doubling frequency gives 16 times (+12 dB) more blood echo. Blood echoes are still far weaker than tissue echoes, so flowing blood looks anechoic on B-mode, yet Doppler detects them (Chapter 27). In slow flow, red cells aggregate into larger rouleaux that scatter more, producing swirling "smoke".</p>
+
+<h4 id="s12-1-6-4">Constructive and destructive interference</h4>
+<p>Overlapping waves add pressure point by point. <strong>In phase</strong>, equal waves interfere <strong>constructively</strong>: double amplitude, four times the intensity (+6 dB). Half a cycle <strong>out of phase</strong>, they cancel (<a class="xref" href="#x-phy25-d3">Figure 25.4</a>a, b). For echoes, phase depends on path: scatterers a quarter wavelength apart in depth differ by half a wavelength in round trip and cancel. At 5 MHz that is under 0.1 mm, so tiny shifts flip the result. Interference also shapes the beam and its side and grating lobes (Chapter 26).</p>
+
+<h4 id="s12-1-6-5">Speckle</h4>
+<p>Each <strong>resolution cell</strong> (pulse length × beam width × slice thickness) holds many unresolvable scatterers. Their echoes arrive with effectively random phases: where they reinforce the image shows a bright grain, where they cancel a dark one. This granular texture is <strong>speckle</strong> (<a class="xref" href="#x-phy25-d3">Figure 25.4</a>c).</p>
+<ul>
+<li>It is an interference pattern, <strong>not anatomy</strong>; grains do not map one to one onto structures.</li>
+<li>Grain size follows the resolution cell, so speckle is elongated laterally and coarser beyond the focus; higher frequency gives finer speckle.</li>
+<li>It is deterministic and moves with tissue, which speckle tracking uses to measure myocardial strain.</li>
+<li>It degrades <strong>contrast resolution</strong>: a subtle lesion must stand out against grain-to-grain fluctuations about half as large as the mean echo amplitude.</li>
+</ul>
+<p>Averaging images with different speckle patterns reduces it: spatial compounding, frequency compounding, tissue harmonic imaging and post-processing filters (<a class="xref" href="#x-phy25-p2">Figure 25.5</a>) (<a class="xref" href="#ref-1">1</a>). N independent patterns cut the fluctuation by about √N, at the cost of some blur and, for compounding, frame rate (Chapter 27). A speed-of-sound mismatch, as in fatty liver, coarsens speckle (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy25-d3"><img src="/physics/img/PHY25-d3.svg" width="880" height="470" alt="Two echo waveforms in phase add to a wave of double amplitude; two waves half a cycle apart cancel to a flat line; below, tissue full of random point scatterers with a red resolution cell, an arrow, and the resulting granular speckle pattern"><figcaption><b class="cap-label">Figure 25.4.</b> <span class="cap-p"><strong>Interference and speckle.</strong> (a) Echoes in phase add. (b) Echoes half a cycle apart cancel. (c) Echoes from many unresolved scatterers in each resolution cell add with random phases, giving the bright and dark grains of speckle.</span></figcaption></figure>
+<figure class="fig" id="x-phy25-p2"><img src="/api/img?k=phys/PHY25-p2.webp" width="1000" height="536" alt="Two transverse ultrasound images of liver and gallbladder, the left with coarse granular texture and the right smoother after speckle reduction, each with magnified yellow-boxed insets"><figcaption><b class="cap-label">Figure 25.5.</b> <span class="cap-p"><strong>Speckle reduction.</strong> The same scan without (a) and with (b) a speckle-reduction filter; the insets show granular liver texture smoothed. The filter changes how the interference pattern is displayed; it adds no tissue information. <span class="cap-src">Source: Baad M et al, RadioGraphics 2017, Figure 5.</span></span></figcaption></figure>
+
+<h4 id="s12-1-6-6">Causes of attenuation</h4>
+<p><strong>Attenuation</strong> is the loss of beam intensity with distance, from three processes:</p>
+<ul>
+<li><strong>Absorption</strong>: conversion to heat by viscous friction and molecular relaxation. It dominates in soft tissue and is the source of heating and the thermal index (Chapter 28).</li>
+<li><strong>Scattering</strong> out of the beam; only the backscattered part forms the image.</li>
+<li><strong>Reflection</strong> at larger interfaces.</li>
+</ul>
+<p>Beam divergence also lowers intensity, although it spreads rather than removes energy. Absorption and scattering both rise with frequency, so attenuation in soft tissue rises nearly in proportion to frequency (<a class="xref" href="#ref-1">1</a>). Composition matters: watery fluids (urine, bile, cyst fluid, blood) attenuate least; fat more than liver; collagen-rich tissue, tendon and many scirrhous tumors more; bone and aerated lung most. Time-gain compensation assumes an average loss, so departures show (<a class="xref" href="#x-phy25-p3">Figure 25.6</a>): tissue behind a <strong>low-attenuation</strong> structure is too bright (<strong>posterior acoustic enhancement</strong>), and tissue behind a <strong>highly attenuating or reflecting</strong> one is dark (<strong>acoustic shadowing</strong>).</p>
+<p class="callout"><strong>Exam point.</strong> Posterior enhancement means the structure attenuates <em>less</em> than its surroundings; a speed change would instead shift the apparent depth of the back wall. A homogeneous low-attenuation solid mass can also enhance.</p>
+<figure class="fig" id="x-phy25-p3"><img src="/api/img?k=phys/PHY25-p3.webp" width="1000" height="536" alt="Left: transverse ultrasound of a fluid-filled gallbladder with a bright band of tissue deep to it marked by an arrow. Right: a gallbladder containing a bright round stone with a dark shadow deep to it marked by an arrow"><figcaption><b class="cap-label">Figure 25.6.</b> <span class="cap-p"><strong>Attenuation differences made visible.</strong> (b) Bile attenuates less than liver, so tissue deep to the gallbladder is brighter (arrow): posterior enhancement. (c) A gallstone reflects and absorbs the beam, leaving a clean shadow (arrow). <span class="cap-src">Source: Baad M et al, RadioGraphics 2017, Figure 14.</span></span></figcaption></figure>
+
+<h4 id="s12-1-6-7">Attenuation coefficients</h4>
+<p>Intensity falls exponentially, I = I<sub>0</sub>e<sup>−μx</sup>, as for x-rays (Chapter 2). In decibels the loss is linear, 4.34 μx. The <strong>attenuation coefficient</strong> is the loss per centimeter in dB/cm; because it scales with frequency it is tabulated per megahertz:</p>
+<p><strong>Loss (dB) ≈ α<sub>0</sub> (dB/cm/MHz) × f (MHz) × path (cm)</strong></p>
+<p>For soft tissue α<sub>0</sub> ≈ 0.5 dB/cm/MHz one way (range about 0.3–0.8). An echo travels down and back, so the loss is <strong>about 1 dB per cm of depth per MHz</strong>. Water is about 0.002 dB/cm at 1 MHz and rises with f<sup>2</sup>; cortical bone is about 13–26 and lung about 40 dB/cm/MHz (<a class="xref" href="#x-phy25-t1">Table 25.1</a>). Worked examples (<a class="xref" href="#x-phy25-d4">Figure 25.7</a>):</p>
+<ul>
+<li>5 MHz, reflector 3 cm deep: 0.5 × 5 × 6 cm = <strong>15 dB</strong>, about 1/30 of the intensity.</li>
+<li>Half-intensity depth at 5 MHz: 2.5 dB/cm one way, so −3 dB every 1.2 cm.</li>
+<li>With a 60 dB budget, depth ≈ 60/f cm: 20 cm at 3 MHz, 12 cm at 5 MHz, 6 cm at 10 MHz.</li>
+</ul>
+<p>This is the central trade-off of probe choice: higher frequency means shorter λ and finer resolution but less penetration. Use the highest frequency that reaches the target: 2–5 MHz for abdomen and pregnancy, 10 MHz or more for thyroid, breast, testis and tendon.</p>
+<p class="callout"><strong>Exam point.</strong> Soft tissue attenuates about 0.5 dB/cm/MHz one way, 1 dB/cm/MHz round trip. Doubling frequency doubles the decibel loss at a given depth.</p>
+<figure class="fig" id="x-phy25-d4"><img src="/physics/img/PHY25-d4.svg" width="880" height="420" alt="Left: exponential fall of intensity with depth for a 5 MHz beam, with 50, 25 and 12.5 percent marked at 1.2, 2.4 and 3.6 cm. Right: straight lines of round-trip loss in decibels against depth for 3, 5 and 10 MHz reaching 60 dB at 20, 12 and 6 cm"><figcaption><b class="cap-label">Figure 25.7.</b> <span class="cap-p"><strong>Attenuation with depth and frequency.</strong> (a) At 5 MHz, intensity halves every 1.2 cm one way. (b) Round-trip loss in decibels is linear in depth, with slope proportional to frequency.</span></figcaption></figure>
+<p>Attenuation is now measured as a number. Fatty liver absorbs and scatters more, so the far field darkens despite time-gain compensation (<a class="xref" href="#x-phy25-p4">Figure 25.8</a>). Vendor attenuation tools report dB/cm/MHz: in Fetzer and colleagues' examples, normal livers measured 0.51–0.56 and livers with 16–17% MRI fat fraction 0.71–0.85, with vendor-specific cutoffs (<a class="xref" href="#ref-2">2</a>). The controlled attenuation parameter on transient elastography devices measures the same effect at 3.5 MHz in dB/m; about 248 dB/m is the published threshold for any steatosis (<a class="xref" href="#ref-7">7</a>). Combined attenuation-and-backscatter models now report an ultrasound-derived fat fraction. None of these were in the 2018 curriculum.</p>
+<figure class="fig" id="x-phy25-p4"><img src="/api/img?k=phys/PHY25-p4.webp" width="784" height="391" alt="Two liver images obtained with a 7 MHz linear probe: a normal liver evenly gray from near to far field, and a steatotic liver that becomes progressively darker with depth"><figcaption><b class="cap-label">Figure 25.8.</b> <span class="cap-p"><strong>Increased attenuation in steatosis.</strong> With standard compensation the normal liver (left) is uniform with depth; the fatty liver (right) attenuates more than assumed, so deep parenchyma darkens (7 MHz linear probe). <span class="cap-src">Source: Fetzer DT et al, RadioGraphics 2023, Figure 7.</span></span></figcaption></figure>
+</section>
+</section>
+
+<section><h2 id="phy25-key">Key Points</h2>
+<ul>
+<li>Imaging ultrasound is a longitudinal (compressional) wave above 20 kHz, used at about 1–20 MHz; soft-tissue shear waves are slow (1–10 m/s) and measured by elastography.</li>
+<li>c = fλ; λ (mm) ≈ 1.54/f (MHz): 0.31 mm at 5 MHz. Frequency comes from the transducer, speed from the medium.</li>
+<li>Scanners assume 1540 m/s; depth = ct/2, 13 µs per cm. Each centimeter of fat (1450 m/s) is drawn about 6% too thick, so structures beneath it appear too deep.</li>
+<li>c = √(B/ρ): stiffness raises speed, density lowers it. Bone ≈ 4000 m/s, air ≈ 340 m/s.</li>
+<li>Particles oscillate in place (nanometers, under 1 m/s); pressure swings are of order 1 MPa.</li>
+<li>Intensity = power/area ∝ pressure<sup>2</sup>; dB = 10 log (intensity ratio) = 20 log (amplitude ratio). −3 dB is half, −10 dB a tenth.</li>
+<li>Z = ρc = √(ρB); soft tissue ≈ 1.6 MRayl. Echoes come from impedance differences.</li>
+<li>R = [(Z<sub>2</sub> − Z<sub>1</sub>)/(Z<sub>2</sub> + Z<sub>1</sub>)]<sup>2</sup>, T = 1 − R: soft tissue ≤ 1%, bone 43%, air 99.9%.</li>
+<li>Specular reflectors (much larger than λ) are brightest when perpendicular; refraction follows Snell's law and needs a speed change and an oblique angle.</li>
+<li>Echogenicity terms are relative; anechoic means no scatterers. Steatosis raises backscatter (hyperechoic liver) and attenuation (dark far field).</li>
+<li>Rayleigh scatter (red cells) rises as f<sup>4</sup>; speckle is interference set by the resolution cell, not anatomy.</li>
+<li>Attenuation ≈ 0.5 dB/cm/MHz one way, 1 dB/cm/MHz round trip; 5 MHz to 3 cm and back loses 15 dB. Low attenuation gives enhancement, high attenuation shadowing.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="phy25-refs">References</h2><ol>
+<li id="ref-1">Baad M, Lu ZF, Reiser I, Paushter D. Clinical significance of US artifacts. RadioGraphics 2017;37(5):1408–1423. doi:10.1148/rg.2017160175</li>
+<li id="ref-2">Fetzer DT, Pierce TT, Robbin ML, et al. US quantification of liver fat: past, present, and future. RadioGraphics 2023;43(7):e220178. doi:10.1148/rg.220178</li>
+<li id="ref-3">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 14 (Ultrasound).</li>
+<li id="ref-4">Kremkau FW. Sonography: Principles and Instruments. 9th ed. St Louis: Elsevier; 2015.</li>
+<li id="ref-5">U.S. Food and Drug Administration. Marketing clearance of diagnostic ultrasound systems and transducers: guidance for industry and FDA staff. 21 February 2023. https://www.fda.gov/media/71100/download</li>
+<li id="ref-6">Barr RG, Wilson SR, Rubens D, Garcia-Tsao G, Ferraioli G. Update to the Society of Radiologists in Ultrasound liver elastography consensus statement. Radiology 2020;296(2):263–274. doi:10.1148/radiol.2020192437</li>
+<li id="ref-7">Karlas T, Petroff D, Sasso M, et al. Individual patient data meta-analysis of controlled attenuation parameter (CAP) technology for assessing steatosis. J Hepatol 2017;66(5):1022–1030. doi:10.1016/j.jhep.2016.12.022</li>
+</ol></section>

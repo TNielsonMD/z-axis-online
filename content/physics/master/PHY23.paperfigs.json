@@ -1,0 +1,5 @@
+[
+  { "file": "PHY23-p1", "pdf": "rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.pdf", "page": 10, "figure": "Figure 6", "panels": "all", "crop": [0.115, 0.062, 0.893, 0.448], "note": "virtual monoenergetic images 90 to 40 keV, pulmonary artery CT number rising from about 185 to 839 HU" },
+  { "file": "PHY23-p2", "pdf": "rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.pdf", "page": 15, "figure": "Figure 15", "panels": "a, b and c", "crop": [0.108, 0.062, 0.883, 0.231], "note": "hyperattenuating renal lesion: bright on VNC, no iodine on iodine map (hemorrhagic cyst)" },
+  { "file": "PHY23-p3", "pdf": "gottumukkala-et-al-2019-advanced-ct-techniques-for-decreasing-radiation-dose-reducing-sedation-requirements-and.pdf", "page": 6, "figure": "Figure 3", "panels": "c and d", "crop": [0.188, 0.302, 0.882, 0.507], "note": "pedicle screw streaks on standard image vs 190 keV virtual monoenergetic image" }
+]

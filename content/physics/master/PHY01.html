@@ -1,0 +1,233 @@
+<section><h2 id="s1-1">1.1 Structure of the Atom</h2>
+<p>Every image in radiology starts with energy moving between particles: an electron striking a tungsten target, a nucleus shedding excess energy, a photon ejecting an electron from an iodine atom. This chapter covers what atoms and nuclei are made of, how their energy levels produce x-rays and gamma rays, where the electromagnetic spectrum becomes ionizing, and why particles cannot carry an image out of the body.</p>
+
+<section><h3 id="s1-1-1">1.1.1 Composition</h3>
+<p>An atom is a small, dense, positively charged nucleus surrounded by electrons. The atom is about 10<sup>−10</sup> m (0.1 nm) across; the nucleus is a few femtometres (10<sup>−15</sup> m), 10,000 to 100,000 times smaller, yet holds more than 99.9% of the mass.</p>
+
+<h4 id="s1-1-1-electrons">Electrons</h4>
+<p>The electron carries one negative charge (−1.602 × 10<sup>−19</sup> C) and has a rest mass of 9.109 × 10<sup>−31</sup> kg, equivalent to <strong>0.511 MeV</strong> (<a class="xref" href="#ref-1">1</a>). In a neutral atom the number of electrons equals the number of protons, the <strong>atomic number Z</strong>. Electrons decide an element's chemistry and host the interactions that make contrast at diagnostic energies: photoelectric absorption and Compton scattering (Chapter 2).</p>
+
+<h4 id="s1-1-1-nucleus">Nucleus</h4>
+<p>The nucleus contains protons (charge +1, rest energy 938.3 MeV) and neutrons (no charge, 939.6 MeV), together called <strong>nucleons</strong> (<a class="xref" href="#ref-1">1</a>). A proton is about 1,836 times as heavy as an electron. The number of protons is Z, the number of neutrons N, and their sum the <strong>mass number A = Z + N</strong>. A nuclide is written <sup>A</sup><sub>Z</sub>X or X-A: <sup>99</sup><sub>43</sub>Tc, or Tc-99, has Z = 43 and N = 56.</p>
+<p class="callout"><strong>Exam point.</strong> Z = protons (and electrons in a neutral atom); N = neutrons; A = protons + neutrons. Z fixes the element and its chemistry; N changes only nuclear properties such as stability.</p>
+</section>
+
+<section><h3 id="s1-1-2">1.1.2 Electronic Structure</h3>
+<h4 id="s1-1-2-orbits">Electron orbits</h4>
+<p>The Bohr model, good enough for the exam, places electrons in discrete shells, each with a fixed energy; an electron can be in one shell or another but not between. Shells are labeled outward K, L, M, N, matching the principal quantum number n = 1, 2, 3, 4, and hold at most 2n<sup>2</sup> electrons: 2 in K, 8 in L, 18 in M, 32 in N. The outermost (valence) shell holds no more than 8 and governs chemical bonding.</p>
+
+<h4 id="s1-1-2-nomenclature">Orbital nomenclature</h4>
+<p>Quantum mechanics describes each electron by four quantum numbers: n (the shell), the orbital number l (0 to n − 1, written s, p, d, f), the magnetic number m<sub>l</sub> and the spin m<sub>s</sub> (±½). No two electrons in an atom may share all four (the Pauli exclusion principle), which is why shells fill. Shells beyond K split into subshells of slightly different energy: L1, L2 and L3, and five M subshells. This splitting is why tungsten emits two Kα lines about 1.3 keV apart.</p>
+
+<h4 id="s1-1-2-binding">Binding energy</h4>
+<p>The <strong>binding energy</strong> of an electron is the energy needed to remove it from the atom. It is largest for the K shell, falls steeply for outer shells, and rises with Z (roughly as Z<sup>2</sup>) because more protons pull harder on inner electrons. Hydrogen's electron is bound by 13.6 eV; tungsten's K electrons by 69.5 keV (<a class="xref" href="#ref-2">2</a>). The K-shell binding energy is the <strong>K-edge</strong>: a photon needs at least this energy to eject a K electron, and photoelectric absorption jumps just above it. <a class="xref" href="#x-phy01-t1">Table 1.1</a> lists the values radiologists meet.</p>
+
+<figure class="tbl" id="x-phy01-t1"><figcaption><b class="cap-label">Table 1.1.</b> <span class="cap-title">K-shell binding energies and Kα energies of elements in medical imaging</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Element (Z)</th><th>K-shell binding energy (keV)</th><th>Kα<sub>1</sub> x-ray (keV)</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Hydrogen (1)</td><td>0.0136</td><td>none</td><td>Scale of tissue ionization</td></tr>
+<tr><td>Oxygen (8)</td><td>0.54</td><td>below 1</td><td>Soft-tissue edges are far below diagnostic energies</td></tr>
+<tr><td>Calcium (20)</td><td>4.0</td><td>below 4</td><td>Bone contrast comes from Z and density, not an edge</td></tr>
+<tr><td>Molybdenum (42)</td><td>20.0</td><td>17.5</td><td>Mammography target and filter</td></tr>
+<tr><td>Iodine (53)</td><td>33.2</td><td>28.6</td><td>Contrast agent; CsI and NaI detectors</td></tr>
+<tr><td>Barium (56)</td><td>37.4</td><td>32.2</td><td>Gastrointestinal contrast</td></tr>
+<tr><td>Gadolinium (64)</td><td>50.2</td><td>about 43</td><td>Gd<sub>2</sub>O<sub>2</sub>S phosphors</td></tr>
+<tr><td>Tungsten (74)</td><td>69.5</td><td>59.3</td><td>X-ray tube target</td></tr>
+<tr><td>Lead (82)</td><td>88.0</td><td>75.0</td><td>Shielding and aprons</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Binding energies from the LBNL X-ray Data Booklet (<a class="xref" href="#ref-2">2</a>). Kα<sub>1</sub> for Mo, W and Pb are tabulated emission energies (<a class="xref" href="#ref-3">3</a>); for I, Ba and Gd, the K minus L3 binding-energy difference.</p></div>
+</figure>
+
+<h4 id="s1-1-2-transitions">Electron transitions</h4>
+<p><strong>Excitation</strong> lifts an electron to a higher, empty shell; <strong>ionization</strong> removes it, leaving a positive ion and a free electron. Either way a lower shell has a vacancy. Almost instantly an electron from a higher shell drops into it, and the atom releases the difference between the two binding energies. That energy depends only on the two levels involved, never on what created the vacancy.</p>
+<p>Transitions between outer shells release a few electronvolts as ultraviolet or visible light. The same process, between energy bands of a crystal, is how scintillators such as NaI(Tl) and CsI(Tl) turn x-ray energy into light (Chapters 12 and 36).</p>
+
+<h4 id="s1-1-2-characteristic">Characteristic radiation</h4>
+<p>When an inner shell of a heavy atom is filled, the energy released is an x-ray. It is called a <strong>characteristic x-ray</strong> because binding energies are unique to each element, so the photon identifies its source. A K vacancy filled from L gives Kα; filled from M or N it gives the slightly more energetic Kβ. For tungsten (<a class="xref" href="#x-phy01-d1">Figure 1.1</a>), 69.5 − 10.2 = 59.3 keV for Kα<sub>1</sub> and 69.5 − 2.3 = 67.2 keV for Kβ<sub>1</sub> (<a class="xref" href="#ref-3">3</a>). Tungsten's L x-rays (about 8–11 keV) are absorbed by the tube's filtration.</p>
+<p>Two consequences matter clinically. K characteristic x-rays appear only if the incoming electron or photon exceeds the K-shell binding energy, so a tungsten tube emits its K lines only above 69.5 kVp. And a characteristic photon always has less energy than its own element's K-edge, so an element is relatively transparent to its own characteristic radiation. Mammography exploits this with a molybdenum target and molybdenum filter: the 17.5 and 19.6 keV lines pass, while bremsstrahlung above the 20.0 keV edge is absorbed. Most current digital units pair a tungsten target with a rhodium (23.2 keV edge) or silver (25.5 keV) filter on the same principle (Chapter 17).</p>
+<p class="callout"><strong>Exam point.</strong> Characteristic x-ray energy = difference between two shell binding energies, unique to the element and independent of kVp. Tungsten K lines (Kα ≈ 59 keV, Kβ ≈ 67 keV) require more than 69.5 keV.</p>
+
+<figure class="fig" id="x-phy01-d1"><img src="/physics/img/PHY01-d1.svg" width="860" height="480" alt="Energy-level diagram of tungsten showing K, L and M shell binding energies, Kα and Kβ transitions, and the two ways the released energy leaves the atom"><figcaption><b class="cap-label">Figure 1.1.</b> <span class="cap-p"><strong>Filling a K-shell vacancy in tungsten.</strong> Shell energies are drawn to scale. An L electron dropping into the K vacancy releases 59 keV (Kα); an M electron releases about 67 keV (Kβ). The energy leaves as a characteristic x-ray or an Auger electron. The fluorescence yield is high for heavy elements and tiny for the light elements of tissue (<a class="xref" href="#ref-4">4</a>).</span></figcaption></figure>
+
+<h4 id="s1-1-2-auger">Auger electrons</h4>
+<p>Instead of leaving as a photon, the released energy can be handed to another electron of the same atom, which is ejected: an <strong>Auger electron</strong>. Its kinetic energy is the transition energy minus its own binding energy, so it too is characteristic (about 45–49 keV for a tungsten KLL Auger electron). The probability that a K vacancy yields an x-ray rather than an Auger electron is the <strong>fluorescence yield</strong> ω<sub>K</sub>: about 0.5 near Z = 30, 0.88 for iodine and 0.95 for tungsten, but below 0.01 for carbon and oxygen (<a class="xref" href="#ref-4">4</a>). In soft tissue almost every inner-shell vacancy ends in Auger electrons, which deposit their energy within nanometres to micrometres. Nuclides that decay by electron capture or internal conversion (I-125, In-111, Tc-99m) emit Auger electrons that add a small local dose.</p>
+</section>
+
+<section><h3 id="s1-1-3">1.1.3 Nuclear Structure</h3>
+<h4 id="s1-1-3-composition">Composition and stability</h4>
+<p>A nucleus balances two forces: protons repel each other electrically, while all nucleons attract each other through the nuclear force. Only certain combinations of Z and N are stable. Plotting nuclides by Z and N gives the chart of the nuclides (<a class="xref" href="#x-phy01-d2">Figure 1.2</a>). Stable nuclei follow N = Z for light elements (C-12 has 6 of each) and bend toward extra neutrons for heavy ones: Pb-208 has 126 neutrons and 82 protons, a ratio of 1.54. No element beyond lead has a truly stable isotope.</p>
+<p>The side of the band a nuclide sits on predicts its decay. Neutron-rich nuclides (above the band) undergo β<sup>−</sup> decay and are made by adding neutrons in a reactor (I-131, Mo-99, Lu-177). Proton-rich nuclides (below it) undergo β<sup>+</sup> decay or electron capture and are made by proton bombardment in a cyclotron (F-18 from O-18, I-123, Tl-201) (<a class="xref" href="#ref-5">5</a>).</p>
+
+<figure class="fig" id="x-phy01-d2"><img src="/physics/img/PHY01-d2.svg" width="880" height="520" alt="Chart of nuclides with neutron number plotted against atomic number, showing the band of stable nuclei and a zoomed grid with the moves made by beta-minus, beta-plus, electron capture and alpha decay"><figcaption><b class="cap-label">Figure 1.2.</b> <span class="cap-p"><strong>The chart of the nuclides.</strong> Left: stable nuclei start along N = Z and curve toward N/Z ≈ 1.5. Neutron-rich nuclides above the band undergo β<sup>−</sup> decay; proton-rich nuclides below it undergo β<sup>+</sup> decay or electron capture. Right: each decay is a fixed move on the grid.</span></figcaption></figure>
+
+<h4 id="s1-1-3-force">Nuclear force</h4>
+<p>The nuclear (strong) force is the strongest force in nature but reaches only a few femtometres, about one nucleon diameter, and attracts protons and neutrons alike. Electrical repulsion reaches across the whole nucleus, so large nuclei need proportionally more neutrons, and very large ones cannot hold together. Nuclear radius is about 1.2 fm × A<sup>1/3</sup>, roughly 7 fm for Pb-208.</p>
+
+<h4 id="s1-1-3-mass-defect">Mass defect</h4>
+<p>A nucleus weighs less than its separate protons and neutrons. The missing mass, the <strong>mass defect</strong>, is the energy released when the nucleus formed (E = mc<sup>2</sup>; 1 atomic mass unit u = 931.5 MeV) (<a class="xref" href="#ref-1">1</a>). Worked example for helium-4: two protons and two neutrons weigh 2(1.007276) + 2(1.008665) = 4.031882 u; the alpha particle weighs 4.001506 u. The defect is 0.030376 u, and 0.030376 × 931.5 ≈ <strong>28.3 MeV</strong>.</p>
+
+<h4 id="s1-1-3-binding">Nuclear binding energy</h4>
+<p>That 28.3 MeV is the <strong>nuclear binding energy</strong> of He-4, the energy needed to pull it apart. Per nucleon it is 7.1 MeV, the measure of how tightly a nucleus is held (<a class="xref" href="#x-phy01-d3">Figure 1.3</a>). Binding per nucleon rises steeply through light nuclei, peaks near 8.8 MeV around iron and nickel, and falls to 7.6 MeV for uranium (<a class="xref" href="#ref-6">6</a>). Moving nucleons up the curve releases energy: fusing light nuclei, or splitting uranium into two middle-weight fragments, which frees about 0.9 MeV per nucleon, roughly 200 MeV per fission. Reactor fission also supplies Mo-99 for Tc-99m generators.</p>
+
+<figure class="fig" id="x-phy01-d3"><img src="/physics/img/PHY01-d3.svg" width="800" height="440" alt="Graph of binding energy per nucleon versus mass number rising steeply from hydrogen-2, peaking near iron-56 at about 8.8 MeV and falling to about 7.6 MeV at uranium"><figcaption><b class="cap-label">Figure 1.3.</b> <span class="cap-p"><strong>Binding energy per nucleon.</strong> Values from the 2020 Atomic Mass Evaluation (<a class="xref" href="#ref-6">6</a>). Helium-4 sits well above its neighbors, one reason the alpha particle is emitted as a unit. Fusing light nuclei or splitting heavy ones moves nucleons toward the iron–nickel peak and releases the difference.</span></figcaption></figure>
+
+<h4 id="s1-1-3-decay">Overview of radioactive decay</h4>
+<p>A radioactive nucleus reaches a lower-energy arrangement by emitting particles, photons or both. Decay of any one nucleus is random, but a large population decays exponentially with a characteristic <strong>half-life</strong>; decays per second is the <strong>activity</strong>, in becquerels or curies (Chapter 3). <a class="xref" href="#x-phy01-t2">Table 1.2</a> summarizes the modes, which Chapter 35 treats in detail.</p>
+
+<figure class="tbl" id="x-phy01-t2"><figcaption><b class="cap-label">Table 1.2.</b> <span class="cap-title">Decay modes at a glance</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Mode</th><th>What happens</th><th>Change</th><th>Typical nuclide</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Alpha (α)</td><td>He-4 nucleus ejected</td><td>Z − 2, A − 4</td><td>Heavy (Z &gt; 82)</td><td>Ra-223</td></tr>
+<tr><td>Beta minus (β<sup>−</sup>)</td><td>n → p + e<sup>−</sup> + antineutrino</td><td>Z + 1, A same</td><td>Neutron-rich</td><td>I-131, Mo-99</td></tr>
+<tr><td>Beta plus (β<sup>+</sup>)</td><td>p → n + e<sup>+</sup> + neutrino</td><td>Z − 1, A same</td><td>Proton-rich</td><td>F-18, Ga-68</td></tr>
+<tr><td>Electron capture (EC)</td><td>Inner electron + p → n + neutrino</td><td>Z − 1, A same</td><td>Proton-rich</td><td>I-123, Tl-201</td></tr>
+<tr><td>Isomeric transition (IT)</td><td>Excited nucleus emits γ ray or conversion electron</td><td>None</td><td>Metastable state</td><td>Tc-99m</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Gamma rays often follow α, β and EC decay when the daughter is left excited. β<sup>+</sup> decay needs a transition energy of at least 1.022 MeV; below that only EC is possible.</p></div>
+</figure>
+<p>Electron capture and internal conversion both empty an inner shell, so they are followed by the daughter's characteristic x-rays and Auger electrons. Thallium-201 is imaged mainly with the 69–83 keV mercury x-rays that follow its electron capture, not its less abundant 135 and 167 keV gamma rays (<a class="xref" href="#ref-5">5</a>).</p>
+
+<h4 id="s1-1-3-iso">Isotopes and isomers</h4>
+<p><strong>Isotopes</strong> share Z, so they are the same element with the same chemistry (<a class="xref" href="#x-phy01-t3">Table 1.3</a>). This is the basis of tracer imaging: the thyroid handles I-123 and I-131 exactly like stable I-127, so the choice of isotope is about half-life and emissions, not biology. <strong>Isomers</strong> share Z and A but differ in nuclear energy. Most excited nuclear states decay in far less than a nanosecond; one that lives long enough to be measured is <strong>metastable</strong> ("m"). Tc-99m has a half-life of 6.01 hours and decays by isomeric transition to Tc-99, emitting a 140.5 keV gamma ray in 89% of decays (<a class="xref" href="#ref-5">5</a>). No β particle is emitted, only a small yield of conversion and Auger electrons, so the dose per useful photon is low.</p>
+
+<figure class="tbl" id="x-phy01-t3"><figcaption><b class="cap-label">Table 1.3.</b> <span class="cap-title">Isotopes, isotones, isobars and isomers</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Term</th><th>Same</th><th>Different</th><th>Example</th><th>Memory aid</th></tr></thead>
+<tbody>
+<tr><td>Isotopes</td><td>Z (protons)</td><td>N and A</td><td>I-123, I-127, I-131</td><td>isoto<strong>p</strong>e: protons</td></tr>
+<tr><td>Isotones</td><td>N (neutrons)</td><td>Z and A</td><td>C-13 and N-14 (7 neutrons each)</td><td>isoto<strong>n</strong>e: neutrons</td></tr>
+<tr><td>Isobars</td><td>A</td><td>Z and N</td><td>Mo-99 and Tc-99</td><td>isob<strong>a</strong>r: A</td></tr>
+<tr><td>Isomers</td><td>Z and A</td><td>Nuclear energy state</td><td>Tc-99m and Tc-99</td><td>isom<strong>e</strong>r: energy</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>Exam point.</strong> Beta decay and electron capture keep A constant, so parent and daughter are isobars (Mo-99 → Tc-99m). Isomeric transition changes neither Z nor A: Tc-99m and Tc-99 are isomers.</p>
+</section>
+</section>
+
+<section><h2 id="s1-2">1.2 Electromagnetic (EM) Radiation</h2>
+<section><h3 id="s1-2-1">1.2.1 The Photon</h3>
+<h4 id="s1-2-1-quanta">Electromagnetic quanta</h4>
+<p>EM radiation travels as a wave and interacts as a particle. The particle picture explains why a single x-ray either ionizes an atom or does not: energy arrives in packets, <strong>photons</strong> (quanta), and an atom absorbs a whole photon or none. A photon has no charge and no rest mass. Its energy is E = hf, where f is frequency and h = 4.136 × 10<sup>−15</sup> eV·s is Planck's constant (<a class="xref" href="#ref-1">1</a>).</p>
+<p>In an x-ray beam the kV sets the photon energies (beam quality), and at a fixed kV the mAs sets the number of photons (quantity). If each photon is below the ionization energy, none ionizes, however intense the beam.</p>
+
+<h4 id="s1-2-1-origin">Origin of x-rays, gamma rays and annihilation radiation</h4>
+<p>X-rays and gamma rays are the same radiation, named by origin, not energy.</p>
+<ul>
+<li><strong>X-rays</strong> come from electrons outside the nucleus: bremsstrahlung, emitted when a fast electron is deflected and slowed by a nucleus's electric field, and characteristic x-rays from shell transitions. Diagnostic tubes reach 150 keV; therapy linacs reach several MeV.</li>
+<li><strong>Gamma rays</strong> come from an excited nucleus dropping to a lower state, at discrete energies: 140.5 keV for Tc-99m, 364 keV for I-131, 662 keV for Cs-137 (<a class="xref" href="#ref-5">5</a>).</li>
+<li><strong>Annihilation radiation</strong> comes from a positron meeting an electron. Their combined rest mass, 2 × 0.511 MeV, becomes two 511 keV photons emitted in opposite directions, the photon pairs PET detects (Chapters 2 and 37).</li>
+</ul>
+<p class="callout"><strong>Exam point.</strong> X-ray versus gamma ray is about origin (electrons versus nucleus), not energy. Annihilation photons are always 511 keV and travel in opposite directions.</p>
+
+<h4 id="s1-2-1-properties">Properties of photons</h4>
+<p><strong>Energy–mass equivalence.</strong> E = mc<sup>2</sup> lets mass become photon energy (annihilation, 511 keV per electron mass) and photon energy become mass: above 1.022 MeV a photon can create an electron–positron pair near a nucleus, which never happens at diagnostic x-ray energies. The same equivalence underlies the mass defect.</p>
+<p><strong>Speed.</strong> Every photon, of any energy, travels at c = 2.998 × 10<sup>8</sup> m/s in vacuum (<a class="xref" href="#ref-1">1</a>), and x-rays travel essentially at c in tissue. Since c = fλ, higher frequency means shorter wavelength. Ultrasound, by contrast, is a mechanical wave moving through soft tissue at about 1540 m/s, some 200,000 times slower.</p>
+<p><strong>Energy.</strong> Combining E = hf with c = fλ gives E = hc/λ, or with hc = 1.24 keV·nm:</p>
+<p>E (keV) = 1.24 / λ (nm)</p>
+<p>Worked numbers. A 140 keV Tc-99m photon has λ = 1.24/140 = 0.0089 nm and f = 140,000/(4.136 × 10<sup>−15</sup>) ≈ 3.4 × 10<sup>19</sup> Hz. Green light at 550 nm carries 1240/550 ≈ 2.3 eV. A 1.5 T MR scanner transmits at 63.9 MHz (<a class="xref" href="#ref-1">1</a>), so each RF photon carries 4.136 × 10<sup>−15</sup> × 6.39 × 10<sup>7</sup> ≈ 2.6 × 10<sup>−7</sup> eV, about 50 million times less than the 13.6 eV needed to ionize hydrogen.</p>
+</section>
+
+<section><h3 id="s1-2-2">1.2.2 Electromagnetic Spectrum</h3>
+<p>The EM spectrum spans more than 15 orders of magnitude in energy, from radio waves to MeV gamma rays (<a class="xref" href="#x-phy01-d4">Figure 1.4</a>).</p>
+
+<figure class="fig" id="x-phy01-d4"><img src="/physics/img/PHY01-d4.svg" width="900" height="450" alt="Electromagnetic spectrum on aligned logarithmic scales of wavelength, photon energy and frequency, marking the ionizing boundary near 10 to 15 eV and the energies used in MRI, microwave ablation, visible light, mammography, radiography, CT, SPECT and PET"><figcaption><b class="cap-label">Figure 1.4.</b> <span class="cap-p"><strong>The electromagnetic spectrum in radiology.</strong> Wavelength, photon energy and frequency are three views of one scale (E = hf = hc/λ). The shaded line marks the ionizing boundary in the far ultraviolet. MRI and microwave ablation lie far below it; all x-ray and nuclear imaging lies about three orders of magnitude or more above it.</span></figcaption></figure>
+
+<h4 id="s1-2-2-fields">Electric and magnetic components</h4>
+<p>An EM wave is an oscillating electric field and an oscillating magnetic field, perpendicular to each other and to the direction of travel (a transverse wave), in phase and sustaining each other. In MRI the two have different jobs. The magnetic component of the RF field, B<sub>1</sub>, tips the protons' magnetization when it oscillates at the Larmor frequency (Chapter 29). The electric component, and currents induced in conductive tissue, deposit heat, so RF exposure is limited by the specific absorption rate (SAR; Chapter 34). The RF hazard is heating and burns, not DNA breaks.</p>
+
+<h4 id="s1-2-2-ionizing">Ionizing radiation: x-rays and gamma rays</h4>
+<p>Radiation is <strong>ionizing</strong> if one photon or particle can remove an electron from an atom. The outer electrons of tissue atoms need about 11–15 eV (carbon 11.3, hydrogen and oxygen 13.6, nitrogen 14.5 eV) (<a class="xref" href="#ref-7">7</a>). The boundary therefore lies in the far ultraviolet, at roughly 10–15 eV or wavelengths near 100 nm; textbooks differ slightly on the exact cut-off. Diagnostic x-rays and nuclear medicine photons, 15 to 511 keV, are far above it.</p>
+<p>Photons are <strong>indirectly ionizing</strong>: a photon gives all or part of its energy to one electron by photoelectric or Compton interaction, and that fast electron creates thousands of ion pairs along its track. In air the average energy spent per ion pair (the W-value) is 33.97 eV (<a class="xref" href="#ref-8">8</a>), more than the ionization energy because much energy goes into excitation. A 140 keV photon absorbed in air therefore yields about 140,000/34 ≈ 4,100 ion pairs. Ionization chambers measure this charge (Chapter 12); the resulting DNA damage is covered in Chapter 9.</p>
+<p class="callout"><strong>Exam point.</strong> E (keV) = 1.24/λ (nm). Ionization needs roughly 10–15 eV per photon. MRI (RF) and visible light are non-ionizing; ultrasound is not electromagnetic at all.</p>
+
+<h4 id="s1-2-2-nonionizing">Non-ionizing radiation: RF and visible light</h4>
+<p>Below the boundary, photons heat tissue or excite molecules but cannot ionize. Radio frequencies (64 MHz at 1.5 T, 128 MHz at 3 T) and microwaves (ablation probes at 915 MHz or 2.45 GHz) heat by driving ions and polar molecules (<a class="xref" href="#ref-9">9</a>). Visible light (about 1.7–3.3 eV) is the output of scintillators, phosphors and displays. Ultraviolet straddles the boundary; most UV injures skin photochemically, by linking adjacent DNA bases, rather than by ionization.</p>
+
+<h4 id="s1-2-2-absorption">How the body absorbs the spectrum</h4>
+<ul>
+<li><strong>RF:</strong> penetrates the body and deposits heat throughout; at 3 T the shorter RF wavelength in tissue also causes uneven excitation (dielectric shading).</li>
+<li><strong>Infrared, visible and UV:</strong> absorbed within millimetres of the surface, so useless for transmission imaging of deep anatomy.</li>
+<li><strong>X-rays below about 20 keV:</strong> absorbed in the first centimetres, adding skin dose without reaching the detector, which is why tubes are filtered (Chapter 5). Mammography uses the low end because the breast is thin and needs soft-tissue contrast.</li>
+<li><strong>Diagnostic x-rays, about 20–150 keV:</strong> partly absorbed and partly transmitted, the balance that makes contrast. The half-value layer in water is about 1.8 cm at 30 keV and 3.4 cm at 60 keV (<a class="xref" href="#ref-10">10</a>).</li>
+<li><strong>Gamma and annihilation photons:</strong> half-value layers in water of about 4.5 cm at 140 keV and 7.2 cm at 511 keV, so enough escape the patient for emission imaging (<a class="xref" href="#ref-10">10</a>).</li>
+</ul>
+</section>
+</section>
+
+<section><h2 id="s1-3">1.3 Particulate Radiation</h2>
+<p>Particulate radiation consists of particles with rest mass. Charged particles ionize directly, lose energy continuously and stop within a definite range (<a class="xref" href="#x-phy01-t4">Table 1.4</a>).</p>
+
+<figure class="tbl" id="x-phy01-t4"><figcaption><b class="cap-label">Table 1.4.</b> <span class="cap-title">Particles met in radiology, with a photon for comparison</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Radiation</th><th>Charge</th><th>Rest energy</th><th>Penetration in water</th><th>Where it appears</th></tr></thead>
+<tbody>
+<tr><td>Electron (β<sup>−</sup>)</td><td>−1</td><td>0.511 MeV</td><td>Range 0.14 mm at 100 keV, 4.4 mm at 1 MeV</td><td>β<sup>−</sup> therapy, tube current, secondary electrons</td></tr>
+<tr><td>Positron (β<sup>+</sup>)</td><td>+1</td><td>0.511 MeV</td><td>F-18: 0.6 mm mean, 2.4 mm max</td><td>PET tracers</td></tr>
+<tr><td>Proton</td><td>+1</td><td>938.3 MeV</td><td>Range 15.8 cm at 150 MeV</td><td>Cyclotrons, proton therapy</td></tr>
+<tr><td>Alpha particle</td><td>+2</td><td>3727 MeV</td><td>Range 0.04 mm at 5 MeV</td><td>Ra-223 therapy, radon</td></tr>
+<tr><td>Neutron</td><td>0</td><td>939.6 MeV</td><td>No fixed range</td><td>Reactors, high-energy linacs</td></tr>
+<tr><td>Neutrino</td><td>0</td><td>Nearly zero</td><td>Passes through the Earth</td><td>β decay and EC</td></tr>
+<tr><td>Photon</td><td>0</td><td>None</td><td>No fixed range; HVL 4.5 cm at 140 keV</td><td>All imaging</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Ranges are NIST continuous-slowing-down ranges in liquid water (<a class="xref" href="#ref-11">11</a>); positron ranges from Conti and Eriksson (<a class="xref" href="#ref-12">12</a>).</p></div>
+</figure>
+
+<section><h3 id="s1-3-1">1.3.1 Electrons and Positrons</h3>
+<p>Electrons appear everywhere in radiology: the tube current striking the anode, the β<sup>−</sup> particles of I-131, Y-90 and Lu-177, the photoelectrons and Compton electrons that deposit dose, and the conversion and Auger electrons of decay. Being light, an electron is easily deflected and follows a tortuous path; its range in water is about 0.14 mm at 100 keV and 4.4 mm at 1 MeV (<a class="xref" href="#ref-11">11</a>). Above about 1 MeV, allow 0.5 cm of tissue per MeV: Y-90's most energetic β<sup>−</sup> particles (E<sub>max</sub> 2.28 MeV) travel about 1.1 cm.</p>
+<p>Each β decay shares its energy between the β particle and a neutrino or antineutrino, so β energies form a continuous spectrum from zero to E<sub>max</sub>, with a mean of roughly one-third of E<sub>max</sub>. I-131 has E<sub>max</sub> 606 keV and mean 192 keV; these short-range β<sup>−</sup> particles give most of the thyroid dose (<a class="xref" href="#ref-5">5</a>).</p>
+<p>The <strong>positron</strong> is the electron's antiparticle: same mass, opposite charge. It slows down in tissue and, nearly at rest, annihilates with an electron into two 511 keV photons. The distance travelled first, the positron range, blurs PET: mean range in water is 0.6 mm for F-18 but 7.1 mm for the energetic positrons of Rb-82 (<a class="xref" href="#ref-12">12</a>).</p>
+</section>
+
+<section><h3 id="s1-3-2">1.3.2 Heavy Charged Particles</h3>
+<h4 id="s1-3-2-protons">Protons</h4>
+<p>A proton, 1,836 times heavier than an electron, travels nearly straight and deposits a burst of dose just before stopping, the Bragg peak. Proton therapy uses this to place dose at depth and spare tissue beyond; a 150 MeV proton stops at about 15.8 cm in water (<a class="xref" href="#ref-11">11</a>). In imaging, protons appear mainly as cyclotron beams that make PET and SPECT radionuclides. ICRP 103 gives protons a radiation weighting factor of 2 (<a class="xref" href="#ref-13">13</a>).</p>
+
+<h4 id="s1-3-2-alpha">Alpha particles</h4>
+<p>An alpha particle is a helium-4 nucleus: two protons and two neutrons, charge +2, emitted by heavy nuclei with a few MeV. It ionizes densely (high linear energy transfer) and stops quickly: a 5 MeV alpha travels about 0.04 mm in water (<a class="xref" href="#ref-11">11</a>), a few cell diameters, and cannot cross the dead outer layer of skin. Alpha emitters are harmless outside the body and dangerous inside it, with a radiation weighting factor of 20 (<a class="xref" href="#ref-13">13</a>). Radium-223 therapy uses this, delivering intense dose within 0.1 mm of bone surfaces (<a class="xref" href="#ref-5">5</a>).</p>
+</section>
+
+<section><h3 id="s1-3-3">1.3.3 Uncharged Particles</h3>
+<h4 id="s1-3-3-neutrons">Neutrons</h4>
+<p>Neutrons have no charge, so they interact only with nuclei, by collision or capture. They have no fixed range and are best slowed by hydrogen-rich materials (water, polyethylene, concrete); lead is a poor neutron shield. A free neutron decays to a proton, an electron and an antineutrino with a mean life of about 880 s, a half-life near 10 minutes (<a class="xref" href="#ref-14">14</a>). Neutron capture in reactors makes many medical radionuclides (Mo-98 + n → Mo-99), and neutrons are a shielding concern around therapy linacs above about 10 MV. ICRP 103 gives neutrons an energy-dependent weighting factor peaking near 20 around 1 MeV; the NRC uses a quality factor of 10 when the energy is unknown (<a class="xref" href="#ref-13">13</a>, <a class="xref" href="#ref-15">15</a>).</p>
+
+<h4 id="s1-3-3-neutrinos">Neutrinos and antineutrinos</h4>
+<p>Neutrinos (from β<sup>+</sup> decay and electron capture) and antineutrinos (from β<sup>−</sup> decay) are uncharged and almost massless, and almost never interact. They carry off part of each β decay's energy, which explains the continuous β spectrum, and that energy contributes neither dose nor signal.</p>
+
+<h4 id="s1-3-3-imaging">Why particles do not make diagnostic images</h4>
+<p>An image needs radiation that leaves the body in a straight line. Electrons and alphas stop within millimetres; protons stop at a set depth; neutrons penetrate but are hard to detect, scatter widely, activate tissue and carry a high weighting factor. Photons have a probability of interaction rather than a range, so a useful fraction crosses the body unscattered. Every nuclear medicine imaging agent must therefore emit photons, and a pure β<sup>−</sup> emitter such as Y-90 can be imaged only through its bremsstrahlung or a rare internal pair-production branch (<a class="xref" href="#ref-5">5</a>). PET images annihilation photons, not positrons.</p>
+<p>The same ranges guide safety. A count rate that drops to background when a thin cap covers the probe window means β particles or very soft photons. Outside the patient only photons matter: after Lu-177 therapy the dose rate beside the patient comes from its 113 and 208 keV gamma rays, while its β<sup>−</sup> particles (E<sub>max</sub> 0.50 MeV) stop within millimetres (<a class="xref" href="#ref-5">5</a>).</p>
+</section>
+</section>
+
+<section><h2 id="phy01-key">Key Points</h2>
+<ul>
+<li>Z = protons (and electrons in a neutral atom); A = protons + neutrons. Z defines the element and its chemistry.</li>
+<li>Rest energies: electron 0.511 MeV, proton 938.3 MeV, neutron 939.6 MeV; 1 u = 931.5 MeV.</li>
+<li>Shells K, L, M hold up to 2n<sup>2</sup> electrons. Binding energy is greatest in the K shell and rises with Z.</li>
+<li>K-edges: iodine 33.2 keV, barium 37.4 keV, tungsten 69.5 keV, lead 88.0 keV.</li>
+<li>Characteristic x-ray energy is the difference between two binding energies. Tungsten Kα ≈ 59 keV and Kβ ≈ 67 keV appear only above about 70 kVp.</li>
+<li>Auger electrons compete with characteristic x-rays; fluorescence yield is high for high Z (W 0.95) and negligible for tissue.</li>
+<li>Neutron-rich nuclides undergo β<sup>−</sup> decay (reactor); proton-rich undergo β<sup>+</sup> or EC (cyclotron).</li>
+<li>Mass defect × 931.5 MeV/u = nuclear binding energy; binding per nucleon peaks near 8.8 MeV.</li>
+<li>Isotopes: same Z. Isotones: same N. Isobars: same A. Isomers: same Z and A, different energy (Tc-99m: 6 h, 140 keV).</li>
+<li>X-rays come from electrons, gamma rays from the nucleus; annihilation gives two 511 keV photons at about 180°.</li>
+<li>E = hf; E (keV) = 1.24/λ (nm); all photons travel at c.</li>
+<li>Ionization needs about 10–15 eV per photon. MRI RF is non-ionizing; ultrasound is not EM radiation.</li>
+<li>Charged particles have finite ranges, so only photons carry images out of the body.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="phy01-refs">References</h2><ol>
+<li id="ref-1">National Institute of Standards and Technology. CODATA internationally recommended 2022 values of the fundamental physical constants (electron, proton and neutron rest energies, atomic mass unit, Planck constant, speed of light, proton gyromagnetic ratio). https://physics.nist.gov/cuu/Constants/</li>
+<li id="ref-2">Thompson AC, Attwood DT, Gullikson EM, et al. X-Ray Data Booklet, Table 1-1: Electron binding energies. Lawrence Berkeley National Laboratory, 2009. https://xdb.lbl.gov/Section1/Table_1-1c.htm</li>
+<li id="ref-3">Thompson AC, Attwood DT, Gullikson EM, et al. X-Ray Data Booklet, Table 1-2: Photon energies of principal K-, L- and M-shell emission lines. Lawrence Berkeley National Laboratory, 2009. https://xdb.lbl.gov/Section1/Table_1-2.pdf</li>
+<li id="ref-4">Krause MO. Atomic radiative and radiationless yields for K and L shells. J Phys Chem Ref Data 1979;8(2):307–327. doi:10.1063/1.555594</li>
+<li id="ref-5">International Atomic Energy Agency, Nuclear Data Section. LiveChart of Nuclides (ENSDF decay data). https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html</li>
+<li id="ref-6">Wang M, Huang WJ, Kondev FG, Audi G, Naimi S. The AME 2020 atomic mass evaluation (II). Tables, graphs and references. Chinese Phys C 2021;45(3):030003. doi:10.1088/1674-1137/abddaf</li>
+<li id="ref-7">Kramida A, Ralchenko Yu, Reader J, NIST ASD Team. NIST Atomic Spectra Database: ionization energies. https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html</li>
+<li id="ref-8">International Commission on Radiation Units and Measurements. ICRU Report 90: Key data for ionizing-radiation dosimetry: measurement standards and applications. J ICRU 2016;14(1).</li>
+<li id="ref-9">Lubner MG, Brace CL, Hinshaw JL, Lee FT Jr. Microwave tumor ablation: mechanism of action, clinical results, and devices. J Vasc Interv Radiol 2010;21(8 Suppl):S192–S203. doi:10.1016/j.jvir.2010.04.007</li>
+<li id="ref-10">Hubbell JH, Seltzer SM. Tables of X-ray mass attenuation coefficients and mass energy-absorption coefficients (NIST Standard Reference Database 126): water, liquid. https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html</li>
+<li id="ref-11">Berger MJ, Coursey JS, Zucker MA, Chang J. ESTAR, PSTAR and ASTAR: computer programs for calculating stopping-power and range tables for electrons, protons and helium ions (NIST Standard Reference Database 124). https://physics.nist.gov/PhysRefData/Star/Text/</li>
+<li id="ref-12">Conti M, Eriksson L. Physics of pure and non-pure positron emitters for PET: a review and a discussion. EJNMMI Phys 2016;3:8. doi:10.1186/s40658-016-0144-5</li>
+<li id="ref-13">International Commission on Radiological Protection. The 2007 recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann ICRP 2007;37(2–4).</li>
+<li id="ref-14">Particle Data Group, Navas S, et al. Review of Particle Physics: n mean life. Phys Rev D 2024;110:030001. https://pdg.lbl.gov/2024/AtomicNuclearProperties/neutron.html</li>
+<li id="ref-15">U.S. Nuclear Regulatory Commission. 10 CFR 20.1004, Units of radiation dose (quality factors). https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A/section-20.1004</li>
+</ol></section>

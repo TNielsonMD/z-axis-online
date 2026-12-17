@@ -1,0 +1,205 @@
+{
+  "slot": "RISC1",
+  "questions": [
+    {
+      "id": "RISC1-001",
+      "kind": "numbers",
+      "topic": "Radiation Protection",
+      "stem": "According to the RISC study guide, what is the approximate annual average effective dose to the U.S. population from all sources of radiation, including background?",
+      "options": ["310 mrem (3.1 mSv)", "620 mrem (6.2 mSv)", "100 mrem (1 mSv)", "5,000 mrem (50 mSv)"],
+      "answer": 1,
+      "explain": "The guide states that the annual average effective dose to the U.S. population from all sources, including background, is about 620 mrem (6.2 mSv). 100 mrem (1 mSv) is the annual dose limit for members of the public, not the population average, and 310 mrem understates the all-source total.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "RISC1-002",
+      "kind": "regulation",
+      "topic": "Radiation Protection",
+      "stem": "The NRC mandates review of a licensee's ALARA program. Who performs this review, and how often?",
+      "options": ["The Radiation Safety Committee, every 3 months", "The authorized user, at each license renewal", "Hospital administration, every 2 years", "The Radiation Safety Officer, annually"],
+      "answer": 3,
+      "explain": "The NRC mandates annual review of the ALARA program by the Radiation Safety Officer (RSO). The every-3-months interval belongs to the Radiation Safety Committee's review of dosimetry records, not to the ALARA program review.",
+      "ref": "s1-1"
+    },
+    {
+      "id": "RISC1-003",
+      "kind": "scenario",
+      "topic": "Radiation Protection",
+      "stem": "A hospital transport aide employed by the central patient transport service regularly brings patients to and from the nuclear radiology department. Which annual dose limit must the licensee ensure for this employee?",
+      "options": ["100 mrem (1 mSv) per year, the public dose limit", "5,000 mrem (50 mSv) per year, the occupational limit", "500 mrem (5 mSv) per year, the caregiver limit", "620 mrem (6.2 mSv) per year, the population average"],
+      "answer": 0,
+      "explain": "Licensees must ensure the highest dose to the public does not exceed 100 mrem/year (1 mSv/yr), and the guide specifies that this limit also applies to hospital staff working outside the radiology/imaging department, including transport personnel. The aide is not a radiation worker, so the occupational limit does not apply.",
+      "ref": "s1-1-1"
+    },
+    {
+      "id": "RISC1-004",
+      "kind": "concept",
+      "topic": "Radiation Protection",
+      "stem": "Which three measures does the guide identify as the main ways to decrease radiation exposure to personnel?",
+      "options": ["Time, shielding, and dosimetry", "Distance, signage, and shielding", "Time, shielding, and distance", "Training, audits, and shielding"],
+      "answer": 2,
+      "explain": "Time, shielding, and distance are the three main measures to decrease radiation exposure to personnel. Dosimetry, signage, training, and audits are parts of a radiation protection program, but they measure or control exposure administratively rather than directly reduce it.",
+      "ref": "s1-1-1"
+    },
+    {
+      "id": "RISC1-005",
+      "kind": "regulation",
+      "topic": "Radiation Protection",
+      "stem": "A new outpatient imaging center is drafting its radiation protection program. Which of the following must the program include?",
+      "options": ["Annual bioassay of all department staff", "Caution signs posted in all reading rooms", "Inventory of sealed sources and leak testing", "Personal dosimeters for every hospital employee"],
+      "answer": 2,
+      "explain": "The guide lists training and experience of authorized users, inventory of sealed sources and leak testing, and a record of administered activity for diagnostic and therapeutic procedures as required program elements. Dosimeters are required only when exposure is expected to exceed 10% of the annual occupational dose, not for every employee, and reading rooms are unrestricted areas.",
+      "ref": "s1-1-1"
+    },
+    {
+      "id": "RISC1-006",
+      "kind": "regulation",
+      "topic": "Radiation Protection",
+      "stem": "Personnel dosimeters used by licensees must generally be processed and evaluated by a dosimetry processor. Which of the following is exempt from this requirement?",
+      "options": ["An extremity (ring) dosimeter", "A whole-body badge worn at the collar", "A fetal badge worn at the waist", "A whole-body badge worn under the apron"],
+      "answer": 0,
+      "explain": "The processing requirement excludes direct and indirect reading pocket ionization chambers and dosimeters used to measure dose to the extremities. Whole-body badges, including a fetal badge worn at the waist, are not among the exceptions.",
+      "ref": "s1-1-1"
+    },
+    {
+      "id": "RISC1-007",
+      "kind": "numbers",
+      "topic": "Radiation Protection",
+      "stem": "How often must the Radiation Safety Committee (RSC) review personnel dosimetry records?",
+      "options": ["Every month", "Every 6 months", "Every 12 months", "Every 3 months"],
+      "answer": 3,
+      "explain": "The guide states that the RSC must review dosimetry records every 3 months, and that the RSO should also review them quarterly. Every 12 months is the minimum frequency for audits of the radiation protection program, not for dosimetry review.",
+      "ref": "s1-1-1"
+    },
+    {
+      "id": "RISC1-008",
+      "kind": "scenario",
+      "topic": "Radiation Protection",
+      "stem": "A scheduler is hired to work at the front desk of the nuclear radiology department. Her expected exposure is estimated at about 2% of the annual occupational dose. What is required regarding individual dosimetry?",
+      "options": ["A whole-body badge processed by a dosimetry processor", "No individual dosimeter, because exposure is expected below 10%", "A direct-reading pocket ionization chamber worn daily", "An extremity ring dosimeter worn on the dominant hand"],
+      "answer": 1,
+      "explain": "Individual dosimeters are required only if personnel exposures are expected to exceed 10% of the annual occupational dose in a year. At an expected 2%, no individual dosimeter is required; issuing a badge would be a facility choice, not a requirement.",
+      "ref": "s1-1-1"
+    },
+    {
+      "id": "RISC1-009",
+      "kind": "scenario",
+      "topic": "Radiation Protection",
+      "stem": "A hospital is scheduling the periodic audit of its nuclear radiology radiation protection program. Who is permitted to perform the audit?",
+      "options": ["Trained staff with no direct responsibilities in that department", "The chief technologist who manages the department's daily work", "The authorized user who supervises the department's procedures", "Any trained member of the department being audited"],
+      "answer": 0,
+      "explain": "Audits must be performed by trained personnel not having direct responsibilities in the department/facility being audited. The chief technologist and supervising authorized user both have direct responsibilities in that department, so they lack the required independence.",
+      "ref": "s1-1-2"
+    },
+    {
+      "id": "RISC1-010",
+      "kind": "numbers",
+      "topic": "Radiation Protection",
+      "stem": "At a minimum, how often must periodic, planned audits be carried out to verify compliance with all aspects of the radiation protection program?",
+      "options": ["Every 3 months", "Every 6 months", "Every 12 months", "Every 24 months"],
+      "answer": 2,
+      "explain": "Periodic, planned audits must be carried out at least every 12 months. Every 3 months is the interval for the Radiation Safety Committee's review of dosimetry records, which is a different requirement.",
+      "ref": "s1-1-2"
+    },
+    {
+      "id": "RISC1-011",
+      "kind": "management",
+      "topic": "Radiation Protection",
+      "stem": "An annual audit of the radiation protection program identifies several deficiencies, and corrective actions are planned. What must be done with the audit results?",
+      "options": ["Report them to the NRC within 24 hours", "Document them, with follow-up actions, for administration review", "Keep them confidential within the audited department", "Discuss them verbally with staff, without a written record"],
+      "answer": 1,
+      "explain": "Results from audits, including follow-up actions, must be documented and reviewed by hospital/facility administration. The guide does not require immediate NRC reporting of audit findings, and keeping results within the audited department defeats the purpose of independent oversight.",
+      "ref": "s1-1-2"
+    },
+    {
+      "id": "RISC1-012",
+      "kind": "concept",
+      "topic": "Radiation Areas",
+      "stem": "Which of the following activities is an example of one carried out in a radiation restricted area?",
+      "options": ["Patient check-in at the reception desk", "Interpretation of studies in the reading room", "Patients sitting in the waiting area", "Radiopharmaceutical preparation"],
+      "answer": 3,
+      "explain": "The guide lists radiopharmaceutical preparation, administration, storage, and imaging as examples of activities in restricted areas. Reception, waiting areas, office spaces, and reading rooms are given as examples of unrestricted areas.",
+      "ref": "s1-2-1"
+    },
+    {
+      "id": "RISC1-013",
+      "kind": "numbers",
+      "topic": "Radiation Areas",
+      "stem": "A “Caution: Radiation Area” sign is required where the effective dose could exceed which level?",
+      "options": ["2 mrem (0.02 mSv) in 1 hour at 1 m", "100 mrem (1 mSv) in 1 hour at 30 cm", "500 rad (5 Gy) in 1 hour at 1 m", "5 mrem (0.05 mSv) in 1 hour at 30 cm"],
+      "answer": 3,
+      "explain": "A radiation area is where the effective dose could exceed 5 mrem (0.05 mSv) in 1 hour at 30 cm from a radiation source. 100 mrem in 1 hour at 30 cm corresponds to a high radiation area, and 500 rad in 1 hour at 1 m to a very high radiation area.",
+      "ref": "s1-2-1"
+    },
+    {
+      "id": "RISC1-014",
+      "kind": "regulation",
+      "topic": "Radiation Areas",
+      "stem": "A storage area in a nuclear radiology department qualifies as a high radiation area. Besides the appropriate warning sign, what does the guide require to control access to it?",
+      "options": ["A visible or audible alarm", "A magenta-on-white warning placard", "Pocket dosimeters issued to all visitors", "A written directive signed by an authorized user"],
+      "answer": 0,
+      "explain": "The guide states that a visible or audible alarm is required to control access to a high radiation area. Signs use magenta, purple, or black on a yellow background, not white, and a written directive has nothing to do with area access.",
+      "ref": "s1-2-1"
+    },
+    {
+      "id": "RISC1-015",
+      "kind": "concept",
+      "topic": "Radiation Areas",
+      "stem": "Which sign wording is used for an area where absorbed dose levels could exceed 500 rad (5 Gy) in 1 hour at 1 m from the source?",
+      "options": ["Caution, High Radiation Area", "Caution, Radioactive Materials", "Grave Danger, Very High Radiation Area", "Caution, Radiation Area"],
+      "answer": 2,
+      "explain": "Figure 1 shows the “Grave Danger, Very High Radiation Area” sign for areas where absorbed dose could exceed 500 rad (5 Gy) in 1 hour at 1 m from the source or any surface. The high radiation area sign is used for doses up to 100 mrem (1 mSv) in 1 hour at 30 cm.",
+      "ref": "s1-2-1"
+    },
+    {
+      "id": "RISC1-016",
+      "kind": "scenario",
+      "topic": "Radiation Areas",
+      "stem": "A shielded cabinet in the nuclear radiology department is used to store vials of unsealed radiopharmaceuticals. Survey readings outside the cabinet are far below 5 mrem in 1 hour at 30 cm. Which sign must be posted?",
+      "options": ["No sign, because dose rates are below 5 mrem/h", "“Caution, Radioactive Materials”", "“Caution, Radiation Area”", "“Caution, High Radiation Area”"],
+      "answer": 1,
+      "explain": "Areas where licensed radioactive material is used or stored must have a “caution radioactive materials” sign posted, regardless of a low dose rate. The 5 mrem/h exemption in the guide applies to sealed sources, not to stored unsealed radiopharmaceuticals, and the dose rate is too low for a radiation area sign.",
+      "ref": "s1-2-1"
+    },
+    {
+      "id": "RISC1-017",
+      "kind": "numbers",
+      "topic": "Radiation Areas",
+      "stem": "Unrestricted areas such as reception, waiting areas, and reading rooms must have dose rates below which hourly level?",
+      "options": ["2 mrem in any 1 hour (20 µSv/h)", "5 mrem in any 1 hour (50 µSv/h)", "20 mrem in any 1 hour (200 µSv/h)", "0.2 mrem in any 1 hour (2 µSv/h)"],
+      "answer": 0,
+      "explain": "Unrestricted areas must have dose rates less than 2 mrem in any 1 hour (20 µSv/h) or less than 100 mrem/yr (1 mSv/yr), excluding contributions from patients administered radioactive material and from patients being released. 5 mrem in 1 hour at 30 cm is the radiation area threshold.",
+      "ref": "s1-2-2"
+    },
+    {
+      "id": "RISC1-018",
+      "kind": "pitfall",
+      "topic": "Radiation Areas",
+      "stem": "An inpatient who received a radiopharmaceutical meets the criteria for release but remains in a hospital room for other reasons. A nurse asks whether radiation caution signs must be posted on the door. What is correct?",
+      "options": ["Signs are required whenever any administered activity remains", "Signs are required only if the activity was therapeutic", "Signs are required for 24 hours after administration", "Signs are not required, because release criteria are met"],
+      "answer": 3,
+      "explain": "Rooms occupied by patients with administered radioactive material are not required to be posted with caution signs provided the patients meet criteria for release. The presence of some residual activity alone does not trigger posting.",
+      "ref": "s1-2-2"
+    },
+    {
+      "id": "RISC1-019",
+      "kind": "scenario",
+      "topic": "Radiation Areas",
+      "stem": "A sealed calibration source is kept in a small room. At 30 cm from the surface of its container, the radiation level measures 3 mrem per hour. What caution posting does the guide require for this room?",
+      "options": ["A “Caution, Radiation Area” sign", "No caution sign is required", "A “Caution, High Radiation Area” sign", "A “Grave Danger, Very High Radiation Area” sign"],
+      "answer": 1,
+      "explain": "A room is not required to be posted with a caution sign in the presence of a sealed source if the radiation level at 30 cm from the source container or housing does not exceed 5 mrem (0.05 mSv) per hour. At 3 mrem/h the level is below the 5 mrem radiation area threshold.",
+      "ref": "s1-2-2"
+    },
+    {
+      "id": "RISC1-020",
+      "kind": "regulation",
+      "topic": "Radiation Areas",
+      "stem": "A department is ordering new caution signs for the door of its hot lab. Which color scheme is authorized by the NRC for the standard radiation symbol on these signs?",
+      "options": ["Red or black on a white background", "Yellow on a magenta or purple background", "Magenta, purple, or black on a yellow background", "Any color, as long as the trefoil is visible"],
+      "answer": 2,
+      "explain": "The standard NRC radiation symbol uses magenta, purple, or black on a yellow background. Only labels on sources, source holders, or other device components may be applied without a color requirement, so the “any color” option does not apply to posted signs.",
+      "ref": "s1-2-3"
+    }
+  ]
+}

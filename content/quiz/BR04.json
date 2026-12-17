@@ -1,0 +1,231 @@
+{
+  "slot": "BR04",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 61-year-old woman had silicone breast implants placed and later removed. She now has a firm lump in the lower inner left breast. Ultrasound of the lump is shown; mammography shows an irregular, obscured hyperdense mass with overlying skin thickening. What is the next best step?",
+      "image": {
+        "src": "4644748/kjr-16-1266-g001.webp",
+        "crop": [
+          0,
+          0,
+          0.548,
+          1
+        ],
+        "alt": "Transverse grayscale breast ultrasound with calipers"
+      },
+      "options": [
+        "Ultrasound-guided core needle biopsy",
+        "Six-month follow-up ultrasound",
+        "Return to routine screening",
+        "Breast MRI to characterize silicone",
+        "Fine-needle aspiration for culture"
+      ],
+      "answer": 0,
+      "explain": "An irregular, spiculated hypoechoic mass with posterior shadowing is suspicious (BI-RADS 4 or higher) and needs tissue diagnosis, even though a foreign body granuloma is plausible after implant removal. Foreign body reactions can mimic carcinoma on mammography, ultrasound and MRI, so history lowers but does not remove the need for biopsy. Short-interval follow-up is reserved for probably benign (BI-RADS 3) findings, which this is not.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 43-year-old woman has a firm area directly beneath the skin incision of an excisional biopsy performed 5 years ago at the same site. Mammography shows architectural distortion at the incision, and the ultrasound finding has decreased in size compared with an examination 2 years earlier. What is the most likely diagnosis?",
+      "image": {
+        "src": "4644748/kjr-16-1266-g003.webp",
+        "crop": [
+          0,
+          0,
+          0.497,
+          1
+        ],
+        "alt": "Transverse grayscale breast ultrasound"
+      },
+      "options": [
+        "Postsurgical fibrotic scar",
+        "Invasive lobular carcinoma",
+        "Breast abscess",
+        "Intraductal papilloma",
+        "Tubular adenoma"
+      ],
+      "answer": 0,
+      "explain": "An irregular hypoechoic lesion with shadowing and architectural distortion at a known surgical site, shrinking over time, is typical of a postsurgical fibrotic scar; a hypoechoic tract extending to the skin incision is a further clue. Scars evolve from early inflammation to dense fibrosis, which causes the shadowing. Carcinoma is the key mimic, but a malignancy would be expected to grow, not shrink; without a surgical history the same appearance would require biopsy.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 36-year-old breastfeeding woman has had 5 days of fever and a painful, red, indurated area in the right breast, with a cracked nipple on that side. Ultrasound of the painful area is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "4644748/kjr-16-1266-g004.webp",
+        "crop": [
+          0,
+          0,
+          0.357,
+          1
+        ],
+        "alt": "Transverse grayscale breast ultrasound"
+      },
+      "options": [
+        "Puerperal mastitis with early abscess",
+        "Idiopathic granulomatous mastitis",
+        "Inflammatory breast cancer",
+        "Diabetic mastopathy",
+        "Fat necrosis"
+      ],
+      "answer": 0,
+      "explain": "Lactation, a cracked nipple, fever and a painful red indurated area point to puerperal mastitis; in the early phase the abscess can appear as an ill-defined irregular hypoechoic mass with mixed internal echoes before a discrete fluid collection with a thick echogenic rim forms. Surrounding interstitial fluid and a hypoechoic wall favor abscess over cancer. Granulomatous mastitis is also linked to recent pregnancy and lactation, but it is a chronic, culture-negative process without an acute febrile onset; inflammatory cancer must be excluded if symptoms do not resolve with treatment.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 38-year-old woman who stopped breastfeeding 1 year ago has a painful left breast mass that has not responded to antibiotics. Cultures are negative. Ultrasound is shown, and core biopsy shows noncaseating granulomas with multinucleated giant cells centered on lobules, with microabscesses. What is the most likely diagnosis?",
+      "image": {
+        "src": "4644748/kjr-16-1266-g005.webp",
+        "crop": [
+          0,
+          0,
+          0.425,
+          1
+        ],
+        "alt": "Transverse grayscale breast ultrasound"
+      },
+      "options": [
+        "Idiopathic granulomatous lobular mastitis",
+        "Puerperal breast abscess",
+        "Diabetic mastopathy",
+        "Foreign body granuloma",
+        "Sclerosing adenosis"
+      ],
+      "answer": 0,
+      "explain": "Lobule-centered granulomas with giant cells and microabscesses, without an identified cause, define idiopathic granulomatous lobular mastitis, which is linked to recent pregnancy, lactation and oral contraceptives. On ultrasound it shows an irregular hypoechoic mass with mixed echogenicity, often with clustered or contiguous tubular (finger-like) extensions, and it mimics cancer clinically and radiologically. A puerperal abscess would usually respond to drainage and antibiotics and lack lobular granulomas.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 44-year-old woman has hard, painless, mobile masses in both breasts. Ultrasound of the right breast is shown. Core biopsy shows dense keloid-like stromal fibrosis with periductal lymphocytic infiltration and epithelioid fibroblasts. Which underlying condition is most likely?",
+      "image": {
+        "src": "4644748/kjr-16-1266-g006.webp",
+        "crop": [
+          0,
+          0,
+          0.495,
+          1
+        ],
+        "alt": "Transverse grayscale breast ultrasound"
+      },
+      "options": [
+        "Long-standing diabetes mellitus",
+        "Recent lactation",
+        "Heavy cigarette smoking",
+        "Prior silicone injection",
+        "Prior breast irradiation"
+      ],
+      "answer": 0,
+      "explain": "Diabetic mastopathy occurs in type 1 and long-standing type 2 diabetes and presents with hard, painless, mobile, often multiple and bilateral masses. On ultrasound it typically shows an irregular hypoechoic mass with intense posterior acoustic shadowing that mimics carcinoma, and pathology shows keloid-like fibrosis with lymphocytic infiltration. Smoking is associated with periductal mastitis and recent lactation with puerperal and granulomatous mastitis, neither of which has this histology.",
+      "ref": "s9"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 43-year-old woman has a palpable lump in the right breast. Transverse ultrasound at the site of the lump is shown. Click the mass.",
+      "image": {
+        "src": "4644748/kjr-16-1266-g012.webp",
+        "crop": [
+          0,
+          0,
+          0.43,
+          1
+        ],
+        "alt": "Transverse grayscale breast ultrasound"
+      },
+      "spot": [
+        0.39,
+        0.15,
+        0.6,
+        0.42
+      ],
+      "explain": "The mass is the small hypoechoic lesion in the superficial fibroglandular tissue, just beneath the subcutaneous fat. It proved to be a tubular adenoma, a rare benign tumor of young women on a spectrum with fibroadenoma; noncalcified tubular adenomas look like fibroadenomas on ultrasound. Any portion of irregular or indistinct margin still makes it a BI-RADS 4 lesion that needs biopsy rather than follow-up.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old woman has an irregular hypoechoic breast mass on ultrasound. Which additional feature would place it at the low-suspicion end of BI-RADS category 4 rather than 4C or 5?",
+      "options": [
+        "Circumscribed margin",
+        "Spiculated margin",
+        "Nonparallel orientation",
+        "Posterior acoustic shadowing",
+        "Echogenic halo"
+      ],
+      "answer": 0,
+      "explain": "When an irregular hypoechoic mass has a benign-type feature such as a circumscribed margin, it is placed in the low-suspicion category (4A). Combined malignant features such as spiculated margins, nonparallel (taller-than-wide) orientation and posterior shadowing raise it to 4B, 4C or 5. An echogenic halo is itself a suspicious feature, reflecting tumor infiltration into surrounding tissue.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 48-year-old nonlactating woman who smokes a pack of cigarettes a day has a painful, red subareolar mass. Ultrasound shows an irregular hypoechoic subareolar lesion. Which diagnosis is most likely?",
+      "options": [
+        "Periductal mastitis",
+        "Puerperal mastitis",
+        "Diabetic mastopathy",
+        "Tubular adenoma",
+        "Fat necrosis"
+      ],
+      "answer": 0,
+      "explain": "Periductal (nonlactational) mastitis affects perimenopausal women who smoke or have nipple piercings; toxic products of smoking damage the subareolar duct epithelium, leading to infection and abscess near the areola. Puerperal mastitis is the lactation-related form, spread through a disrupted nipple with milk stasis. Both can produce an irregular hypoechoic mass, so clinical history is the key discriminator, with biopsy if it does not resolve.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 50-year-old woman with type 1 diabetes and biopsy-proven diabetic mastopathy in both breasts has a new hard, painless mass with the same ultrasound appearance as her prior lesions. What is the most appropriate management?",
+      "options": [
+        "Ultrasound-guided core needle biopsy",
+        "Surgical excisional biopsy",
+        "Mastectomy",
+        "No further evaluation",
+        "Empiric antibiotics"
+      ],
+      "answer": 0,
+      "explain": "Diabetic mastopathy lesions increase in number and size with age, and they look like carcinoma, so new lesions should be sampled percutaneously (core biopsy or fine-needle aspiration) to exclude malignancy. Open excisional biopsy is not recommended when clinical and imaging features suggest diabetic mastopathy, because it is self-limited and surgery adds morbidity without benefit. Ignoring a new mass is unsafe because the appearance overlaps with cancer.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 50-year-old perimenopausal woman has an irregular, spiculated hypoechoic mass and clustered amorphous calcifications on mammography. Core biopsy shows a lobulocentric, swirling proliferation of acini with stromal fibrosis and a preserved myoepithelial layer. Which benign diagnosis is most likely?",
+      "options": [
+        "Sclerosing adenosis",
+        "Apocrine metaplasia",
+        "Tubular adenoma",
+        "Intraductal papilloma",
+        "Diabetic mastopathy"
+      ],
+      "answer": 0,
+      "explain": "Sclerosing adenosis is a proliferative lesion of the terminal duct lobular unit in perimenopausal women; stromal sclerosis makes it irregular or spiculated, and it often has amorphous or pleomorphic calcifications. Its fibrosis and elastosis can mimic invasive carcinoma even on histology, and it can coexist with in situ or invasive carcinoma, so radiologic-pathologic concordance must be checked carefully. A preserved myoepithelial layer distinguishes it from invasive cancer, which lacks one.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 46-year-old woman has spontaneous bloody discharge from a single duct of the left nipple. Mammography is negative. Which ultrasound finding would best support the most likely cause?",
+      "options": [
+        "Intraductal mass with a dilated duct",
+        "Oil cyst with an echogenic rim",
+        "Clustered microcysts with thin septations",
+        "Irregular mass with intense posterior shadowing",
+        "Hypoechoic tract extending to the skin"
+      ],
+      "answer": 0,
+      "explain": "Intraductal papilloma is the most common cause of unilateral, single-pore spontaneous nipple discharge, and its most common ultrasound appearance is an intraductal mass with ductal dilatation; it may also appear as a solid or complex mass without visible duct dilatation. Clustered microcysts with septations suggest apocrine metaplasia, intense shadowing suggests a fibrotic process such as diabetic mastopathy, and a tract to the skin suggests a scar.",
+      "ref": "s16"
+    },
+    {
+      "kind": "management",
+      "stem": "A 58-year-old woman's screening mammogram shows a well-circumscribed oval mass containing coarse popcorn-like calcifications, unchanged from prior studies. What is the appropriate management?",
+      "options": [
+        "No additional workup; benign finding",
+        "Targeted ultrasound",
+        "Ultrasound-guided core biopsy",
+        "Six-month follow-up mammogram",
+        "Contrast-enhanced MRI"
+      ],
+      "answer": 0,
+      "explain": "A circumscribed mass with coarse popcorn-like calcifications is a classic degenerating (involuting) fibroadenoma and is benign (BI-RADS 2), so ultrasound or biopsy is not needed. Workup is warranted when a fibroadenoma-like mass is new, growing or noncalcified with suspicious features; about one-quarter of fibroadenomas can appear irregular on ultrasound and then need biopsy. Short-interval follow-up applies to probably benign findings, not typically benign ones.",
+      "ref": "s15"
+    }
+  ]
+}

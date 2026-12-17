@@ -1,0 +1,195 @@
+{
+  "slot": "CA01",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 38-year-old man undergoes coronary CT angiography for atypical chest pain. An oblique reformation through the aortic root is shown. What does the arrow indicate?",
+      "image": {
+        "src": "6561366/rb-52-03-0193-g02.webp",
+        "crop": [
+          0.355,
+          0,
+          0.695,
+          1
+        ],
+        "alt": "Oblique reformation from coronary CT angiography through the aortic root and pulmonary trunk"
+      },
+      "options": [
+        "Coronary artery coursing between the aorta and pulmonary trunk",
+        "Coronary artery coursing behind the aortic root",
+        "Coronary artery coursing anterior to the pulmonary trunk",
+        "Coronary artery tunneling within the interventricular septum",
+        "Coronary artery draining into the pulmonary trunk"
+      ],
+      "answer": 0,
+      "explain": "The arrow marks a coronary artery seen in cross-section in the narrow space between the ascending aorta and the pulmonary trunk: an interarterial course. This is the course that matters, because the vessel can be squeezed between the two great arteries; a retroaortic or prepulmonic course does not pass between them.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 34-year-old man has chest tightness during exercise. Coronary CT angiography is performed; a curved oblique reformation along the abnormal vessel is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "6561366/rb-52-03-0193-g03.webp",
+        "crop": [
+          0,
+          0,
+          0.33,
+          1
+        ],
+        "alt": "Curved oblique reformation from coronary CT angiography"
+      },
+      "options": [
+        "Anomalous RCA from the left sinus with interarterial course",
+        "Anomalous left main from the right sinus with interarterial course",
+        "Anomalous RCA from the pulmonary artery",
+        "Single coronary artery from the right sinus",
+        "Coronary artery fistula to the right ventricle"
+      ],
+      "answer": 0,
+      "explain": "The right coronary artery arises from the left coronary sinus, passes between the aorta and the pulmonary trunk, and then descends in its normal right atrioventricular groove. This is the most common anomaly of its type; an anomalous left main from the right sinus is rarer but carries a much higher risk of sudden death.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 19-year-old soccer player collapses during a match and is resuscitated. Coronary CT angiography is shown; the arrow marks the proximal right coronary artery. Which mechanism best explains how this anomaly causes ischemia?",
+      "image": {
+        "src": "6561366/rb-52-03-0193-g04.webp",
+        "crop": [
+          0.505,
+          0,
+          0.8,
+          1
+        ],
+        "alt": "Oblique reformation from coronary CT angiography through the aortic root"
+      },
+      "options": [
+        "Exercise-induced great-artery dilation narrowing the ostium",
+        "Coronary steal into a low-pressure chamber",
+        "Retrograde filling from the pulmonary artery",
+        "Diastolic compression by a myocardial bridge",
+        "Atherosclerotic plaque at the anomalous ostium"
+      ],
+      "answer": 0,
+      "explain": "The anomalous RCA passes between the aorta and pulmonary trunk; during exercise the aorta and pulmonary artery dilate and compress the anomalous ostium and proximal segment, reducing flow and predisposing to ischemia, arrhythmia and sudden death. Steal into a low-pressure chamber describes a fistula, and retrograde filling from the pulmonary artery describes an artery arising from the pulmonary artery.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A schematic of the aortic root, pulmonary trunk and coronary arteries viewed from above is shown, as drawn from a patient's coronary CT angiogram. Which anomaly is depicted?",
+      "image": {
+        "src": "6561366/rb-52-03-0193-g01.webp",
+        "crop": [
+          0.335,
+          0,
+          0.665,
+          1
+        ],
+        "alt": "Schematic of the aortic root sinuses, pulmonary trunk and coronary arteries"
+      },
+      "options": [
+        "Left main from the right sinus, interarterial course",
+        "RCA from the left sinus, interarterial course",
+        "Left main from the right sinus, retroaortic course",
+        "Normal coronary origins",
+        "Separate LAD and circumflex ostia"
+      ],
+      "answer": 0,
+      "explain": "The right coronary artery arises normally from the right sinus, but the left main trunk also arises from the right sinus and passes between the aorta and the pulmonary trunk before dividing into the anterior descending and circumflex arteries. A retroaortic course would pass behind the aortic root, close to the left atrium, rather than between the great arteries.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 25-year-old asymptomatic man has coronary CT angiography after an abnormal screening ECG. The left main coronary artery is shown arising from the right coronary sinus and passing between the great arteries. Stress testing shows no ischemia. What is the most appropriate management?",
+      "image": {
+        "src": "6561366/rb-52-03-0193-g06.webp",
+        "crop": [
+          0,
+          0,
+          0.385,
+          1
+        ],
+        "alt": "Oblique coronal reformation from coronary CT angiography"
+      },
+      "options": [
+        "Surgical correction",
+        "Reassurance and routine follow-up",
+        "Surgery only if symptoms develop",
+        "Beta-blocker therapy alone",
+        "Repeat coronary CTA in 1 year"
+      ],
+      "answer": 0,
+      "explain": "Because an anomalous left coronary artery from the right sinus carries a high risk of sudden death, ACC/AHA guidance recommends surgical treatment for all such patients regardless of symptoms or demonstrated ischemia. The watchful approach (surgery only with documented ischemia or significant symptoms) applies to an anomalous RCA from the left sinus.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A radiology resident reviews a normal coronary CT angiogram. Which statement correctly describes the normal left coronary artery?",
+      "options": [
+        "Arises from the left posterior sinus and passes left of and behind the pulmonary trunk",
+        "Arises from the right anterior sinus and passes between the aorta and pulmonary trunk",
+        "Arises from the noncoronary sinus and passes behind the aortic root",
+        "Arises from the left sinus and passes anterior to the pulmonary trunk",
+        "Arises from the pulmonary trunk and passes to the left atrioventricular groove"
+      ],
+      "answer": 0,
+      "explain": "The left main arises from the left posterior coronary sinus, runs to the left of and behind the pulmonary trunk, and bifurcates into the anterior descending and circumflex arteries. The RCA arises from the anterior right sinus and runs to the right of and behind the pulmonary artery into the right atrioventricular groove. Neither normal artery passes between the aorta and pulmonary trunk.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "Coronary CT angiography shows an anomalous RCA arising from the left coronary sinus with an interarterial course. Which feature of the course is associated with a worse prognosis?",
+      "options": [
+        "Course above the level of the pulmonary valve",
+        "Course below the level of the pulmonary valve",
+        "Course anterior to the pulmonary trunk",
+        "Course posterior to the aortic root",
+        "Separate ostium from the left main"
+      ],
+      "answer": 0,
+      "explain": "A high interarterial course, above the pulmonary valve, runs between the aorta and pulmonary artery, which both distend in systole and squeeze the vessel, especially during exercise. In a low course, below the pulmonary valve, the vessel lies against the right ventricular outflow tract, which contracts in systole and offsets the aortic expansion, so there is less narrowing.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 16-year-old athlete with exertional syncope has a left coronary artery arising from the right sinus with an interarterial course. Which anatomic feature contributes to the high risk of sudden death?",
+      "options": [
+        "Acute-angle, slit-like ostium",
+        "Myocardial bridging of the mid LAD",
+        "Aneurysmal dilation of the proximal vessel",
+        "Calcified plaque at the ostium",
+        "Fistulous drainage into the right ventricle"
+      ],
+      "answer": 0,
+      "explain": "Sudden death risk in this anomaly comes from the acute takeoff angle of the ostium (slit-like orifice), stretching of the intramural segment within the aortic wall, and compression between the commissures of the right and left cusps, made worse by great-artery dilation during intense exercise. Myocardial bridging and fistulas are separate anomalies with different mechanisms.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "Two patients have anomalous coronary origin from the opposite sinus with an interarterial course: one has an anomalous RCA from the left sinus, the other an anomalous left main from the right sinus. Which statement best compares them?",
+      "options": [
+        "RCA variant is more common; left main variant has worse prognosis",
+        "Left main variant is more common; RCA variant has worse prognosis",
+        "Both are equally common with similar prognosis",
+        "RCA variant is more common and has worse prognosis",
+        "Left main variant is more common and has worse prognosis"
+      ],
+      "answer": 0,
+      "explain": "An anomalous RCA from the left sinus is the more prevalent of the two and generally has a better prognosis, whereas an anomalous left main from the right sinus, though less common, carries a high risk of sudden death. That difference in risk is why management of the two differs.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 42-year-old man has a non-gated CT pulmonary angiogram for suspected embolism; no emboli are present. The RCA is incidentally seen arising from the left sinus and coursing between the aorta and the pulmonary trunk. How should this be handled?",
+      "options": [
+        "Report it as a clinically important finding",
+        "Omit it as a normal anatomic variant",
+        "Report it only if the patient is symptomatic",
+        "Omit it because non-gated CT cannot assess coronaries",
+        "Report it only if coronary calcification is present"
+      ],
+      "answer": 0,
+      "explain": "An anomalous coronary artery with an interarterial course is a potentially serious finding that can be identified on routine chest CT, CT angiography of the aorta or pulmonary arteries, and it must be described and documented so the patient can be evaluated. Treating it as a benign variant or ignoring it because the study was not coronary-gated is the pitfall to avoid.",
+      "ref": "s7"
+    }
+  ]
+}

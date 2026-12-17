@@ -1,0 +1,200 @@
+{
+ "slot": "PL16",
+ "questions": [
+  {
+   "id": "PHY07-006",
+   "kind": "scenario",
+   "topic": "Window and level",
+   "stem": "An abdominal CT is displayed at window width 400 and level 40. Which tissue value will be displayed as pure black?",
+   "options": [
+    "−200 HU",
+    "−100 HU",
+    "0 HU",
+    "+200 HU"
+   ],
+   "answer": 0,
+   "explain": "The displayed range is L ± W/2 = 40 ± 200, that is −160 to +240 HU. Only values below −160 HU, such as −200 HU, are clipped to black. −100 HU fat is dark gray but still within the window, 0 HU is mid-dark gray and +200 HU is near white.",
+   "ref": "s5-5-4-1"
+  },
+  {
+   "id": "PHY07-007",
+   "kind": "scenario",
+   "topic": "Window and level",
+   "stem": "An early infarct differs from normal brain by about 6 HU. On a lung window (W 1500, L −600) it is invisible. Which display change will most improve its visibility?",
+   "options": [
+    "Keep the width and raise the level to 40 HU",
+    "Widen the window to 3000 HU",
+    "Narrow the window to about 80 HU centered near 40 HU",
+    "Apply histogram equalization over the whole image"
+   ],
+   "answer": 2,
+   "explain": "A lung window gives about 6 HU per display level, so a 6 HU difference is one level. A width of 80 HU gives about 3 levels per HU, making the same difference about 19 levels. Raising the level alone keeps the shallow slope; widening flattens contrast further; global equalization spends gray levels on the large air and fat populations.",
+   "ref": "s5-5-4-1"
+  },
+  {
+   "id": "PHY07-008",
+   "kind": "pitfall",
+   "topic": "Windowing and CNR",
+   "stem": "A low-contrast liver lesion is hard to see on a noisy low-dose CT. A resident narrows the window from 400 to 150 HU. What happens to the lesion's contrast-to-noise ratio in the image data?",
+   "options": [
+    "It rises in proportion to the narrowing",
+    "It is unchanged, although display contrast and visible noise both increase",
+    "It falls, because noise is amplified more than contrast",
+    "It rises only if the level is set to the lesion's value"
+   ],
+   "answer": 1,
+   "explain": "Windowing is a look-up table applied for display; it stretches signal differences and noise equally and leaves the stored data untouched, so CNR cannot change. Only acquisition or reconstruction changes CNR. The narrower window makes both the lesion and the noise more conspicuous.",
+   "ref": "s5-5-4-1"
+  },
+  {
+   "id": "PHY07-014",
+   "kind": "scenario",
+   "topic": "Values of interest",
+   "stem": "A sunrise patella view acquired above the recommended technique looks gray and washed out, as if underpenetrated. A large area of unattenuated beam surrounds the knees. What is the best next step?",
+   "options": [
+    "Repeat the exposure at a higher mAs",
+    "Repeat the exposure at a higher kV",
+    "Reshutter to the anatomy and reprocess the existing image",
+    "Widen the display window"
+   ],
+   "answer": 2,
+   "explain": "Including raw beam in the values-of-interest analysis skews the histogram-based rescaling and washes out the anatomy. Shuttering to the anatomy and reprocessing corrects the appearance without additional dose. Repeating the exposure would add dose and likely repeat the error; widening the window lowers contrast further.",
+   "ref": "s5-5-4-3-1"
+  },
+  {
+   "id": "PHY07-015",
+   "kind": "pitfall",
+   "topic": "Unsharp masking",
+   "stem": "A postoperative knee radiograph shows a thin dark line between a tibial component and bone. The same appearance occurs on other patients processed with a new sharp setting. What is the most likely cause?",
+   "options": [
+    "Undershoot from excessive edge enhancement (unsharp masking)",
+    "True loosening with a radiolucent membrane",
+    "Aliasing of the implant edge",
+    "Gain calibration artifact"
+   ],
+   "answer": 0,
+   "explain": "Unsharp masking adds k(original − blurred); next to a dense object the dark side of the edge undershoots, forming a halo that can mimic lucency or loosening. Reprocessing the raw data with less edge enhancement removes it. A calibration artifact would sit at a fixed detector position, not track the implant edge.",
+   "ref": "s5-5-5-1-1"
+  },
+  {
+   "id": "PHY07-016",
+   "kind": "calculation",
+   "topic": "Smoothing",
+   "stem": "A uniform region has uncorrelated pixel noise with a standard deviation of 12. A 3 × 3 mean (averaging) filter is applied. What is the new standard deviation?",
+   "options": [
+    "About 1.3",
+    "About 4",
+    "About 6.9",
+    "About 9"
+   ],
+   "answer": 1,
+   "explain": "A 3 × 3 kernel averages 9 independent pixels, reducing noise by √9 = 3, so 12 becomes 4. 1.3 divides by 9 (forgetting the square root); 6.9 divides by √3; 9 assumes a much smaller effect.",
+   "ref": "s5-5-5-2"
+  },
+  {
+   "id": "PHY07-017",
+   "kind": "scenario",
+   "topic": "Smoothing and detection",
+   "stem": "On a noisy low-dose CT, a 3 cm liver lesion differs only slightly in attenuation from background. Which post-processing step is most likely to improve its detectability?",
+   "options": [
+    "Edge enhancement",
+    "Digital magnification of the lesion",
+    "A smoothing (low-pass) filter",
+    "A sharper reconstruction kernel"
+   ],
+   "answer": 2,
+   "explain": "A large low-contrast lesion consists of low spatial frequencies, so smoothing reduces noise without reducing its contrast, raising its CNR. Edge enhancement and sharp kernels amplify noise, and magnification enlarges the noise grain without adding information.",
+   "ref": "s5-5-5-2"
+  },
+  {
+   "id": "PHY07-018",
+   "kind": "scenario",
+   "topic": "Digital zoom vs targeted reconstruction",
+   "stem": "A temporal bone CT was reconstructed at a 25 cm field of view. The ossicles look blurred. Which action can actually reveal finer detail?",
+   "options": [
+    "Zoom the displayed image four times with bicubic interpolation",
+    "Re-reconstruct the raw data at a 10 cm field of view",
+    "Narrow the display window",
+    "Apply histogram equalization"
+   ],
+   "answer": 1,
+   "explain": "A targeted reconstruction from the raw data at a smaller field of view shrinks the pixel size and can show detail up to the limit of the detector and kernel. Display zoom only interpolates existing pixels; windowing and equalization change gray mapping, not resolution.",
+   "ref": "s5-5-6"
+  },
+  {
+   "id": "PHY07-019",
+   "kind": "calculation",
+   "topic": "Size measurement on radiographs",
+   "stem": "An upright chest radiograph is taken at a source-to-image distance of 180 cm. A mass lies 150 cm from the source. On the uncalibrated image it measures 60 mm. What is its true size?",
+   "options": [
+    "72 mm",
+    "60 mm",
+    "45 mm",
+    "50 mm"
+   ],
+   "answer": 3,
+   "explain": "Magnification = SID/SOD = 180/150 = 1.2, so true size = 60/1.2 = 50 mm. Multiplying by 1.2 (72 mm) reverses the correction; 60 mm ignores magnification.",
+   "ref": "s5-5-7"
+  },
+  {
+   "id": "PHY07-020",
+   "kind": "calculation",
+   "topic": "Diameter and volume",
+   "stem": "A spherical lung nodule grows from 8 mm to 10 mm in diameter. By about how much has its volume increased?",
+   "options": [
+    "About 25%",
+    "About 56%",
+    "About 95%",
+    "About 300%"
+   ],
+   "answer": 2,
+   "explain": "Volume scales with the cube of diameter: (10/8)³ = 1.25³ ≈ 1.95, so the volume nearly doubles (about 95% larger). 25% is the diameter change and 56% is the area change (1.25²).",
+   "ref": "s5-5-7"
+  },
+  {
+   "id": "PHY07-022",
+   "kind": "scenario",
+   "topic": "Sinogram",
+   "stem": "In a CT sinogram, one detector channel shows a straight vertical line of abnormal values at every view angle. How will this appear in the reconstructed image?",
+   "options": [
+    "A streak through the isocenter",
+    "A ring centered on the isocenter",
+    "Uniform noise increase",
+    "A sine-shaped band across the image"
+   ],
+   "answer": 1,
+   "explain": "A channel that is wrong at the same detector position for all angles corresponds to a constant distance from isocenter, which back-projects as a ring. Streaks come from inconsistencies in particular views (motion, metal); a sine-shaped trace in the sinogram corresponds to a point object, not a defect.",
+   "ref": "s5-5-8-4"
+  },
+  {
+   "id": "PHY07-023",
+   "kind": "pitfall",
+   "topic": "Iterative reconstruction",
+   "stem": "Switching a protocol from FBP to high-strength iterative reconstruction lowers measured noise (SD) by 40% at the same dose. What is the most accurate expectation?",
+   "options": [
+    "Low-contrast detectability improves by the same 40%",
+    "Spatial resolution falls uniformly for all objects",
+    "The dose can be cut so that noise matches FBP with no loss of low-contrast detail",
+    "Noise texture changes and low-contrast detectability improves less than the noise reduction suggests"
+   ],
+   "answer": 3,
+   "explain": "Iterative reconstruction is nonlinear: it shifts noise to lower frequencies (a blotchy, plastic texture) and its resolution depends on contrast and dose, so low-contrast detail can be smoothed away. Lower SD alone overstates the gain, and dose reductions must be validated rather than set by matching noise.",
+   "ref": "s5-5-8-3"
+  },
+  {
+   "id": "PHY07-024",
+   "kind": "scenario",
+   "topic": "Filtered back-projection kernel",
+   "stem": "A chest CT is reconstructed with FBP twice from the same raw data, once with a soft-tissue kernel and once with a lung (sharp) kernel. Compared with the soft-tissue images, the lung-kernel images have:",
+   "options": [
+    "Better spatial resolution and higher noise",
+    "Better spatial resolution and lower noise",
+    "Worse spatial resolution and lower noise",
+    "The same resolution, with lower noise from ramp filtering"
+   ],
+   "answer": 0,
+   "explain": "The kernel is the roll-off applied to the ramp filter. A sharp kernel keeps more high frequencies, so edges are sharper but high-frequency noise is also kept. A soft kernel suppresses both. Resolution and noise move together for a given data set.",
+   "ref": "s5-5-8-2"
+  }
+ ]
+}

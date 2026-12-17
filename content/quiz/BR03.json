@@ -1,0 +1,90 @@
+{
+  "slot": "BR03",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 56-year-old woman is recalled from screening. The finding is barely perceptible on the 2D craniocaudal view but is readily seen on this craniocaudal tomosynthesis slice (circle). Which finding is shown?",
+      "image": { "src": "6085842/JCIS-8-28-g004.webp", "crop": [0.238, 0, 0.497, 1], "alt": "Craniocaudal digital breast tomosynthesis slice with a circled area" },
+      "options": ["Architectural distortion", "Circumscribed mass", "Grouped amorphous calcifications", "Global asymmetry", "Intramammary lymph node"],
+      "answer": 0,
+      "explain": "Thin spiculations radiate from a central point without a definite central mass, which is architectural distortion. Distortion is one of the findings most often seen only or much better on tomosynthesis, because removing overlapping tissue reveals the radiating lines. A circumscribed mass would have a defined convex border, and a global asymmetry involves a large volume of tissue rather than a focal radiating pattern.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "An 85-year-old woman is recalled for a right breast focal asymmetry. Craniocaudal spot magnification shows a 6-mm irregular, high-density mass with indistinct margins (circle). Targeted ultrasound finds no correlate. What is the next best step?",
+      "image": { "src": "6085842/JCIS-8-28-g005.webp", "crop": [0, 0, 0.318, 1], "alt": "Craniocaudal spot magnification mammogram with a circled area" },
+      "options": ["Tomosynthesis-guided core biopsy", "Six-month follow-up mammogram", "Return to annual screening", "Ultrasound-guided core biopsy", "Breast MRI to confirm the finding"],
+      "answer": 0,
+      "explain": "An irregular mass with indistinct margins is suspicious and needs tissue diagnosis. With no sonographic correlate, ultrasound guidance is not possible, and tomosynthesis-guided core biopsy can target the lesion on the slice where it is best seen, avoiding wire-localized surgical excision. Short-interval follow-up is not appropriate for a suspicious mass, and MRI does not replace biopsy of a mammographic finding (pathology here was invasive ductal carcinoma).",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 38-year-old woman has nonfocal right breast pain. Diagnostic mammography shows the finding circled on the craniocaudal view, which is not visible on the mediolateral oblique view and lacks a convex outward border. Which BI-RADS mammographic descriptor best fits?",
+      "image": { "src": "6085842/JCIS-8-28-g006.webp", "crop": [0, 0, 0.338, 1], "alt": "Craniocaudal digital mammogram with a circled area" },
+      "options": ["Asymmetry", "Focal asymmetry", "Global asymmetry", "Developing asymmetry", "Mass"],
+      "answer": 0,
+      "explain": "A finding seen on only one standard view is described as an asymmetry; it is often summation, but some represent true lesions, and tomosynthesis helps show whether a real finding persists. A focal asymmetry is seen on two views but lacks the convex borders of a mass, a global asymmetry involves at least a quadrant, and a developing asymmetry is new or larger compared with prior studies. In this case the finding persisted on tomosynthesis without a sonographic correlate and was biopsied under tomosynthesis guidance.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 79-year-old woman undergoes tomosynthesis-guided core biopsy of a right breast focal asymmetry (circle). Tomosynthesis during the procedure confirmed the biopsy cavity at the asymmetry. On the postprocedure craniocaudal mammogram, what does the arrow indicate?",
+      "image": { "src": "6085842/JCIS-8-28-g007.webp", "crop": [0.752, 0, 1, 1], "alt": "Postprocedure craniocaudal mammogram with a circle and an arrow" },
+      "options": ["Migrated marker clip", "Clip at the correct biopsy site", "Postbiopsy hematoma", "New calcification", "Retained needle fragment"],
+      "answer": 0,
+      "explain": "The marker clip lies about 2 cm medial to the biopsied asymmetry, while the biopsy cavity was confirmed at the target, so the clip has migrated after deployment. The clip's distance and direction from the true site must be reported so any later localization targets the lesion rather than the clip. Viewing the biopsy cavity on tomosynthesis is useful exactly in this setting, separating clip migration from a missed target.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 55-year-old woman undergoes tomosynthesis-guided biopsy of new grouped fine pleomorphic calcifications. The radiograph of the core specimens is shown. What is the next step in the procedure?",
+      "image": { "src": "6085842/JCIS-8-28-g008.webp", "crop": [0.478, 0, 0.826, 1], "alt": "Radiograph of core biopsy specimens in a container, with arrows" },
+      "options": ["Place a marker clip and obtain postprocedure mammograms", "Convert to 2D stereotactic biopsy", "Obtain more cores until no calcifications remain", "Schedule surgical excision without a clip", "Repeat the biopsy under ultrasound guidance"],
+      "answer": 0,
+      "explain": "The specimen radiograph shows calcifications in the cores (arrows), confirming that the target was sampled. The procedure then proceeds exactly as in 2D stereotactic biopsy: place a marker clip and obtain postprocedure mammograms to confirm its position. Conversion to 2D guidance is needed only when faint calcifications cannot be seen on the tomosynthesis targeting images, and complete removal of the calcifications is not required.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 61-year-old woman is recalled for a noncalcified architectural distortion seen on screening tomosynthesis. Diagnostic tomosynthesis confirms the finding. What is the next step in the workup?",
+      "options": ["Targeted ultrasound", "Tomosynthesis-guided core biopsy", "Wire-localized excisional biopsy", "Six-month follow-up mammogram", "Contrast-enhanced breast MRI"],
+      "answer": 0,
+      "explain": "The first step for a tomosynthesis-detected abnormality is ultrasound to look for a sonographic correlate. If one is found, the lesion is managed like any mammographic finding with an ultrasound correlate, usually with ultrasound-guided biopsy. Tomosynthesis-guided biopsy is chosen when there is no sonographic correlate, and wire-localized excision was the older, more invasive and costly alternative.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "During tomosynthesis-guided core biopsy, how is the depth (z-coordinate) of the target determined?",
+      "options": ["From the tomosynthesis slice that best shows the lesion", "From a pair of images at plus and minus 15 degrees", "From the distance between the nipple and the lesion", "From a scout image without angulation", "From a lateral image taken after needle insertion"],
+      "answer": 0,
+      "explain": "Tomosynthesis imaging of the compressed breast replaces the scout and the plus/minus 15-degree stereo pair; the radiologist targets the lesion on the slice where it is sharpest, and that slice gives its depth. In conventional 2D stereotactic biopsy, depth is calculated from the parallax shift of the lesion between the two angled stereo images. Skipping the stereo pair is the main reason tomosynthesis targeting is faster.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A tomosynthesis-guided biopsy is planned for a small cluster of faint amorphous calcifications. On the tomosynthesis targeting images the calcifications cannot be confidently identified. What is the best course of action?",
+      "options": ["Convert to 2D mammography-guided stereotactic biopsy", "Target the expected location on the central slice", "Proceed with ultrasound-guided biopsy of the region", "Cancel and order a six-month follow-up", "Perform vacuum biopsy of the whole quadrant"],
+      "answer": 0,
+      "explain": "Subtle, faint calcifications can be hard to see on tomosynthesis slices, and a lesion that cannot be seen cannot be reliably targeted. Converting to 2D stereotactic guidance, where calcifications are usually more conspicuous, is the safe option. Sampling a presumed location risks a false-negative, discordant result, and ultrasound rarely shows faint calcifications.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 72-year-old woman with severe kyphosis and chronic back pain cannot lie prone. She needs biopsy of a far-posterior focal asymmetry seen on tomosynthesis with no sonographic correlate. Which approach is most suitable?",
+      "options": ["Upright or lateral decubitus tomosynthesis-guided biopsy", "Prone 2D stereotactic biopsy", "Prone MRI-guided biopsy", "Ultrasound-guided biopsy of the expected location", "Clinical follow-up in one year"],
+      "answer": 0,
+      "explain": "Tomosynthesis-guided biopsy on an upright unit can be performed with the patient seated or in lateral decubitus position, which suits patients with back pain, respiratory problems or difficulty lying prone. Without the thickness of the prone table and with the upright needle angle, very posterior lesions are also easier to reach. Prone stereotactic and MRI-guided biopsy both require the position this patient cannot hold.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A patient is having an upright tomosynthesis-guided core biopsy. Which complication is more common with upright positioning than with prone positioning, and is reduced by coaching and by keeping the needle out of the patient's view?",
+      "options": ["Vasovagal reaction", "Pneumothorax", "Contrast reaction", "Marker clip migration", "Breast abscess"],
+      "answer": 0,
+      "explain": "Seated biopsy carries a higher risk of vasovagal reaction; coaching before the procedure, covering the patient's eyes, and prone tomosynthesis tables reduce it. Clip migration is a known issue with any stereotactic biopsy but is not tied to the patient's upright position or to seeing the needle. Pneumothorax and contrast reactions are not expected with this procedure.",
+      "ref": "s5"
+    }
+  ]
+}

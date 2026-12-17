@@ -1,0 +1,170 @@
+{
+ "slot": "PL15",
+ "questions": [
+  {
+   "id": "PHY07-001",
+   "kind": "calculation",
+   "topic": "Pixel size, FOV and matrix",
+   "stem": "A head CT is reconstructed with a 512 × 512 matrix and a 25.6 cm display field of view. What is the pixel size?",
+   "options": [
+    "0.25 mm",
+    "1.0 mm",
+    "0.5 mm",
+    "2.0 mm"
+   ],
+   "answer": 2,
+   "explain": "Pixel size = FOV ÷ matrix = 256 mm ÷ 512 = 0.5 mm. 0.25 mm would need half the FOV or twice the matrix; 1.0 and 2.0 mm divide by too small a matrix.",
+   "ref": "s5-4-1"
+  },
+  {
+   "id": "PHY07-002",
+   "kind": "calculation",
+   "topic": "Nyquist limit",
+   "stem": "A computed radiography reader samples the plate at a pixel pitch of 0.2 mm. What is the highest spatial frequency the image can represent?",
+   "options": [
+    "5 lp/mm",
+    "2.5 lp/mm",
+    "0.1 lp/mm",
+    "10 lp/mm"
+   ],
+   "answer": 1,
+   "explain": "The Nyquist frequency is 1/(2Δ) = 1/(2 × 0.2 mm) = 2.5 lp/mm. 5 lp/mm is 1/Δ, forgetting the two samples per cycle; 0.1 lp/mm comes from the incorrect Δ/2 form; 10 lp/mm belongs to a 50 µm pixel.",
+   "ref": "s5-4-3-2"
+  },
+  {
+   "id": "PHY07-003",
+   "kind": "calculation",
+   "topic": "Spatial aliasing",
+   "stem": "A detector has a Nyquist frequency of 3.5 lp/mm. A stationary grid casts a line pattern of 5 lp/mm onto it. At what frequency will the grid pattern appear in the image?",
+   "options": [
+    "5 lp/mm, unchanged",
+    "8.5 lp/mm",
+    "1.5 lp/mm",
+    "2 lp/mm"
+   ],
+   "answer": 3,
+   "explain": "Frequencies above the Nyquist limit fold back about it: alias = 2f_N − f = 7 − 5 = 2 lp/mm, a coarse moiré pattern. A 5 lp/mm pattern cannot be represented by this sampling; 1.5 lp/mm is f − f_N and 8.5 lp/mm is f + f_N, neither of which is the folding rule.",
+   "ref": "s5-4-3-1"
+  },
+  {
+   "id": "PHY07-004",
+   "kind": "concept",
+   "topic": "Time-resolved imaging",
+   "stem": "A time-resolved contrast-enhanced MR angiogram uses view sharing and produces a new 3D frame every 2 seconds. Which statement about its temporal resolution is correct?",
+   "options": [
+    "Each frame is built from data acquired over a span longer than 2 seconds",
+    "Each frame contains only data acquired in its own 2-second interval",
+    "View sharing improves spatial resolution, not temporal sampling",
+    "The k-space periphery is sampled at every time point and the center is shared"
+   ],
+   "answer": 0,
+   "explain": "View sharing samples the k-space center every time point but shares the periphery between neighboring frames, so the temporal footprint of each frame is longer than the frame interval. The center, not the periphery, is the part sampled each time, and the technique trades spatial resolution for frame rate rather than improving it.",
+   "ref": "s5-4-8"
+  },
+  {
+   "id": "PHY07-005",
+   "kind": "calculation",
+   "topic": "Bit-depth aliasing",
+   "stem": "CT numbers spanning 4,096 HU are converted to an 8-bit image before a brain window (W 80, L 40) is applied. About how many distinct gray steps can the brain window show?",
+   "options": [
+    "About 80",
+    "About 256",
+    "About 5",
+    "About 16"
+   ],
+   "answer": 2,
+   "explain": "8 bits give 256 levels, so each stored step is 4,096/256 = 16 HU, and an 80 HU window contains only 80/16 = 5 steps, producing visible contouring (bit-depth aliasing). 256 assumes the full display range is available within the window; 16 is the step size in HU, not the number of steps.",
+   "ref": "s5-4-3-1"
+  },
+  {
+   "id": "PHY07-009",
+   "kind": "calculation",
+   "topic": "Subtraction noise",
+   "stem": "In a DSA run, the mask and each contrast frame each have a noise standard deviation of 8 (arbitrary units), independent between frames. What is the noise in the subtracted image?",
+   "options": [
+    "0",
+    "8",
+    "16",
+    "About 11"
+   ],
+   "answer": 3,
+   "explain": "For independent noise, variances add on subtraction: σ = √(8² + 8²) = 8√2 ≈ 11.3. Noise does not cancel the way identical anatomy does; 16 adds standard deviations instead of variances.",
+   "ref": "s5-5-2"
+  },
+  {
+   "id": "PHY07-010",
+   "kind": "calculation",
+   "topic": "Mask averaging",
+   "stem": "Each frame in a DSA run has noise σ = 10. Instead of a single mask, four mask frames are averaged before subtraction. What is the noise in the subtracted image?",
+   "options": [
+    "About 11.2",
+    "About 14.1",
+    "About 5.0",
+    "About 7.1"
+   ],
+   "answer": 0,
+   "explain": "Averaging four masks lowers mask noise to 10/√4 = 5, so the subtracted noise is √(10² + 5²) = √125 ≈ 11.2. A single mask would give 10√2 ≈ 14.1. The subtracted image can never be quieter than the single contrast frame (10).",
+   "ref": "s5-5-2"
+  },
+  {
+   "id": "PHY07-011",
+   "kind": "concept",
+   "topic": "Logarithmic subtraction",
+   "stem": "Why are DSA images log-transformed before the mask is subtracted?",
+   "options": [
+    "To compress the dynamic range for display",
+    "So that the remaining iodine signal does not depend on the thickness of overlying tissue",
+    "To reduce quantum noise before subtraction",
+    "To correct the detector's gain non-uniformity"
+   ],
+   "answer": 1,
+   "explain": "Transmission is multiplicative (I = I0 e^−μx), so overlying tissue scales the iodine signal. After the logarithm, tissue terms become additive constants that cancel in subtraction, leaving a signal proportional to iodine thickness. The log does not reduce noise or replace flat-field correction.",
+   "ref": "s5-5-2"
+  },
+  {
+   "id": "PHY07-012",
+   "kind": "scenario",
+   "topic": "Offset correction",
+   "stem": "After a technologist replaces a wireless detector battery mid-exam and bypasses the prompted calibration, the next abdominal radiograph shows a faint inverted abdomen outline and an inverted side marker from an earlier exposure. What is the most likely cause?",
+   "options": [
+    "Image lag from the previous exposure in the scintillator",
+    "Backscatter from the detector electronics",
+    "Grid-line suppression failure",
+    "Residual signal incorporated into the offset correction"
+   ],
+   "answer": 3,
+   "explain": "Skipping the offset calibration let residual signal from the previous exposure be treated as dark signal and subtracted from the next image, producing an inverse ghost. A new offset calibration removes it. Simple lag would add a positive, not inverted, image; backscatter shows detector electronics; grid failure shows lines.",
+   "ref": "s5-5-1"
+  },
+  {
+   "id": "PHY07-013",
+   "kind": "scenario",
+   "topic": "Gain calibration",
+   "stem": "Since yesterday's detector calibration, every radiograph from one table detector shows the same thin, wavy lucent line in the same detector position, whatever the patient or view. What should be done?",
+   "options": [
+    "Increase the technique to raise the exposure index",
+    "Remove the object that was in the beam during calibration and recalibrate the gain map",
+    "Change the anatomical processing menu",
+    "Apply stronger edge enhancement to mask the line"
+   ],
+   "answer": 1,
+   "explain": "Anything in the beam during gain calibration is written into the flat-field correction and reappears afterward as an inverse (lucent) copy fixed to the detector. The fix is a clean beam path and a new calibration. Technique, processing menus or edge enhancement do not alter the correction map.",
+   "ref": "s5-5-1"
+  },
+  {
+   "id": "PHY07-021",
+   "kind": "pitfall",
+   "topic": "Maximum intensity projection",
+   "stem": "A coronal MIP of a lower-extremity CT angiogram shows heavily calcified superficial femoral arteries that look continuous and patent. What is the correct next step before reporting no stenosis?",
+   "options": [
+    "Review the source axial images and MPRs through the calcified segments",
+    "Repeat the MIP with a thicker slab",
+    "Convert the MIP to a surface rendering",
+    "Lower the window width on the MIP"
+   ],
+   "answer": 0,
+   "explain": "A MIP displays the brightest voxel along each ray, so calcified plaque can hide the lumen and the stenosis beside it. The source images and reformats perpendicular to the vessel are needed. A thicker slab worsens overlap, and a surface rendering depends on a threshold and is not used for measurement.",
+   "ref": "s5-4-5"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+  "slot": "IR06",
+  "questions": [
+    {
+      "kind": "image-association",
+      "stem": "A 58-year-old man with acute femoral DVT and a recent intracranial hemorrhage needs caval filtration. The IR attending shows the trainee the nitinol filter pictured, which is deployed with one basket above the other. Which complication is this particular design most prone to?",
+      "image": { "src": "9433154/10-1055-s-0042-1751294-i001376-1.webp", "crop": null, "alt": "Photograph of an inferior vena cava filter device" },
+      "options": ["Thrombosis of the IVC", "Penetration of the duodenum by a strut", "Cranial migration into the right atrium", "Incomplete opening of the struts", "Tilt of the filter apex against the caval wall"],
+      "answer": 0,
+      "explain": "This is a symmetric double-basket filter (the TrapEase design and its retrievable counterpart, the OptEase). The two levels of filtration catch more clot, which predisposes these filters to IVC thrombosis. Tilt is mainly a problem of conical filters, whose apex can lean against the wall; the self-centering double-basket design is less prone to it.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "Before a case, an IR resident reviews the newer retrievable IVC filter pictured, which has fixation anchors at both ends and at its midpoint. Which filter geometry does it represent?",
+      "image": { "src": "9433154/10-1055-s-0042-1751294-i001376-2.webp", "crop": null, "alt": "Photograph of an inferior vena cava filter device" },
+      "options": ["Helical (spiral) with a mesh", "Conical", "Symmetric double basket", "Umbrella with conical element", "Complex nest of wires"],
+      "answer": 0,
+      "explain": "Two wires twist into a helix, and a mesh of expanded PTFE spans one loop to trap clot: a helical/spiral design (the Crux filter), which can be retrieved from either the jugular or femoral approach. It has no single apex, so it is not conical. The double-basket design has two symmetric cones joined by straight struts rather than a twisting wire.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "Most IVC filters share the general geometry of the device pictured, with its apex pointing cephalad in the cava. What is the main theoretical advantage of this geometry once it has trapped a clot?",
+      "image": { "src": "9433154/10-1055-s-0042-1751294-i001376-3.webp", "crop": null, "alt": "Photograph of an inferior vena cava filter device" },
+      "options": ["Clot collects centrally, preserving peripheral laminar flow and lysis", "The legs compress the clot against the caval wall to fix it", "The apical hook fragments the clot into harmless microemboli", "The struts dilate the cava to lower the pressure gradient", "The design lets the clot pass once it is smaller than the strut gap"],
+      "answer": 0,
+      "explain": "Conical filters, the most common geometry since the original Greenfield design, funnel trapped thrombus to the center of the cone. Flow continues around the periphery in a laminar pattern, so endogenous fibrinolytics keep reaching the clot and the cava stays open. The apical hook is there for retrieval or conversion, not to break up clot.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "The IVC filter pictured has its central arms tethered together at the apex by a filament made of poly-p-dioxanone, an absorbable polymer. Which category of IVC filter is it?",
+      "image": { "src": "9433154/10-1055-s-0042-1751294-i001376-4.webp", "crop": [0, 0, 0.5, 1], "alt": "Photograph of an inferior vena cava filter device inside a clear tube" },
+      "options": ["Bioconvertible", "Convertible", "Retrievable", "Temporary", "Permanent"],
+      "answer": 0,
+      "explain": "A filter whose biodegradable component dissolves and then opens on its own into a caval stent is bioconvertible (the Sentry filter); it filters during the period of transient risk, about 60 days. A convertible filter (such as the VenaTech Convertible) also ends up as a stent, but it needs a separate percutaneous procedure to open it. Temporary filters are the ones that must be removed before discharge.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 45-year-old woman had a filter of this type placed for DVT with a contraindication to anticoagulation. Months later, without any further procedure, the device has the appearance shown. Which change has occurred?",
+      "image": { "src": "9433154/10-1055-s-0042-1751294-i001376-4.webp", "crop": [0.515, 0, 1, 1], "alt": "Photograph of an inferior vena cava filter device inside a clear tube" },
+      "options": ["Arms released against the wall, leaving an open stent", "Fracture of the central filter arms", "Filter migration toward the heart", "Thrombus filling the filter cone", "Incomplete deployment of the filter"],
+      "answer": 0,
+      "explain": "The central arms that formed the filter cone have separated and lie back against the wall, so the device is now an open cylinder: a caval stent with an unobstructed lumen. This is the intended bioconversion after the polymer filament degrades, and no retrieval or conversion procedure is needed. The arms are intact and separated symmetrically, which is not the appearance of strut fracture.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 70-year-old man in the ICU with septic shock, femoral DVT, and active GI bleeding had the device shown inserted at the bedside through the femoral vein (arrow). He recovers and is being planned for discharge. What must be done before he leaves the hospital?",
+      "image": { "src": "9433154/10-1055-s-0042-1751294-i001376-5.webp", "crop": null, "alt": "Photograph of a central venous catheter device" },
+      "options": ["Remove the device", "Leave it and retrieve it in 3 months", "Convert it into a caval stent", "Leave it as a permanent filter", "Exchange it for a tunneled line"],
+      "answer": 0,
+      "explain": "This is a temporary filter mounted on a triple-lumen central venous catheter (the Angel Catheter), designed to self-deploy in critically ill patients. By definition a temporary filter must be removed before discharge. Unlike retrievable or optional filters, it is not meant to stay in for months or be left permanently.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old woman develops acute bilateral pulmonary emboli 3 days after evacuation of an intracerebral hematoma. Neurosurgery states that anticoagulation is contraindicated. She is hemodynamically stable. What is the most appropriate next step?",
+      "options": ["Place an IVC filter", "Start full-dose unfractionated heparin", "Give systemic thrombolysis", "Repeat CT pulmonary angiography in 48 hours", "Apply compression stockings only"],
+      "answer": 0,
+      "explain": "Acute VTE when anticoagulation is contraindicated is the classic, still-supported indication for an IVC filter; the 2020 SIR guidelines support filters for acute PE with a contraindication to anticoagulation. Heparin and thrombolysis are exactly what the fresh intracranial bleed rules out. The filter should be reassessed for retrieval once anticoagulation becomes possible.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 32-year-old man has pelvic and femoral fractures after a motorcycle crash. Lower extremity duplex ultrasound shows no DVT and there is no PE. The trauma team requests an IVC filter for prophylaxis. According to the 2020 SIR guidelines, what is the most appropriate response?",
+      "options": ["Advise against filter placement", "Place a retrievable infrarenal filter", "Place a permanent infrarenal filter", "Place a suprarenal filter", "Place a catheter-mounted temporary filter"],
+      "answer": 0,
+      "explain": "SIR recommends against IVC filters in trauma patients without known VTE (a moderate-strength recommendation), and against prophylactic filters before surgery in patients without VTE. Prophylactic use once accounted for more than half of filter placements, and guideline indications were narrowed after the 2010 FDA warning. Choosing a retrievable filter does not change the indication; the problem is placing a filter at all without VTE.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 59-year-old man with acute iliofemoral DVT and a bleeding duodenal ulcer is referred for an IVC filter. Which finding on pre-procedure imaging is an absolute contraindication to placement?",
+      "options": ["Complete thrombosis of the IVC", "Duplicated IVC", "IVC diameter of 32 mm", "Circumaortic left renal vein", "Thrombus in the left common iliac vein"],
+      "answer": 0,
+      "explain": "The only absolute contraindications to filter placement are being unable to access the IVC and complete IVC thrombosis, because there is no patent cava in which to deploy the device. A duplicated IVC, a large cava, or renal vein variants are anatomic problems that change the device or the position, but they do not forbid a filter.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 67-year-old man with acute PE and a contraindication to anticoagulation is undergoing filter placement. The cavogram shows an infrarenal IVC diameter of 36 mm. Which filter is suited to this cava?",
+      "options": ["Bird's Nest filter", "Günther Tulip filter", "Denali filter", "OptEase filter", "Option Elite filter"],
+      "answer": 0,
+      "explain": "A cava wider than standard filters can grip (a megacava) needs a device that can anchor across a large diameter. The Bird's Nest filter, with its flexible V-shaped struts and a nest of wires, is approved for IVC diameters up to 40 mm. Standard conical filters placed in a megacava risk migration. Do not place a Bird's Nest above the renal veins, because its prolapsing wires can approach the heart.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A patient with an older IVC filter needs an MRI, and the filter's composition is being checked. Which filter material is ferromagnetic, the reason the original Greenfield filter was MRI incompatible?",
+      "options": ["Stainless steel", "Titanium", "Nitinol", "Phynox (cobalt-chromium-nickel alloy)", "Conichrome (cobalt-chromium alloy)"],
+      "answer": 0,
+      "explain": "The original Greenfield filter was stainless steel, which is ferromagnetic (MRI incompatible) and also thrombogenic. The titanium Greenfield was developed to be lighter, nonferromagnetic, and nonthrombogenic. Nitinol, phynox, and cobalt-chromium alloys are all MRI compatible, so filter material determines MRI safety.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A conical retrievable IVC filter is to be removed. Its retrieval hook sits at the apex and points cephalad. Which venous access is used to snare the hook?",
+      "options": ["Right internal jugular vein", "Right common femoral vein", "Left popliteal vein", "Right basilic vein"],
+      "answer": 0,
+      "explain": "Retrieval hooks are oriented cranially or caudally, and their orientation determines the retrieval route. A cephalad hook, as on the Günther Tulip and most conical retrievable filters, is snared from above through the jugular vein. A caudally oriented hook, as on the OptEase, is retrieved from the femoral approach. Do not confuse retrieval hooks with the anchoring hooks on the struts.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old woman had a retrievable IVC filter placed 4 years ago before trauma surgery and was lost to follow-up. Standard snare retrieval fails. What is the main reason retrieval becomes harder with longer dwell time?",
+      "options": ["A fibrotic sheath and neointima incorporate the struts", "Nitinol stiffens permanently at body temperature", "The retrieval hook corrodes and dissolves", "The filter routinely migrates above the renal veins", "The IVC narrows, crushing the filter"],
+      "answer": 0,
+      "explain": "Over time an indwelling filter becomes covered by a fibrotic sheath and neointimal tissue that embed the struts in the caval wall, so it no longer releases with a simple snare. This is why retrieval should be planned as soon as the filter is no longer needed, and it is the reason drug-eluting filters are being developed. Nitinol is rigid at body temperature by design, but that does not explain worse retrieval over time.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 61-year-old man with proximal DVT is being anticoagulated, and his family asks whether also placing a permanent IVC filter would help. In randomized evidence (the PREPIC trial), what was the effect of adding a filter to anticoagulation?",
+      "options": ["Fewer PEs, more recurrent DVT, no survival benefit", "Fewer PEs and lower overall mortality", "No change in PE rate and fewer recurrent DVTs", "More PEs because of filter-related thrombus", "No measurable effect on any outcome"],
+      "answer": 0,
+      "explain": "Adding a filter to anticoagulation significantly reduced PE, but the benefit was offset by more recurrent DVT and did not lower mortality. This is why SIR recommends against routine filters in patients who can be anticoagulated for acute VTE. Filters prevent emboli from reaching the lungs; they do not treat the thrombus and can promote further lower extremity thrombosis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A retrievable IVC filter was left in place for 8 years. CT now shows a metallic strut fragment in the right ventricle. Which complication of long-dwelling retrievable filters prompted the 2010 FDA safety communication?",
+      "options": ["Filter fracture with fragment embolization", "Access-site hematoma", "Contrast-induced nephropathy", "Duodenal ulceration", "Pneumothorax at insertion"],
+      "answer": 0,
+      "explain": "Reports of fracture and embolization of filter components, including fragments reaching the heart, with some retrievable filters left in long term led to an FDA warning, device recalls, and narrower guideline indications. Retrieval rates rose after the warning. The lesson is to retrieve a filter once the indication has resolved rather than leave a retrievable device in place indefinitely.",
+      "ref": "s5"
+    }
+  ]
+}

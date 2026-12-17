@@ -1,0 +1,102 @@
+{
+  "slot": "BR06",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 54-year-old woman undergoes stereotactic vacuum-assisted biopsy of grouped amorphous calcifications. Pathology reports fibrocystic change. Before this result can be accepted as benign and concordant, which must be confirmed?",
+      "options": ["Calcifications are identified in the histologic sections", "At least twelve cores were obtained", "The target is no longer visible on the post-procedure mammogram", "No post-procedure hematoma is present", "The patient has no family history of breast cancer"],
+      "answer": 0,
+      "explain": "For a calcification target, concordance starts with proof that the calcifications were actually sampled: the pathologist must find and account for them in the histologic specimen. A benign diagnosis made on tissue that contains no calcifications says nothing about the target and should be treated as a nondiagnostic or discordant sample. Complete removal of the target on imaging is not required, and a fixed number of cores does not prove the right tissue was obtained.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "During stereotactic biopsy of a cluster of fine pleomorphic calcifications, the radiologist wants to confirm, before ending the procedure, that the target calcifications were captured. Which step accomplishes this?",
+      "options": ["Radiography of the core specimens", "Frozen-section analysis of the cores", "Targeted ultrasound of the biopsy cavity", "Same-day contrast-enhanced breast MRI"],
+      "answer": 0,
+      "explain": "Specimen radiography shows directly whether the cores contain the calcifications, so more samples can be taken immediately if they are absent. Ultrasound usually cannot show the faint calcifications that prompted a stereotactic biopsy, and frozen section is not used to confirm calcification retrieval.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 61-year-old woman has just had a stereotactic core biopsy, and a clip was deployed while the breast was still compressed. What imaging should be performed next?",
+      "options": ["Two-view mammogram (craniocaudal and mediolateral)", "Targeted breast ultrasound", "Single mediolateral oblique view", "Breast MRI within 24 hours", "No imaging until the 6-month follow-up"],
+      "answer": 0,
+      "explain": "Orthogonal craniocaudal and mediolateral views after the procedure confirm that the intended calcifications were sampled and show where the clip is relative to the target. The clip can move once compression is released (for example along the needle axis), and an unrecognized displaced clip would mislead later localization for surgery. A single view cannot show the clip's position in three dimensions.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 49-year-old woman has stereotactic biopsy of grouped amorphous calcifications. Calcifications are present in the specimen, and pathology shows fibrocystic change, judged benign and concordant. What is the most appropriate follow-up?",
+      "options": ["Diagnostic mammogram with magnification views in 6 months", "Return to routine annual screening", "Surgical excision", "Repeat stereotactic biopsy", "Breast MRI in 1 month"],
+      "answer": 0,
+      "explain": "A benign concordant but nonspecific result such as fibrocystic change is usually followed by a short-interval diagnostic mammogram with magnification views at about 6 months to confirm that the calcifications are stable. If they are unchanged, the patient returns to routine screening. Excision or repeat biopsy is reserved for discordant, high-risk, or changing findings.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 67-year-old woman undergoes stereotactic biopsy of coarse heterogeneous calcifications. Calcifications are present in the cores, and pathology shows a hyalinized fibroadenoma. What is the most appropriate follow-up?",
+      "options": ["Routine mammography in 12 months", "Diagnostic mammogram in 6 months", "Surgical excision", "Repeat biopsy with a larger-gauge needle", "Breast MRI in 3 months"],
+      "answer": 0,
+      "explain": "A specific benign diagnosis that fully explains the imaging, such as a calcifying fibroadenoma for coarse heterogeneous calcifications, is benign and concordant, and the patient can be seen again at the 12-month (routine) interval. A less specific benign result, such as fibrocystic change, is more often checked at 6 months. Neither situation calls for excision or repeat biopsy.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 58-year-old woman has an irregular, spiculated, hypoechoic mass with posterior shadowing, assessed as BI-RADS 5. Ultrasound-guided core biopsy shows benign breast tissue with stromal fibrosis. What is the next best step?",
+      "options": ["Surgical excision", "Follow-up ultrasound in 6 months", "Return to annual screening", "Repeat imaging after a course of antibiotics"],
+      "answer": 0,
+      "explain": "A benign, nonspecific result for a highly suspicious BI-RADS 5 mass is discordant: it does not explain the imaging and the lesion may have been missed. Discordant benign results need surgical excision, or repeat percutaneous biopsy when the problem is clearly a targeting error. Short-interval follow-up is appropriate only for benign results that are concordant.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 63-year-old woman has a new mass on screening mammography. Which mass margin descriptor carries the highest positive predictive value for malignancy?",
+      "options": ["Spiculated", "Circumscribed", "Obscured", "Microlobulated", "Indistinct"],
+      "answer": 0,
+      "explain": "Spiculated margins have the highest positive predictive value for malignancy among BI-RADS mass descriptors, and irregular shape is the most predictive shape descriptor. Circumscribed margins favor a benign lesion. Obscured margins mean the margin is hidden by overlying tissue, which is why spot compression and ultrasound are used to evaluate it further.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 52-year-old woman has stereotactic vacuum-assisted biopsy of fine pleomorphic calcifications. Calcifications are present in the specimen, and pathology shows atypical ductal hyperplasia. What is the most appropriate management?",
+      "options": ["Surgical excision", "Diagnostic mammogram in 6 months", "Return to annual screening", "Repeat stereotactic biopsy", "Breast MRI in 12 months"],
+      "answer": 0,
+      "explain": "Atypical ductal hyperplasia is a high-risk lesion: the core may have sampled only the edge of a lesion that turns out to be DCIS or invasive carcinoma at excision. High-risk results are referred to a breast surgeon for surgical excision, not followed with imaging. A repeat core biopsy does not fix the underlying problem of undersampling.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 57-year-old woman is recalled for an irregular mass on mammography. Ultrasound shows a small mass thought to correspond, and ultrasound-guided core biopsy shows a benign intramammary lymph node. On the post-biopsy mammogram the clip lies 4 cm from the mammographic mass. What is the next best step?",
+      "options": ["Stereotactic-guided biopsy of the mammographic mass", "Follow-up mammogram in 6 months", "Return to annual screening", "Repeat ultrasound-guided biopsy of the same nodule", "Breast MRI in 12 months"],
+      "answer": 0,
+      "explain": "The clip far from the mammographic mass shows that the ultrasound target did not correspond, so the benign result does not apply to the suspicious mammographic finding. This is a targeting discordance, and the mammographic lesion should be sampled under stereotactic guidance (or excised). Re-sampling the same ultrasound nodule would repeat the error, and follow-up would leave a suspicious mass undiagnosed.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 46-year-old woman had an ultrasound-guided core biopsy of an oval solid mass 6 months ago; the fibroadenoma result was judged benign and concordant. Follow-up ultrasound now shows that the mass has grown and developed angular margins. What is the most appropriate management?",
+      "options": ["Surgical excision", "Repeat ultrasound in another 6 months", "Return to annual screening", "Breast MRI in 12 months"],
+      "answer": 0,
+      "explain": "Short-interval follow-up after a benign concordant biopsy exists to catch sampling errors. Growth or new suspicious features at follow-up undo the earlier reassurance, and excision is typically recommended. Continuing to follow the lesion, or relying on the old benign result, risks missing a malignancy (or a phyllodes tumor in a growing fibroepithelial lesion).",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 44-year-old woman has a solitary mass on diagnostic workup that the radiologist estimates has a 2% or lower likelihood of malignancy. Which BI-RADS assessment category is managed with short-interval imaging follow-up rather than biopsy?",
+      "options": ["BI-RADS 2", "BI-RADS 3", "BI-RADS 4", "BI-RADS 5"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "BI-RADS 3 (probably benign) is managed with short-interval follow-up imaging. BI-RADS 2 is benign and returns to routine screening. BI-RADS 4 (suspicious) and 5 (highly suggestive of malignancy) both call for tissue diagnosis, and the radiologist must then decide whether the pathology result is concordant.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 74-year-old woman has a slowly enlarging, oval, circumscribed mass, assessed as BI-RADS 4A. Ultrasound-guided core biopsy shows mucinous carcinoma. What is the next best step?",
+      "options": ["Referral to a breast surgeon for staging and excision", "Repeat core biopsy because the result is discordant", "Follow-up ultrasound in 6 months", "Return to annual screening"],
+      "answer": 0,
+      "explain": "A malignant result is never set aside as discordant with a benign-appearing mass. The patient is referred to a breast surgeon, staged, and treated. Mucinous carcinoma in particular often looks circumscribed and benign on imaging, so it is the expected cause of a surprising malignant result, not an error. Repeat biopsy for discordance applies to benign results on suspicious lesions, not the reverse.",
+      "ref": "s5"
+    }
+  ]
+}

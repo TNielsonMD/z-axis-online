@@ -1,0 +1,106 @@
+{
+  "slot": "TH01",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 65-year-old woman with a long smoking history has left shoulder pain and weight loss. A frontal chest radiograph is shown. What is the most likely cause of the finding indicated by the arrows?",
+      "image": { "src": "13580412/ARA-70-541-g003.webp", "crop": [0, 0, 0.785, 0.462], "alt": "Frontal chest radiograph" },
+      "options": ["Superior sulcus (Pancoast) tumor", "Apical pleural cap", "Asymmetric costal cartilage calcification", "Healed first rib fracture", "Cervical rib"],
+      "answer": 0,
+      "explain": "The arrows mark asymmetric, thick soft tissue at the left apex. Apical asymmetry, irregular pleural thickening greater than 5 mm, or rib destruction should raise suspicion for a superior sulcus tumor. A benign apical cap is usually thin (under 5 mm) and smooth; comparing both apices is the key review step because overlapping ribs and clavicles hide many missed cancers here.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 40-year-old man has a nonspecific cough. An upright PA chest radiograph is shown. What do the arrows indicate?",
+      "image": { "src": "13580412/ARA-70-541-g006.webp", "crop": [0, 0, 0.553, 1], "alt": "Upright PA chest radiograph" },
+      "options": ["Visceral pleural line of a pneumothorax", "Skin fold", "Medial border of the scapula", "Wall of an apical bulla", "Companion shadow of a rib"],
+      "answer": 0,
+      "explain": "The arrows outline a thin, sharp white line with no lung markings lateral to it: the displaced visceral pleura of a right pneumothorax. A skin fold is usually a broad edge rather than a fine line and lung markings continue beyond it. In a patient with a low pretest probability this thin line is easy to overlook, which is how this case was initially missed.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 47-year-old man with a history of thyroid cancer has progressive dyspnea. An AP chest radiograph is shown. What does the arrow indicate?",
+      "image": { "src": "13580412/ARA-70-541-g007.webp", "crop": [0, 0, 0.435, 1], "alt": "AP chest radiograph" },
+      "options": ["Focal narrowing of the tracheal lumen", "Normal tracheal bifurcation", "Rightward tracheal deviation", "Widened right paratracheal stripe", "Enlarged azygos vein"],
+      "answer": 0,
+      "explain": "The arrow points to focal narrowing of the tracheal air column at the thoracic inlet, here from metastatic thyroid cancer. Tracheal deviation is not needed for significant disease, and patients may stay asymptomatic until about 75% of the lumen is occluded. The trachea is a classic blind spot, so its calibre and contour should be checked on every frontal and lateral view.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 46-year-old man has fever and cough. A lateral chest radiograph is shown. Which sign is demonstrated at the arrows?",
+      "image": { "src": "13580412/ARA-70-541-g002.webp", "crop": [0.362, 0.488, 1, 1], "alt": "Lateral chest radiograph" },
+      "options": ["Spine sign", "Silhouette sign", "Deep sulcus sign", "Continuous diaphragm sign", "Hampton hump"],
+      "answer": 0,
+      "explain": "Normally the thoracic vertebral bodies look progressively darker toward the diaphragm on the lateral view. Increased density over the lower spine (the spine sign) indicates lower-lobe disease such as consolidation, which is easily hidden on the frontal view by the diaphragm and abdomen. The silhouette sign is loss of a normal border on the frontal view, and the deep sulcus sign refers to pneumothorax on a supine film.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 45-year-old woman has right-sided chest pain. A frontal chest radiograph is shown. Where is the opacity indicated by the arrows located?",
+      "image": { "src": "13580412/ARA-70-541-g001.webp", "crop": [0.252, 0, 0.735, 0.53], "alt": "Frontal chest radiograph" },
+      "options": ["Breast and chest wall soft tissues", "Right upper lobe", "Right pleural space", "Anterior mediastinum", "Right middle lobe"],
+      "answer": 0,
+      "explain": "The opacity bulges beyond the outer margin of the rib cage into the lateral soft tissues, so it lies outside the lung; CT showed a breast mass invading the pectoralis. Extrapulmonary soft tissues are often under-reviewed because attention goes to the lungs, and low soft-tissue contrast lets such lesions blend with muscle and breast shadows. A pleural or parenchymal process would stay within the rib cage.",
+      "ref": "s7"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 43-year-old man has acute severe abdominal pain. An upright chest radiograph was reported as normal. Click the abnormality.",
+      "image": { "src": "13580412/ARA-70-541-g005.webp", "crop": [0, 0.35, 1, 0.9], "alt": "Upright frontal chest radiograph, lower chest and upper abdomen" },
+      "spot": [0.12, 0.52, 0.44, 0.72],
+      "explain": "A thin crescent of lucency beneath the right hemidiaphragm is free intraperitoneal air, here from a perforated peptic ulcer. Free air is missed on chest radiographs surprisingly often, so the subdiaphragmatic region must be part of every search pattern. On the left, normal gastric and colonic gas can mimic or hide free air, which makes the right side the easier place to see it.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A ventilated ICU patient has a supine chest radiograph after internal jugular line placement. Where does a pneumothorax collect in this position, and how does it appear?",
+      "options": ["Anteriorly and basally, as a deep sulcus sign", "At the apex, as an apical lucent cap", "Posteriorly, as a meniscus", "In the mediastinum, as a continuous diaphragm sign", "In the subpulmonic space, as a laterally peaked diaphragm"],
+      "answer": 0,
+      "explain": "In a supine patient pleural air rises to the anterior and basal pleural space, producing an abnormally deep, lucent costophrenic sulcus rather than the apical lucency seen on upright films. Flattening of the hemidiaphragm and contralateral mediastinal shift suggest tension. A continuous diaphragm sign indicates pneumomediastinum, not pneumothorax.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 63-year-old woman's preoperative chest radiograph is reported as showing a prominent aortic contour. In retrospect there is a destructive lytic lesion of the right scapula. Which error best explains the miss?",
+      "options": ["Satisfaction of search", "Framing bias", "Availability bias", "Technical acquisition error", "Knowledge gap"],
+      "answer": 0,
+      "explain": "Satisfaction of search is the tendency to stop looking once one abnormality has been found, so a second finding (here a bone metastasis) is overlooked. Bones are a frequent site of perceptual misses and missed fractures are a leading cause of malpractice claims, so every visible bone should be reviewed on both views. Framing bias would involve being misled by how the clinical question was presented, not by stopping the search early.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man has anterior chest pain after a steering-wheel impact. The frontal chest radiograph appears normal. Which radiographic view best evaluates the sternum?",
+      "options": ["Lateral view", "Apical lordotic view", "Expiratory frontal view", "Lateral decubitus view"],
+      "answer": 0,
+      "explain": "The sternum is thin in the AP direction and overlaps the spine and mediastinum on the frontal view, so it is best assessed on the lateral projection. The lateral view also helps with the retrosternal space and other blind spots. An apical lordotic view targets the apices, and decubitus views are for pleural fluid or air.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 30-year-old asymptomatic woman has a prominent left hilum on chest radiography with relatively prominent left lower lung vessels. CT shows a dilated main and left pulmonary artery without lymphadenopathy. Which underlying condition is most likely?",
+      "options": ["Valvular pulmonary stenosis", "Sarcoidosis", "Acute pulmonary embolism", "Left hilar bronchogenic carcinoma", "Partial anomalous pulmonary venous return"],
+      "answer": 0,
+      "explain": "Post-stenotic dilatation in valvular pulmonary stenosis enlarges the main and left pulmonary arteries, producing a large left hilum with relatively prominent left basal vessels (the Chen sign). A unilateral prominent hilum is often assumed to be adenopathy or a mass, so recognizing this vascular cause avoids a wrong diagnosis. Sarcoidosis typically causes bilateral, symmetric hilar nodes.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A smoothly marginated opacity along the left upper mediastinal contour forms obtuse angles with the adjacent lung and contains no air bronchograms. Where is the lesion most likely located?",
+      "options": ["Mediastinum", "Left upper lobe", "Superior segment of the left lower lobe", "Lingula"],
+      "answer": 0,
+      "explain": "Lesions arising in the mediastinum push the pleura ahead of them, so they form obtuse angles with the lung and lack air bronchograms. Parenchymal lesions tend to have irregular borders and acute interfaces with the lung, and may contain air bronchograms. Mediastinal disease often shows only as a subtle contour change or loss of a line or stripe, such as obliteration of the aortopulmonary window.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 72-year-old woman without fever has a rounded retrocardiac opacity on the frontal chest radiograph. On the lateral view it contains an air-fluid level and sits in the midline just behind the heart. What is the most likely diagnosis?",
+      "options": ["Hiatal hernia", "Left lower lobe pneumonia", "Pericardial effusion", "Descending thoracic aortic aneurysm", "Left lower lobe atelectasis"],
+      "answer": 0,
+      "explain": "A retrocardiac opacity with an air-fluid level on the lateral view is typical of a hiatal hernia. The retrocardiac region is a classic blind spot: on a well-penetrated frontal film, look for air bronchograms, loss of the medial hemidiaphragm, and loss of vessels behind the heart, which suggest lower-lobe disease instead. Pneumonia or atelectasis would not show a single midline air-fluid level in an afebrile patient.",
+      "ref": "s13"
+    }
+  ]
+}

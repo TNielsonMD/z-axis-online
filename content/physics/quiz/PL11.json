@@ -1,0 +1,200 @@
+{
+ "slot": "PL11",
+ "questions": [
+  {
+   "id": "PHY05-001",
+   "kind": "calculation",
+   "topic": "Tube voltage and the 15% rule",
+   "stem": "An AP abdomen is taken at 80 kV and 20 mAs. The technologist changes to 92 kV and 10 mAs, which keeps the detector exposure about the same. Assuming entrance air kerma scales as kV² × mAs, the new entrance air kerma is closest to what fraction of the original?",
+   "options": [
+    "0.33",
+    "0.50",
+    "0.66",
+    "1.32"
+   ],
+   "answer": 2,
+   "explain": "(92/80)² = 1.32, and halving the mAs gives 1.32 × 0.5 ≈ 0.66, a reduction of about one-third. Choosing 0.50 ignores the higher output per mAs at 92 kV, and 1.32 forgets that the mAs was halved.",
+   "ref": "s4-6-1"
+  },
+  {
+   "id": "PHY05-002",
+   "kind": "concept",
+   "topic": "Spectrum and mAs",
+   "stem": "Two spectra from the same tungsten tube have the same maximum energy, the same low-energy cutoff and the same characteristic peaks, but one is twice as high at every energy. Which single change explains this?",
+   "options": [
+    "The kV was doubled",
+    "Aluminum filtration was added",
+    "The target angle was reduced",
+    "The mAs was doubled"
+   ],
+   "answer": 3,
+   "explain": "Changing mA or time scales the number of photons at every energy without changing the spectral shape or end points. A kV change would move the maximum energy, and added filtration would remove low-energy photons preferentially and raise the cutoff.",
+   "ref": "s4-6-2"
+  },
+  {
+   "id": "PHY05-003",
+   "kind": "calculation",
+   "topic": "Tube current and noise",
+   "stem": "A radiologist wants the relative quantum noise in a radiograph taken at 5 mAs cut in half, with kV and geometry unchanged. What mAs is needed?",
+   "options": [
+    "7 mAs",
+    "10 mAs",
+    "14 mAs",
+    "20 mAs"
+   ],
+   "answer": 3,
+   "explain": "Relative noise falls as 1/√N, so halving it needs four times the detected photons and four times the mAs: 5 × 4 = 20 mAs, with four times the dose. Doubling the mAs to 10 only lowers noise by √2.",
+   "ref": "s4-6-2"
+  },
+  {
+   "id": "PHY05-004",
+   "kind": "calculation",
+   "topic": "Generator power",
+   "stem": "A radiographic room has an 80 kW high-frequency generator. What is the highest tube current it can supply for a short exposure at 125 kV?",
+   "options": [
+    "640 mA",
+    "800 mA",
+    "1000 mA",
+    "1250 mA"
+   ],
+   "answer": 0,
+   "explain": "Power in kW equals kV × mA / 1000, so mA = 80,000 / 125 = 640 mA. The 800 mA value is what the same generator can deliver at 100 kV; higher kV leaves less current for the same power.",
+   "ref": "s4-5-1"
+  },
+  {
+   "id": "PHY05-005",
+   "kind": "concept",
+   "topic": "High-frequency generators",
+   "stem": "Why can a complete high-frequency generator fit inside a mobile radiography cart or the tube head of a dental unit?",
+   "options": [
+    "It needs no transformer because the inverter produces kilovolts directly",
+    "It draws its energy from a capacitor bank instead of the mains",
+    "It runs the tube at lower kV, so less insulation is needed",
+    "Its transformer core shrinks because it operates at kilohertz frequencies"
+   ],
+   "answer": 3,
+   "explain": "The core needed to transfer a given power shrinks as frequency rises, so a transformer driven at kilohertz rather than 60 Hz is small and light. A transformer is still required to reach kilovolts, and capacitor discharge is a different, older mobile design.",
+   "ref": "s4-5-1"
+  },
+  {
+   "id": "PHY05-006",
+   "kind": "concept",
+   "topic": "Voltage ripple",
+   "stem": "A clinic replaces an old single-phase radiographic unit with a high-frequency unit. At the same kVp, why does the new unit need fewer mAs for the same detector exposure?",
+   "options": [
+    "Its focal spot is smaller, so more photons reach the detector",
+    "Its tube current is more stable, so each mAs contains more electrons",
+    "Its voltage stays near kVp, giving more and harder photons per mAs",
+    "Its inherent filtration is lower, so more soft photons reach the detector"
+   ],
+   "answer": 2,
+   "explain": "A single-phase waveform has 100% ripple and spends much of each half-cycle well below kVp, where few, soft x-rays are made. A nearly constant voltage yields more photons and a more penetrating beam per mAs. One mAs is the same charge on any generator.",
+   "ref": "s4-5"
+  },
+  {
+   "id": "PHY05-008",
+   "kind": "calculation",
+   "topic": "Exposure time",
+   "stem": "A lateral lumbar spine needs 60 mAs. The large focal spot allows 600 mA; the small focal spot is rated to 250 mA. How long is the exposure on the small focal spot?",
+   "options": [
+    "0.10 s",
+    "0.24 s",
+    "0.42 s",
+    "2.4 s"
+   ],
+   "answer": 1,
+   "explain": "Time = mAs / mA = 60 / 250 = 0.24 s, compared with 0.10 s on the large spot. The longer exposure makes motion blur more likely, which can cancel the geometric sharpness gained from the small spot.",
+   "ref": "s4-6-3"
+  },
+  {
+   "id": "PHY05-009",
+   "kind": "scenario",
+   "topic": "AEC pitfalls",
+   "stem": "An AP pelvis is taken with AEC, and the selected chamber lies directly under a metal hip prosthesis. What is the most likely result?",
+   "options": [
+    "The exposure ends early and the image is noisy",
+    "The kV rises automatically to penetrate the metal",
+    "The exposure runs long and the patient dose is higher",
+    "The AEC ignores the prosthesis and gives a normal exposure"
+   ],
+   "answer": 2,
+   "explain": "The chamber under the metal receives little radiation, so the integrated signal reaches the reference late and the mAs rises, possibly to the backup limit. A radiographic AEC controls mAs, not kV; early termination happens when a cell lies under lung or air.",
+   "ref": "s4-6-4"
+  },
+  {
+   "id": "PHY05-010",
+   "kind": "scenario",
+   "topic": "AEC pitfalls",
+   "stem": "A thin patient is positioned off-center for an AEC radiograph, so the selected chamber lies partly under air beside the body. What is the most likely effect on the image of the anatomy of interest?",
+   "options": [
+    "Underexposed and noisy, because the exposure ends too early",
+    "Overexposed, because the chamber sees too little radiation",
+    "Unaffected, because the AEC averages all three chambers",
+    "Low in contrast, because the AEC raises the kV"
+   ],
+   "answer": 0,
+   "explain": "Unattenuated radiation reaching the chamber through air quickly satisfies the reference, so the generator stops the exposure before the anatomy has received enough. Only the selected chambers contribute, and the AEC changes mAs, not kV.",
+   "ref": "s4-6-4"
+  },
+  {
+   "id": "PHY05-011",
+   "kind": "regulation",
+   "topic": "AEC backup timer",
+   "stem": "Under the FDA performance standard, an AEC exposure at 80 kV must be terminated by the backup at no more than:",
+   "options": [
+    "60 mAs",
+    "200 mAs",
+    "2000 mAs",
+    "600 mAs"
+   ],
+   "answer": 3,
+   "explain": "At 51 kV and above the backup limit is 600 mAs (or 60 kWs); 2000 mAs applies below 51 kV. The unit must also show that the backup ended the exposure and require a manual reset.",
+   "ref": "s4-6-4"
+  },
+  {
+   "id": "PHY05-012",
+   "kind": "scenario",
+   "topic": "CT tube current modulation",
+   "stem": "Before an abdominal CT with tube current modulation, the patient is positioned off isocenter so that the localizer shows the abdomen wider than it really is. What happens?",
+   "options": [
+    "The scanner lowers the kV to compensate",
+    "The scanner sets a higher tube current than needed, raising dose",
+    "The scanner sets a lower tube current, producing a noisy scan",
+    "Nothing, because modulation uses only the noise index"
+   ],
+   "answer": 1,
+   "explain": "Modulation estimates attenuation from the localizer. An inflated apparent width makes the patient look larger, so the scanner raises the mA and the dose without a matching gain in image quality. The noise index sets the target, but the localizer sets the estimate.",
+   "ref": "s4-6-4"
+  },
+  {
+   "id": "PHY05-013",
+   "kind": "scenario",
+   "topic": "Automatic kV selection",
+   "stem": "For a CT pulmonary angiogram in a slim adult, automatic kV selection chooses 80 kV instead of 120 kV. What is the main physical reason this works well?",
+   "options": [
+    "Lower kV raises iodine attenuation, so contrast holds while dose falls",
+    "Lower kV reduces image noise at the same mAs",
+    "Lower kV removes beam hardening from the bowtie filter",
+    "Lower kV increases the tube output per mAs"
+   ],
+   "answer": 0,
+   "explain": "At lower kV more of the spectrum lies near the iodine K-edge at 33.2 keV, so iodine enhancement rises and dose can fall. Lower kV actually increases noise and lowers output per mAs, which the scanner offsets with more mAs or stronger reconstruction.",
+   "ref": "s4-6-1"
+  },
+  {
+   "id": "PHY05-014",
+   "kind": "numbers",
+   "topic": "CT kV and dose",
+   "stem": "In CT, with all other factors held constant, a 15% reduction in tube voltage lowers the dose by approximately:",
+   "options": [
+    "15%",
+    "25%",
+    "60%",
+    "35%"
+   ],
+   "answer": 3,
+   "explain": "Kalra and colleagues give about 35% for a 15% kV cut, compared with 15% for a 15% cut in mAs, because output falls faster than linearly with kV. The 15% option confuses kV with mAs.",
+   "ref": "s4-6-1"
+  }
+ ]
+}

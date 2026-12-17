@@ -1,0 +1,200 @@
+{
+ "slot": "PL77",
+ "questions": [
+  {
+   "id": "PHY35-001",
+   "kind": "calculation",
+   "topic": "Decay equation",
+   "stem": "A syringe contains 800 MBq of Tc-99m (half-life 6.0 h) at 08:00. The injection is delayed until 11:00. About how much activity is in the syringe at 11:00?",
+   "options": [
+    "400 MBq",
+    "566 MBq",
+    "600 MBq",
+    "707 MBq"
+   ],
+   "answer": 1,
+   "explain": "Three hours is half a half-life, so the remaining fraction is (1/2)^0.5 ≈ 0.71, and 800 × 0.71 ≈ 566 MBq. 400 MBq would need a full half-life. 600 MBq assumes linear loss of 25% in half a half-life, which ignores the exponential shape of decay.",
+   "ref": "s14-1-2-equation"
+  },
+  {
+   "id": "PHY35-002",
+   "kind": "calculation",
+   "topic": "Precalibrated doses",
+   "stem": "A PET center needs 370 MBq of F-18 FDG at the moment of injection, scheduled 110 minutes after the dose is calibrated at the radiopharmacy. What activity should be ordered at calibration time?",
+   "options": [
+    "555 MBq",
+    "629 MBq",
+    "740 MBq",
+    "1,110 MBq"
+   ],
+   "answer": 2,
+   "explain": "110 minutes is one F-18 half-life, so the ordered activity must be twice the needed activity: 2 × 370 = 740 MBq. 555 MBq adds only 50%, and 1,110 MBq would cover more than one and a half half-lives. Precalibrated doses always carry the activity that will decay before use.",
+   "ref": "s14-1-2-equation"
+  },
+  {
+   "id": "PHY35-003",
+   "kind": "calculation",
+   "topic": "Effective half-life",
+   "stem": "A Tc-99m agent (physical half-life 6 h) is cleared from an organ with a biological half-life of 24 h. What is its effective half-life in that organ?",
+   "options": [
+    "4.8 h",
+    "6 h",
+    "15 h",
+    "30 h"
+   ],
+   "answer": 0,
+   "explain": "1/T_E = 1/6 + 1/24 = 5/24, so T_E = 24/5 = 4.8 h. The effective half-life is always shorter than both the physical and biological half-lives, so 6 h or more cannot be right. 15 h is the arithmetic mean and 30 h the sum, neither of which applies to combined exponential removal.",
+   "ref": "s14-1-2-halflife"
+  },
+  {
+   "id": "PHY35-004",
+   "kind": "concept",
+   "topic": "Effective half-life",
+   "stem": "Xe-133 has a physical half-life of 5.25 days. In a patient with normal lungs, which quantity mainly determines how long the gas irradiates the lungs after a ventilation study?",
+   "options": [
+    "The 5.25-day physical half-life",
+    "The sum of physical and biological half-lives",
+    "The mean life, 1.44 times the physical half-life",
+    "The biological (washout) half-life of a few minutes"
+   ],
+   "answer": 3,
+   "explain": "When one half-life is much shorter than the other, it dominates the effective half-life. The gas is exhaled within minutes, so T_E is close to the biological half-life. The physical half-life and mean life matter only for gas retained elsewhere, and half-lives never add directly.",
+   "ref": "s14-1-2-halflife"
+  },
+  {
+   "id": "PHY35-005",
+   "kind": "concept",
+   "topic": "N/Z ratio and stability",
+   "stem": "Stable iodine-127 has 74 neutrons. I-131 has 78 neutrons and I-123 has 70. Why does I-131 decay by β− emission while I-123 decays by electron capture?",
+   "options": [
+    "I-131 has the longer half-life, which favors β− emission",
+    "I-131 is neutron-rich and I-123 proton-rich compared with stable iodine",
+    "I-123 has too much energy for β− decay",
+    "I-131 is heavier, so it must emit an electron to lose mass"
+   ],
+   "answer": 1,
+   "explain": "A nucleus decays toward the band of stability. I-131 has excess neutrons, so a neutron converts to a proton (β−); I-123 has too few, so a proton converts to a neutron by electron capture. Half-life and total mass do not choose the decay mode.",
+   "ref": "s14-1-1-stability"
+  },
+  {
+   "id": "PHY35-006",
+   "kind": "concept",
+   "topic": "Positron decay and electron capture",
+   "stem": "A proton-rich nuclide's atomic mass exceeds that of its daughter by the equivalent of 0.8 MeV. How can it decay?",
+   "options": [
+    "Positron emission only",
+    "Positron emission or electron capture",
+    "Electron capture only",
+    "β− emission only"
+   ],
+   "answer": 2,
+   "explain": "Positron emission needs at least 1.022 MeV, the energy of two electron masses. Below that, electron capture, which has no threshold, is the only way to reduce Z. β− decay would move a proton-rich nucleus further from stability.",
+   "ref": "s14-1-1-ec"
+  },
+  {
+   "id": "PHY35-007",
+   "kind": "calculation",
+   "topic": "Positron decay",
+   "stem": "F-18 decays to O-18 with a total decay energy (Q) of 1.656 MeV. What is the maximum kinetic energy of its positrons?",
+   "options": [
+    "0.634 MeV",
+    "1.145 MeV",
+    "1.656 MeV",
+    "0.511 MeV"
+   ],
+   "answer": 0,
+   "explain": "In positron decay 1.022 MeV goes into creating the positron and shedding an electron, so E_max = 1.656 − 1.022 = 0.634 MeV. Subtracting only 0.511 MeV gives 1.145 MeV, a common error. 0.511 MeV is the energy of each annihilation photon, not the positron's kinetic energy.",
+   "ref": "s14-1-1-positron"
+  },
+  {
+   "id": "PHY35-008",
+   "kind": "numbers",
+   "topic": "Beta-minus decay",
+   "stem": "I-131 emits β− particles with a maximum energy of 606 keV. What is the approximate mean β− energy?",
+   "options": [
+    "606 keV, because β particles are monoenergetic",
+    "303 keV, half the maximum",
+    "About 190 keV, a third of the maximum",
+    "364 keV, the gamma-ray energy"
+   ],
+   "answer": 2,
+   "explain": "The decay energy is shared randomly with an antineutrino, so β particles have a continuous spectrum with a mean of about one third of E_max (192 keV for I-131). They are not monoenergetic, and 364 keV is I-131's gamma ray, a separate emission.",
+   "ref": "s14-1-1-beta"
+  },
+  {
+   "id": "PHY35-009",
+   "kind": "calculation",
+   "topic": "Internal conversion",
+   "stem": "In some Tc-99m decays the 140.5 keV transition energy is given to a K-shell electron instead of being emitted as a gamma ray. The technetium K-shell binding energy is about 21 keV. What is the kinetic energy of the ejected electron?",
+   "options": [
+    "140.5 keV",
+    "161.5 keV",
+    "21 keV",
+    "About 119 keV"
+   ],
+   "answer": 3,
+   "explain": "In internal conversion the electron leaves with the transition energy minus its binding energy: 140.5 − 21 ≈ 119 keV. Adding the binding energy is backwards, and 21 keV is the energy spent freeing the electron. The vacancy then yields characteristic x-rays and Auger electrons.",
+   "ref": "s14-1-1-gamma"
+  },
+  {
+   "id": "PHY35-010",
+   "kind": "pitfall",
+   "topic": "Electron capture",
+   "stem": "Thallium-201 myocardial perfusion images are acquired with an energy window around 69–83 keV. What are these photons?",
+   "options": [
+    "Gamma rays emitted by the thallium nucleus",
+    "Characteristic x-rays of mercury after electron capture",
+    "Bremsstrahlung from β particles",
+    "Scattered 167 keV gamma rays"
+   ],
+   "answer": 1,
+   "explain": "Tl-201 decays by electron capture to mercury, and filling the inner-shell vacancy releases mercury K x-rays at 69–83 keV, the main imaging photons. Its own gamma rays (for example 167 keV) are sparse. There are no β particles to produce bremsstrahlung, and the window is set on primary photons, not scatter.",
+   "ref": "s14-1-1-ec"
+  },
+  {
+   "id": "PHY35-011",
+   "kind": "scenario",
+   "topic": "Positron range",
+   "stem": "A PET program compares tracers labeled with different positron emitters. All else being equal, which nuclide's images are blurred most by positron range?",
+   "options": [
+    "F-18",
+    "C-11",
+    "Ga-68",
+    "Rb-82"
+   ],
+   "answer": 3,
+   "explain": "Positron range grows with positron energy. Rb-82 has the most energetic positrons of the clinical tracers (E_max 3.4 MeV), with a mean range of about 7 mm in water, against 3.5 mm for Ga-68 and 0.6 mm for F-18. The farther the positron travels before annihilating, the farther the detected event lies from the decay, blurring the image.",
+   "ref": "s14-1-1-positron"
+  },
+  {
+   "id": "PHY35-012",
+   "kind": "scenario",
+   "topic": "Transient equilibrium",
+   "stem": "A Mo-99/Tc-99m generator is fully eluted at 06:00 on Monday and then left alone. About when will the Tc-99m activity on the column reach its maximum?",
+   "options": [
+    "12:00 Monday, one Tc-99m half-life later",
+    "18:00 Monday",
+    "About 05:00 Tuesday",
+    "Thursday, one Mo-99 half-life later"
+   ],
+   "answer": 2,
+   "explain": "For Mo-99 and Tc-99m the daughter activity peaks about 23 hours after elution, which is why generators are eluted once a day. After one Tc-99m half-life only about half the maximum has regrown. After the peak, Tc-99m falls with Mo-99's half-life.",
+   "ref": "s14-1-1-equilibrium"
+  },
+  {
+   "id": "PHY35-013",
+   "kind": "concept",
+   "topic": "Secular equilibrium",
+   "stem": "Which parent–daughter pair reaches secular equilibrium?",
+   "options": [
+    "Mo-99 and Tc-99m",
+    "Sr-82 and Rb-82",
+    "Te-131 and I-131",
+    "Tc-99m and Tc-99"
+   ],
+   "answer": 1,
+   "explain": "Secular equilibrium needs a parent that lives roughly 100 times longer than the daughter or more: Sr-82 (25 days) and Rb-82 (75 s). Mo-99/Tc-99m is transient equilibrium (about 11 times). Te-131 (25 min) is shorter-lived than I-131 (8 days), so no equilibrium forms, and Tc-99 (2.1 × 10^5 years) is nearly stable.",
+   "ref": "s14-1-1-equilibrium"
+  }
+ ]
+}

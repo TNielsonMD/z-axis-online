@@ -1,0 +1,107 @@
+{
+  "slot": "PD02",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 9-year-old boy has 24 hours of periumbilical pain that has migrated to the right lower quadrant. Longitudinal graded-compression ultrasound of the right lower quadrant is shown. What do the arrowheads indicate?",
+      "image": { "src": "4775827/JMRS-63-59-g006.webp", "crop": [0, 0, 0.598, 1], "alt": "Longitudinal ultrasound of the right lower quadrant, linear transducer" },
+      "options": ["Echogenic inflamed mesenteric fat", "Normal peritoneal reflection", "Reverberation artifact from bowel gas", "Thickened cecal wall", "Echogenic appendicolith"],
+      "answer": 0,
+      "explain": "The arrowheads mark bright, thickened fat wrapped around a tubular, distended appendix: inflamed periappendiceal mesenteric fat, one of the most useful secondary signs of appendicitis with a very high positive predictive value. Comparing with the fat on the asymptomatic left side helps confirm that it is truly increased in echogenicity. An appendicolith would be a focal bright echo inside the lumen casting a clean posterior acoustic shadow, not a broad cuff of tissue around the appendix.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 7-year-old girl has fever, vomiting and right lower quadrant tenderness. Transverse ultrasound of the right lower quadrant under graded compression is shown; the round structure did not change shape with compression. What is the most likely diagnosis?",
+      "image": { "src": "4775827/JMRS-63-59-g006.webp", "crop": [0.607, 0, 1, 0.86], "alt": "Transverse ultrasound of the right lower quadrant, linear transducer" },
+      "options": ["Acute appendicitis", "Mesenteric lymphadenitis", "Normal terminal ileum", "Ileocolic intussusception", "Right ovarian torsion"],
+      "answer": 0,
+      "explain": "A round, noncompressible, target-like blind-ending structure surrounded by a halo of echogenic, inflamed fat is the classic transverse appearance of acute appendicitis. Noncompressibility matters as much as size, since a normal appendix flattens under graded compression. Mesenteric lymphadenitis shows clustered enlarged ovoid nodes, usually without echogenic mesenteric fat because the inflammation is confined to the nodes.",
+      "ref": "s6"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 10-year-old boy has right lower quadrant pain and a low-grade fever. Transverse color Doppler ultrasound of the right lower quadrant is shown. Click the inflamed appendix.",
+      "image": { "src": "4775827/JMRS-63-59-g003.webp", "crop": [0, 0, 1, 0.88], "alt": "Transverse color Doppler ultrasound of the right lower quadrant" },
+      "spot": [0.45, 0.35, 0.62, 0.58],
+      "explain": "The inflamed appendix is the round target in the center of the color box, with a ring of color flow around its circumference indicating mural hyperemia. Increased wall flow is quite specific for appendicitis but insensitive, so its absence does not exclude the diagnosis (for example, in early or gangrenous appendicitis). The scattered color foci elsewhere in the box are normal mesenteric vessels.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 12-year-old girl has right lower quadrant pain and leukocytosis. Despite graded compression, the appendix cannot be identified; this right lower quadrant image is obtained. In a reporting scheme that integrates secondary signs, how should the study be categorized?",
+      "image": { "src": "4775827/JMRS-63-59-g007.webp", "crop": null, "alt": "Transverse ultrasound of the right lower quadrant, linear transducer" },
+      "options": ["Unequivocally positive", "Probably positive", "Probably negative", "Unequivocally negative", "Nondiagnostic, no conclusion"],
+      "answer": 1,
+      "explain": "The image shows free fluid (asterisk) and enlarged lymph nodes (arrowheads), which are secondary signs of appendicitis. When the appendix is poorly seen or not visualized but secondary signs are present, the study is 'probably positive'; 'unequivocally positive' is reserved for a visualized, inflamed appendix. Simply calling the study equivocal throws away the predictive value of the secondary signs.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 5-year-old boy has 4 days of abdominal pain, now with high fever and diffuse tenderness. Transverse ultrasound of the pelvis is shown. The finding indicated by the arrowheads is a secondary sign of which condition?",
+      "image": { "src": "4775827/JMRS-63-59-g008.webp", "crop": [0.25, 0.1, 1, 1], "alt": "Transverse ultrasound of the pelvis" },
+      "options": ["Perforated appendicitis", "Uncomplicated cystitis", "Mesenteric lymphadenitis", "Normal urine sediment", "Posterior urethral valves"],
+      "answer": 0,
+      "explain": "Echogenic debris or sludge in the urinary bladder is described as a secondary sign of a perforated appendix, along with thickening of adjacent bowel wall. Young children perforate more often and faster, so this history of several days of pain with peritonitis fits. Cystitis can also cause bladder debris, but it would not explain the clinical picture of a prolonged acute abdomen with fever.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "An 11-year-old boy has right flank and right lower quadrant pain. Longitudinal curvilinear ultrasound of the right lower quadrant shows an inflamed appendix (A) and the cecum (C). In which position does the appendix lie?",
+      "image": { "src": "4775827/JMRS-63-59-g005.webp", "crop": [0, 0, 1, 0.9], "alt": "Longitudinal curvilinear ultrasound of the right lower quadrant" },
+      "options": ["Retrocecal", "Pelvic", "Subhepatic", "Preileal", "Left lower quadrant"],
+      "answer": 0,
+      "explain": "The appendix lies deep (posterior) to the gas- and stool-filled cecum, a retrocecal position. Although the appendix is most often retroileal, a retrocecal appendix is common and is hard to see because overlying cecal gas and stool obscure it. A lower-frequency curvilinear probe through a right posterior (flank) approach, or posterior manual compression, improves visualization.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A resident performs graded-compression ultrasound of the right lower quadrant in a child with suspected appendicitis, starting at the ascending colon and moving caudally. Which landmark indicates that compression is adequate and the appendix should be in view?",
+      "options": ["Psoas muscle and iliac vessels", "Lower pole of the right kidney", "Dome of the urinary bladder", "Right ovary", "Gallbladder fundus"],
+      "answer": 0,
+      "explain": "Graded compression uses a linear transducer to slowly displace gas-filled bowel. Compression is adequate when the psoas muscle and iliac vessels come into view, because the appendix lies anterior to them. The bladder is used as an acoustic window for a pelvic appendix with a curvilinear probe, but it is not the landmark for adequate compression.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "On graded-compression ultrasound, a child's appendix is measured from outer wall to outer wall. Above which maximum outer diameter is the appendix considered abnormal, particularly when it is also noncompressible?",
+      "options": ["3 mm", "6 mm", "10 mm", "15 mm"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "A normal appendix compresses and measures less than 6 mm across the outer borders of the hypoechoic muscularis. An appendix that is larger than 6 mm and noncompressible supports appendicitis. Diameter should not be used alone, because it can increase with other right lower quadrant inflammation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 13-year-old with cystic fibrosis has chronic intermittent abdominal discomfort. Ultrasound shows a 9-mm appendix with a lumen filled by echogenic material, no periappendiceal fat change, no free fluid and no mural hyperemia. What is the most likely explanation?",
+      "options": ["Normal appendix distended with mucoid material", "Acute nonperforated appendicitis", "Perforated appendicitis with abscess", "Appendiceal intussusception", "Appendiceal carcinoid tumor"],
+      "answer": 0,
+      "explain": "Children with cystic fibrosis often have an appendix distended by inspissated mucoid material, so it measures above the usual threshold without being inflamed. Their rate of appendicitis is actually lower than in the general population. Relying on diameter alone produces a false-positive diagnosis of acute appendicitis. The absence of secondary signs (echogenic fat, fluid, hyperemia) points away from inflammation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "An 8-year-old boy has right lower quadrant pain after a recent viral illness. Ultrasound shows a 4-mm compressible appendix along its full length, several enlarged ovoid mesenteric lymph nodes and normal surrounding fat. What is the most likely diagnosis?",
+      "options": ["Mesenteric lymphadenitis", "Early acute appendicitis", "Perforated appendicitis", "Meckel diverticulitis", "Ileocolic intussusception"],
+      "answer": 0,
+      "explain": "Mesenteric lymphadenitis is a common mimic of appendicitis in children with right lower quadrant pain. Enlarged nodes alone are nonspecific; the key differences are a normal, compressible appendix and no echogenic mesenteric fat, since the inflammation is confined to the nodes. Early appendicitis would still be expected to show an enlarged, noncompressible appendix or periappendiceal fat change.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 10-year-old girl has worsening right lower quadrant pain. The sonographer documents a 4-mm compressible proximal appendix near the cecal base and reports a normal study. The next day she undergoes surgery for appendicitis. Which error most likely caused the false-negative ultrasound?",
+      "options": ["Failure to follow the appendix to its tip", "Measuring the appendix under compression", "Using a high-frequency linear transducer", "Comparing fat with the left side", "Scanning with the parent present"],
+      "answer": 0,
+      "explain": "Inflammation can be confined to the distal appendix (tip or segmental appendicitis), so a normal-appearing proximal segment does not exclude disease. The entire appendix must be traced to its blind end before calling it normal. Measuring under compression and using a linear high-frequency probe are correct technique, not errors.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 14-year-old girl has right lower quadrant pain and mild leukocytosis. Ultrasound does not visualize the appendix, and the findings are equivocal. The surgeons want further imaging before deciding on surgery. Which study best avoids ionizing radiation while maintaining a high negative predictive value?",
+      "options": ["MRI of the abdomen and pelvis", "CT with IV contrast", "Abdominal radiograph series", "Tc-99m labeled leukocyte scan", "Fluoroscopic barium enema"],
+      "answer": 0,
+      "explain": "MRI is an ionizing-radiation-free second-line study after an equivocal ultrasound. It has diagnostic accuracy similar to CT and a very high negative predictive value, even though it often does not visualize a normal appendix. CT is accurate, but children are more sensitive to radiation, so it is best reserved for when MRI is unavailable. Radiographs, leukocyte scans and barium enema are not appropriate here.",
+      "ref": "s1"
+    }
+  ]
+}

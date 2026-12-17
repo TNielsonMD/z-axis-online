@@ -1,0 +1,365 @@
+{
+  "slot": "PHY06",
+  "questions": [
+    {
+      "id": "PHY06-001",
+      "kind": "calculation",
+      "topic": "Poisson statistics",
+      "stem": "A detector element records, on average, 400 x-ray photons per exposure. What is the expected relative (fractional) quantum noise in that pixel?",
+      "options": [
+        "5%",
+        "20%",
+        "2.5%",
+        "0.25%"
+      ],
+      "answer": 0,
+      "explain": "For Poisson counts σ = √N = √400 = 20 photons, and the relative noise is σ/N = 20/400 = 5% (equivalently 1/√N). 20% confuses the absolute SD with a percentage, and 0.25% is 1/N rather than 1/√N.",
+      "ref": "s5-1-3"
+    },
+    {
+      "id": "PHY06-002",
+      "kind": "calculation",
+      "topic": "Propagation of error",
+      "stem": "A wipe sample gives 3,600 gross counts; a background count of the same duration gives 1,300 counts. What is the standard deviation of the net count?",
+      "options": [
+        "36 counts",
+        "48 counts",
+        "60 counts",
+        "70 counts"
+      ],
+      "answer": 3,
+      "explain": "Net counts are 2,300, but for a difference the variances add: σ = √(3,600 + 1,300) = √4,900 = 70 counts. 48 is √2,300, wrongly treating the net as a raw Poisson count; 60 and 36 are the SDs of the gross and background alone.",
+      "ref": "s5-1-8"
+    },
+    {
+      "id": "PHY06-003",
+      "kind": "scenario",
+      "topic": "Systematic and random error",
+      "stem": "On every day for a week, the CT number of water in the daily QC scan reads between +5.5 and +6.5 HU. What will bring the reading closest to 0 HU?",
+      "options": [
+        "Averaging a larger region of interest",
+        "Averaging the readings over more days",
+        "Recalibrating the scanner against water",
+        "Scanning the phantom at a higher mAs"
+      ],
+      "answer": 2,
+      "explain": "The readings are tightly clustered around +6 HU: a systematic error (bias). Only calibration against a known standard removes bias. Larger ROIs, more days or more mAs all reduce random error and would only make the +6 HU estimate more precise.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "PHY06-004",
+      "kind": "scenario",
+      "topic": "Reproducibility",
+      "stem": "A study measures the same lung nodules on scans from two different CT scanners, each read by a different radiologist on a different day. What property of the measurement does this design assess?",
+      "options": [
+        "Repeatability",
+        "Reproducibility",
+        "Accuracy",
+        "Linearity"
+      ],
+      "answer": 1,
+      "explain": "Agreement when conditions change (scanner, reader, day) is reproducibility. Repeatability holds conditions constant. Accuracy would need comparison with a known true size, which the design does not include.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "PHY06-005",
+      "kind": "regulation",
+      "topic": "Percentiles and DRLs",
+      "stem": "Under the ACR–AAPM–SPR practice parameter, a U.S. diagnostic reference level for an exam is set at which point of the distribution of facility median doses?",
+      "options": [
+        "50th percentile",
+        "Mean plus two standard deviations",
+        "90th percentile",
+        "75th percentile"
+      ],
+      "answer": 3,
+      "explain": "The DRL is the 75th percentile (third quartile) of facility median doses; the achievable dose is the 50th percentile. Dose distributions are skewed, so percentiles rather than mean ± SD are used.",
+      "ref": "s5-1-4"
+    },
+    {
+      "id": "PHY06-006",
+      "kind": "calculation",
+      "topic": "Central tendency",
+      "stem": "Five consecutive head CT exams have CTDIvol values of 5, 6, 7, 8 and 24 mGy. Which statement is correct?",
+      "options": [
+        "The mean is 10 mGy, but the median of 7 mGy better represents a typical exam",
+        "The median is 10 mGy because of the outlier",
+        "The mean is 7 mGy and best represents a typical exam",
+        "Mean and median are equal because the data are symmetric"
+      ],
+      "answer": 0,
+      "explain": "The sum is 50 mGy, so the mean is 10 mGy, pulled up by the single 24 mGy exam; the middle sorted value (median) is 7 mGy. For skewed data such as doses, the median better describes the typical value.",
+      "ref": "s5-1-4"
+    },
+    {
+      "id": "PHY06-007",
+      "kind": "calculation",
+      "topic": "Standard deviation",
+      "stem": "Five ROI measurements in a uniform phantom are 1, 3, 5, 7 and 9 HU. What is the sample standard deviation?",
+      "options": [
+        "2.8 HU",
+        "3.2 HU",
+        "8 HU",
+        "10 HU"
+      ],
+      "answer": 1,
+      "explain": "Mean 5; squared deviations 16, 4, 0, 4, 16 sum to 40; sample variance 40/(5 − 1) = 10 HU²; SD = √10 ≈ 3.2 HU. 10 is the variance, 8 the range, and 2.8 divides by n instead of n − 1.",
+      "ref": "s5-1-5"
+    },
+    {
+      "id": "PHY06-008",
+      "kind": "pitfall",
+      "topic": "Correlation versus agreement",
+      "stem": "A paper reports that tumor volumes from a new automated method correlate with manual volumes with r = 0.97, and concludes the two methods can be used interchangeably. What is the main flaw?",
+      "options": [
+        "r must exceed 0.99 to show interchangeability",
+        "Pearson correlation cannot be used for volumes",
+        "High correlation can coexist with a large constant or proportional bias",
+        "The r² of 0.94 shows 6% of patients are misclassified"
+      ],
+      "answer": 2,
+      "explain": "Correlation measures linear association, not agreement: one method could read 20% higher in every patient and r would remain high. Agreement is shown with a Bland–Altman analysis of bias and limits of agreement. r² is the fraction of variance explained, not a misclassification rate.",
+      "ref": "s5-1-6"
+    },
+    {
+      "id": "PHY06-009",
+      "kind": "calculation",
+      "topic": "Standard error and confidence interval",
+      "stem": "Twenty-five measurements of a lesion's CT number have a mean of 40 HU and a standard deviation of 10 HU. What is the approximate 95% confidence interval for the mean?",
+      "options": [
+        "36 to 44 HU",
+        "30 to 50 HU",
+        "20 to 60 HU",
+        "38 to 42 HU"
+      ],
+      "answer": 0,
+      "explain": "SE = SD/√n = 10/5 = 2 HU, and the 95% CI is about mean ± 1.96 SE = 40 ± 3.9, so 36 to 44 HU. 20–60 and 30–50 use the SD (spread of individuals), not the SE; 38–42 is only ±1 SE (about 68%).",
+      "ref": "s5-1-7"
+    },
+    {
+      "id": "PHY06-010",
+      "kind": "calculation",
+      "topic": "Subtraction noise",
+      "stem": "In digital subtraction angiography, the mask and contrast images each have a noise SD of 5 (arbitrary units). What is the noise SD of the subtracted image?",
+      "options": [
+        "0",
+        "5",
+        "10",
+        "7.1"
+      ],
+      "answer": 3,
+      "explain": "The anatomy cancels but independent noise does not: variances add, so σ = √(5² + 5²) = √50 ≈ 7.1, a √2 increase. Noise does not cancel to 0, and SDs do not add linearly to 10.",
+      "ref": "s5-1-8"
+    },
+    {
+      "id": "PHY06-011",
+      "kind": "concept",
+      "topic": "p-value",
+      "stem": "A study comparing lesion conspicuity with two reconstructions reports p = 0.03. Which interpretation is correct?",
+      "options": [
+        "There is a 3% probability that the null hypothesis is true",
+        "If there were truly no difference, a difference this large would occur about 3% of the time by chance",
+        "The new reconstruction is better in 97% of patients",
+        "The difference is large enough to change clinical practice"
+      ],
+      "answer": 1,
+      "explain": "The p-value is the probability of data at least this extreme assuming the null hypothesis is true. It is not the probability that the null is true, says nothing about the fraction of patients helped, and statistical significance is not clinical importance.",
+      "ref": "s5-2"
+    },
+    {
+      "id": "PHY06-012",
+      "kind": "scenario",
+      "topic": "Type II error and power",
+      "stem": "A 12-patient pilot study finds no significant difference in detection between two protocols, although a later large trial shows a real difference. The pilot result is best described as:",
+      "options": [
+        "A type I error caused by too low a significance level",
+        "A systematic error in measurement",
+        "A type II error from low statistical power",
+        "Proof that the protocols are equivalent"
+      ],
+      "answer": 2,
+      "explain": "Missing a real difference is a type II (false-negative) error, whose probability β rises when power (1 − β) is low, as in small samples. A type I error is a false positive. Failing to find a difference never proves equivalence.",
+      "ref": "s5-2"
+    },
+    {
+      "id": "PHY06-013",
+      "kind": "scenario",
+      "topic": "Choosing a statistical test",
+      "stem": "Image noise (HU) is measured in the liver of the same 30 patients on two reconstructions of each scan: filtered back-projection and iterative. The values are roughly normal. Which test is most appropriate?",
+      "options": [
+        "Paired t-test",
+        "Unpaired (two-sample) t-test",
+        "Chi-square test",
+        "Pearson correlation"
+      ],
+      "answer": 0,
+      "explain": "Each patient contributes both measurements, so the comparison is paired; with roughly normal continuous data the paired t-test fits. An unpaired test ignores the pairing and loses power, chi-square is for categorical counts, and correlation does not test for a difference.",
+      "ref": "s5-2"
+    },
+    {
+      "id": "PHY06-014",
+      "kind": "calculation",
+      "topic": "Spatial frequency",
+      "stem": "A bar-pattern group has lead bars 0.25 mm wide separated by 0.25 mm gaps. What spatial frequency does it represent?",
+      "options": [
+        "0.5 lp/mm",
+        "1 lp/mm",
+        "4 lp/mm",
+        "2 lp/mm"
+      ],
+      "answer": 3,
+      "explain": "One line pair is a bar plus a gap, 0.5 mm, so f = 1/0.5 mm = 2 lp/mm. 4 lp/mm comes from counting only the bar width as the period.",
+      "ref": "s5-3-1-2"
+    },
+    {
+      "id": "PHY06-015",
+      "kind": "calculation",
+      "topic": "MTF cascade",
+      "stem": "At 2 lp/mm the focal spot of a radiographic system has an MTF of 0.7 and the detector an MTF of 0.4. What is the system MTF at 2 lp/mm (ignoring other sources of blur)?",
+      "options": [
+        "0.55",
+        "0.40",
+        "0.28",
+        "1.10"
+      ],
+      "answer": 2,
+      "explain": "System MTF is the product of the component MTFs at each frequency: 0.7 × 0.4 = 0.28. It is lower than the worst component, not equal to it, and MTFs are neither averaged nor added.",
+      "ref": "s5-3-3-3"
+    },
+    {
+      "id": "PHY06-016",
+      "kind": "concept",
+      "topic": "LSF and MTF",
+      "stem": "Detector A has a narrower line spread function (smaller FWHM) than detector B. Compared with B, A's MTF curve will:",
+      "options": [
+        "Fall to 10% at a lower spatial frequency",
+        "Remain higher out to higher spatial frequencies",
+        "Start at a value above 1 at zero frequency",
+        "Be identical, because MTF depends only on dose"
+      ],
+      "answer": 1,
+      "explain": "The MTF is the Fourier transform of the LSF; narrow in space means wide in frequency, so A transfers contrast to higher frequencies and has better limiting resolution. Every MTF is normalized to 1 at zero frequency, and dose does not change it.",
+      "ref": "s5-3-3-3"
+    },
+    {
+      "id": "PHY06-017",
+      "kind": "calculation",
+      "topic": "FWHM in quadrature",
+      "stem": "A gamma camera has an intrinsic resolution of 3 mm FWHM. At the depth of interest the collimator resolution is 4 mm FWHM. What is the approximate system resolution?",
+      "options": [
+        "5 mm",
+        "4 mm",
+        "3.5 mm",
+        "7 mm"
+      ],
+      "answer": 0,
+      "explain": "Independent blurs combine in quadrature: √(3² + 4²) = √25 = 5 mm. Adding linearly (7 mm) overestimates, and the system can never be sharper than its worst component (4 mm).",
+      "ref": "s5-3-3-2"
+    },
+    {
+      "id": "PHY06-018",
+      "kind": "pitfall",
+      "topic": "Display contrast and CNR",
+      "stem": "A radiologist narrows the CT window width from 400 HU to 100 HU to look for a subtle liver lesion. What happens to the lesion's contrast-to-noise ratio?",
+      "options": [
+        "It increases fourfold",
+        "It increases twofold",
+        "It falls fourfold",
+        "It is unchanged"
+      ],
+      "answer": 3,
+      "explain": "Narrowing the window makes the lesion's HU difference four times more visible, but the noise is stretched by the same factor, so CNR is unchanged. Only acquisition or noise-reducing processing changes CNR.",
+      "ref": "s5-3-2"
+    },
+    {
+      "id": "PHY06-019",
+      "kind": "calculation",
+      "topic": "Quantum mottle",
+      "stem": "An abdominal CT protocol at 200 mAs gives image noise of 12 HU. Keeping everything else constant, what tube current–time product gives 6 HU?",
+      "options": [
+        "282 mAs",
+        "400 mAs",
+        "800 mAs",
+        "600 mAs"
+      ],
+      "answer": 2,
+      "explain": "Quantum noise is proportional to 1/√mAs, so halving noise requires four times the photons: 4 × 200 = 800 mAs, and four times the dose. Doubling mAs (400) only lowers noise by √2, to about 8.5 HU.",
+      "ref": "s5-3-4-mottle"
+    },
+    {
+      "id": "PHY06-020",
+      "kind": "scenario",
+      "topic": "Dynamic range and dose creep",
+      "stem": "Over two years, chest radiographs on a flat-panel system have become steadily less noisy, and no images have been rejected for exposure. The most likely explanation is:",
+      "options": [
+        "The detector's DQE has improved with age",
+        "Techniques have drifted upward, hidden by the detector's wide dynamic range",
+        "The narrow latitude of the detector has forced correct exposures",
+        "Electronic noise has fallen as the panel warmed"
+      ],
+      "answer": 1,
+      "explain": "Digital detectors respond linearly over a wide range, so an overexposed image looks better (less noise) instead of too dark: dose creep. Exposure indicators are needed to catch it. Detectors do not improve with age, and wide, not narrow, latitude hides the problem.",
+      "ref": "s5-3-5"
+    },
+    {
+      "id": "PHY06-021",
+      "kind": "calculation",
+      "topic": "CNR",
+      "stem": "A liver lesion enhances 20 HU less than surrounding liver. Image noise is 16 HU at 100 mAs. If the mAs is raised to 400 with nothing else changed, what is the new CNR?",
+      "options": [
+        "1.25",
+        "1.8",
+        "5.0",
+        "2.5"
+      ],
+      "answer": 3,
+      "explain": "Four times the mAs halves the noise to 8 HU while the 20 HU contrast is unchanged, so CNR rises from 20/16 = 1.25 to 20/8 = 2.5. CNR scales with √dose, not with dose (5.0); 1.8 applies only the √2 gain of a single doubling.",
+      "ref": "s5-3-6-snr"
+    },
+    {
+      "id": "PHY06-022",
+      "kind": "calculation",
+      "topic": "DQE",
+      "stem": "At the spatial frequencies of interest, detector A has a DQE of 0.6 and detector B a DQE of 0.2. To match the SNR of detector A, detector B needs approximately:",
+      "options": [
+        "3 times the dose",
+        "1.7 times the dose",
+        "The same dose",
+        "9 times the dose"
+      ],
+      "answer": 0,
+      "explain": "For a fixed output SNR the required dose is inversely proportional to DQE (DQE = SNR²out/SNR²in), so B needs 0.6/0.2 = 3 times the dose. 1.7 is √3 and 9 is 3², both misapplying the square.",
+      "ref": "s5-3-6-dqe"
+    },
+    {
+      "id": "PHY06-023",
+      "kind": "calculation",
+      "topic": "Ultrasound frame rate",
+      "stem": "An ultrasound image is made to a depth of 15 cm with 128 scan lines and two transmit focal zones. Taking the speed of sound as 1540 m/s, what is the maximum frame rate?",
+      "options": [
+        "About 10 frames/s",
+        "About 20 frames/s",
+        "About 40 frames/s",
+        "About 80 frames/s"
+      ],
+      "answer": 1,
+      "explain": "Each pulse needs 2 × 0.15 m ÷ 1540 m/s ≈ 195 µs, so about 5,130 pulses per second. One frame needs 128 lines × 2 focal zones = 256 pulses, giving about 20 frames/s. With one focal zone it would be about 40 frames/s.",
+      "ref": "s5-3-7"
+    },
+    {
+      "id": "PHY06-024",
+      "kind": "scenario",
+      "topic": "Temporal resolution",
+      "stem": "During pulsed fluoroscopy of a beating heart, the moving catheter tip looks blurred in each frame. Which change most directly reduces this motion blur?",
+      "options": [
+        "Increasing the pulse rate from 7.5 to 15 pulses/s",
+        "Increasing recursive frame averaging",
+        "Shortening the duration of each x-ray pulse",
+        "Switching to a larger field of view"
+      ],
+      "answer": 2,
+      "explain": "Blur within a frame is set by how long each frame integrates signal, here the pulse width. A higher pulse rate samples motion more often but does not shorten each frame; frame averaging adds lag, a temporal blur.",
+      "ref": "s5-3-7"
+    }
+  ]
+}

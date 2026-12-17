@@ -1,0 +1,89 @@
+{
+  "slot": "US01",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 45-year-old woman presents with postprandial right upper quadrant pain. Sagittal ultrasound of the gallbladder is shown. What do the thin white arrows indicate?",
+      "image": { "src": "3214508/JETS-4-501-g003.webp", "crop": [0.05, 0.06, 1, 0.95], "alt": "Sagittal grayscale ultrasound of the right upper quadrant" },
+      "options": ["Posterior acoustic shadowing", "Posterior acoustic enhancement", "Reverberation artifact", "Mirror image artifact", "Side lobe artifact"],
+      "answer": 0,
+      "explain": "The thin arrows mark a dark band extending deep to an echogenic focus at the gallbladder neck: posterior acoustic shadowing from a gallstone, which reflects or absorbs nearly all of the beam so no echoes return from behind it. Posterior acoustic enhancement is the opposite, a bright band deep to a fluid-filled structure (here, behind the gallbladder lumen between the black arrowheads) because fluid attenuates less than the adjacent tissue.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 50-year-old man has a right upper quadrant ultrasound for abnormal liver tests. A coronal image through the liver dome with a curvilinear probe is shown. What do the black arrowheads most likely represent?",
+      "image": { "src": "3214508/JETS-4-501-g004.webp", "crop": [0.04, 0.04, 1, 0.95], "alt": "Coronal grayscale ultrasound of the liver and right hemidiaphragm" },
+      "options": ["Mirror image artifact of a hepatic lesion", "Right lower lobe pulmonary mass", "Right pleural effusion", "Subphrenic abscess", "Reverberation artifact from the pleura"],
+      "answer": 0,
+      "explain": "The diaphragm is a strong, curved reflector: echoes from a liver lesion (white arrowheads) bounce off it and the machine places a duplicate copy on the far side, apparently above the diaphragm in the lung base. The duplicate is a mirror image artifact and is typically fainter, more blurred and distorted than the real lesion because of the longer path. A true lung mass would not be imaged through aerated lung and would not mirror the hepatic lesion's shape and position across the diaphragm.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 30-year-old man undergoes point-of-care lung ultrasound with a linear probe in an intercostal space. What do the thin white arrows indicate?",
+      "image": { "src": "3214508/JETS-4-501-g005.webp", "crop": [0.25, 0.03, 0.75, 0.93], "alt": "Grayscale ultrasound of the anterior chest wall with a linear probe" },
+      "options": ["Reverberation of the pleural line", "Comet-tail artifact", "Acoustic shadowing from a rib", "Mirror image of the chest wall", "Pleural effusion layering"],
+      "answer": 0,
+      "explain": "The thin arrows point to horizontal bright lines parallel to the pleural line, repeated at equal intervals and fading with depth: reverberation, produced as sound bounces back and forth between the transducer and the highly reflective pleura. Each echo round trip takes the same time, so the copies appear at multiples of the pleural depth. A comet-tail artifact is also a reverberation phenomenon but forms a short vertical bright trail beneath a tiny strong reflector (arrowhead), not repeated horizontal lines.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "The schematic shows a transducer with a small flat footprint that fans its scan lines out from a narrow point at the skin. For which application is this transducer design best suited?",
+      "image": { "src": "3214508/JETS-4-501-g002.webp", "crop": [0.64, 0.12, 1, 0.92], "alt": "Schematic of a transducer footprint and its scan lines" },
+      "options": ["Cardiac imaging through an intercostal window", "Superficial thyroid imaging", "Evaluation of a superficial soft tissue mass", "Transvaginal imaging of the uterus", "Assessment of the testes"],
+      "answer": 0,
+      "explain": "This is a sector (phased-array) transducer: a small footprint whose beam fans out with depth, so it fits between the ribs while still covering a wide field deep to the chest wall, ideal for cardiac and thoracic imaging. Thyroid, testicular and superficial soft tissue imaging use a high-frequency linear array, whose parallel scan lines give a rectangular image with excellent resolution but limited depth.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 38-year-old woman with a BMI of 44 needs an ultrasound of the kidneys. With a 12 MHz linear probe the kidneys are not seen in the far field. What is the best adjustment?",
+      "options": ["Switch to a lower-frequency curvilinear transducer", "Switch to a higher-frequency linear transducer", "Decrease the overall gain", "Move the focal zone to the near field", "Use the same probe with a smaller sector width"],
+      "answer": 0,
+      "explain": "Attenuation increases with frequency and with distance, so a high-frequency probe gives excellent resolution but poor penetration. Deep structures and large patients need a lower-frequency (curvilinear) transducer, accepting some loss of resolution. A higher-frequency probe would make the penetration problem worse.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "During a liver ultrasound, the near field looks appropriately bright, but the liver becomes progressively darker toward the deep portion of the image although the parenchyma is homogeneous. Which control is designed to correct this?",
+      "options": ["Time gain compensation", "Transducer frequency", "Focal zone position", "Image depth", "Color Doppler scale"],
+      "answer": 0,
+      "explain": "Echoes from deeper tissue return weaker because of attenuation. Time gain compensation amplifies late-returning echoes more than early ones, so equally reflective tissue is displayed with the same brightness regardless of depth. Overall gain brightens the whole image uniformly and would overexpose the near field rather than fix the depth-dependent fall-off.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 24-year-old woman with abdominal trauma has a FAST examination. The pelvic view is obtained through a full urinary bladder and the area behind the bladder looks very bright. What is the main risk, and how should it be addressed?",
+      "options": ["A small fluid collection may be obscured; lower the far-field gain", "A bladder stone may be missed; raise the overall gain", "Bowel gas may mimic fluid; switch to a linear probe", "A mirror artifact may mimic fluid; empty the bladder first", "Reverberation may mimic a hematoma; increase the frequency"],
+      "answer": 0,
+      "explain": "Fluid attenuates less than soft tissue, so the region deep to the bladder receives more sound and shows posterior acoustic enhancement. That brightness can wash out a small anechoic collection in the rectouterine pouch, so the gain behind the bladder should be reduced. Increasing gain would make the problem worse, and the full bladder is actually the acoustic window that makes the pelvic view possible.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "On transverse ultrasound of a normal kidney, thin dark lines extend deep to the curved lateral margins of the kidney, with no echogenic focus at their origin. Which artifact is this?",
+      "options": ["Edge (refraction) artifact", "Shadowing from a renal calculus", "Mirror image artifact", "Reverberation artifact", "Posterior acoustic enhancement"],
+      "answer": 0,
+      "explain": "When the beam strikes the curved edge of a rounded structure it is refracted, leaving a narrow shadow at the margin with no causative reflector: an edge (refraction) artifact. It changes or vanishes when the insonation angle changes, unlike shadowing from a true stone, which arises from an echogenic focus and persists in every plane.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "An emergency physician wants to measure the motion of a cardiac valve leaflet over time by displaying a single scan line against time. Which ultrasound mode is this?",
+      "options": ["M-mode", "B-mode", "Color Doppler", "Pulsed-wave spectral Doppler", "Harmonic imaging"],
+      "answer": 0,
+      "explain": "Motion (M) mode samples a single line of the image repeatedly and plots depth against time, which is ideal for showing movement of a structure along that line. B-mode is the standard two-dimensional grayscale image built from pulsed (interrupted) emission. Doppler modes display blood flow velocity rather than structural position over time.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "The speed of sound in soft tissue is essentially constant. If a sonographer switches from a 5 MHz transducer to a 10 MHz transducer, what happens to the wavelength in that tissue?",
+      "options": ["It halves", "It doubles", "It stays the same", "It quadruples", "It decreases to one quarter"],
+      "answer": 0,
+      "explain": "Propagation speed equals frequency multiplied by wavelength. With speed fixed by the tissue, doubling the frequency halves the wavelength. The shorter wavelength is why higher frequencies give better axial resolution, at the cost of greater attenuation and less penetration.",
+      "ref": "s1"
+    }
+  ]
+}

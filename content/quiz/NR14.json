@@ -1,0 +1,91 @@
+{
+  "slot": "NR14",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 65-year-old immunocompetent woman has long-standing sinus symptoms, headaches, and facial discomfort. Axial contrast-enhanced CT of the face is shown. What is the most likely diagnosis?",
+      "image": { "src": "4926542/JCIS-6-23-g005.webp", "crop": [0, 0, 0.333, 1], "alt": "Axial contrast-enhanced CT of the paranasal sinuses, soft tissue window" },
+      "options": ["Fungus ball (mycetoma)", "Allergic fungal sinusitis", "Acute invasive fungal sinusitis", "Inverted papilloma", "Antrochoanal polyp"],
+      "answer": 0,
+      "explain": "A single opacified maxillary sinus containing a hyperattenuating mass with metal-dense punctate calcifications (fungal waste products), with thickened sclerotic walls from reactive osteitis, is the classic fungus ball. It typically affects the maxillary sinus of older immunocompetent women, and on MRI it is dark on both T1 and T2 because it contains little water. Allergic fungal sinusitis is usually bilateral, involves multiple sinuses, and expands them, rather than affecting a single sinus.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 11-year-old boy with asthma and allergic rhinitis has rhinorrhea and 2 months of left eye swelling. Axial non-contrast CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4926542/JCIS-6-23-g006.webp", "crop": [0, 0, 0.497, 0.51], "alt": "Axial non-contrast CT of the paranasal sinuses" },
+      "options": ["Allergic fungal sinusitis", "Fungus ball (mycetoma)", "Acute invasive fungal sinusitis", "Juvenile nasopharyngeal angiofibroma", "Sinonasal rhabdomyosarcoma"],
+      "answer": 0,
+      "explain": "Expanded, remodeled ethmoid and sphenoid sinuses filled with heterogeneous hyperdense material in an atopic, immunocompetent child are typical of allergic fungal sinusitis, the most common form of fungal sinusitis. The hyperdensity reflects allergic mucin, and the expansion can cause proptosis or telecanthus and mimic a tumor. A juvenile angiofibroma arises at the sphenopalatine foramen and enhances avidly, and acute invasive disease occurs in immunocompromised hosts and does not cause slow sinus expansion.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 41-year-old man with poorly controlled diabetes has chronic sinusitis, right eye swelling, decreased vision, and facial numbness. Axial fat-suppressed T1 post-contrast MRI is shown. What does the arrowhead indicate?",
+      "image": { "src": "4926542/JCIS-6-23-g010.webp", "crop": [0.505, 0, 1, 0.51], "alt": "Axial fat-suppressed T1-weighted post-contrast MRI of the orbits" },
+      "options": ["Spread of infection through the orbital apex to the cavernous sinus", "Normal venous enhancement of the cavernous sinus", "Optic nerve sheath meningioma", "Petrous apex cholesterol granuloma", "Pituitary macroadenoma"],
+      "answer": 0,
+      "explain": "In a diabetic patient with sinus disease, orbital inflammation, and facial numbness, abnormal enhancement and soft tissue extending from the orbital apex into the ipsilateral cavernous sinus indicates invasive fungal spread. MRI is superior to CT for showing extension to the orbital apex, cavernous sinus, and brain, which is why it is obtained whenever invasive disease is suspected. Asymmetry with the opposite side and the continuity with the inflamed orbit distinguish this from normal cavernous sinus enhancement.",
+      "ref": "s6"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 63-year-old woman with uncontrolled type 2 diabetes and rhino-orbital fungal sinusitis develops new left face and arm weakness. Axial diffusion-weighted MRI of the brain is shown. Click the abnormality.",
+      "image": { "src": "4926542/JCIS-6-23-g009.webp", "crop": [0.715, 0, 1, 1], "alt": "Axial diffusion-weighted MRI of the brain" },
+      "spot": [0.06, 0.33, 0.5, 0.92],
+      "explain": "There is restricted diffusion in the right middle cerebral artery territory, an acute infarct. Angioinvasive fungi (especially Mucorales in diabetics) spread from the sinuses to the cavernous sinus and invade the internal carotid artery, causing thrombosis and stroke. Always look for loss of the ICA flow void and enhancement around the cavernous carotid when invasive fungal sinusitis is suspected.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old man with acute myelogenous leukemia and neutropenia has headaches, rhinorrhea, and vision loss. Axial fat-suppressed T1 post-contrast MRI is shown. The region marked by the asterisk does not enhance. What does this most likely represent?",
+      "image": { "src": "4926542/JCIS-6-23-g008.webp", "crop": [0, 0.505, 0.497, 1], "alt": "Axial fat-suppressed T1-weighted post-contrast MRI of the orbits and skull base" },
+      "options": ["Devitalized mucosa from angioinvasive infection", "Normally aerated posterior ethmoid cells", "Inspissated secretions in a mucocele", "Fungus ball within the sphenoid sinus", "Hypovascular sinonasal carcinoma"],
+      "answer": 0,
+      "explain": "In acute invasive fungal sinusitis, hyphae invade and thrombose vessels, so the affected mucosa becomes necrotic and fails to enhance. Lack of mucosal enhancement in a neutropenic or diabetic patient is an important warning sign, here accompanied by orbital extension and meningeal enhancement. Noninvasive inflammatory disease, in contrast, shows a brightly enhancing mucosal lining around the secretions.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 63-year-old woman with uncontrolled diabetes has altered mental status, decreased vision, and a history of sinusitis. Coronal fat-suppressed T1 post-contrast MRI is shown. What does the asterisk indicate?",
+      "image": { "src": "4926542/JCIS-6-23-g009.webp", "crop": [0, 0, 0.33, 1], "alt": "Coronal fat-suppressed T1-weighted post-contrast MRI of the orbits" },
+      "options": ["Subperiosteal abscess", "Ethmoid mucocele", "Orbital lymphoma", "Orbital dermoid cyst", "Medial rectus enlargement"],
+      "answer": 0,
+      "explain": "A rim-enhancing fluid collection along the medial orbital wall next to opacified ethmoid air cells, displacing the medial rectus laterally, is a subperiosteal abscess from ethmoid sinusitis with bone erosion. In a diabetic patient with altered mental status, this signals aggressive rhino-orbital-cerebral infection such as mucormycosis. A mucocele expands the ethmoid cells and bows the lamina papyracea, but it lies within the sinus and lacks the inflammatory orbital rim enhancement.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "Invasive fungal rhinosinusitis is subdivided by its clinical course. Chronic invasive disease is defined by a course longer than approximately how long?",
+      "options": ["1 week", "4 weeks", "12 weeks", "1 year"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Chronic invasive (and granulomatous invasive) fungal sinusitis evolves over more than 12 weeks in immunocompetent or mildly immunocompromised patients. Acute invasive fungal sinusitis runs a course of 4 weeks or less in immunocompromised hosts and is the most lethal form. The 4-week figure is the tempting wrong answer because it is the upper limit of the acute form, not the threshold for chronic disease.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old man in diabetic ketoacidosis develops facial pain, periorbital swelling, and ophthalmoplegia. CT shows unilateral ethmoid and maxillary opacification with periantral fat stranding. Which organism group is most likely responsible?",
+      "options": ["Mucorales (Zygomycetes)", "Aspergillus species", "Candida species", "Dematiaceous molds such as Bipolaris", "Cryptococcus neoformans"],
+      "answer": 0,
+      "explain": "Acute invasive fungal sinusitis in a diabetic patient, especially with ketoacidosis, is most often caused by Mucorales (Zygomycetes), which are strongly angioinvasive. Aspergillus is the predominant organism in neutropenic patients, such as those receiving chemotherapy for leukemia. Dematiaceous molds such as Bipolaris and Curvularia are classically linked to allergic fungal sinusitis in atopic immunocompetent patients.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A pathologist is asked whether a patient's fungal sinus disease is invasive or noninvasive. Which finding defines invasive fungal sinusitis?",
+      "options": ["Hyphae within the mucosa, submucosa, bone, or vessels", "Hyperattenuating sinus contents on non-contrast CT", "Expansion and remodeling of several sinuses", "Dense fungal hyphae filling a single sinus", "Eosinophil-rich allergic mucin within the sinus"],
+      "answer": 0,
+      "explain": "Invasive fungal sinusitis is defined by fungal hyphae within the mucosa, submucosa, bone, or blood vessels. A fungus ball and allergic fungal sinusitis both contain abundant fungal material, but it stays in the sinus lumen without tissue invasion. Hyperattenuating contents occur in noninvasive and chronic invasive disease alike, so CT density alone does not separate them.",
+      "ref": "s1"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 24-year-old woman with asthma and nasal polyps has expanded, hyperdense, opacified ethmoid and frontal sinuses on CT. On T2-weighted MRI the sinus contents are nearly signal void and could be mistaken for aerated sinuses. What best explains this signal?",
+      "options": ["Metal ions and protein with little free water", "Acute blood products within the mucin", "Trapped air within the secretions", "Flow voids from a hypervascular mass", "Susceptibility from dental amalgam"],
+      "answer": 0,
+      "explain": "Allergic fungal mucin contains concentrated metal ions (such as iron and manganese) and protein with very little free water, so it is markedly hypointense on T2 and can mimic an aerated sinus. Always correlate with CT, which shows hyperdense material rather than air. After gadolinium only the peripheral inflamed mucosa enhances, and the absence of central enhancement helps separate this from a neoplasm.",
+      "ref": "s3"
+    }
+  ]
+}

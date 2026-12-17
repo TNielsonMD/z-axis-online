@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#374151"/></marker></defs>
+<g font-family="Inter, Helvetica, Arial, sans-serif" fill="#1f2937">
+<!-- beam -->
+<polygon points="262,92 278,92 380,336 160,336" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<!-- tube -->
+<rect x="200" y="28" width="140" height="48" rx="10" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="270" y="57" font-size="14" text-anchor="middle">X-ray tube</text>
+<!-- collimator -->
+<rect x="216" y="84" width="44" height="10" fill="#374151"/><rect x="280" y="84" width="44" height="10" fill="#374151"/>
+<text x="140" y="94" font-size="13" text-anchor="end">Collimator</text>
+<!-- patient -->
+<ellipse cx="270" cy="210" rx="118" ry="42" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="270" y="215" font-size="14" text-anchor="middle">Patient</text>
+<!-- table -->
+<line x1="140" y1="266" x2="400" y2="266" stroke="#374151" stroke-width="2.5"/>
+<text x="140" y="270" font-size="13" text-anchor="end">Table</text>
+<!-- grid -->
+<rect x="150" y="278" width="240" height="14" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<path d="M160 278v14M170 278v14M180 278v14M190 278v14M200 278v14M210 278v14M220 278v14M230 278v14M240 278v14M250 278v14M260 278v14M270 278v14M280 278v14M290 278v14M300 278v14M310 278v14M320 278v14M330 278v14M340 278v14M350 278v14M360 278v14M370 278v14M380 278v14" stroke="#374151" stroke-width="1.5"/>
+<text x="140" y="290" font-size="13" text-anchor="end">Grid</text>
+<!-- chambers -->
+<rect x="176" y="302" width="42" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="249" y="302" width="42" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="322" y="302" width="42" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="140" y="314" font-size="13" text-anchor="end">AEC chambers</text>
+<!-- detector -->
+<rect x="150" y="324" width="240" height="18" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text x="140" y="338" font-size="13" text-anchor="end">Detector</text>
+<text x="197" y="362" font-size="12" text-anchor="middle">left</text>
+<text x="270" y="362" font-size="12" text-anchor="middle">center</text>
+<text x="343" y="362" font-size="12" text-anchor="middle">right</text>
+<!-- signal chain -->
+<rect x="470" y="288" width="200" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="570" y="311" font-size="14" text-anchor="middle" font-weight="bold">Integrator</text>
+<text x="570" y="331" font-size="13" text-anchor="middle">adds charge from chosen cells</text>
+<path d="M364 309 C 420 309, 420 316, 468 316" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="470" y="176" width="200" height="56" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="570" y="200" font-size="14" text-anchor="middle" font-weight="bold">Comparator</text>
+<text x="570" y="220" font-size="13" text-anchor="middle">signal ≥ reference?</text>
+<line x1="570" y1="288" x2="570" y2="234" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="696" y="166" width="168" height="76" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="780" y="188" font-size="13" text-anchor="middle" font-weight="bold">Reference level</text>
+<text x="780" y="206" font-size="12" text-anchor="middle">target detector kerma</text>
+<text x="780" y="222" font-size="12" text-anchor="middle">set for receptor, exam,</text>
+<text x="780" y="237" font-size="12" text-anchor="middle">kV and density step</text>
+<line x1="696" y1="204" x2="672" y2="204" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="470" y="34" width="200" height="56" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="570" y="58" font-size="14" text-anchor="middle" font-weight="bold">Generator</text>
+<text x="570" y="78" font-size="13" text-anchor="middle">ends the exposure</text>
+<line x1="570" y1="176" x2="570" y2="92" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<text x="580" y="138" font-size="13">yes: stop</text>
+<line x1="470" y1="52" x2="342" y2="52" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<text x="406" y="44" font-size="12" text-anchor="middle">kV, mA</text>
+<rect x="696" y="28" width="168" height="68" rx="8" fill="#ffffff" stroke="#374151" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="780" y="52" font-size="13" text-anchor="middle" font-weight="bold">Backup timer</text>
+<text x="780" y="71" font-size="12" text-anchor="middle">≤ 600 mAs or 60 kWs</text>
+<text x="780" y="87" font-size="12" text-anchor="middle">(at ≥ 51 kV; FDA)</text>
+<line x1="696" y1="62" x2="672" y2="62" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<!-- pitfall note -->
+<rect x="24" y="392" width="832" height="88" rx="8" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="40" y="416" font-size="13" font-weight="bold">The chambers only “see” the tissue above the selected cells.</text>
+<text x="40" y="438" font-size="13">Cell under bone, metal or a shield → exposure runs long → overexposed, higher dose (dose creep is invisible on DR).</text>
+<text x="40" y="460" font-size="13">Cell under lung, air or outside the body → exposure ends early → noisy, underexposed image.</text>
+</g>
+</svg>

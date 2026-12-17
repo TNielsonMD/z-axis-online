@@ -1,0 +1,185 @@
+{
+ "slot": "PL36",
+ "questions": [
+  {
+   "id": "PHY17-001",
+   "kind": "calculation",
+   "topic": "Detector pixel size and Nyquist limit",
+   "stem": "A digital mammography unit has an amorphous selenium detector with a 70 µm pixel pitch. What is its Nyquist frequency?",
+   "options": [
+    "3.6 lp/mm",
+    "7.1 lp/mm",
+    "14.3 lp/mm",
+    "11 lp/mm"
+   ],
+   "answer": 1,
+   "explain": "The Nyquist limit is 1/(2 × pixel pitch) = 1/(2 × 0.07 mm) ≈ 7.1 lp/mm. 14.3 lp/mm is 1/pitch, forgetting the factor of 2, and 3.6 lp/mm would correspond to a 140 µm (binned) pixel. 11 lp/mm is in the range MQSA required screen-film systems to resolve, which digital detectors do not reach.",
+   "ref": "s9-1-1-1"
+  },
+  {
+   "id": "PHY17-002",
+   "kind": "concept",
+   "topic": "Why digital mammography outperforms film",
+   "stem": "Digital mammography resolves fewer line pairs per millimeter than screen-film mammography did, yet it performed better in dense breasts in the DMIST trial. What best explains this?",
+   "options": [
+    "Digital detectors use a larger focal spot that reduces quantum noise",
+    "Digital images are acquired with a grid ratio twice that of film systems",
+    "Digital exposures use higher kV, which raises subject contrast in dense tissue",
+    "A wide linear dynamic range, with contrast set later by processing"
+   ],
+   "answer": 3,
+   "explain": "A digital detector responds linearly over a wide range, so both dense and fatty regions are recorded with usable signal, and contrast is set later by processing and window/level; detection is then limited by noise rather than by sharpness. Focal spot size does not set quantum noise, mammography grid ratios did not double, and higher kV lowers rather than raises subject contrast.",
+   "ref": "s9-1-1-1"
+  },
+  {
+   "id": "PHY17-005",
+   "kind": "regulation",
+   "topic": "MQSA and stereotactic biopsy",
+   "stem": "A facility adds an upright stereotactic biopsy stage to an MQSA-certified mammography unit. How do federal MQSA regulations treat the breast radiographs taken during the biopsy?",
+   "options": [
+    "They are excluded from the FDA definition of mammography",
+    "They count toward the interpreting physician's required 960 mammograms",
+    "They must meet the 3.0 mGy MQSA phantom dose limit for each stereo image",
+    "They require a separate FDA certificate for the biopsy stage"
+   ],
+   "answer": 0,
+   "explain": "21 CFR 900.2 excludes breast radiography performed during invasive localization or biopsy procedures from the definition of mammography, so MQSA does not regulate it; the ACR instead runs a separate, voluntary stereotactic breast biopsy accreditation program. The other options wrongly apply MQSA requirements (interpreting-physician volumes, the phantom dose limit, FDA certification) to procedures outside its scope.",
+   "ref": "s9-1-1-2"
+  },
+  {
+   "id": "PHY17-006",
+   "kind": "calculation",
+   "topic": "Focal spot blur in magnification",
+   "stem": "A technologist performs a 2.0× magnification view but forgets to select the small focal spot, leaving the nominal 0.3 mm spot in use. What is the approximate focal-spot blur at the detector?",
+   "options": [
+    "0.1 mm",
+    "0.15 mm",
+    "0.6 mm",
+    "0.3 mm"
+   ],
+   "answer": 3,
+   "explain": "Geometric blur = f × (M − 1) = 0.3 mm × (2.0 − 1) = 0.3 mm, larger than many calcifications, which is why magnification requires the 0.1 mm spot (0.1 × 1.0 = 0.1 mm). 0.6 mm is f × M, and 0.15 mm halves the correct value.",
+   "ref": "s9-1-2-5"
+  },
+  {
+   "id": "PHY17-007",
+   "kind": "calculation",
+   "topic": "Effective sampling in magnification",
+   "stem": "A detector with 70 µm pixels is used for a 1.8× magnification view. What is the effective pixel size referred to the breast?",
+   "options": [
+    "About 39 µm",
+    "70 µm",
+    "About 126 µm",
+    "About 54 µm"
+   ],
+   "answer": 0,
+   "explain": "Magnification enlarges the breast's image on a fixed pixel grid, so each pixel samples 70/1.8 ≈ 39 µm of breast. 126 µm results from multiplying instead of dividing. Finer effective sampling is one reason magnification views show calcification shape better, provided the small focal spot keeps blur down.",
+   "ref": "s9-1-2-5"
+  },
+  {
+   "id": "PHY17-008",
+   "kind": "calculation",
+   "topic": "Scatter and contrast",
+   "stem": "Without a grid, a 6 cm compressed breast has a scatter-to-primary ratio of 0.5. Compared with a scatter-free image, to what fraction is subject contrast reduced?",
+   "options": [
+    "50%",
+    "67%",
+    "80%",
+    "95%"
+   ],
+   "answer": 1,
+   "explain": "Scatter adds uniform signal, multiplying contrast by 1/(1 + SPR) = 1/1.5 ≈ 0.67. 50% would apply if contrast fell by the SPR itself. This loss is why mammography uses a moving low-ratio grid despite its Bucky factor of about 2 to 3.",
+   "ref": "s9-1-2-4"
+  },
+  {
+   "id": "PHY17-010",
+   "kind": "concept",
+   "topic": "Tungsten targets",
+   "stem": "Most current digital mammography and tomosynthesis systems use a tungsten target rather than molybdenum. What is the main reason?",
+   "options": [
+    "Tungsten produces strong characteristic lines at 17–20 keV",
+    "Tungsten targets allow a smaller focal spot than molybdenum",
+    "It gives more bremsstrahlung output and tolerates higher power",
+    "Tungsten removes the need for any added filtration"
+   ],
+   "answer": 2,
+   "explain": "Bremsstrahlung yield rises with Z, and tungsten withstands high power, so exposures are shorter; the filter (Rh, Ag or Al) then shapes the spectrum. Tungsten has no useful K lines at mammographic kV because its K-edge is 69.5 keV, and its 8–11 keV L lines are absorbed by the filter, so added filtration is still essential. Focal spot size is set by tube design, not by the target metal.",
+   "ref": "s9-1-2-1"
+  },
+  {
+   "id": "PHY17-012",
+   "kind": "pitfall",
+   "topic": "Mismatched target and filter",
+   "stem": "Why would a rhodium target never be paired with a molybdenum filter?",
+   "options": [
+    "The Mo K-edge (20.0 keV) lies below the Rh characteristic lines (20.2 and 22.7 keV), so the filter would absorb them",
+    "Molybdenum melts at the temperatures reached by rhodium anodes",
+    "The Mo filter would harden the beam beyond what any breast needs",
+    "Rhodium characteristic x-rays are too soft to penetrate a Mo filter of any thickness"
+   ],
+   "answer": 0,
+   "explain": "A filter absorbs strongly just above its K-edge. The Rh lines (20.2 and 22.7 keV) sit above the Mo edge (20.0 keV), so a Mo filter would remove exactly the photons the Rh target is chosen for. Paired filters therefore have an edge equal to or above the target's lines (Rh/Rh, Mo/Rh). A Mo filter caps the spectrum at 20 keV, so it would soften rather than harden the useful beam, and the filter is not heated by the anode.",
+   "ref": "s9-1-2-2"
+  },
+  {
+   "id": "PHY17-018",
+   "kind": "regulation",
+   "topic": "Compression force",
+   "stem": "During the semiannual compression test, the power-driven compression of a unit reaches 230 N (about 52 lb) before stopping. How should this be judged against FDA requirements?",
+   "options": [
+    "Acceptable, because the only requirement is at least 111 N",
+    "Acceptable, because the limit applies only to manual fine adjustment",
+    "Failing, because the force must not exceed 111 N",
+    "Failing, because the power-drive maximum must be between 111 and 200 N"
+   ],
+   "answer": 3,
+   "explain": "MQSA requires a compression force of at least 111 N (25 lb), with the maximum force of the initial power drive between 111 and 200 N (25–45 lb). 230 N exceeds the power-drive maximum. 111 N is the minimum, not a ceiling, and the limit applies to the power drive, not to fine adjustment.",
+   "ref": "s9-1-2-3"
+  },
+  {
+   "id": "PHY17-019",
+   "kind": "calculation",
+   "topic": "Collimation limits",
+   "stem": "At an SID of 65 cm, a physicist finds that the x-ray field extends 1.8 cm beyond the lateral edge of the image receptor. Does this meet FDA requirements?",
+   "options": [
+    "Yes, because the limit is 2% of the field width",
+    "No, because the limit is 2% of SID, which is 1.3 cm",
+    "Yes, because the limit applies only at the chest-wall edge",
+    "No, because the field may never extend beyond any receptor edge"
+   ],
+   "answer": 1,
+   "explain": "The x-ray field may not extend beyond any edge of the receptor by more than 2% of SID: 0.02 × 65 cm = 1.3 cm, so 1.8 cm fails. The limit is referenced to SID, not field width, and it applies to every edge; at the chest wall the field must additionally reach the receptor edge.",
+   "ref": "s9-1-2-7"
+  },
+  {
+   "id": "PHY17-020",
+   "kind": "scenario",
+   "topic": "AEC and implants",
+   "stem": "A woman with silicone implants has implant-included CC and MLO views. How should the exposure be set for these views?",
+   "options": [
+    "Fully automatic AEC, which identifies the implant and ignores it",
+    "Fully automatic AEC with the grid removed",
+    "The magnification stand with the small focal spot",
+    "A manual or implant-specific technique set by the technologist"
+   ],
+   "answer": 3,
+   "explain": "The AEC sees the implant as the most attenuating region and drives the exposure up, giving excessive dose and a poorly exposed breast. Implant-included views therefore use a manual or implant-specific technique. Removing the grid or using magnification does not address the problem.",
+   "ref": "s9-1-2-6"
+  },
+  {
+   "id": "PHY17-024",
+   "kind": "concept",
+   "topic": "Amorphous selenium detector",
+   "stem": "Why does a 200 µm amorphous selenium layer absorb about 98% of 20 keV photons?",
+   "options": [
+    "Selenium's K-edge (12.7 keV) lies just below the mammographic band, so photoelectric absorption is high there",
+    "Selenium converts x-rays to light, which is then trapped in columnar crystals",
+    "The high bias voltage across selenium increases its attenuation coefficient",
+    "Selenium has a higher atomic number than cesium and iodine"
+   ],
+   "answer": 0,
+   "explain": "Just above a K-edge photoelectric absorption is strong; selenium's edge at 12.7 keV sits just below mammographic energies, so a thin layer stops nearly all 20 keV photons (and about 75% at 30 keV). Light conversion in columnar crystals describes CsI:Tl detectors, and the bias voltage collects the charge without changing attenuation. Cesium and iodine have higher atomic numbers than selenium, so the last option is false.",
+   "ref": "s9-1-2-8"
+  }
+ ]
+}

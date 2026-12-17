@@ -1,0 +1,104 @@
+{
+  "slot": "IR09",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 78-year-old woman has right upper quadrant pain and tenderness with a positive Murphy sign, fever, and leukocytosis. Right upper quadrant ultrasound is shown. How is the diagnosis classified under the Tokyo Guidelines 2018 (TG-18)?",
+      "image": { "src": "11631362/10-1055-s-0044-1791724-i001577-3.webp", "crop": [0, 0, 0.196, 1], "alt": "Ultrasound of the right upper quadrant" },
+      "options": ["Definite acute cholecystitis", "Suspected acute cholecystitis", "Unconfirmed until a HIDA scan is done", "Acute cholangitis", "Uncomplicated biliary colic"],
+      "answer": 0,
+      "explain": "TG-18 uses three groups of criteria: local inflammation (Murphy sign, RUQ pain or tenderness), systemic inflammation (fever, raised CRP, leukocytosis), and imaging findings (gallbladder distention, wall thickening, pericholecystic edema). One finding from each of the first two groups makes the diagnosis suspected. Adding a characteristic imaging finding, here wall thickening with layering sludge in a distended gallbladder, makes it definite. A HIDA scan is optional when ultrasound is equivocal and is not required.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-association",
+      "stem": "An 82-year-old man with grade 3 acute calculous cholecystitis undergoes CT-guided percutaneous cholecystostomy using the needle route shown (arrow). Compared with the alternative access route, what is the main theoretical advantage of this route?",
+      "image": { "src": "11631362/10-1055-s-0044-1791724-i001577-2.webp", "crop": [0.338, 0, 0.666, 1], "alt": "Axial non-contrast CT of the upper abdomen during needle placement" },
+      "options": ["Lower risk of bile leakage", "Lower risk of hemorrhage", "Lower risk of pleural injury", "Preferred when there are multiple hepatic cysts", "Avoids traversing the liver"],
+      "answer": 0,
+      "explain": "The needle passes through liver parenchyma into the gallbladder: a transhepatic route. It is usually favored because the liver tamponades the tract, which theoretically lowers the risk of bile leak, gives the catheter more stability, and lets the tract mature faster. The trade-off is a higher risk of bleeding and pleural injury. The transperitoneal route carries less bleeding risk, so a lower hemorrhage risk is not an advantage of the route shown. Studies have not shown a significant difference in complications between the two routes.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "An 88-year-old woman is referred for percutaneous cholecystostomy. Non-contrast CT before the procedure is shown. What does the arrow indicate?",
+      "image": { "src": "11631362/10-1055-s-0044-1791724-i001577-1.webp", "crop": [0, 0, 0.328, 1], "alt": "Axial non-contrast CT of the upper abdomen" },
+      "options": ["Large laminated gallstone filling the lumen", "Porcelain gallbladder wall calcification", "Gas in the gallbladder lumen", "Hepatic hydatid cyst", "Gallbladder carcinoma"],
+      "answer": 0,
+      "explain": "A large gallstone with concentric layers fills most of the gallbladder lumen. Reviewing the pre-procedure imaging matters because a lumen packed with stones may leave too little room to coil a drain, which can make the procedure difficult or prevent it. In this case a catheter could still be placed beyond the stone. Porcelain gallbladder calcifies the wall itself rather than filling the lumen, and gas would appear black.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 84-year-old man has definite acute cholecystitis with a WBC count of 19,000/µL, 4 days of symptoms, and a palpable tender right upper quadrant mass. Which additional finding would make his cholecystitis grade 3 (severe) under TG-18?",
+      "options": ["Oliguria with creatinine 2.4 mg/dL", "WBC count rising to 23,000/µL", "Gangrenous cholecystitis on CT", "Symptoms lasting 6 days", "Pericholecystic abscess on CT"],
+      "answer": 0,
+      "explain": "Grade 3 is defined by dysfunction of at least one organ system: hypotension needing vasopressors, reduced consciousness, PaO2/FiO2 below 300, oliguria or creatinine above 2.0 mg/dL, coagulopathy, or thrombocytopenia below 100,000/µL. Leukocytosis above 18,000/µL, symptoms longer than 72 hours, a palpable mass, and marked local inflammation such as gangrene or abscess define grade 2, however severe they look.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 60-year-old otherwise healthy man has grade 2 acute calculous cholecystitis and is a good operative candidate. The surgical team asks IR whether a cholecystostomy tube would be the better first treatment. What is the most appropriate management?",
+      "options": ["Laparoscopic cholecystectomy", "Percutaneous cholecystostomy", "Single percutaneous gallbladder aspiration", "Endoscopic cystic duct stenting", "Antibiotics alone and discharge"],
+      "answer": 0,
+      "explain": "Cholecystostomy is mainly for patients with grade 2 to 3 cholecystitis who are poor surgical candidates. In patients who can tolerate surgery, randomized evidence (the CHOCOLATE trial) showed fewer major complications with laparoscopic cholecystectomy than with percutaneous drainage. A tube in a good surgical candidate only delays definitive treatment and adds reinterventions.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 46-year-old man in the burn ICU on total parenteral nutrition develops fever and septic shock requiring vasopressors. Ultrasound shows a distended gallbladder with wall thickening, sludge, and pericholecystic fluid, and no gallstones. What is the most appropriate next step?",
+      "options": ["Percutaneous cholecystostomy", "Emergent open cholecystectomy", "ERCP with sphincterotomy", "HIDA scan and observation", "Antibiotics and repeat ultrasound in 1 week"],
+      "answer": 0,
+      "explain": "This is acute acalculous cholecystitis, caused by bile stasis and ischemia in critically ill patients; risk factors include trauma, surgery, shock, burns, sepsis, ICU stay, TPN, and fasting. A patient in shock is a poor surgical candidate, and percutaneous cholecystostomy decompresses the gallbladder quickly and can be done at the bedside under ultrasound. ERCP does not address an obstructed cystic duct or the gallbladder itself.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "An 81-year-old woman with grade 3 acute cholecystitis is scheduled for transhepatic percutaneous cholecystostomy. Her platelet count is 38,000/µL and INR is 1.4. What is the most appropriate step before the procedure?",
+      "options": ["Transfuse platelets to at least 50,000/µL", "Give vitamin K until the INR falls below 1.0", "Proceed without correction", "Cancel, because coagulopathy is an absolute contraindication", "Give fresh frozen plasma only"],
+      "answer": 0,
+      "explain": "Coagulopathy is the most common relative contraindication; PC has no absolute contraindications. SIR periprocedural guidance for biliary interventions targets platelets of at least 50,000/µL and an INR of 1.8 or less. Her INR is acceptable, so plasma or vitamin K adds nothing, but her platelets should be transfused before the needle crosses the liver.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 74-year-old woman with autosomal dominant polycystic kidney disease has numerous large hepatic cysts and needs percutaneous cholecystostomy for acute cholecystitis. Which access route is preferred?",
+      "options": ["Transperitoneal", "Transhepatic", "Transhepatic after aspirating the intervening cyst", "Posterior translumbar"],
+      "answer": 0,
+      "explain": "The transhepatic route is usually favored, but the transperitoneal route is preferred when multiple hepatic lesions or cysts lie in the path. Going directly into the gallbladder fundus avoids crossing them. Transperitoneal access has a theoretically higher risk of bowel injury and bile leak but a lower bleeding risk, and overall complication rates do not differ significantly between the routes.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "Six weeks after percutaneous cholecystostomy, a 90-year-old man with severe heart failure remains a poor candidate for cholecystectomy, and a cholecystogram shows a persistently occluded cystic duct. What is the recommended catheter plan?",
+      "options": ["Routine catheter exchange about every 3 months", "Remove the catheter now", "Exchange the catheter weekly", "Leave the catheter until it malfunctions", "Exchange the catheter once a year"],
+      "answer": 0,
+      "explain": "If the cystic duct stays occluded and the patient cannot have surgery, the gallbladder cannot drain internally, and removing the tube risks recurrent cholecystitis. Long-term drainage is needed, and SIR recommends routine catheter exchange about every 3 months. Internalization across the cystic duct or cystic duct stenting can be considered as alternatives.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 79-year-old woman had a percutaneous cholecystostomy for acute cholecystitis 5 weeks ago. She is now afebrile, eating normally, and her laboratory values have normalized. Before the catheter is removed, what is the most appropriate step?",
+      "options": ["Cholecystogram through the catheter", "Plain abdominal radiograph", "Right upper quadrant ultrasound", "Upsizing the catheter to 14 Fr", "Remove it without further evaluation"],
+      "answer": 0,
+      "explain": "A cholecystogram, with contrast injected through the tube, shows the catheter position and tract maturity and, most importantly, whether the cystic duct is patent. Tube removal is reasonable when the patient tolerates a diet, has improved clinically, has a mature tract, and has a patent cystic duct. Ultrasound and plain films cannot show cystic duct patency, and removing the tube with an occluded duct invites recurrence.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 6-week-old infant has persistent conjugated hyperbilirubinemia and pale stools. IR performs a percutaneous cholecystocholangiogram, and injected contrast fills the common bile duct and drains into the duodenum. Which diagnosis is this study primarily used to exclude?",
+      "options": ["Biliary atresia", "Choledochal cyst", "Caroli disease", "Hypertrophic pyloric stenosis", "Annular pancreas"],
+      "answer": 0,
+      "explain": "Percutaneous cholecystocholangiography is a less invasive alternative to operative cholangiography in the workup of neonatal cholestasis. If contrast opacifies a patent extrahepatic duct and flows into the duodenum, biliary atresia is excluded. A choledochal cyst would show focal ductal dilatation, which the question does not describe.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 70-year-old man who is not receiving antibiotics is scheduled for percutaneous cholecystostomy to gain transcholecystic access for biliary drainage. How should antibiotics be handled?",
+      "options": ["Give prophylactic antibiotics before the procedure", "Give none, because it is a clean procedure", "Give antibiotics only if the bile looks purulent", "Wait for the bile culture before starting antibiotics", "Give antibiotics only if he becomes febrile"],
+      "answer": 0,
+      "explain": "Percutaneous cholecystostomy enters the biliary tract and is classed as a contaminated procedure, so patients not already on antibiotics should receive periprocedural prophylaxis. Manipulating infected bile can cause bacteremia and sepsis, which is the most common major complication. Waiting for purulent bile or a positive culture leaves the patient unprotected during the procedure itself.",
+      "ref": "s5"
+    }
+  ]
+}

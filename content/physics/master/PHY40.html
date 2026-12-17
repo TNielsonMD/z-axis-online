@@ -1,0 +1,227 @@
+<section><h2 id="s14-4">14.4 Safety, Quality Management and Regulatory Issues</h2>
+<p>This chapter covers the instruments that measure radioactivity, therapeutic radiopharmaceuticals and their rules, counting statistics, and the quality control that keeps cameras and PET scanners quantitative. Protection, release basics, effective half-life and MIRD are in Chapter 39; gamma camera QC in Chapter 36; PET physics in Chapter 37; SUV and artifacts in Chapter 38.</p>
+
+<section><h3 id="s14-4-2">14.4.2 Radiation Detection Instrumentation</h3>
+<p>Gas-filled detectors collect ions made in a gas; scintillators turn absorbed energy into light and then into a pulse; semiconductors collect charge made directly in a crystal. Each trades sensitivity, energy information and dose-rate accuracy differently.</p>
+
+<h4 id="s14-4-2-1">14.4.2.1 Gas-Filled Detectors</h4>
+<h4 id="s14-4-2-1-1">14.4.2.1.1 Mechanisms of Operation</h4>
+<p>Radiation ionizes the gas between two electrodes, and the applied voltage decides what happens next (response curve: Figure 12.3, Chapter 12):</p>
+<ul>
+<li><strong>Ionization chamber region:</strong> every ion pair is collected, none multiplied. The small current is proportional to energy deposited per second, so it tracks exposure rate with little energy dependence.</li>
+<li><strong>Proportional region:</strong> electrons near the anode ionize further; the signal is multiplied but stays proportional. Lab counters use this to separate alpha from beta events.</li>
+<li><strong>Geiger–Müller (GM) region:</strong> one ion pair triggers an avalanche along the whole anode, so every event gives the same large pulse. A quench gas ends the discharge, and the tube is dead for tens to a few hundred microseconds.</li>
+</ul>
+
+<h4 id="s14-4-2-1-2">14.4.2.1.2 Applications and Limitations</h4>
+<p>Ion chambers are accurate but insensitive and cannot find a small spill. GM counters detect single events, so they find contamination, but give no energy information and lose counts in high fields: beside a large I-131 source a GM meter can saturate and read near zero. Gas is a poor absorber, so both are inefficient for gamma rays.</p>
+
+<h4 id="s14-4-2-1-3">14.4.2.1.3 Survey Meters (GM Counter and Ionization Chamber)</h4>
+<p>The <strong>GM meter with a thin-window pancake probe</strong> finds contamination on benches, hands and shoes and reads counts per minute. Its efficiency is roughly 15–40% for energetic betas such as P-32 but under 1% for gamma rays, and it barely sees I-125, which needs a thin NaI probe (<a class="xref" href="#ref-3">3</a>). The <strong>ionization chamber meter</strong> reads exposure or dose rate (mR/h, µSv/h): the 1 m reading before releasing an I-131 patient, package readings, therapy room surveys.</p>
+<p>Survey meters are calibrated before first use, annually and after repair, at two points on each scale used up to 10 mSv/h (1,000 mrem/h); a meter more than 20% off may not be used (10 CFR 35.61) (<a class="xref" href="#ref-2">2</a>). A battery check and check-source reading precede each use.</p>
+<p class="callout"><strong>Exam point.</strong> Finding contamination: GM pancake probe. Measuring a dose rate for release or a package: ionization chamber. A GM meter can read falsely low beside a strong source (dead time).</p>
+
+<h4 id="s14-4-2-1-4">14.4.2.1.4 Dose Calibrator</h4>
+<p>The dose calibrator is a sealed well-type ionization chamber filled with pressurized argon. The well nearly surrounds the syringe or vial (close to 4π geometry). The electrometer divides the ionization current by a nuclide-specific calibration factor (the "dial setting") to show activity, because the current per decay depends on the number and energy of the photons emitted. Assaying Tl-201 on the Tc-99m setting gives a wrong number from a working instrument.</p>
+<p>Readings also depend on volume, position and container wall, slightly for Tc-99m but strongly for low-energy emitters (I-125, Xe-133, Tl-201) and for pure beta emitters such as Y-90, which are measured through bremsstrahlung. Calibrate in the container type used clinically (<a class="xref" href="#ref-3">3</a>).</p>
+<p>Each dosage is measured, or decay-corrected for a unit dose from a licensed supplier, before administration (35.63). A dosage outside the prescribed range or more than 20% from the prescription may not be used unless the authorized user (AU) directs otherwise (<a class="xref" href="#ref-2">2</a>). With a lead "moly shield" the same chamber performs the Mo-99 breakthrough test (Chapter 35).</p>
+
+<h4 id="s14-4-2-1-5">14.4.2.1.5 Quality Control</h4>
+<p>Since 2002, Part 35 (35.60) says only to calibrate per national standards or the manufacturer; frequencies come from NUREG-1556 Volume 9 model procedures and the ACR (<a class="xref" href="#x-phy40-t1">Table 40.1</a>) (<a class="xref" href="#ref-3">3</a>, <a class="xref" href="#ref-5">5</a>). Review books often quote the pre-2002 rule (daily constancy, quarterly linearity, annual accuracy, geometry at installation), and the exam may too.</p>
+
+<figure class="tbl" id="x-phy40-t1"><figcaption><b class="cap-label">Table 40.1.</b> <span class="cap-title">Dose calibrator quality control</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Test</th><th>Checks</th><th>Method</th><th>Frequency</th></tr></thead>
+<tbody>
+<tr><td>Constancy</td><td>Day-to-day stability</td><td>Cs-137 source read on each commonly used setting</td><td>Daily, before the first dosage</td></tr>
+<tr><td>Accuracy</td><td>Reading equals true activity</td><td>Two or more NIST-traceable sources (Co-57, Ba-133, Cs-137), one with photons of 100–500 keV</td><td>Installation, annually, after repair</td></tr>
+<tr><td>Linearity</td><td>Response from the highest activity used down to 30 µCi</td><td>Decaying Tc-99m over about 3 days, or calibrated lead sleeves</td><td>Installation, annually (quarterly in the old rule and recommended by the ACR)</td></tr>
+<tr><td>Geometry</td><td>Volume and container effects</td><td>Same activity in different volumes and syringes</td><td>Installation, after repair</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Action level ±10% for all four (<a class="xref" href="#ref-3">3</a>, <a class="xref" href="#ref-5">5</a>). Accuracy or constancy errors mean repair; linearity or geometry errors can be corrected arithmetically.</p></div>
+</figure>
+
+<p>Tc-99m halves every 6.0 hours, so a 7.4 GBq (200 mCi) source reaches 30 µCi after about 13 half-lives, roughly 3 days. Each reading is compared with the decay curve predicted from a mid-range reading (<a class="xref" href="#x-phy40-d1">Figure 40.1</a>). Chambers usually fail at high activity, where ions recombine before collection and the reading falls low.</p>
+
+<figure class="fig" id="x-phy40-d1"><img src="/physics/img/PHY40-d1.svg" width="880" height="440" alt="Two-panel plot of a dose calibrator linearity test: left, measured activity of a decaying Tc-99m source on a log scale against time with the expected straight line; right, the ratio of measured to expected activity against activity with a plus or minus 10 percent band and one high-activity point falling below it"><figcaption><b class="cap-label">Figure 40.1.</b> <span class="cap-p"><strong>Linearity by the decay method.</strong> Left: expected Tc-99m activity is a straight line on a log scale. Right: measured ÷ expected. The ratio stays within ±10% except at 200 mCi, where recombination makes the chamber read 12% low; above that activity a correction factor is needed.</span></figcaption></figure>
+
+<h4 id="s14-4-2-2">14.4.2.2 Scintillation Detectors</h4>
+<h4 id="s14-4-2-2-1">14.4.2.2.1 Mechanisms of Operation</h4>
+<p>An absorbed gamma ray gives its energy to fast electrons, which excite the crystal; in NaI(Tl) thallium activator sites emit blue light (about 415 nm, 230 ns decay). Light output is proportional to energy: about 38–41 photons per keV, roughly 5,000 for one 140 keV photon (<a class="xref" href="#ref-8">8</a>). A photomultiplier tube turns the flash into a pulse whose height is proportional to the energy (<a class="xref" href="#x-phy40-d2">Figure 40.2</a>).</p>
+
+<figure class="fig" id="x-phy40-d2"><img src="/physics/img/PHY40-d2.svg" width="880" height="330" alt="Block diagram of a scintillation detector: a gamma ray enters a sodium iodide crystal and makes a flash of light, which strikes the photocathode of a photomultiplier tube; electrons are multiplied along a chain of dynodes to the anode, then an amplifier and pulse-height analyzer with a window pass the pulse to a counter"><figcaption><b class="cap-label">Figure 40.2.</b> <span class="cap-p"><strong>From gamma ray to count.</strong> About 5,000 light photons; roughly a fifth to a quarter of those reaching the photocathode become photoelectrons; ten dynodes multiplying by about 4 each give a gain near 10<sup>6</sup>. The pulse is counted only if its height falls inside the energy window.</span></figcaption></figure>
+
+<h4 id="s14-4-2-2-2">14.4.2.2.2 Applications and Limitations</h4>
+<p>NaI(Tl) is dense (3.67 g/cm³) and contains iodine (Z = 53), so it stops gamma rays that gas misses: cameras, well counters, thyroid and surgical probes, and "micro-R" meters for near-background rates. Pulse height identifies the nuclide and rejects scatter. Limitations: hygroscopic, cracks with thermal or mechanical shock, gain drifts with temperature, dead time at high rates, and an energy-dependent response that makes it a poor dose-rate meter.</p>
+
+<h4 id="s14-4-2-2-3">14.4.2.2.3 Pulse-Height Spectroscopy</h4>
+<p>Sorting pulses by height gives an energy spectrum (multichannel analyzer); a single-channel analyzer just passes one window. A monoenergetic source gives a broadened, multi-featured spectrum (<a class="xref" href="#x-phy40-d3">Figure 40.3</a>):</p>
+<ul>
+<li><strong>Photopeak:</strong> full absorption. Energy resolution = FWHM ÷ energy: about 9–10% at 140 keV for a camera, about 7–8% at 662 keV for a good probe.</li>
+<li><strong>Compton edge:</strong> maximum energy left by a photon that scatters in the crystal and escapes: 478 keV for Cs-137, 50 keV for Tc-99m.</li>
+<li><strong>Backscatter peak:</strong> photons scattered about 180° in the shielding, at photopeak minus edge (184 keV for Cs-137, 90 keV for Tc-99m).</li>
+<li><strong>Iodine escape peak:</strong> about 28 keV below the photopeak when the iodine K x-ray escapes (about 112 keV for Tc-99m).</li>
+<li><strong>X-ray and sum peaks:</strong> lead x-rays (about 72–88 keV) from shielding, the 32 keV Ba x-ray with Cs-137, and well-counter sum peaks such as In-111 at 171 + 245 = 416 keV.</li>
+</ul>
+<p>A 20% window (126–154 keV for Tc-99m) keeps the photopeak and rejects most scatter. Better energy resolution permits a narrower window, which is why CZT improves scatter rejection and dual-isotope imaging.</p>
+
+<figure class="fig" id="x-phy40-d3"><img src="/physics/img/PHY40-d3.svg" width="880" height="460" alt="Pulse-height spectrum of cesium-137 in a sodium iodide crystal, counts against energy from 0 to 750 keV, showing a barium x-ray peak near 32 keV, a backscatter peak near 184 keV, the Compton continuum ending at the Compton edge at 478 keV, and a photopeak at 662 keV with its full width at half maximum and an energy window marked"><figcaption><b class="cap-label">Figure 40.3.</b> <span class="cap-p"><strong>Cs-137 spectrum in NaI(Tl).</strong> The 662 keV photopeak has a FWHM of about 50 keV (7.5%). Everything to its left is partial absorption or secondary photons. Checking that the peak sits in its window is the daily "peaking" test of every probe, well counter and camera.</span></figcaption></figure>
+
+<h4 id="s14-4-2-2-4">14.4.2.2.4 Thyroid Probe</h4>
+<p>A 5 × 5 cm (2 × 2 inch) NaI(Tl) crystal behind a flat-field collimator, about 20–30 cm from the neck, counts the whole gland evenly. A capsule identical to the patient's, in a neck phantom, is the standard, so decay cancels (<a class="xref" href="#ref-5">5</a>).</p>
+<p>Uptake (%) = (neck − thigh) ÷ (standard − background) × 100</p>
+<p>The thigh count removes non-thyroid neck activity. Neck 18,500 cpm, thigh 2,500, standard 42,000, background 2,000: 16,000 ÷ 40,000 = 40%, above the usual 24-hour normal range (roughly 10–30%; each lab sets its own).</p>
+
+<h4 id="s14-4-2-3">14.4.2.3 Photomultiplier Tube (PMT)</h4>
+<p>Light strikes a photocathode that emits photoelectrons with a quantum efficiency of about 20–30%. They are accelerated through about ten dynodes, each more positive than the last; each impact releases several electrons, so ten stages of about four give 4<sup>10</sup> ≈ 10<sup>6</sup> (<a class="xref" href="#ref-7">7</a>). Gain depends steeply on high voltage, so a drifting supply moves the photopeak out of the window. Magnetic fields deflect the electrons, so PMTs are shielded with mu-metal, and PET/MR uses silicon photomultipliers (SiPMs): arrays of tiny avalanche photodiodes with PMT-like gain, low voltage and no magnetic sensitivity.</p>
+
+<h4 id="s14-4-2-4">14.4.2.4 New Technological Innovations</h4>
+<p>Since 2018: <strong>CZT cameras</strong> (section 14.4.4), including dedicated cardiac systems whose many small detectors aim pinhole or tungsten collimation at the heart and collect several times the counts of an Anger camera, allowing lower activity or scans of a few minutes, and general-purpose ring CZT SPECT/CT. <strong>Digital SiPM PET</strong> reaches timing near 200 ps, and <strong>long axial field-of-view PET</strong> (about 1–2 m) images the trunk or whole body at once (Chapter 37).</p>
+</section>
+
+<section><h3 id="s14-4-3">14.4.3 Well Counter Quality Control</h3>
+<p>The well counter is a NaI(Tl) crystal with a hole for a test tube: near-4π geometry, ideal for wipes, leak tests and plasma samples. Above roughly a microcurie it suffers dead-time losses, and efficiency falls as sample volume rises, so samples and standards need equal volumes. QC (<a class="xref" href="#ref-3">3</a>, <a class="xref" href="#ref-5">5</a>):</p>
+<ul>
+<li><strong>Daily:</strong> Cs-137 energy peaking, background, constancy ±10%.</li>
+<li><strong>Chi-square, at least quarterly:</strong> ten counts of one source; χ² should lie between 4.17 and 14.68. Too high means extra noise; too low, suspiciously identical readings, both electronic faults.</li>
+<li><strong>Annually and after repair:</strong> efficiency (cpm ÷ dpm) with NIST-traceable standards, energy resolution, minimum detectable activity.</li>
+</ul>
+<p>A wipe from an I-131 room reads 1,150 cpm, background 50 cpm, efficiency 40%: 1,100 ÷ 0.40 = 2,750 dpm, above the 2,000 dpm per 100 cm² restricted-area trigger, so the area is cleaned and rewiped (<a class="xref" href="#ref-3">3</a>).</p>
+</section>
+
+<section><h3 id="s14-4-4">14.4.4 Solid State Detectors</h3>
+<p>A semiconductor detector is a solid ionization chamber: radiation creates electron–hole pairs that a voltage sweeps to electrodes. A pair costs about 4.6 eV in cadmium zinc telluride (CZT), against roughly 100 eV per photoelectron in a NaI–PMT chain, so more carriers per event mean smaller fluctuations and energy resolution of about 5–6% at 140 keV. Without light spread, pixel size sets intrinsic resolution. CZT and CdTe work at room temperature (cameras, sentinel-node probes) but trap slow holes, giving a low-energy tail on the photopeak. High-purity germanium has the best resolution but must be cryogenically cooled (liquid nitrogen or an electric cooler); it is used for laboratory nuclide identification. Silicon serves in electronic dosimeters and SiPMs.</p>
+</section>
+
+<section><h3 id="s14-4-5">14.4.5 Nuclear Medicine Therapy</h3>
+<h4 id="s14-4-5-1">14.4.5.1 Radiopharmaceuticals</h4>
+<p>An imaging agent should emit only penetrating photons; a therapy agent should deposit its energy within a short range in the target. Alphas travel under 0.1 mm with high LET; betas travel millimeters, a "crossfire" that also treats cells without uptake (<a class="xref" href="#x-phy40-d4">Figure 40.4</a>). A modest gamma allows post-therapy imaging but doses staff and family (<a class="xref" href="#x-phy40-t2">Table 40.2</a>).</p>
+
+<figure class="tbl" id="x-phy40-t2"><figcaption><b class="cap-label">Table 40.2.</b> <span class="cap-title">Therapeutic radiopharmaceuticals</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Agent</th><th>Emission, T½</th><th>Imaging photons</th><th>Use and typical activity</th></tr></thead>
+<tbody>
+<tr><td>I-131 NaI</td><td>β⁻ (Emax 606 keV), 8.02 d</td><td>364 keV</td><td>Hyperthyroidism, 0.2–1.1 GBq (5–30 mCi); thyroid cancer, 1.1–7.4 GBq (30–200 mCi)</td></tr>
+<tr><td>Y-90 microspheres</td><td>Pure β⁻ (Emax 2.28 MeV), 64.0 h</td><td>None (bremsstrahlung, PET)</td><td>Liver tumors; activity from target dose and liver mass</td></tr>
+<tr><td>Ra-223 dichloride</td><td>α (four in chain), 11.4 d</td><td>Weak</td><td>Prostate cancer bone metastases; 55 kBq/kg every 4 weeks × 6</td></tr>
+<tr><td>Sm-153 EDTMP</td><td>β⁻ (Emax 635–808 keV), 46.3 h</td><td>103 keV</td><td>Bone pain palliation; 37 MBq/kg (1 mCi/kg)</td></tr>
+<tr><td>Lu-177 DOTATATE, PSMA-617</td><td>β⁻ (Emax 497 keV), 6.64 d</td><td>208, 113 keV</td><td>Neuroendocrine tumors; prostate cancer; 7.4 GBq (200 mCi) per cycle</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Nuclear data from ENSDF; dosing from FDA labels (<a class="xref" href="#ref-10">10</a>, <a class="xref" href="#ref-11">11</a>). I-131 activities vary by institution.</p></div>
+</figure>
+
+<figure class="fig" id="x-phy40-d4"><img src="/physics/img/PHY40-d4.svg" width="860" height="400" alt="Horizontal bar chart on a logarithmic distance scale from 10 micrometers to 20 millimeters comparing the approximate maximum range in soft tissue of the alpha particles of radium-223 and the beta particles of lutetium-177, iodine-131, samarium-153 and yttrium-90, with a typical cell diameter marked"><figcaption><b class="cap-label">Figure 40.4.</b> <span class="cap-p"><strong>How far therapeutic particles go.</strong> Approximate maximum ranges in soft tissue, log scale. Ra-223 alphas stop within a few cell diameters, sparing nearby marrow; Lu-177 and I-131 betas reach about 2 mm, Y-90 betas about 11 mm.</span></figcaption></figure>
+
+<h4 id="s14-4-5-1-1">14.4.5.1.1 I-131 Sodium Iodide</h4>
+<p>I-131 is trapped by the sodium–iodide symporter. Its beta particles (mean 192 keV, mean tissue range about 0.4 mm) deliver most of the thyroid dose, which is why it gives about 100 times the thyroid dose per unit activity of I-123, a pure electron-capture nuclide (<a class="xref" href="#ref-12">12</a>). The 364 keV gamma ray permits post-therapy scans with a high-energy collimator and makes I-131 patients the main external-exposure problem in the department. Uses: Graves disease and toxic nodules; remnant ablation, adjuvant treatment and metastases of differentiated thyroid cancer, after TSH stimulation and a low-iodine diet. Capsules are preferred because iodide solutions can volatilize.</p>
+
+<h4 id="s14-4-5-1-2">14.4.5.1.2 Y-90 Microspheres</h4>
+<p>Glass or resin microspheres injected into the hepatic artery lodge in tumor capillaries, since liver tumors are mainly arterially fed. Y-90 is a pure beta emitter (mean 0.93 MeV), so its energy stays local: 1 GBq decaying completely in 1 kg deposits about 50 Gy. A 1.5 kg lobe planned for 120 Gy needs 120 × 1.5 ÷ 50 = 3.6 GBq.</p>
+<p>Planning angiography with Tc-99m macroaggregated albumin (MAA) shows flow to stomach or bowel (which must be avoided) and the lung shunt fraction. A 10% shunt sends 0.36 GBq to the lungs, about 18 Gy for an assumed 1 kg of lung, below the usual 30 Gy per treatment (50 Gy cumulative) glass-sphere limit; resin activity is reduced as the shunt rises. Bremsstrahlung SPECT/CT or Y-90 PET confirms delivery. Microspheres are licensed under 10 CFR 35.1000. The AU signs a written directive before treatment (site, sphere type, prescribed dose or activity) and records the delivered dose or activity within 24 hours; a 20% or greater difference is a medical event unless stasis or an emergent condition is documented (<a class="xref" href="#ref-13">13</a>).</p>
+
+<h4 id="s14-4-5-1-3">14.4.5.1.3 Ra-223 Dichloride</h4>
+<p>Radium mimics calcium and concentrates at osteoblastic metastases. Ra-223 and its daughters emit four alphas (about 27–28 MeV in total) with ranges under 100 µm, causing double-strand breaks while sparing most marrow. It treats symptomatic bone metastases of castration-resistant prostate cancer without visceral disease and prolongs survival. Dose: 55 kBq/kg every 4 weeks × 6, so 3.85 MBq (about 104 µCi) for 70 kg (<a class="xref" href="#ref-10">10</a>). Excretion is mainly fecal; about 1% of the energy is gamma, so exposure to others is negligible.</p>
+
+<h4 id="s14-4-5-1-4">14.4.5.1.4 Sm-153 EDTMP</h4>
+<p>Sm-153 lexidronam localizes in osteoblastic metastases and palliates pain; its 103 keV photon images like a bone scan. Sr-89 (pure β⁻, 50.6 days) did the same. Both suppress marrow without prolonging survival and have largely given way to Ra-223. Lu-177 agents, with a 208 keV photon, now allow SPECT dosimetry after each cycle (<a class="xref" href="#ref-11">11</a>).</p>
+
+<h4 id="s14-4-5-2">14.4.5.2 Regulatory Considerations</h4>
+<p>Unsealed therapy falls under 10 CFR 35.300. The AU qualifies under 35.390 (700 hours including 200 classroom and laboratory hours, plus three supervised cases per category: oral I-131 up to 1.22 GBq (33 mCi), oral I-131 above it, parenteral agents) or the narrower 35.392, 35.394 or 35.396 (<a class="xref" href="#ref-2">2</a>). The licensee also needs written directives with identity-verification procedures (35.40, 35.41), medical event reporting (35.3045; Chapters 11 and 13), annual safety instruction for staff caring for hospitalized therapy patients (35.310), and, for patients who cannot be released (35.315), a private room and bathroom, a posted door, visitor limits, surveys of items leaving the room and RSO notification of an emergency or death. Agreement States apply compatible rules. July 2026 NRC proposals would, among other changes, drop the written directive for diagnostic I-131; they were not final at the time of writing (<a class="xref" href="#ref-14">14</a>).</p>
+
+<h4 id="s14-4-5-3">14.4.5.3 Clinical Utilization</h4>
+<p>Each therapy follows one chain: show target uptake (uptake scan, MAA, SSTR or PSMA PET, bone scan), exclude pregnancy, stop breastfeeding, choose the activity, give it under a written directive, image, release with instructions. Before I-131 a serum β-hCG within 72 hours is standard, since the fetal thyroid traps iodine from about 10–12 weeks. Breastfeeding stops completely after I-131, and conception is deferred, for a year in the guidance Tirada and colleagues cite (<a class="xref" href="#ref-1">1</a>).</p>
+
+<h4 id="s14-4-5-4">14.4.5.4 Written Directive</h4>
+<p>A written directive (WD) is the AU's dated, signed order, made before administration. It is required for I-131 sodium iodide above 1.11 MBq (30 µCi), including diagnostic whole-body scans, and for any therapeutic dosage of unsealed byproduct material (35.40). For I-131 it gives the patient's name and dosage; for other unsealed therapy, also the drug and route. In an emergency an oral directive is documented at once and written within 48 hours; revisions precede administration. Written procedures must verify identity before each administration and confirm it matches the WD. WDs are kept 3 years (<a class="xref" href="#ref-2">2</a>).</p>
+<p>A <strong>medical event</strong> needs both a dosage error of 20% or more (or outside the prescribed range) and a dose difference above 0.05 Sv (5 rem) effective or 0.5 Sv (50 rem) to an organ or skin. Giving 3.7 GBq (100 mCi) when 5.55 GBq (150 mCi) was prescribed is 33% low and shifts the remnant dose by far more than 0.5 Sv: report to the NRC by the next calendar day, in writing within 15 days, and to the referring physician and patient within 24 hours. Extravasations are not currently medical events; a rule to change that is not expected before late 2027.</p>
+<p class="callout"><strong>Exam point.</strong> WD: I-131 NaI &gt;30 µCi (1.11 MBq) or any therapeutic dosage. Dosages within ±20% unless the AU directs otherwise. Medical event: ≥20% dosage error plus &gt;50 mSv effective or &gt;0.5 Sv organ dose.</p>
+
+<h4 id="s14-4-5-5">14.4.5.5 Patient Safety and Release Considerations</h4>
+<p>A patient may be released if no one else is likely to receive more than 5 mSv (0.5 rem); written instructions are needed if anyone could exceed 1 mSv (35.75) (<a class="xref" href="#ref-2">2</a>). For I-131, release is allowed at 1.2 GBq (33 mCi) or less, or 0.07 mSv/h (7 mrem/h) or less at 1 m; instructions are needed above 0.24 GBq (7 mCi) or 0.02 mSv/h (2 mrem/h). Release based on retained activity, dose rate or a patient-specific calculation must be recorded (<a class="xref" href="#ref-4">4</a>).</p>
+<p>The 33 mCi value comes from the dose at distance r from a source that decays completely:</p>
+<p>D(∞) = 34.6 × Γ × Q<sub>0</sub> × T<sub>p</sub> × E ÷ r<sup>2</sup></p>
+<p>Here 34.6 = 24 ÷ ln 2 (hours per day, integrated decay), Γ = 2.2 R·cm²/mCi·h for I-131, Q<sub>0</sub> in mCi, T<sub>p</sub> in days and occupancy E = 0.25 at 1 m. For 33 mCi: 34.6 × 2.2 × 33 × 8.04 × 0.25 ÷ 10,000 ≈ 0.5 rem, the 5 mSv limit (<a class="xref" href="#ref-4">4</a>). Patient-specific calculations with the short effective half-life after thyroidectomy justify releasing much larger activities, so many thyroid cancer patients go home the same day.</p>
+<p>Instructions for the first days: sleep alone, keep about 2 m from others (especially children and pregnant women), do not share utensils or towels, flush twice, wash hands often. A letter helps at airports and borders, whose radiation monitors can alarm for weeks after I-131.</p>
+</section>
+
+<section><h3 id="s14-4-6">14.4.6 Factors Affecting Staff, Public, and Unintended Patient Dose</h3>
+<p><strong>Staff.</strong> Dose comes from syringes, vials, patients and contamination; time, distance and shielding apply (Chapter 39). Tungsten syringe shields work well at 140 keV; at 511 keV thicker tungsten shields, automatic dispensers and injectors help, and lead aprons are nearly useless. Much of the whole-body dose comes from positioning injected patients. Ring badges, worn chip toward the source on the syringe hand, are needed because extremity doses in radiopharmacy and PET often exceed 10% of the 500 mSv limit, the monitoring trigger in 10 CFR 20.1502 (<a class="xref" href="#ref-2">2</a>).</p>
+<p><strong>Public.</strong> Released patients dose family by external exposure and, for I-131, through saliva and urine; instructions keep this under 5 mSv. Other routes: nursing infants (Chapter 13) and patient waste at landfills.</p>
+<p><strong>Unintended patient dose.</strong> Causes include the wrong patient, drug or dosage (two identifiers, assay every dosage); free pertechnetate irradiating thyroid and stomach; Mo-99 breakthrough above 0.15 µCi per mCi Tc-99m; Sr-82/Sr-85 breakthrough from Rb-82 generators (tested before the first patient each day; exceedances reportable since 2018); extravasation; unknown pregnancy or breastfeeding; adult activities in children; and diagnostic-quality CT where low-dose CT for attenuation correction would do. In pregnancy, activity can be reduced (half-dose perfusion for V/Q with longer imaging), and hydration with frequent voiding cuts fetal dose from renally cleared tracers such as MAG3 and FDG; most Tc-99m studies give the fetus under 5 mGy (<a class="xref" href="#ref-1">1</a>).</p>
+</section>
+
+<section><h3 id="s14-4-7">14.4.7 Counting Statistics</h3>
+<p>Every count, from a wipe to a pixel, carries random error that the exam expects you to estimate.</p>
+<h4 id="s14-4-7-1">14.4.7.1 Poisson Distribution</h4>
+<p>Each nucleus decays randomly and independently, so the number of counts in a fixed time follows a Poisson distribution, whose variance equals its mean: for N counts, σ = √N. Above about 20 counts it approximates a Gaussian: 68% of repeat counts fall within ±1σ, 95% within ±2σ, 99.7% within ±3σ.</p>
+
+<h4 id="s14-4-7-2">14.4.7.2 Propagation of Error</h4>
+<p>Sums and differences add variances. Gross 1,600 counts and background 400 counts (1 minute each) give net 1,200 with σ = √2,000 ≈ 45 (3.7%), so background costs precision even after subtraction. For products and ratios, fractional uncertainties add in quadrature. Statistics apply to counts, not rates: R = N/t has σ<sub>R</sub> = √N ÷ t, so 4,900 counts in 1 minute is 4,900 ± 70 cpm, but 490 counts in 6 seconds is the same rate ± 220 cpm.</p>
+
+<h4 id="s14-4-7-3">14.4.7.3 Uncertainty, SD and Coefficient of Variation</h4>
+<p>The coefficient of variation (CV = σ ÷ mean) of one count is 1/√N: 100 counts give 10%, 10,000 give 1%. Halving the error needs four times the counts. For fractional error ε at k standard deviations, N = (k/ε)²: 1% at 95% confidence (k ≈ 2) needs about 40,000 counts. A 4-million-count flood in a 64 × 64 matrix has about 1,000 counts per pixel, a 3% CV.</p>
+<p class="callout"><strong>Exam point.</strong> σ = √N for counts; σ<sub>net</sub> = √(N<sub>g</sub> + N<sub>b</sub>); four times the counts halves the percentage error.</p>
+</section>
+
+<section><h3 id="s14-4-8">14.4.8 Quality Assurance and Quality Control</h3>
+<p>Quality assurance is the program (policies, training, records, annual physicist review); quality control is its measurements. The ACR requires a physicist's survey of each camera and PET scanner at least annually, no more than 14 months apart (<a class="xref" href="#x-phy40-t3">Table 40.3</a>) (<a class="xref" href="#ref-5">5</a>, <a class="xref" href="#ref-6">6</a>).</p>
+
+<figure class="tbl" id="x-phy40-t3"><figcaption><b class="cap-label">Table 40.3.</b> <span class="cap-title">Routine nuclear medicine and PET quality control</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>System</th><th>Each day of use</th><th>Periodic</th></tr></thead>
+<tbody>
+<tr><td>Gamma camera, SPECT</td><td>Peaking; uniformity flood</td><td>Bar phantom weekly to monthly; uniformity calibration and center of rotation monthly (vendor); SPECT phantom semiannually</td></tr>
+<tr><td>PET, PET/CT</td><td>Detector check; CT water phantom</td><td>ACR phantom semiannually (quarterly recommended); cross-calibration quarterly and after upgrades</td></tr>
+<tr><td>Dose calibrator</td><td>Constancy</td><td>Accuracy and linearity annually; geometry at installation</td></tr>
+<tr><td>Well counter, probe</td><td>Peaking, background, constancy</td><td>Chi-square quarterly; efficiency annually</td></tr>
+<tr><td>Survey meter</td><td>Battery, check source</td><td>Calibration annually (±20%)</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>ACR and EANM requirements and NUREG-1556 Vol. 9 (<a class="xref" href="#ref-3">3</a>, <a class="xref" href="#ref-5">5</a>, <a class="xref" href="#ref-6">6</a>, <a class="xref" href="#ref-9">9</a>).</p></div>
+</figure>
+
+<h4 id="s14-4-8-1">14.4.8.1 QC Phantoms</h4>
+<p>A Co-57 sheet source (122 keV, 272 days) stands in for Tc-99m in extrinsic floods; four-quadrant bar phantoms test resolution and linearity; point sources measure center of rotation and registration. The ACR SPECT (Jaszczak-type) phantom has cold rods, cold spheres and a uniform section. The ACR PET phantom (hot cylinders of 8–25 mm plus cold inserts) and the NEMA/IEC body phantom (hot spheres) test contrast recovery and SUV; uniform F-18 or Ge-68 cylinders serve PET daily checks and cross-calibration. Dose calibrator sources Co-57, Ba-133 and Cs-137 simulate Tc-99m, I-131 and Mo-99.</p>
+
+<h4 id="s14-4-8-2">14.4.8.2 NM Testing</h4>
+<p>Planar tests are in Chapter 36. SPECT adds two demands. <strong>Uniformity</strong> must be better than for planar imaging, because a flaw seen from every angle back-projects into a ring; nuclide- and collimator-specific high-count correction maps are used. <strong>Center of rotation (COR):</strong> a point source acquired over 360° should trace a perfect sinusoid; an offset over about half a pixel blurs images, turning a point into a ring (doughnut) with 360° orbits or a tuning fork with 180° orbits. COR is checked monthly or per vendor and after service.</p>
+
+<h4 id="s14-4-8-3">14.4.8.3 PET Testing</h4>
+<p>A daily detector check (Ge-68 cylinder or the Lu-176 background of LSO/LYSO) finds failed blocks, which appear as sinogram stripes (Chapter 38); normalization corrects crystal efficiencies. <strong>SUV accuracy</strong> depends on the scanner agreeing with the dose calibrator that measured the injected activity: a scanner reading 8% high makes every SUV 8% high. A uniform cylinder filled with F-18 assayed in the site's calibrator should give mean SUV 1.0, typically within ±10%. EANM advises cross-calibration at least quarterly and after upgrades (<a class="xref" href="#ref-9">9</a>). Axial uniformity and ACR phantom image quality complete the program.</p>
+
+<h4 id="s14-4-8-4">14.4.8.4 CT Registration</h4>
+<p>The CT provides the attenuation map and the anatomy, so it must align with the emission images. A wrong stored offset between gantries, gantry misalignment, or table sag that differs at the far gantry shifts one data set. A phantom with sources visible on both modalities is scanned at acceptance, after service and annually; offsets should be within a few millimeters. Unlike patient motion, a hardware error shifts every patient the same way, leaving lesions off their organs and false hot or cold edges from attenuation correction.</p>
+</section>
+</section>
+
+<section><h2 id="phy40-key">Key Points</h2>
+<ul>
+<li>Ion chamber: accurate dose rate, low sensitivity. GM: very sensitive, no energy information, dead time in high fields.</li>
+<li>Survey meters: calibrated annually and after repair within ±20%; check source before use.</li>
+<li>Dose calibrator: pressurized well ion chamber with nuclide settings; geometry matters for low-energy and beta emitters.</li>
+<li>Dose calibrator QC, all ±10%: constancy daily, accuracy and linearity annually (linearity quarterly in the old rule), geometry at installation. Linearity fails at high activity.</li>
+<li>Dosages within ±20% of the prescription unless the AU directs otherwise.</li>
+<li>NaI(Tl): 38–41 photons/keV; PMT gain about 10<sup>6</sup>; resolution about 10% at 140 keV (CZT 5–6%).</li>
+<li>Cs-137 spectrum: photopeak 662, Compton edge 478, backscatter 184 keV.</li>
+<li>Thyroid uptake = (neck − thigh) ÷ (standard − background).</li>
+<li>Well counter: saturates above about a microcurie; chi-square quarterly (4.17–14.68 for ten counts).</li>
+<li>I-131 thyroid dose is mainly beta; Y-90: 50 Gy per GBq per kg; Ra-223 alpha range under 100 µm.</li>
+<li>WD for I-131 &gt;30 µCi or any therapy; medical event: ≥20% error plus dose criteria.</li>
+<li>I-131 release: ≤33 mCi or ≤7 mrem/h at 1 m; instructions above 7 mCi.</li>
+<li>σ = √N; σ<sub>net</sub> = √(N<sub>g</sub> + N<sub>b</sub>).</li>
+<li>SPECT needs tight uniformity and COR; SUV needs scanner–calibrator cross-calibration.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy40-refs">References</h2><ol>
+<li id="ref-1">Tirada N, Dreizin D, Khati NJ, Akin EA, Zeman RK. Imaging pregnant and lactating patients. RadioGraphics 2015;35(6):1751–1765. doi:10.1148/rg.2015150031</li>
+<li id="ref-2">U.S. Nuclear Regulatory Commission. 10 CFR Part 35, Medical use of byproduct material (sections 35.40, 35.41, 35.60, 35.61, 35.63, 35.75, 35.310, 35.315, 35.390, 35.3045), and 10 CFR 20.1502, Conditions requiring individual monitoring. https://www.ecfr.gov/current/title-10/chapter-I/part-35; https://www.ecfr.gov/current/title-10/section-20.1502</li>
+<li id="ref-3">U.S. Nuclear Regulatory Commission. NUREG-1556, Vol. 9, Rev. 3: Consolidated guidance about materials licenses: program-specific guidance about medical use licenses. 2019. Appendices G, K, N and R. https://www.nrc.gov/docs/ML1925/ML19256C219.pdf</li>
+<li id="ref-4">U.S. Nuclear Regulatory Commission. Regulatory Guide 8.39, Rev. 1: Release of patients administered radioactive material. 2020. https://www.nrc.gov/docs/ML1923/ML19232A081.pdf</li>
+<li id="ref-5">American College of Radiology. Nuclear Medicine Quality Control Manual. Reston, VA: ACR; 2024. https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Quality-Control-Manuals/Nuclear-Medicine-Quality-Control-Manual.pdf</li>
+<li id="ref-6">American College of Radiology. PET accreditation program: quality control requirements. ACR Accreditation Support, revised 2026. https://accreditationsupport.acr.org/support/solutions/articles/11000062295</li>
+<li id="ref-7">Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012.</li>
+<li id="ref-8">Zatcepin A, Ziegler SI. Detectors in positron emission tomography. Z Med Phys 2023;33(1):4–12. doi:10.1016/j.zemedi.2022.08.004</li>
+<li id="ref-9">Boellaard R, Delgado-Bolton R, Oyen WJG, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. Eur J Nucl Med Mol Imaging 2015;42(2):328–354. doi:10.1007/s00259-014-2961-x</li>
+<li id="ref-10">Bayer HealthCare. Xofigo (radium Ra 223 dichloride) injection, prescribing information. DailyMed, revised 2026. https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a398400e-bd31-41a9-9696-4f7c06569ede</li>
+<li id="ref-11">Novartis. Lutathera (lutetium Lu 177 dotatate) and Pluvicto (lutetium Lu 177 vipivotide tetraxetan), prescribing information. DailyMed, revised January 2026 (Lutathera) and August 2026 (Pluvicto). https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55; https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a</li>
+<li id="ref-12">American Association of Physicists in Medicine. Diagnostic Radiology Residents Physics Curriculum. December 2018. Module 14, example question 3.</li>
+<li id="ref-13">U.S. Nuclear Regulatory Commission. Yttrium-90 microsphere brachytherapy sources and devices, TheraSphere and SIR-Spheres: licensing guidance, Revision 10. 8 November 2019. https://www.nrc.gov/docs/ML1920/ML19204A272.pdf</li>
+<li id="ref-14">U.S. Nuclear Regulatory Commission. Reducing barriers to medical use licensing, proposed rule. Fed Regist 2026;91:47042 (27 July 2026). https://www.federalregister.gov/documents/2026/07/27/2026-15080/reducing-barriers-to-medical-use-licensing</li>
+</ol></section>

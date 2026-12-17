@@ -1,0 +1,225 @@
+{
+  "slot": "GI05",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 50-year-old woman undergoes MRI for abnormal liver function tests and is found to have an asymptomatic 3.2-cm cystic lesion in the pancreatic tail. Axial T2-weighted MRI is shown; the arrow marks a finding along the cyst wall. What is the next best step?",
+      "image": {
+        "src": "3460559/ci12905403.webp",
+        "crop": [
+          0,
+          0,
+          0.52,
+          1
+        ],
+        "alt": "Axial T2-weighted MRI of the upper abdomen"
+      },
+      "options": [
+        "Endoscopic ultrasound with fine-needle aspiration",
+        "Follow-up MRI in 1 year",
+        "Follow-up MRI every 2 years",
+        "No further imaging",
+        "Percutaneous catheter drainage"
+      ],
+      "answer": 0,
+      "explain": "The cyst is larger than 3 cm and has a mural nodule (arrow), both features of a mucinous neoplasm that may have become malignant. Cysts with a solid component need active workup: EUS shows nodules and wall thickening in fine detail and allows aspiration for CEA and cytology before resection. Routine imaging follow-up is only appropriate for cysts smaller than 3 cm without mural nodules, solid components or duct dilation.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 51-year-old woman undergoes CT for hematuria. An incidental mass is found in the pancreatic tail; the arrow marks a feature of its wall. It does not communicate with the pancreatic duct. What is the most likely diagnosis?",
+      "image": {
+        "src": "3460559/ci12905404.webp",
+        "crop": null,
+        "alt": "Axial contrast-enhanced CT of the left upper abdomen"
+      },
+      "options": [
+        "Mucinous cystic neoplasm",
+        "Serous cystadenoma",
+        "Branch-duct IPMN",
+        "Pancreatic pseudocyst",
+        "Solid pseudopapillary neoplasm"
+      ],
+      "answer": 0,
+      "explain": "A septated cystic mass in the body or tail of a middle-aged woman with peripheral, curvilinear (eggshell) wall calcification and no duct communication is a mucinous cystic neoplasm. Calcification, septal and wall thickening are associated with malignancy, as in this cystadenocarcinoma. Serous cystadenoma calcifies centrally in a stellate scar rather than peripherally, and branch-duct IPMN communicates with the duct.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 71-year-old woman has CT for left lower quadrant pain. An incidental mass is seen in the pancreatic head (arrow) without biliary or pancreatic duct dilation. What is the most likely diagnosis?",
+      "image": {
+        "src": "3460559/ci12905405.webp",
+        "crop": [
+          0,
+          0,
+          0.47,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the upper abdomen"
+      },
+      "options": [
+        "Serous cystadenoma",
+        "Mucinous cystic neoplasm",
+        "Pancreatic ductal adenocarcinoma",
+        "Pancreatic neuroendocrine tumor",
+        "Pancreatic pseudocyst"
+      ],
+      "answer": 0,
+      "explain": "A lobulated, sponge-like or honeycomb mass of innumerable tiny cysts separated by thin enhancing septa in an older woman is a microcystic serous cystadenoma, the benign 'grandmother tumor'. A calcified central stellate scar, when present, is pathognomonic. Because the microcysts are so small the lesion can look almost solid on CT, but it does not obstruct the ducts as an adenocarcinoma would; T2-weighted MRI or EUS shows the microcysts.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 74-year-old man has incidental pancreatic cysts on CT performed for back pain. MRCP is shown; the arrows mark the lesions. What is the most likely diagnosis?",
+      "image": {
+        "src": "3460559/ci12905407.webp",
+        "crop": [
+          0,
+          0.525,
+          0.525,
+          1
+        ],
+        "alt": "MRCP image of the pancreaticobiliary tree"
+      },
+      "options": [
+        "Branch-duct IPMN",
+        "Main-duct IPMN",
+        "Serous cystadenoma",
+        "Mucinous cystic neoplasm",
+        "Pancreatic pseudocyst"
+      ],
+      "answer": 0,
+      "explain": "Small cystic lesions arising from side branches and communicating with a nondilated main pancreatic duct in an older man are typical of branch-duct IPMNs, which are often multifocal. Main-duct IPMN would distend the main pancreatic duct itself and carries a much higher malignancy risk. Mucinous cystic neoplasms do not communicate with the duct and occur almost exclusively in women.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 76-year-old man has contrast-enhanced CT for unrelated reasons. The arrow marks the abnormality in the pancreatic body. Other images show no pancreatic head mass and no biliary dilation. What is the most likely diagnosis?",
+      "image": {
+        "src": "3460559/ci12905408.webp",
+        "crop": [
+          0,
+          0,
+          0.5,
+          0.48
+        ],
+        "alt": "Axial contrast-enhanced CT of the upper abdomen"
+      },
+      "options": [
+        "Main-duct IPMN",
+        "Branch-duct IPMN",
+        "Serous cystadenoma",
+        "Mucinous cystic neoplasm",
+        "Pancreatic pseudocyst"
+      ],
+      "answer": 0,
+      "explain": "Diffuse, tortuous dilation of the main pancreatic duct without an obstructing head mass in an older man suggests a main-duct IPMN, in which mucin distends the duct. It has a significantly higher malignancy rate than branch-duct IPMN and needs immediate further evaluation (pancreas-protocol MRI/MRCP and EUS) rather than routine surveillance. Branch-duct IPMN produces cysts off a nondilated main duct.",
+      "ref": "s7"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 68-year-old woman undergoes MRI for abnormal liver function tests. A coronal T2-weighted image is shown. Click the incidental pancreatic lesion.",
+      "image": {
+        "src": "3460559/ci12905407.webp",
+        "crop": [
+          0.57,
+          0,
+          1,
+          0.4
+        ],
+        "alt": "Coronal T2-weighted MRI of the upper abdomen"
+      },
+      "spot": [
+        0.57,
+        0.42,
+        0.73,
+        0.68
+      ],
+      "explain": "The well-circumscribed, very T2-bright cystic lesion lies in the pancreatic body. It is a 2.6-cm side-branch IPMN with no mural thickening, septations or main-duct dilation, so it can be safely followed. Heavily T2-weighted MRI and MRCP are the best tools for spotting and characterizing such cysts, including their communication with the duct.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 34-year-old woman has an incidental 6-cm smooth-contoured cystic mass with a few thin septations in the pancreatic tail. It does not communicate with the pancreatic duct. Which histologic feature defines the most likely lesion?",
+      "options": [
+        "Ovarian-type stroma beneath mucinous epithelium",
+        "Glycogen-rich cuboidal epithelium",
+        "Fibrous wall without an epithelial lining",
+        "Papillary growth within the pancreatic ducts",
+        "Solid and pseudopapillary architecture"
+      ],
+      "answer": 0,
+      "explain": "This is a mucinous cystic neoplasm: a smoothly marginated, septated body or tail cyst in a woman of childbearing age (the 'mother tumor') that does not communicate with the duct. It is lined by mucin-producing columnar epithelium over ovarian-type stroma. Intraductal papillary growth defines IPMN, a fibrous wall with no epithelial lining defines a pseudocyst, and cuboidal epithelium defines serous cystadenoma.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 3-cm unilocular cyst in the pancreatic body is aspirated during endoscopic ultrasound. The fluid carcinoembryonic antigen (CEA) is 480 ng/mL and amylase is 90 U/L. Which lesion is most likely?",
+      "options": [
+        "Mucinous cystic neoplasm",
+        "Serous cystadenoma",
+        "Pancreatic pseudocyst",
+        "Lymphoepithelial cyst"
+      ],
+      "answer": 0,
+      "explain": "A cyst-fluid CEA above about 192 ng/mL is highly specific for a mucinous cyst (MCN or IPMN) and separates mucinous from nonmucinous cysts more accurately than morphology. An amylase below 250 U/L essentially excludes a pseudocyst, which typically has very high amylase from its communication with the duct. Serous cystadenomas have low CEA.",
+      "ref": "s13"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 2.4-cm multilocular cystic lesion in the pancreatic body could be either a mucinous cystic neoplasm or a branch-duct IPMN. Which imaging finding most strongly favors branch-duct IPMN?",
+      "options": [
+        "Communication with the main pancreatic duct",
+        "Peripheral eggshell calcification",
+        "Smooth spherical contour with internal septations",
+        "Location in the pancreatic tail",
+        "Presentation in a middle-aged woman"
+      ],
+      "answer": 0,
+      "explain": "Branch-duct IPMNs arise from side branches and communicate with the main pancreatic duct; on MRCP this connection, often with a pleomorphic, grape-like cluster of cysts, is the key discriminator. Mucinous cystic neoplasms do not communicate with the duct and characteristically show a smooth spherical contour, body or tail location, peripheral calcification and a female predominance.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 2.5-cm incidental pancreatic cyst in a 60-year-old woman is to be characterized and followed with imaging. Which modality is preferred, and why?",
+      "options": [
+        "MRI with MRCP, for its superior contrast resolution of septa, nodules and ductal communication",
+        "Multiphase CT, for its superior spatial resolution of mural calcification",
+        "Transabdominal ultrasound, for its lack of ionizing radiation and low cost",
+        "FDG PET/CT, for its ability to detect metabolically active malignant transformation",
+        "Contrast-enhanced CT, for its fast acquisition and wide availability"
+      ],
+      "answer": 0,
+      "explain": "MRI with MRCP is the preferred modality for characterizing and following pancreatic cysts because its contrast resolution best shows septa, mural nodules and communication with the main pancreatic duct, without radiation over years of surveillance. CT shows calcification well but is less sensitive to these features. Whichever modality is used, measurements must be made consistently so that growth is not misjudged.",
+      "ref": "s14"
+    },
+    {
+      "kind": "management",
+      "stem": "A 66-year-old man has an incidental 2.2-cm cyst in the pancreatic body. Which additional finding would most strongly warrant further evaluation rather than routine imaging surveillance?",
+      "options": [
+        "Dilation of the main pancreatic duct",
+        "Communication with a nondilated duct",
+        "A thin, imperceptible cyst wall",
+        "Stability in size over 2 years",
+        "Location in the uncinate process"
+      ],
+      "answer": 0,
+      "explain": "Asymptomatic cysts under 3 cm without mural thickening, mural nodules, solid components or main pancreatic duct dilation are usually benign and can be safely watched. Main duct dilation suggests main-duct or mixed IPMN, which has a much higher malignancy rate, and calls for EUS and surgical evaluation. Communication with a nondilated duct simply indicates a branch-duct IPMN.",
+      "ref": "s14"
+    },
+    {
+      "kind": "management",
+      "stem": "An 84-year-old man with severe heart failure and oxygen-dependent COPD has a CT pulmonary angiogram. A 1.8-cm simple-appearing cyst is incidentally noted in the pancreatic tail. He would not be a candidate for pancreatic surgery. What is the most appropriate recommendation?",
+      "options": [
+        "No imaging follow-up",
+        "MRI with MRCP in 1 year",
+        "Endoscopic ultrasound with aspiration",
+        "Contrast-enhanced CT in 6 months",
+        "Referral for distal pancreatectomy"
+      ],
+      "answer": 0,
+      "explain": "Surveillance is worthwhile only if finding growth or malignant transformation would lead to treatment. A small, simple-appearing cyst in an elderly patient who is not a surgical candidate does not need follow-up imaging. In a younger, healthy patient the same lesion would usually be followed, preferably with MRI.",
+      "ref": "s14"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<!--title: MRI sequences: GRE contrast, EPI and fast spin echo-->
+<section><h2 id="s13-1-7-4-2">Gradient echo: what it buys and what it costs</h2>
+<p>A gradient echo (GRE) has no 180° pulse, so it decays with T2* and can use a very short TE and TR (Lesson 67). Its <strong>advantages</strong> are speed (breath-hold 3D volumes, multiphase dynamic series and cine), low SAR, T2* sensitivity to hemorrhage, iron and calcification, bright inflowing blood for time-of-flight MRA (Lesson 71), and in-phase and opposed-phase images in one breath hold.</p>
+<p>Its <strong>disadvantages</strong> are no true T2 weighting, signal voids and distortion near metal and air–tissue interfaces, dark “India ink” boundaries at opposed-phase TEs, and lower SNR per excitation. Near an implant the fix is to switch to fast spin echo, whose refocusing pulses remove most of that T2* loss. A longer TE only makes the void larger.</p>
+
+<h3 id="s13-1-7-4-3">Flip angle and signal</h3>
+<p>In a spoiled GRE at steady state, the signal of each tissue peaks at the <strong>Ernst angle</strong>, cos α<sub>E</sub> = e<sup>−TR/T1</sup>. A short TR or a long T1 gives a small Ernst angle. For TR 5 ms and T1 1000 ms, cos α<sub>E</sub> = e<sup>−0.005</sup> = 0.995, so α<sub>E</sub> ≈ 5.7°. When TR ≪ T1, a quick estimate is α<sub>E</sub> ≈ √(2TR/T1) in radians.</p>
+<p><a class="xref" href="#x-phy30-d4">Figure 68.1</a> plots the signal for TR 7 ms. The Ernst angle is about 13° for fat, 9° for liver and 3° for fluid. At very small angles all tissues give nearly the same signal, so the image is PD-weighted, or T2*-weighted at a long TE. Above the Ernst angles every signal falls, and long-T1 tissues fall fastest, so T1 contrast grows and fluid darkens relative to fat.</p>
+
+<figure class="fig" id="x-phy30-d4"><img src="/physics/img/PHY30-d4.svg" width="760" height="420" alt="Graph of spoiled gradient-echo signal versus flip angle at TR 7 ms for fat, liver and fluid, each curve peaking at its Ernst angle of about 13, 9 and 3 degrees and separating more at large flip angles"><figcaption><b class="cap-label">Figure 68.1.</b> <span class="cap-p"><strong>Flip angle and T1 weighting in spoiled GRE.</strong> Signal against flip angle at TR 7 ms, with equal proton density and T2* ignored. Dots mark the Ernst angles, and above them the curves separate in T1 order.</span></figcaption></figure>
+
+<p>The angle that maximizes signal is not the one that maximizes contrast: breath-hold 3D T1 abdominal imaging uses about 9–12°, but hepatobiliary-phase imaging after gadoxetate often uses 35–40° for better lesion contrast, at the cost of SAR. Strong T1 weighting also amplifies short-T1 fat relative to water, so a heavily T1-weighted in-phase and opposed-phase pair overstates liver fat (<a class="xref" href="#x-phy30-p2">Figure 68.2</a>). Fat quantification therefore uses low flip angles, about 10°, plus T2* correction (covered with Dixon methods in Lesson 71).</p>
+
+<figure class="fig" id="x-phy30-p2"><img src="/api/img?k=phys/PHY30-p2.webp" width="1000" height="320" alt="Two in-phase axial liver gradient-echo images of the same patient, the left at flip angle 90 degrees with bright fat and fatty liver relative to spleen, the right at 15 degrees with flatter contrast"><figcaption><b class="cap-label">Figure 68.2.</b> <span class="cap-p"><strong>Flip angle changes T1 weighting.</strong> In-phase spoiled GRE images (TE 4.6 ms) of a fatty liver at flip angles of 90° (left) and 15° (right). At 90° fat and the fatty liver are bright relative to the spleen, and at 15° the T1 differences are much smaller. <span class="cap-src">Source: Cassidy FH et al, RadioGraphics 2009, Figure 16.</span></span></figcaption></figure>
+
+<h3 id="s13-1-7-4-4">Spoiling</h3>
+<p>Spoiling ensures that only longitudinal magnetization carries over from one TR to the next. <strong>Gradient spoiling</strong> applies a strong gradient pulse (a crusher) at the end of each TR to dephase the remaining transverse magnetization across the voxel, which is simple but incomplete. <strong>RF spoiling</strong> changes the phase of each excitation pulse in a quadratic pattern (117° is the classic increment), so that leftover transverse magnetization adds with scrambled phases and averages out. Most sequences combine both. Poor spoiling lets T2 effects brighten fluid on a nominally T1-weighted image.</p>
+
+<h3 id="s13-1-7-4-5">GRE contrast weightings</h3>
+<p>TR and flip angle together set T1 weighting, and TE sets T2* weighting. A <strong>T1-weighted</strong> GRE uses a short TR, a relatively large flip angle for that TR, and the shortest or an in-phase TE: for example 2D spoiled GRE at TR about 150 ms and α 70–80°, or 3D at TR 3–7 ms and α 10–15°. A <strong>T2*-weighted</strong> GRE, for blood products and calcification, uses a small flip angle and a long TE, for example α 15–20° and TE 15–25 ms at 1.5 T (susceptibility-weighted imaging is in Lesson 72). A small flip angle with a short TE is <strong>PD-weighted</strong>, and steady-state sequences give mixed T2*/T1 contrast with bright fluid.</p>
+<p>The TE of a GRE also sets the phase between fat and water. Fat precesses about 3.5 ppm slower than water, which is about 220 Hz at 1.5 T, so the two signals are opposed at about 2.2–2.3 ms and in phase at about 4.4–4.6 ms. At 3 T the shift is about 440 Hz and the times halve: opposed at about 1.1 ms, in phase at about 2.2–2.3 ms, and opposed again at about 3.4–3.5 ms.</p>
+<p>A voxel that contains both fat and water darkens on the opposed-phase image, which identifies microscopic fat in an adrenal adenoma or in steatosis. A voxel that contains only fat changes little between the two echoes. In the usual pairing the in-phase echo is the later one, so signal loss on it means T2* shortening from iron, hemosiderin, air or metal, with “blooming” (<a class="xref" href="#x-phy30-p3">Figure 68.3</a>). Some 3 T protocols pair 2.3 ms with 3.45 ms because 1.1 ms is hard to reach. The opposed-phase echo is then the later one, and T2* decay on it can mimic fat.</p>
+
+<figure class="fig" id="x-phy30-p3"><img src="/api/img?k=phys/PHY30-p3.webp" width="546" height="267" alt="Opposed-phase and in-phase axial gradient-echo images showing a round dark artifact from a metallic lead that is larger on the longer-TE in-phase image"><figcaption><b class="cap-label">Figure 68.3.</b> <span class="cap-p"><strong>TE and susceptibility blooming.</strong> The signal void from a metallic lead near the stomach is larger on the in-phase image (right, longer TE, arrow) than on the opposed-phase image (left), because a longer TE allows more T2* dephasing. <span class="cap-src">Source: Shetty AS et al, RadioGraphics 2024, online presentation, T1 GRE chemical shift slide.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> On a dual-echo GRE, signal loss on the opposed-phase image means intravoxel fat, and signal loss on the in-phase (longer TE) image means susceptibility, such as iron.</p>
+</section>
+
+<section><h2 id="s13-1-7-5">Echo-planar imaging</h2>
+<p>Echo-planar imaging (EPI) collects many lines of k-space after a single excitation. The readout gradient oscillates rapidly between positive and negative polarity, forming a gradient echo at each reversal, and a small phase-encoding “blip” between echoes steps to the next line. A full slice takes on the order of 100 ms or less. EPI underlies diffusion, perfusion and functional MRI. It demands strong, fast gradients (Lesson 70), with loud noise and peripheral nerve stimulation limits (Lesson 75).</p>
+
+<h3 id="s13-1-7-5-1">Single-shot EPI</h3>
+<p>In single-shot EPI all the lines follow one excitation. Motion is frozen, but the long readout has costs. Each successive line is acquired one echo spacing later, so in the phase-encoding direction the effective bandwidth per pixel is only about 1/(total readout time). For example, 128 lines at an echo spacing of 0.5 ms take 64 ms, which gives about 16 Hz per pixel. Fat is shifted about 220 Hz at 1.5 T, so it is displaced about 14 pixels in the phase direction, and about 28 at 3 T. The frequency direction has a wide bandwidth and only a small shift.</p>
+<p>A shift of 14 pixels is not subtle, so EPI always uses fat suppression. The same low bandwidth is why susceptibility differences produce large geometric distortion and signal pile-up at the skull base, at the sinuses and near metal (Lesson 74). Parallel imaging that halves the echo train also halves these shifts. The other weaknesses are T2* blurring, N/2 (Nyquist) ghosts from odd–even echo mismatch, and limited resolution.</p>
+
+<h3 id="s13-1-7-5-2">Multi-shot EPI</h3>
+<p>Multi-shot (segmented) EPI divides k-space among several excitations, as interleaved shots in the phase-encoding direction or as readout-segmented schemes that split the frequency direction. Each echo train is shorter, so distortion, susceptibility artifact and blurring decrease and resolution can increase. The costs are longer scans and motion-induced phase errors between shots, which need navigator correction. Readout-segmented diffusion imaging is used for the prostate next to a hip prosthesis, and reduced field-of-view (“zoomed”) EPI shortens the train by imaging a narrow band.</p>
+
+<h3 id="s13-1-7-5-3">T2* contrast</h3>
+<p>A gradient-echo EPI sequence has no refocusing pulse, so its contrast is inherently <strong>T2*-weighted</strong>. BOLD functional MRI detects small T2* changes as deoxyhemoglobin falls in active cortex, typically at a TE of about 30 ms at 3 T. Dynamic susceptibility contrast perfusion follows the T2* signal drop as a gadolinium bolus passes through the brain (Lesson 72). Adding a 180° pulse makes <strong>spin-echo EPI</strong>, which is T2-weighted and is the standard base for diffusion-weighted imaging. Its long TE explains T2 shine-through on diffusion images.</p>
+<p class="callout"><strong>What they ask.</strong> Single-shot EPI is the fastest sequence but has the lowest bandwidth in the phase-encoding direction, so chemical shift and susceptibility distortions appear along phase encoding and grow with field strength and echo-train length.</p>
+</section>
+
+<section><h2 id="s13-1-7-6">Fast spin echo</h2>
+<p>Fast spin echo (FSE, also called turbo spin echo, TSE, or RARE) follows one 90° excitation with a train of 180° refocusing pulses. Each pulse produces a spin echo, and each echo receives a different phase-encoding step, so one TR fills several lines of k-space (<a class="xref" href="#x-phy30-d5">Figure 68.4</a>). Scan time becomes TR × phase-encoding steps × averages ÷ ETL. The 17-minute T2-weighted scan from Lesson 67 (TR 4000 ms, 256 lines, one average) drops to about 64 seconds with an echo train of 16.</p>
+
+<figure class="fig" id="x-phy30-d5"><img src="/physics/img/PHY30-d5.svg" width="880" height="432" alt="Fast spin-echo timing diagram with one 90 degree pulse and eight 180 degree pulses producing eight echoes that decay with T2, beside a k-space grid showing echo 8 placed at the center so that the effective TE is 96 milliseconds"><figcaption><b class="cap-label">Figure 68.4.</b> <span class="cap-p"><strong>Echo train and effective TE.</strong> With ETL 8 and echo spacing 12 ms, echoes form at 12, 24 … 96 ms, each smaller because of T2 decay, and each fills a band of k-space. Echo 8 fills the band containing k<sub>y</sub> = 0.</span></figcaption></figure>
+
+<h3 id="s13-1-7-6-1">Echo train length and echo spacing</h3>
+<p><strong>Echo train length</strong> (ETL, or turbo factor) is the number of echoes per excitation, and <strong>echo spacing</strong> (ESP) is the time between them. Typical 2D T2-weighted FSE uses ETLs of roughly 8–24. Single-shot FSE (HASTE, SSFSE, SSh-TSE) fills all of k-space after one excitation. With half-Fourier acquisition it takes about a second per image, which is useful for overviews, MRCP and moving patients.</p>
+<p>A longer ETL means a faster scan, at three costs. The first is <strong>blurring</strong>, because echoes acquired late in the train are weaker and filter the k-space data; it is worst for short-T2 tissues and long trains. The second is <strong>fewer slices per TR</strong>, because each train occupies more time. The third is <strong>more SAR</strong>, because each echo needs a 180° pulse. A shorter ESP reduces blurring, because the train finishes before the signal has decayed as far.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> SAR scales roughly with B0² and with flip angle squared, so 3 T protocols reduce the refocusing angle (for example 120–150°) or use variable-flip-angle trains, as in 3D FSE. Parallel imaging shortens the train needed for single-shot images.</p>
+
+<h3 id="s13-1-7-6-2">Effective TE</h3>
+<p>An FSE image mixes echoes with many TEs. Its contrast comes from the echo placed at the <strong>center of k-space</strong>, because the low spatial frequencies near k<sub>y</sub> = 0 carry most of the signal and contrast, while the periphery carries edges. The TE of that echo is the <strong>effective TE</strong> (TE<sub>eff</sub>). The operator chooses TE<sub>eff</sub>, and the scanner orders the phase-encoding steps accordingly. In <a class="xref" href="#x-phy30-d5">Figure 68.4</a>, echo 8 at 96 ms is mapped to the center, which gives a T2-weighted image. Putting echo 1 there instead would give a proton density–weighted image from the same train.</p>
+
+<h3 id="s13-1-7-6-3">T2 and T1 weighting in FSE</h3>
+<p><strong>T2-weighted FSE</strong> (long TR, TE<sub>eff</sub> about 80–120 ms) resembles conventional spin echo, apart from the blurring and three other differences.</p>
+<ul>
+<li><strong>Fat stays bright.</strong> Closely spaced 180° pulses suppress the J-coupling that dephases fat in conventional SE, so fat suppression is often added to see edema.</li>
+<li><strong>Magnetization transfer</strong> from off-resonance refocusing pulses meant for other slices slightly lowers the signal from muscle and cartilage.</li>
+<li><strong>Susceptibility sensitivity is lower.</strong> Repeated refocusing reduces T2* loss, which helps near metal but makes hemosiderin and calcification less conspicuous than on GRE.</li>
+</ul>
+<p><strong>T1-weighted FSE</strong> uses a short TR, a short TE<sub>eff</sub> and a short train of about 2–5 echoes, because longer trains add T2 weighting. <strong>PD-weighted FSE</strong> (long TR, short TE<sub>eff</sub>) is the standard musculoskeletal sequence. <a class="xref" href="#x-phy30-t3">Table 68.1</a> puts all the sequence families side by side.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Fast-recovery (driven-equilibrium) FSE adds a −90° “flip-back” pulse at the end of the train to return the remaining transverse magnetization to +z. Long-T2 fluid then recovers faster, so TR can be shortened while fluid stays bright (used in MRCP). Compressed sensing and deep-learning reconstruction shorten FSE further by reconstructing undersampled k-space.</p>
+<p class="callout"><strong>What they ask.</strong> FSE scan time is divided by the echo train length, and contrast is set by the effective TE, the TE of the echo placed at the center of k-space. Fat is brighter on FSE than on conventional SE T2-weighted images.</p>
+
+<figure class="tbl" id="x-phy30-t3"><figcaption><b class="cap-label">Table 68.1.</b> <span class="cap-title">Pulse sequence families compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Sequence</th><th>Echo formed by</th><th>Decay during TE</th><th>Speed</th><th>SAR</th><th>Typical uses</th></tr></thead>
+<tbody>
+<tr><td>Conventional SE</td><td>180° pulse</td><td>T2</td><td>Slow (1 line per TR)</td><td>Moderate</td><td>T1-weighted imaging</td></tr>
+<tr><td>FSE/TSE</td><td>Train of 180° pulses</td><td>T2</td><td>ETL times faster</td><td>High</td><td>T2 and PD imaging, MRCP</td></tr>
+<tr><td>IR (STIR, FLAIR)</td><td>180° refocusing, after a 180° inversion</td><td>T2 (plus T1 via TI)</td><td>Slower (long TR)</td><td>High</td><td>Fat or fluid nulling</td></tr>
+<tr><td>Spoiled GRE</td><td>Gradient reversal</td><td>T2*</td><td>Fast</td><td>Low</td><td>T1 dynamic, IP/OP, MRA, T2* blood</td></tr>
+<tr><td>bSSFP</td><td>Balanced gradients</td><td>T2/T1 contrast</td><td>Very fast</td><td>Moderate</td><td>Cardiac cine, fetal, bright blood</td></tr>
+<tr><td>Single-shot EPI</td><td>Gradient echo train</td><td>T2* (T2 if SE-EPI)</td><td>Fastest</td><td>Low</td><td>DWI, perfusion, fMRI</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h2 id="pl68-key">If you remember nothing else</h2>
+<ul>
+<li>Signal peaks at the Ernst angle, cos α<sub>E</sub> = e<sup>−TR/T1</sup>; larger flip angles at short TR increase T1 weighting, and small angles give PD or T2* weighting.</li>
+<li>Opposed-phase signal loss means intravoxel fat, and in-phase (longer TE) signal loss means susceptibility, such as iron.</li>
+<li>Single-shot EPI has very low bandwidth in the phase direction, so chemical shift and susceptibility distortion are large along phase encoding.</li>
+<li>Gradient-echo EPI is T2*-weighted (BOLD, perfusion), and spin-echo EPI is T2-weighted (diffusion).</li>
+<li>FSE scan time is TR × phase-encoding steps × averages ÷ ETL, and the effective TE is the TE of the echo at the center of k-space.</li>
+<li>A longer echo train costs blurring, slices per TR and SAR, and fat stays bright on FSE.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl68-refs">Sources</h2>
+<ol>
+<li>Shetty AS, Sipe AL, Zulfiqar M, et al. In-phase and opposed-phase imaging: applications of chemical shift and magnetic susceptibility in the chest and abdomen. RadioGraphics 2019;39(1):115–135. doi:10.1148/rg.2019180043</li>
+<li>Lee EM, Ibrahim EH, Dudek N, et al. Improving MR image quality in patients with metallic implants. RadioGraphics 2021;41(4):E126–E137. doi:10.1148/rg.2021200092</li>
+<li>Shetty AS, Nigogosyan Z, Stephen V, et al. Body MRI pulse sequences: atlas and user guide. RadioGraphics 2024;44(1):e230085 and online presentation. doi:10.1148/rg.230085</li>
+<li>Cassidy FH, Yokoo T, Aganovic L, et al. Fatty liver disease: MR imaging techniques for the detection and quantification of liver steatosis. RadioGraphics 2009;29(1):231–260. doi:10.1148/rg.291075123</li>
+<li>Zur Y, Wood ML, Neuringer LJ. Spoiling of transverse magnetization in steady-state sequences. Magn Reson Med 1991;21(2):251–263. doi:10.1002/mrm.1910210210</li>
+<li>Hennig J, Nauerth A, Friedburg H. RARE imaging: a fast imaging method for clinical MR. Magn Reson Med 1986;3(6):823–833. doi:10.1002/mrm.1910030602</li>
+</ol></section>

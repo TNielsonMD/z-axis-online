@@ -1,0 +1,107 @@
+{
+  "slot": "MK02",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 22-year-old man injured his shoulder while skiing; his shoulder was reduced in the emergency department. Coronal CT of the shoulder is shown. What does the arrow indicate?",
+      "image": { "src": "4519440/12245_2015_75_Fig1_HTML.webp", "crop": [0.505, 0, 1, 1], "alt": "Coronal CT of the shoulder, bone window" },
+      "options": ["Hill-Sachs impaction fracture", "Reverse Hill-Sachs impaction fracture", "Bony Bankart fracture", "Isolated greater tuberosity avulsion", "Subchondral humeral head osteonecrosis"],
+      "answer": 0,
+      "explain": "An impaction defect of the posterolateral (superolateral on this coronal image) humeral head is a Hill-Sachs fracture, produced when the head impacts the anteroinferior glenoid rim during anterior dislocation. A reverse Hill-Sachs lies on the anteromedial head and follows posterior dislocation. Bony Bankart fractures involve the glenoid rim, not the humeral head.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 25-year-old man is imaged after reduction of a first-time traumatic shoulder dislocation. Axial CT of the shoulder is shown. What does the arrow indicate?",
+      "image": { "src": "4519440/12245_2015_75_Fig2_HTML.webp", "crop": [0.525, 0, 1, 0.485], "alt": "Axial CT of the shoulder, bone window" },
+      "options": ["Anterior glenoid rim fracture", "Posterior glenoid rim fracture", "Coracoid process fracture", "Lesser tuberosity avulsion", "Os acromiale"],
+      "answer": 0,
+      "explain": "The fragment arises from the anterior glenoid rim: an osseous (bony) Bankart fracture, the glenoid-side counterpart of the Hill-Sachs lesion after anterior dislocation. A posterior rim fracture would suggest posterior instability, and the coracoid and lesser tuberosity are separate structures anterior to the joint. Bony Bankart lesions contribute to recurrent anterior instability and may need bone reconstruction if glenoid bone loss is large.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 35-year-old man fell onto his outstretched, pronated hand and has forearm and wrist pain. PA radiograph of the forearm is shown. Click the fracture.",
+      "image": { "src": "4519440/12245_2015_75_Fig3_HTML.webp", "crop": [0, 0, 0.505, 1], "alt": "PA radiograph of the forearm" },
+      "spot": [0.48, 0.29, 0.8, 0.47],
+      "explain": "There is a displaced fracture of the distal third of the radial shaft. A fall on an outstretched pronated hand producing a mid-to-distal radial shaft fracture should always prompt dedicated wrist views, because an associated injury at the wrist changes management from closed treatment to surgery.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old man has a displaced fracture of the distal third of the radial shaft on forearm radiographs. A dedicated wrist radiograph is shown. What is the diagnosis?",
+      "image": { "src": "4519440/12245_2015_75_Fig3_HTML.webp", "crop": [0.525, 0, 1, 0.525], "alt": "Radiograph of the wrist" },
+      "options": ["Galeazzi fracture-dislocation", "Monteggia fracture-dislocation", "Essex-Lopresti fracture-dislocation", "Colles fracture", "Smith fracture"],
+      "answer": 0,
+      "explain": "The arrowheads mark widening of the distal radioulnar joint (DRUJ); combined with a mid-to-distal radial shaft fracture this is a Galeazzi fracture-dislocation. Essex-Lopresti also disrupts the DRUJ, but the fracture is a comminuted radial head fracture with interosseous membrane tear, not a shaft fracture. Monteggia is the reverse pattern: proximal ulnar fracture with radial head dislocation.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 9-year-old boy fell from monkey bars and has a painful, swollen forearm and elbow. Lateral radiograph of the forearm is shown. What is the most likely diagnosis?",
+      "image": { "src": "4519440/12245_2015_75_Fig4_HTML.webp", "crop": [0.515, 0, 1, 1], "alt": "Lateral radiograph of the forearm including the elbow" },
+      "options": ["Monteggia fracture-dislocation", "Galeazzi fracture-dislocation", "Essex-Lopresti fracture-dislocation", "Isolated ulnar shaft fracture", "Supracondylar humeral fracture"],
+      "answer": 0,
+      "explain": "An angulated proximal ulnar fracture (arrow) with the radial head no longer aligned with the capitellum (arrowheads) is a Monteggia fracture-dislocation. Calling it an isolated ulnar fracture is the classic miss: with any ulnar shaft fracture, confirm that a line through the radial shaft passes through the capitellum on every view. Galeazzi is the distal counterpart, a radial shaft fracture with DRUJ disruption.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 72-year-old woman tripped and fell forward onto her outstretched hand. The AP view showed a transverse distal radial metaphyseal fracture without articular extension. Lateral radiograph of the wrist is shown. What is the diagnosis?",
+      "image": { "src": "4519440/12245_2015_75_Fig5_HTML.webp", "crop": [0, 0, 0.48, 1], "alt": "Lateral radiograph of the wrist" },
+      "options": ["Colles fracture", "Smith fracture", "Barton fracture", "Reverse Barton fracture", "Galeazzi fracture-dislocation"],
+      "answer": 0,
+      "explain": "An extra-articular transverse distal radius fracture with dorsal angulation of the distal fragment is a Colles fracture, clinically the dinner fork deformity. A Smith fracture has volar angulation or displacement and usually follows a fall on a flexed wrist. Barton fractures are oblique and intra-articular, with the rim fragment and carpus displaced together.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 30-year-old man punched a wall and has pain and swelling at the base of the thumb. PA radiograph of the hand is shown. What is the most likely diagnosis?",
+      "image": { "src": "4519440/12245_2015_75_Fig8_HTML.webp", "crop": [0, 0, 0.39, 1], "alt": "PA radiograph of the hand" },
+      "options": ["Rolando fracture", "Bennett fracture", "Gamekeeper (skier's) thumb", "Extra-articular first metacarpal base fracture", "Boxer's fracture"],
+      "answer": 0,
+      "explain": "A comminuted intra-articular fracture of the first metacarpal base with three or more fragments in a T or Y configuration is a Rolando fracture. A Bennett fracture is a single oblique intra-articular fracture separating a volar-ulnar fragment from the shaft. Rolando fractures are more severe and unstable and are treated surgically.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 28-year-old man has a spiral fracture of the distal third of the humeral shaft after a motorcycle crash. The distal fragment is displaced with its proximal end deviated radially. Which complication is this fracture pattern classically associated with?",
+      "options": ["Radial nerve palsy", "Ulnar nerve palsy", "Median nerve palsy", "Axillary nerve palsy", "Brachial artery occlusion"],
+      "answer": 0,
+      "explain": "This is a Holstein-Lewis fracture. At the distal third of the humerus the radial nerve passes through the lateral intermuscular septum in direct contact with bone, so it is prone to injury (wrist drop). Axillary nerve injury goes with proximal humeral fractures and shoulder dislocation, not distal shaft fractures.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 40-year-old woman fell from a height onto her outstretched hand. Elbow radiographs show a comminuted radial head fracture. She also reports wrist pain. What is the next best step in imaging?",
+      "options": ["Dedicated wrist radiographs", "MRI of the elbow", "CT angiography of the forearm", "Bone scintigraphy", "Repeat elbow radiographs in 10 days"],
+      "answer": 0,
+      "explain": "A radial head fracture, especially comminuted from high axial load, should prompt dedicated wrist radiographs to look for DRUJ disruption. Radial head fracture plus DRUJ dislocation and interosseous membrane disruption is the Essex-Lopresti injury, which needs radial head fixation or replacement and DRUJ stabilization. Missing the wrist component leads to proximal radial migration and chronic instability.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 19-year-old man has recurrent anterior shoulder instability. On conventional radiographs, which view best shows a Hill-Sachs impaction fracture?",
+      "options": ["AP view with the arm internally rotated", "AP view with the arm externally rotated", "Scapular Y view", "Grashey view in neutral rotation", "Zanca view"],
+      "answer": 0,
+      "explain": "Internal rotation turns the posterolateral humeral head into profile, so the Hill-Sachs defect is best seen on the internally rotated AP view. External rotation projects the greater tuberosity and hides the posterolateral head. CT best shows the lesion's size and location and also evaluates for an associated bony Bankart fracture.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old man fell onto an outstretched, dorsiflexed wrist. The lateral radiograph shows an oblique fracture through the dorsal rim of the distal radius that extends into the radiocarpal articular surface, with the triangular rim fragment and the carpus displaced dorsally together. What is the diagnosis?",
+      "options": ["Barton fracture", "Reverse Barton fracture", "Colles fracture", "Smith fracture", "Chauffeur fracture"],
+      "answer": 0,
+      "explain": "An oblique intra-articular fracture of the dorsal radial rim with the carpus following the fragment is a Barton fracture; when the volar rim is sheared off with volar carpal displacement it is a reverse (volar) Barton fracture. Colles and Smith fractures are transverse metaphyseal fractures, classically extra-articular. Barton fractures are unstable and often need surgical fixation.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 26-year-old man has an oblique intra-articular fracture at the base of the first metacarpal with a small volar-ulnar fragment. The large distal shaft fragment is displaced proximally. Which structure is chiefly responsible for this displacement?",
+      "options": ["Abductor pollicis longus tendon", "Volar (anterior) oblique ligament", "Flexor pollicis longus tendon", "Ulnar collateral ligament", "Extensor pollicis longus tendon"],
+      "answer": 0,
+      "explain": "In a Bennett fracture the small volar-ulnar fragment stays in place, anchored by the volar (anterior) oblique ligament, while the abductor pollicis longus pulls the shaft fragment proximally. This deforming force is why Bennett fractures with significant articular step-off (more than 2 mm) are reduced and fixed surgically. The volar oblique ligament is the tempting answer, but it holds the small fragment rather than displacing the shaft.",
+      "ref": "s13"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[
+  { "file": "PHY02-p1", "pdf": "rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.pdf", "page": 10, "figure": "Figure 6", "panels": "all", "crop": [0.115, 0.062, 0.892, 0.448], "note": "virtual monoenergetic images 90 to 40 keV: iodine CT number rises toward the K-edge" },
+  { "file": "PHY02-p2", "pdf": "rajiah-et-al-2020-update-on-multienergy-ct-physics-principles-and-applications.pdf", "page": 11, "figure": "Figure 8", "panels": "a, b and c", "crop": [0.143, 0.060, 0.882, 0.493], "note": "metal and beam-hardening streaks fall from 65 to 100 to 150 keV" }
+]

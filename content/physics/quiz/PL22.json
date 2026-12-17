@@ -1,0 +1,155 @@
+{
+ "slot": "PL22",
+ "questions": [
+  {
+   "id": "PHY10-011",
+   "kind": "scenario",
+   "topic": "Counseling a pregnant patient",
+   "stem": "After a single-phase CT of the abdomen and pelvis for appendicitis, a patient learns she is 12 weeks pregnant by her last menstrual period. A physicist estimates the uterine dose at 20 mGy. What is the most appropriate counseling?",
+   "options": [
+    "Malformations are not expected; the only effect to discuss is a small increase in lifetime cancer risk",
+    "She is in the most sensitive window, so termination should be offered",
+    "Intellectual disability is likely because exposure occurred during neuronal migration",
+    "The all-or-none period means the pregnancy will either fail or be normal"
+   ],
+   "answer": 0,
+   "explain": "Below 50 mGy no tissue reaction is expected at any stage, even at 10 post-conception weeks, and below 100 mGy termination is never justified on radiation grounds. The remaining risk is stochastic: by the ACR–SPR estimate at most about 0.8% added lifetime cancer risk after 20 mGy. The all-or-none period is the first 2 weeks after conception.",
+   "ref": "s6-7-1-3"
+  },
+  {
+   "id": "PHY10-016",
+   "kind": "scenario",
+   "topic": "Third-trimester exposure",
+   "stem": "A pregnant trauma patient at 32 weeks' gestation has a CT of the abdomen and pelvis with an estimated fetal dose of 30 mGy. Which potential fetal effect remains relevant?",
+   "options": [
+    "Organ malformation",
+    "Childhood cancer",
+    "Fetal death",
+    "Microcephaly"
+   ],
+   "answer": 1,
+   "explain": "In the third trimester no tissue reaction is expected at diagnostic doses; malformation, death and small head size need exposure earlier in pregnancy and higher doses. Cancer risk is stochastic and persists throughout pregnancy, so it is the only one to discuss.",
+   "ref": "s6-7-1-3"
+  },
+  {
+   "id": "PHY10-017",
+   "kind": "regulation",
+   "topic": "Termination guidance",
+   "stem": "According to ICRP Publication 84, below what conceptus dose is termination of pregnancy not justified on the basis of radiation risk?",
+   "options": [
+    "10 mGy",
+    "50 mGy",
+    "500 mGy",
+    "100 mGy"
+   ],
+   "answer": 3,
+   "explain": "ICRP 84: below 100 mGy termination is not justified on radiation grounds; 100–500 mGy is an individual decision; above 500 mGy significant fetal damage is possible. 50 mGy is the level below which no tissue reaction is expected at any stage, a different rule.",
+   "ref": "s6-7-1-3"
+  },
+  {
+   "id": "PHY10-018",
+   "kind": "calculation",
+   "topic": "Excess relative risk",
+   "stem": "In an exposed cohort the leukemia rate is 1.5 times the rate in a matched unexposed cohort. What is the excess relative risk (ERR)?",
+   "options": [
+    "0.5",
+    "1.5",
+    "2.5",
+    "0.15"
+   ],
+   "answer": 0,
+   "explain": "ERR = RR − 1 = 1.5 − 1 = 0.5, a 50% increase. 1.5 is the relative risk itself. ERR describes the proportional increase over background; the excess absolute risk is the difference in rates.",
+   "ref": "s6-8-2"
+  },
+  {
+   "id": "PHY10-019",
+   "kind": "concept",
+   "topic": "BEIR VII models",
+   "stem": "Which dose–response models does BEIR VII use for solid cancers and for leukemia?",
+   "options": [
+    "Threshold for solid cancers; linear no-threshold for leukemia",
+    "Linear-quadratic for both",
+    "Linear no-threshold for solid cancers; linear-quadratic for leukemia",
+    "Linear no-threshold for both, with hormesis below 100 mSv"
+   ],
+   "answer": 2,
+   "explain": "BEIR VII judged LNT the best fit for solid cancers and modeled leukemia, whose dose–response curves upward, as linear-quadratic. It rejected hormesis and threshold models as a basis for risk estimation.",
+   "ref": "s6-8-3-2"
+  },
+  {
+   "id": "PHY10-020",
+   "kind": "calculation",
+   "topic": "DDREF",
+   "stem": "High-dose-rate data give a cancer risk coefficient of about 10% per Sv. ICRP applies its dose and dose-rate effectiveness factor to obtain the coefficient for low-dose, low-dose-rate exposure. What is the result?",
+   "options": [
+    "About 20% per Sv",
+    "About 6.7% per Sv",
+    "About 10% per Sv",
+    "About 5% per Sv"
+   ],
+   "answer": 3,
+   "explain": "ICRP 103 uses a DDREF of 2: 10% ÷ 2 = 5% per Sv. 6.7% would result from the BEIR VII value of 1.5, and multiplying instead of dividing gives 20%. The DDREF reflects the dominance of the linear term at low dose rate.",
+   "ref": "s6-8-3-1"
+  },
+  {
+   "id": "PHY10-021",
+   "kind": "concept",
+   "topic": "Nontargeted effects",
+   "stem": "Which phenomenon, if important in vivo, would make the true risk at very low doses HIGHER than predicted by the linear no-threshold model?",
+   "options": [
+    "Adaptive response",
+    "Radiation hormesis",
+    "Bystander effect",
+    "Dose-rate sparing"
+   ],
+   "answer": 2,
+   "explain": "Bystander signaling and genomic instability damage cells that were not hit, so the affected population exceeds the irradiated one and the curve becomes supralinear. Adaptive response and hormesis predict less risk than LNT, and dose-rate sparing lowers risk at low dose rate.",
+   "ref": "s6-8-3-4"
+  },
+  {
+   "id": "PHY10-022",
+   "kind": "scenario",
+   "topic": "Information sources",
+   "stem": "A hospital's radiation safety committee is reviewing its nuclear medicine program and asks which organization's rules it is legally bound to follow, rather than merely advised to consider. Which organization is that?",
+   "options": [
+    "International Commission on Radiological Protection",
+    "National Council on Radiation Protection and Measurements",
+    "UN Scientific Committee on the Effects of Atomic Radiation",
+    "Nuclear Regulatory Commission"
+   ],
+   "answer": 3,
+   "explain": "The NRC licenses radioactive materials and writes binding rules in 10 CFR 20 and 35. ICRP and NCRP make recommendations that have no force until adopted, and UNSCEAR assesses exposure and effects without recommending limits.",
+   "ref": "s6-9-1-5"
+  },
+  {
+   "id": "PHY10-023",
+   "kind": "scenario",
+   "topic": "ACR Appropriateness Criteria",
+   "stem": "An ACR Appropriateness Criteria table lists an adult exam with a rating of 8 and a relative radiation level of four symbols. How should this be read?",
+   "options": [
+    "Usually appropriate; effective dose about 10–30 mSv",
+    "May be appropriate; effective dose about 1–10 mSv",
+    "Usually appropriate; effective dose about 30–100 mSv",
+    "Usually not appropriate; effective dose about 10–30 mSv"
+   ],
+   "answer": 0,
+   "explain": "Ratings 7–9 are usually appropriate, 4–6 may be appropriate and 1–3 usually not appropriate. Four symbols correspond to 10–30 mSv for an adult; three symbols are 1–10 mSv and five are 30–100 mSv. Pediatric bands are lower.",
+   "ref": "s6-9-1-7"
+  },
+  {
+   "id": "PHY10-024",
+   "kind": "scenario",
+   "topic": "CTCAE skin grading",
+   "stem": "Three weeks after a long embolization, a patient has moist desquamation on the back that extends well beyond the skin folds and bleeds with minor abrasion. What CTCAE grade of radiation dermatitis is this?",
+   "options": [
+    "Grade 1",
+    "Grade 2",
+    "Grade 3",
+    "Grade 4"
+   ],
+   "answer": 2,
+   "explain": "CTCAE grade 3 is moist desquamation outside skin folds with bleeding from minor trauma. Grade 2 limits moist desquamation mainly to folds, grade 1 is faint erythema or dry desquamation, and grade 4 requires full-thickness necrosis or ulceration.",
+   "ref": "s6-9-1-6"
+  }
+ ]
+}

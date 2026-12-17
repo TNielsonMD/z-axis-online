@@ -1,0 +1,108 @@
+{
+  "slot": "GI12",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 21-year-old woman with a systemic necrotizing vasculitis develops acute left upper quadrant pain. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4805612/13244_2016_467_Fig4_HTML.webp", "crop": [0, 0.3, 1, 0.645], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Splenic infarcts", "Splenic lacerations", "Splenic microabscesses", "Splenic lymphoma", "Splenic hemangiomas"],
+      "answer": 0,
+      "explain": "Peripheral, wedge-shaped, nonenhancing areas whose bases sit on the splenic capsule are the classic appearance of acute splenic infarction, here from vasculitis (other causes include cardiac emboli, hemoglobinopathies, and torsion). Lacerations are linear or branching clefts in the setting of trauma and are usually accompanied by perisplenic hemorrhage. Over time infarcts become sharply marginated with volume loss, and chronic infarcts may calcify.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old multiparous woman has recurrent episodes of colicky abdominal pain. The left upper quadrant is empty and an enhancing soft-tissue mass lies in the lower abdomen and pelvis. An axial contrast-enhanced CT image of the mid-abdomen is shown. What is the most likely diagnosis?",
+      "image": { "src": "4805612/13244_2016_467_Fig9_HTML.webp", "crop": [0, 0.69, 1, 1], "alt": "Axial contrast-enhanced CT of the abdomen" },
+      "options": ["Torsion of a wandering spleen", "Midgut volvulus", "Ileocolic intussusception", "Ovarian torsion", "Sclerosing mesenteritis"],
+      "answer": 0,
+      "explain": "A whorled vascular pedicle (whirl sign) together with an empty splenic fossa and an ectopic soft-tissue mass is diagnostic of torsion of a wandering spleen, which results from lax or absent suspensory ligaments (congenital in children; multiparity, splenomegaly, or prior surgery in adults). Midgut volvulus also produces a whirl, but of the SMA and SMV with an abnormal duodenojejunal course, and the spleen would be in its normal location. Ovarian torsion twists the adnexal pedicle in the pelvis and does not leave the splenic fossa empty.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has intermittent left upper quadrant pain. Ultrasound showed a mixed cystic and solid mass near the pancreatic body without Doppler flow. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4805612/13244_2016_467_Fig5_HTML.webp", "crop": [0, 0.5, 0.505, 0.727], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Partially thrombosed splenic artery aneurysm", "Hypervascular pancreatic neuroendocrine tumor", "Pancreatic pseudocyst", "Mucinous cystic neoplasm of the pancreas", "Splenic vein varix"],
+      "answer": 0,
+      "explain": "The well-defined round structure along the course of the splenic artery enhances to the same degree as the aorta and has a nonenhancing, thrombosed component, which is a splenic artery aneurysm. Mural thrombus and wall calcification can abolish Doppler flow, so ultrasound is unreliable; arterial-phase CT with reformats is the best test. A small hypervascular islet cell tumor is the main mimic, and multiplanar or MIP reformats showing continuity with the splenic artery settle it.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 40-year-old woman has fever, rigors, and left upper quadrant pain two weeks after an episode of infective endocarditis. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4805612/13244_2016_467_Fig13_HTML.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Pyogenic splenic abscess", "Splenic infarct", "Subcapsular splenic hematoma", "Splenic epidermoid cyst", "Splenic lymphoma"],
+      "answer": 0,
+      "explain": "A solitary low-attenuation splenic collection containing gas (arrow) is a pyogenic abscess; gas bubbles and a peripherally enhancing wall are the features that make the diagnosis definitive. Endocarditis can cause both septic emboli and bland infarcts, and an infarct can become secondarily infected, but an uncomplicated infarct is wedge-shaped and contains no gas. Pyogenic abscesses are typically single, whereas fungal infection causes multiple small lesions.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old man receiving induction chemotherapy for acute myeloid leukemia has persistent neutropenic fever despite broad-spectrum antibiotics. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4805612/13244_2016_467_Fig12_HTML.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Splenic candidiasis", "Multiple splenic infarcts", "Splenic hemangiomatosis", "Gamna-Gandy bodies", "Splenic sarcoidosis"],
+      "answer": 0,
+      "explain": "Innumerable small hypoattenuating splenic foci in a neutropenic, febrile patient are fungal microabscesses, most often Candida. Mycobacteria, histoplasmosis, and Pneumocystis can look the same, and lymphoma is the key noninfectious mimic of multiple splenic nodules. Infarcts are wedge-shaped and peripheral rather than small and round, and Gamna-Gandy bodies are tiny siderotic foci best seen as blooming on MRI.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 74-year-old man with atrial fibrillation who is not anticoagulated presents with severe left upper quadrant pain. Axial portal venous phase CT is shown; the arrows indicate a thin rim of enhancement. What is the most likely diagnosis?",
+      "image": { "src": "4805612/13244_2016_467_Fig8_HTML.webp", "crop": [0.53, 0, 1, 0.308], "alt": "Axial contrast-enhanced CT of the upper abdomen, portal venous phase" },
+      "options": ["Global splenic infarction", "Acute splenic sequestration crisis", "Subcapsular splenic hematoma", "Splenic lymphoma", "Perisplenic abscess"],
+      "answer": 0,
+      "explain": "The entire splenic parenchyma fails to enhance while a thin rim of capsular enhancement persists: global infarction from splenic artery occlusion, with the capsule still perfused by collateral flow (the paper attributes this to the short gastric arteries). Because the capsule stays perfused, rupture of an infarcted spleen is unlikely. Sequestration crisis can also produce a large, poorly enhancing spleen, but it occurs in sickle cell disease and the splenic artery and vein remain patent.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 26-year-old man with sickle cell-beta thalassemia presents with left upper quadrant pain, a rapidly enlarging spleen, and a sudden drop in hemoglobin. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4805612/13244_2016_467_Fig11_HTML.webp", "crop": [0, 0, 1, 0.49], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Acute splenic sequestration crisis", "Splenic vein thrombosis", "Splenic torsion", "Splenic abscess", "Splenic laceration"],
+      "answer": 0,
+      "explain": "Acute splenic sequestration crisis is massive trapping of sickled cells in the spleen, producing an enlarged spleen with heterogeneous or absent parenchymal enhancement and a precipitous fall in hemoglobin that can progress to shock or rupture. The key distinguishing finding is that the splenic artery and vein stay patent; the splenic vein (arrowhead) fills retrogradely from the portal vein. That opacified vein is the clue against splenic vein thrombosis, the most tempting wrong answer.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 19-year-old man is hemodynamically stable after a bicycle crash and is managed nonoperatively for a splenic injury. Which CT finding is most associated with delayed splenic rupture?",
+      "options": ["Subcapsular hematoma", "Small-volume perihepatic fluid", "Left lower rib fracture", "Small intraparenchymal contusion", "Splenic cleft"],
+      "answer": 0,
+      "explain": "A subcapsular hematoma is a lenticular collection between the intact capsule and the parenchyma that flattens or indents the splenic contour; it can expand and burst through the capsule days later, causing delayed rupture. An intraparenchymal hematoma is confined within the parenchyma with an intact capsule and carries less of this risk. A splenic cleft is a normal developmental variant with smooth margins and no hemorrhage, not an injury.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A trauma patient's arterial phase CT shows a 1 cm well-defined focus of contrast-density within the spleen. On the delayed phase, the focus is unchanged in size and has washed out in parallel with the blood pool. What is the most likely diagnosis?",
+      "options": ["Splenic artery pseudoaneurysm", "Active arterial extravasation", "Venous extravasation", "Sentinel clot", "Arteriovenous fistula"],
+      "answer": 0,
+      "explain": "A contained vascular injury such as a pseudoaneurysm stays the same size and shape between arterial and delayed phases and follows the blood pool in attenuation. Active extravasation instead grows on delayed images into a larger, ill-defined pool of contrast that layers or spreads into the hematoma or peritoneum. This is why dual-phase (arterial plus venous or delayed) CT is advised: a single phase can miss venous bleeding or fail to separate the two.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "After blunt trauma, CT shows hemoperitoneum. The highest-attenuation blood forms a clot immediately adjacent to the spleen, while fluid elsewhere in the abdomen is lower in attenuation. What does this finding indicate?",
+      "options": ["The spleen is the source of hemorrhage", "Hemorrhage is from a hollow viscus injury", "The blood is more than a week old", "Active bleeding has stopped everywhere", "The patient is coagulopathic"],
+      "answer": 0,
+      "explain": "This is the sentinel clot sign: clotted blood, which is denser than free-flowing unclotted blood, collects next to the bleeding organ, so the highest-attenuation hemorrhage points to the source. With brisk, massive bleeding, clot cannot form fast enough and the blood behaves like free fluid, spreading to dependent spaces such as the perihepatic space and pelvis. The sign helps localize subtle injuries when the organ itself looks nearly normal.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 29-year-old woman who plans to become pregnant has an incidental, asymptomatic 1.5 cm splenic artery aneurysm on CT. What is the most appropriate management?",
+      "options": ["Elective treatment of the aneurysm", "No treatment unless it exceeds 2 cm", "Repeat CT only if symptoms develop", "Beta-blocker therapy and observation", "Treatment only after delivery"],
+      "answer": 0,
+      "explain": "Splenic artery aneurysms carry a high risk of rupture during pregnancy, with substantial maternal and fetal mortality, so aneurysms in women of childbearing age are treated regardless of size. The 2 cm threshold applies to asymptomatic aneurysms in patients without these risk factors. Symptomatic aneurysms, pseudoaneurysms, and aneurysms in patients with portal hypertension or liver transplantation are also treated, often by endovascular coil embolization.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 24-year-old woman has intermittent abdominal pain. CT shows the spleen in the lower abdomen with a twisted vascular pedicle, but the splenic parenchyma enhances normally and homogeneously. Which surgical treatment is most appropriate?",
+      "options": ["Detorsion and splenopexy", "Splenectomy", "Splenic artery embolization", "Partial splenectomy", "Percutaneous drainage"],
+      "answer": 0,
+      "explain": "When a torsed wandering spleen is still viable (normal parenchymal enhancement, no infarction or hemorrhage), detorsion and splenopexy preserve splenic function. Splenectomy is reserved for the more common presentation with infarction or hemorrhage. Preserving the spleen avoids lifelong risk of overwhelming post-splenectomy infection, which matters most in young patients.",
+      "ref": "s8"
+    }
+  ]
+}

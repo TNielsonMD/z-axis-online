@@ -1,0 +1,107 @@
+{
+  "slot": "TH14",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 55-year-old woman has dyspnea that has worsened over 15 years. When her symptoms began, a chest radiograph showed bilateral hilar lymphadenopathy. Coronal CT in lung window is shown. What is the most likely diagnosis?",
+      "image": { "src": "9437761/SVDLD-39-018-g001.webp", "crop": [0.655, 0, 1, 1], "alt": "Coronal CT of the chest, lung window" },
+      "options": ["Fibrotic pulmonary sarcoidosis", "Idiopathic pulmonary fibrosis", "Fibrotic nonspecific interstitial pneumonia", "Asbestosis", "Lymphangioleiomyomatosis"],
+      "answer": 0,
+      "explain": "Fibrosis concentrated in the upper and mid lungs around the bronchovascular bundles, with distorted, retracted hila, upper-lobe volume loss, and clustered traction bronchiectasis, is the pattern of end-stage (Scadding stage IV) sarcoidosis, especially after bilateral hilar lymphadenopathy. Idiopathic pulmonary fibrosis, fibrotic NSIP, and asbestosis are lower-lobe predominant, and lymphangioleiomyomatosis causes diffuse thin-walled cysts rather than fibrosis.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 60-year-old man has long-standing pulmonary sarcoidosis and progressive dyspnea. Axial CT in lung window is shown. What does the arrow indicate?",
+      "image": { "src": "9437761/SVDLD-39-018-g001.webp", "crop": [0, 0, 0.645, 1], "alt": "Axial CT of the chest, lung window" },
+      "options": ["Clustered traction bronchiectasis", "Subpleural honeycombing of usual interstitial pneumonia", "Paraseptal emphysema", "Thin-walled cysts of lymphangioleiomyomatosis", "Centrilobular emphysema"],
+      "answer": 0,
+      "explain": "In fibrotic sarcoidosis, irregularly dilated bronchi and bronchioles cluster within fibrotic tissue along the bronchovascular bundles, and can come to resemble honeycombing. Pathologically these are dilated bronchioles with granulomas in their walls, unlike the subpleural, basal honeycomb cysts of usual interstitial pneumonia. Seeing the cysts connect to airways in a peribronchovascular, upper-zone distribution is the key to the distinction.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 52-year-old woman with long-standing pulmonary sarcoidosis has wheezing and worsening dyspnea. Axial CT in lung window is shown. Which complication is she particularly predisposed to?",
+      "image": { "src": "9437761/SVDLD-39-018-g002.webp", "crop": null, "alt": "Axial CT of the upper chest, lung window" },
+      "options": ["Chronic pulmonary aspergillosis", "Pulmonary alveolar proteinosis", "Diffuse alveolar hemorrhage", "Pulmonary veno-occlusive disease", "Lymphangitic carcinomatosis"],
+      "answer": 0,
+      "explain": "Multiple large peripheral cysts and bullae in the upper lungs define a subgroup of fibrotic sarcoidosis whose course is marked by wheezing, pulmonary hypertension, and pulmonary aspergillosis. Aspergillus grows in the cysts, the infection is often refractory to antifungal therapy, and it can be complicated by pneumothorax. A new soft-tissue ball or wall thickening within a cyst should raise this concern.",
+      "ref": "s16"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old woman had sarcoidosis with nodules along the right upper lobe bronchovascular bundles diagnosed 11 years ago. The opacity at the arrow has enlarged slowly over that time. Axial CT in lung window is shown. What does the arrow most likely indicate?",
+      "image": { "src": "9437761/SVDLD-39-018-g003.webp", "crop": [0.68, 0.245, 1, 0.49], "alt": "Axial CT of the upper chest, lung window" },
+      "options": ["Perihilar fibrotic consolidation", "Bronchogenic carcinoma", "Aspergilloma in a cavity", "Lobar pneumonia", "Rounded atelectasis"],
+      "answer": 0,
+      "explain": "As fibrosis progresses, granulomas carried by lymphatic flow toward the hilum coalesce into a mass-like consolidation at the upper-lobe bronchial root, a perihilar conglomerate mass that contains traction bronchiectasis and pulls the hilum upward. Slow growth over a decade from nodules along the bronchovascular bundle favors fibrosis over carcinoma, although a new, rapidly enlarging or asymmetric mass would still need workup.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 63-year-old man has had pulmonary sarcoidosis for 25 years. Contrast-enhanced axial CT in mediastinal window is shown. What do the arrows indicate?",
+      "image": { "src": "9437761/SVDLD-39-018-g004.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the chest, mediastinal window" },
+      "options": ["Calcified hilar lymph nodes", "Calcified pulmonary artery thrombi", "Contrast-opacified bronchial arteries", "Bronchial cartilage calcification", "Intracavitary aspergillomas"],
+      "answer": 0,
+      "explain": "Dense calcification within hilar and mediastinal lymph nodes is common in the chronic stage of sarcoidosis, here bilateral and clustered around the hilar bronchi. The foci lie outside the pulmonary artery lumen, so they are not calcified thrombi, and they are too dense and nodular to be enhancing bronchial arteries. The differential for calcified nodes with upper-lobe fibrosis also includes silicosis and prior tuberculosis.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 32-year-old woman has erythema nodosum and ankle arthritis. CT shows symmetric bilateral hilar lymphadenopathy and small nodules along the bronchovascular bundles, interlobular septa, and fissures. Which nodule distribution is this?",
+      "options": ["Perilymphatic", "Centrilobular", "Random", "Tree-in-bud"],
+      "answer": 0,
+      "explain": "The initial lesions of pulmonary sarcoidosis are bilateral hilar lymphadenopathy and granulomas along the bronchovascular bundles, which follow the lymphatics, so the nodules lie along bronchovascular bundles, septa, and fissures in a perilymphatic distribution. Centrilobular nodules spare the pleura and fissures, and random (miliary) nodules are evenly scattered and also touch the pleura but are not clustered along bronchovascular bundles.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "In fibrotic pulmonary sarcoidosis, consolidation forms in the perihilar region and in the subpleural lung along the same bronchovascular bundle, often joined by a band of fibrosis. What best explains this distribution?",
+      "options": ["Lymphatic flow along the bronchovascular bundle", "Hematogenous seeding of well-perfused lung bases", "Aspiration into dependent segments", "Bronchial artery supply to the central airways", "Gravity-dependent ventilation gradients"],
+      "answer": 0,
+      "explain": "Lymph around the bronchovascular bundle drains mainly toward the hilum and partly toward the pleural surface. Antigen-laden macrophages traveling in these lymphatics form granulomas and then fibrosis at both ends, giving a central consolidation, a peripheral subpleural consolidation, and a band connecting them. That is why sarcoid fibrosis is peribronchovascular and perihilar rather than basal.",
+      "ref": "s12"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 47-year-old woman with sarcoidosis has progressive dyspnea and restrictive pulmonary function. CT shows dense, wedge-shaped subpleural consolidation confined to both lung apices, with internal bronchiolar lucencies and upper-lobe volume loss. A prior report called it apical pleural thickening. What does this most likely represent?",
+      "options": ["Pleuroparenchymal fibroelastosis-like lesion", "Benign apical pleural cap", "Superior sulcus tumor", "Calcified asbestos pleural plaque", "Apical mycetoma"],
+      "answer": 0,
+      "explain": "Subpleural consolidation at the upper-lobe apices in fibrotic sarcoidosis is a parenchymal lesion continuous with disease along the bronchovascular bundle, and it can look like pleuroparenchymal fibroelastosis; calling it 'pleural thickening' misses its significance. It contributes to upper-lobe shrinkage and restrictive impairment. A benign apical cap is thin, does not progress, and does not cause volume loss or contain bronchiolar lucencies.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old man with sarcoidosis has serial pulmonary function tests as his disease evolves from nodules along the small airways to upper-lobe fibrosis with volume loss. Which evolution of pulmonary function is most typical?",
+      "options": ["Obstructive early, then restrictive", "Restrictive early, then obstructive", "Normal throughout with low DLCO only", "Restrictive throughout without obstruction", "Obstructive throughout without restriction"],
+      "answer": 0,
+      "explain": "Peripheral airway involvement by granulomas often causes an obstructive defect early in pulmonary sarcoidosis. As fibrosis and upper-lobe shrinkage develop, a restrictive defect is added. This mixed physiology is one way sarcoidosis differs from idiopathic pulmonary fibrosis, which is purely restrictive.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 57-year-old woman with fibrotic sarcoidosis has an enlarged main pulmonary artery and right ventricular hypertrophy, and catheterization confirms pulmonary hypertension. In which clinical classification group does sarcoidosis-associated pulmonary hypertension belong?",
+      "options": ["Group 1", "Group 2", "Group 3", "Group 4", "Group 5"],
+      "fixed": true,
+      "answer": 4,
+      "explain": "Pulmonary hypertension in sarcoidosis comes from several causes at once: fibrosis with destruction of the capillary bed, and also vascular, cardiac, and hepatic involvement. It is therefore placed in Group 5 (unclear or multifactorial mechanisms) rather than Group 3 (lung disease or hypoxia), even though fibrosis contributes.",
+      "ref": "s16"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old man with fibrotic sarcoidosis has multiple peripheral cysts and bullae; on serial CT some cysts have temporarily shrunk. What is the most likely mechanism of cyst formation?",
+      "options": ["Check-valve air trapping from bronchiolar narrowing", "Smoking-related alveolar wall destruction", "Cavitation of necrotic granulomas", "Smooth muscle cell proliferation around small airways", "Lymphoid infiltration of bronchiolar walls"],
+      "answer": 0,
+      "explain": "Narrowing of bronchi and bronchioles with surrounding fibrosis can act as a check valve that lets air in but not out, inflating peripheral cysts and bullae. The temporary decrease in cyst size and the cysts that form at the ends of traction bronchiectasis support this. Sarcoid granulomas are noncaseating and do not usually cavitate, and smooth muscle proliferation is the mechanism of lymphangioleiomyomatosis.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 29-year-old man has bilateral hilar lymphadenopathy and a few perilymphatic nodules found incidentally. Biopsy shows noncaseating granulomas. He has no symptoms, normal pulmonary function, and no extrapulmonary organ involvement. What is the most appropriate management?",
+      "options": ["Clinical and imaging follow-up without treatment", "Systemic corticosteroids", "Methotrexate", "Antifibrotic therapy", "Inhaled corticosteroids"],
+      "answer": 0,
+      "explain": "About half of patients with sarcoidosis remit spontaneously within 2 years, more by 5 years, and granulomatous inflammation may help clear the antigen, so asymptomatic patients with normal function are observed. Systemic corticosteroids are reserved for significant symptoms, extensive disease with respiratory impairment, or cardiac, neurologic, ocular, or renal involvement. Methotrexate is a steroid-sparing agent, not first-line therapy.",
+      "ref": "s17"
+    }
+  ]
+}

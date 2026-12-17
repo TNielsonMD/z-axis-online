@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker>
+</defs>
+<!-- distance ruler from the beam entrance point -->
+<g stroke="#d97706" stroke-width="1.5"><line x1="300" y1="488" x2="660" y2="488"/><line x1="300" y1="481" x2="300" y2="495"/><line x1="480" y1="481" x2="480" y2="495"/><line x1="660" y1="481" x2="660" y2="495"/></g>
+<text x="300" y="512" font-size="13" fill="#d97706" text-anchor="middle">0</text>
+<text x="284" y="493" font-size="13" fill="#1f2937" text-anchor="end">Distance from beam entry:</text>
+<text x="480" y="512" font-size="13" fill="#d97706" text-anchor="middle">0.5 m: ≈ 4×</text>
+<text x="660" y="512" font-size="13" fill="#d97706" text-anchor="middle">1 m: 1×</text>
+<text x="700" y="493" font-size="13" fill="#d97706">2 m: ¼</text>
+<!-- C-arm -->
+<path d="M222 140 A190 190 0 0 0 222 440" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+<!-- x-ray beam -->
+<polygon points="285,432 315,432 372,152 228,152" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+<!-- image receptor -->
+<rect x="212" y="126" width="176" height="26" rx="3" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="300" y="144" font-size="13" fill="#1f2937" text-anchor="middle">Image receptor</text>
+<!-- patient -->
+<ellipse cx="300" cy="285" rx="112" ry="44" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="300" y="290" font-size="14" fill="#1f2937" text-anchor="middle">Patient</text>
+<!-- table -->
+<rect x="170" y="330" width="260" height="12" fill="#374151"/>
+<!-- tube -->
+<rect x="262" y="432" width="76" height="40" rx="4" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+<text x="300" y="457" font-size="13" fill="#1f2937" text-anchor="middle">X-ray tube</text>
+<!-- table-hung drape -->
+<rect x="430" y="342" width="9" height="96" fill="#374151"/>
+<!-- scatter arrows from entrance surface -->
+<g stroke="#dc2626" fill="none" marker-end="url(#ar)">
+<line x1="330" y1="325" x2="520" y2="385" stroke-width="3"/>
+<line x1="330" y1="322" x2="540" y2="318" stroke-width="2.5"/>
+<line x1="270" y1="325" x2="120" y2="390" stroke-width="3"/>
+<line x1="330" y1="270" x2="520" y2="215" stroke-width="1.5"/>
+<line x1="300" y1="245" x2="440" y2="120" stroke-width="1.2"/>
+</g>
+<!-- ceiling shield -->
+<rect x="486" y="60" width="12" height="150" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" transform="rotate(-8 492 135)"/>
+<!-- operator -->
+<circle cx="660" cy="118" r="20" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="650" y="140" width="20" height="16" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M628 158 H692 L698 340 H622 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="645" y1="340" x2="642" y2="462" stroke="#374151" stroke-width="5"/>
+<line x1="675" y1="340" x2="678" y2="462" stroke="#374151" stroke-width="5"/>
+<rect x="676" y="162" width="12" height="16" fill="#dc2626"/>
+<rect x="652" y="262" width="12" height="16" fill="#ffffff" stroke="#059669" stroke-width="2" stroke-dasharray="3 2"/>
+<!-- labels -->
+<text x="20" y="40" font-size="15" font-weight="600" fill="#1f2937">Scatter from the patient is the staff dose</text>
+<text x="20" y="62" font-size="13" fill="#1f2937">At 1 m: about 0.1% of the patient's entrance</text>
+<text x="20" y="80" font-size="13" fill="#1f2937">air kerma (20 × 20 cm field), ∝ 1/d²</text>
+<text x="20" y="420" font-size="13" fill="#dc2626">Strongest scatter:</text>
+<text x="20" y="438" font-size="13" fill="#dc2626">beam entrance side,</text>
+<text x="20" y="456" font-size="13" fill="#dc2626">near the tube</text>
+<text x="450" y="430" font-size="13" fill="#1f2937">Table-hung lead drape</text>
+<text x="450" y="448" font-size="13" fill="#1f2937">protects the legs</text>
+<text x="510" y="56" font-size="13" fill="#1f2937">Ceiling shield</text>
+<text x="510" y="74" font-size="13" fill="#1f2937">protects eyes</text>
+<text x="706" y="176" font-size="13" fill="#dc2626">Collar badge,</text>
+<text x="706" y="194" font-size="13" fill="#dc2626">outside apron</text>
+<text x="706" y="250" font-size="13" fill="#059669">Waist badge,</text>
+<text x="706" y="268" font-size="13" fill="#059669">under apron</text>
+<text x="706" y="286" font-size="13" fill="#059669">(fetal badge)</text>
+<text x="706" y="322" font-size="13" fill="#2563eb">Apron 0.25–0.5</text>
+<text x="706" y="340" font-size="13" fill="#2563eb">mm Pb + thyroid</text>
+<text x="706" y="358" font-size="13" fill="#2563eb">collar</text>
+</svg>

@@ -1,0 +1,90 @@
+{
+  "slot": "MK08",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 13-year-old boy twists his knee playing soccer. The knee pain resolves within a few days. A radiograph obtained in the emergency department is shown. What is the next best step for the bone lesion?",
+      "image": { "src": "5732632/ij9-2-e46-g002.webp", "crop": null, "alt": "AP radiograph of the knee" },
+      "options": ["No further imaging or follow-up", "MRI with contrast for local staging", "Image-guided percutaneous biopsy", "Whole-body bone scintigraphy", "Chest CT for metastases"],
+      "answer": 0,
+      "explain": "An eccentric, geographic, multilocular lytic lesion of the proximal tibial metaphysis with a sclerotic, partly filling-in margin in an asymptomatic adolescent is a classic (healing) nonossifying fibroma: a leave-me-alone lesion that needs no further imaging or attention. Staging MRI, biopsy and metastatic workup are reserved for lesions with aggressive or indeterminate features. Biopsying a classic leave-me-alone lesion risks a confusing histologic result and unnecessary surgery.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old woman has several months of increasing ankle pain. An AP radiograph of the ankle is shown. What is the most likely diagnosis?",
+      "image": { "src": "5732632/ij9-2-e46-g003.webp", "crop": null, "alt": "AP radiograph of the ankle and distal tibia" },
+      "options": ["Giant cell tumor", "Chondroblastoma", "Simple bone cyst", "Nonossifying fibroma", "Enchondroma"],
+      "answer": 0,
+      "explain": "An expansile, lytic, geographic lesion in a skeletally mature adult that extends from the metaphysis to the subchondral bone of the articular surface, with a fairly well-defined edge but no sclerotic rim, is typical of giant cell tumor. It is the classic exception to the rule that a narrow zone of transition comes with a sclerotic margin. Chondroblastoma is also epiphyseal but occurs before physeal closure and usually has a sclerotic border.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 14-year-old boy has 2 months of right hip pain and low-grade fever. An AP radiograph of the pelvis is shown. Which pattern of bone destruction is present in the right iliac bone?",
+      "image": { "src": "5732632/ij9-2-e46-g004.webp", "crop": [0, 0, 0.6, 0.82], "alt": "AP radiograph of the right hemipelvis" },
+      "options": ["Permeative", "Geographic with a sclerotic margin", "Geographic without a sclerotic margin", "Expansile soap-bubble", "Cortically based lucency"],
+      "answer": 0,
+      "explain": "The right iliac blade, down to the acetabulum, has innumerable tiny, ill-defined lucencies with no definable margin, mixed with reactive sclerosis: a permeative (moth-eaten) pattern, the most aggressive pattern of destruction. In a child or adolescent this suggests Ewing sarcoma, but osteomyelitis and Langerhans cell histiocytosis can look identical. Geographic lesions, by contrast, have a map-like edge that can be traced.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 12-year-old girl has a painful, enlarging swelling of the leg. A radiograph is shown. How is the lesion's zone of transition best described?",
+      "image": { "src": "5732632/ij9-2-e46-g007.webp", "crop": null, "alt": "AP radiograph of the leg" },
+      "options": ["Wide", "Narrow with a sclerotic margin", "Narrow without a sclerotic margin", "Sharply defined around an expanded cortical shell"],
+      "answer": 0,
+      "explain": "The abnormal bone fades imperceptibly into normal bone with no line you could trace around it, and the cortex is breached with periosteal new bone: a wide zone of transition. A wide zone of transition indicates an aggressive lesion. A narrow zone, especially with a sclerotic rim, indicates a slow-growing, nonaggressive process.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old man has deep, aching right arm pain that wakes him at night. A radiograph of the shoulder is shown. What type of matrix does the humeral lesion contain?",
+      "image": { "src": "5732632/ij9-2-e46-g010.webp", "crop": null, "alt": "AP radiograph of the right shoulder and humerus" },
+      "options": ["Chondroid", "Osteoid", "Ground-glass fibrous", "Purely lytic, without matrix", "Fat-containing"],
+      "answer": 0,
+      "explain": "The intramedullary lesion of the proximal humeral shaft contains stippled, ring-and-arc and punctate densities that are denser than the surrounding bone, the typical cartilage (chondroid) matrix. A painful chondroid lesion in a middle-aged adult raises concern for chondrosarcoma. Aggressive bone-forming tumors instead produce fluffy, cloud-like amorphous osteoid that is often less dense than normal bone, and fibrous dysplasia has a hazy ground-glass appearance.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 15-year-old boy has a firm swelling on the lateral side of his knee. An AP radiograph of the knee is shown. Click the abnormality.",
+      "image": { "src": "5732632/ij9-2-e46-g006.webp", "crop": null, "alt": "AP radiograph of the knee" },
+      "spot": [0.1, 0.56, 0.46, 0.95],
+      "explain": "The proximal fibula is replaced by an expansile, well-defined lytic lesion with a thin but intact cortical shell. Its narrow zone of transition and preserved cortex indicate a nonaggressive, slow-growing process. Always describe the margin and zone of transition separately, since they are the most useful clues to biological activity on a radiograph.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 10-month-old infant is found to have multiple destructive bone lesions, and biopsy shows a malignant small round blue cell tumor. Which malignancy is most likely?",
+      "options": ["Metastatic neuroblastoma", "Ewing sarcoma", "Osteosarcoma", "Multiple myeloma", "Chondrosarcoma"],
+      "answer": 0,
+      "explain": "Patient age narrows the differential sharply: a malignant bone lesion in a child under 1 year is usually metastatic neuroblastoma. Ewing sarcoma and osteosarcoma dominate from about 1 to 30 years, chondrosarcoma and lymphoma in middle age, and metastases and myeloma after 50. Ewing sarcoma is also a small round cell tumor, which makes it the tempting choice, but it is rare in infancy.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 6-year-old boy has thigh pain. A femoral radiograph shows an ill-defined permeative diaphyseal lesion with interrupted periosteal reaction. Which benign condition can produce this appearance?",
+      "options": ["Osteomyelitis", "Nonossifying fibroma", "Simple bone cyst", "Enchondroma", "Fibrous dysplasia"],
+      "answer": 0,
+      "explain": "Osteomyelitis and Langerhans cell histiocytosis are benign but often look highly aggressive, with permeative destruction and interrupted periosteal reaction, exactly like Ewing sarcoma. This is why a lesion should be reported as aggressive or nonaggressive rather than malignant or benign, so these mimics stay in the differential. Nonossifying fibroma, simple bone cyst and fibrous dysplasia are typically geographic with a sclerotic margin.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old woman has several well-defined, nonaggressive-appearing lesions in the femur, pelvis and ribs on radiographs. Which diagnosis belongs in the differential?",
+      "options": ["Fibrous dysplasia", "Multiple myeloma", "Skeletal metastases", "Giant cell tumor", "Chondrosarcoma"],
+      "answer": 0,
+      "explain": "Whether lesions are polyostotic is one of the most powerful determinants, because it limits the differential to a few entities. Nonaggressive polyostotic lesions are essentially fibrous dysplasia, Paget disease, Langerhans cell histiocytosis, multiple hereditary exostoses and multiple enchondromatosis. Myeloma and metastases are polyostotic too, but aggressive-appearing and usually seen in older patients.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "management",
+      "stem": "A 52-year-old woman has mild knee pain. Radiographs show a central chondroid lesion of the distal femoral metaphysis with mild endosteal scalloping but no cortical breakthrough. It is not clear whether this is an enchondroma or a low-grade chondrosarcoma. How should the lesion be managed?",
+      "options": ["Work up as an aggressive lesion", "Classify as a leave-me-alone lesion", "Proceed directly to curettage", "Repeat radiographs in 5 years", "Discharge with reassurance"],
+      "answer": 0,
+      "explain": "A lesion that mixes aggressive and nonaggressive features, so that benign versus malignant cannot be confidently decided, falls into the indeterminate category. Lesions in this category, such as possible low-grade chondrosarcoma or aggressive giant cell tumor, must be worked up as if they belonged to the most aggressive category, with appropriate staging and tissue diagnosis. Treating it as a leave-me-alone lesion risks missing a malignancy, and going straight to treatment skips staging.",
+      "ref": "abstract"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "slot": "PD15",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 7-year-old boy has wheezing and stridor that worsen when he cries. Axial contrast-enhanced CT at the level of the thoracic inlet is shown; the arrows mark the arch branch vessels. What is the most likely diagnosis?",
+      "image": {
+        "src": "9514897/10-1055-s-0042-1754356-i2120117-17.webp",
+        "crop": null,
+        "alt": "Axial contrast-enhanced CT of the upper chest"
+      },
+      "options": [
+        "Double aortic arch",
+        "Left arch with aberrant right subclavian artery",
+        "Right arch with mirror-image branching",
+        "Pulmonary artery sling",
+        "Cervical aortic arch"
+      ],
+      "answer": 0,
+      "explain": "Four separate arch vessels arranged symmetrically around the trachea and esophagus (the four-vessel sign) indicate a double aortic arch, where each arch gives rise to its own carotid and subclavian artery. Double aortic arch is the most common symptomatic vascular ring and classically causes stridor worse with crying. A left arch with an aberrant right subclavian artery also shows four vessels arising separately, but they are not paired on each side of the trachea and the ring is usually incomplete and asymptomatic.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 2-year-old girl with failure to thrive and feeding difficulty undergoes CT angiography. The green arrow marks a right-sided aortic arch. What does the white arrow indicate?",
+      "image": {
+        "src": "9514897/10-1055-s-0042-1754356-i2120117-12.webp",
+        "crop": [
+          0,
+          0,
+          0.488,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the chest"
+      },
+      "options": [
+        "Kommerell diverticulum",
+        "Left pulmonary artery",
+        "Left brachiocephalic vein",
+        "Dilated esophagus",
+        "Azygos vein"
+      ],
+      "answer": 0,
+      "explain": "A bulbous retroesophageal outpouching at the junction of a right arch and the descending aorta is a Kommerell diverticulum, from which the aberrant left subclavian artery arises in a type II right arch. When a left ductus or ligamentum arteriosum connects it to the left pulmonary artery, a vascular ring compresses the trachea and esophagus. The left pulmonary artery lies anterior to the airway at a lower level and does not pass behind the esophagus.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 52-year-old woman has long-standing intermittent difficulty swallowing solids. Axial CT maximum intensity projection is shown with a left-sided aortic arch. What does the black arrowhead indicate?",
+      "image": {
+        "src": "9514897/10-1055-s-0042-1754356-i2120117-8.webp",
+        "crop": null,
+        "alt": "Axial CT maximum intensity projection of the upper chest"
+      },
+      "options": [
+        "Aberrant right subclavian artery",
+        "Right component of a double aortic arch",
+        "Aberrant left pulmonary artery",
+        "Azygos arch",
+        "Right brachiocephalic vein"
+      ],
+      "answer": 0,
+      "explain": "A vessel arising as the last branch of a left arch and coursing to the right behind the esophagus is an aberrant right subclavian artery. It is usually an incidental finding, but compression of the esophagus can cause dysphagia lusoria, and a persistent right ligamentum can rarely complete a true ring. The right arch of a double arch would be a large vessel giving rise to its own carotid and subclavian branches, not a thin branch from the distal left arch.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A cyanotic 16-month-old girl undergoes CT angiography. Coronal maximum intensity projection shows the aortic arch (arrow) with mirror-image branching of the arch vessels. Which condition is most strongly associated with this arch configuration?",
+      "image": {
+        "src": "9514897/10-1055-s-0042-1754356-i2120117-10.webp",
+        "crop": null,
+        "alt": "Coronal CT maximum intensity projection of the chest"
+      },
+      "options": [
+        "Tetralogy of Fallot",
+        "Bicuspid aortic valve",
+        "Hypoplastic left heart syndrome",
+        "Ebstein anomaly",
+        "Total anomalous pulmonary venous return"
+      ],
+      "answer": 0,
+      "explain": "The arch is right-sided with mirror-image branching (type I right arch), which is associated with congenital heart disease in most cases, especially tetralogy of Fallot, as well as pulmonary atresia with VSD, tricuspid atresia, and truncus arteriosus. A right arch with an aberrant left subclavian artery, the most common right arch, is far less often associated with intracardiac disease and matters mainly because it can form a vascular ring. Bicuspid aortic valve is linked to coarctation, not to a right arch.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 23-year-old woman has leg claudication and dyspnea on exertion. Sagittal CT maximum intensity projection of the thoracic aorta is shown. What is the most likely diagnosis at the arrowhead?",
+      "image": {
+        "src": "9514897/10-1055-s-0042-1754356-i2120117-7.webp",
+        "crop": null,
+        "alt": "Sagittal CT maximum intensity projection of the thoracic aorta"
+      },
+      "options": [
+        "Coarctation of the aorta",
+        "Interrupted aortic arch",
+        "Ductus diverticulum",
+        "Traumatic aortic pseudoaneurysm",
+        "Kommerell diverticulum"
+      ],
+      "answer": 0,
+      "explain": "A discrete focal narrowing of the aortic lumen at the isthmus, in the juxtaductal location just beyond the left subclavian artery, is coarctation of the aorta. Adults typically have upper-extremity hypertension with weak femoral pulses, and treatment is repair of the narrowed segment. In an interrupted arch there is complete loss of luminal continuity with the descending aorta fed by the ductus, rather than a patent but narrowed segment.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 9-year-old girl with cyanotic heart disease has a pulsatile mass above the right clavicle. Sagittal CT angiography is shown. What is the most likely cause of the mass?",
+      "image": {
+        "src": "9514897/10-1055-s-0042-1754356-i2120117-11.webp",
+        "crop": [
+          0.672,
+          0,
+          1,
+          1
+        ],
+        "alt": "Sagittal CT angiography of the chest"
+      },
+      "options": [
+        "Cervical aortic arch",
+        "Subclavian artery aneurysm",
+        "Internal jugular vein ectasia",
+        "Carotid body tumor",
+        "Venolymphatic malformation"
+      ],
+      "answer": 0,
+      "explain": "The aortic arch extends abnormally high, up to the level of the clavicle, instead of sitting in the mediastinum at about T4: a cervical aortic arch, which is more often right-sided. It is usually asymptomatic but can present as a pulsatile neck mass or with tracheal or esophageal compression. A subclavian aneurysm would be a focal dilatation of a branch vessel with a normally positioned arch.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A neonate with a ventricular septal defect has CT angiography showing complete discontinuity of the aortic arch, with the descending aorta supplied by a patent ductus arteriosus. Where is the interruption located in the most common type?",
+      "options": [
+        "Between the left common carotid and left subclavian arteries",
+        "Distal to the left subclavian artery",
+        "Between the brachiocephalic and left common carotid arteries",
+        "Proximal to the brachiocephalic artery",
+        "At the junction of the ductus and descending aorta"
+      ],
+      "answer": 0,
+      "explain": "Type B interruption, between the left common carotid and left subclavian arteries, is the most common form of interrupted aortic arch. Type A is distal to the left subclavian artery and type C is between the brachiocephalic and left common carotid arteries. Nearly all cases have associated heart disease, most often a PDA (which perfuses the descending aorta) and a VSD.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 2-year-old boy with stridor has a right aortic arch with an aberrant left subclavian artery arising from a Kommerell diverticulum. Which structure completes the vascular ring around the trachea and esophagus?",
+      "options": [
+        "Left ligamentum arteriosum",
+        "Right ligamentum arteriosum",
+        "Atretic left fourth arch",
+        "Left vertebral artery",
+        "Left brachiocephalic vein"
+      ],
+      "answer": 0,
+      "explain": "In a type II right arch, the aberrant left subclavian artery passes behind the esophagus, and a left ductus or ligamentum arteriosum running from the Kommerell diverticulum to the left pulmonary artery closes the ring. Because the ligamentum is not opacified on CT, the ring is inferred from the arch anatomy and the diverticulum. Surgery divides the ligamentum and may resect the diverticulum with reimplantation of the subclavian artery; a right ligamentum would not encircle the airway in this configuration.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 6-month-old girl with a complete double aortic arch is being planned for surgery. Which configuration is most typical?",
+      "options": [
+        "Right arch dominant, left descending aorta",
+        "Left arch dominant, left descending aorta",
+        "Right arch dominant, right descending aorta",
+        "Left arch dominant, right descending aorta",
+        "Arches equal, midline descending aorta"
+      ],
+      "answer": 0,
+      "explain": "In about three quarters of double aortic arches the right arch is dominant, with the descending aorta usually on the left. The ascending aorta splits in front of the trachea and the two arches rejoin behind the esophagus, forming a complete ring that is treated by surgical division. The smaller, usually left, arch may be partly atretic, producing an incomplete double arch that can mimic a right arch with aberrant left subclavian artery.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "Understanding arch anomalies depends on the embryologic pharyngeal arch arteries. Which pharyngeal arch artery normally forms the definitive aortic arch?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth",
+        "Sixth"
+      ],
+      "answer": 3,
+      "fixed": true,
+      "explain": "The fourth arch forms the aortic arch, the third arch contributes to the carotid arteries of the head and neck, and the sixth arch forms the pulmonary arteries, with its dorsal left portion becoming the ductus arteriosus. The subclavian arteries derive from the seventh intersegmental arteries. Abnormal persistence or regression of segments of the paired fourth arches and dorsal aortae explains right arches, aberrant subclavian arteries, and double arches.",
+      "ref": "s3"
+    }
+  ]
+}

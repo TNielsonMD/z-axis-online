@@ -1,0 +1,106 @@
+{
+  "slot": "CA02",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with stable chest pain undergoes coronary CT angiography. The most severe lesion is a partially calcified plaque causing 60% diameter stenosis of the proximal LAD. The other vessels have only minimal plaque. Which CAD-RADS 2.0 stenosis category applies?",
+      "options": ["CAD-RADS 1", "CAD-RADS 2", "CAD-RADS 3", "CAD-RADS 4A", "CAD-RADS 4B"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "The CAD-RADS category is set by the most severe stenosis: 1–24% is CAD-RADS 1, 25–49% is 2, 50–69% is 3, and 70–99% in one or two vessels is 4A. A 60% stenosis is moderate, so CAD-RADS 3; calling it 4A would require at least 70% narrowing.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old woman with exertional angina has coronary CT angiography showing a calcified plaque causing 55% stenosis of the left main coronary artery. The LAD, circumflex and RCA have mild plaque only. Which CAD-RADS category applies?",
+      "options": ["CAD-RADS 2", "CAD-RADS 3", "CAD-RADS 4A", "CAD-RADS 4B", "CAD-RADS 5"],
+      "answer": 3,
+      "fixed": true,
+      "explain": "CAD-RADS 4B is defined as at least 50% stenosis of the left main or at least 70% stenosis in all three vessels. Elsewhere a 55% stenosis would be CAD-RADS 3, but a left main lesion of this degree is upgraded to 4B because of the large territory at risk.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 61-year-old man undergoes coronary CT angiography. There is 75% stenosis of the proximal LAD and 80% stenosis of the mid circumflex. The left main and RCA have no significant stenosis. Which CAD-RADS category applies?",
+      "options": ["CAD-RADS 3", "CAD-RADS 4A", "CAD-RADS 4B", "CAD-RADS 5"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "Severe (70–99%) stenosis in one or two vessels is CAD-RADS 4A. CAD-RADS 4B requires at least 70% stenosis in all three vessels or at least 50% stenosis of the left main, neither of which is present here; CAD-RADS 5 is reserved for total occlusion.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "Coronary CT angiography in a 49-year-old woman shows a single non-calcified plaque in the proximal RCA with outward (positive) remodeling of the vessel wall but no luminal narrowing. Which CAD-RADS category applies?",
+      "options": ["CAD-RADS 0", "CAD-RADS 1", "CAD-RADS 2", "CAD-RADS 3"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "CAD-RADS 1 covers minimal stenosis (1–24%) and plaque without stenosis, which includes positive remodeling without luminal narrowing. CAD-RADS 0 is reserved for the complete absence of plaque and stenosis, so any visible plaque excludes it.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man has coronary CT angiography with mild stenoses in several vessels. His Agatston calcium score is 450 and nearly all plaque is calcified. Which CAD-RADS 2.0 plaque burden category applies?",
+      "options": ["P1", "P2", "P3", "P4"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Using the Agatston score, plaque burden is P1 for 1–100, P2 for 101–300, P3 for 301–999 and P4 for more than 1000, so a score of 450 is P3 (severe). Plaque burden is written after the stenosis category, for example CAD-RADS 2/P3.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 44-year-old man has an Agatston calcium score of 0. Coronary CT angiography shows non-calcified plaques in three proximal segments, the worst causing 35% stenosis of the LAD. How should the report handle plaque burden?",
+      "options": ["Grade it visually or by segment involvement score", "Report P0 because the calcium score is zero", "Omit plaque burden because no calcium is present", "Report CAD-RADS 0 because the calcium score is zero", "Grade it as P4 because the plaque is non-calcified"],
+      "answer": 0,
+      "explain": "The calcium score must not be used as an isolated marker of plaque burden, especially when non-calcified plaque is present; segment involvement score or visual assessment captures it. CAD-RADS 0 and P0 do not apply because plaque is present, and this case is CAD-RADS 2 with plaque burden assigned by SIS or visual assessment.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 63-year-old woman has coronary CT angiography. The proximal LAD has a 30% stenosis and there is mild plaque in one other vessel (P1). The mid RCA cannot be assessed because of motion artifact. How should the study be reported?",
+      "options": ["CAD-RADS N/P1", "CAD-RADS 2/P1/N", "CAD-RADS 2/P1", "CAD-RADS 3/P1/N", "CAD-RADS 0/N"],
+      "answer": 0,
+      "explain": "When a segment larger than 1.5 mm is non-diagnostic and the diagnostic segments show only minimal or mild stenosis, the study is graded CAD-RADS N, with N placed before plaque burden (N/P1), because a significant stenosis cannot be excluded. Only when a diagnostic segment already shows at least 50% stenosis is the study graded by that stenosis with N appended after plaque burden, as in CAD-RADS 3/P1/N.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "On coronary CT angiography, a 55-year-old smoker has a 40% stenosis of the proximal LAD. Which combination of plaque features qualifies for the high-risk plaque (HRP) modifier?",
+      "options": ["Low attenuation (<30 HU) with positive remodeling", "Spotty calcification alone", "Positive remodeling alone", "Dense calcification with Agatston score over 1000", "Calcified plaque causing 70% stenosis"],
+      "answer": 0,
+      "explain": "The HRP features are low-attenuation plaque (<30 HU), positive remodeling (remodeling index >1.1), spotty calcification (<3 mm) and the napkin-ring sign; the HRP modifier is added when two or more are present. A single feature is not enough, and dense calcification or a severe stenosis reflects burden or stenosis grade, not HRP.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 57-year-old man has a 65% stenosis of the mid LAD on coronary CT angiography with moderate plaque burden (P2). CT-derived fractional flow reserve (FFRCT) shows a hemodynamically significant reduction distal to the lesion. How should this be reported?",
+      "options": ["CAD-RADS 3/P2/I+", "CAD-RADS 4A/P2", "CAD-RADS 4A/P2/I+", "CAD-RADS 3/P2/I−", "CAD-RADS 3/P2/HRP"],
+      "answer": 0,
+      "explain": "The stenosis category is still based on the anatomic stenosis (65% is CAD-RADS 3), and a positive FFRCT or CT perfusion study adds the ischemia modifier I+; functional testing does not upgrade the stenosis grade. FFRCT or CTP is considered for lesions of roughly 40–90%, and a negative result would be reported as I−.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 68-year-old man with a prior LAD stent has coronary CT angiography. The stent is widely patent, but there is an 80% stenosis of the proximal RCA. Plaque burden is moderate (P2). How should this be reported?",
+      "options": ["CAD-RADS 4A/P2/S", "CAD-RADS 0/P2/S", "CAD-RADS 4A/P2", "CAD-RADS 4B/P2/S", "CAD-RADS N/P2/S"],
+      "answer": 0,
+      "explain": "The category reflects the most severe stenosis anywhere (80% in one vessel is 4A), and the S modifier records the presence of a stent whether or not it is the culprit. The same grade would apply to severe in-stent restenosis; for bypass grafts the bypassed native artery is not graded.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 39-year-old postpartum woman with acute chest pain has coronary CT angiography showing no atherosclerotic plaque but a long, smooth narrowing of the mid LAD with an intimal flap. Which CAD-RADS 2.0 modifier should be used to flag this finding?",
+      "options": ["E (exception)", "N (non-diagnostic)", "HRP (high-risk plaque)", "I+ (ischemia)", "S (stent)"],
+      "answer": 0,
+      "explain": "The exception modifier E flags non-atherosclerotic coronary abnormalities such as dissection, anomalous origin, aneurysm or pseudoaneurysm, vasculitis, fistula and extrinsic compression. HRP describes atherosclerotic plaque features and N describes segments that cannot be assessed, neither of which fits a dissection.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 74-year-old man has heavily calcified coronary arteries on CT angiography, and the degree of stenosis at several calcified plaques is difficult to judge. Which artifact causes overestimation of stenosis, and which technology most reduces it?",
+      "options": ["Calcium blooming; ultra-high-resolution photon-counting CT", "Motion artifact; higher tube voltage", "Beam hardening; lower contrast injection rate", "Stair-step artifact; prospective ECG triggering", "Partial volume averaging; thicker slices"],
+      "answer": 0,
+      "explain": "Blooming makes dense calcium look larger than it is, encroaching on the lumen and inflating the apparent stenosis. Photon-counting detector CT with ultra-high-resolution reconstruction shows calcifications more sharply without blooming and reclassifies many patients to a lower CAD-RADS category; thicker slices would worsen partial volume effects, not reduce them.",
+      "ref": "s13"
+    }
+  ]
+}

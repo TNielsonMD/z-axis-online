@@ -1,0 +1,108 @@
+{
+  "slot": "MK04",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 36-year-old man has had several anterior shoulder dislocations. Axial fat-suppressed T1-weighted MR arthrogram of the shoulder is shown. What does the arrow indicate?",
+      "image": { "src": "3137866/IJRI-21-98-g002.webp", "crop": [0.5, 0, 1, 1], "alt": "Axial fat-suppressed T1-weighted MR arthrogram of the shoulder" },
+      "options": ["Contrast undercutting a detached anteroinferior labrum", "Normal hyaline cartilage beneath an attached labrum", "Contrast in the subscapularis recess", "Posterior labral tear", "Middle glenohumeral ligament"],
+      "answer": 0,
+      "explain": "Contrast tracking beneath the anteroinferior labrum means the labroligamentous complex is detached from the glenoid rim: a Bankart lesion, the classic lesion of anterior dislocation. Normal articular cartilage under the labrum is intermediate signal and smoothly follows the glenoid surface, without contrast-bright fluid separating labrum from bone. Showing the extent of the tear helps the surgeon plan the repair and the number of suture anchors.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 24-year-old rugby player has recurrent anterior shoulder instability. Axial fat-suppressed T1-weighted MR arthrogram is shown. What is the most likely diagnosis?",
+      "image": { "src": "3137866/IJRI-21-98-g006.webp", "crop": [0.665, 0, 1, 1], "alt": "Axial fat-suppressed T1-weighted MR arthrogram of the shoulder" },
+      "options": ["ALPSA lesion", "Perthes lesion", "GLAD lesion", "HAGL lesion", "Reverse Bankart lesion"],
+      "answer": 0,
+      "explain": "The anteroinferior labroligamentous complex has been avulsed and has rolled medially along the scapular neck with the periosteum still attached: an anterior labroligamentous periosteal sleeve avulsion (ALPSA). A Perthes lesion is also attached to an intact periosteum but is minimally displaced and stays at the glenoid rim. ALPSA matters because it is easily missed at arthroscopy and must be mobilized back to the rim before Bankart repair.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 30-year-old man has persistent anterior instability after a traumatic dislocation, and the glenoid labrum appeared intact at outside arthroscopy. Coronal fat-suppressed T1-weighted MR arthrogram is shown. What is the most likely diagnosis?",
+      "image": { "src": "3137866/IJRI-21-98-g009.webp", "crop": null, "alt": "Coronal fat-suppressed T1-weighted MR arthrogram of the shoulder" },
+      "options": ["HAGL lesion", "GAGL lesion", "Inferior ALPSA (cul-de-sac) lesion", "Bony Bankart lesion", "Adhesive capsulitis"],
+      "answer": 0,
+      "explain": "The inferior glenohumeral ligament is torn from its humeral attachment, so the normally U-shaped distended axillary recess becomes J-shaped as the anterior band droops and contrast extends along the humeral neck. A GAGL lesion is the opposite end: avulsion of the ligament from the inferior glenoid with an intact labrum. HAGL is far less common than Bankart but is an important cause of instability with a normal-appearing labrum.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 21-year-old man has shoulder pain after a fall. Axial gradient-echo T2*-weighted MRI near the top of the humeral head is shown. The finding at the arrow indicates a prior dislocation in which direction?",
+      "image": { "src": "3137866/IJRI-21-98-g012.webp", "crop": null, "alt": "Axial gradient-echo MRI of the shoulder" },
+      "options": ["Anterior", "Posterior", "Inferior (luxatio erecta)", "Superior"],
+      "answer": 0,
+      "explain": "A wedge-shaped bone defect of the posterosuperolateral humeral head is a Hill-Sachs lesion, caused by impaction against the anteroinferior glenoid rim during anterior dislocation. Posterior dislocation instead produces a reverse Hill-Sachs defect of the anteromedial head. Large humeral (and glenoid) bone loss raises the risk of recurrent dislocation and can change the operation from soft-tissue repair to bone grafting.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 34-year-old man presented with a posterior shoulder dislocation. Axial fat-suppressed T1-weighted MR arthrogram is shown. What does the thin black vertical arrow indicate?",
+      "image": { "src": "3137866/IJRI-21-98-g016.webp", "crop": [0, 0, 0.507, 1], "alt": "Axial fat-suppressed T1-weighted MR arthrogram of the shoulder" },
+      "options": ["Reverse Hill-Sachs lesion", "Hill-Sachs lesion", "Bennett lesion", "Bony Bankart fracture", "Bicipital groove"],
+      "answer": 0,
+      "explain": "The arrow marks an impaction defect of the anterior (anteromedial) humeral head, a reverse Hill-Sachs lesion, which is the humeral-side injury of posterior dislocation and often accompanies a reverse Bankart (posterior labral) tear. A conventional Hill-Sachs defect is posterosuperolateral and follows anterior dislocation. The bicipital groove is a smooth normal notch on the anterolateral humerus, not a defect of the articular surface.",
+      "ref": "s16"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 22-year-old baseball pitcher has shoulder pain with overhead throwing. Axial fat-suppressed T2-weighted MRI is shown. The lesion at the arrow is almost always associated with which abnormality?",
+      "image": { "src": "3137866/IJRI-21-98-g020.webp", "crop": [0, 0, 0.535, 0.49], "alt": "Axial fat-suppressed T2-weighted MRI of the shoulder" },
+      "options": ["Glenoid labral tear", "Full-thickness supraspinatus tear", "Hill-Sachs lesion", "Os acromiale", "Subacromial-subdeltoid bursitis"],
+      "answer": 0,
+      "explain": "A well-defined fluid-bright lesion next to the glenoid labrum is a paralabral cyst, which forms when joint fluid escapes through a labral tear. The tear (here a SLAP tear) may be inconspicuous on conventional MRI and the communication with the joint is often not seen, so look hard for it, ideally with MR arthrography. The cyst is not a rotator cuff or bursal process.",
+      "ref": "s21"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 19-year-old swimmer has recurrent anterior instability, and conventional MRI shows no definite labral tear. A direct MR arthrogram is requested. Which additional imaging position best improves detection of a subtle anteroinferior labroligamentous injury?",
+      "options": ["Abduction and external rotation (ABER)", "Adduction and internal rotation", "Neutral position with the arm at the side", "Forward flexion with the arm overhead", "Prone position with the arm extended"],
+      "answer": 0,
+      "explain": "The ABER position tightens the anteroinferior capsule and the anterior band of the IGHL, pulling a nondisplaced labral tear away from the glenoid so contrast can enter the gap. It increases sensitivity and specificity for anteroinferior labral and ligament attachment lesions, especially the Perthes lesion. Direct MR arthrography uses image-guided injection of dilute gadolinium (about 1:200) and is the method of choice in young patients with recurrent instability.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 16-year-old boy has recurrent anterior shoulder dislocations. MR arthrogram shows a minimally displaced tear of the anteroinferior labrum; the scapular periosteum is stripped medially but intact. Arthroscopy had been read as normal. What is the most likely diagnosis?",
+      "options": ["Perthes lesion", "Classic Bankart lesion", "ALPSA lesion", "GLAD lesion", "Inferior ALPSA (cul-de-sac) lesion"],
+      "answer": 0,
+      "explain": "A Perthes lesion is a Bankart variant in which the labrum is torn but the scapular periosteum stays intact, so the labrum is barely displaced and can look normal at arthroscopy and on routine MRI; ABER imaging helps reveal it. A classic Bankart lesion ruptures the periosteum. An ALPSA also keeps the periosteum but the labroligamentous complex is rolled medially along the scapular neck.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 18-year-old student has painful clicking in the shoulder after a fall onto an outstretched hand but no instability on exam. MR arthrogram shows a superficial nondisplaced tear of the anteroinferior labrum with an adjacent full-thickness defect in the glenoid articular cartilage. What is the most likely diagnosis?",
+      "options": ["GLAD lesion", "Perthes lesion", "ALPSA lesion", "Bony Bankart lesion", "SLAP lesion"],
+      "answer": 0,
+      "explain": "Glenolabral articular disruption (GLAD) combines a superficial anteroinferior labral tear with an injury to the adjacent articular cartilage. Because the labroligamentous attachment is otherwise stable, GLAD usually causes pain and clicking rather than instability. A Perthes lesion is a labroligamentous avulsion with intact periosteum and no cartilage defect.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man has recurrent anterior shoulder dislocations. Coronal MRI shows an intact anteroinferior labrum, but the anterior band of the inferior glenohumeral ligament is torn from its attachment at the inferior glenoid. What is the most likely diagnosis?",
+      "options": ["GAGL lesion", "HAGL lesion", "BHAGL lesion", "Inferior ALPSA (cul-de-sac) lesion", "Bankart lesion"],
+      "answer": 0,
+      "explain": "Glenoid avulsion of the glenohumeral ligaments (GAGL) is avulsion of the IGHL from the inferior glenoid without labral disruption. HAGL and BHAGL are avulsions from the humeral side (BHAGL with a bone fragment). In an inferior ALPSA (cul-de-sac) lesion, both the labrum and the IGHL are avulsed and displaced medially, the capsule more than the labrum.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 29-year-old baseball pitcher has posterior shoulder pain and posterior instability. Imaging shows a crescentic ossification along the posteroinferior glenoid neck, outside the joint, next to a posterior labral tear. Which statement about this lesion is correct?",
+      "options": ["It is best seen on CT and can be missed at arthroscopy", "It indicates prior anterior dislocation", "It is a normal secondary ossification center", "It is the glenoid side of a Hill-Sachs lesion", "It is an intra-articular loose body"],
+      "answer": 0,
+      "explain": "This is a Bennett lesion, an extra-articular crescentic ossification of the posteroinferior glenoid associated with posterior labral injury and capsular avulsion. Because it is extra-articular, the arthroscope may not see it, and CT shows it best. It points to posterior, not anterior, instability.",
+      "ref": "s20"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 27-year-old man has recurrent anterior instability. Sagittal MR arthrogram shows a tear of almost the entire anteroinferior labrum that continues superiorly to involve the biceps anchor. Which SLAP lesion type is this?",
+      "options": ["Type II", "Type III", "Type IV", "Type V", "Type VI"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "A type V SLAP lesion is an anteroinferior (Bankart-type) labral tear that extends superiorly to the biceps anchor, so it is the SLAP pattern seen with anterior instability. Types II to IV involve the superior labrum and biceps anchor (detachment, bucket-handle tear, extension into the biceps tendon) without an anteroinferior Bankart component. Sagittal images best show the full extent of the tear.",
+      "ref": "s9"
+    }
+  ]
+}

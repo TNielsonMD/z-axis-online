@@ -1,0 +1,110 @@
+{
+ "slot": "PL08",
+ "questions": [
+  {
+   "id": "PHY04-002",
+   "kind": "scenario",
+   "topic": "Reading spectra",
+   "stem": "Two spectra from the same tungsten tube end at the same maximum energy, rise from zero at the same low energy and show spikes at the same energies, but one curve is exactly twice as tall as the other at every energy. Which single parameter was changed?",
+   "options": [
+    "Tube voltage (kV)",
+    "Added filtration",
+    "Target material",
+    "Tube current–time product (mAs)"
+   ],
+   "answer": 3,
+   "explain": "Changing mAs scales the number of photons at every energy without altering the endpoint, the low-energy cutoff or the line positions. A kV change would move the endpoint, filtration would change the low-energy end, and a new target would move the spikes.",
+   "ref": "s4-3-5"
+  },
+  {
+   "id": "PHY04-003",
+   "kind": "scenario",
+   "topic": "Reading spectra",
+   "stem": "A physicist shows two tungsten spectra. One ends at 80 keV and the other at 100 keV; both have spikes at about 58, 59 and 67 keV, and the 100 keV curve is larger at every energy. What was changed?",
+   "options": [
+    "Tube voltage (kV)",
+    "Tube current (mA)",
+    "Aluminum filtration",
+    "Anode angle"
+   ],
+   "answer": 0,
+   "explain": "Only the tube voltage sets the maximum photon energy (keV = kVp). The characteristic lines keep the same energies because the target is unchanged. Changing mA, filtration or anode angle would not move the endpoint.",
+   "ref": "s4-3-2"
+  },
+  {
+   "id": "PHY04-004",
+   "kind": "scenario",
+   "topic": "Filtration",
+   "stem": "After a service visit, a tube's spectrum has the same endpoint and the same line energies as before, but far fewer photons below 30 keV, a lower total output and a higher mean energy. What most likely changed?",
+   "options": [
+    "The kVp calibration drifted upward",
+    "The mAs was halved",
+    "Filtration was added to the beam",
+    "The target was changed to molybdenum"
+   ],
+   "answer": 2,
+   "explain": "Added filtration preferentially removes low-energy photons, hardening the beam: lower output, higher mean energy and HVL, but unchanged maximum energy and line energies. A kVp increase would move the endpoint; halving mAs would not change the shape; a molybdenum target would change the lines.",
+   "ref": "s4-3-4"
+  },
+  {
+   "id": "PHY04-005",
+   "kind": "pitfall",
+   "topic": "Characteristic radiation",
+   "stem": "A tungsten-target tube is operated at 65 kVp. Which statement about the beam reaching the patient is correct?",
+   "options": [
+    "It contains Kα lines at 58–59 keV because those energies are below 65 keV",
+    "It contains no tungsten K characteristic x-rays; the beam is essentially bremsstrahlung",
+    "It contains strong tungsten L lines at 8–11 keV",
+    "Its characteristic lines shift down to about 55 keV at the lower kVp"
+   ],
+   "answer": 1,
+   "explain": "K lines require the electron to eject a K-shell electron, which needs more than the 69.5 keV K-shell binding energy, so none are made at 65 kVp even though the line energies themselves are lower. L lines are made but absorbed by the window and filtration, and characteristic energies never shift with kV.",
+   "ref": "s4-2"
+  },
+  {
+   "id": "PHY04-006",
+   "kind": "calculation",
+   "topic": "Intensity and kV",
+   "stem": "A technologist raises the tube voltage from 80 to 100 kV and keeps the mAs fixed. By about what factor does the tube output (air kerma at a fixed distance in front of the patient) increase?",
+   "options": [
+    "1.25",
+    "2.0",
+    "2.44",
+    "1.56"
+   ],
+   "answer": 3,
+   "explain": "Output scales roughly as kV², so (100/80)² = 1.25² ≈ 1.56. A factor of 1.25 assumes a linear dependence, while 2.0 and 2.44 overstate the change in tube output; the much larger gain appears only behind the patient, where penetration also improves.",
+   "ref": "s4-3-1"
+  },
+  {
+   "id": "PHY04-018",
+   "kind": "concept",
+   "topic": "K-edge filtration",
+   "stem": "In a Mo/Mo mammography system, what does the molybdenum filter mainly do?",
+   "options": [
+    "Removes the molybdenum characteristic lines to reduce dose",
+    "Transmits the 17.5 and 19.6 keV lines and strongly absorbs photons just above 20 keV",
+    "Raises the maximum photon energy above the kVp",
+    "Converts bremsstrahlung into characteristic radiation"
+   ],
+   "answer": 1,
+   "explain": "A filter is relatively transparent just below its own K-edge and absorbs strongly just above it. The molybdenum K-edge at 20.0 keV therefore passes the Mo lines and removes harder bremsstrahlung, leaving a narrow energy window. Filters never raise the maximum energy.",
+   "ref": "s4-3-4"
+  },
+  {
+   "id": "PHY04-022",
+   "kind": "calculation",
+   "topic": "Target material",
+   "stem": "At the same kV, mA and filtration, a molybdenum target (Z = 42) is replaced by a tungsten target (Z = 74). Ignoring characteristic radiation, by about what factor does bremsstrahlung output change?",
+   "options": [
+    "Falls to about 0.57",
+    "Unchanged",
+    "Rises about 1.8 times",
+    "Rises about 3.1 times"
+   ],
+   "answer": 2,
+   "explain": "Bremsstrahlung output is roughly proportional to Z, so 74/42 ≈ 1.76. The factor 3.1 would come from Z², and 0.57 is the inverse ratio.",
+   "ref": "s4-3-3"
+  }
+ ]
+}

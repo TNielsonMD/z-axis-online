@@ -1,0 +1,131 @@
+<!--title: Doppler artifacts, bioeffects and ultrasound safety-->
+<section><h2 id="s12-3-2-3">Doppler artifacts</h2>
+<p>Doppler artifacts, the thermal and mechanical indices and the obstetric rules are all heavily tested.</p>
+<p><strong>Aliasing.</strong> Pulsed and color Doppler sample once per pulse, so they measure Doppler shifts only up to the <strong>Nyquist limit</strong>, PRF/2. Faster flow wraps around: the spectral peak is cut off and reappears below the baseline, and in color the fastest flow flips to the opposite hue (<a class="xref" href="#x-phy28-d3">Figure 63.1</a>). The maximum velocity is v<sub>max</sub> = c × PRF / (4 f<sub>0</sub> cos θ). With 5 MHz, a PRF of 5 kHz and 60°, v<sub>max</sub> = 1540 × 5000 / (4 × 5,000,000 × 0.5) = 0.77 m/s. At 2.5 MHz it doubles to 1.54 m/s.</p>
+<p>To fix aliasing, raise the scale (the PRF), lower the baseline, lower the transmit frequency, increase the angle (to at most 60°), sample shallower (PRF<sub>max</sub> = c/2d), or use continuous-wave Doppler, which never aliases but has no depth resolution. Lowering the baseline leaves the PRF alone, so it still works when the scale is already at its maximum for that depth.</p>
+
+<figure class="fig" id="x-phy28-d3"><img src="/physics/img/PHY28-d3.svg" width="880" height="420" alt="Two spectral Doppler plots of the same arterial waveform: on the left, systolic peaks above plus 60 centimetres per second are cut off and reappear below the baseline; on the right, with the baseline lowered, the full waveform is shown"><figcaption><b class="cap-label">Figure 63.1.</b> <span class="cap-p"><strong>Aliasing and the baseline shift.</strong> (a) On a ±60 cm/s scale, 90 cm/s systolic peaks wrap to the bottom as false reverse flow. (b) Lowering the baseline at the same PRF gives forward flow 100 cm/s of room.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> A higher transmit frequency or a smaller angle increases the Doppler shift and worsens aliasing, and a deeper window forces a lower PRF. Forgetting the factor of 2 in v<sub>max</sub> gives twice the right answer.</p>
+
+<p><strong>Angle errors.</strong> If the true angle is 5° larger than the angle cursor setting, velocity is underestimated by about 5% at 30°, 15% at 60° and 33% at 75°, because the cosine changes fastest at large angles. That is why velocities are measured at 60° or less.</p>
+<p><strong>Flow ambiguity.</strong> At 90° there is no Doppler shift, so a patent vessel perpendicular to the beam shows a color gap. With a curved or sector probe a straight vessel can be red on one side and blue on the other with a gap between, which is geometry, not reversal. A near-90° angle or high gain also causes <strong>spectral mirroring</strong>, a copy of the waveform across the baseline, and high gain or a large gate causes <strong>spectral broadening</strong> that mimics turbulence.</p>
+<p><strong>Twinkling</strong> is a rapidly changing color mosaic on and behind a rough calcification, most usefully a small urinary stone (<a class="xref" href="#x-phy28-p3">Figure 63.2</a>). It is not flow: the spectrum shows broadband noise. It is attributed to machine phase noise scattered by the rough surface and to gas pockets trapped on it, and it changes with the machine settings. It supports a stone without proving one: in a renal series checked against CT, about half of the twinkling foci had no stone, and twinkling marked only about 55% of the stones CT found.</p>
+
+<figure class="fig" id="x-phy28-p3"><img src="/api/img?k=phys/PHY28-p3.webp" width="1000" height="380" alt="Bladder-window ultrasound of a distal ureteral stone: gray-scale image with a small echogenic shadowing focus and color Doppler image showing a multicolored mosaic over the stone"><figcaption><b class="cap-label">Figure 63.2.</b> <span class="cap-p"><strong>Twinkling artifact.</strong> (a) A small shadowing stone in the distal ureter (arrow). (b) Color Doppler shows a mixed-color mosaic at the stone, with no vessel present. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, slide "Twinkling Artifact".</span></span></figcaption></figure>
+
+<p><strong>Flash</strong> is a burst of color from tissue motion (cardiac pulsation, breathing, bowel), and power Doppler is most prone. A higher wall filter, a breath-hold and a smaller box help. <strong>Blooming</strong> is color spilling beyond the vessel wall from excess gain or too low a scale. Contrast microbubbles cause marked blooming, a color mosaic as color Doppler destroys the bubbles, and bright spectral spikes that mimic portal venous gas, so Doppler is best done before the injection.</p>
+</section>
+
+<section><h2 id="s12-4">Safety, quality control and accreditation</h2>
+<p>No harmful effect of diagnostic ultrasound in patients has been confirmed at clinical output levels, and the AIUM (American Institute of Ultrasound in Medicine) holds that prudent use by qualified operators under ALARA (as low as reasonably achievable) is justified. Ultrasound still deposits energy, so the fetus, the neonatal brain and gas-containing tissue warrant care.</p>
+
+<h3 id="s12-4-1">Bioeffects and the two indices</h3>
+<p>Ultrasound affects tissue thermally, through absorbed energy, and mechanically, through large pressure swings, of which cavitation matters most.</p>
+
+<h4 id="s12-4-1-1">Heating</h4>
+<p>The heating rate is proportional to the absorption coefficient times the time-averaged intensity. Absorption rises with frequency, and bone absorbs far more than soft tissue, so the hottest point is often bone at or near the focus. Perfusion carries heat away. B-mode sweeps the beam, spectral Doppler and M-mode hold it on one line at a high PRF, and acoustic radiation force impulse (ARFI) elastography uses long pushing pulses, so heating increases from B-mode to color Doppler to M-mode to spectral Doppler and ARFI. Dwell time and transducer self-heating (relevant for endovaginal probes) add to it.</p>
+<p>The AIUM states that a rise of no more than 1.5 °C above 37 °C is acceptable on thermal grounds, whereas raising fetal temperature by 4 °C for 5 minutes or more can cause severe developmental defects.</p>
+
+<h4 id="s12-4-1-2">Cavitation</h4>
+<p>In <strong>stable</strong> cavitation a gas bubble oscillates and stirs nearby fluid (microstreaming). In <strong>inertial</strong> (transient) cavitation it grows during rarefaction and collapses violently, with local shock, high temperature and free radicals. Both need gas. In gas-free tissue the AIUM finds no adverse non-thermal effects below MI 1.9. Where gas is present the thresholds are much lower, with lung capillary hemorrhage in animals at an MI of about 0.4 and intestinal injury at about 1.4.</p>
+<p>Contrast microbubbles are deliberate cavitation nuclei. Below about 100 kPa they oscillate linearly, between 100 and 500 kPa nonlinearly (producing the harmonic contrast signal), and above about 500 kPa they break. Contrast-enhanced ultrasound therefore uses a low MI, typically 0.2–0.3 or less. Excess output or a fixed plane destroys bubbles unevenly and can mimic washout.</p>
+
+<h4 id="s12-4-1-3">Thermal index</h4>
+<p>The <strong>thermal index (TI)</strong> is the emitted acoustic power divided by the power estimated to raise tissue temperature by 1 °C. A TI of 1 suggests a rise of about 1 °C, but the model can be off by a factor of about 2, so TI is a relative guide. It has three versions.</p>
+<ul>
+<li><strong>TIS</strong> (soft tissue) applies to abdominal scanning and to the embryo up to 10 weeks after the last menstrual period (crown–rump length about 32 mm).</li>
+<li><strong>TIB</strong> (bone at or near the focus) applies to obstetric scanning after 10 weeks, when fetal bone ossifies.</li>
+<li><strong>TIC</strong> (cranial bone at the skin surface) applies to adult transcranial scanning.</li>
+</ul>
+<p>TI rises with output, PRF and stationary modes, and depends on focal depth and box size.</p>
+
+<h4 id="s12-4-1-4">Mechanical index</h4>
+<p>The <strong>mechanical index</strong> is MI = derated peak rarefactional pressure (MPa) ÷ √(center frequency in MHz). Low frequencies give a bubble more time to grow in each rarefaction, so MI falls as frequency rises. A pressure of 1.6 MPa gives an MI of 1.0 at 2.56 MHz but 0.64 at 6.25 MHz, and quadrupling the frequency halves the MI. The FDA maximum is 1.9, or 0.23 for the eye.</p>
+<p class="callout"><strong>What they ask.</strong> TI tracks heating and is highest in spectral Doppler. MI tracks cavitation, and gas (lung, bowel, microbubbles) lowers the safe MI.</p>
+
+<h3 id="s12-4-2">Acoustic power and ALARA</h3>
+<p>Acoustic power is the acoustic energy leaving the transducer per second, in milliwatts. The output (transmit power) control sets the drive voltage, often shown in decibels below maximum, where −3 dB halves the intensity. Pressure is proportional to voltage and intensity to pressure squared, so doubling the voltage doubles the pressure and the MI and quadruples the intensity.</p>
+<p>Receiver gain and TGC only amplify returning echoes and change nothing for the patient. <strong>ALARA</strong> therefore means starting at low output, raising the gain first when the image is dark, keeping the exam short and using spectral Doppler only when needed.</p>
+<p>Output is measured with a hydrophone in water, which barely attenuates, and then <strong>derated</strong> by 0.3 dB/cm/MHz to estimate tissue exposure (the “.3” in a subscript). At 4 MHz and 5 cm the derating is 6 dB, so the in situ intensity is a quarter of the water value and the pressure is half.</p>
+
+<h3 id="s12-4-3">Intensity measures and FDA limits</h3>
+<p>Intensity varies across the beam, and in time because the beam is pulsed, so each label combines spatial peak (SP) or spatial average (SA) with temporal peak (TP), pulse average (PA) or temporal average (TA) (<a class="xref" href="#x-phy28-d4">Figure 63.3</a>). Temporal average = pulse average × duty factor, so a pulse average of 100 W/cm² at a duty factor of 0.001 gives 100 mW/cm².</p>
+
+<figure class="fig" id="x-phy28-d4"><img src="/physics/img/PHY28-d4.svg" width="880" height="430" alt="Left: intensity at one point versus time showing two pulses with temporal peak, pulse average and temporal average levels; right: a bell-shaped beam cross-section showing spatial peak and spatial average levels"><figcaption><b class="cap-label">Figure 63.3.</b> <span class="cap-p"><strong>Spatial and temporal descriptors of intensity.</strong> The duty factor (pulse duration ÷ pulse repetition period) is below 1% in B-mode imaging, so temporal averages are far below pulse averages.</span></figcaption></figure>
+
+<p><strong>I<sub>SPTA</sub></strong>, the hottest point averaged over time, is tied to <strong>heating</strong>. The FDA limit is an I<sub>SPTA.3</sub> of 720 mW/cm² (<a class="xref" href="#x-phy28-t1">Table 63.1</a>), and pulsed Doppler reaches the highest values. <strong>I<sub>SPPA</sub></strong>, the hottest point averaged over the pulse only, is tied to <strong>mechanical</strong> effects, and its limit is 190 W/cm² (or MI ≤ 1.9). The four labels always rank I<sub>SPTP</sub> ≥ I<sub>SPPA</sub> ≥ I<sub>SPTA</sub> ≥ I<sub>SATA</sub>.</p>
+
+<figure class="tbl" id="x-phy28-t1"><figcaption><b class="cap-label">Table 63.1.</b> <span class="cap-title">FDA Track 3 output limits for diagnostic ultrasound</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>What it tracks</th><th>General</th><th>Ophthalmic</th></tr></thead>
+<tbody>
+<tr><td>I<sub>SPTA.3</sub></td><td>Heating</td><td>720 mW/cm²</td><td>50 mW/cm²</td></tr>
+<tr><td>MI (or I<sub>SPPA.3</sub>)</td><td>Cavitation</td><td>1.9 (or 190 W/cm²)</td><td>0.23</td></tr>
+<tr><td>TI</td><td>Temperature rise</td><td>Displayed, no fixed cap; the maker must justify any TI above 6.0</td><td>1.0 (larger of TIS and TIC)</td></tr>
+</tbody></table></div>
+</figure>
+
+<p class="lowyield"><strong>Low-yield, read once.</strong> I<sub>SATA</sub>, roughly power ÷ beam area, is used for Doppler fetal heart rate monitors (limit 20 mW/cm² at the transducer face). The FDA regulates scanners, not their use. A system that displays TI and MI meets the limits in the table (Track 3). One with no output display stays under lower application-specific limits (Track 1), such as the I<sub>SPTA.3</sub> of 94 mW/cm² for fetal imaging that older texts quote.</p>
+
+<h3 id="s12-4-4">Pregnancy and children</h3>
+<p>The AIUM gives a maximum scanning time for each displayed TI (<a class="xref" href="#x-phy28-t2">Table 63.2</a>), with a stricter column for obstetrics, premature infants and neonatal and pediatric head and spine imaging. Because exam length cannot be predicted, pregnancy scans should start at a displayed TI of 0.7 or less. For ARFI and for pulsed Doppler with bone near the focus, TIB underestimates heating, and the times should be cut by a third. In neonates, also keep the MI low when the beam crosses aerated lung, whose damage threshold is near MI 0.4.</p>
+
+<figure class="tbl" id="x-phy28-t2"><figcaption><b class="cap-label">Table 63.2.</b> <span class="cap-title">AIUM recommended maximum scanning times by displayed TI</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Displayed TI</th><th>Obstetric; premature infant; neonatal and pediatric head and spine</th><th>Adult; other neonatal and pediatric exams (not eye)</th></tr></thead>
+<tbody>
+<tr><td>≤ 0.7</td><td>No limit</td><td>No limit</td></tr>
+<tr><td>0.7–1.0</td><td>&lt; 60 min</td><td>No limit</td></tr>
+<tr><td>1.0–1.5</td><td>&lt; 30 min</td><td>&lt; 120 min</td></tr>
+<tr><td>1.5–2.0</td><td>&lt; 15 min</td><td>&lt; 120 min</td></tr>
+<tr><td>2.0–2.5</td><td>&lt; 4 min</td><td>&lt; 60 min</td></tr>
+<tr><td>2.5–3.0</td><td>&lt; 1 min</td><td>&lt; 15 min</td></tr>
+<tr><td>3.0–4.0</td><td>Not recommended</td><td>&lt; 4 min</td></tr>
+<tr><td>4.0–6.0</td><td>Not recommended</td><td>&lt; 1 min (4–5); &lt; 15 s (5–6)</td></tr>
+<tr><td>&gt; 6.0</td><td>Not recommended</td><td>Not recommended</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Premature infants: to 40 weeks postmenstrual age.</p></div>
+</figure>
+
+<p class="callout"><strong>What they ask.</strong> For obstetric scanning, a TI of 0.7 or less has no time limit, 1.0–1.5 allows less than 30 minutes, and above 3.0 is not recommended.</p>
+
+<p>The AIUM statements, which the exam reflects, add four specifics.</p>
+<ul>
+<li>Obstetric scans should be medically indicated, and nonmedical keepsake imaging is strongly discouraged by both the AIUM and the FDA.</li>
+<li>Embryonic and fetal heart rate is documented with M-mode or B-mode at TI ≤ 0.7, not spectral Doppler, which in the first trimester is used only for a clear benefit, with low TI and short exposure.</li>
+<li>Teaching scans of pregnant volunteers keep TI ≤ 0.7 and MI below 1.0, last no more than 1 hour, and restrict pulsed Doppler to brief use by the instructor.</li>
+<li>Febrile pregnant patients are scanned only when indicated, and deferred until afebrile when possible.</li>
+</ul>
+
+<h3 id="s12-4-5">Quality control</h3>
+<p>The ACR requires an <strong>annual survey</strong> of every scanner and transducer in clinical use by a qualified medical physicist or designee, no more than 14 months apart. It must cover physical and mechanical inspection, image uniformity and artifact survey, system sensitivity (maximum depth of visualization in a phantom), scanner display performance and review of routine QC. Distance accuracy, contrast and spatial resolution are optional. <strong>Routine QC</strong>, at least semiannually, repeats the inspection, uniformity (images in air are acceptable) and display checks.</p>
+<p>Typical failures are delaminated lenses, cracked housings, frayed cables and dead elements, and a dead or weak element leaves a thin vertical dark band from top to bottom in the same place on every frame, which the in-air uniformity image is designed to catch. Endocavitary probes also need high-level disinfection and inspection for cracks. Phantoms mimic tissue (1540 m/s; attenuation usually 0.5 or 0.7 dB/cm/MHz).</p>
+
+<h3 id="s12-4-6">Accreditation</h3>
+<p>Unlike mammography under MQSA, ultrasound accreditation is not federally required, and the Medicare accreditation rule for advanced imaging covers CT, MRI, nuclear medicine and PET only. Many payers and health systems require it anyway, which is the usual meaning of “voluntary” in health care. The ACR accredits by module (general, obstetric, gynecologic, vascular and pediatric; breast ultrasound is a separate program), and a site applies for every module it routinely performs. The three-year cycle reviews personnel qualifications, clinical images, the physicist survey and QC. The AIUM and the Intersocietal Accreditation Commission also accredit.</p>
+</section>
+
+<section><h2 id="pl63-key">If you remember nothing else</h2>
+<ul>
+<li>The Nyquist limit is PRF/2, continuous-wave Doppler does not alias, and there is no Doppler shift at 90°.</li>
+<li>TI estimates heating and is highest in spectral Doppler, while gain and TGC add nothing to patient exposure.</li>
+<li>MI is the derated peak rarefactional pressure divided by the square root of the frequency, and its maximum is 1.9.</li>
+<li>The FDA limits are an I<sub>SPTA.3</sub> of 720 mW/cm² for heating and an I<sub>SPPA.3</sub> of 190 W/cm² for mechanical effects.</li>
+<li>In obstetrics the index is TIS to 10 weeks and TIB after, and a TI of 0.7 or less has no time limit.</li>
+<li>The ACR requires an annual physicist survey of every probe, and ultrasound accreditation is not federally required.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl63-refs">Sources</h2>
+<ol>
+<li>Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39(4):1017–1018. doi:10.1148/rg.2019180022</li>
+<li>Dillman JR, Kappil M, Weadock WJ, et al. Sonographic twinkling artifact for renal calculus detection: correlation with CT. Radiology 2011;259(3):911–916. doi:10.1148/radiol.11102128</li>
+<li>Fetzer DT, Vijay K, Caserta MP, Patterson-Lachowicz A, Dahiya N, Rodgers SK. Artifacts and technical considerations at contrast-enhanced US. RadioGraphics 2023;43(2):e220093. doi:10.1148/rg.220093</li>
+<li>American Institute of Ultrasound in Medicine. Statement on the biological effects of ultrasound in vivo (approved August 19, 2021). https://www.aium.org/resources/official-statements/view/statement-on-biological-effects-of-ultrasound-in-vivo</li>
+<li>Bracco Diagnostics. Lumason (sulfur hexafluoride lipid-type A microspheres) prescribing information. DailyMed. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c679424-c3f7-ed02-892f-20ca0d775089</li>
+<li>U.S. Food and Drug Administration. Marketing clearance of diagnostic ultrasound systems and transducers: guidance for industry and FDA staff (February 21, 2023). https://www.fda.gov/media/71100/download</li>
+<li>American Institute of Ultrasound in Medicine. Recommended maximum scanning times for displayed thermal index (TI) values (revised November 1, 2026). https://www.aium.org/resources/official-statements/view/recommended-maximum-scanning-times-for-displayed-thermal-index-(ti)-values</li>
+<li>American Institute of Ultrasound in Medicine. Prudent use and safety of diagnostic ultrasound in pregnancy (approved May 19, 2020). https://www.aium.org/resources/official-statements/view/prudent-use-and-safety-of-diagnostic-ultrasound-in-pregnancy</li>
+<li>U.S. Food and Drug Administration. Ultrasound imaging. https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging</li>
+<li>American Institute of Ultrasound in Medicine. Safety in diagnostic ultrasound educational activities using pregnant patients (reapproved August 12, 2019). https://www.aium.org/resources/official-statements/view/safety-in-diagnostic-ultrasound-educational-activities-using-pregnant-patients</li>
+<li>American College of Radiology. Quality control: ultrasound and breast ultrasound (revised April 9, 2025). https://accreditationsupport.acr.org/support/solutions/articles/11000064162-quality-control-ultrasound-and-breast-ultrasound</li>
+<li>American College of Radiology. Complete accreditation information: ultrasound (revised April 9, 2025), with exam requirements for the obstetrical, gynecological, general, vascular and pediatric modules. https://accreditationsupport.acr.org/support/solutions/articles/11000063285-complete-accreditation-information-ultrasound</li>
+</ol></section>

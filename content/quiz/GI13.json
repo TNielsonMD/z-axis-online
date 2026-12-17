@@ -1,0 +1,107 @@
+{
+  "slot": "GI13",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has 12 hours of constant right upper quadrant pain, fever, and focal tenderness when the transducer is pressed over the gallbladder. An oblique ultrasound image is shown. What is the most likely diagnosis?",
+      "image": { "src": "4545132/SMJ-56-438-g001.webp", "crop": [0.515, 0, 1, 1], "alt": "Oblique ultrasound of the right upper quadrant" },
+      "options": ["Acute calculous cholecystitis", "Gallbladder adenomyomatosis", "Gallbladder carcinoma", "Chronic cholecystitis", "Hepatitis-related wall thickening"],
+      "answer": 0,
+      "explain": "A shadowing stone impacted in the gallbladder neck (arrow), wall thickening, and a thin rim of pericholecystic fluid (arrowhead) together with a sonographic Murphy sign indicate acute calculous cholecystitis; about 95% of cases are due to an obstructing stone in the neck or cystic duct. Wall thickening alone is nonspecific and also occurs in hepatitis, hypoalbuminemia, and heart failure, so it should not be called cholecystitis without the supporting findings. Ultrasound remains the first-line test because it is the most sensitive for gallstones and can elicit the Murphy sign.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 60-year-old man has right upper quadrant pain and leukocytosis. Axial contrast-enhanced CT is shown. What does the black arrow indicate?",
+      "image": { "src": "4545132/SMJ-56-438-g002.webp", "crop": [0, 0, 0.488, 1], "alt": "Axial contrast-enhanced CT of the right upper quadrant" },
+      "options": ["Reactive hyperemia of the adjacent liver", "Pericholecystic abscess", "Focal fatty infiltration of the liver", "Gallbladder wall perforation", "Dilated intrahepatic bile duct"],
+      "answer": 0,
+      "explain": "A rim of increased enhancement in the liver parenchyma next to an inflamed gallbladder is reactive hyperemia (a transient hepatic attenuation difference), a characteristic CT sign of acute cholecystitis that is best seen in the arterial or early portal phase. It accompanies distension, wall thickening and enhancement, and pericholecystic fat stranding (white arrow). A pericholecystic abscess would be a low-attenuation, rim-enhancing collection, not a band of hyperenhancing liver.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 76-year-old man with diabetes mellitus has had right upper quadrant pain for 4 days; his white blood cell count is 19,000/uL. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4545132/SMJ-56-438-g004.webp", "crop": [0, 0, 0.483, 1], "alt": "Axial contrast-enhanced CT of the right upper quadrant" },
+      "options": ["Gangrenous cholecystitis", "Uncomplicated edematous cholecystitis", "Gallbladder adenomyomatosis", "Porcelain gallbladder", "Xanthogranulomatous cholecystitis"],
+      "answer": 0,
+      "explain": "The distended gallbladder has a thick wall that enhances poorly (black arrows) with a striated medial wall (white arrow): signs of gangrenous cholecystitis, which are highly specific when present. Older age, diabetes, and a white count above 15,000 raise the risk of gangrene at presentation. Uncomplicated cholecystitis shows a thickened but enhancing wall; also look for intraluminal membranes, focal wall defects, and pericholecystic abscess, because gangrene carries higher morbidity and changes surgical urgency.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old woman admitted with acute cholecystitis and treated conservatively has worsening abdominal pain two days later. Axial contrast-enhanced CT is shown. What complication has developed?",
+      "image": { "src": "4545132/SMJ-56-438-g008.webp", "crop": [0.518, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the right upper quadrant" },
+      "options": ["Gallbladder perforation", "Emphysematous cholecystitis", "Mirizzi syndrome", "Hemorrhagic cholecystitis", "Portal vein thrombosis"],
+      "answer": 0,
+      "explain": "A focal defect in the gallbladder wall (white arrow, at the fundus) that is contiguous with a markedly increased volume of perihepatic fluid (black arrow) indicates perforation. A rapid increase in pericholecystic or perihepatic fluid on serial CT or ultrasound is a reliable clue, and depending on the site, perforation leads to pericholecystic abscess, intrahepatic abscess, or generalized peritonitis. Emphysematous cholecystitis would show gas in the wall, which is absent here.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old man with poorly controlled diabetes has two days of mild right upper quadrant discomfort and fever. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4545132/SMJ-56-438-g009.webp", "crop": [0.607, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the right upper quadrant" },
+      "options": ["Emphysematous cholecystitis", "Porcelain gallbladder", "Cholecystoduodenal fistula", "Post-sphincterotomy pneumobilia", "Gallbladder adenomyomatosis"],
+      "answer": 0,
+      "explain": "Gas in the gallbladder wall and lumen with an impacted neck stone (black arrow) in a diabetic patient is emphysematous cholecystitis, caused by gas-forming organisms such as Clostridium. Symptoms can be deceptively mild, yet perforation is more frequent than in uncomplicated cholecystitis, so this is a surgical emergency. A porcelain gallbladder has calcium, not gas, in the wall, and a fistula or sphincterotomy produces gas in the lumen or ducts rather than curvilinear gas within the wall.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 42-year-old woman has fever, right upper quadrant pain, and jaundice. Ultrasound shows dilated central intrahepatic ducts and a normal-caliber distal common bile duct. Coronal MRCP is shown. What is the most likely diagnosis?",
+      "image": { "src": "4545132/SMJ-56-438-g010.webp", "crop": [0.52, 0, 1, 1], "alt": "Coronal MR cholangiopancreatography image" },
+      "options": ["Mirizzi syndrome", "Distal choledocholithiasis", "Hilar cholangiocarcinoma", "Primary sclerosing cholangitis", "Type I choledochal cyst"],
+      "answer": 0,
+      "explain": "A large stone impacted in the gallbladder neck or cystic duct (arrow) extrinsically compresses the common hepatic duct, causing intrahepatic ductal dilatation (arrowhead) with a normal distal duct: Mirizzi syndrome. Distal choledocholithiasis would dilate the entire duct down to the stone. Recurrent inflammation can erode into the duct to form a cholecystocholedochal fistula, and preoperative recognition matters because it often changes the operation (open rather than laparoscopic).",
+      "ref": "s3"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 39-year-old man presents with several days of crampy abdominal pain, distension, and vomiting. Coronal oblique contrast-enhanced CT is shown. Click the cause of the bowel obstruction.",
+      "image": { "src": "4545132/SMJ-56-438-g011.webp", "crop": [0.757, 0, 1, 1], "alt": "Coronal oblique contrast-enhanced CT of the abdomen" },
+      "spot": [0.28, 0.83, 0.66, 0.98],
+      "explain": "A large, rim-calcified gallstone lodged in the distal ileum, with dilated loops upstream and collapsed bowel beyond it, is gallstone ileus. The contracted, gas-containing gallbladder abutting the duodenum (top) marks the cholecystoduodenal fistula through which the stone passed; stones that obstruct are usually larger than 2.5 cm. Once one ectopic stone is found, search the gallbladder and the dilated bowel for additional stones, which can cause recurrent obstruction.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 50-year-old woman with right upper quadrant pain undergoes contrast-enhanced CT, which shows mild gallbladder distension and subtle pericholecystic stranding but no gallstones. What is the most appropriate next imaging step?",
+      "options": ["Right upper quadrant ultrasound", "Repeat CT with oral contrast", "Abdominal radiograph", "Endoscopic retrograde cholangiopancreatography", "Arterial-phase CT"],
+      "answer": 0,
+      "explain": "CT is relatively insensitive for gallstones because many stones are isoattenuating to bile, so even large stones can be invisible; a negative CT does not exclude cholelithiasis. Ultrasound is the most sensitive test for gallstones, can show the impacted stone, and can elicit a sonographic Murphy sign. ERCP is invasive and is not a diagnostic step for suspected cholecystitis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 55-year-old man with alcoholic cirrhosis and ascites has diffuse gallbladder wall thickening of 8 mm on CT. The gallbladder is not distended and he has no right upper quadrant tenderness. What is the most likely cause of the wall thickening?",
+      "options": ["Hypoalbuminemia and portal hypertension", "Acute calculous cholecystitis", "Gangrenous cholecystitis", "Gallbladder carcinoma", "Emphysematous cholecystitis"],
+      "answer": 0,
+      "explain": "Gallbladder wall thickening is the most common but least specific CT finding of cholecystitis: it also occurs with hepatitis, hypoproteinemia, cirrhosis with portal hypertension, heart failure, and even acute pyelonephritis. Without gallbladder distension, a stone, pericholecystic inflammation, or a Murphy sign, the thickening is best attributed to the systemic condition. Calling cholecystitis on wall thickening alone is a common error.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 80-year-old woman presents with small-bowel obstruction. CT shows an ectopic gallstone at the transition point in the ileum. Which additional finding completes the Rigler triad?",
+      "options": ["Pneumobilia", "Portal venous gas", "Pneumoperitoneum", "Pneumatosis intestinalis", "Ascites"],
+      "answer": 0,
+      "explain": "The Rigler triad of gallstone ileus is small-bowel obstruction, an ectopic gallstone (usually in the distal ileum), and pneumobilia from the biliary-enteric fistula. Portal venous gas is peripheral in the liver and implies bowel ischemia, whereas pneumobilia is central, around the hilum. The absence of pneumobilia does not exclude gallstone ileus, so a laminated stone in dilated small bowel should still suggest the diagnosis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 78-year-old woman with a history of gallstones presents with repeated vomiting of undigested food and epigastric distension. CT shows a distended stomach, a large laminated stone impacted in the duodenal bulb, and gas in the gallbladder. What is the diagnosis?",
+      "options": ["Bouveret syndrome", "Mirizzi syndrome", "Gallstone ileus of the distal ileum", "Lemmel syndrome", "Superior mesenteric artery syndrome"],
+      "answer": 0,
+      "explain": "Bouveret syndrome is gastric outlet obstruction caused by a gallstone that has passed through a cholecystoduodenal (or cholecystogastric) fistula and become impacted at the pylorus or duodenal bulb; it is a proximal variant of gallstone ileus. Classic gallstone ileus instead causes small-bowel obstruction at the distal ileum, the narrowest segment. Mirizzi syndrome is biliary obstruction from a stone in the gallbladder neck or cystic duct, not bowel obstruction.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 72-year-old woman with recurrent episodes of cholecystitis has right upper quadrant pain. She has never had biliary instrumentation or surgery. CT shows central pneumobilia and a contracted gallbladder adherent to an edematous duodenal bulb, with no bowel obstruction. What is the most likely diagnosis?",
+      "options": ["Cholecystoduodenal fistula", "Emphysematous cholecystitis", "Portal venous gas from ischemia", "Incompetent sphincter of Oddi", "Gallstone ileus"],
+      "answer": 0,
+      "explain": "Recurrent cholecystitis causes adhesions between the gallbladder and bowel that can erode into a cholecystoenteric fistula, most often into the duodenum; air then refluxes into the biliary tree. Unexplained pneumobilia should prompt careful evaluation of the gallbladder's relationship with adjacent bowel, and multiplanar reformations show the fistula better than axial images. Gallstone ileus requires an ectopic stone with obstruction, which is absent here.",
+      "ref": "s3"
+    }
+  ]
+}

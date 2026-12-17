@@ -1,0 +1,140 @@
+{
+ "slot": "PL42",
+ "questions": [
+  {
+   "id": "PHY20-001",
+   "kind": "calculation",
+   "topic": "Pulsed Fluoroscopy",
+   "stem": "A fluoroscopist working at 30 pulses/s sees a displayed air kerma rate of 24 mGy/min. She switches to 7.5 pulses/s, and the system keeps the dose per pulse unchanged. What displayed rate should she now expect?",
+   "options": [
+    "6 mGy/min",
+    "12 mGy/min",
+    "18 mGy/min",
+    "24 mGy/min"
+   ],
+   "answer": 0,
+   "explain": "Dose rate = dose per pulse × pulse rate. Cutting the rate from 30 to 7.5 pulses/s (a factor of 4) with the same dose per pulse gives 24/4 = 6 mGy/min. 12 mGy/min would be a halving, and 24 mGy/min would mean the program had raised the dose per pulse fourfold.",
+   "ref": "s10-2-1-3"
+  },
+  {
+   "id": "PHY20-002",
+   "kind": "pitfall",
+   "topic": "Pulsed Fluoroscopy",
+   "stem": "After switching from 15 to 7.5 pulses/s, the displayed air kerma rate falls only from 20 to 14 mGy/min instead of to 10 mGy/min. What is the most likely explanation?",
+   "options": [
+    "The tube voltage fell, so more tube current was needed",
+    "The program raised the dose per pulse to offset the noisier-looking image",
+    "The recursive filter was switched off at the lower rate",
+    "The display averages over a minute and has not caught up"
+   ],
+   "answer": 1,
+   "explain": "Many systems increase the dose per pulse when the pulse rate is lowered, because the eye blends fewer frames and the image looks noisier. A 40% rise per pulse turns the expected 10 mGy/min into 14 mGy/min. Lowering the pulse rate gives the control no reason to drop the kV, recursive filtering does not change dose, and a steady 14 mGy/min is not display lag.",
+   "ref": "s10-2-1-3"
+  },
+  {
+   "id": "PHY20-003",
+   "kind": "scenario",
+   "topic": "Pulsed Fluoroscopy",
+   "stem": "During pediatric cardiac fluoroscopy at 15 pulses/s, the moving heart borders look blurred. Which change most directly reduces this blur?",
+   "options": [
+    "Lower the pulse rate to 7.5 pulses/s",
+    "Increase the recursive filtering",
+    "Shorten the pulse width",
+    "Select a larger field of view"
+   ],
+   "answer": 2,
+   "explain": "Motion blur depends on how long each exposure lasts, the pulse width, not on how often pulses come. Shorter pulses (under 10 ms for children) freeze motion. Lowering the pulse rate saves dose but does not sharpen each frame, and stronger recursive filtering adds lag that smears moving edges further.",
+   "ref": "s10-2-1-3"
+  },
+  {
+   "id": "PHY20-004",
+   "kind": "regulation",
+   "topic": "High-Level Control",
+   "stem": "For a fluoroscope manufactured in 2020, which set of conditions applies when high-level control (boost) is used?",
+   "options": [
+    "Up to 88 mGy/min, with an alarm after 5 minutes of use",
+    "Up to 176 mGy/min, with no special activation required",
+    "No rate limit, provided the images are recorded",
+    "Up to 176 mGy/min, with special activation and a continuous audible signal"
+   ],
+   "answer": 3,
+   "explain": "For units made since May 1995, high-level control is capped at 176 mGy/min (20 R/min) and needs a separate means of activation, continuous pressure and a continuous audible signal. 88 mGy/min is the normal-mode limit and the 5-minute alarm is the cumulative-time signal; the exemption for recorded images covers cine and DSA, not high-level fluoroscopy.",
+   "ref": "s10-2-1-2"
+  },
+  {
+   "id": "PHY20-005",
+   "kind": "scenario",
+   "topic": "High-Level Control",
+   "stem": "A physicist measures 270 mGy/min at the entrance during a 3 frames/s DSA run on a 2015 angiography unit. What is the correct conclusion?",
+   "options": [
+    "No violation: modes that record images for later review are exempt from the fluoroscopic limits",
+    "A violation of the 88 mGy/min normal-mode limit",
+    "A violation of the 176 mGy/min high-level limit; the unit must be removed from service",
+    "Acceptable only if high-level control was activated during the run"
+   ],
+   "answer": 0,
+   "explain": "The 88 and 176 mGy/min limits apply to live fluoroscopy. Recorded acquisitions such as cine and DSA are exempt, which is why a run at 1.5 mGy per frame and 3 frames/s (4.5 mGy/s) is legal. High-level control is a fluoroscopy mode and does not govern acquisitions.",
+   "ref": "s10-2-1-2"
+  },
+  {
+   "id": "PHY20-006",
+   "kind": "scenario",
+   "topic": "DSA",
+   "stem": "During a DSA run, the system is allowed to raise the tube voltage from 75 to 85 kV between the mask and the contrast frames. What is the expected effect on the subtracted images?",
+   "options": [
+    "Better iodine contrast in the vessels",
+    "Residual bone and soft-tissue structures because they no longer cancel",
+    "Lower noise in the subtracted image",
+    "No effect, because logarithmic subtraction removes any kV dependence"
+   ],
+   "answer": 1,
+   "explain": "Subtraction cancels anatomy only when both frames are made with the same beam. A different kV changes the attenuation of bone and soft tissue, so they leave residual signal. Logarithmic subtraction removes the dependence on tissue thickness, not on beam quality, and the higher kV would lower iodine contrast, not raise it.",
+   "ref": "s10-2-1-6"
+  },
+  {
+   "id": "PHY20-007",
+   "kind": "concept",
+   "topic": "DSA",
+   "stem": "Why does DSA subtract the logarithms of the mask and contrast images rather than the raw signals?",
+   "options": [
+    "It reduces quantum noise in the subtracted image",
+    "It corrects for patient motion between frames",
+    "It makes the iodine signal independent of the tissue overlying the vessel",
+    "It allows the mask to be acquired at a lower kV"
+   ],
+   "answer": 2,
+   "explain": "Attenuation is exponential, so the log of the transmitted signal is a sum of μx terms; subtracting logs leaves only the iodine's μx, whatever bone or soft tissue lies in front. Linear subtraction would make a vessel behind bone look fainter. Taking logs does not reduce noise or fix motion, and the kV must still match.",
+   "ref": "s10-2-1-6"
+  },
+  {
+   "id": "PHY20-008",
+   "kind": "scenario",
+   "topic": "DSA",
+   "stem": "On an abdominal DSA run, bright and dark fringes appear along bowel loops because gas moved between the mask and the contrast frames. Which post-processing step best corrects this?",
+   "options": [
+    "Increase edge enhancement on the subtracted images",
+    "Increase recursive filtering on the run",
+    "Raise the display window width",
+    "Pixel-shift the mask or remask with a different pre-contrast frame"
+   ],
+   "answer": 3,
+   "explain": "Misregistration from motion is corrected by realigning the mask (pixel shifting) or choosing a better-matched mask frame (remasking). Edge enhancement would exaggerate the fringes, recursive filtering applies to live fluoroscopy, and windowing changes display, not alignment.",
+   "ref": "s10-2-1-6"
+  },
+  {
+   "id": "PHY20-009",
+   "kind": "calculation",
+   "topic": "DSA",
+   "stem": "A DSA run lasts 8 s at 2 frames/s with an entrance air kerma of 2 mGy per frame (ignore the mask). How many minutes of fluoroscopy at 8 mGy/min deliver the same entrance air kerma?",
+   "options": [
+    "2 minutes",
+    "4 minutes",
+    "8 minutes",
+    "16 minutes"
+   ],
+   "answer": 1,
+   "explain": "The run has 8 × 2 = 16 frames, so 16 × 2 = 32 mGy. At 8 mGy/min, 32 mGy takes 4 minutes. 2 minutes treats the run as 16 mGy (frames counted without their 2 mGy each), and 8 or 16 minutes come from multiplying in the run duration or frame rate a second time.",
+   "ref": "s10-2-1-6"
+  }
+ ]
+}

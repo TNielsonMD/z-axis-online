@@ -1,0 +1,365 @@
+{
+  "slot": "PHY19",
+  "questions": [
+    {
+      "id": "PHY19-001",
+      "kind": "calculation",
+      "topic": "Brightness Gain",
+      "stem": "An image intensifier has a 25 cm input field and a 2.5 cm output phosphor. Its flux gain is about 50. What is its brightness gain?",
+      "options": [
+        "100",
+        "500",
+        "5,000",
+        "250,000"
+      ],
+      "answer": 2,
+      "explain": "Minification gain is (25/2.5)² = 100, and brightness gain is minification gain × flux gain = 100 × 50 = 5,000. 100 is the minification gain alone, 500 forgets to square the diameter ratio, and 250,000 wrongly squares the flux gain as well.",
+      "ref": "s10-1-1-6-5"
+    },
+    {
+      "id": "PHY19-002",
+      "kind": "calculation",
+      "topic": "II Electronic Magnification",
+      "stem": "An image-intensifier fluoroscope is switched from its 30 cm mode to its 20 cm mode. If the AERC keeps output brightness and quantum noise constant, by about how much must the input air kerma rate rise?",
+      "options": [
+        "About 2.25×",
+        "About 1.5×",
+        "About 3.4×",
+        "Unchanged, because only the displayed image is enlarged"
+      ],
+      "answer": 0,
+      "explain": "In the smaller mode only the central input area is mapped onto the output phosphor, so minification gain falls by (20/30)². Holding brightness requires (30/20)² = 2.25 times the input air kerma rate. 1.5× is the linear ratio, which is closer to flat-panel behavior; the dose rate is not unchanged on an II.",
+      "ref": "s10-1-1-6-6"
+    },
+    {
+      "id": "PHY19-003",
+      "kind": "calculation",
+      "topic": "Flat-Panel Resolution and Binning",
+      "stem": "A flat-panel fluoroscope has 150 µm detector elements. At its largest field it bins 2 × 2. What is the limiting (Nyquist) resolution in that mode?",
+      "options": [
+        "3.3 lp/mm",
+        "0.83 lp/mm",
+        "6.7 lp/mm",
+        "1.7 lp/mm"
+      ],
+      "answer": 3,
+      "explain": "Binning 2 × 2 makes 300 µm pixels, and 1/(2 × 0.3 mm) ≈ 1.7 lp/mm. 3.3 lp/mm is the unbinned value for 150 µm dels; 0.83 lp/mm would need 600 µm pixels, and 6.7 lp/mm forgets the factor of 2 in the Nyquist formula.",
+      "ref": "s10-1-1-6-7-2"
+    },
+    {
+      "id": "PHY19-004",
+      "kind": "calculation",
+      "topic": "Source-to-Skin Distance",
+      "stem": "A C-arm runs under AERC with the receptor at 100 cm SID. The patient's skin is 70 cm from the focal spot. The table is lowered so the skin is 40 cm from the focal spot, receptor unchanged. By about how much does the entrance air kerma rate change?",
+      "options": [
+        "Rises about 1.75×",
+        "Rises about 3×",
+        "Falls to about 0.33×",
+        "Unchanged, because the AERC holds the receptor signal constant"
+      ],
+      "answer": 1,
+      "explain": "Because the AERC fixes the receptor air kerma, the entrance rate scales as (SID/SSD)²: (70/40)² ≈ 3.1. Using the linear ratio gives 1.75×. The AERC holding the receptor signal constant is exactly why the skin, now closer to the source, receives more.",
+      "ref": "s10-1-2-1"
+    },
+    {
+      "id": "PHY19-005",
+      "kind": "calculation",
+      "topic": "Source-to-Image Distance",
+      "stem": "With the patient and table fixed, an operator raises the image receptor of a C-arm from 90 cm to 110 cm SID. With AERC active, how does the patient's entrance air kerma rate change?",
+      "options": [
+        "Rises about 1.2×",
+        "Rises about 1.5×",
+        "Falls to about 0.67×",
+        "Unchanged, because the source-to-skin distance did not change"
+      ],
+      "answer": 1,
+      "explain": "The AERC must restore the receptor air kerma at the farther receptor, so output rises by (110/90)² ≈ 1.49, and the skin at the same distance from the source gets that increase. 1.2× is the linear ratio. Keeping the receptor close to the patient lowers skin dose.",
+      "ref": "s10-1-2-1"
+    },
+    {
+      "id": "PHY19-006",
+      "kind": "calculation",
+      "topic": "Kerma-Area Product",
+      "stem": "At the end of a procedure the reference air kerma is 200 mGy, and the field at the interventional reference point measured 8 × 10 cm throughout. What is the approximate kerma-area product?",
+      "options": [
+        "1.6 Gy·cm²",
+        "160 Gy·cm²",
+        "0.16 Gy·cm²",
+        "16 Gy·cm²"
+      ],
+      "answer": 3,
+      "explain": "KAP = air kerma × field area = 0.2 Gy × 80 cm² = 16 Gy·cm². The other options are decimal-place errors in converting mGy to Gy. Because air kerma falls as 1/d² while area grows as d², the same KAP would be found at any distance from the source.",
+      "ref": "s10-1-1-7"
+    },
+    {
+      "id": "PHY19-007",
+      "kind": "calculation",
+      "topic": "Focal Spot Blur",
+      "stem": "A 0.6 mm focal spot is used with an SID of 90 cm and the structure of interest 60 cm from the focal spot. What is the focal-spot blur at the receptor?",
+      "options": [
+        "0.3 mm",
+        "0.9 mm",
+        "0.4 mm",
+        "0.2 mm"
+      ],
+      "answer": 0,
+      "explain": "M = SID/SOD = 90/60 = 1.5, and edge blur = f(M − 1) = 0.6 × 0.5 = 0.3 mm. Multiplying f by M gives 0.9 mm; 0.4 mm and 0.2 mm come from using SOD/SID or OID/SID instead of OID/SOD.",
+      "ref": "s10-1-2-2"
+    },
+    {
+      "id": "PHY19-008",
+      "kind": "calculation",
+      "topic": "AERC and Patient Thickness",
+      "stem": "On one angiography system the patient entrance air kerma rate doubles for about every 4.3 cm of added acrylic. Below the regulatory limit, roughly how much does the entrance rate rise if 13 cm of acrylic is added?",
+      "options": [
+        "About 3×",
+        "About 6×",
+        "About 8×",
+        "About 13×"
+      ],
+      "answer": 2,
+      "explain": "13 cm is about three doubling thicknesses, so the rate rises 2³ ≈ 8 times; the relationship is exponential, not linear. 3× counts the doublings without compounding them, and 6× adds them linearly.",
+      "ref": "s10-1-1-5"
+    },
+    {
+      "id": "PHY19-009",
+      "kind": "scenario",
+      "topic": "AERC Sensing Area",
+      "stem": "During fluoroscopy of the hip, the operator centers a large metal prosthesis in the AERC sensing area. What happens?",
+      "options": [
+        "The entrance dose rate falls, because the receptor saturates around the metal",
+        "Nothing changes, because the AERC weights the whole field equally",
+        "The image becomes noisier, because the AERC lowers the tube current",
+        "The entrance dose rate rises, because the dense metal looks like thick anatomy"
+      ],
+      "answer": 3,
+      "explain": "The AERC reads a central sensing region and raises output when the signal there falls. Metal, dense contrast or a lead shield in that region therefore drives the dose rate up; it does not sample the whole field equally. Air or lung in the sensing area does the opposite and lowers output.",
+      "ref": "s10-1-1-5"
+    },
+    {
+      "id": "PHY19-010",
+      "kind": "pitfall",
+      "topic": "Collimation",
+      "stem": "During an interventional case the operator collimates the field to half its area without changing the magnification mode. What happens to the kerma-area product and to the entrance air kerma rate at the field center?",
+      "options": [
+        "KAP and the central entrance rate both halve",
+        "KAP is unchanged; the central entrance rate halves",
+        "KAP halves; the central entrance rate stays about the same",
+        "KAP halves; the central entrance rate doubles"
+      ],
+      "answer": 2,
+      "explain": "KAP scales with field area, so it halves, lowering stochastic risk and staff scatter. The entrance rate at the field center is set by the receptor signal the AERC is holding, not by field size, so it barely changes. Collimation does not raise the dose rate the way a smaller magnification mode does.",
+      "ref": "s10-1-1-3"
+    },
+    {
+      "id": "PHY19-011",
+      "kind": "concept",
+      "topic": "kV and mA Selection",
+      "stem": "Two technique pairs give the same receptor air kerma rate through the same phantom: 65 kV with high mA, or 85 kV with lower mA. Compared with the 65 kV pair, the 85 kV pair gives",
+      "options": [
+        "lower entrance dose rate and higher iodine contrast",
+        "lower entrance dose rate and lower iodine contrast",
+        "higher entrance dose rate and lower iodine contrast",
+        "the same entrance dose rate, since the receptor signal is the same"
+      ],
+      "answer": 1,
+      "explain": "A more penetrating beam needs fewer photons at the entrance surface to deliver the same receptor signal, so skin dose falls; TG-125 showed pairs with equal receptor rates differing twofold at the entrance. The cost is contrast, because the spectrum moves away from iodine's 33.2 keV K-edge.",
+      "ref": "s10-1-1-5"
+    },
+    {
+      "id": "PHY19-012",
+      "kind": "concept",
+      "topic": "Copper Filtration",
+      "stem": "An angiography system inserts 0.6 mm of copper into the beam. Which statement is correct?",
+      "options": [
+        "Skin dose per unit receptor signal falls, but the tube must supply more current",
+        "The HVL falls, so the softer beam raises iodine contrast",
+        "Tube loading falls, because the filter removes useless photons",
+        "Skin dose rises, because the copper scatters photons toward the patient"
+      ],
+      "answer": 0,
+      "explain": "Copper removes low-energy photons that would be absorbed in the first centimeters of tissue without reaching the receptor, so skin dose per unit receptor signal falls. The beam hardens (HVL rises, to 6–9 mm Al in TG-125's measurements), and the generator must raise output to restore the signal, which is why controllers withdraw copper as the tube nears its power limit.",
+      "ref": "s10-1-1-2"
+    },
+    {
+      "id": "PHY19-013",
+      "kind": "regulation",
+      "topic": "Half-Value Layer",
+      "stem": "A fluoroscope manufactured in 2020 is tested at 80 kV. What is the FDA minimum half-value layer it must meet?",
+      "options": [
+        "2.9 mm Al",
+        "2.3 mm Al",
+        "4.0 mm Al",
+        "6.0 mm Al"
+      ],
+      "answer": 0,
+      "explain": "For systems made after June 2006 the FDA requires an HVL of at least 2.9 mm Al at 80 kV; 2.3 mm Al was the limit for older units. Values of 6 mm Al and more are what heavy copper filtration typically produces, not a regulatory floor.",
+      "ref": "s10-1-1-2"
+    },
+    {
+      "id": "PHY19-014",
+      "kind": "scenario",
+      "topic": "Grids in Pediatric Fluoroscopy",
+      "stem": "A 6 kg infant is having an upper GI study on a unit whose grid can be removed. Which change lowers dose most with little loss of image quality?",
+      "options": [
+        "Switch to a smaller image-intensifier magnification mode",
+        "Remove the antiscatter grid and rely on the air gap",
+        "Lower the table toward the tube to magnify the anatomy",
+        "Raise the image receptor away from the infant"
+      ],
+      "answer": 1,
+      "explain": "A small patient produces little scatter, so the grid mostly absorbs primary photons and makes the AERC raise output; Image Gently suggests removing it for children under about 20 kg. A smaller II mode, moving the patient toward the tube and raising the receptor all increase the entrance dose rate.",
+      "ref": "s10-1-1-4"
+    },
+    {
+      "id": "PHY19-015",
+      "kind": "concept",
+      "topic": "Fluoroscopic Tube",
+      "stem": "Why are interventional fluoroscopy tubes grid-controlled?",
+      "options": [
+        "To absorb scattered radiation in the tube housing before it leaves the port",
+        "To switch rapidly between the small and large focal spots during acquisitions",
+        "To end each pulse sharply despite charge stored in the high-voltage cables",
+        "To keep the anode rotating at full speed in the intervals between pulses"
+      ],
+      "answer": 2,
+      "explain": "The long high-voltage cables keep the tube energized for a moment after the generator turns off, adding dose that does not help the image. A negatively biased electrode near the filament cuts off the electron stream, giving clean pulse edges. It has nothing to do with the antiscatter grid, despite the name.",
+      "ref": "s10-1-1-1"
+    },
+    {
+      "id": "PHY19-016",
+      "kind": "scenario",
+      "topic": "Pulsed Fluoroscopy",
+      "stem": "During pulsed cardiac fluoroscopy at 15 pulses per second, moving vessel edges look blurred on each frame. Which change most directly sharpens each frame?",
+      "options": [
+        "Raise the pulse rate to 30 pulses per second",
+        "Lower the pulse rate to 7.5 pulses per second",
+        "Switch to a larger field of view",
+        "Shorten the pulse width"
+      ],
+      "answer": 3,
+      "explain": "Motion blur within a frame depends on how long the beam is on for that frame, the pulse width, not on the interval between frames. Changing the pulse rate changes temporal sampling and dose, not the blur in each frame. A larger field lowers resolution rather than sharpening moving edges.",
+      "ref": "s10-1-1-1"
+    },
+    {
+      "id": "PHY19-017",
+      "kind": "scenario",
+      "topic": "Image Intensifier Artifacts",
+      "stem": "An old image-intensifier C-arm is used in a room next to an MRI scanner. A wire-mesh test image shows lines bent into an S shape, worse near the edges. What is the cause?",
+      "options": [
+        "Dead detector elements filled in by software interpolation",
+        "Veiling glare from saturation of the camera and video chain",
+        "Lag from afterglow in the input and output phosphors",
+        "Magnetic fields deflecting electron paths inside the intensifier"
+      ],
+      "answer": 3,
+      "explain": "S distortion comes from external magnetic fields (the Earth's field or an MRI fringe field) acting on the photoelectrons in the II's electron optics. Flat panels have no electron optics and show no geometric distortion. Dead dels belong to flat panels; glare lowers contrast and lag smears motion, neither bends straight lines.",
+      "ref": "s10-1-1-6-8"
+    },
+    {
+      "id": "PHY19-018",
+      "kind": "scenario",
+      "topic": "Conversion Factor",
+      "stem": "A physicist finds that an image intensifier's conversion factor has fallen substantially since installation, yet the clinical images look unchanged. What is the main consequence?",
+      "options": [
+        "Patient entrance dose rate has risen, because the AERC compensates for the lost gain",
+        "Patient dose rate has fallen, because the intensifier now produces less output light",
+        "Image noise has risen at an unchanged dose rate, because fewer light photons are made",
+        "Spatial resolution has fallen at an unchanged dose rate, because the phosphor has aged"
+      ],
+      "answer": 0,
+      "explain": "The conversion factor is output luminance per input air kerma rate. When it falls, the AERC raises the input dose rate to restore brightness, so image appearance is maintained at the cost of higher patient dose. That is why a fading II silently raises dose and is tracked in quality control.",
+      "ref": "s10-1-1-6-3"
+    },
+    {
+      "id": "PHY19-019",
+      "kind": "scenario",
+      "topic": "Flat-Panel Electronic Magnification",
+      "stem": "A flat panel with 200 µm detector elements does not bin at either its 30 cm or its 20 cm field. The operator switches from 30 cm to 20 cm. With a typical vendor dose program, what happens?",
+      "options": [
+        "Resolution rises to 3.75 lp/mm; dose rate rises 2.25×",
+        "Resolution stays 2.5 lp/mm; dose rate rises 2.25×",
+        "Resolution stays 2.5 lp/mm; dose rate rises about 1.5×",
+        "Resolution rises to 3.75 lp/mm; dose rate is unchanged"
+      ],
+      "answer": 2,
+      "explain": "Flat-panel zoom only collimates to the central dels and spreads them across the monitor, so with no binning at either field the limiting resolution stays at 1/(2 × 0.2 mm) = 2.5 lp/mm. No minification gain is lost, but vendors usually raise receptor air kerma roughly as 1/FOV, here 30/20 = 1.5×. The 2.25× square law is image-intensifier behavior.",
+      "ref": "s10-1-1-6-7-2"
+    },
+    {
+      "id": "PHY19-020",
+      "kind": "concept",
+      "topic": "Flat-Panel Detector Technology",
+      "stem": "Under which condition does an amorphous-silicon flat panel perform worst compared with an image intensifier?",
+      "options": [
+        "High-dose acquisition runs, where the panel's limited dynamic range saturates",
+        "Very low dose-rate fluoroscopy, where electronic read noise dominates each frame",
+        "Large fields of view, where pincushion distortion grows toward the edges",
+        "Imaging next to aerated lung, where veiling glare lowers vessel contrast"
+      ],
+      "answer": 1,
+      "explain": "Read noise is added to every frame; it is negligible at acquisition doses but significant at fluoroscopic ones, so a-Si panels need more receptor air kerma per frame (2–4 times, per TG-125), and CMOS panels reduce the penalty. Panels have a much wider dynamic range than an II, and pincushion distortion and veiling glare are image-intensifier problems.",
+      "ref": "s10-1-1-6-7-1"
+    },
+    {
+      "id": "PHY19-021",
+      "kind": "pitfall",
+      "topic": "Reference Air Kerma",
+      "stem": "At the end of an embolization the displayed reference air kerma is 3 Gy. Which statement is correct?",
+      "options": [
+        "Peak skin dose equals 3 Gy, because the reference point is defined on the skin",
+        "Peak skin dose may differ, because Ka,r ignores backscatter, table, position and beam motion",
+        "Peak skin dose must be 3.9–4.2 Gy, because backscatter always adds 30–40% to Ka,r",
+        "Ka,r predicts stochastic risk better than KAP, because it accounts for field size"
+      ],
+      "answer": 1,
+      "explain": "Ka,r is free-in-air at a fixed point 15 cm from the isocenter toward the tube. Backscatter (roughly 30–40%) pushes skin dose up, but table attenuation, the patient's real position and spreading the beam over several skin areas can push it down, so Ka,r is not peak skin dose and no fixed correction converts one into the other. KAP, not Ka,r, includes field size and tracks stochastic risk.",
+      "ref": "s10-1-1-7"
+    },
+    {
+      "id": "PHY19-022",
+      "kind": "regulation",
+      "topic": "Dose Display",
+      "stem": "A fluoroscope manufactured in 2015 is installed in the United States. Which dose display does FDA regulation require at the fluoroscopist's working position?",
+      "options": [
+        "Kerma-area product and a real-time peak skin dose map",
+        "Peak skin dose and total fluoroscopy time, without air kerma",
+        "Air kerma rate and cumulative air kerma at the reference location",
+        "An effective dose estimate and the kerma-area product"
+      ],
+      "answer": 2,
+      "explain": "Fluoroscopes made since June 2006 must display air kerma rate and cumulative air kerma at the reference location, accurate to ±35%, plus fluoroscopy time with an audible signal every 5 minutes. The FDA does not require KAP, although the IEC interventional standard does and most interventional units show it; skin dose maps and effective dose are not required.",
+      "ref": "s10-1-1-7"
+    },
+    {
+      "id": "PHY19-023",
+      "kind": "scenario",
+      "topic": "C-Arm Geometry and Staff Dose",
+      "stem": "During a lateral projection on a C-arm, where should the operator stand to reduce personal dose?",
+      "options": [
+        "On the image receptor side, because scatter is strongest where the beam enters the patient",
+        "On the x-ray tube side, because the patient's body shields the operator",
+        "On the x-ray tube side, because scatter travels mainly forward toward the receptor",
+        "On either side, because scatter is spread evenly around the patient"
+      ],
+      "answer": 0,
+      "explain": "Scatter is strongest at the beam's entrance surface and travels mostly back toward the tube side, so the receptor side is the lower-dose position. For the same reason the tube belongs under the table in frontal projections. Scatter is neither isotropic nor mainly forward-directed.",
+      "ref": "s10-1-2-4"
+    },
+    {
+      "id": "PHY19-024",
+      "kind": "scenario",
+      "topic": "Biplane Systems",
+      "stem": "A pediatric neurointerventional suite uses a biplane system. What is its main advantage?",
+      "options": [
+        "The two planes share one AERC, halving the dose rate",
+        "Both tubes irradiate the same skin area, which simplifies dose tracking",
+        "The lateral plane needs no grid, halving total dose",
+        "One contrast injection gives two projections, saving contrast and time"
+      ],
+      "answer": 3,
+      "explain": "A frontal and a lateral C-arm image together, so a single injection yields two views, which matters when contrast volume is limited, as in children. Each plane has its own AERC and dose display, the planes irradiate different skin areas, and the lateral plane's scatter is aimed at the operator's side.",
+      "ref": "s10-1-2-4-3"
+    }
+  ]
+}

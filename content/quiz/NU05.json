@@ -1,0 +1,131 @@
+{
+  "slot": "NU05",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old woman has a 2-year history of progressive short-term memory loss and getting lost in familiar places. Structural MRI showed only generalized atrophy. A coronal fused F-18 FDG PET/CT image is shown. What is the most likely diagnosis?",
+      "image": { "src": "4202838/NRJ-27-13-g01.webp", "crop": [0.455, 0, 1, 0.585], "alt": "Coronal fused F-18 FDG PET/CT of the brain" },
+      "options": ["Alzheimer disease", "Behavioral variant frontotemporal dementia", "Dementia with Lewy bodies", "Creutzfeldt-Jakob disease", "Normal pressure hydrocephalus"],
+      "answer": 0,
+      "explain": "There is bilateral parietal cortical hypometabolism (arrow) with preserved cerebellar and central gray matter metabolism, the core FDG pattern of Alzheimer disease, which together with posterior cingulate and precuneus involvement is the most sensitive marker for AD. Frontotemporal dementia predominantly affects the frontal and anterior temporal lobes and spares the parietal cortex early on. Dementia with Lewy bodies can involve the parietal lobes as well, but adds occipital (visual cortex) hypometabolism.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 71-year-old man is evaluated for progressive memory impairment. A sagittal fused F-18 FDG PET/CT image near the midline is shown. Which region shows hypometabolism at the arrow?",
+      "image": { "src": "4202838/NRJ-27-13-g01.webp", "crop": [0, 0.585, 0.475, 1], "alt": "Sagittal fused F-18 FDG PET/CT of the brain near the midline" },
+      "options": ["Precuneus", "Primary visual cortex", "Anterior cingulate gyrus", "Primary motor cortex", "Cerebellar vermis"],
+      "answer": 0,
+      "explain": "The arrow marks the medial parietal cortex, the precuneus, just above the parieto-occipital sulcus; precuneus and posterior cingulate hypometabolism is one of the earliest and most specific FDG findings in Alzheimer disease and is best seen on sagittal or medial surface views. The primary visual cortex lies below and behind it in the occipital lobe and is relatively preserved in AD, which is why the occipital pole stays bright here. Anterior cingulate hypometabolism is more typical of frontotemporal dementia.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 57-year-old man has 2 years of progressive apathy, disinhibited behavior, and loss of empathy with relatively preserved memory. An axial fused F-18 FDG PET/CT image is shown. What is the most likely diagnosis?",
+      "image": { "src": "4202838/NRJ-27-13-g02.webp", "crop": [0, 0, 0.51, 1], "alt": "Axial fused F-18 FDG PET/CT of the brain" },
+      "options": ["Behavioral variant frontotemporal dementia", "Alzheimer disease", "Dementia with Lewy bodies", "Posterior cortical atrophy", "Vascular dementia"],
+      "answer": 0,
+      "explain": "There is marked symmetric bilateral frontal hypometabolism (arrow) with preserved parietal and occipital metabolism, the pattern of behavioral variant FTD; involvement of the anterior caudate nuclei and anterior temporal lobes is also typical. Alzheimer disease starts posteriorly (temporoparietal, posterior cingulate, precuneus) and involves the frontal lobes only later, without sparing the parietal cortex. FDG PET is FDA approved specifically to help distinguish FTD from AD.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 60-year-old woman has progressive personality change and compulsive eating. An axial fused F-18 FDG PET/CT image at the level of the orbits is shown. Which region shows hypometabolism at the arrow?",
+      "image": { "src": "4202838/NRJ-27-13-g02.webp", "crop": [0.51, 0, 1, 1], "alt": "Axial fused F-18 FDG PET/CT of the brain at the level of the orbits" },
+      "options": ["Anterior temporal lobe", "Occipital lobe", "Cerebellar hemisphere", "Posterior cingulate gyrus", "Thalamus"],
+      "answer": 0,
+      "explain": "The arrow marks hypometabolism in the anterior temporal cortex, which together with frontal hypometabolism defines the frontotemporal dementia pattern. Note the contrast with the brightly preserved occipital cortex posteriorly. Posterior cingulate hypometabolism would point instead toward Alzheimer disease.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old woman has fluctuating attention, recurrent well-formed visual hallucinations, and mild parkinsonism. An axial fused F-18 FDG PET/CT image through the posterior fossa and occipital lobes is shown. What is the most likely diagnosis?",
+      "image": { "src": "4202838/NRJ-27-13-g03.webp", "crop": [0.29, 0, 0.58, 1], "alt": "Axial fused F-18 FDG PET/CT of the brain through the occipital lobes" },
+      "options": ["Dementia with Lewy bodies", "Alzheimer disease", "Frontotemporal dementia", "Creutzfeldt-Jakob disease", "Progressive nonfluent aphasia"],
+      "answer": 0,
+      "explain": "Hypometabolism of the occipital (visual) cortex (arrow), in addition to temporoparietal and frontal hypometabolism, is the FDG hallmark of dementia with Lewy bodies and fits the clinical triad of fluctuations, visual hallucinations, and parkinsonism. In Alzheimer disease the primary visual cortex is characteristically spared even when the parietal and temporal lobes are severely affected. Occipital involvement is the key discriminator between DLB and AD on FDG PET.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 74-year-old man has fluctuating cognition and visual hallucinations. A lateral maximum-intensity projection of F-18 FDG PET is shown (darker gray indicates higher uptake). The black arrow marks reduced occipital metabolism. What does the white arrow indicate?",
+      "image": { "src": "4202838/NRJ-27-13-g03.webp", "crop": [0.58, 0, 1, 1], "alt": "Lateral maximum-intensity projection F-18 FDG PET of the brain, inverted gray scale" },
+      "options": ["Cingulate island sign", "Hockey stick sign", "Cortical ribboning", "Crossed cerebellar diaschisis", "Swallow tail sign"],
+      "answer": 0,
+      "explain": "Relative preservation of posterior cingulate metabolism while the surrounding occipital and parietal cortex is hypometabolic is the cingulate island (posterior cingulate) sign, which supports dementia with Lewy bodies. In Alzheimer disease the posterior cingulate is one of the first regions to become hypometabolic, so its sparing argues against AD. When this sign is not obvious and occipital hypometabolism is subtle, DLB can be misread as AD.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old woman with suspected Alzheimer disease undergoes F-18 FDG PET. In typical Alzheimer disease, which region characteristically retains normal metabolism?",
+      "options": ["Primary sensorimotor cortex", "Posterior cingulate cortex", "Precuneus", "Lateral parietal cortex", "Lateral temporal cortex"],
+      "answer": 0,
+      "explain": "In Alzheimer disease, metabolism is preserved in the primary sensorimotor and primary visual cortices, the basal ganglia, the thalami, and the cerebellum, while the temporoparietal cortex, posterior cingulate, and precuneus are hypometabolic. The preserved regions act as an internal reference and make the posterior association cortex deficit stand out. Loss of visual cortex metabolism should raise concern for dementia with Lewy bodies instead.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old man with clinically typical Alzheimer disease has FDG PET showing temporoparietal and precuneus hypometabolism that extends into the lateral occipital cortex. Which misinterpretation is this extension most likely to cause?",
+      "options": ["Dementia with Lewy bodies", "Frontotemporal dementia", "Vascular dementia", "Creutzfeldt-Jakob disease", "Normal pressure hydrocephalus"],
+      "answer": 0,
+      "explain": "Occipital hypometabolism is the discriminating feature of dementia with Lewy bodies, so AD whose parietal deficit spreads into the lateral occipital cortex can be misread as DLB. The reverse error also occurs: DLB in which parietotemporal deficits dominate and the cingulate island sign is subtle can be called AD. Checking whether the primary visual (calcarine) cortex and posterior cingulate are spared helps separate the two.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 69-year-old man has fluctuating cognition, visual hallucinations, and mild rigidity. FDG PET shows temporoparietal hypometabolism with equivocal occipital involvement and no clear cingulate island sign. Which additional imaging study would best help distinguish dementia with Lewy bodies from Alzheimer disease?",
+      "options": ["Dopamine transporter SPECT (I-123 ioflupane)", "Amyloid PET", "Tc-99m HMPAO brain perfusion SPECT", "MR spectroscopy of the hippocampi", "Indium-111 DTPA cisternography"],
+      "answer": 0,
+      "explain": "Dopaminergic imaging shows reduced striatal dopamine transporter binding in dementia with Lewy bodies but is normal in Alzheimer disease, and it is a supportive feature in the clinical criteria for DLB. Amyloid PET is less useful here because many DLB patients also have amyloid deposition. Perfusion SPECT provides information similar to FDG but with lower diagnostic accuracy, so it would not resolve an equivocal FDG pattern.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 62-year-old woman has behavioral change and executive dysfunction. FDG PET shows frontal hypometabolism that extends into the parietal cortices, so the pattern could fit either frontotemporal dementia or Alzheimer disease. Which study would best help exclude Alzheimer disease?",
+      "options": ["Amyloid PET", "Dopamine transporter SPECT", "Repeat FDG PET in 1 week", "Tc-99m ECD perfusion SPECT", "Non-contrast head CT"],
+      "answer": 0,
+      "explain": "A negative amyloid PET scan effectively excludes Alzheimer pathology and supports FTD when the FDG pattern overlaps, for example when frontal hypometabolism extends posteriorly into the parietal lobes. Dopamine transporter imaging is the adjunct for suspected dementia with Lewy bodies, not for FTD versus AD. Repeating FDG after a short interval adds nothing because the pattern will not change.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 63-year-old right-handed woman has progressive loss of word meaning and difficulty naming objects, with fluent speech. Which F-18 FDG PET pattern is most likely?",
+      "options": ["Asymmetric left anterior temporal hypometabolism", "Left perisylvian and inferior frontal hypometabolism", "Bilateral occipital and parietal hypometabolism", "Bilateral posterior cingulate hypometabolism", "Global cortical and subcortical hypometabolism"],
+      "answer": 0,
+      "explain": "Loss of word and object meaning with fluent speech is the semantic variant of frontotemporal lobar degeneration, which shows marked anterior temporal hypometabolism, predominantly on the left. Left perisylvian (inferior frontal and insular) hypometabolism instead fits progressive nonfluent aphasia, which presents with effortful, agrammatic speech. Recognizing these language variants lets FDG PET subclassify FTD beyond the behavioral pattern.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 61-year-old woman has progressive difficulty reading, judging distances, and reaching accurately for objects, with relatively preserved memory early on. Her eye examination is normal. Which F-18 FDG PET pattern is most likely?",
+      "options": ["Bilateral occipital hypometabolism extending into the parietal cortex", "Bilateral frontal and anterior temporal hypometabolism", "Left perisylvian hypometabolism", "Bilateral striatal hypermetabolism", "Unilateral hypometabolism in one middle cerebral artery territory"],
+      "answer": 0,
+      "explain": "Progressive visuospatial and visuoperceptual deficits with relatively preserved memory suggest posterior cortical atrophy, which shows marked bilateral occipital hypometabolism extending into the parietal cortices. It is usually an atypical presentation of Alzheimer pathology and shares occipital involvement with dementia with Lewy bodies, so clinical features matter. Frontal and anterior temporal hypometabolism would instead indicate frontotemporal dementia.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 64-year-old man has rapidly progressive dementia over 3 months with myoclonus. An initial MRI was inconclusive. FDG PET is performed. Which pattern and follow-up MRI finding best support the suspected diagnosis?",
+      "options": ["Widespread cortical and subcortical hypometabolism; cortical and basal ganglia DWI hyperintensity", "Isolated temporoparietal hypometabolism; hippocampal atrophy", "Frontal and anterior temporal hypometabolism; knife-blade frontal atrophy", "Occipital hypometabolism; normal MRI", "Territorial hypometabolism; acute infarct on DWI"],
+      "answer": 0,
+      "explain": "Creutzfeldt-Jakob disease causes widespread, often asymmetric cortical and subcortical hypometabolism on FDG PET, and diffusion-weighted MRI shows restricted diffusion in the cortex (cortical ribboning) and basal ganglia. The DWI findings may appear only on a repeat MRI, and FDG PET may detect the disease earlier. When subcortical involvement is not evident, CJD can be mistaken for Alzheimer disease on FDG.",
+      "ref": "s11"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 70-year-old woman is scheduled for brain F-18 FDG PET for dementia evaluation. Which patient preparation is most appropriate during the uptake period after injection?",
+      "options": ["Rest quietly in a dim, quiet room with eyes open", "Read a book in a brightly lit waiting area", "Talk with family members to reduce anxiety", "Walk around the department to speed distribution", "Eat a light carbohydrate snack to prevent hypoglycemia"],
+      "answer": 0,
+      "explain": "After fasting for at least 4 hours, the patient rests for about 60 minutes in a quiet, dimly lit room with eyes open so that visual, auditory, language, and motor activation does not alter regional cortical uptake. Reading, conversation, or walking increases uptake in the activated cortex and can distort a pattern that is read by comparing relative intensity between regions. Eating raises blood glucose and insulin, which competes with FDG and reduces brain uptake.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 76-year-old man with hypertension and diabetes has stepwise cognitive decline. MRI shows several cortical and subcortical infarcts. FDG PET shows focal hypometabolism matching the infarcts plus bilateral temporoparietal and precuneus hypometabolism away from the infarcts. What is the best interpretation?",
+      "options": ["Mixed vascular dementia and Alzheimer disease", "Pure vascular dementia", "Frontotemporal dementia", "Dementia with Lewy bodies", "Crossed cerebellar diaschisis only"],
+      "answer": 0,
+      "explain": "MRI is the primary test for vascular dementia, where hypometabolism matches vascular territories and the lesions seen on MRI. When the typical Alzheimer pattern (bilateral temporoparietal and precuneus hypometabolism) is also present outside the infarcts, the best interpretation is mixed vascular and Alzheimer dementia, which is where FDG PET adds the most value. Calling it pure vascular dementia ignores deficits that do not correspond to any infarct.",
+      "ref": "s11"
+    }
+  ]
+}

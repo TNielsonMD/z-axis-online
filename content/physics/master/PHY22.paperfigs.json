@@ -1,0 +1,5 @@
+[
+  { "file": "PHY22-p1", "pdf": "kaza-et-al-2014-emerging-techniques-for-dose-optimization-in-abdominal-ct.pdf", "page": 7, "figure": "Figure 9", "panels": "a and b", "crop": [0.186, 0.354, 0.885, 0.586], "note": "renal cyst about 18 HU at 120 kV and nearly 60 HU at 80 kV (pseudoenhancement)" },
+  { "file": "PHY22-p2", "pdf": "kaza-et-al-2014-emerging-techniques-for-dose-optimization-in-abdominal-ct.pdf", "page": 11, "figure": "Figure 14", "panels": "a, b, c and d", "crop": [0.104, 0.061, 0.806, 0.479], "note": "same low-dose raw data reconstructed with FBP, 50% ASIR, 100% ASIR and MBIR" },
+  { "file": "PHY22-p3", "pdf": "kaza-et-al-2014-emerging-techniques-for-dose-optimization-in-abdominal-ct.pdf", "page": 4, "figure": "Figure 3", "panels": "a and b", "crop": [0.114, 0.061, 0.894, 0.279], "note": "same acquisition reconstructed at 0.625 mm and 5 mm" }
+]

@@ -1,0 +1,185 @@
+{
+ "slot": "PL09",
+ "questions": [
+  {
+   "id": "PHY04-001",
+   "kind": "calculation",
+   "topic": "Line-focus principle",
+   "stem": "A radiographic tube has an anode angle of 15° and an actual focal spot length of 4 mm on the target. What is the approximate effective focal spot length seen along the central ray?",
+   "options": [
+    "0.3 mm",
+    "3.9 mm",
+    "15 mm",
+    "1.0 mm"
+   ],
+   "answer": 3,
+   "explain": "Effective length = actual length × sin θ = 4 × sin 15° = 4 × 0.26 ≈ 1.0 mm. Using cos θ gives 3.9 mm, which ignores the foreshortening, and 0.3 mm is far too small for these numbers.",
+   "ref": "s4-4-2-3"
+  },
+  {
+   "id": "PHY04-007",
+   "kind": "calculation",
+   "topic": "Tube heating",
+   "stem": "A CT acquisition runs at 120 kV and 200 mA for 15 s on a high-frequency generator. About how much heat is deposited in the anode?",
+   "options": [
+    "3.6 kJ",
+    "36 kJ",
+    "360 kJ",
+    "3.6 MJ"
+   ],
+   "answer": 2,
+   "explain": "Heat in joules ≈ kV × mA × s = 120 × 200 × 15 = 360,000 J = 360 kJ (the kilo of kV and milli of mA cancel). Essentially all of the electrical energy becomes heat, since less than 1% becomes x-rays.",
+   "ref": "s4-4-2-7"
+  },
+  {
+   "id": "PHY04-008",
+   "kind": "calculation",
+   "topic": "Focal spot and unsharpness",
+   "stem": "A magnification spot view is taken at a magnification of 1.5 with a 0.3 mm effective focal spot. What is the geometric unsharpness at the detector?",
+   "options": [
+    "0.10 mm",
+    "0.20 mm",
+    "0.45 mm",
+    "0.15 mm"
+   ],
+   "answer": 3,
+   "explain": "U = f × (M − 1) = 0.3 × 0.5 = 0.15 mm. Multiplying by M instead of (M − 1) gives the tempting 0.45 mm. The small 0.1 mm spot would cut this to 0.05 mm, which is why magnification views use it.",
+   "ref": "s4-4-2-4"
+  },
+  {
+   "id": "PHY04-009",
+   "kind": "scenario",
+   "topic": "Heel effect",
+   "stem": "For an AP thoracic spine radiograph, how should the tube be oriented to give a more even exposure from the upper to the lower thoracic spine?",
+   "options": [
+    "Cathode toward the feet, over the thicker lower thorax",
+    "Anode toward the feet, because the anode side has the higher intensity",
+    "Cathode toward the head, where the thorax is thinnest",
+    "Orientation does not matter at a 100 cm SID"
+   ],
+   "answer": 0,
+   "explain": "Intensity is higher on the cathode side and lower on the anode side, so the cathode goes over the thicker lower thorax. Putting the anode toward the thick end would exaggerate the difference, and the heel effect is still present at ordinary SIDs.",
+   "ref": "s4-4-2-5"
+  },
+  {
+   "id": "PHY04-010",
+   "kind": "concept",
+   "topic": "Heel effect",
+   "stem": "Which change makes the heel effect more pronounced?",
+   "options": [
+    "Increasing the source-to-image distance",
+    "Collimating to a smaller field",
+    "Switching from the large to the small filament",
+    "Using a tube with a smaller anode angle"
+   ],
+   "answer": 3,
+   "explain": "A smaller anode angle brings the anode-side field edge closer to the plane of the target face, so those photons cross more tungsten. Longer SID and smaller fields reduce the effect, and the choice of filament changes focal spot size, not anode self-filtration.",
+   "ref": "s4-4-2-5"
+  },
+  {
+   "id": "PHY04-011",
+   "kind": "scenario",
+   "topic": "Filament and tube current",
+   "stem": "At a fixed kV, the operator increases the selected tube current from 200 mA to 400 mA. What does the generator physically change to achieve this?",
+   "options": [
+    "It doubles the voltage across the tube",
+    "It doubles the filament current to about twice its value",
+    "It slightly increases the filament current, raising filament temperature",
+    "It makes the focusing cup more negative"
+   ],
+   "answer": 2,
+   "explain": "Thermionic emission rises very steeply with filament temperature, so a small increase in filament current produces a large increase in tube current. The tube voltage sets electron energy, not number, and a more negative focusing cup reduces or stops electron flow.",
+   "ref": "s4-4-1-3"
+  },
+  {
+   "id": "PHY04-012",
+   "kind": "concept",
+   "topic": "Space charge",
+   "stem": "Why does tube current depend on kV as well as filament temperature when a tube is run at low kV and high mA?",
+   "options": [
+    "The tube is space-charge limited, so not all emitted electrons are drawn to the anode",
+    "Low kV reduces the filament current supplied by the generator",
+    "Characteristic radiation absorbs part of the electron beam",
+    "The anode rotates more slowly at low kV"
+   ],
+   "answer": 0,
+   "explain": "At low kV the electron cloud around the filament is not fully swept across, so the current is space-charge limited and rises with kV. At higher kV the tube saturates and the current depends on filament temperature alone; generators apply space-charge compensation.",
+   "ref": "s4-4-1-3"
+  },
+  {
+   "id": "PHY04-013",
+   "kind": "scenario",
+   "topic": "Grid-controlled tube",
+   "stem": "An interventional system delivers pulsed fluoroscopy with very short, sharply defined pulses while the kV stays constant. Which tube feature makes this possible?",
+   "options": [
+    "A grid-controlled focusing cup that is switched strongly negative between pulses",
+    "A rotating-envelope anode",
+    "A beryllium output window",
+    "A flying focal spot"
+   ],
+   "answer": 0,
+   "explain": "In a grid-controlled (grid-biased) tube the focusing cup is driven negative enough to stop electron flow, switching the beam on and off almost instantly without changing kV. Rotating envelopes concern cooling, beryllium windows mammography, and flying focal spots CT sampling.",
+   "ref": "s4-4-1-2"
+  },
+  {
+   "id": "PHY04-014",
+   "kind": "calculation",
+   "topic": "Anode angle and coverage",
+   "stem": "A tube with a 7° anode angle is used at a 100 cm SID. Roughly what is the largest field, centred on the central ray, that it can cover along the anode–cathode direction?",
+   "options": [
+    "About 7 cm",
+    "About 12 cm",
+    "About 25 cm",
+    "About 43 cm"
+   ],
+   "answer": 2,
+   "explain": "On the anode side the field ends at SID × tan θ = 100 × tan 7° ≈ 12 cm, so a centred field is about 2 × 12 ≈ 25 cm. 12 cm is only the anode-side half, and 43 cm needs an angle of about 12°.",
+   "ref": "s4-4-2-3"
+  },
+  {
+   "id": "PHY04-017",
+   "kind": "scenario",
+   "topic": "Anode composition",
+   "stem": "A service engineer finds that a heavily used tube's focal track has roughened and cracked, lowering output and strengthening the heel effect. Which anode design feature is intended to slow this damage?",
+   "options": [
+    "Adding thorium to the tungsten",
+    "A tungsten–rhenium alloy for the focal track",
+    "A molybdenum body for the disk",
+    "A beryllium output window"
+   ],
+   "answer": 1,
+   "explain": "Pure tungsten roughens and cracks under repeated heating and cooling; alloying the track with rhenium makes it more resistant. The molybdenum disk is chosen for low weight and good conduction, thorium is added to the filament rather than the anode, and a beryllium window only reduces inherent filtration in mammography tubes.",
+   "ref": "s4-4-2-1"
+  },
+  {
+   "id": "PHY04-023",
+   "kind": "regulation",
+   "topic": "Tube housing leakage",
+   "stem": "What is the FDA limit for leakage radiation from a diagnostic x-ray tube housing?",
+   "options": [
+    "0.88 mGy air kerma (100 mR) in 1 hour at 1 m from the source",
+    "0.88 mGy (100 mR) per exposure at 30 cm from the housing",
+    "88 mGy/min (10 R/min) at 1 m from the source",
+    "8.8 mGy (1 R) in 1 hour at the housing surface"
+   ],
+   "answer": 0,
+   "explain": "21 CFR 1020.30(k) limits leakage to 0.88 mGy air kerma (100 mR) in one hour at 1 m from the source. The other options change the distance, the time base or the magnitude and do not match the rule.",
+   "ref": "s4-4"
+  },
+  {
+   "id": "PHY04-024",
+   "kind": "scenario",
+   "topic": "Off-focus radiation",
+   "stem": "On a tightly collimated hand radiograph, a faint image of the soft tissues is visible outside the collimated field edges. What is the most likely source, and what reduces it?",
+   "options": [
+    "Heel effect; reverse the anode–cathode orientation",
+    "Off-focus radiation from electrons striking the anode outside the focal spot; collimator shutters near the port or a metal-envelope tube",
+    "Characteristic radiation from the collimator blades; add aluminum filtration",
+    "Focal spot blooming; lower the kV"
+   ],
+   "answer": 1,
+   "explain": "Electrons that rebound from the target and land elsewhere on the anode create a large, faint extrafocal source that images anatomy beyond the collimated field. Shutters close to the tube port and grounded metal-envelope tubes reduce it. The heel effect changes intensity within the field, not outside it.",
+   "ref": "s4-4-2-6"
+  }
+ ]
+}

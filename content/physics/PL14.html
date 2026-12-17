@@ -1,0 +1,99 @@
+<!--title: Resolution, noise, CNR, DQE and temporal resolution-->
+<section><h2 id="s5-3-3">Spatial resolution</h2>
+<p><strong>Spatial resolution</strong> is the ability to show two small, high-contrast objects close together as separate. In digital detectors it is limited by pixel size and by the spread of x-rays and light inside the detector. Direct-conversion amorphous selenium spreads less than an indirect scintillator, and needle-structured CsI spreads less than a powder phosphor. Focal spot, magnification, motion and reconstruction kernel also contribute (geometric unsharpness is in Lesson 29). More dose does not improve limiting resolution. <a class="xref" href="#x-phy06-t1">Table 14.1</a> compares the modalities.</p>
+
+<figure class="tbl" id="x-phy06-t1"><figcaption><b class="cap-label">Table 14.1.</b> <span class="cap-title">Approximate spatial resolution by modality</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Modality</th><th>Main limit</th><th>Typical value</th></tr></thead>
+<tbody>
+<tr><td>Mammography (digital)</td><td>Pixel 50–100 µm</td><td>Nyquist 5–10 lp/mm</td></tr>
+<tr><td>Radiography (DR)</td><td>Pixel 100–200 µm</td><td>Nyquist 2.5–5 lp/mm</td></tr>
+<tr><td>CT (in plane)</td><td>Focal spot, detector width, kernel</td><td>ACR bar patterns span 4–12 lp/cm (0.4–1.2 lp/mm)</td></tr>
+<tr><td>MRI</td><td>Pixel = FOV/matrix</td><td>240 mm/256 ≈ 0.9 mm (about 0.5 lp/mm)</td></tr>
+<tr><td>Ultrasound (axial)</td><td>Half the spatial pulse length</td><td>5 MHz, 3-cycle pulse: about 0.5 mm</td></tr>
+<tr><td>PET</td><td>Crystal size, positron range, acollinearity</td><td>3.5–4.5 mm FWHM (NEMA)</td></tr>
+<tr><td>Gamma camera (LEHR, 10 cm)</td><td>Collimator</td><td>About 7–8 mm FWHM</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>MRI and ultrasound values are worked from typical parameters. Vendor values vary.</p></div>
+</figure>
+
+<h3 id="s5-3-3-1">Point and line spread functions</h3>
+<p>The point spread function (PSF) is the image of an infinitely small point. A point gives too little signal, so physicists image a thin slit or wire and record the <strong>line spread function (LSF)</strong>, a one-dimensional profile across it, or image a sharp edge and differentiate the edge profile to get the LSF. The edge method is standard for digital detectors.</p>
+
+<h3 id="s5-3-3-2">Full width at half maximum</h3>
+<p>The <strong>full width at half maximum (FWHM)</strong> is the width of the PSF or LSF at half its peak height (<a class="xref" href="#x-phy06-d4">Figure 14.1</a>, left). Two points closer than about one FWHM merge. For a Gaussian, FWHM = 2.355σ. It is the standard resolution figure in nuclear medicine and PET, and it also describes CT slice profiles and energy resolution (photopeak FWHM divided by its energy, about 9–10% at 140 keV for an Anger camera).</p>
+<p>Independent blurs add in quadrature. An intrinsic resolution of 3.5 mm and a collimator resolution of 7 mm give a system FWHM of about √(3.5² + 7²) ≈ 7.8 mm. The worst component dominates, which is why collimator-to-patient distance matters more than the crystal (Lesson 80). The widths do not add linearly, and the system is never sharper than its worst component. FWHM ignores the tails, so the full width at tenth maximum (FWTM) is sometimes added.</p>
+
+<h3 id="s5-3-3-3">Modulation transfer function</h3>
+<p>Modulation is the contrast of a sine pattern, M = (max − min)/(max + min). The <strong>modulation transfer function (MTF)</strong> at each spatial frequency is the output modulation divided by the input modulation, calculated as the normalized magnitude of the Fourier transform of the LSF. It equals 1 at zero frequency, because large objects keep their contrast, and falls toward zero at high frequency as blur fills the gaps between fine bars. Put simply, it tells you what fraction of an object's contrast survives into the image, size by size.</p>
+
+<figure class="fig" id="x-phy06-d4"><img src="/physics/img/PHY06-d4.svg" width="860" height="400" alt="Left, two bell-shaped line spread functions with their full widths at half maximum; right, the corresponding MTF curves falling with spatial frequency"><figcaption><b class="cap-label">Figure 14.1.</b> <span class="cap-p"><strong>From line spread function to MTF.</strong> The narrow LSF (blue, FWHM 0.2 mm) gives an MTF that stays high to high frequencies, and the wide LSF (red, FWHM 0.5 mm) gives one that falls quickly. Their 10% points, 4.0 and 1.6 lp/mm, are the limiting resolutions.</span></figcaption></figure>
+
+<p>The frequency where the MTF falls to about 10% is the <strong>limiting spatial resolution</strong>, roughly the finest group a bar phantom shows. A bar phantom gives only that endpoint, whereas the MTF covers every object size, and two systems with the same limit can differ at the 1–2 lp/mm that carry most radiographic detail. The system MTF is the product of the component MTFs: a focal spot passing 0.6 and a detector passing 0.5 at 2 lp/mm give 0.30, which is lower than either one alone.</p>
+<p class="callout"><strong>What they ask.</strong> A narrow PSF or LSF (small FWHM) means an MTF that extends to high frequency. Limiting resolution is read near 10% MTF. Blurs given as FWHM add in quadrature, component MTFs multiply, and dose changes neither the MTF nor the limiting resolution.</p>
+</section>
+
+<section><h2 id="s5-3-4">Noise</h2>
+<p><strong>Noise</strong> is random variation in pixel values that carries no patient information, measured as the standard deviation (SD) in a uniform region of interest. It hides low-contrast objects: a 10 HU lesion is hard to see in 20 HU noise and obvious in 5 HU noise.</p>
+
+<h3 id="s5-3-4-mottle">Quantum mottle</h3>
+<p>Photons arrive randomly, so the number per detector element follows Poisson statistics. With N photons the noise is √N and the signal-to-noise ratio is SNR = N/√N = √N. N is proportional to dose (mAs at fixed kV and geometry), so relative noise falls as 1/√dose. Quantum mottle dominates in a well-designed system at clinical doses, and it is the noise the radiologist controls.</p>
+<p>Doubling the mAs improves SNR by √2, which is a 29% fall in noise. Halving the noise needs four times the dose. Cutting a CT scan from 200 to 100 mAs raises noise from 10 to about 14 HU. Halving the slice thickness at the same mAs halves the photons per voxel and raises noise by √2.</p>
+<p class="callout"><strong>What they ask.</strong> SNR ∝ √N ∝ √dose. Halving the noise costs 4 × the dose, so 12 HU at 200 mAs becomes 6 HU only at 800 mAs. Larger pixels or thicker slices are less noisy, at the cost of resolution.</p>
+
+<h3 id="s5-3-4-2">Other sources of noise</h3>
+<p><strong>Electronic noise</strong> is added regardless of exposure. It is small at normal doses but dominant at very low doses, where it is the noise floor in <a class="xref" href="#x-phy06-p1">Figure 14.2</a>, and photon-counting CT rejects it with an energy threshold. <strong>Structure (fixed-pattern) noise</strong> comes from pixel gain differences and dead pixels. It is the same in every image and is removed by flat-field and defect correction (Lesson 15), not by dose. <strong>Anatomical noise</strong> is overlapping normal structure that hides lesions. More dose does not remove it, but tomosynthesis and CT do. Processing also matters: sharp kernels and edge enhancement amplify noise, while smoothing, iterative reconstruction and deep-learning reconstruction suppress it (Lesson 16).</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A <strong>secondary quantum sink</strong> is a later stage (light photons, CR readout electrons) with fewer quanta than the x-ray stage, which adds its own Poisson noise. The <strong>noise power spectrum (NPS)</strong> shows how noise variance is spread across frequencies, which is why two images with the same SD can look different. Uncorrelated (white) noise has a flat NPS and looks fine-grained, while smoothing removes high-frequency noise and leaves coarse, blotchy grain. Strong iterative reconstruction at low dose shifts the NPS to low frequencies and gives the “plastic” look that radiologists notice even when SD is low, so SD alone is an incomplete noise metric. Deep-learning reconstruction aims to lower SD with a more natural texture.</p>
+</section>
+
+<section><h2 id="s5-3-5">Dynamic range and latitude</h2>
+<p>The exam's favorite point here is dose creep. <strong>Dynamic range</strong> is the span of input signal a detector records usefully, from just above its noise floor to saturation. <strong>Latitude</strong> is the range of exposures that still give an acceptable image, which for film is the straight part of the characteristic curve.</p>
+
+<figure class="fig" id="x-phy06-p1"><img src="/api/img?k=phys/PHY06-p1.webp" width="679" height="661" alt="Log-log graph of signal response versus dose comparing a steep, narrow screen-film curve with a straight, wide digital detector line"><figcaption><b class="cap-label">Figure 14.2.</b> <span class="cap-p"><strong>Dynamic range of film and digital detectors.</strong> The screen-film curve is steep and S-shaped and is useful over a narrow dose window (short arrow). The digital detector is linear from just above its electronic noise floor to saturation, over more than three decades of dose (long arrow). <span class="cap-src">Source: Körner M et al, RadioGraphics 2007, Figure 8.</span></span></figcaption></figure>
+
+<p>In <a class="xref" href="#x-phy06-p1">Figure 14.2</a> film responds usefully over about a fivefold range of dose, and the digital detector over a few thousandfold. Exposure errors therefore rarely force a repeat, and processing can make dense and lucent regions, such as mediastinum and lung, readable on one image. The cost is that film's warning is gone. An overexposed digital image is not too dark. It looks excellent, because it has less noise, so doses can drift up unnoticed. This is <strong>dose creep</strong>, and nobody calls the physicist to complain that the images look too good. Exposure indicators (exposure index, deviation index) exist to catch it (Lesson 33). Underexposure shows as noise, not as a light image.</p>
+</section>
+
+<section><h2 id="s5-3-6">SNR, CNR and DQE</h2>
+<h3 id="s5-3-6-snr">SNR and CNR</h3>
+<p><strong>SNR</strong> is mean signal divided by noise, and for a photon-limited image it is √N. A clean image of a lesion with no contrast is still useless, so detection depends on the <strong>contrast-to-noise ratio</strong>, CNR = (S<sub>lesion</sub> − S<sub>background</sub>)/σ, the signal difference in units of noise.</p>
+<p>A lesion 10 HU below liver in 10 HU noise has a CNR of 1. Doubling the mAs lowers the noise to 7.1 HU and raises the CNR to 1.4. A CNR of 2 needs four times the dose, or more contrast (lower kV with iodine), or less noise without lost contrast (iterative reconstruction). ACR CT accreditation scores low-contrast detectability by CNR: above 1.0 for adult head and abdomen, 0.7 for pediatric head and 0.4 for pediatric abdomen.</p>
+<p>Size matters too. In the <strong>Rose model</strong> an object is reliably seen only if its SNR over its whole area exceeds about 5, and that SNR grows as contrast × √(photon fluence × area). Halving the contrast needs four times the photons, so small low-contrast objects vanish first as dose falls. Contrast-detail phantoms test this (Lesson 18).</p>
+
+<h3 id="s5-3-6-dqe">Detective quantum efficiency</h3>
+<p><strong>DQE</strong> asks what fraction of the information carried by the incident x-ray quanta survives into the image: DQE = SNR<sub>out</sub>²/SNR<sub>in</sub>², a function of spatial frequency. SNR<sub>in</sub>² equals the number of incident quanta, so DQE is the fraction of photons the detector effectively uses. An ideal detector has DQE = 1. Real ones let photons pass unabsorbed, add noise and lose modulation at high frequency, so DQE is highest at low frequency and falls with frequency. It also varies with kV, exposure level and detector material.</p>
+
+<figure class="fig" id="x-phy06-p2"><img src="/api/img?k=phys/PHY06-p2.webp" width="679" height="343" alt="Line graph of DQE against spatial frequency from 0.5 to 4 cycles per mm for two computed radiography systems and two flat-panel detectors"><figcaption><b class="cap-label">Figure 14.3.</b> <span class="cap-p"><strong>Measured DQE of four detectors.</strong> All curves fall with spatial frequency. The CsI indirect flat panel is highest across the diagnostic range, and the unstructured powder CR plate is lowest, comparable to screen-film. <span class="cap-src">Source: Körner M et al, RadioGraphics 2007, Figure 9.</span></span></figcaption></figure>
+
+<p>DQE links image quality to dose: at fixed SNR the required dose is inversely proportional to DQE. A detector with a DQE of 0.3 needs twice the dose of one with 0.6. In <a class="xref" href="#x-phy06-p2">Figure 14.3</a> DQE was highest, about 0.4, at the lowest frequency plotted (0.5 cycles/mm), and the CsI flat panel allows the largest dose reduction. No current detector reaches 1.</p>
+<p class="callout"><strong>What they ask.</strong> CNR is the signal difference divided by the noise and scales with √dose, so four times the mAs halves the noise and doubles the CNR. DQE = SNR<sub>out</sub>²/SNR<sub>in</sub>², and doubling DQE halves the dose needed for the same SNR.</p>
+</section>
+
+<section><h2 id="s5-3-7">Temporal resolution</h2>
+<p><strong>Temporal resolution</strong> is the time over which the data for one image are collected. A moving structure blurs by speed × time: at 50 mm/s, 5 mm in 100 ms but 1 mm in 20 ms. Keep two ideas apart. The <strong>acquisition time per frame</strong> sets motion blur. The <strong>frame rate</strong> sets how well a rapid event is sampled.</p>
+<p>In radiography the acquisition time is the exposure time, and a high-power generator delivers the mAs at high mA in milliseconds (Lesson 11). In fluoroscopy the pulse width (milliseconds) sets blur, while the pulse rate (for example 7.5–15 pulses/s) sets smoothness and, at fixed dose per pulse, dose rate. Frame averaging lowers noise but adds lag (Lesson 42). In CT a half-scan (180° plus the fan angle) gives a temporal resolution of about half the rotation time. Dual-source scanners need a quarter rotation, and one with a 0.25 s rotation quotes up to 66 ms. ECG gating and multi-segment reconstruction help further (Lesson 52).</p>
+<p>In ultrasound, frame rate = 1540 m/s ÷ (2 × depth × lines × focal zones). At 10 cm with 128 lines and one focal zone that is 7,700 lines/s ÷ 128 ≈ 60 frames/s, and doubling the depth or adding a focal zone halves it (Lesson 60). In MRI the phase duration of a segmented cine is views per segment × TR, for example 10 × 4 ms = 40 ms. In nuclear medicine frames last seconds to minutes, and gated cardiac SPECT at 60 beats/min with 8 bins gives 125 ms per bin.</p>
+<p>Faster frames collect fewer photons, lines or k-space views at the same dose rate, so temporal resolution trades against noise and spatial resolution.</p>
+<p class="callout"><strong>What they ask.</strong> Motion blur depends on the acquisition time per image (exposure time, pulse width, half-rotation time), not on the frame rate. A catheter tip that looks blurred in each fluoroscopic frame needs a shorter pulse, not a higher pulse rate. Ultrasound frame rate falls with depth, line density and focal zones.</p>
+</section>
+
+<section><h2 id="pl14-key">If you remember nothing else</h2>
+<ul>
+<li>A narrow LSF (small FWHM) gives an MTF that extends to high frequency, and limiting resolution is read near 10% MTF.</li>
+<li>Blurs given as FWHM add in quadrature, whereas component MTFs multiply.</li>
+<li>SNR is proportional to √dose, so halving the noise costs four times the dose.</li>
+<li>The wide, linear dynamic range of digital detectors hides overexposure, which is dose creep.</li>
+<li>CNR is signal difference divided by noise, and ACR CT accreditation wants it above 1.0 for adult head and abdomen.</li>
+<li>DQE = SNR<sub>out</sub>²/SNR<sub>in</sub>², and the dose needed for a given SNR is inversely proportional to it.</li>
+<li>Motion blur is set by the acquisition time per frame, not by the frame rate.</li>
+<li>Ultrasound frame rate falls as depth, line count or the number of focal zones rises.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl14-refs">Sources</h2>
+<ol>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li>American College of Radiology. Phantom Testing: CT (revised 11-9-2022). https://accreditationsupport.acr.org/support/solutions/articles/11000056197-phantom-testing-ct</li>
+<li>American College of Radiology. Nuclear Medicine Quality Control Manual (2024). https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Quality-Control-Manuals/Nuclear-Medicine-Quality-Control-Manual.pdf</li>
+<li>International Electrotechnical Commission. IEC 62220-1-1:2015, Medical electrical equipment: characteristics of digital X-ray imaging devices, Part 1-1: determination of the detective quantum efficiency, detectors used in radiographic imaging. https://webstore.iec.ch/publication/21937</li>
+<li>Siemens Healthineers. SOMATOM Force technical specifications (rotation time up to 0.25 s; temporal resolution up to 66 ms). https://www.siemens-healthineers.com/en-us/computed-tomography/dual-source-ct/somatom-force</li>
+</ol></section>

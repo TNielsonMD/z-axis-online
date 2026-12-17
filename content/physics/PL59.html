@@ -1,0 +1,78 @@
+<!--title: Pulse timing, frame rate, TGC and display modes-->
+<section><h2 id="s12-2-1">Pulse-echo imaging</h2>
+<p>The next three lessons are about driving the scanner: how pulse timing limits depth and frame rate, what the console controls really change, and how Doppler and the special modes work. Most exam questions on this material are trade-offs. One control is changed, and you are asked what happened to frame rate, aliasing or penetration.</p>
+<p>A B-mode image is built one line at a time. The transducer sends a short pulse along a line, stops transmitting and listens. The arrival time of each echo gives its depth through the <strong>range equation</strong>, d = c·t/2. The scanner assumes c = 1540 m/s, and the factor 2 accounts for the round trip. Every centimeter of depth therefore costs 13 µs of listening (<a class="xref" href="#x-phy27-d1">Figure 59.1</a>). The amplitude of the echo sets the brightness of the dot, and the direction of the line sets its position.</p>
+
+<h3 id="s12-2-1-1">PRP, PRF and duty cycle</h3>
+<p>The <strong>pulse repetition period</strong> (PRP) is the time from the start of one pulse to the start of the next. The <strong>pulse repetition frequency</strong> is PRF = 1/PRP, and in imaging it is a few kilohertz. <strong>Pulse duration</strong> is the number of cycles times the period of one cycle, so three cycles at 5 MHz last 0.6 µs. <strong>Duty cycle</strong> is pulse duration divided by PRP: 0.6 µs in a 200-µs PRP is 0.3%.</p>
+<p>A duty-cycle question is three lines of arithmetic: get the pulse duration from the number of cycles and the frequency, get the PRP from the PRF, and divide the first by the second. Imaging duty cycles are well under 1%, so the transducer spends more than 99% of its time listening, a ratio rarely matched in a reading room. Pulsed Doppler uses longer pulses, so its duty cycle and its time-averaged intensity are higher, and continuous-wave Doppler runs at 100%. The displayed depth dictates the PRF, while frequency and damping set the pulse duration (Lesson 57).</p>
+
+<h3 id="s12-2-1-2">Maximum depth and field of view</h3>
+<p>A new pulse cannot leave until the echoes from the deepest displayed point have returned. That gives D<sub>max</sub> = c × PRP/2, which in practical units is <strong>D<sub>max</sub> (cm) ≈ 77,000/PRF (Hz)</strong>. Displaying 15 cm needs a PRP of at least 195 µs, so the PRF can be no higher than 5.1 kHz. A superficial 5-cm setting allows about 15 kHz. The same formula gives the highest PRF for a given depth: divide 77,000 by the depth in cm.</p>
+<p>If the PRF is high and strong reflectors lie beyond the displayed depth, their late echoes arrive after the next pulse has left and are drawn too shallow. This is range ambiguity, covered with the other artifacts (Lesson 62).</p>
+<p>The field of view is depth times width. Width is the footprint for a linear array and an angle for sector and curvilinear probes. Set depth and width to the smallest values that show the whole target filling the screen.</p>
+
+<figure class="fig" id="x-phy27-d1"><img src="/physics/img/PHY27-d1.svg" width="880" height="490" alt="Timing diagram of transmit pulses separated by the pulse repetition period with progressively weaker echoes between them, and a linear array firing scan lines in sequence beside the depth, PRF and frame-rate formulas"><figcaption><b class="cap-label">Figure 59.1.</b> <span class="cap-p"><strong>Pulse-echo timing.</strong> (a) Each brief transmission is followed by a long listening period (the pulse widths are exaggerated). (b) A frame needs one PRP for every line and every transmit focal zone.</span></figcaption></figure>
+
+<h3 id="s12-2-1-3">Frame rate</h3>
+<p>One frame takes N lines × n<sub>f</sub> transmit focal zones × PRP, so frame rate = PRF/(N × n<sub>f</sub>). Substitute the depth limit for the PRF and you get the one relation in this lesson that you must be able to write from memory:</p>
+<p><strong>frame rate × depth × lines × focal zones ≤ 77,000</strong> (depth in cm).</p>
+<p>As a worked example, 15 cm of depth and 128 lines with one focal zone allow 77,000/(15 × 128) ≈ 40 frames/s. A second focal zone halves this to 20. Reducing the depth to 10 cm with one zone gives about 60. Temporal resolution is the reciprocal of frame rate (Lesson 62).</p>
+<p class="callout"><strong>What they ask.</strong> Frame rate is inversely proportional to depth, to the number of lines (sector width × line density) and to the number of transmit focal zones. Transducer frequency does not appear in the equation, so an answer that changes the frequency to change the frame rate is wrong.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Modern scanners bend this rule. <strong>Parallel receive beamforming</strong> forms several receive lines from one broad transmit. <strong>Plane-wave (ultrafast) imaging</strong> insonifies the whole field with each transmission and beamforms in software, which reaches thousands of frames per second for shear-wave elastography and microvascular Doppler. Each transmission still waits 13 µs per centimeter.</p>
+</section>
+
+<section><h2 id="s12-2-2">Acquiring the signal</h2>
+<h3 id="s12-2-2-1">The signal chain</h3>
+<p>The chain itself is rarely tested, but you need to know where the output power control sits in it (<a class="xref" href="#x-phy27-d2">Figure 59.2</a>). The <strong>pulser</strong> drives the elements with timed voltage spikes. The amplitude of those spikes is the <strong>output power</strong> control, and it sets the displayed thermal and mechanical indices. A transmit/receive switch protects the receiver. Each element's echo is then amplified, depth-compensated and digitized, and the <strong>receive beamformer</strong> delays and sums the channels (dynamic receive focusing, Lesson 58). The summed line is log compressed, demodulated and scan converted into the display matrix. Demodulation is envelope detection: it keeps the amplitude and discards the carrier.</p>
+
+<figure class="fig" id="x-phy27-d2"><img src="/physics/img/PHY27-d2.svg" width="880" height="550" alt="Block diagram from pulser through transmit-receive switch, transducer, preamplifier with TGC, ADC, receive beamformer, log compression, envelope detection, scan conversion, image memory and display, with a graph of echo level falling 5 dB per cm and TGC gain rising 5 dB per cm"><figcaption><b class="cap-label">Figure 59.2.</b> <span class="cap-p"><strong>Receiver chain and TGC.</strong> (a) Every step before image memory is pre-processing, which is fixed once the image is frozen. (b) At 5 MHz, echoes lose about 5 dB per centimeter of depth, and TGC adds the same slope back.</span></figcaption></figure>
+
+<h3 id="s12-2-2-2">Time-gain compensation</h3>
+<p>Soft tissue attenuates about 0.5 dB/cm/MHz one way, which is about <strong>1 dB/cm/MHz for the round trip</strong>. At 5 MHz an echo from 10 cm is therefore 50 dB weaker than the echo from an identical reflector near the skin, a factor of 100,000 in intensity. In a calculation, multiply the round-trip figure by the frequency and the depth. Using the one-way value is the classic error, and the answer it produces will be among the choices.</p>
+<p><strong>Time-gain compensation</strong> (TGC) raises the amplification with arrival time so that uniform parenchyma looks uniform from near field to far field (<a class="xref" href="#x-phy27-p1">Figure 59.3</a>). It is set with slide controls, one for each depth band. <strong>Overall gain</strong> multiplies all depths equally, and some systems add lateral gain for sectors of the image.</p>
+
+<figure class="fig" id="x-phy27-p1"><img src="/api/img?k=phys/PHY27-p1.webp" width="1000" height="254" alt="Three transverse liver images: deep liver too dark, deep liver overcorrected and too bright, and uniform brightness with TGC optimized"><figcaption><b class="cap-label">Figure 59.3.</b> <span class="cap-p"><strong>Setting TGC.</strong> With the deep gain too low, the far liver is dark (left, bracket). Overcorrection turns it white (middle). Matched TGC gives even brightness (right). <span class="cap-src">Source: Yu TT et al, RadioGraphics 2019, online presentation (Optimizing TGC), panels a–c.</span></span></figcaption></figure>
+
+<p>TGC assumes that attenuation is the same everywhere, and it is not. Fluid attenuates little, so behind it the fixed TGC overcompensates and the tissue looks bright (posterior enhancement). Behind a stone it undercompensates (shadowing). Both are useful artifacts (Lesson 62). A steatotic liver attenuates more than the scanner expects, so the deep liver darkens despite TGC, and that sign is used to grade steatosis.</p>
+<p>Gain and output power both brighten the image, and you are expected to know the difference. Receiver gain amplifies signal and noise alike and costs the patient nothing. Output power raises the transmitted pressure, which improves signal-to-noise ratio and penetration, and it also raises the thermal and mechanical indices (Lesson 63). Output is shown in decibels: −3 dB halves the transmitted intensity and −6 dB quarters it.</p>
+<p class="callout"><strong>What they ask.</strong> This is ALARA at the console. If the image is too dark, raise receiver gain before output power. If it is too bright, lower output power before gain. Only output power changes the patient's exposure.</p>
+<p>For contrast-enhanced studies, set the gain and TGC before the injection. Raising the gain afterward amplifies noise that mimics enhancement.</p>
+</section>
+
+<section><h2 id="s12-2-3">Display and processing</h2>
+<p>Echo amplitudes span an enormous range, from strong specular interfaces to weak parenchymal scatter, while a monitor and the eye separate far fewer levels. <strong>Logarithmic compression</strong> maps a chosen input range onto the available gray levels, which number 256 for an 8-bit display. The <strong>dynamic range</strong> (compression) control sets how many decibels map from black to white.</p>
+<p>A narrow dynamic range gives a contrasty, harsh image in which weak echoes drop to black. A wide range shows more shades and reveals subtle differences in echotexture, at lower displayed contrast. On one system the example settings are 30, 55 and 70, from narrow to wide. A <strong>gray map</strong> then shapes how the stored values become brightness.</p>
+<p class="callout"><strong>What they ask.</strong> Lowering the dynamic range makes the image more contrasty and sends weak echoes to black. Raising it adds gray shades. It is a processing setting, so it changes neither penetration nor acoustic output.</p>
+<p><strong>Scan conversion</strong> turns lines acquired in polar geometry (sector and curved arrays) into a rectangular pixel matrix. The lines diverge with depth, so the far-field pixels between lines are interpolated. <strong>Write zoom</strong> rescans a smaller region with the full line budget, which gains real resolution and usually frame rate. <strong>Read zoom</strong> merely magnifies the stored pixels. <strong>Persistence</strong> averages successive frames, which smooths noise at the cost of lag on moving structures.</p>
+<p>Display settings change measured numbers too. Altering the dynamic range moved patients across a hepatorenal-index threshold for steatosis, so quantitative work needs fixed presets.</p>
+</section>
+
+<section><h2 id="s12-2-4">Display modes</h2>
+<h3 id="s12-2-4-1">A-, B- and M-mode</h3>
+<p><strong>A-mode</strong> (amplitude) plots echo voltage as spikes against depth along a single line. It survives in ophthalmic biometry and in exam questions. <strong>B-mode</strong> (brightness) converts each echo amplitude to a gray dot at its depth and sweeps many lines into a two-dimensional image.</p>
+<p><strong>M-mode</strong> (motion) fires one line repeatedly and plots depth against time. Because it samples a single line at the full PRF, its temporal resolution is far better than any 2D frame rate, which makes it ideal for valve leaflets and fetal heart rate.</p>
+<p class="callout"><strong>What they ask.</strong> The AIUM advises documenting embryonic and fetal heart rate with M-mode (or B-mode) and reserving spectral Doppler, which delivers more energy, for clinical need.</p>
+</section>
+
+<section><h2 id="pl59-key">If you remember nothing else</h2>
+<ul>
+<li>The range equation is d = c·t/2, which at 1540 m/s costs 13 µs of round-trip time for every centimeter of depth.</li>
+<li>Duty cycle is pulse duration divided by PRP, and in imaging it is well under 1%.</li>
+<li>Maximum depth in cm is about 77,000/PRF, and frame rate × depth × lines × focal zones ≤ 77,000.</li>
+<li>Frame rate falls with depth, line count and transmit focal zones, and it does not depend on transducer frequency.</li>
+<li>TGC compensates about 1 dB/cm/MHz of round-trip attenuation and assumes that attenuation is uniform.</li>
+<li>Raise receiver gain before output power, because only output power changes the thermal and mechanical indices and the patient's exposure.</li>
+<li>A narrow dynamic range is contrasty and a wide one shows more gray shades; write zoom rescans, while read zoom only magnifies.</li>
+<li>M-mode samples one line at the full PRF and is the AIUM's choice, with B-mode, for documenting fetal heart rate.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl59-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 14 (Ultrasound).</li>
+<li>Yu TT, Wnorowski AM, Lane BF, Wong-You-Cheong JJ. Performing a basic US examination: road map for radiology residents. RadioGraphics 2019;39(4):1075–1076 and online presentation. doi:10.1148/rg.2019190008</li>
+<li>Hangiandreou NJ. AAPM/RSNA physics tutorial for residents: topics in US. B-mode US: basic concepts and new technology. RadioGraphics 2003;23(4):1019–1033. doi:10.1148/rg.234035034</li>
+<li>Fetzer DT, Pierce TT, Robbin ML, et al. US quantification of liver fat: past, present, and future. RadioGraphics 2023;43(7):e220178. doi:10.1148/rg.220178</li>
+<li>Fetzer DT, Vijay K, Caserta MP, Patterson-Lachowicz A, Dahiya N, Rodgers SK. Artifacts and technical considerations at contrast-enhanced US. RadioGraphics 2023;43(2):e220093. doi:10.1148/rg.220093</li>
+<li>American Institute of Ultrasound in Medicine. Prudent use and safety of diagnostic ultrasound in pregnancy. Approved May 19, 2020. https://www.aium.org/officialStatements/79</li>
+</ol></section>

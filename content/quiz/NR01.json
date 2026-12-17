@@ -1,0 +1,107 @@
+{
+  "slot": "NR01",
+  "questions": [
+    {
+      "kind": "hotspot",
+      "stem": "A 24-year-old man was struck on the right side of the head with a baseball bat. He was briefly lucid, then became progressively drowsy. Non-contrast head CT is shown. Click the abnormality.",
+      "image": { "src": "7808021/gr6.webp", "crop": [0, 0, 0.49, 0.47], "alt": "Axial non-contrast head CT, brain window" },
+      "spot": [0.08, 0.28, 0.26, 0.66],
+      "explain": "There is a biconvex (lens-shaped) hyperdense extra-axial collection over the right convexity, consistent with an acute extradural hematoma. Extradural hematomas are often associated with a skull fracture, are limited by the coronal and lambdoid sutures where the dura is tightly attached, and can cross the midline. Look closely at the margins of the brain on every slice; a thin collection hugging the inner table is easy to miss if you only look at the parenchyma.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 79-year-old woman with no history of hypertension and a several-year history of memory decline presents with sudden headache and right-sided weakness. Non-contrast head CT is shown. What is the most likely cause of the hemorrhage?",
+      "image": { "src": "7808021/gr7.webp", "crop": [0.335, 0, 0.665, 1], "alt": "Axial non-contrast head CT, brain window" },
+      "options": ["Cerebral amyloid angiopathy", "Hypertensive arteriopathy", "Ruptured middle cerebral artery aneurysm", "Hemorrhagic transformation of an infarct", "Diffuse axonal injury"],
+      "answer": 0,
+      "explain": "A large, peripheral (lobar) hematoma in the left frontal lobe of an elderly normotensive patient with cognitive decline is typical of cerebral amyloid angiopathy, which may also produce small-volume sulcal subarachnoid hemorrhage. Hypertensive hemorrhage favors deep locations: basal ganglia, thalamus, pons, and cerebellum. A hemorrhagic metastasis is the other key lobar differential in an older patient and tends to be well defined with disproportionate surrounding edema.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 74-year-old man is scanned for confusion after a fall. A hypodense area is present in the left posterior temporal and occipital region on non-contrast CT. Which feature on this image best indicates that the lesion is chronic rather than acute?",
+      "image": { "src": "7808021/gr9.webp", "crop": [0.5, 0.53, 1, 1], "alt": "Axial non-contrast head CT, brain window" },
+      "options": ["Enlargement of the adjacent sulci and occipital horn", "Effacement of the adjacent sulci", "Hyperdense middle cerebral artery", "Midline shift away from the lesion", "Blurring of the gray-white junction with swelling"],
+      "answer": 0,
+      "explain": "A chronic infarct is very dark (near-CSF density) and shows volume loss: adjacent sulci widen and the ventricle (here the left occipital horn) enlarges toward the lesion. Acute and subacute infarcts behave the opposite way, with swelling that effaces sulci and may push structures away. Deciding between mass effect and volume loss is one of the most useful steps in a systematic review of any focal abnormality.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old man remains comatose two days after resuscitation from an out-of-hospital cardiac arrest. Non-contrast head CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7808021/gr12.webp", "crop": [0.585, 0, 1, 1], "alt": "Axial non-contrast head CT, brain window" },
+      "options": ["Diffuse hypoxic-ischemic brain injury", "Diffuse subarachnoid hemorrhage", "Bilateral acute subdural hematomas", "Normal brain for age", "Bilateral posterior cerebral artery infarcts"],
+      "answer": 0,
+      "explain": "The brain is diffusely swollen with global loss of gray-white differentiation and effacement of the sulci and cisterns, the picture of diffuse hypoxic-ischemic injury. Unlike an arterial infarct, the change is bilateral and not confined to one vascular territory. The falx and tentorium look dense only because the surrounding brain has become hypodense (pseudo-subarachnoid hemorrhage); there is no true blood in the sulci, which is the trap behind the subarachnoid hemorrhage option.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 66-year-old man has three weeks of personality change and headache. Contrast-enhanced head CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7808021/gr13.webp", "crop": [0.667, 0, 1, 1], "alt": "Axial contrast-enhanced head CT" },
+      "options": ["Primary CNS lymphoma", "Glioblastoma", "Pyogenic abscess", "Cerebral metastasis", "Meningioma"],
+      "answer": 0,
+      "explain": "A uniformly (solidly) enhancing mass abutting the ventricles is the classic appearance of primary CNS lymphoma, which is also characteristically hyperdense to gray matter on non-contrast CT because of its high cellularity. High-grade gliomas are usually irregular with a thick enhancing rim and a lower-density necrotic center, and abscesses show thin smooth ring enhancement. The periventricular location plus homogeneous enhancement is what pushes the answer toward lymphoma.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 32-year-old woman taking oral contraceptives has a week of worsening headache and bilateral papilledema. CT venography is shown. What does the arrow indicate?",
+      "image": { "src": "7808021/gr10.webp", "crop": [0, 0.5, 0.5, 1], "alt": "Axial CT venogram of the head" },
+      "options": ["Filling defect from transverse sinus thrombosis", "Normal homogeneous sinus opacification", "Acute extradural hematoma", "Hemorrhagic venous infarct", "Calcified tentorial leaf"],
+      "answer": 0,
+      "explain": "On CT venography the dural sinuses should opacify homogeneously with contrast; thrombus appears as a hypodense filling defect within the right transverse sinus here. On unenhanced CT the same acute clot would look hyperdense. Look for the parenchymal consequence too: venous congestion can cause hypodense swollen brain and hemorrhagic venous infarction in the drained territory, which is not shown at the arrow.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 38-year-old woman has three days of fever, confusion, and a focal seizure. Non-contrast head CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7808021/gr11.webp", "crop": [0, 0.055, 0.5, 0.49], "alt": "Axial non-contrast head CT, brain window" },
+      "options": ["Herpes simplex encephalitis", "Acute middle cerebral artery infarct", "Low-grade glioma", "Temporal lobe contusion", "Pyogenic cerebral abscess"],
+      "answer": 0,
+      "explain": "Hypodensity and swelling of the right medial temporal lobe in a febrile, confused patient with seizures is herpes simplex encephalitis until proven otherwise. HSV targets the limbic system (medial temporal lobes, insula, cingulate gyri), often bilaterally but asymmetrically. An MCA infarct would follow an arterial territory and come with an abrupt onset rather than fever, and an abscess would show a ring-enhancing lesion with surrounding edema.",
+      "ref": "s12"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 30-year-old man fell from a height and has blood in the right external auditory canal. Axial head CT viewed on a brain window shows no abnormality. What is the most important additional step to look for a skull base fracture?",
+      "options": ["Review thin-section bone-algorithm images on a bone window", "Repeat the scan after intravenous contrast", "Reconstruct thicker 5-mm brain-algorithm slices", "Narrow the brain window to increase gray-white contrast", "Obtain CT venography"],
+      "answer": 0,
+      "explain": "A complete head CT review uses soft tissue, bone, and brain windows, and fractures are best seen on bone-algorithm (edge-enhanced) reconstructions with thin slices for spatial resolution. Clues to a skull base fracture include fluid in the mastoid air cells, middle ear, or sphenoid sinus and pneumocephalus. Thick slices improve tissue contrast for the brain but blur fine bony detail, and narrowing the brain window changes display only, not the reconstruction kernel.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 81-year-old man taking warfarin falls at home. CT shows a hyperdense extra-axial collection over the left hemisphere that crosses the coronal suture and extends along the tentorium but stops at the falx. In which compartment is the hemorrhage?",
+      "options": ["Subdural", "Extradural", "Subarachnoid", "Intraventricular", "Intraparenchymal"],
+      "answer": 0,
+      "explain": "Subdural hematomas lie between the dura and arachnoid, so they are not limited by sutures but are stopped at the midline by the falx and may track along the falx and tentorium. Extradural hematomas are lens shaped and limited by sutures because the dura is tightly bound there, yet they can cross the midline. Subarachnoid blood instead fills the sulci and basal cisterns.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 22-year-old man has a GCS of 6 after a high-speed motor vehicle collision. Head CT shows only a few tiny hyperdense foci at the gray-white junction and in the corpus callosum, with no mass effect. What is the next best imaging step?",
+      "options": ["MRI of the brain", "CT angiography of the head", "CT venography", "Repeat non-contrast CT in 6 months", "No further imaging"],
+      "answer": 0,
+      "explain": "Punctate hemorrhages at the gray-white junction, corpus callosum, or brainstem after acceleration-deceleration injury indicate diffuse axonal injury from shear forces. CT routinely underestimates the extent of injury, which is why a patient with a low GCS and a near-normal CT goes on to MRI. When the GCS is much worse than the CT findings suggest, the CT is not telling the whole story.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "An 84-year-old woman has enlarged lateral ventricles on head CT. Which additional finding most favors hydrocephalus rather than age-related volume loss?",
+      "options": ["Enlarged temporal horns with periventricular low density", "Sulcal enlargement proportional to the ventricles", "Prominent sulci at the vertex", "Thinning of the cortical ribbon", "Ventricular size unchanged from 5 years earlier"],
+      "answer": 0,
+      "explain": "In hydrocephalus the ventricles are out of proportion to the sulci; the temporal horns often enlarge first, raised intraventricular pressure causes periventricular low density, and the third ventricle walls bow outward. In atrophy, sulci and ventricles enlarge together, which is expected in older patients. Comparing ventricle size with sulcal size and with prior imaging is the key to avoiding over-calling hydrocephalus.",
+      "ref": "s13"
+    },
+    {
+      "kind": "management",
+      "stem": "A 48-year-old woman has a sudden, severe headache that she describes as the worst of her life. Non-contrast CT shows high-density material filling the basal cisterns and Sylvian fissures, with early ventricular enlargement. What is the next best imaging step?",
+      "options": ["CT angiography of the head", "CT venography", "Lumbar puncture", "MRI with diffusion-weighted imaging", "Repeat non-contrast CT in 24 hours"],
+      "answer": 0,
+      "explain": "Extensive spontaneous subarachnoid hemorrhage centered in the basal cisterns is usually due to a ruptured aneurysm, and CT angiography (timed for arterial opacification) is the next step to find it; catheter angiography and endovascular treatment often follow. Lumbar puncture is used when CT is negative but suspicion persists, so it adds nothing once blood is visible. Hydrocephalus is a common early complication worth calling in the same report.",
+      "ref": "s9"
+    }
+  ]
+}

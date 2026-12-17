@@ -1,0 +1,155 @@
+{
+ "slot": "PL28",
+ "questions": [
+  {
+   "id": "PHY13-015",
+   "kind": "pitfall",
+   "topic": "Pregnant patients",
+   "stem": "A woman at 14 weeks of gestation has newly diagnosed Graves disease. Her endocrinologist asks about I-131 treatment now. What is the main radiation reason to refuse?",
+   "options": [
+    "The fetal thyroid traps iodine at this stage and would receive an ablative dose",
+    "The fetal thyroid does not trap iodine until 20 weeks, so the risk is malformation",
+    "I-131 stays in the mother, so the only fetal dose is external gamma radiation",
+    "The mother could not be released, because others would exceed 5 mSv"
+   ],
+   "answer": 0,
+   "explain": "The fetal thyroid traps iodine from about 10–12 weeks, and maternal I-131 then gives it hundreds of gray, so I-131 is contraindicated in pregnancy. Iodine is not confined to the mother: it reaches the fetus and its thyroid. The 5 mSv release criterion concerns other people and is met by typical hyperthyroid doses.",
+   "ref": "s7-9-7-pregnant"
+  },
+  {
+   "id": "PHY13-016",
+   "kind": "scenario",
+   "topic": "Breast-feeding patients",
+   "stem": "A nursing mother needs an In-111 labeled leukocyte scan at an activity above the instruction threshold. Under NRC Regulatory Guide 8.39 Revision 1, how long should she interrupt breastfeeding?",
+   "options": [
+    "4 hours",
+    "24 hours",
+    "6 days",
+    "Stop completely for this child"
+   ],
+   "answer": 2,
+   "explain": "RG 8.39 Rev. 1 recommends 6 days for In-111 leukocytes (older tables said 1 week). Four hours is the FDG value, 24 hours applies to Tc-99m agents, and complete cessation is reserved for I-131 sodium iodide, Lu-177 and Ra-223.",
+   "ref": "s7-9-7-breastfeeding"
+  },
+  {
+   "id": "PHY13-017",
+   "kind": "scenario",
+   "topic": "Patient release",
+   "stem": "A patient with Graves disease receives 20 mCi (740 MBq) of I-131 as an outpatient. Using the NRC default tables, what applies?",
+   "options": [
+    "She must be hospitalized until her activity falls below 7 mCi",
+    "She may be released and needs no written instructions",
+    "She may be released only if her husband signs a caregiver consent",
+    "She may be released, with written instructions to limit others' dose"
+   ],
+   "answer": 3,
+   "explain": "20 mCi is below the 33 mCi default release activity, so others are unlikely to receive 5 mSv and she may go home. It is above the 7 mCi instruction threshold, so others could exceed 1 mSv and written instructions are required. Caregiver consent is not a current release condition.",
+   "ref": "s7-9-7-release"
+  },
+  {
+   "id": "PHY13-018",
+   "kind": "calculation",
+   "topic": "Release dose calculation",
+   "stem": "Using the default release model, dose to another person = 34.6 × Γ × Q₀ × T_p × E ÷ r², with Γ = 2.2 R·cm²/(mCi·h), T_p = 8.0 days, E = 0.25 and r = 100 cm. What dose does a patient given 66 mCi of I-131 give a nearby person, ignoring biological clearance?",
+   "options": [
+    "About 1 mSv (0.1 rem)",
+    "About 5 mSv (0.5 rem)",
+    "About 10 mSv (1 rem)",
+    "About 50 mSv (5 rem)"
+   ],
+   "answer": 2,
+   "explain": "34.6 × 2.2 × 66 × 8.0 × 0.25 ÷ 10,000 ≈ 1.0 rem, about 10 mSv: twice the 5 mSv release limit, as expected for twice the 33 mCi default. Release would need a patient-specific calculation including clearance or a measured dose rate at or below 7 mrem/h at 1 m.",
+   "ref": "s7-9-7-release"
+  },
+  {
+   "id": "PHY13-019",
+   "kind": "calculation",
+   "topic": "Dose to a pregnant visitor",
+   "stem": "After his Tc-99m injection, a patient's dose rate is 8 µSv/h at 1 m. His pregnant wife sits 0.5 m from him for 3 hours. Ignoring decay, about what dose does she receive?",
+   "options": [
+    "0.1 mSv",
+    "0.024 mSv",
+    "0.4 mSv",
+    "1.0 mSv"
+   ],
+   "answer": 0,
+   "explain": "Halving the distance raises the dose rate fourfold: 8 × 4 = 32 µSv/h, and 32 × 3 h ≈ 96 µSv, about 0.1 mSv. Forgetting the inverse-square correction gives 0.024 mSv; squaring the time or misusing distance gives the larger values. Decay makes the true dose a little lower.",
+   "ref": "s7-9-7-caregivers"
+  },
+  {
+   "id": "PHY13-020",
+   "kind": "calculation",
+   "topic": "Fetal dose in radiography",
+   "stem": "An AP pelvis radiograph gives an entrance air kerma of 3 mGy. The uterus lies 7 cm deep and the tissue half-value layer is 3.5 cm. What is the approximate conceptus dose?",
+   "options": [
+    "3 mGy",
+    "1.5 mGy",
+    "0.075 mGy",
+    "0.75 mGy"
+   ],
+   "answer": 3,
+   "explain": "7 cm is two half-value layers, so transmission is 2⁻² = 0.25 and the conceptus dose is 3 × 0.25 = 0.75 mGy. Using one HVL gives 1.5 mGy, and assuming no attenuation gives 3 mGy. Either way the dose is far below the 50 mGy level.",
+   "ref": "s7-10-1"
+  },
+  {
+   "id": "PHY13-021",
+   "kind": "calculation",
+   "topic": "Fetal dose in fluoroscopy",
+   "stem": "During a barium study the pelvis of a patient later found to be pregnant receives 4 minutes of fluoroscopy at an entrance air kerma rate of 25 mGy/min. With a transmitted fraction of 0.2 at the depth of the uterus, what is the approximate conceptus dose?",
+   "options": [
+    "2 mGy",
+    "20 mGy",
+    "50 mGy",
+    "100 mGy"
+   ],
+   "answer": 1,
+   "explain": "Entrance air kerma is 25 × 4 = 100 mGy; 100 × 0.2 = 20 mGy at the uterus. Taking 100 mGy confuses entrance with conceptus dose. 20 mGy is below the 50 mGy level at which tissue reactions become a consideration.",
+   "ref": "s7-10-3"
+  },
+  {
+   "id": "PHY13-022",
+   "kind": "scenario",
+   "topic": "Fetal dose in CT",
+   "stem": "A woman at 9 weeks of gestation had a single-phase abdomen–pelvis CT for trauma with CTDIvol 12 mGy; the uterus was in the scan range. What is the best estimate of conceptus dose and the correct counseling?",
+   "options": [
+    "About 11 mGy; no tissue reactions expected and no radiation reason to terminate",
+    "About 1 mGy; no risk of any kind exists",
+    "About 60 mGy; malformation is likely and termination should be discussed",
+    "About 11 mGy; the malformation risk justifies offering termination"
+   ],
+   "answer": 0,
+   "explain": "With the conceptus inside the scan range, fetal dose is roughly CTDIvol (on average about 0.94 ×), about 11 mGy. That is below 50 mGy, where no tissue reactions are expected, and below 100 mGy, where termination is not justified on radiation grounds. A small stochastic risk remains, so 'no risk of any kind' is wrong.",
+   "ref": "s7-10-4"
+  },
+  {
+   "id": "PHY13-023",
+   "kind": "pitfall",
+   "topic": "Shielding at CTPA",
+   "stem": "A pregnant patient at 12 weeks needs CT pulmonary angiography. A lead apron is placed over her abdomen outside the scan range. What is its effect on fetal dose?",
+   "options": [
+    "It cuts fetal dose by about 90% because it blocks the primary beam",
+    "It has little effect because fetal dose comes mainly from scatter inside her body",
+    "It doubles fetal dose because tube current modulation increases",
+    "It removes all fetal dose because the fetus is outside the scan range"
+   ],
+   "answer": 1,
+   "explain": "The fetus is outside the primary beam at CTPA; its small dose (0.01–0.66 mGy) comes from radiation scattered inside the mother, which an external apron cannot block. The apron may reassure the patient but must stay out of the scanned volume. It neither blocks primary beam here nor removes all dose.",
+   "ref": "s7-10-4"
+  },
+  {
+   "id": "PHY13-024",
+   "kind": "scenario",
+   "topic": "Emergency triage",
+   "stem": "After an explosion that may have involved radioactive material, a patient with a pelvic fracture and falling blood pressure arrives in the emergency department. What should happen first?",
+   "options": [
+    "Full decontamination shower before entering the department",
+    "Blood sample for chromosome analysis to estimate dose",
+    "Resuscitation and treatment of the injuries, using standard precautions",
+    "Potassium iodide by mouth before any other treatment"
+   ],
+   "answer": 2,
+   "explain": "Life-threatening injuries are treated before decontamination; standard precautions protect staff, and contaminated patients rarely give staff a meaningful dose. Chromosome analysis takes days and does not change immediate care. Potassium iodide protects only the thyroid against radioiodine and is never the first priority in an unstable patient.",
+   "ref": "s7-11-1"
+  }
+ ]
+}

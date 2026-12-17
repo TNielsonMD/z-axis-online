@@ -1,0 +1,200 @@
+{
+ "slot": "PL18",
+ "questions": [
+  {
+   "id": "PHY08-012",
+   "kind": "scenario",
+   "topic": "Components and Terminology of DICOM",
+   "stem": "A new CT scanner is connected to the PACS and begins sending each completed series for archiving. In DICOM terms, which description of this exchange is correct?",
+   "options": [
+    "The PACS is the storage service class user (SCU) because it receives the images",
+    "The scanner sends the pixel data to the PACS inside HL7 ADT messages",
+    "The PACS pulls each image from the scanner with a C-FIND query",
+    "The scanner is the storage service class user (SCU) and the PACS the service class provider (SCP)"
+   ],
+   "answer": 3,
+   "explain": "The device that requests a service is the SCU and the device that performs it is the SCP; a scanner pushing images with C-STORE is the storage SCU and the PACS the storage SCP. Receiving data does not make the PACS the user, HL7 carries text rather than images, and C-FIND is a query, not an image transfer.",
+   "ref": "s5-8-3-dicom"
+  },
+  {
+   "id": "PHY08-013",
+   "kind": "calculation",
+   "topic": "Predictive values",
+   "stem": "A screening test with 80% sensitivity and 95% specificity is applied to 10,000 people with 1% disease prevalence. What is its positive predictive value?",
+   "options": [
+    "About 14%",
+    "About 80%",
+    "About 95%",
+    "About 1%"
+   ],
+   "answer": 0,
+   "explain": "There are 100 diseased (80 true positives) and 9,900 healthy, of whom 5% = 495 are false positives. PPV = 80/(80 + 495) ≈ 14%. 80% and 95% are the sensitivity and specificity, which do not answer the question 'if positive, how likely is disease?'",
+   "ref": "s5-7-2-pv"
+  },
+  {
+   "id": "PHY08-014",
+   "kind": "calculation",
+   "topic": "Accuracy",
+   "stem": "An AI tool labels every chest radiograph 'no pneumothorax' in a population where 2% have a pneumothorax. What is its accuracy?",
+   "options": [
+    "0%",
+    "2%",
+    "98%",
+    "50%"
+   ],
+   "answer": 2,
+   "explain": "All 98% of negative cases are correct and all 2% of positive cases are missed, so accuracy is 98% while sensitivity is zero. At low prevalence accuracy is dominated by the larger group and can hide a useless test.",
+   "ref": "s5-7-2-sens"
+  },
+  {
+   "id": "PHY08-015",
+   "kind": "scenario",
+   "topic": "Prevalence",
+   "stem": "A test validated in a screening population is used unchanged in a symptomatic clinic where the disease is far more common. What change in its performance is expected?",
+   "options": [
+    "Sensitivity rises and specificity falls",
+    "Positive predictive value rises, with sensitivity and specificity essentially unchanged",
+    "Negative predictive value rises",
+    "The area under the ROC curve rises"
+   ],
+   "answer": 1,
+   "explain": "Sensitivity and specificity are properties of the test at its threshold; PPV rises and NPV falls as prevalence increases. AUC is also independent of prevalence.",
+   "ref": "s5-7-2-pv"
+  },
+  {
+   "id": "PHY08-016",
+   "kind": "calculation",
+   "topic": "Contrast-detail",
+   "stem": "On a contrast-detail phantom, the threshold contrast for a 1 mm disk is 4% at the current dose, and detection of such small disks is quantum-limited. If the dose is quadrupled, what is the expected threshold contrast?",
+   "options": [
+    "1%",
+    "4%",
+    "2.8%",
+    "2%"
+   ],
+   "answer": 3,
+   "explain": "Quadrupling dose halves noise, so the threshold contrast for quantum-limited objects halves, from 4% to 2%. 2.8% is the result of doubling the dose, and 1% wrongly assumes threshold contrast falls in proportion to dose.",
+   "ref": "s5-7-2-cd"
+  },
+  {
+   "id": "PHY08-017",
+   "kind": "scenario",
+   "topic": "ROC analysis",
+   "stem": "After a missed cancer, a breast imager decides to recall more borderline cases. Her skill at separating normal from abnormal cases does not change. What happens on her ROC plot?",
+   "options": [
+    "Her operating point moves up and to the right along the same curve, and AUC is unchanged",
+    "Her curve shifts up and to the left, and AUC increases",
+    "Sensitivity rises and the false-positive fraction falls",
+    "Her operating point moves down and to the left, and AUC falls"
+   ],
+   "answer": 0,
+   "explain": "Changing the threshold trades specificity for sensitivity: both the true-positive and false-positive fractions rise, moving along the same curve. Only better separation of the distributions shifts the whole curve and raises AUC.",
+   "ref": "s5-7-2-roc"
+  },
+  {
+   "id": "PHY08-018",
+   "kind": "concept",
+   "topic": "AUC",
+   "stem": "A reader study reports an area under the ROC curve of 0.85 for a new reconstruction. What does this value mean?",
+   "options": [
+    "85% of positive calls are correct",
+    "A randomly chosen diseased case has an 85% probability of a higher rating than a randomly chosen normal case",
+    "Sensitivity is 85% at every threshold",
+    "85% of all calls are correct"
+   ],
+   "answer": 1,
+   "explain": "AUC equals the probability that a random diseased case is rated above a random normal case, summarized over all thresholds. The other options describe PPV, a single sensitivity and accuracy.",
+   "ref": "s5-7-2-roc"
+  },
+  {
+   "id": "PHY08-019",
+   "kind": "scenario",
+   "topic": "Modality worklist",
+   "stem": "A CT technologist types a patient's name by hand and misspells it; the study fails to match its order and sits unread in PACS. Which DICOM service would best prevent this?",
+   "options": [
+    "Storage commitment",
+    "Lossless compression",
+    "Grayscale softcopy presentation state",
+    "Modality worklist"
+   ],
+   "answer": 3,
+   "explain": "With modality worklist the scanner queries the RIS (C-FIND) and downloads the scheduled patient's demographics and accession number, so nothing is typed. Storage commitment confirms archiving, and the others concern image data and display.",
+   "ref": "s5-8-3-mwl"
+  },
+  {
+   "id": "PHY08-020",
+   "kind": "calculation",
+   "topic": "Bandwidth",
+   "stem": "A 2 GB CT study is sent over a network link with a bandwidth of 200 Mb/s. Ignoring overhead, what is the minimum transfer time?",
+   "options": [
+    "10 s",
+    "40 s",
+    "80 s",
+    "640 s"
+   ],
+   "answer": 2,
+   "explain": "2 GB = 16 gigabits = 16,000 Mb; 16,000/200 = 80 s. 10 s forgets that bandwidth is quoted in bits, not bytes. Real throughput is lower than bandwidth, so actual times are longer.",
+   "ref": "s5-8-6"
+  },
+  {
+   "id": "PHY08-021",
+   "kind": "regulation",
+   "topic": "Compression",
+   "stem": "A breast center proposes to archive its digital mammograms with 15:1 JPEG 2000 compression to save storage. Under MQSA, is this acceptable?",
+   "options": [
+    "No: the retained mammogram must be an original, and only lossless compression preserves that",
+    "Yes, if the radiologist judges the compression diagnostically acceptable",
+    "Yes, if the images are kept for at least 10 years",
+    "No, because no compression of any kind is allowed"
+   ],
+   "answer": 0,
+   "explain": "FDA does not accept lossy-compressed digital mammograms for final interpretation or retention; lossless compression keeps an image 'original'. The ACR's diagnostically acceptable irreversible compression applies to other studies, and lossy priors may still be used for comparison.",
+   "ref": "s5-8-7-compression"
+  },
+  {
+   "id": "PHY08-022",
+   "kind": "regulation",
+   "topic": "De-identification",
+   "stem": "A research dataset is de-identified by the HIPAA safe-harbor method. Which item may remain?",
+   "options": [
+    "The full date of birth",
+    "The year of the examination",
+    "An age of 93 years",
+    "The five-digit ZIP code"
+   ],
+   "answer": 1,
+   "explain": "Safe harbor removes all date elements except the year, ages over 89, and ZIP codes beyond the first three digits (and those only if the area has more than 20,000 people). The year alone may stay.",
+   "ref": "s5-8-8"
+  },
+  {
+   "id": "PHY08-023",
+   "kind": "scenario",
+   "topic": "Research and IRB",
+   "stem": "A resident wants to review 500 archived chest CTs to measure the prevalence of incidental findings and publish the results. What must happen first?",
+   "options": [
+    "Nothing, because the study is retrospective",
+    "Written consent from every patient",
+    "An IRB determination, such as exemption or waiver of consent",
+    "Approval from the department chair alone"
+   ],
+   "answer": 2,
+   "explain": "A retrospective study aimed at generalizable, publishable knowledge is research, and an IRB (not the investigator) decides whether it is exempt or whether consent can be waived. Individual consent is often unnecessary if a waiver is granted.",
+   "ref": "s5-8-8-hipaa"
+  },
+  {
+   "id": "PHY08-024",
+   "kind": "pitfall",
+   "topic": "Disaster recovery",
+   "stem": "A hospital's only image archive is a RAID 5 array. Ransomware encrypts the stored studies. What would have protected the images?",
+   "options": [
+    "RAID 6 instead of RAID 5",
+    "Faster solid-state drives",
+    "A separate, geographically remote or offline backup copy",
+    "Lossless compression of the archive"
+   ],
+   "answer": 2,
+   "explain": "RAID protects against disk failure but faithfully writes deletions, corruption and encryption to every disk. Recovery needs an independent, separate copy and a tested restore; RAID 6 only tolerates a second failed disk.",
+   "ref": "s5-8-7"
+  }
+ ]
+}

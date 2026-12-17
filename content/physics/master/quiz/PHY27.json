@@ -1,0 +1,365 @@
+{
+  "slot": "PHY27",
+  "questions": [
+    {
+      "id": "PHY27-001",
+      "kind": "scenario",
+      "topic": "M-Mode",
+      "stem": "A sonographer needs to document the embryonic heart rate in an early first-trimester pregnancy. Which mode does the AIUM recommend, and why?",
+      "options": [
+        "Spectral Doppler, because it measures blood velocity directly",
+        "M-mode, because it deposits less acoustic energy than spectral Doppler",
+        "Power Doppler, because it is nearly independent of the angle",
+        "Color Doppler, because it displays the direction of the flow"
+      ],
+      "answer": 1,
+      "explain": "The AIUM advises M-mode (or B-mode) for embryonic and fetal heart rate and reserves spectral Doppler, whose stationary beam and higher duty cycle deliver more energy, for clinical need. M-mode samples one line at the full PRF, so it times rapid motion well. Color and power Doppler add exposure without giving a rate.",
+      "ref": "s12-2-4-1"
+    },
+    {
+      "id": "PHY27-002",
+      "kind": "calculation",
+      "topic": "Maximum Depth",
+      "stem": "A curvilinear probe is set to display 20 cm of depth. Assuming 1540 m/s, what is the highest pulse repetition frequency that lets all echoes from 20 cm return before the next pulse?",
+      "options": [
+        "7,700 Hz",
+        "1,925 Hz",
+        "15,400 Hz",
+        "3,850 Hz"
+      ],
+      "answer": 3,
+      "explain": "Maximum depth ≈ 77,000/PRF (cm, PRF in Hz), so PRF ≤ 77,000/20 = 3,850 Hz; equivalently the round trip takes 20 × 13 µs = 260 µs. 7,700 Hz would suit only 10 cm, and 1,925 Hz wrongly counts the round trip twice.",
+      "ref": "s12-2-1-2"
+    },
+    {
+      "id": "PHY27-003",
+      "kind": "calculation",
+      "topic": "Duty Cycle",
+      "stem": "A 4-MHz transducer emits 4-cycle pulses at a PRF of 4 kHz. What is the duty cycle?",
+      "options": [
+        "0.1%",
+        "0.4%",
+        "1.6%",
+        "4%"
+      ],
+      "answer": 1,
+      "explain": "Pulse duration = 4 cycles × 0.25 µs = 1 µs; PRP = 1/4,000 Hz = 250 µs; duty cycle = 1/250 = 0.4%. Using a single cycle gives 0.1%. Imaging duty cycles are well under 1%, so the transducer listens most of the time.",
+      "ref": "s12-2-1-1"
+    },
+    {
+      "id": "PHY27-004",
+      "kind": "calculation",
+      "topic": "Frame Rate",
+      "stem": "An abdominal scan uses 12 cm depth, 160 lines per frame and two transmit focal zones. What is the approximate maximum frame rate?",
+      "options": [
+        "40 frames/s",
+        "80 frames/s",
+        "20 frames/s",
+        "10 frames/s"
+      ],
+      "answer": 2,
+      "explain": "Frame rate ≤ 77,000/(depth × lines × focal zones) = 77,000/(12 × 160 × 2) ≈ 20 frames/s. Forgetting the second focal zone gives 40; each extra transmit focal zone divides the frame rate.",
+      "ref": "s12-2-1-3"
+    },
+    {
+      "id": "PHY27-005",
+      "kind": "scenario",
+      "topic": "Transmit Focal Zones",
+      "stem": "During a fetal cardiac sweep the frame rate is 12 frames/s with three transmit focal zones, 14 cm depth and a wide sector. Which single change raises the frame rate the most?",
+      "options": [
+        "Switch to a higher-frequency transducer",
+        "Increase the overall gain",
+        "Reduce the depth from 14 to 12 cm",
+        "Use one transmit focal zone instead of three"
+      ],
+      "answer": 3,
+      "explain": "Each transmit focal zone needs its own pulse on every line, so going from three zones to one triples frame rate. Reducing depth from 14 to 12 cm raises it only by 14/12, about 17%. Transducer frequency and receiver gain do not enter the frame-rate equation.",
+      "ref": "s12-2-5-2"
+    },
+    {
+      "id": "PHY27-006",
+      "kind": "scenario",
+      "topic": "Gain vs Output Power",
+      "stem": "A liver image is uniformly too dark at all depths. Following ALARA, what should be adjusted first?",
+      "options": [
+        "Increase overall receiver gain",
+        "Increase acoustic output power",
+        "Increase far-field TGC only",
+        "Switch to a higher transmit frequency"
+      ],
+      "answer": 0,
+      "explain": "Receiver gain brightens the image without changing what the patient receives; output power raises the thermal and mechanical indices, so gain comes first. Far-field TGC would fix only deep darkness, and a higher frequency would worsen penetration.",
+      "ref": "s12-2-2-2"
+    },
+    {
+      "id": "PHY27-007",
+      "kind": "calculation",
+      "topic": "Time-Gain Compensation",
+      "stem": "Using the soft-tissue rule of thumb, how much weaker is an echo from 8 cm depth than one from just under the skin when imaging at 3 MHz?",
+      "options": [
+        "4 dB",
+        "12 dB",
+        "48 dB",
+        "24 dB"
+      ],
+      "answer": 3,
+      "explain": "Round-trip attenuation is about 1 dB/cm/MHz: 1 × 3 MHz × 8 cm = 24 dB, which TGC must add back. Using the one-way value (0.5 dB/cm/MHz) gives 12 dB, the classic error.",
+      "ref": "s12-2-2-2"
+    },
+    {
+      "id": "PHY27-008",
+      "kind": "scenario",
+      "topic": "Dynamic Range",
+      "stem": "A sonographer lowers the dynamic range (compression) setting on a liver image from 70 dB to 30 dB. What is the effect?",
+      "options": [
+        "The image becomes more contrasty and weak echoes drop to black",
+        "More gray shades appear and subtle texture differences are easier to see",
+        "Penetration improves because weak deep echoes are amplified",
+        "Acoustic output and the thermal index fall"
+      ],
+      "answer": 0,
+      "explain": "Dynamic range sets how many decibels of echo amplitude map from black to white. A narrow range gives a harsh, high-contrast image and discards weak echoes; a wide range gives more shades. It is a processing setting and changes neither penetration nor acoustic output.",
+      "ref": "s12-2-3"
+    },
+    {
+      "id": "PHY27-009",
+      "kind": "pitfall",
+      "topic": "Pre- and Post-Processing",
+      "stem": "After an image is frozen, the radiologist wants to change its appearance. Which adjustment still acts on the frozen image?",
+      "options": [
+        "TGC",
+        "Write zoom",
+        "Gray map",
+        "Persistence"
+      ],
+      "answer": 2,
+      "explain": "Gray maps are post-processing: they act on stored data, as do read zoom and measurements. TGC, write zoom and persistence are pre-processing applied during acquisition, so they cannot alter an image already in memory.",
+      "ref": "s12-2-6-1"
+    },
+    {
+      "id": "PHY27-010",
+      "kind": "calculation",
+      "topic": "Measurements",
+      "stem": "A 4.0-cm layer of subcutaneous fat (speed of sound 1450 m/s) is measured with calipers on a scanner that assumes 1540 m/s. What thickness is displayed?",
+      "options": [
+        "3.8 cm",
+        "4.0 cm",
+        "4.2 cm",
+        "4.6 cm"
+      ],
+      "answer": 2,
+      "explain": "Sound is slower in fat, so echoes return late and the scanner places them too deep: displayed = 4.0 × 1540/1450 ≈ 4.2 cm, about 6% too thick. Choosing 3.8 cm inverts the ratio.",
+      "ref": "s12-2-6-3"
+    },
+    {
+      "id": "PHY27-011",
+      "kind": "calculation",
+      "topic": "Doppler Equation",
+      "stem": "A 3-MHz pulsed Doppler beam is aligned with flow (θ = 0°) in a vessel where blood moves at 77 cm/s toward the transducer. What is the Doppler shift?",
+      "options": [
+        "1.5 kHz",
+        "3.0 kHz",
+        "6.0 kHz",
+        "300 Hz"
+      ],
+      "answer": 1,
+      "explain": "Δf = 2 f0 v cos θ/c = 2 × 3,000,000 × 0.77 × 1/1540 = 3,000 Hz. Omitting the factor 2 for the round trip gives 1.5 kHz. The shift is positive because flow is toward the transducer.",
+      "ref": "s12-2-7-1"
+    },
+    {
+      "id": "PHY27-012",
+      "kind": "concept",
+      "topic": "Insonation Angle",
+      "stem": "Why should the insonation angle be kept at or below about 60° for Doppler velocity measurement?",
+      "options": [
+        "Above 60° the Doppler shift exceeds the Nyquist limit",
+        "Above 60° the thermal index rises sharply",
+        "Above 60° flow appears reversed on the color bar",
+        "Near 90° small errors in the angle cursor cause large velocity errors"
+      ],
+      "answer": 3,
+      "explain": "The scanner divides by cos θ, which changes rapidly near 90°: a 5° cursor error gives about 5% error at 30°, 15% at 60° and 33% at 75°. Larger angles actually reduce the Doppler shift, making aliasing less likely, not more.",
+      "ref": "s12-2-7-1"
+    },
+    {
+      "id": "PHY27-013",
+      "kind": "concept",
+      "topic": "Spectral Analysis",
+      "stem": "On a spectral Doppler display, what does the brightness of a pixel at a given velocity represent?",
+      "options": [
+        "The signal power, roughly how many cells move at that velocity",
+        "The peak velocity at that moment",
+        "The angle between beam and flow",
+        "The depth of the sample volume"
+      ],
+      "answer": 0,
+      "explain": "Velocity is on the vertical axis and time on the horizontal; brightness encodes the strength of the signal at each velocity, which reflects how many scatterers move at that speed. Peak velocity is read from the top of the envelope, not from brightness.",
+      "ref": "s12-2-7-2"
+    },
+    {
+      "id": "PHY27-014",
+      "kind": "scenario",
+      "topic": "Wall Filter",
+      "stem": "Spectral Doppler of a renal transplant artery shows no diastolic flow, but color Doppler in the same vessel shows slow flow throughout diastole. Which spectral setting most likely explains the discrepancy?",
+      "options": [
+        "Wall filter set too high",
+        "Velocity scale set too low",
+        "Sample volume too large",
+        "Doppler gain too high"
+      ],
+      "answer": 0,
+      "explain": "The wall filter removes low Doppler shifts; set too high, it erases slow diastolic flow and mimics absent diastolic flow and high resistance. A low scale causes aliasing, a large gate broadens the spectrum, and high gain adds noise and mirroring rather than removing diastole.",
+      "ref": "s12-2-7-2"
+    },
+    {
+      "id": "PHY27-015",
+      "kind": "calculation",
+      "topic": "Flow Dynamics",
+      "stem": "Flow is maintained through a stenosis that narrows the arterial diameter by 50%. If the velocity just proximal to it is 60 cm/s, what is the expected velocity in the stenosis?",
+      "options": [
+        "120 cm/s",
+        "180 cm/s",
+        "240 cm/s",
+        "480 cm/s"
+      ],
+      "answer": 2,
+      "explain": "By continuity Q = A × v. Halving the diameter leaves one-quarter of the area, so velocity rises fourfold: 4 × 60 = 240 cm/s. Doubling (120 cm/s) wrongly scales velocity with diameter instead of area.",
+      "ref": "s12-2-7-3"
+    },
+    {
+      "id": "PHY27-016",
+      "kind": "scenario",
+      "topic": "Continuous Wave Doppler",
+      "stem": "In echocardiography, pulsed Doppler of a severe aortic stenosis jet aliases at every scale setting. Which mode can measure the peak velocity, and what does it give up?",
+      "options": [
+        "Power Doppler, giving up flow direction",
+        "Color Doppler, giving up frame rate",
+        "Higher-frequency pulsed Doppler, giving up penetration",
+        "Continuous-wave Doppler, giving up range resolution"
+      ],
+      "answer": 3,
+      "explain": "CW Doppler transmits and receives continuously, so its signal is not sampled and cannot alias; the price is that it cannot tell at what depth along the beam the flow lies. A higher frequency would increase the shift and worsen aliasing; power Doppler does not measure velocity.",
+      "ref": "s12-2-7-4"
+    },
+    {
+      "id": "PHY27-017",
+      "kind": "calculation",
+      "topic": "Nyquist Limit",
+      "stem": "Pulsed Doppler at 3 MHz uses a PRF of 6 kHz with the beam aligned to flow (θ = 0°). What is the highest velocity measurable without aliasing?",
+      "options": [
+        "0.39 m/s",
+        "0.77 m/s",
+        "1.54 m/s",
+        "3.08 m/s"
+      ],
+      "answer": 1,
+      "explain": "The Nyquist limit is PRF/2 = 3 kHz. v max = c × PRF/(4 f0 cos θ) = 1540 × 6,000/(4 × 3,000,000) = 0.77 m/s. Using the full PRF instead of PRF/2 gives 1.54 m/s.",
+      "ref": "s12-2-7-5"
+    },
+    {
+      "id": "PHY27-018",
+      "kind": "pitfall",
+      "topic": "Aliasing",
+      "stem": "Spectral Doppler of a stenotic internal carotid artery shows aliasing. Which adjustment makes the aliasing worse?",
+      "options": [
+        "Raising the velocity scale (PRF)",
+        "Moving the baseline down",
+        "Changing to a higher Doppler transmit frequency",
+        "Switching to a lower-frequency transducer"
+      ],
+      "answer": 2,
+      "explain": "The Doppler shift is proportional to transmit frequency, so a higher frequency produces larger shifts that exceed PRF/2 more easily. Raising the scale, shifting the baseline and lowering the frequency all reduce or hide aliasing.",
+      "ref": "s12-2-7-5"
+    },
+    {
+      "id": "PHY27-019",
+      "kind": "scenario",
+      "topic": "Duplex Scanning",
+      "stem": "During duplex scanning of a deep vessel the spectral trace aliases. The sonographer freezes the B-mode image while the spectrum keeps running. Why can this help?",
+      "options": [
+        "It gives Doppler all the transmit time, so the PRF and Nyquist limit rise",
+        "It lowers the transmitted frequency",
+        "It switches off the wall filter",
+        "It reduces the insonation angle"
+      ],
+      "answer": 0,
+      "explain": "In duplex mode B-mode and Doppler share transmit time, which lowers the PRF available to Doppler. Freezing the image restores the full PRF, raising the Nyquist limit. It changes neither frequency, wall filter nor angle.",
+      "ref": "s12-2-7-6"
+    },
+    {
+      "id": "PHY27-020",
+      "kind": "scenario",
+      "topic": "Color Doppler",
+      "stem": "In a straight segment of the common carotid artery, color in the center of the lumen changes abruptly from the brightest red shade to the brightest blue shade with no black boundary between them. What is the most likely explanation?",
+      "options": [
+        "True flow reversal at that point",
+        "Aliasing because the mean velocity exceeds the Nyquist limit",
+        "Flow perpendicular to the beam",
+        "Excessive wall filter"
+      ],
+      "answer": 1,
+      "explain": "Aliasing wraps the highest velocities in one direction to the highest in the other, so bright red meets bright blue directly. True reversal passes through zero velocity, shown as a black band. Flow at 90° gives no color rather than a color change.",
+      "ref": "s12-2-7-7"
+    },
+    {
+      "id": "PHY27-021",
+      "kind": "scenario",
+      "topic": "Power Doppler",
+      "stem": "For suspected testicular torsion with very slow intratesticular flow, power Doppler is selected. Which property explains its advantage?",
+      "options": [
+        "It shows the mean velocity and flow direction in each pixel",
+        "It maps signal strength, so it detects slow flow without aliasing",
+        "It is immune to flash artifact from patient and tissue motion",
+        "It has the highest frame rate of all the Doppler modes"
+      ],
+      "answer": 1,
+      "explain": "Power Doppler displays the strength of the Doppler signal rather than its frequency, so it does not alias, depends little on angle and detects slow, small-volume flow. It usually shows no direction, is prone to flash artifact and is slowed by frame averaging.",
+      "ref": "s12-2-7-8"
+    },
+    {
+      "id": "PHY27-022",
+      "kind": "scenario",
+      "topic": "Compound Imaging",
+      "stem": "An echogenic focus in the gallbladder shows no definite posterior shadow. Which change is most likely to reveal a shadow if it is a stone?",
+      "options": [
+        "Turn spatial compounding off",
+        "Turn tissue harmonic imaging off",
+        "Move the focal zone well deep to the echogenic focus",
+        "Widen the dynamic range"
+      ],
+      "answer": 0,
+      "explain": "Spatial compounding averages beams from several angles, which fills in shadows behind small stones; turning it off restores the shadow. Harmonics sharpen shadows, so turning them off would hurt, and the focal zone should be placed at the stone, not deep to it, so the beam is narrower than the stone. Widening the dynamic range softens contrast and does not create a shadow.",
+      "ref": "s12-2-8-1"
+    },
+    {
+      "id": "PHY27-023",
+      "kind": "concept",
+      "topic": "Harmonic Imaging",
+      "stem": "Compared with fundamental imaging at the same transmit frequency, tissue harmonic imaging:",
+      "options": [
+        "Improves penetration in a fatty liver because the harmonic is lower in frequency",
+        "Weakens acoustic shadowing behind stones",
+        "Doubles frame rate because two pulses are fired per line",
+        "Reduces reverberation and side-lobe artifacts but costs penetration"
+      ],
+      "answer": 3,
+      "explain": "Harmonics are generated beyond the body wall and mostly by the strong main lobe, so reverberation and side-lobe clutter fall and cysts clear. The harmonic is at twice the frequency and is weak, so penetration suffers. Shadows become sharper, and pulse inversion halves rather than doubles frame rate.",
+      "ref": "s12-2-8-2"
+    },
+    {
+      "id": "PHY27-024",
+      "kind": "calculation",
+      "topic": "Elastography",
+      "stem": "Two-dimensional shear-wave elastography of the liver measures a shear-wave speed of 2.0 m/s. Assuming tissue density of 1000 kg/m³, what is the approximate Young's modulus?",
+      "options": [
+        "4 kPa",
+        "6 kPa",
+        "12 kPa",
+        "36 kPa"
+      ],
+      "answer": 2,
+      "explain": "E = 3ρc² ≈ 3 × 2.0² = 12 kPa. Under the SRU rule of four this lies in the 9–13 kPa range that suggests compensated advanced chronic liver disease. Forgetting to square the speed gives 6 kPa; squaring 3 × 2 gives 36 kPa.",
+      "ref": "s12-2-8-5"
+    }
+  ]
+}

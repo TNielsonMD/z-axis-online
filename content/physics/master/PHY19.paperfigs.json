@@ -1,0 +1,5 @@
+[
+  { "file": "PHY19-p1", "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf", "page": 6, "figure": "Figure 7", "panels": "a and b", "crop": [0.105, 0.060, 0.885, 0.326], "note": "wire mesh imaged on an image intensifier (pincushion distortion, vignetting) and on a flat panel" },
+  { "file": "PHY19-p2", "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf", "page": 8, "figure": "Figure 10", "panels": "a and b", "crop": [0.330, 0.060, 0.884, 0.354], "note": "coronary angiogram: veiling glare on II + TV versus flat panel" },
+  { "file": "PHY19-p3", "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf", "page": 8, "figure": "Figure 11", "panels": "all", "crop": [0.508, 0.396, 0.893, 0.600], "note": "one detector element: photodiode area versus switching transistor and lines (fill factor)" }
+]

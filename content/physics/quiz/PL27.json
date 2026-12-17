@@ -1,0 +1,215 @@
+{
+ "slot": "PL27",
+ "questions": [
+  {
+   "id": "PHY13-001",
+   "kind": "scenario",
+   "topic": "Area surveys",
+   "stem": "A technologist has just cleaned up a small spill of Tc-99m MDP on the injection-room floor. Which plan correctly checks that the cleanup worked?",
+   "options": [
+    "Scan the floor with an ionization chamber; count floor wipes with a GM meter",
+    "Scan the floor with a GM pancake probe; count floor wipes in a well counter",
+    "Scan the floor with the dose calibrator; count floor wipes with an ion chamber",
+    "Scan the floor with a well counter; count floor wipes with the dose calibrator"
+   ],
+   "answer": 1,
+   "explain": "The GM meter with a pancake probe is the most sensitive hand-held instrument, so it finds remaining spots; removable activity is then confirmed by counting wipes in the sodium iodide well counter. An ionization chamber is accurate for dose rate but too insensitive to find small spots. The dose calibrator and well counter are bench instruments, not floor survey tools.",
+   "ref": "s7-9-1-area"
+  },
+  {
+   "id": "PHY13-002",
+   "kind": "calculation",
+   "topic": "Wipe test",
+   "stem": "A weekly wipe of 100 cm² of a bench used for I-131 gives 1,200 cpm net in a well counter with 40% efficiency for I-131. The restricted-area action level for I-131 is 2,000 dpm/100 cm². What is the result?",
+   "options": [
+    "480 dpm/100 cm²; below the action level, no action",
+    "1,200 dpm/100 cm²; below the action level, no action",
+    "3,000 dpm/100 cm²; below the 20,000 level, no action",
+    "3,000 dpm/100 cm²; above the action level, clean and re-wipe"
+   ],
+   "answer": 3,
+   "explain": "Activity in dpm is counts per minute divided by efficiency: 1,200 ÷ 0.4 = 3,000 dpm per 100 cm², above the 2,000 dpm trigger for I-131. Multiplying instead of dividing gives 480. The 20,000 dpm level applies to low-hazard nuclides such as Tc-99m, not to I-131.",
+   "ref": "s7-9-1-wipe"
+  },
+  {
+   "id": "PHY13-003",
+   "kind": "regulation",
+   "topic": "Sealed-source leak test",
+   "stem": "A department keeps a 10 mCi Co-57 flood source in use. How often must it be leak tested, and at what removable activity must it be withdrawn from use?",
+   "options": [
+    "Every 6 months; 185 Bq (0.005 µCi)",
+    "Every 12 months; 185 Bq (0.005 µCi)",
+    "Every 6 months; 3.7 MBq (100 µCi)",
+    "Every 3 months; 37 kBq (1 µCi)"
+   ],
+   "answer": 0,
+   "explain": "Part 35 requires leak tests at intervals of no more than 6 months, with a method that can detect 185 Bq, and a source with 185 Bq or more of removable activity is withdrawn and reported within 5 days. 3.7 MBq (100 µCi) is the size below which beta–gamma sources are exempt from testing, not the action level.",
+   "ref": "s7-9-1-wipe"
+  },
+  {
+   "id": "PHY13-004",
+   "kind": "scenario",
+   "topic": "Spills",
+   "stem": "A vial containing 3 mCi (111 MBq) of I-131 sodium iodide breaks on the hot-lab floor. What is the correct first response?",
+   "options": [
+    "Treat it as minor: cover it, clean from the edge inward and wipe",
+    "Let it decay in place overnight, then survey the floor",
+    "Treat it as major: clear the room, cover the spill, call the RSO",
+    "Flush the liquid to the sanitary sewer through the hot-lab sink"
+   ],
+   "answer": 2,
+   "explain": "For I-131 the model procedures set the major-spill threshold at 1 mCi, so 3 mCi is a major spill: evacuate, cover without cleaning, confine contaminated people and notify the RSO at once. Cleaning it yourself is the minor-spill procedure. An 8-day nuclide cannot simply be left to decay overnight, and washing a spill down the sink is not a cleanup method.",
+   "ref": "s7-9-1-spills"
+  },
+  {
+   "id": "PHY13-005",
+   "kind": "scenario",
+   "topic": "Package receipt",
+   "stem": "A Yellow-II package of radiopharmaceuticals is delivered to the department at 7 pm, after normal working hours. By when must it be monitored?",
+   "options": [
+    "Within 3 hours of delivery, even after hours",
+    "Within 3 hours of the start of the next working day",
+    "Within 24 hours of delivery",
+    "Before its contents are first used on a patient"
+   ],
+   "answer": 1,
+   "explain": "10 CFR 20.1906 requires monitoring of labeled packages within 3 hours of receipt during working hours, or within 3 hours of the beginning of the next working day if the package arrives after hours. A 24-hour window and 'before first use' are not the rule.",
+   "ref": "s7-9-2"
+  },
+  {
+   "id": "PHY13-006",
+   "kind": "concept",
+   "topic": "Decay-in-storage",
+   "stem": "A department is clearing out old radioactive items. Under current NRC rules, which one may be held for decay-in-storage and then discarded as ordinary waste?",
+   "options": [
+    "A Co-57 flood source (half-life 272 days)",
+    "A Ge-68 PET phantom (half-life 271 days)",
+    "A Gd-153 line source (half-life 240 days)",
+    "In-111 syringes and vials (half-life 2.8 days)"
+   ],
+   "answer": 3,
+   "explain": "Decay-in-storage is allowed only for material with a physical half-life of 120 days or less, so the 2.8-day In-111 waste qualifies. Co-57, Ge-68 and Gd-153 all exceed 120 days and go back to the vendor or another authorized recipient, however long they are stored. The 2026 proposal to raise the limit to 275 days is not in force.",
+   "ref": "s7-9-4"
+  },
+  {
+   "id": "PHY13-007",
+   "kind": "pitfall",
+   "topic": "Decay-in-storage release",
+   "stem": "A bag of I-131 waste has been stored for 90 days. What determines whether it may now be discarded as ordinary waste?",
+   "options": [
+    "A surface survey with no shielding reads background",
+    "More than 10 half-lives have passed, so no survey is required",
+    "The RSO signs a statement that 90 days exceeds 10 half-lives",
+    "A wipe of the outside of the bag reads below 2,000 dpm/100 cm²"
+   ],
+   "answer": 0,
+   "explain": "Under 35.92 the release test is a survey on the most sensitive scale with no interposed shielding that cannot distinguish the waste from background, after which labels are removed. Ten half-lives is only a planning figure; elapsed time alone is not the criterion. A wipe of the outside tells you about surface contamination, not the activity inside.",
+   "ref": "s7-9-4"
+  },
+  {
+   "id": "PHY13-008",
+   "kind": "regulation",
+   "topic": "Written directive",
+   "stem": "Which administration requires a written directive signed by an authorized user before it is given?",
+   "options": [
+    "10 µCi of I-131 sodium iodide for a thyroid uptake",
+    "5 mCi of I-123 sodium iodide for thyroid imaging",
+    "2 mCi of I-131 sodium iodide for a whole-body scan",
+    "25 mCi of Tc-99m MDP for a bone scan"
+   ],
+   "answer": 2,
+   "explain": "A written directive is required for any therapeutic dosage and for I-131 sodium iodide above 1.11 MBq (30 µCi), so a 2 mCi diagnostic whole-body scan needs one. A 10 µCi uptake dose is below the threshold, and I-123 and Tc-99m imaging studies never need one.",
+   "ref": "s7-9-5-therapeutic"
+  },
+  {
+   "id": "PHY13-009",
+   "kind": "numbers",
+   "topic": "Diagnostic authorized user",
+   "stem": "Under the 10 CFR 35.290 alternate pathway, a physician seeking authorization for imaging and localization studies needs how much training and experience?",
+   "options": [
+    "60 hours, including 8 hours of classroom and laboratory work",
+    "700 hours, including 80 hours of classroom and laboratory work",
+    "700 hours, including 200 hours of classroom and laboratory work",
+    "200 hours of classroom work plus 1 year of supervised experience"
+   ],
+   "answer": 1,
+   "explain": "35.290 requires 700 hours including at least 80 hours of classroom and laboratory training, plus supervised work experience and a preceptor attestation. 60/8 hours is 35.190 (uptake studies), 700/200 hours is the 35.390 therapy route, and 200 hours plus a year describes the RSO route.",
+   "ref": "s7-9-5-diagnostic"
+  },
+  {
+   "id": "PHY13-010",
+   "kind": "scenario",
+   "topic": "Authorized user pathway",
+   "stem": "A radiology resident finishing training in 2026 wants to be listed as an authorized user for diagnostic nuclear medicine. Which statement is correct?",
+   "options": [
+    "Passing the ABR Certifying Exam automatically makes her an AU",
+    "Her ABR certificate will carry an AU-eligible designation",
+    "She must complete a nuclear medicine fellowship before applying",
+    "She applies by the alternate pathway with documented hours and a preceptor attestation"
+   ],
+   "answer": 3,
+   "explain": "The ABR stopped issuing AU-eligible certificates after 31 December 2023, and the NRC does not recognize later ABR certificates for Part 35. Residents now qualify through the alternate pathway: documented training and experience plus a written attestation from a preceptor AU or program director. A fellowship is not required.",
+   "ref": "s7-9-5-diagnostic"
+  },
+  {
+   "id": "PHY13-011",
+   "kind": "concept",
+   "topic": "Radiation Safety Officer",
+   "stem": "Which statement about the Radiation Safety Officer of a medical licensee is correct?",
+   "options": [
+    "The RSO may delegate tasks to an Associate RSO but keeps responsibility for the program",
+    "The RSO may transfer full responsibility for the program to an Associate RSO",
+    "The RSO must be an authorized user physician on the same license",
+    "The RSO advises management but cannot stop an unsafe procedure"
+   ],
+   "answer": 0,
+   "explain": "Part 35 lets the RSO assign duties to Associate RSOs but not the responsibility for the radiation protection program. The licensee must give the RSO authority to stop unsafe operations. The RSO may be a physicist or health physicist; being an authorized user is not required.",
+   "ref": "s7-9-5-rso"
+  },
+  {
+   "id": "PHY13-012",
+   "kind": "scenario",
+   "topic": "Medical events",
+   "stem": "Which of these errors is a reportable NRC medical event?",
+   "options": [
+    "A patient prescribed 25 mCi of Tc-99m MDP receives 35 mCi",
+    "The wrong patient receives 10 mCi of F-18 FDG",
+    "A patient prescribed 100 mCi of I-131 for ablation receives 150 mCi",
+    "A patient prescribed 0.5 mCi of In-111 leukocytes receives 0.6 mCi"
+   ],
+   "answer": 2,
+   "explain": "A medical event needs both an error and a dose difference above 50 mSv effective or 0.5 Sv to an organ. The I-131 error is 50% over prescription, and 50 extra mCi of I-131 gives organ doses far above 0.5 Sv. The Tc-99m, FDG and In-111 errors meet the error test but add only a few millisieverts.",
+   "ref": "s7-9-6-reportable"
+  },
+  {
+   "id": "PHY13-013",
+   "kind": "calculation",
+   "topic": "Medical event dose test",
+   "stem": "A patient prescribed 370 MBq (10 mCi) of Tc-99m sestamibi receives 1,480 MBq (40 mCi). Sestamibi gives about 0.009 mSv per MBq. What is the extra effective dose, and is this a medical event?",
+   "options": [
+    "About 1 mSv; not a medical event",
+    "About 10 mSv; not a medical event, because it is below 50 mSv",
+    "About 10 mSv; a medical event, because the dosage is 300% too high",
+    "About 100 mSv; a medical event, because it exceeds 50 mSv"
+   ],
+   "answer": 1,
+   "explain": "Extra activity is 1,480 − 370 = 1,110 MBq; 1,110 × 0.009 ≈ 10 mSv. The dosage error exceeds 20%, but the dose difference is below the 50 mSv effective threshold, so both conditions are not met and it is not a medical event. It is still investigated locally.",
+   "ref": "s7-9-6-reportable"
+  },
+  {
+   "id": "PHY13-014",
+   "kind": "regulation",
+   "topic": "Medical event reporting",
+   "stem": "A medical event with I-131 is discovered on a Tuesday morning. Which set of notifications meets the NRC rule?",
+   "options": [
+    "NRC by phone by Friday; written report in 30 days; patient within 1 week",
+    "Joint Commission by Wednesday; NRC report in 45 days; patient not told",
+    "Written NRC report in 24 hours; no phone call; patient within 15 days",
+    "NRC by phone by Wednesday; written report in 15 days; patient within 24 hours"
+   ],
+   "answer": 3,
+   "explain": "10 CFR 35.3045 requires a telephone report to the NRC Operations Center (or Agreement State) no later than the next calendar day, a written report within 15 days, and notification of the referring physician and the patient within 24 hours. The other options stretch or swap the deadlines. NRC medical events are not Joint Commission reports, and the patient is told unless the referring physician judges it harmful.",
+   "ref": "s7-9-6-report"
+  }
+ ]
+}

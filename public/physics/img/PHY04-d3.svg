@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" width="860" height="540" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<!-- housing -->
+<rect x="40" y="70" width="780" height="310" rx="24" fill="#fef3c7" stroke="#374151" stroke-width="2.5"/>
+<rect x="50" y="80" width="760" height="290" rx="18" fill="none" stroke="#374151" stroke-width="1.5" stroke-dasharray="6 4"/>
+<!-- envelope -->
+<rect x="100" y="115" width="640" height="220" rx="90" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<!-- window -->
+<line x1="470" y1="335" x2="540" y2="335" stroke="#ffffff" stroke-width="4"/>
+<line x1="470" y1="335" x2="540" y2="335" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
+<!-- port in housing -->
+<rect x="462" y="366" width="86" height="18" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<!-- cathode stem -->
+<rect x="100" y="279" width="100" height="10" fill="#9ca3af" stroke="#374151" stroke-width="1.5"/>
+<!-- focusing cup (U opening to the right) -->
+<path d="M240,260 L200,260 L200,308 L240,308 L240,298 L212,298 L212,270 L240,270 Z" fill="#d1d5db" stroke="#374151" stroke-width="2"/>
+<!-- filament coil -->
+<path d="M216,274 l6,6 l-6,6 l6,6 l-6,6" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<!-- electron beam -->
+<path d="M244,284 L490,296" stroke="#7c3aed" stroke-width="2.5" fill="none"/>
+<path d="M244,278 L490,294" stroke="#7c3aed" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M244,290 L490,298" stroke="#7c3aed" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<polygon points="490,296 478,290 479,302" fill="#7c3aed"/>
+<!-- anode disk (side view, bevelled rim facing the cathode) -->
+<polygon points="498,128 532,128 532,322 498,322 518,262 518,188" fill="#d1d5db" stroke="#374151" stroke-width="2"/>
+<polygon points="498,322 518,262 523,262 503,322" fill="#4b5563"/>
+<polygon points="498,128 518,188 523,188 503,128" fill="#4b5563"/>
+<!-- stem and rotor -->
+<rect x="532" y="215" width="60" height="20" fill="#9ca3af" stroke="#374151" stroke-width="1.5"/>
+<rect x="592" y="180" width="110" height="90" rx="6" fill="#fde68a" stroke="#374151" stroke-width="2"/>
+<circle cx="610" cy="225" r="7" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<circle cx="684" cy="225" r="7" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<rect x="702" y="219" width="58" height="12" fill="#9ca3af" stroke="#374151" stroke-width="1.5"/>
+<!-- stator windings outside envelope -->
+<rect x="596" y="93" width="102" height="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="596" y="339" width="102" height="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<!-- useful beam -->
+<polygon points="507,300 455,520 560,520" fill="#dbeafe" fill-opacity="0.7" stroke="none"/>
+<line x1="507" y1="300" x2="455" y2="520" stroke="#2563eb" stroke-width="2"/>
+<line x1="507" y1="300" x2="560" y2="520" stroke="#2563eb" stroke-width="2"/>
+<!-- off-focus -->
+<path d="M507,298 Q470,250 505,170" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="3 3"/>
+<polygon points="505,170 497,180 509,182" fill="#7c3aed"/>
+<line x1="505" y1="170" x2="440" y2="520" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5"/>
+<!-- focal spot -->
+<circle cx="507" cy="298" r="5" fill="#dc2626"/>
+<!-- labels -->
+<g font-size="14" fill="#1f2937">
+<text x="50" y="40">Housing: oil for cooling and insulation; lead lining limits leakage</text>
+<line x1="60" y1="46" x2="60" y2="72" stroke="#374151" stroke-width="1.5"/>
+<text x="132" y="250" font-weight="700" font-size="15">Cathode (−)</text>
+<text x="542" y="152" font-weight="700" font-size="15">Anode (+)</text>
+<text x="805" y="62" text-anchor="end">Tungsten-rhenium track on a spinning disk</text>
+<line x1="560" y1="68" x2="520" y2="130" stroke="#374151" stroke-width="1.5"/>
+<text x="62" y="412">Filament: heated by</text>
+<text x="62" y="430">the filament current;</text>
+<text x="62" y="448">boils off electrons</text>
+<line x1="150" y1="398" x2="216" y2="292" stroke="#374151" stroke-width="1.5"/>
+<text x="262" y="412">Focusing cup: negative;</text>
+<text x="262" y="430">squeezes the electrons</text>
+<text x="262" y="448">onto the focal spot</text>
+<line x1="300" y1="398" x2="240" y2="308" stroke="#374151" stroke-width="1.5"/>
+<text x="225" y="226" fill="#7c3aed" font-weight="600">Electron beam (tube current, mA)</text>
+<text x="225" y="244" fill="#7c3aed" font-weight="600">accelerated across the kV</text>
+<text x="770" y="160" text-anchor="end">Rotor</text>
+<line x1="720" y1="166" x2="690" y2="186" stroke="#374151" stroke-width="1.5"/>
+<text x="640" y="304" text-anchor="middle">Bearings</text>
+<line x1="655" y1="289" x2="680" y2="232" stroke="#374151" stroke-width="1.5"/>
+<text x="805" y="404" text-anchor="end">Stator coils outside</text>
+<text x="805" y="422" text-anchor="end">the vacuum drive the rotor</text>
+<line x1="740" y1="392" x2="690" y2="358" stroke="#374151" stroke-width="1.5"/>
+<text x="150" y="160" fill="#2563eb">Envelope (glass or metal): vacuum</text>
+<text x="370" y="318" font-weight="600" fill="#dc2626">Focal spot</text>
+<text x="580" y="508" font-weight="600" fill="#2563eb">Useful beam through the window</text>
+<text x="432" y="508" text-anchor="end" font-weight="600" fill="#d97706">Off-focus radiation</text>
+</g>
+</svg>

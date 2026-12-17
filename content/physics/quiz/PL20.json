@@ -1,0 +1,170 @@
+{
+ "slot": "PL20",
+ "questions": [
+  {
+   "id": "PHY09-014",
+   "kind": "scenario",
+   "topic": "Whole-body versus partial-body exposure",
+   "stem": "An interventional patient recovers fully from a 5 Gy peak skin dose to one field on the back, while a worker with a 5 Gy acute whole-body dose is at serious risk of death. What best explains the difference?",
+   "options": [
+    "The fluoroscopic x-rays have a lower RBE than the worker's gamma rays",
+    "Peak skin dose is always overestimated",
+    "The worker's dose was high LET",
+    "Partial exposure spares most of the marrow and gut, which repopulate the damaged regions"
+   ],
+   "answer": 3,
+   "explain": "A whole-body dose of 5 Gy exceeds the untreated LD50/60 because it hits all marrow and gut at once; with a localized field, unirradiated marrow and gut remain to restore function. X-rays and gamma rays are both low LET with an RBE of about 1, and nothing suggests the worker's dose was high LET or that the skin dose was overestimated.",
+   "ref": "s6-4-2"
+  },
+  {
+   "id": "PHY09-015",
+   "kind": "calculation",
+   "topic": "Age dependence of breast risk",
+   "stem": "Using an EPA estimate of 454 excess breast cancers per 10,000 women per gray of breast dose for exposure at age 20, what is the estimated excess risk for a 20-year-old whose breasts receive 20 mGy?",
+   "options": [
+    "About 1 in 110",
+    "About 1 in 1,100",
+    "About 1 in 11,000",
+    "About 1 in 22,000"
+   ],
+   "answer": 1,
+   "explain": "Risk = 454 × 0.02 Gy ÷ 10,000 ≈ 9 per 10,000, about 1 in 1,100. The other options come from misplacing a decimal in the dose (20 mGy = 0.02 Gy) or in the denominator.",
+   "ref": "s6-4-3"
+  },
+  {
+   "id": "PHY09-016",
+   "kind": "scenario",
+   "topic": "Age and sex",
+   "stem": "The same chest CT protocol, giving similar organ doses, is performed on four patients. Who has the highest estimated lifetime cancer risk from it?",
+   "options": [
+    "A 45-year-old woman",
+    "A 15-year-old boy",
+    "A 15-year-old girl",
+    "A 70-year-old man"
+   ],
+   "answer": 2,
+   "explain": "Risk per unit dose is highest in the young and is higher in females at every age, largely from breast, lung and thyroid. The 15-year-old girl therefore ranks highest; the 70-year-old man has the lowest risk.",
+   "ref": "s6-4-3"
+  },
+  {
+   "id": "PHY09-017",
+   "kind": "scenario",
+   "topic": "Neurovascular syndrome",
+   "stem": "After a criticality accident, a worker vomits within minutes and within hours becomes confused and hypotensive. What is the most likely whole-body dose and outcome?",
+   "options": [
+    "Above about 50 Gy; death within about 3 days despite treatment",
+    "About 3 Gy; recovery likely with supportive care",
+    "About 8 Gy; death from marrow failure after 1–2 months",
+    "About 1 Gy; mild lymphopenia only"
+   ],
+   "answer": 0,
+   "explain": "Vomiting within minutes followed by neurologic signs and hypotension is the cardiovascular/CNS syndrome, above about 50 Gy, with a latent stage of hours and death within about 3 days. Lower doses produce a later prodrome and a latent period of days to weeks.",
+   "ref": "s6-5-1"
+  },
+  {
+   "id": "PHY09-018",
+   "kind": "scenario",
+   "topic": "Hematopoietic syndrome",
+   "stem": "A worker receives an estimated 3 Gy acute whole-body dose. Which course is most likely?",
+   "options": [
+    "Death from gut failure within 2 weeks",
+    "No symptoms and normal blood counts",
+    "Immediate collapse and death within days",
+    "Nausea in the first day, a symptom-free interval of weeks, then infection and bleeding as counts fall; survival improved by supportive care"
+   ],
+   "answer": 3,
+   "explain": "3 Gy causes the hematopoietic syndrome: prodrome within hours to 2 days, latent stage of 1–6 weeks, then infection and hemorrhage. Supportive care raises the LD50/60 from about 3–4 Gy to about 6–7 Gy. Gut and neurovascular syndromes need about 10 and 50 Gy.",
+   "ref": "s6-5-1"
+  },
+  {
+   "id": "PHY09-019",
+   "kind": "numbers",
+   "topic": "LD50/60",
+   "stem": "With antibiotics, transfusions and other supportive care, approximately what acute whole-body dose kills half of exposed adults within 60 days?",
+   "options": [
+    "About 1 Gy",
+    "About 6–7 Gy",
+    "About 15 Gy",
+    "About 50 Gy"
+   ],
+   "answer": 1,
+   "explain": "LD50/60 is about 3–4 Gy without treatment and rises to about 6–7 Gy with supportive care (ICRP 118). About 10 Gy kills nearly everyone, and 50 Gy is the neurovascular range.",
+   "ref": "s6-5-1-5"
+  },
+  {
+   "id": "PHY09-020",
+   "kind": "scenario",
+   "topic": "Monitoring after exposure",
+   "stem": "A patient arrives 2 hours after a possible high-dose exposure. Which test, repeated every few hours over the first day, gives the most useful early dose estimate?",
+   "options": [
+    "Serum creatinine",
+    "Platelet count",
+    "Absolute lymphocyte count",
+    "Hemoglobin"
+   ],
+   "answer": 2,
+   "explain": "Lymphocytes are the most sensitive cells and fall within hours at a rate that rises with dose; CDC advises counts every 2–3 hours for the first 8–12 hours. Platelets and hemoglobin fall over days to weeks, and creatinine is not a dose indicator.",
+   "ref": "s6-5-1-6"
+  },
+  {
+   "id": "PHY09-021",
+   "kind": "calculation",
+   "topic": "Fluoroscopic skin dose",
+   "stem": "During a long hepatic embolization, the skin entrance dose rate is 0.05 Gy/min and the beam stays on the same skin site for 70 minutes. What is the most appropriate expectation and action?",
+   "options": [
+    "About 3.5 Gy: transient erythema and temporary hair loss at about 3 weeks are possible; document and arrange follow-up",
+    "About 0.35 Gy: no effect expected and no follow-up needed",
+    "About 3.5 Gy: moist desquamation is likely within days",
+    "About 35 Gy: necrosis is certain and surgery should be planned now"
+   ],
+   "answer": 0,
+   "explain": "0.05 Gy/min × 70 min = 3.5 Gy. That lies in the 2–5 Gy band (transient erythema, temporary epilation with recovery) and exceeds the 3 Gy peak-skin-dose level that triggers follow-up. Moist desquamation needs about 15–18 Gy.",
+   "ref": "s6-5-2"
+  },
+  {
+   "id": "PHY09-022",
+   "kind": "scenario",
+   "topic": "CT perfusion overexposure",
+   "stem": "Three weeks after a CT brain perfusion study, a patient notices a band of hair loss around the head. What is the minimum scalp dose this implies?",
+   "options": [
+    "About 0.1 Gy",
+    "About 0.5 Gy",
+    "About 1 Gy",
+    "About 3 Gy"
+   ],
+   "answer": 3,
+   "explain": "Temporary epilation has a threshold of about 3 Gy and appears at about 3 weeks. A properly performed perfusion study gives far less, which is how the 2009 perfusion overdoses were discovered. 0.5 Gy is the lens threshold, not the epilation threshold.",
+   "ref": "s6-5-2"
+  },
+  {
+   "id": "PHY09-023",
+   "kind": "regulation",
+   "topic": "Lens dose limits",
+   "stem": "An interventional cardiologist's badge data indicate a lens dose of about 40 mSv per year, every year. How does this compare with current limits and recommendations?",
+   "options": [
+    "It exceeds the NRC limit",
+    "It is within the NRC and NCRP values but above the ICRP recommendation of 20 mSv a year averaged over 5 years",
+    "It is within all three sets of values",
+    "It exceeds the NCRP recommendation but not the ICRP one"
+   ],
+   "answer": 1,
+   "explain": "The NRC limit is 150 mSv a year and NCRP recommends 50 mGy a year, so 40 mSv complies with both. ICRP recommends 20 mSv a year averaged over 5 years, so a sustained 40 mSv a year exceeds it.",
+   "ref": "s6-5-3"
+  },
+  {
+   "id": "PHY09-024",
+   "kind": "scenario",
+   "topic": "Testicular effects",
+   "stem": "A 30-year-old man receives an estimated acute testicular dose of 0.5 Gy in an accident. What is the expected effect?",
+   "options": [
+    "A temporary fall in sperm count after some weeks, with recovery over months",
+    "Immediate permanent sterility",
+    "Loss of testosterone production and libido",
+    "No effect, because the threshold is 6 Gy"
+   ],
+   "answer": 0,
+   "explain": "About 0.1–0.15 Gy causes a temporary fall in sperm count; mature sperm are resistant, so the drop follows after weeks, and counts recover over months. Permanent sterility needs about 6 Gy, and Leydig cells are resistant, so hormones are preserved.",
+   "ref": "s6-5-4"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+  "slot": "NR08",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 24-year-old woman has a 10-day partial myelitis with leg numbness. Spinal cord MRI is normal, and brain MRI shows only the single lesion seen on this axial FLAIR image, in the left peritrigonal white matter. Nothing enhances, AQP4 and MOG antibodies are negative, and CSF shows oligoclonal bands. How should she be classified under the 2017 McDonald criteria?",
+      "image": {
+        "src": "6031991/jcn-14-387-g003.webp",
+        "crop": [
+          0,
+          0,
+          0.33,
+          0.495
+        ],
+        "alt": "Axial FLAIR MRI of the brain"
+      },
+      "options": [
+        "Clinically isolated syndrome, dissemination in space not met",
+        "Multiple sclerosis, oligoclonal bands substitute for dissemination in space",
+        "Multiple sclerosis, dissemination in space and time both met",
+        "Neuromyelitis optica spectrum disorder",
+        "Radiologically isolated syndrome"
+      ],
+      "answer": 0,
+      "explain": "She has a lesion in only one of the four typical areas (periventricular), so dissemination in space is not shown. Oligoclonal bands can substitute only for dissemination in time, never for dissemination in space, so she remains a clinically isolated syndrome despite positive CSF. Follow-up MRI is needed to look for new lesions in other typical areas.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 30-year-old woman with a first demyelinating event has MRI lesions in several locations. Under the 2017 McDonald criteria, which lesion location counts toward dissemination in space?",
+      "options": [
+        "Cortical",
+        "Hypothalamus",
+        "Basal ganglia",
+        "Thalamus",
+        "Deep white matter not touching the ventricles or cortex"
+      ],
+      "answer": 0,
+      "explain": "The four areas for dissemination in space are periventricular, cortical or juxtacortical, infratentorial and spinal cord, and the 2017 revision added cortical lesions to juxtacortical ones. Deep gray matter structures and deep white matter lesions that touch neither the ventricles nor the cortex do not count, although they may still be compatible with MS.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "What is the minimum MRI requirement for dissemination in space under the 2017 McDonald criteria?",
+      "options": [
+        "One or more T2 lesions in at least 2 of 4 typical areas",
+        "One or more T2 lesions in all 4 typical areas",
+        "Nine or more T2 lesions anywhere in the brain",
+        "Three or more periventricular lesions",
+        "One enhancing lesion in any typical area"
+      ],
+      "answer": 0,
+      "explain": "Dissemination in space requires at least one T2-hyperintense lesion in at least two of the four typical areas: periventricular, cortical/juxtacortical, infratentorial and spinal cord. Lesion counts such as nine T2 lesions or three periventricular lesions belong to older criteria and are not part of the current 2017 rule.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 23-year-old woman has a 1-week sensory level at T5 and paresthesias in both hands. Brain MRI shows non-enhancing T2 lesions in the frontal lobe and centrum semiovale. Spinal MRI shows enhancing lesions at C2 and T1–T2, both explaining her symptoms. CSF shows oligoclonal bands, and AQP4 and MOG antibodies are negative. How do the 2017 criteria treat her enhancing cord lesions?",
+      "options": [
+        "They count toward both dissemination in space and in time",
+        "They are excluded because they are symptomatic",
+        "They count toward dissemination in space only",
+        "They count only if a follow-up MRI shows a new lesion",
+        "They count only if the brain lesions also enhance"
+      ],
+      "answer": 0,
+      "explain": "A key 2017 change is that symptomatic and asymptomatic lesions are treated alike, both for dissemination in space and for dissemination in time. Her enhancing cord lesions plus non-enhancing brain lesions on the same scan therefore show dissemination in time, and the cord plus brain lesions show dissemination in space, allowing a diagnosis of MS at presentation. Under the 2010 criteria the symptomatic lesions would have been excluded and she would have remained a clinically isolated syndrome.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 27-year-old man has left optic neuritis. MRI shows non-enhancing T2 lesions in periventricular, juxtacortical, infratentorial and spinal cord locations. No lesion enhances, and alternative diagnoses have been excluded. Which additional finding allows a diagnosis of MS now under the 2017 criteria?",
+      "options": [
+        "CSF-specific oligoclonal bands",
+        "Delayed visual evoked potentials",
+        "Retinal nerve fiber layer thinning on optical coherence tomography",
+        "Elevated serum anti-MOG antibodies",
+        "An optic nerve lesion on MRI"
+      ],
+      "answer": 0,
+      "explain": "Dissemination in space is clearly met, but with no enhancing lesion, dissemination in time is not shown on this scan. In the 2017 criteria, CSF-specific oligoclonal bands can substitute for dissemination in time, so MS can be diagnosed without waiting for a new lesion or attack. Visual evoked potentials and OCT support optic nerve involvement but are not part of the 2017 criteria for dissemination in space or time, and anti-MOG positivity would point to a different disease.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "On a single baseline MRI in a patient with a clinically isolated syndrome, which finding demonstrates dissemination in time?",
+      "options": [
+        "Simultaneous enhancing and non-enhancing lesions",
+        "Lesions in both the brain and spinal cord",
+        "More than one non-enhancing periventricular lesion",
+        "A lesion in a cortical location",
+        "A T1-hypointense lesion"
+      ],
+      "answer": 0,
+      "explain": "The coexistence of gadolinium-enhancing (active) and non-enhancing lesions on one scan implies lesions of different ages, which shows dissemination in time. Lesions in the brain and spinal cord, or in several brain regions, show dissemination in space, not time. Since 2017 either symptomatic or asymptomatic enhancing lesions can be used.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 31-year-old woman with a brainstem syndrome has non-enhancing T2 lesions in periventricular and infratentorial locations. She declines lumbar puncture, and alternative diagnoses have been excluded. What is the best way to establish dissemination in time?",
+      "options": [
+        "Follow-up MRI showing a new T2 or enhancing lesion",
+        "Repeat the same MRI with a double dose of contrast the next day",
+        "Diffusion-weighted imaging of the brain",
+        "Serum anti-aquaporin-4 antibody testing",
+        "Visual evoked potentials"
+      ],
+      "answer": 0,
+      "explain": "Without enhancing lesions on the baseline scan and without CSF oligoclonal bands, dissemination in time is shown by a new T2-hyperintense or gadolinium-enhancing lesion on a follow-up MRI compared with the baseline, or by a second clinical attack. Aquaporin-4 antibody testing is important to exclude neuromyelitis optica spectrum disorder but does not establish dissemination in time.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A neuroradiologist is protocoling a brain MRI for a patient with a suspected first demyelinating event, aiming to show both dissemination in space and in time on a single examination. Which sequence is essential to show dissemination in time?",
+      "options": [
+        "Gadolinium-enhanced T1-weighted imaging",
+        "Diffusion-weighted imaging",
+        "Susceptibility-weighted imaging",
+        "MR spectroscopy",
+        "Arterial spin labeling perfusion"
+      ],
+      "answer": 0,
+      "explain": "Dissemination in time on a single scan depends on detecting active (gadolinium-enhancing) lesions alongside non-enhancing T2 lesions, so post-contrast T1-weighted imaging is required. T2/FLAIR shows lesion location for dissemination in space but cannot separate new from old lesions. The other sequences are not part of the McDonald criteria.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 28-year-old woman has optic neuritis and an acute myelitis. Before applying the McDonald criteria, which test is most important to exclude a major mimic of MS?",
+      "options": [
+        "Serum anti-aquaporin-4 antibodies",
+        "Serum vitamin B12 level",
+        "CSF oligoclonal bands",
+        "Visual evoked potentials",
+        "Serum angiotensin-converting enzyme"
+      ],
+      "answer": 0,
+      "explain": "The McDonald criteria apply only when there is no better explanation, and neuromyelitis optica spectrum disorder is the key mimic in a patient with optic neuritis and myelitis; anti-aquaporin-4 (and anti-MOG) antibodies should be checked. Uncertainty is greatest in antibody-negative patients. Oligoclonal bands support MS but do not exclude NMOSD and are not the test that rules out the mimic.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 26-year-old woman with a clinically isolated syndrome has several T2 lesions on MRI. Which laboratory finding best predicts conversion to clinically definite MS, independent of the MRI findings?",
+      "options": [
+        "CSF-specific oligoclonal bands",
+        "Elevated CSF white cell count",
+        "Elevated serum anti-MOG antibodies",
+        "Elevated CSF protein",
+        "Positive serum antinuclear antibodies"
+      ],
+      "answer": 0,
+      "explain": "CSF oligoclonal bands are the best biological marker for predicting conversion from a clinically isolated syndrome to MS, independent of MRI, and are associated with a shorter time to conversion; combined with multiple T2 lesions the risk is very high. Anti-MOG antibodies instead suggest MOG antibody-associated disease, a mimic. A high CSF cell count is a red flag for an alternative diagnosis.",
+      "ref": "s11"
+    }
+  ]
+}

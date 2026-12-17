@@ -1,0 +1,95 @@
+<!--title: Frame rate, image processing and spectral Doppler-->
+<section><h2 id="s12-2-5">What the controls do to frame rate</h2>
+<p>Every control in this section acts through the relation from Lesson 59: frame rate × depth × lines × focal zones ≤ 77,000, with depth in cm. <a class="xref" href="#x-phy27-t1">Table 60.1</a> lists the results. The usual question describes a slow image and asks which single change helps most.</p>
+
+<h3 id="s12-2-5-1">Depth</h3>
+<p>Frame rate falls in proportion to depth. Going from 10 to 20 cm halves it, even if the target sits at 6 cm, and the extra depth wastes display area as well. Choose the shallowest depth that includes the structure and a little tissue behind it.</p>
+
+<h3 id="s12-2-5-2">Transmit focal zones</h3>
+<p>Each transmit focal zone needs its own pulse along every line, and the scanner stitches the in-focus segments together. Three zones narrow the beam over a longer range of depths but divide the frame rate by three. Receive focusing is dynamic and costs no frame rate. Place the focus at or just deep to the target. For a suspected stone, put the focus at the stone itself: the beam there becomes narrower than the stone, which sharpens the shadow.</p>
+
+<h3 id="s12-2-5-3">Sector size and line density</h3>
+<p>The number of lines equals the field width divided by the line spacing. Narrowing the sector or lowering the line density raises the frame rate. Lowering the density also coarsens lateral sampling, and this is worst in the far field of sector images, where the lines fan out. For fast-moving targets, keep depth and width tight and use one focal zone.</p>
+<p class="callout"><strong>What they ask.</strong> Compare the size of each change. Going from three transmit focal zones to one triples the frame rate, whereas a small reduction in depth raises it only in proportion. Transducer frequency and receiver gain are not in the frame-rate equation at all.</p>
+
+<figure class="tbl" id="x-phy27-t1"><figcaption><b class="cap-label">Table 60.1.</b> <span class="cap-title">What common controls do to frame rate</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Change</th><th>Frame rate</th><th>What else changes</th></tr></thead>
+<tbody>
+<tr><td>Depth 10 → 20 cm</td><td>Halves</td><td>Larger field; deep structures included</td></tr>
+<tr><td>Transmit focal zones 1 → 3</td><td>Divided by 3</td><td>Narrow beam over more depths</td></tr>
+<tr><td>Sector width or line density halved</td><td>Doubles</td><td>Narrower field or coarser lateral sampling</td></tr>
+<tr><td>Spatial compounding on (N angles)</td><td>Falls (up to N-fold)</td><td>Less speckle; weaker shadows and enhancement</td></tr>
+<tr><td>Pulse-inversion harmonics on</td><td>About halves</td><td>Less clutter; better contrast</td></tr>
+<tr><td>Color box wider or ensemble longer</td><td>Falls</td><td>Better flow coverage or sensitivity</td></tr>
+<tr><td>Parallel receive beamforming</td><td>Multiplies</td><td>Allows real-time 3D and fast Doppler</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h2 id="s12-2-6">Image processing</h2>
+<h3 id="s12-2-6-1">Pre-processing and post-processing</h3>
+<p><strong>Pre-processing</strong> happens before the image is stored: TGC, dynamic range compression, edge enhancement, persistence, compounding, speckle filters and write zoom. These are fixed in the stored frame. <strong>Post-processing</strong> still works on a frozen image or a cine loop: gray maps, read zoom and measurements. The question asks which control still does something after freeze, and the answer is one of those three.</p>
+
+<h3 id="s12-2-6-2">Noise and speckle reduction</h3>
+<p><strong>Electronic noise</strong> appears at depth, where the echoes are weak. The depth at which it emerges with the controls optimized defines penetration. <strong>Speckle</strong> is an interference pattern from unresolved scatterers (Lesson 56). Its texture reflects the beam rather than the microanatomy, and it hides subtle low-contrast lesions.</p>
+<p>Speckle falls when independent speckle patterns are averaged: combining N uncorrelated looks improves the speckle signal-to-noise ratio by about √N. The tools are spatial compounding (Lesson 61), <strong>frequency compounding</strong>, adaptive filters, persistence and harmonic imaging. Frequency compounding averages sub-bands of the received bandwidth, at some cost in axial resolution. Adaptive filters smooth uniform regions while preserving edges, and many are now based on deep learning.</p>
+
+<h3 id="s12-2-6-3">Distance, area and volume measurements</h3>
+<p>Calipers convert echo time to distance at 1540 m/s. If the real speed differs, axial distances are wrong. Fat carries sound at about 1450 m/s, so its echoes return late: 3.0 cm of fat displays as 3.0 × 1540/1450 ≈ 3.2 cm, about 6% too thick, and everything beneath it is drawn about 2 mm too deep. Small objects are also smeared laterally by the beam width (Lesson 62). Measure tubes and ducts perpendicular to their long axis, because an oblique cut overstates the diameter.</p>
+<p>Areas are traced or estimated as an ellipse, π/4 × L × W. Volumes use the ellipsoid formula, π/6 × L × W × H ≈ 0.52 × L × W × H, so a bladder of 10 × 8 × 6 cm holds about 250 mL.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Quantitative ultrasound also measures liver fat. The <strong>hepatorenal index</strong> compares the echogenicity of liver and right renal cortex at the same depth (published cutoffs 1.24–2.2). The <strong>attenuation coefficient</strong> rises with fat, and normal liver is about 0.5–0.6 dB/cm/MHz. The controlled attenuation parameter (CAP) of transient elastography reports attenuation at 3.5 MHz in dB/m, and about 248 dB/m marks any steatosis. Composite indices combine attenuation and backscatter into a percentage that tracks MRI proton-density fat fraction, and the speed of sound falls with fat.</p>
+</section>
+
+<section><h2 id="s12-2-7">Doppler ultrasound</h2>
+<h3 id="s12-2-7-1">The Doppler equation</h3>
+<p>Echoes from moving red cells return at a shifted frequency. The <strong>Doppler equation</strong> is</p>
+<p><strong>Δf = 2 f<sub>0</sub> v cos θ / c</strong></p>
+<p>where f<sub>0</sub> is the transmitted frequency, v the blood speed, θ the angle between the beam and the flow, and c 1540 m/s. At 5 MHz, 50 cm/s and θ = 60°, Δf = 2 × 5,000,000 × 0.5 × 0.5/1540 ≈ 1.6 kHz, which is an audible tone. Flow toward the transducer raises the frequency. In a calculation, convert the velocity to m/s and do not drop the factor 2.</p>
+<p>The scanner solves the equation for v, which means dividing by cos θ. The operator supplies θ by aligning the angle cursor with the vessel walls or the jet. The cursor is placed by eye, sometimes at 3 a.m., so some error is a given. At 90° there is no shift at all, and near 90° the division amplifies any error in the cursor (<a class="xref" href="#x-phy27-d3">Figure 60.1</a>). If the true angle is 5° larger than the setting, velocity is underestimated by 5% at 30°, 15% at 60° and 33% at 75°. The rule is therefore to keep θ at or below 60°, and 45–60° in practice.</p>
+
+<figure class="fig" id="x-phy27-d3"><img src="/physics/img/PHY27-d3.svg" width="880" height="440" alt="Left: transducer beam meeting a vessel at angle theta with the Doppler equation. Right: curve of percentage velocity error from a 5 degree angle error, rising slowly to 15 percent at 60 degrees and steeply to 33 percent at 75 degrees"><figcaption><b class="cap-label">Figure 60.1.</b> <span class="cap-p"><strong>Why angles above 60° are avoided.</strong> (a) Only the velocity component along the beam, v cos θ, shifts the frequency. (b) The error in the calculated velocity when the true angle is 5° larger than the cursor setting, which is 1 − cos(θ + 5°)/cos θ.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Δf is proportional to f<sub>0</sub>, v and cos θ, so doubling f<sub>0</sub> doubles the shift. Velocity estimates are unreliable above 60°, and at 90° there is no Doppler signal at all. The reason for the 60° rule is cursor error, not aliasing: a larger angle makes the shift smaller and aliasing less likely.</p>
+
+<h3 id="s12-2-7-2">Spectral analysis</h3>
+<p>The cells in a sample volume move at different speeds, so the signal holds a spread of shifts. A <strong>fast Fourier transform</strong> separates them every few milliseconds. The <strong>spectral display</strong> plots velocity vertically and time horizontally. The brightness of each pixel shows the power at that velocity, which is essentially how many cells move at that speed and not how fast they move. Peak velocity is read from the top of the envelope. By convention, flow toward the transducer is shown above the baseline.</p>
+<p>The <strong>wall filter</strong> is a high-pass filter that removes the strong, low-frequency clutter from moving vessel walls. Set too high, it erases slow diastolic flow and can mimic absent diastolic flow. Set too low, it lets wall thump clutter the baseline. Excess gain broadens the spectrum and can mirror it across the baseline.</p>
+<p>Waveform indices need no angle correction, because cos θ cancels in a ratio. The <strong>resistive index</strong> is RI = (PSV − EDV)/PSV, where PSV and EDV are the peak systolic and end-diastolic velocities: 100 and 25 cm/s give 0.75. The <strong>pulsatility index</strong> divides the same difference by the time-averaged peak velocity over the cycle.</p>
+
+<h3 id="s12-2-7-3">Plug, laminar and turbulent flow</h3>
+<p>In <strong>plug flow</strong>, typical of the entrance of large arteries in systole, nearly all cells move at the same speed. The spectrum is a narrow band with a clear window beneath it. In <strong>laminar (parabolic) flow</strong>, found in long straight vessels, the center moves fastest (twice the mean) and the cells near the wall slowest, so a sample volume spanning the lumen fills the window (<a class="xref" href="#x-phy27-d4">Figure 60.2</a>). <strong>Turbulence</strong> becomes likely when the Reynolds number, Re = ρvd/η, exceeds about 2000. Eddies send cells in many directions, which broadens the spectrum and puts signal on both sides of the baseline.</p>
+<p>At a stenosis, flow continuity (Q = A × v) forces the velocity up. If flow is maintained, a 50% diameter narrowing leaves 25% of the area and quadruples the velocity. Velocity follows area, not diameter, and the answer that merely doubles it will be on the list. Just beyond the stenosis, disturbed flow fills the window.</p>
+
+<figure class="fig" id="x-phy27-d4"><img src="/physics/img/PHY27-d4.svg" width="880" height="470" alt="Three columns showing velocity profiles in a vessel for plug, parabolic laminar and turbulent flow, each above a stylized spectral Doppler tracing that is a narrow band, a filled band and a broad band crossing the baseline"><figcaption><b class="cap-label">Figure 60.2.</b> <span class="cap-p"><strong>Flow profiles and their spectra</strong> (schematic, with the sample volume spanning the lumen). A flat profile gives a narrow band with a clear window, a parabolic profile fills the window, and turbulence broadens the band across the baseline.</span></figcaption></figure>
+
+<h3 id="s12-2-7-4">Continuous-wave Doppler</h3>
+<p><strong>Continuous-wave (CW) Doppler</strong> uses two elements, one transmitting and one receiving all the time. Signal comes from anywhere in the overlap of the two beams, so there is <strong>no range resolution</strong>. Because the signal is not sampled, there is also <strong>no aliasing</strong>. CW therefore measures the highest velocities, such as stenotic valve jets in echocardiography. Handheld CW probes are used to check peripheral pulses.</p>
+
+<h3 id="s12-2-7-5">Pulsed Doppler</h3>
+<p><strong>Pulsed-wave Doppler</strong> listens only during a short window after each pulse, the range gate, so it measures flow in a chosen <strong>sample volume</strong>. Each pulse yields one sample of the Doppler signal, and sampling at the PRF can represent shifts only up to the <strong>Nyquist limit, PRF/2</strong>. Higher shifts <strong>alias</strong>: the peaks wrap around and appear on the opposite side of the baseline. The maximum measurable velocity is</p>
+<p>v<sub>max</sub> = c × PRF/(4 f<sub>0</sub> cos θ).</p>
+<p>With a PRF of 5 kHz, f<sub>0</sub> of 4 MHz and θ = 60°, this is 1540 × 5000/(4 × 4,000,000 × 0.5) ≈ 0.96 m/s, so a 2 m/s stenotic jet aliases. The PRF is itself capped by the gate depth (PRF<sub>max</sub> = c/2d), so deep vessels alias more readily.</p>
+<p class="callout"><strong>What they ask.</strong> To fix aliasing, raise the velocity scale (PRF), shift the baseline, lower f<sub>0</sub>, use a shallower window, increase the angle (staying at or below 60°), or switch to CW. High-PRF mode raises the limit by keeping several pulses in flight, at the cost of range ambiguity. A higher transmit frequency makes aliasing worse, because the shift is proportional to f<sub>0</sub>.</p>
+<p>Doppler pulses are longer than imaging pulses, which gives a precise frequency and poorer axial resolution. With a higher duty cycle and a stationary beam, spectral Doppler heats tissue more than B-mode, color or M-mode.</p>
+</section>
+
+<section><h2 id="pl60-key">If you remember nothing else</h2>
+<ul>
+<li>Frame rate falls in proportion to depth, to the number of lines and to the number of transmit focal zones, so three zones cost a factor of three.</li>
+<li>Gray maps, read zoom and measurements are post-processing and work on a frozen image, whereas TGC, persistence and write zoom do not.</li>
+<li>The scanner assumes 1540 m/s, so fat (about 1450 m/s) measures about 6% too thick.</li>
+<li>The Doppler shift is Δf = 2 f<sub>0</sub> v cos θ / c; keep θ at or below 60°, and expect no shift at 90°.</li>
+<li>Spectral brightness shows how many cells move at a velocity, and RI = (PSV − EDV)/PSV needs no angle correction.</li>
+<li>A wall filter set too high erases slow diastolic flow and mimics absent diastolic flow.</li>
+<li>Pulsed Doppler aliases above PRF/2, and the fixes are a higher scale, a baseline shift, a lower f<sub>0</sub>, a shallower gate or CW.</li>
+<li>CW Doppler never aliases and has no range resolution.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl60-refs">Sources</h2>
+<ol>
+<li>Yu TT, Wnorowski AM, Lane BF, Wong-You-Cheong JJ. Performing a basic US examination: road map for radiology residents. RadioGraphics 2019;39(4):1075–1076 and online presentation. doi:10.1148/rg.2019190008</li>
+<li>Fetzer DT, Pierce TT, Robbin ML, et al. US quantification of liver fat: past, present, and future. RadioGraphics 2023;43(7):e220178. doi:10.1148/rg.220178</li>
+<li>Karlas T, Petroff D, Sasso M, et al. Individual patient data meta-analysis of controlled attenuation parameter (CAP) technology for assessing steatosis. J Hepatol 2017;66(5):1022–1030. doi:10.1016/j.jhep.2016.12.022</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 14 (Ultrasound).</li>
+<li>American Institute of Ultrasound in Medicine. Statement on the biological effects of ultrasound in vivo. Approved August 19, 2021. https://www.aium.org/resources/official-statements/view/statement-on-biological-effects-of-ultrasound-in-vivo</li>
+</ol></section>

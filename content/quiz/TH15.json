@@ -1,0 +1,108 @@
+{
+  "slot": "TH15",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 34-year-old woman has exertional dyspnea. Transthoracic echocardiography shows right heart dilation, but no septal defect is identified. Axial CT angiography is shown. What does the double-headed arrow indicate?",
+      "image": { "src": "9673975/PJR-87-48034-g002.webp", "crop": [0.682, 0, 1, 1], "alt": "Axial CT angiography of the chest at the level of the atria" },
+      "options": ["Sinus venosus atrial septal defect", "Ostium secundum atrial septal defect", "Ostium primum atrial septal defect", "Unroofed coronary sinus", "Patent foramen ovale"],
+      "answer": 0,
+      "explain": "The defect lies in the posterosuperior atrial wall at the entry of the right superior pulmonary vein, outside the true interatrial septum: a superior sinus venosus defect, which results from failed separation between the right pulmonary veins and the SVC. It is the classic partner of right upper pulmonary vein PAPVC and is easily missed on transthoracic echo. A secundum defect lies centrally in the fossa ovalis, and a primum defect sits low next to the atrioventricular valves.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 28-year-old man has an incidental finding on CT angiography. An anterior volume-rendered image is shown; the right upper pulmonary vein (PV) drains into the vessel labeled SVC, and the other pulmonary veins drain into the left atrium. Using the same categories as for total anomalous pulmonary venous connection, how is this connection classified?",
+      "image": { "src": "9673975/PJR-87-48034-g001.webp", "crop": [0, 0, 0.335, 1], "alt": "Volume-rendered CT angiography of the heart and great vessels, anterior view" },
+      "options": ["Supracardiac", "Cardiac", "Infracardiac", "Mixed"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "Drainage into the SVC (or brachiocephalic vein or azygos vein) is supracardiac; drainage into the right atrium or coronary sinus is cardiac; drainage below the diaphragm (IVC, portal or hepatic veins) is infracardiac; and mixed means veins from each side drain to different sites. A right upper pulmonary vein draining into the SVC is the most common PAPVC overall, usually with a superior sinus venosus defect.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 30-year-old woman has right heart enlargement. A posterior volume-rendered CT angiography image is shown. On the left, an anomalous vessel (VV) ascends lateral to the aortic arch to join the left brachiocephalic vein (BCV). Which CT finding best distinguishes this vessel from a persistent left superior vena cava?",
+      "image": { "src": "9673975/PJR-87-48034-g006.webp", "crop": [0, 0, 0.5, 0.49], "alt": "Volume-rendered CT angiography of the heart and great vessels, posterior view" },
+      "options": ["No separate left upper pulmonary vein anterior to the left bronchus", "Connection to the left brachiocephalic vein", "Position lateral to the aortic arch", "Caliber larger than the right superior vena cava", "Absence of a right superior vena cava"],
+      "answer": 0,
+      "explain": "A persistent left SVC is the main mimic of a left vertical vein. Normally the left upper pulmonary vein lies anterior to the left main bronchus. With a persistent left SVC you see two vessels there (the left SVC and a normal left upper pulmonary vein); with left upper pulmonary vein PAPVC that vein is missing because it drains upward through the vertical vein. Both vessels run lateral to the arch and can connect to the brachiocephalic vein, so those features do not separate them.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 26-year-old man has exertional dyspnea. Axial thin-slab MIP CT angiography shows the right pulmonary veins (PV) draining into the right atrium and an atrial septal defect (asterisk). Which physiology results?",
+      "image": { "src": "9673975/PJR-87-48034-g004.webp", "crop": [0, 0, 0.355, 1], "alt": "Axial thin-slab maximum intensity projection CT angiography at the level of the atria" },
+      "options": ["Left-to-right shunt with right heart volume overload", "Right-to-left shunt with early cyanosis", "Left ventricular pressure overload", "Left atrial volume overload", "Systemic venous congestion from tricuspid stenosis"],
+      "answer": 0,
+      "explain": "Every PAPVC is a functional left-to-right shunt: oxygenated pulmonary venous blood re-enters the right heart and is recirculated through the lungs, so the right atrium and right ventricle dilate, as seen here. An accompanying atrial septal defect adds a second shunt. Cyanosis is uncommon and late, appearing only if pulmonary vascular resistance rises enough to reverse the shunt.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 22-year-old woman with right-sided partial anomalous pulmonary venous connection to the right atrium undergoes CT. A coronal image of the upper abdomen and lower chest is shown; note the structures labeled S. Which syndrome is most likely?",
+      "image": { "src": "9673975/PJR-87-48034-g008.webp", "crop": [0.69, 0.5, 1, 1], "alt": "Coronal contrast-enhanced CT of the chest and upper abdomen" },
+      "options": ["Heterotaxy with left isomerism", "Heterotaxy with right isomerism", "Scimitar syndrome", "Holt-Oram syndrome", "Turner syndrome"],
+      "answer": 0,
+      "explain": "Multiple splenules in the left upper quadrant (polysplenia), together with bilateral left-sided (hyparterial) bronchial morphology, indicate heterotaxy with left isomerism, a complex anomaly often associated with anomalous pulmonary venous connections. Right isomerism is associated with asplenia rather than multiple spleens. Scimitar syndrome involves right lung hypoplasia and a vein draining to the IVC, not splenic anomalies.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 38-year-old woman with unrepaired partial anomalous pulmonary venous connection and an atrial septal defect now has progressive dyspnea and new cyanosis. Volume-rendered CT angiography of the heart is shown. What does the vessel labeled PA indicate?",
+      "image": { "src": "9673975/PJR-87-48034-g008.webp", "crop": [0, 0.5, 0.34, 1], "alt": "Volume-rendered CT angiography of the heart, anterior view" },
+      "options": ["Pulmonary arterial hypertension", "Post-stenotic dilation from valvular pulmonic stenosis", "Takayasu arteritis of the pulmonary artery", "Pulmonary artery sarcoma", "Normal pulmonary artery caliber"],
+      "answer": 0,
+      "explain": "A markedly enlarged main pulmonary artery in a patient with a long-standing left-to-right shunt indicates pulmonary arterial hypertension from chronic overcirculation. Most PAPVC is asymptomatic and found incidentally; cyanosis is uncommon and, when it occurs, appears in the third or fourth decade once pulmonary vascular resistance rises. PAPVC is a treatable cause of pulmonary hypertension. Post-stenotic dilation would require a stenotic pulmonary valve, which does not fit this history.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old woman has a chest radiograph showing a curved tubular opacity along the right heart border running toward the diaphragm, a small right hemithorax, and rightward cardiac shift. Into which structure does this anomalous vein most commonly drain?",
+      "options": ["Inferior vena cava", "Superior vena cava", "Left brachiocephalic vein", "Coronary sinus", "Azygos vein"],
+      "answer": 0,
+      "explain": "This is scimitar (hypogenetic lung or pulmonary venolobar) syndrome: right-sided anomalous pulmonary venous drainage, right lung hypoplasia, a hypoplastic or absent right pulmonary artery, cardiac dextroposition, and often systemic arterial supply to the abnormal lung. The scimitar vein can drain to the supra- or infradiaphragmatic IVC, hepatic or portal veins, azygos vein, or right atrium, but the infradiaphragmatic (subhepatic) IVC is most common. Drainage to the SVC is the typical pattern of sinus venosus-associated PAPVC.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 45-year-old man has a curved vessel in the right lower lung that looks like a scimitar on chest radiography. CT angiography shows a tortuous right lower lobe pulmonary vein that winds toward the diaphragm but then drains into the left atrium. What is the most likely diagnosis?",
+      "options": ["Pseudo-scimitar (meandering) pulmonary vein", "Scimitar syndrome", "Pulmonary arteriovenous malformation", "Intralobar pulmonary sequestration", "Partial anomalous connection to the azygos vein"],
+      "answer": 0,
+      "explain": "A meandering right pulmonary vein follows an unusual curved course that can produce a scimitar sign on the radiograph, but it ends in the left atrium, so there is no anomalous connection and no shunt. Calling it scimitar syndrome on the radiograph alone is the pitfall; CT or MR angiography shows where the vein actually ends. In true scimitar syndrome the vein drains into the IVC or another systemic venous site.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "In a patient with an intact atrial septum, a single right pulmonary vein drains anomalously into the SVC. Assuming equal pulmonary vascular resistance in both lungs, why does the anomalously draining vein carry a disproportionately large share of pulmonary venous flow?",
+      "options": ["Right atrial pressure is lower than left atrial pressure", "Right lung arterial resistance is higher", "Systemic venous pressure exceeds left atrial pressure", "The SVC has a higher oxygen tension", "Bronchial arterial collaterals feed the anomalous vein"],
+      "answer": 0,
+      "explain": "Right atrial pressure is normally lower than left atrial pressure, so the right-sided systemic venous compartment offers a lower-resistance, more compliant outlet. As long as pulmonary vascular resistance is equal in both lungs and there is no pulmonary artery stenosis, flow is preferentially directed to the anomalously draining side. The number of anomalous veins, ostial size, and any coexisting septal defect then determine the size of the shunt.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 31-year-old woman has right atrial and right ventricular enlargement on transthoracic echocardiography with no septal defect identified. Anomalous pulmonary venous connection is suspected. What is the best next imaging test?",
+      "options": ["Cardiac CT angiography", "Diagnostic cardiac catheterization", "Ventilation-perfusion scintigraphy", "Repeat transthoracic echocardiography in 1 year", "Chest radiography"],
+      "answer": 0,
+      "explain": "Unexplained right heart volume overload should prompt a search for a hidden shunt such as PAPVC or a sinus venosus defect, which echocardiography often misses because extracardiac veins are poorly seen. CT angiography (or MR angiography, which avoids radiation and adds functional data) shows the course and connections of every pulmonary vein in three dimensions. Diagnostic catheterization is invasive, uses more radiation, and has largely been replaced for this purpose.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 40-year-old man has right heart enlargement. CT angiography shows a defect where the inferior vena cava joins the right atrium. Which associated anomalous pulmonary venous connection is expected?",
+      "options": ["Right lower pulmonary vein to the IVC-right atrial junction", "Right upper pulmonary vein to the SVC-right atrial junction", "Left upper pulmonary vein to the left brachiocephalic vein", "Left lower pulmonary vein to the coronary sinus", "Right middle lobe vein to the azygos vein"],
+      "answer": 0,
+      "explain": "Sinus venosus defects come from failed separation between the right pulmonary veins and the caval veins. In the inferior type, near the IVC-right atrial junction, the right lower pulmonary vein drains there. The much more common superior type at the SVC-right atrial junction pairs with right upper pulmonary vein drainage into the SVC.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "Before pulmonary vein ablation, a 55-year-old man undergoes CT mapping of his pulmonary veins. In standard anatomy, which vein drains the right middle lobe?",
+      "options": ["Right superior pulmonary vein", "Right inferior pulmonary vein", "Superior vena cava", "Azygos vein", "Left superior pulmonary vein"],
+      "answer": 0,
+      "explain": "Normally the right middle lobe is drained by the right superior pulmonary vein, and the lingula by the left superior pulmonary vein. The most common variants are a conjoined vein (upper and lower veins sharing a single left atrial ostium) and accessory veins with their own ostia, such as a separate right middle lobe vein, which right-sided variants often involve. Mapping these variants matters for planning procedures.",
+      "ref": "s3"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+ "slot": "PL44",
+ "questions": [
+  {
+   "id": "PHY20-017",
+   "kind": "scenario",
+   "topic": "Acquisition Parameters",
+   "stem": "A large patient is imaged under automatic exposure rate control. Program A favors 70 kV with high tube current; program B favors 90 kV with lower tube current, and both deliver the same detector signal. Compared with program A, what does program B give?",
+   "options": [
+    "Higher entrance dose rate and lower iodine contrast",
+    "Lower entrance dose rate and higher iodine contrast",
+    "The same entrance dose rate, since the detector signal is fixed",
+    "Lower entrance dose rate and lower iodine contrast"
+   ],
+   "answer": 3,
+   "explain": "Higher-energy photons penetrate better, so fewer need to enter the patient to give the target detector signal, and the entrance dose rate falls. The price is lower contrast, especially for iodine, whose absorption is strongest just above its 33.2 keV K-edge. A fixed detector signal does not fix the entrance dose, which depends on how much the beam is attenuated on the way.",
+   "ref": "s10-2-4-1"
+  },
+  {
+   "id": "PHY20-018",
+   "kind": "scenario",
+   "topic": "Contrast Media",
+   "stem": "During iodinated angiography of a large patient, the automatic control raises the tube voltage from 70 to 100 kV. What happens to vessel contrast, and why?",
+   "options": [
+    "It rises, because better penetration brings more photons through",
+    "It is unchanged, because all beam photons are above the K-edge",
+    "It falls, because more photons are far above iodine's K-edge",
+    "It rises, because the spectrum moves onto iodine's K-edge"
+   ],
+   "answer": 2,
+   "explain": "Iodine absorbs most strongly just above its 33.2 keV K-edge, which a 60–80 kV filtered beam matches well. At higher kV the photons are mostly well above the edge and iodine's photoelectric absorption drops, so contrast falls. Penetration improves signal and dose but not iodine contrast.",
+   "ref": "s10-2-4-2"
+  },
+  {
+   "id": "PHY20-019",
+   "kind": "calculation",
+   "topic": "Patient Geometry",
+   "stem": "With the source-to-image distance fixed at 100 cm, the table is raised so the patient's entrance skin moves from 50 cm to 70 cm from the focal spot. With the detector air kerma unchanged, how does the entrance skin air kerma change?",
+   "options": [
+    "About 29% lower",
+    "About 51% higher",
+    "Unchanged, because the AERC holds the detector dose constant",
+    "About 49% lower"
+   ],
+   "answer": 3,
+   "explain": "Entrance skin kerma scales as (SID/SSD)² at constant detector dose, so the ratio is (50/70)² = 0.51, a 49% reduction. 29% comes from using the distance ratio without squaring it. Holding the detector dose constant is why the skin kerma falls when the skin moves away from the source.",
+   "ref": "s10-2-4-3"
+  },
+  {
+   "id": "PHY20-020",
+   "kind": "numbers",
+   "topic": "Filtration",
+   "stem": "In a phantom study across eight fluoroscopes, adding 0.35 mm of copper filtration had what effect?",
+   "options": [
+    "About 10% lower entrance dose with no change in tube loading",
+    "About 58% lower entrance dose with about 29% more tube loading",
+    "About 90% lower entrance dose with half the tube loading",
+    "Higher entrance dose, because the filter forces higher mA"
+   ],
+   "answer": 1,
+   "explain": "Copper removes low-energy photons that add skin dose but little image signal; 0.35 mm Cu cut entrance dose by a mean 58% at the cost of 29% more tube loading. More mA is indeed needed, but the dose to the skin still falls because the removed photons would have been absorbed there.",
+   "ref": "s10-2-4-4"
+  },
+  {
+   "id": "PHY20-021",
+   "kind": "calculation",
+   "topic": "Electronic Magnification",
+   "stem": "A fluoroscopist changes the field of view from 30 cm to 15 cm. Under the usual rules, how does the entrance dose rate change on an image-intensifier system and on a typical flat-panel system?",
+   "options": [
+    "About 2× on both",
+    "About 4× on both",
+    "About 4× on the image intensifier, about 2× on the flat panel",
+    "No change on either, because the AERC holds the detector dose constant"
+   ],
+   "answer": 2,
+   "explain": "On an image intensifier the smaller field loses minification gain as FOV², so the input dose rises in principle by (30/15)² = 4. Flat-panel elements receive the same flux at any field, but vendors raise dose roughly as 1/FOV, about 2×. Measured image-intensifier increases are often 1.4–2 per step, but the exam rule is the square.",
+   "ref": "s10-2-4-8"
+  },
+  {
+   "id": "PHY20-022",
+   "kind": "calculation",
+   "topic": "Collimation",
+   "stem": "An operator collimates a 20 × 20 cm field to 14 × 14 cm at the same technique. What happens to the kerma-area product (KAP) and the entrance air kerma at the center of the field?",
+   "options": [
+    "KAP about halves; central entrance kerma is about unchanged",
+    "KAP falls about 30%; central entrance kerma halves",
+    "Both halve",
+    "KAP is unchanged; central entrance kerma rises"
+   ],
+   "answer": 0,
+   "explain": "KAP is proportional to field area: 196/400 ≈ 0.49, about half. The air kerma at the center of the field barely changes, so collimation lowers KAP, scatter and staff dose but has little effect on peak skin dose. The 30% figure comes from the side length ratio, not the area.",
+   "ref": "s10-2-4-9"
+  },
+  {
+   "id": "PHY20-023",
+   "kind": "pitfall",
+   "topic": "Image Processing",
+   "stem": "A department installs a real-time noise-reduction package on its angiography unit but leaves every detector dose target unchanged. What happens to patient dose?",
+   "options": [
+    "It falls by about 75%, as in clinical studies of the software",
+    "It rises, because processing needs a stronger signal",
+    "It is unchanged; images are less noisy, but dose falls only if the detector targets are lowered",
+    "It falls by about 60%, because processing replaces exposure"
+   ],
+   "answer": 2,
+   "explain": "Processing changes how much dose is needed, not how much is delivered. The large reductions reported (a quarter-dose DSA program, about 60% lower total dose-area product across 614 patients) came from lowering the acquisition dose together with the noise reduction. Left at the old targets, the system delivers the same dose with cleaner images.",
+   "ref": "s10-2-4-7"
+  },
+  {
+   "id": "PHY20-024",
+   "kind": "pitfall",
+   "topic": "Beam-On Time",
+   "stem": "After a TIPS procedure with 12 minutes of fluoroscopy, a colleague says the patient's skin dose must be low because fluoroscopy time was well under 60 minutes. What is the best response?",
+   "options": [
+    "Agree: 60 minutes is the threshold for skin injury",
+    "Disagree: fluoroscopy time ignores dose rate, acquisition runs and geometry, so check the reference air kerma",
+    "Agree: pulsed fluoroscopy makes time an overestimate of dose",
+    "Agree: runs are exempt from limits, so they do not add skin dose"
+   ],
+   "answer": 1,
+   "explain": "Fluoroscopy time is the weakest dose indicator: it says nothing about dose rate, the number of DSA runs (each frame tens to hundreds of fluoroscopy frames) or geometry. The displayed reference air kerma is the better guide. Being exempt from rate limits does not make runs dose-free.",
+   "ref": "s10-2-4-6"
+  }
+ ]
+}

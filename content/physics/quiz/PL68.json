@@ -1,0 +1,230 @@
+{
+ "slot": "PL68",
+ "questions": [
+  {
+   "id": "PHY30-002",
+   "kind": "calculation",
+   "topic": "FSE scan time",
+   "stem": "A T2-weighted fast spin-echo sequence uses TR 4000 ms, 256 phase-encoding steps, 2 signal averages and an echo train length of 16. What is the acquisition time?",
+   "options": [
+    "About 1 minute",
+    "About 2 minutes",
+    "About 17 minutes",
+    "About 34 minutes"
+   ],
+   "answer": 1,
+   "explain": "Time = TR × phase-encoding steps × averages ÷ ETL = 4 s × 256 × 2 ÷ 16 = 128 s, about 2 minutes. Forgetting the echo train gives 34 minutes (conventional spin echo); forgetting the second average gives about 1 minute.",
+   "ref": "s13-1-7-6"
+  },
+  {
+   "id": "PHY30-003",
+   "kind": "calculation",
+   "topic": "Ernst angle",
+   "stem": "A spoiled gradient-echo sequence uses TR 5 ms. For a tissue with T1 = 1000 ms, which flip angle gives the maximum signal?",
+   "options": [
+    "About 2.9°",
+    "About 5.7°",
+    "About 11.5°",
+    "About 45°"
+   ],
+   "answer": 1,
+   "explain": "The Ernst angle satisfies cos α = e^(−TR/T1) = e^(−0.005) ≈ 0.995, so α ≈ 5.7° (the shortcut √(2TR/T1) = 0.1 rad gives the same). Larger angles such as 45° give more T1 contrast but less signal for this tissue; the other small values come from arithmetic slips.",
+   "ref": "s13-1-7-4-3"
+  },
+  {
+   "id": "PHY30-004",
+   "kind": "calculation",
+   "topic": "EPI chemical shift",
+   "stem": "A single-shot EPI acquisition at 1.5 T reads 128 phase-encoding lines with an echo spacing of 0.5 ms and no fat suppression. Fat and water differ by about 220 Hz. How far is the fat image displaced?",
+   "options": [
+    "About 1 pixel in the frequency direction",
+    "About 3.5 pixels in the phase direction",
+    "About 14 pixels in the phase direction",
+    "About 14 pixels in the frequency direction"
+   ],
+   "answer": 2,
+   "explain": "The readout lasts 128 × 0.5 ms = 64 ms, so the phase-direction bandwidth is about 1/64 ms ≈ 16 Hz per pixel, and 220 ÷ 16 ≈ 14 pixels. In EPI the large shift is along phase encoding, because successive lines are separated in time; the frequency direction has a wide bandwidth and only a small shift.",
+   "ref": "s13-1-7-5-1"
+  },
+  {
+   "id": "PHY30-011",
+   "kind": "scenario",
+   "topic": "Opposed-phase signal loss",
+   "stem": "At 1.5 T, a 2-cm adrenal nodule loses signal on the TE 2.2 ms image compared with the TE 4.4 ms image of a dual-echo spoiled GRE. What does this indicate?",
+   "options": [
+    "Iron deposition within the nodule",
+    "Macroscopic fat filling every voxel",
+    "Fat and water mixed within the same voxels",
+    "Hemorrhage with deoxyhemoglobin"
+   ],
+   "answer": 2,
+   "explain": "At 1.5 T, 2.2 ms is the opposed-phase TE, where fat and water signals cancel in voxels that contain both: intravoxel (microscopic) fat, as in a lipid-rich adenoma. Iron and blood products cause loss on the longer-TE in-phase image. Voxels containing only fat show little change between the two echoes.",
+   "ref": "s13-1-7-4-5"
+  },
+  {
+   "id": "PHY30-012",
+   "kind": "scenario",
+   "topic": "In-phase signal loss",
+   "stem": "In a patient with many transfusions, the liver is darker on the 4.6 ms in-phase image than on the 2.3 ms opposed-phase image at 1.5 T. Why?",
+   "options": [
+    "Steatosis cancels the signal at the in-phase TE",
+    "The in-phase image is more strongly T1-weighted",
+    "Spin-echo refocusing is weaker at the longer TE",
+    "Iron shortens T2*, so the later echo has lost more signal"
+   ],
+   "answer": 3,
+   "explain": "The in-phase echo is the later one, so it suffers more T2* decay; iron (hemosiderin) shortens T2* markedly. Fat causes loss on the opposed-phase image, not the in-phase one. Both echoes come from the same gradient-echo excitation, so neither refocusing nor T1 weighting differs.",
+   "ref": "s13-1-7-4-5"
+  },
+  {
+   "id": "PHY30-014",
+   "kind": "concept",
+   "topic": "Effective TE",
+   "stem": "In a fast spin-echo sequence, what does the effective TE refer to?",
+   "options": [
+    "The average TE of all echoes in the train",
+    "The TE of the first echo in the train",
+    "The TE of the echo placed at the center of k-space",
+    "The TE of the last echo in the train"
+   ],
+   "answer": 2,
+   "explain": "The low spatial frequencies at the center of k-space carry most image signal and contrast, so the echo mapped there decides the weighting. Early or late echoes placed at the periphery mainly affect edge detail. The operator chooses the effective TE and the scanner orders phase encoding accordingly.",
+   "ref": "s13-1-7-6-2"
+  },
+  {
+   "id": "PHY30-015",
+   "kind": "scenario",
+   "topic": "Echo train length trade-offs",
+   "stem": "A technologist increases the echo train length of a 2D T2-weighted FSE from 8 to 24, keeping TR and effective TE the same. Which result is expected?",
+   "options": [
+    "Longer scan time and less blurring",
+    "Unchanged scan time and more slices per TR",
+    "Shorter scan time with lower SAR and sharper edges",
+    "Shorter scan time, more blurring and higher SAR"
+   ],
+   "answer": 3,
+   "explain": "Scan time falls in proportion to ETL, but more refocusing pulses raise SAR, the longer train spreads T2 decay across k-space (blurring) and each train takes more time, so fewer slices fit in a TR. Sharper edges and more slices are the opposite of what happens.",
+   "ref": "s13-1-7-6-1"
+  },
+  {
+   "id": "PHY30-016",
+   "kind": "pitfall",
+   "topic": "Fat on FSE",
+   "stem": "Subcutaneous fat is brighter on a T2-weighted fast spin-echo image than on a conventional spin-echo image with the same TR and TE. What causes this?",
+   "options": [
+    "Magnetization transfer from off-resonance pulses brightens fat",
+    "Fast spin echo uses a smaller flip angle that favors fat",
+    "Chemical shift moves fat signal into fewer, brighter pixels",
+    "Closely spaced 180° pulses suppress J-coupling dephasing of fat"
+   ],
+   "answer": 3,
+   "explain": "In conventional spin echo, J-coupling between fat protons causes extra dephasing; the rapid train of refocusing pulses in FSE disrupts it, so fat stays bright. Magnetization transfer lowers signal from macromolecule-rich tissue such as muscle rather than raising fat, FSE uses a 90° excitation, and chemical shift displaces fat without brightening it.",
+   "ref": "s13-1-7-6-3"
+  },
+  {
+   "id": "PHY30-017",
+   "kind": "concept",
+   "topic": "RF spoiling",
+   "stem": "What is the purpose of RF spoiling in a spoiled gradient-echo sequence?",
+   "options": [
+    "To refocus the FID into a spin echo",
+    "To scramble residual transverse magnetization so only Mz carries over",
+    "To invert fat magnetization before each excitation",
+    "To balance gradient moments on all three axes"
+   ],
+   "answer": 1,
+   "explain": "RF spoiling changes the phase of each excitation in a quadratic pattern so that leftover transverse magnetization adds incoherently and averages out, leaving clean T1 (or PD/T2*) weighting. Balancing gradients is what bSSFP does, which keeps the transverse magnetization instead. Fat inversion is a separate preparation.",
+   "ref": "s13-1-7-4-4"
+  },
+  {
+   "id": "PHY30-018",
+   "kind": "scenario",
+   "topic": "Flip angle and T1 weighting",
+   "stem": "For a 3D spoiled GRE at TR 7 ms, the flip angle is raised from 10° to 40°. How does image contrast change?",
+   "options": [
+    "T1 weighting increases; long-T1 fluid becomes darker relative to fat",
+    "T2* weighting increases; blood products bloom more",
+    "Proton density weighting increases; tissues look more alike",
+    "T2 weighting increases; fluid becomes brighter than fat"
+   ],
+   "answer": 0,
+   "explain": "Above the Ernst angles all signals fall, but long-T1 tissues fall fastest, so contrast becomes more T1-weighted (the reason hepatobiliary-phase imaging often uses 35–40°). T2* weighting depends on TE, which is unchanged, and small angles, not large ones, give proton density weighting.",
+   "ref": "s13-1-7-4-3"
+  },
+  {
+   "id": "PHY30-020",
+   "kind": "scenario",
+   "topic": "GRE near hardware",
+   "stem": "A cervical spine study after posterior fusion has a large signal void on the axial T2*-weighted gradient-echo images that hides the spinal canal. Which change best reduces the artifact?",
+   "options": [
+    "Repeat the gradient echo with a longer TE",
+    "Add frequency-selective fat saturation",
+    "Repeat the gradient echo with a larger flip angle",
+    "Switch to a T2-weighted fast spin-echo sequence"
+   ],
+   "answer": 3,
+   "explain": "Gradient echoes have no 180° pulse, so dephasing from the metal's field distortion is not refocused. FSE refocusing pulses remove most of that T2* loss. A longer TE increases blooming, flip angle does not address dephasing, and frequency-selective fat saturation fails near metal.",
+   "ref": "s13-1-7-4-2"
+  },
+  {
+   "id": "PHY30-021",
+   "kind": "concept",
+   "topic": "EPI contrast",
+   "stem": "Which acquisition is the standard basis for diffusion-weighted imaging?",
+   "options": [
+    "Gradient-echo single-shot EPI, which is T2*-weighted",
+    "Spin-echo single-shot EPI, which is T2-weighted",
+    "Spoiled 3D gradient echo, which is T1-weighted",
+    "Balanced SSFP, which is T2/T1-weighted"
+   ],
+   "answer": 1,
+   "explain": "Diffusion-weighted imaging is built on spin-echo single-shot EPI; the 180° pulse makes it T2-weighted, and its long TE is the source of T2 shine-through. Gradient-echo EPI is T2*-weighted and is used for BOLD and perfusion. Spoiled GRE and bSSFP are not diffusion sequences.",
+   "ref": "s13-1-7-5-3"
+  },
+  {
+   "id": "PHY30-022",
+   "kind": "scenario",
+   "topic": "Multi-shot EPI",
+   "stem": "Prostate diffusion images at 3 T are badly distorted by a hip prosthesis on single-shot EPI. Switching to readout-segmented (multi-shot) EPI is expected to:",
+   "options": [
+    "Reduce distortion at the cost of a longer scan",
+    "Reduce scan time and increase distortion",
+    "Remove the need for fat suppression",
+    "Increase the T2* weighting of the images"
+   ],
+   "answer": 0,
+   "explain": "Splitting k-space among several shots shortens each echo train, which raises the effective bandwidth and reduces distortion, susceptibility artifact and blurring, but it takes longer and is sensitive to motion between shots. Fat suppression is still needed, and the contrast remains spin-echo T2 based, not T2*.",
+   "ref": "s13-1-7-5-2"
+  },
+  {
+   "id": "PHY30-023",
+   "kind": "numbers",
+   "topic": "In-phase and opposed-phase TEs",
+   "stem": "At 3 T, which echo time gives the first opposed-phase image of fat and water?",
+   "options": [
+    "About 1.1 ms",
+    "About 2.2 ms",
+    "About 3.5 ms",
+    "About 4.4 ms"
+   ],
+   "answer": 0,
+   "explain": "The fat–water frequency difference is about 440 Hz at 3 T, twice the 1.5 T value, so the first opposed phase is near 1.1 ms and the first in phase near 2.2–2.3 ms. 2.2 and 4.4 ms are the 1.5 T opposed- and in-phase values; about 3.4–3.5 ms is the second opposed phase at 3 T.",
+   "ref": "s13-1-7-4-5"
+  },
+  {
+   "id": "PHY30-024",
+   "kind": "pitfall",
+   "topic": "Echo order in dual-echo GRE",
+   "stem": "A 3 T dual-echo protocol acquires the in-phase image at 2.3 ms and the opposed-phase image at 3.45 ms. A liver lesion is darker on the opposed-phase image. Why is this finding less specific than usual?",
+   "options": [
+    "Opposed-phase imaging at 3 T cannot detect fat",
+    "Chemical shift cancellation is weaker at higher field",
+    "The earlier in-phase echo is more T1-weighted",
+    "The later opposed-phase echo also includes extra T2* decay"
+   ],
+   "answer": 3,
+   "explain": "Here the opposed-phase echo is the later one, so a signal drop on it can come from T2* shortening (iron, blood products) as well as from intravoxel fat. Acquiring the opposed-phase echo first avoids this ambiguity. Both echoes share the same TR and flip angle, so T1 weighting does not differ, and chemical shift is larger, not weaker, at 3 T.",
+   "ref": "s13-1-7-4-5"
+  }
+ ]
+}

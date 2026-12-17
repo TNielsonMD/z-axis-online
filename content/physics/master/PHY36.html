@@ -1,0 +1,196 @@
+<section><h2 id="s14-1">14.1 Underlying Technology and Physical Principles</h2>
+<p>The scintillation (Anger) camera is the detector behind every planar nuclear medicine study and every SPECT scan. This chapter follows a gamma ray from the patient to a pixel, then covers acquisition, basic processing and quality control. The exam rewards knowing the trade-offs: collimator resolution against sensitivity, energy window against scatter, matrix against noise. Decay and radiopharmaceuticals are in Chapter 35, PET in Chapter 37, SPECT and artifacts in Chapter 38, and PMTs, pulse-height spectroscopy and solid-state detectors in Chapter 40.</p>
+
+<section><h3 id="s14-1-6">14.1.6 Scintillation Camera</h3>
+
+<h4 id="s14-1-6-1">14.1.6.1 Clinical Utilization</h4>
+<p>A gamma camera images the two-dimensional projection of a radiopharmaceutical's distribution. Planar work includes bone, thyroid, lung ventilation and perfusion, renal, hepatobiliary, gastric emptying, gated blood pool (MUGA), lymphoscintigraphy and Ga-67, In-111 leukocyte and I-131 whole-body studies. Rotating the same heads around the patient gives SPECT (Chapter 38).</p>
+<p>The camera works best between about 100 and 200 keV. Below that, photons are lost to attenuation and scatter in the patient; above it, the thin crystal lets many photons pass and collimator septa must be thick. Tc-99m at 140 keV sits in the middle, which is one reason it accounts for most studies. I-131 at 364 keV and the 69–83 keV x-rays of Tl-201 work, but less well.</p>
+
+<h4 id="s14-1-6-2">14.1.6.2 Camera Design</h4>
+<p>From the patient outward the camera has a lead collimator, a single large sodium iodide crystal doped with thallium, NaI(Tl), a light guide, an array of photomultiplier tubes (PMTs), and electronics that compute each event's position and energy (<a class="xref" href="#x-phy36-d1">Figure 36.1</a>). Each absorbed gamma ray makes one flash of blue light; the PMTs closest to the flash give the largest signals. A large-field rectangular head is roughly 40 × 54 cm and has several dozen PMTs (<a class="xref" href="#ref-3">3</a>).</p>
+
+<figure class="fig" id="x-phy36-d1"><img src="/physics/img/PHY36-d1.svg" width="880" height="560" alt="Cross-section of an Anger camera head showing a patient source below a parallel-hole collimator, the NaI crystal, light guide and a row of photomultiplier tubes with signal heights, feeding position and energy circuits, a pulse-height window, corrections and the image matrix"><figcaption><b class="cap-label">Figure 36.1.</b> <span class="cap-p"><strong>Anger camera, one event at a time.</strong> Photon 1 travels along a hole, is absorbed in the crystal and spreads light over several PMTs; the weighted centroid of their signals gives X and Y, and their sum (Z) gives the energy. Photon 2 is oblique and is stopped by a septum. Photon 3 scattered in the patient and enters a hole pointing at the wrong place; it is rejected only if its energy falls below the window.</span></figcaption></figure>
+
+<h4 id="s14-1-6-2-1">14.1.6.2.1 Crystal Parameters</h4>
+<p>NaI(Tl) is used because it is dense (3.67 g/cm³), contains iodine (Z = 53, effective Z about 51) so photoelectric absorption is strong at 140 keV, and it is bright: about 38–41 light photons per keV, so one 140 keV photon gives roughly 5,500 photons of light at about 415 nm. Its 230 ns decay time is slow by PET standards but adequate here (<a class="xref" href="#ref-4">4</a>).</p>
+<p>Thickness is the main design trade-off. A 9.5 mm (3/8 inch) crystal interacts with about 92% of 140 keV photons but only about 37% of 364 keV photons; a 15.9 mm (5/8 inch) crystal raises those to about 98% and 53% (<a class="xref" href="#ref-5">5</a>). Thicker crystals catch more high-energy photons, but light spreads wider before reaching the PMTs, so intrinsic resolution worsens slightly. General-purpose cameras use 9.5 mm.</p>
+<p>NaI is hygroscopic: water turns it yellow and opaque, so it is sealed in an aluminum can with a glass exit window. It cracks with mechanical or thermal shock, leaving a cold line on floods that no correction can fix (<a class="xref" href="#ref-1">1</a>).</p>
+
+<h4 id="s14-1-6-2-2">14.1.6.2.2 Spatial Localization: Anger Principles</h4>
+<p>Anger's idea was to locate each flash by weighting every tube's signal by its position. If tube <em>i</em> sits at x<sub>i</sub> and gives signal S<sub>i</sub>, then</p>
+<p>X = Σ x<sub>i</sub>S<sub>i</sub> ÷ Σ S<sub>i</sub>, Y = Σ y<sub>i</sub>S<sub>i</sub> ÷ Σ S<sub>i</sub>, Z = Σ S<sub>i</sub></p>
+<p>Dividing by Z makes position independent of how bright the flash was. Z itself is proportional to the energy deposited and is what the pulse-height analyzer examines. Modern "digital" heads digitize every PMT and compute the centroid in software. Since the 2018 curriculum, solid-state designs (CZT detectors, silicon photomultipliers in place of PMTs) have spread, especially in dedicated cardiac cameras; see Chapter 40.</p>
+<p><strong>Intrinsic resolution</strong> is the blur of the detector alone, about 3.5–4 mm full width at half maximum (FWHM) at 140 keV. It is set mainly by light statistics: fewer light photons give a noisier centroid. It is therefore worse for the 70 keV x-rays of Tl-201 and slightly worse with thicker crystals. At high energy the collimator, not the crystal, limits resolution.</p>
+
+<h4 id="s14-1-6-2-3">14.1.6.2.3 Energy Discrimination</h4>
+<p>A photon that Compton-scatters in the patient changes direction, so if it is counted it is placed in the wrong pixel. It has also lost energy: E′ = E ÷ [1 + (E/511)(1 − cos θ)]. The pulse-height analyzer (PHA) accepts only events whose Z falls in a window around the photopeak, typically 20% wide and centered on 140 keV (126–154 keV) (<a class="xref" href="#ref-2">2</a>).</p>
+<p>The detector cannot reject scatter perfectly because its own energy resolution is about 9–10% FWHM at 140 keV (about 13–14 keV), so the photopeak is broad (<a class="xref" href="#x-phy36-d2">Figure 36.2</a>). Worked numbers for 140 keV: a photon scattered by 45° keeps 130 keV and is accepted; one scattered by 90° keeps 110 keV and is rejected; backscatter at 180° leaves 90 keV. With a 20% window, single scatter through up to about 53° is still accepted (ignoring detector blur); a 15% window cuts that to about 45° at the cost of counts.</p>
+
+<figure class="fig" id="x-phy36-d2"><img src="/physics/img/PHY36-d2.svg" width="860" height="440" alt="Energy spectrum of Tc-99m recorded by a NaI camera with a patient in place, showing a broad photopeak at 140 keV, a scatter component overlapping its lower side, small lead x-ray peaks near 75 to 85 keV, and the 126 to 154 keV acceptance window shaded"><figcaption><b class="cap-label">Figure 36.2.</b> <span class="cap-p"><strong>Tc-99m spectrum with a patient in the beam.</strong> The unscattered photopeak (dotted) has a FWHM of about 14 keV, 10%. Patient scatter (dashed) piles up just below it and partly inside the 20% window, so some scatter is always accepted. Lead K x-rays from the collimator appear near 75–85 keV.</span></figcaption></figure>
+
+<p>Radionuclides with several useful photons are imaged with several windows summed: Ga-67 at 93, 185 and 300 keV, In-111 at 171 and 245 keV. Separate windows also allow dual-isotope studies and scatter correction from an adjacent lower window.</p>
+<p>The window must be on the peak. If the photopeak drifts or the wrong radionuclide is peaked, the window samples the side of the peak: counts and contrast fall and scatter rises (<a class="xref" href="#x-phy36-p1">Figure 36.3</a>). A classic error is peaking on a Co-57 flood source (122 keV) and imaging Tc-99m (140 keV) without re-peaking (<a class="xref" href="#ref-1">1</a>).</p>
+
+<figure class="fig" id="x-phy36-p1"><img src="/api/img?k=phys/PHY36-p1.webp" width="1000" height="498" alt="Two sets of Tl-201 myocardial perfusion slices from the same camera, the left set grainy and low in contrast from an off-peak window, the right set clearer after correct peaking"><figcaption><b class="cap-label">Figure 36.3.</b> <span class="cap-p"><strong>Off-peak acquisition.</strong> Tl-201 slices acquired with the window off the photopeak (a) are noisy, blurred and low in contrast; repeated with correct peaking (b), the myocardium is well defined. Daily peaking for each radionuclide prevents this. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, Off-Peak Artifact slide.</span></span></figcaption></figure>
+
+<h4 id="s14-1-6-2-4">14.1.6.2.4 Camera Corrections</h4>
+<p>An uncorrected Anger camera is neither linear nor uniform. Events are pulled toward PMT centers, light collection varies across the crystal, and PMT gains drift. Three corrections are applied to every event, in this order (<a class="xref" href="#ref-3">3</a>):</p>
+<ol>
+<li><strong>Energy correction.</strong> Because light collection varies, the photopeak lands at slightly different Z values across the field. A stored map shifts the window (or rescales Z) region by region so that the window sits on the peak everywhere.</li>
+<li><strong>Linearity (spatial) correction.</strong> A lead mask with a precise hole or slit pattern is imaged; the measured displacement of each point gives a map that moves events back to their true positions, removing the "tube pattern" and wavy lines.</li>
+<li><strong>Uniformity correction.</strong> A very high-count flood measures the small remaining sensitivity differences, and per-pixel factors flatten them. These maps are radionuclide-specific (a Tc-99m map does not fit Tl-201 or I-131).</li>
+</ol>
+<p>Uniformity correction should be a fine adjustment: using it to hide a failing tube or cracked crystal leaves the fault in place, and large factors add noise.</p>
+
+<h4 id="s14-1-6-3">14.1.6.3 Collimator Types and Characteristics</h4>
+<p>Gamma rays cannot be focused, so a slab of lead or tungsten with holes passes only photons traveling along the holes. A parallel-hole LEHR collimator passes roughly one or two of every 10,000 photons emitted by a source in front of it, which is why nuclear images are count-limited and the collimator dominates both sensitivity and resolution (<a class="xref" href="#ref-3">3</a>).</p>
+
+<h4 id="s14-1-6-3-1">14.1.6.3.1 Parallel-Hole, Pinhole, Converging and Diverging Geometries</h4>
+<p><strong>Parallel-hole</strong> collimators (hexagonal holes in most designs) project the object at 1:1 regardless of depth, giving a field of view equal to the detector. They are the default for planar imaging and SPECT. <strong>Pinhole</strong> collimators use one aperture a few millimeters wide at the tip of a lead cone. The image is inverted and magnified by f ÷ z, where f is the pinhole-to-crystal distance and z the object-to-pinhole distance, so a thyroid close to the aperture is enlarged several times; parts of the object at different depths are magnified differently (parallax). <strong>Converging</strong> collimators (holes aimed at a focal point in front of the camera, including fan-beam and cone-beam designs) magnify and gain sensitivity for small organs such as brain and heart at the cost of a smaller field of view. <strong>Diverging</strong> collimators minify to fit a large organ onto a small camera, with poorer resolution and sensitivity (<a class="xref" href="#x-phy36-d3">Figure 36.4</a>). Slant-hole and multi-pinhole designs are variations.</p>
+
+<figure class="fig" id="x-phy36-d3"><img src="/physics/img/PHY36-d3.svg" width="880" height="400" alt="Four panels showing ray paths through parallel-hole, pinhole, converging and diverging collimators, with the object drawn above and its projected image on the crystal below: same size, inverted and enlarged, enlarged, and reduced"><figcaption><b class="cap-label">Figure 36.4.</b> <span class="cap-p"><strong>Collimator geometries.</strong> Parallel holes give a 1:1 image at any depth. The pinhole inverts and magnifies by f/z. Converging holes magnify; diverging holes minify. Magnification changes with depth for every design except parallel-hole.</span></figcaption></figure>
+
+<h4 id="s14-1-6-3-2">14.1.6.3.2 Sensitivity</h4>
+<p>Sensitivity (geometric efficiency) is the fraction of emitted photons that pass the collimator. For a parallel-hole collimator with hole diameter d, length L and septal thickness t, it scales approximately as (d/L)² × [d/(d + t)]². Wider or shorter holes pass more photons; thicker septa pass fewer. Doubling the hole diameter roughly quadruples sensitivity (<a class="xref" href="#ref-3">3</a>).</p>
+<p><strong>Parallel-hole sensitivity does not change with source distance</strong> (in air). Moving a source away loses photons by the inverse square law, but each hole now sees a larger area, and the two effects cancel. In a patient, extra depth still costs counts through attenuation. Pinhole sensitivity falls steeply with distance (roughly 1/z²), and converging collimators gain sensitivity as the source approaches the focal point (<a class="xref" href="#x-phy36-d4">Figure 36.5</a>).</p>
+
+<h4 id="s14-1-6-3-3">14.1.6.3.3 Resolution</h4>
+<p>Collimator resolution for a parallel-hole collimator is R<sub>coll</sub> ≈ d(L + z)/L, where z is the distance from collimator to source: it <strong>worsens linearly with distance</strong>. System resolution combines it with intrinsic resolution in quadrature: R<sub>sys</sub> = √(R<sub>int</sub>² + R<sub>coll</sub>²). Beyond a few centimeters, the collimator term dominates (<a class="xref" href="#ref-3">3</a>).</p>
+<p>Worked example (illustrative LEHR holes, d = 1.1 mm, L = 24 mm, R<sub>int</sub> = 3.8 mm; the crystal sits about 1 cm behind the collimator, so that gap is added to z): at 10 cm, R<sub>coll</sub> ≈ 6.1 mm and R<sub>sys</sub> ≈ 7.2 mm; at 30 cm, R<sub>sys</sub> ≈ 16 mm. A general-purpose collimator with 1.45 mm holes is about 1.7 times as sensitive but about 9 mm at 10 cm. Typical LEHR system resolution is about 7–8 mm at 10 cm.</p>
+<p class="callout"><strong>Exam point.</strong> To sharpen a planar image, move the head closer to the patient. More counts, a finer matrix or a smoothing filter cannot recover resolution lost to distance. Parallel-hole sensitivity is independent of distance; resolution is not.</p>
+
+<figure class="fig" id="x-phy36-d4"><img src="/physics/img/PHY36-d4.svg" width="880" height="420" alt="Two graphs. Left: system resolution FWHM versus source distance for LEHR and LEGP collimators rising roughly linearly from about 4 mm at the face to 16 and 21 mm at 30 cm, with intrinsic resolution flat at 3.8 mm. Right: relative sensitivity versus distance, flat for a parallel-hole collimator and falling steeply for a pinhole"><figcaption><b class="cap-label">Figure 36.5.</b> <span class="cap-p"><strong>Distance: resolution falls, parallel-hole sensitivity does not.</strong> Left: system resolution from R<sub>sys</sub> = √(R<sub>int</sub>² + R<sub>coll</sub>²) for illustrative LEHR (1.1 mm holes) and LEGP (1.45 mm holes) collimators 24 mm long. Right: sensitivity in air relative to its value at 5 cm. The parallel-hole curve is flat; the pinhole curve falls as 1/z².</span></figcaption></figure>
+
+<h4 id="s14-1-6-3-4">14.1.6.3.4 Energy Specification (LEHR, ME, HE)</h4>
+<p>Septa must stop photons crossing from one hole to the next; designs keep this septal penetration to a few percent. Higher energy needs thicker septa, which forces larger holes to keep sensitivity, which worsens resolution. Within an energy class, manufacturers offer high-resolution, general-purpose and high-sensitivity versions that trade along the same curve (<a class="xref" href="#x-phy36-t1">Table 36.1</a>).</p>
+
+<figure class="tbl" id="x-phy36-t1"><figcaption><b class="cap-label">Table 36.1.</b> <span class="cap-title">Collimator energy classes</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Class</th><th>Approximate photon energy</th><th>Typical radionuclides</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Low energy (LEHR, LEGP/LEAP, LEHS)</td><td>Up to about 160–170 keV</td><td>Tc-99m, I-123, Tl-201, Xe-133, Co-57</td><td>Thin septa; LEHR for most Tc-99m imaging; high-sensitivity versions for fast dynamics</td></tr>
+<tr><td>Medium energy (MEGP)</td><td>About 170–300 keV</td><td>In-111, Ga-67</td><td>Thicker septa; needed for the 245 and 300 keV photons</td></tr>
+<tr><td>High energy (HE)</td><td>About 364 keV</td><td>I-131</td><td>Heaviest standard collimator</td></tr>
+<tr><td>Ultra-high energy</td><td>511 keV</td><td>F-18 (single-photon imaging)</td><td>Rarely used now that PET is routine</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Cut-offs vary by manufacturer. I-123's 159 keV photon is imaged with a low-energy collimator, but its small high-energy emissions penetrate and add background; some sites use medium energy. Based on <a class="xref" href="#ref-3">3</a> and <a class="xref" href="#ref-6">6</a>.</p></div>
+</figure>
+
+<p>A low-energy collimator with Ga-67, In-111 or I-131 lets photons pass through the septa, giving haze, poor contrast and spokes around hot spots. Even with a high-energy collimator, an intense I-131 focus such as a thyroid remnant after therapy can produce a six-pointed star, the hexagonal hole pattern printed by penetrating photons (<a class="xref" href="#x-phy36-p2">Figure 36.6</a>) (<a class="xref" href="#ref-1">1</a>). A high-energy collimator used for Tc-99m works but wastes counts.</p>
+
+<figure class="fig" id="x-phy36-p2"><img src="/api/img?k=phys/PHY36-p2.webp" width="879" height="614" alt="Two pairs of anterior and posterior whole-body I-131 images after therapy, with a dense focus in the lower neck surrounded by radiating spokes that are most marked on the anterior views"><figcaption><b class="cap-label">Figure 36.6.</b> <span class="cap-p"><strong>Star artifact from septal penetration.</strong> Post-therapy I-131 whole-body images show a six-spoked star around residual thyroid tissue, produced by high-energy photons crossing the septa of a hexagonal-hole collimator. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, Star Pattern Artifact slide.</span></span></figcaption></figure>
+
+<h4 id="s14-1-6-4">14.1.6.4 Image Acquisition</h4>
+<p>Every acquisition chooses what to store (a matrix or a list of events), when to stop, and how to divide time.</p>
+
+<h4 id="s14-1-6-4-1">14.1.6.4.1 Static</h4>
+<p>A static image counts until a preset number of counts or a preset time is reached. Preset counts give consistent noise between views; preset time keeps views comparable in intensity, for example left against right. A bone spot view typically collects several hundred thousand to a million counts.</p>
+
+<h4 id="s14-1-6-4-2">14.1.6.4.2 Dynamic</h4>
+<p>Dynamic imaging records consecutive frames to follow tracer moving through an organ. Frame time is matched to the physiology: seconds per frame for a first-pass perfusion phase, tens of seconds to a minute for renal or hepatobiliary function. Short frames catch fast events but each has few counts and more noise.</p>
+
+<h4 id="s14-1-6-4-3">14.1.6.4.3 Gated</h4>
+<p>No single heartbeat has enough counts for an image, so gating sums many beats. The R wave of the ECG starts each cycle; the R–R interval is split into frames (commonly 16 to 32 for a blood pool study, 8 or 16 for gated SPECT), and counts from each phase of every accepted beat are added into the matching frame. At 75 beats/min the R–R interval is 800 ms, so 16 frames are 50 ms each. Beats whose length falls outside a window around the average (arrhythmia rejection) are discarded so that frames from different beats line up; irregular rhythms blur the end-systolic frame and corrupt the ejection fraction (Chapter 38).</p>
+
+<h4 id="s14-1-6-4-4">14.1.6.4.4 List-Mode</h4>
+<p>Frame mode bins events into image matrices as they arrive. List mode instead stores each event as x, y, energy and a time stamp, with ECG or respiratory triggers inserted into the stream. Nothing is binned until later, so the data can be reframed or regated after rejecting bad beats. The price is file size and processing.</p>
+
+<h4 id="s14-1-6-4-5">14.1.6.4.5 Matrix Size and Zoom</h4>
+<p>Pixel size = field of view ÷ (matrix × zoom). On a 40 cm field, 64 × 64 gives 6.3 mm pixels, 128 × 128 gives 3.1 mm and 256 × 256 gives 1.6 mm. Pixels should be no larger than about half the system FWHM (sampling theory), better a third: with 8 mm system resolution, 3 mm pixels are enough and 1.6 mm pixels add little detail.</p>
+<p>A finer matrix spreads the same counts over more pixels. Going from 128 to 256 quadruples the pixel count, so each pixel has a quarter of the counts and its relative noise (1/√N) doubles. Fine matrices therefore suit high-count statics; dynamic and gated frames use 64 or 128.</p>
+<p>Zoom (electronic magnification) maps only the central part of the field onto the matrix: zoom 2 on a 40 cm field with 128 × 128 gives 1.6 mm pixels over a 20 cm field. It helps small patients and organs, but it cannot beat the collimator's resolution and anything outside the zoomed field is not recorded.</p>
+
+<h4 id="s14-1-6-4-6">14.1.6.4.6 Administered Activity and Count Rate</h4>
+<p>Counts collected = activity × sensitivity × time, and image noise follows 1/√N. Halving the administered activity means doubling the time for the same image quality, which brings more patient motion. Administered activity is set by guidelines and diagnostic reference levels, scaled by weight in children under the 2024 North American consensus guidelines (<a class="xref" href="#ref-7">7</a>); within that, the technologist chooses the collimator and time. Choosing a high-sensitivity collimator can shorten a study or allow less activity, at the cost of resolution.</p>
+<p>At the other extreme, very high count rates (first-pass cardiac studies, a patient just treated with I-131, a syringe in the field) exceed what the electronics can process. Counts are lost and two events arriving together are summed and mispositioned (section 14.1.6.6.7). Lower activity, a more distant source, or a lower-sensitivity collimator fixes this.</p>
+
+<h4 id="s14-1-6-5">14.1.6.5 Image Processing</h4>
+
+<h4 id="s14-1-6-5-1">14.1.6.5.1 Normalization and Subtraction</h4>
+<p>Normalization puts images on a common scale: counts per second for frames of different length, per pixel for regions of different size, to a reference organ, or to the administered activity. Decay correction is a form of normalization. In a 4-hour Tc-99m gastric emptying study, physical decay alone leaves 2<sup>−4/6</sup> ≈ 0.63 of the activity, so uncorrected data would show 37% "emptying" from decay.</p>
+<p>Subtraction removes unwanted activity, such as background around a kidney or one tracer's image from another's in dual-isotope parathyroid imaging. The images must be registered and scaled, and noise grows: when counts subtract, their variances add. Gross counts of 10,000 (±1%) minus background of 4,000 give 6,000 ± √14,000 ≈ ±118, a 2% uncertainty. Counting statistics are covered in Chapter 40.</p>
+
+<h4 id="s14-1-6-5-2">14.1.6.5.2 Region of Interest (ROI)</h4>
+<p>An ROI is a drawn region whose counts are summed or averaged. Background is subtracted per pixel: a kidney ROI of 400 pixels with 40,000 counts and a background ROI of 100 pixels with 2,000 counts (20 per pixel) give 40,000 − 400 × 20 = 32,000 net counts. Results depend on where regions are drawn, so protocols fix the method.</p>
+
+<h4 id="s14-1-6-5-3">14.1.6.5.3 Time–Activity Curves</h4>
+<p>Applying the same ROI to every frame of a dynamic or gated study gives a time–activity curve: the renogram, gallbladder filling and emptying, gastric emptying, or the ventricular volume curve of a MUGA study. Parameters such as time to peak, half-emptying time and ejection fractions come from these curves after background subtraction and, for long studies, decay correction. Their clinical use is in Chapter 38.</p>
+
+<h4 id="s14-1-6-5-4">14.1.6.5.4 Spatial Filtering</h4>
+<p>A low-pass (smoothing) filter averages each pixel with its neighbors (for example a 9-point weighted kernel) or, in the frequency domain, suppresses frequencies above a cutoff (Butterworth, Hann). Spatial frequency is quoted in cycles per pixel; the highest the matrix can represent (Nyquist) is 0.5 cycles/pixel. A lower cutoff gives a smoother, blurrier image. Edge-enhancing (high-pass) filters sharpen edges but amplify noise. Filtering trades noise for blur; it adds no information. Reconstruction filters for SPECT and PET are in Chapter 37.</p>
+
+<h4 id="s14-1-6-6">14.1.6.6 Gamma Camera QC: Intrinsic and Extrinsic</h4>
+<p><strong>Intrinsic</strong> tests measure the detector without its collimator, using a Tc-99m point source at least 3–5 times the detector's largest dimension away, so the crystal is evenly irradiated. <strong>Extrinsic</strong> (system) tests leave the collimator on and use a sheet source, usually Co-57 (122 keV, 272-day half-life), or a fillable Tc-99m flood phantom. <a class="xref" href="#x-phy36-t2">Table 36.2</a> gives the schedule in the current ACR manual (<a class="xref" href="#ref-2">2</a>).</p>
+
+<figure class="tbl" id="x-phy36-t2"><figcaption><b class="cap-label">Table 36.2.</b> <span class="cap-title">Gamma camera quality control schedule</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Test</th><th>Who and when</th><th>Method and criterion</th></tr></thead>
+<tbody>
+<tr><td>Energy peaking</td><td>Technologist, daily before first patient, for each radionuclide</td><td>Photopeak centered in the window</td></tr>
+<tr><td>Uniformity flood</td><td>Technologist, daily before first patient</td><td>Intrinsic or extrinsic; at least 4 million counts (large field), 3 million (small); visual check and integral uniformity against limits</td></tr>
+<tr><td>Spatial resolution and linearity</td><td>Technologist, at least monthly; weekly strongly recommended for older analog cameras</td><td>Four-quadrant bar phantom; ACR: intrinsic bars of 2.9 mm or less resolved, extrinsic LEHR 3.4 mm or less</td></tr>
+<tr><td>Uniformity calibration, center of rotation (SPECT)</td><td>Periodic, typically monthly, per manufacturer</td><td>High-count flood; COR scan</td></tr>
+<tr><td>Physicist survey</td><td>At least annually (within 14 months)</td><td>Intrinsic and extrinsic uniformity, energy resolution, count rate, sensitivity, resolution and linearity, SPECT phantom</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>From the ACR Nuclear Medicine QC Manual (2024), <a class="xref" href="#ref-2">2</a>. Analog positioning electronics drift more than digital ones, hence the weekly recommendation; the classic textbook answer is a weekly bar phantom.</p></div>
+</figure>
+
+<h4 id="s14-1-6-6-1">14.1.6.6.1 Uniformity</h4>
+<p>A flood image should be flat. Integral uniformity is IU = (max − min) ÷ (max + min) × 100%, computed over the useful field of view (UFOV) and the central field of view (CFOV, the central 75% of the UFOV's width and height); differential uniformity applies the same formula over runs of five adjacent pixels to find steep local changes (<a class="xref" href="#ref-6">6</a>). Limits come from the manufacturer or the physicist; planar imaging tolerates about 5% nonuniformity, but SPECT needs better (often quoted as 1–3%) because a flaw is reinforced at every angle and becomes a ring (<a class="xref" href="#ref-1">1</a>).</p>
+<p>Enough counts matter: pixel noise is 1/√N, so a pixel with 2,500 counts already varies by ±2% from statistics alone. Hence the daily minimum of several million counts, and floods acquired at moderate count rates so that dead time does not distort them. A detuned or failed PMT shows as a round cold or hot spot; an off-peak flood exaggerates PMT differences and is a sensitive check (<a class="xref" href="#x-phy36-p3">Figure 36.7</a>). A crack shows as a sharp cold line; a dented collimator shows only on extrinsic floods.</p>
+
+<figure class="fig" id="x-phy36-p3"><img src="/api/img?k=phys/PHY36-p3.webp" width="1000" height="351" alt="Two flood images from one gamma camera: the left shows a round cold defect with a ring in the upper right where a photomultiplier tube has decoupled, the right off-peak flood shows the pattern of all tubes with a distorted ring at the same place"><figcaption><b class="cap-label">Figure 36.7.</b> <span class="cap-p"><strong>Failed PMT on uniformity floods.</strong> A decoupled photomultiplier tube leaves a round defect on the daily flood (a). An off-peak flood (b) shows the whole tube array and the abnormal tube's distorted ring. A defect like this must be repaired before patients are imaged. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, PMT Malfunction slide.</span></span></figcaption></figure>
+
+<h4 id="s14-1-6-6-2">14.1.6.6.2 Spatial Resolution</h4>
+<p>Routinely, resolution is checked with a four-quadrant bar phantom: lead bars of four widths, with equal gaps, imaged intrinsically or on the collimator and rotated between tests so that every quadrant is seen in every part of the field. The smallest resolved bar width is roughly the FWHM ÷ 1.75. The physicist can measure FWHM directly with line sources or slits (<a class="xref" href="#ref-6">6</a>).</p>
+
+<h4 id="s14-1-6-6-3">14.1.6.6.3 Energy Resolution</h4>
+<p>Energy resolution is the photopeak FWHM divided by the photopeak energy. A 140 keV peak 13.3 keV wide is 9.5%. Typical cameras measure 9–10% at 140 keV, and the ACR manual expects less than 11% (<a class="xref" href="#ref-2">2</a>). Worsening means fewer light photons reach the tubes (yellowing crystal, failing tube, poor coupling) and more scatter will fall inside the window. When several windows are used (Ga-67, In-111), the images in each window must also overlay exactly (multiple-window spatial registration).</p>
+
+<h4 id="s14-1-6-6-4">14.1.6.6.4 Spatial Linearity</h4>
+<p>Linearity means straight lines in the object stay straight in the image. On the bar phantom, nonlinearity appears as wavy or bowed bars, usually from a PMT that is out of balance with its neighbors or an outdated linearity map. Nonlinearity also causes nonuniformity, because bunched events make hot spots and spread events make cold ones. The fix is retuning and a new linearity map (<a class="xref" href="#x-phy36-p4">Figure 36.8</a>).</p>
+
+<figure class="fig" id="x-phy36-p4"><img src="/api/img?k=phys/PHY36-p4.webp" width="1000" height="328" alt="Two four-quadrant bar phantom images: the left has gently curved bars in the lower left quadrant, the right, after a new linearity map, has straight bars"><figcaption><b class="cap-label">Figure 36.8.</b> <span class="cap-p"><strong>Nonlinearity on a bar phantom.</strong> Bars in the lower left quadrant bow (outlined in a); after service acquires a new linearity map they are straight (b). <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, Nonlinearity Artifact slide.</span></span></figcaption></figure>
+
+<h4 id="s14-1-6-6-5">14.1.6.6.5 Sensitivity</h4>
+<p>System sensitivity is the count rate per unit activity (counts per second per MBq) for a known source in a shallow dish at a fixed distance in front of each collimator. The physicist compares it with the specification and earlier results. A drop points to a mis-set window, a degraded detector or the wrong collimator in the protocol.</p>
+
+<h4 id="s14-1-6-6-6">14.1.6.6.6 Count-Rate Performance</h4>
+<p>As the true event rate rises, the recorded rate rises less than proportionally, reaches a maximum, and in an Anger camera can then fall (<a class="xref" href="#x-phy36-d5">Figure 36.9</a>). Specifications quote the maximum count rate (typically about 150–400 kcps) and the rate at which 20% of events are lost (<a class="xref" href="#ref-2">2</a>, <a class="xref" href="#ref-6">6</a>). It is measured with a decaying source followed over hours, or two sources counted separately and together (with no losses, the pair would equal the sum).</p>
+
+<h4 id="s14-1-6-6-7">14.1.6.6.7 Dead-Time</h4>
+<p>Dead time (τ) is the time after an event during which the system cannot record another. In a <strong>nonparalyzable</strong> system, events arriving during τ are lost but do not extend it: R<sub>obs</sub> = R<sub>true</sub> ÷ (1 + R<sub>true</sub>τ), approaching 1/τ. In a <strong>paralyzable</strong> system each new event restarts the dead period: R<sub>obs</sub> = R<sub>true</sub> e<sup>−R<sub>true</sub>τ</sup>, which peaks at 1/(eτ) when R<sub>true</sub> = 1/τ and then falls. Anger cameras behave as paralyzable because each scintillation lasts long enough for the next to pile on top.</p>
+<p>With τ = 2 µs, a true rate of 50 kcps loses about 10%; the recorded rate peaks at 184 kcps when the true rate is 500 kcps; and a recorded 135 kcps could mean either 200 or 1,000 kcps true. Pile-up also sums two photons into one event with a wrong position and an energy often above the window.</p>
+
+<figure class="fig" id="x-phy36-d5"><img src="/physics/img/PHY36-d5.svg" width="820" height="440" alt="Graph of observed count rate versus true count rate from 0 to 1000 kcps for an ideal detector, a nonparalyzable model and a paralyzable model with 2 microsecond dead time, the paralyzable curve peaking at 184 kcps at 500 kcps true and then falling"><figcaption><b class="cap-label">Figure 36.9.</b> <span class="cap-p"><strong>Dead-time models, τ = 2 µs.</strong> The nonparalyzable curve levels toward 1/τ. The paralyzable curve, which describes an Anger camera, peaks at 1/(eτ) and then falls, so one observed rate corresponds to two true rates.</span></figcaption></figure>
+
+<p class="callout"><strong>Exam point.</strong> Daily: peak and flood. Bar phantom: resolution and linearity. Intrinsic = no collimator, distant point source; extrinsic = collimator on, sheet source. Anger cameras are paralyzable: at very high rates the observed count rate falls.</p>
+</section>
+</section>
+
+<section><h2 id="phy36-key">Key Points</h2>
+<ul>
+<li>NaI(Tl): 3.67 g/cm³, effective Z about 51, about 38–41 light photons per keV, 230 ns decay, hygroscopic, cracks with thermal or mechanical shock.</li>
+<li>A 9.5 mm crystal stops about 92% of 140 keV photons but only about 37% at 364 keV; thicker crystals trade intrinsic resolution for high-energy efficiency.</li>
+<li>Energy resolution about 9–10% at 140 keV; a 20% window (126–154 keV) still accepts photons scattered through up to about 53°.</li>
+<li>Corrections in order: energy, linearity, uniformity; uniformity maps are radionuclide-specific.</li>
+<li>Parallel-hole sensitivity is independent of distance in air; resolution worsens linearly with distance. R<sub>sys</sub> = √(R<sub>int</sub>² + R<sub>coll</sub>²).</li>
+<li>Doubling hole diameter gives about 4× sensitivity and about 2× worse collimator resolution.</li>
+<li>Pinhole: inverts and magnifies by f/z; sensitivity falls steeply with distance. Converging magnifies; diverging minifies.</li>
+<li>LE for Tc-99m, I-123, Tl-201; ME for In-111 and Ga-67; HE for I-131. Septal penetration gives a hexagonal star.</li>
+<li>Pixel size = FOV ÷ (matrix × zoom); keep pixels below half the system FWHM; doubling the matrix doubles relative pixel noise.</li>
+<li>Gating sums many beats into 8–32 frames per R–R interval.</li>
+<li>Subtraction adds variances; decay-correct long Tc-99m studies.</li>
+<li>Daily: peaking and uniformity flood; bar phantom weekly or monthly; physicist annually. IU = (max − min)/(max + min).</li>
+<li>Anger cameras are paralyzable: maximum observed rate 1/(eτ), then falling; pile-up mispositions events.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy36-refs">References</h2><ol>
+<li id="ref-1">Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39(4):1017–1018 (full online presentation). doi:10.1148/rg.2019180022</li>
+<li id="ref-2">American College of Radiology. Nuclear Medicine Quality Control Manual. Reston, VA: ACR; 2024. https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Quality-Control-Manuals/Nuclear-Medicine-Quality-Control-Manual.pdf</li>
+<li id="ref-3">Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012.</li>
+<li id="ref-4">Zatcepin A, Ziegler SI. Detectors in positron emission tomography. Z Med Phys 2023;33(1):4–12. doi:10.1016/j.zemedi.2022.08.004</li>
+<li id="ref-5">Berger MJ, Hubbell JH, Seltzer SM, et al. XCOM: Photon Cross Sections Database (NIST Standard Reference Database 8). National Institute of Standards and Technology. https://physics.nist.gov/xcom</li>
+<li id="ref-6">National Electrical Manufacturers Association. NEMA NU 1-2023: Performance Measurements of Gamma Cameras. Rosslyn, VA: NEMA; 2023.</li>
+<li id="ref-7">Treves ST, Fahey FH, Ferrer Valencia V, et al. Summary of the 2024 update of the North American guidelines for pediatric administered radiopharmaceutical activities. J Nucl Med 2026;67(3):341–342. doi:10.2967/jnumed.125.270478</li>
+</ol></section>

@@ -1,0 +1,106 @@
+<!--title: Technique trade-offs and radiographic artifacts-->
+<section><h2 id="s8-3-1-4">Technique selection and image quality</h2>
+<p>Lesson 33 took sharpness, contrast and noise one at a time. The exam prefers to change one technique factor and ask what happens to everything else, so give each control its job. mAs controls noise only. kV controls contrast, penetration and dose together. Geometry controls sharpness. Collimation and grids control scatter. <a class="xref" href="#x-phy16-t1">Table 34.1</a> shows what happens when each one is raised and the others are fixed.</p>
+
+<figure class="tbl" id="x-phy16-t1"><figcaption><b class="cap-label">Table 34.1.</b> <span class="cap-title">Effect of raising each factor, with the others fixed</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Change</th><th>Contrast</th><th>Noise</th><th>Sharpness</th><th>Patient dose</th></tr></thead>
+<tbody>
+<tr><td>mAs (manual)</td><td>Same</td><td>Lower</td><td>Motion risk if time rises</td><td>Up in proportion</td></tr>
+<tr><td>kV, AEC on</td><td>Lower</td><td>About same</td><td>Shorter time</td><td>Lower</td></tr>
+<tr><td>SID, AEC on</td><td>Same</td><td>Same</td><td>Better</td><td>Slightly lower</td></tr>
+<tr><td>Small focal spot</td><td>Same</td><td>Same</td><td>Better</td><td>Same</td></tr>
+<tr><td>Grid, AEC on</td><td>Higher</td><td>CNR higher</td><td>Same</td><td>Up by Bucky factor (3–6)</td></tr>
+<tr><td>Tighter collimation</td><td>Higher</td><td>CNR higher</td><td>Same</td><td>Lower</td></tr>
+</tbody></table></div>
+</figure>
+
+<p>The kV row is the one people get wrong. Under AEC the detector exposure is fixed, so raising the kV leaves noise about the same while contrast and patient dose both fall.</p>
+
+<h3 id="s8-3-1-5">Exposure time and motion</h3>
+<p>Temporal resolution in radiography is the exposure time. Motion blur is the distance a structure travels during the exposure, multiplied by M at the detector. At 10 mm/s, a 50 ms exposure smears 0.5 mm and a 10 ms exposure smears 0.1 mm.</p>
+<p>Short times need high mA, and high mA needs the large focal spot, so the two routes to a sharp image compete. Under AEC, anything that lengthens the exposure widens the window for motion: a thick patient, a grid, a long SID or a low kV.</p>
+
+<h3 id="s8-3-1-6">Dose against image quality</h3>
+<p>Because SNR<sup>2</sup> is proportional to dose, halving the noise costs four times the dose. The aim is an image adequate for the clinical question at the lowest reasonable dose.</p>
+<p>Digital radiography hides overexposure. More exposure lowers noise without darkening the image, so technique can drift upward unseen. This is <strong>dose creep</strong>, and it goes unreported because the images look better, not worse. Suppose the mean DI for portable chests drifts from 0 to +2.5 over a year while the radiologists say image quality has improved. Because EI/EI<sub>T</sub> = 10<sup>DI/10</sup>, that is 10<sup>0.25</sup> ≈ 1.8 times the target detector exposure, and patient dose has risen with it. The targets were not too high; the exposures rose.</p>
+<p>The DQE gain of digital detectors over film can be spent on lower dose or on lower noise. Only technique charts, EI targets and audits (Lesson 35) make sure it is spent on lower dose. Software scatter correction and AI-based noise reduction are newer tools for the same noise-for-dose bargain.</p>
+<p class="callout"><strong>What they ask.</strong> A DI that climbs while image quality “improves” is dose creep. Overexposed digital images look better, so the index is the only warning.</p>
+</section>
+
+<section><h2 id="s8-3-2">Artifacts and image degradation</h2>
+<h3 id="s8-3-2-1">Anatomical superposition</h3>
+<p>A radiograph collapses three dimensions into one plane. A nodule hides behind a rib, and crossing vessels mimic a nodule. The cures are geometric: a second view at 90°, obliques, dual-energy subtraction or tomosynthesis. More mAs, a smaller focal spot or a higher-ratio grid does not help, because the limit is overlapping anatomy and not photons, sharpness or scatter.</p>
+
+<h3 id="s8-3-2-2">Patient motion</h3>
+<p>Motion blurs edges along its direction and can double contours. It is prevented with breathing instructions, immobilization and the shortest practical exposure, and it is a leading reason for rejected images.</p>
+
+<h3 id="s8-3-2-3">Grid cutoff</h3>
+<p>The strips of a focused grid point at a line at the grid's focal distance. When the geometry is wrong, primary rays strike the strips, which is called <strong>grid cutoff</strong>. Each error leaves its own pattern (<a class="xref" href="#x-phy16-d3">Figure 34.1</a>), and the exam describes the pattern and asks for the error.</p>
+<ul>
+<li>An <strong>upside-down</strong> grid exposes only a central band, and both sides are severely underexposed.</li>
+<li>An <strong>off-focus</strong> grid (wrong SID, but centered) loses exposure symmetrically toward both edges.</li>
+<li><strong>Lateral decentering</strong> or an <strong>off-level</strong> grid gives a uniform loss, which is easy to miss.</li>
+<li>A grid that is both <strong>decentered and off-focus</strong> loses exposure on one side.</li>
+</ul>
+
+<figure class="fig" id="x-phy16-d3"><img src="/physics/img/PHY16-d3.svg" width="840" height="580" alt="Six panels: geometry of a focused grid and five profiles of transmitted primary radiation for correct alignment, upside-down grid, off-focus, decentered or off-level, and decentered plus off-focus"><figcaption><b class="cap-label">Figure 34.1.</b> <span class="cap-p"><strong>Grid cutoff patterns.</strong> Each panel shows the primary radiation transmitted across the detector for one alignment error.</span></figcaption></figure>
+
+<p>Lateral decentering removes about r × c/f<sub>0</sub> of the primary, where r is the grid ratio, c the decentering and f<sub>0</sub> the focal distance. A 10:1 grid focused at 100 cm and decentered 2 cm loses about 20%. Under AEC that costs about 25% more dose. In a manual portable exam it gives a uniformly noisier image with a low exposure index. A 12:1 grid with the same focal distance, decentered 2.5 cm, loses about 12 × 2.5/100 = 30%. High-ratio grids are the most sensitive, so bedside work uses low ratios.</p>
+<p>A stationary grid also images its own strips. If their frequency is near or above the detector's Nyquist frequency, they alias into a moiré pattern. Use a moving grid, or a grid frequency matched to the grid-line suppression software (Lesson 15).</p>
+<p class="callout"><strong>What they ask.</strong> A central band only is an upside-down grid. Symmetric edge loss is the wrong SID. Uniform loss is decentering or tilt, and one-sided loss is both together.</p>
+
+<h3 id="s8-3-2-4">Field uniformity and the heel effect</h3>
+<p>X-rays leaving toward the anode side cross more anode material, so intensity falls from the cathode side to the anode side. This is the <strong>heel effect</strong>, and it is stronger with a small anode angle, a short SID and a large field. Put the thicker anatomy under the cathode. For an upright chest the anode points up toward the thinner apices and the cathode sits over the thicker lower chest. The effective focal spot is also smaller on the anode side.</p>
+<p>A DR flat-field calibration builds the heel gradient into its gain map, so uniformity is best at the calibration SID. The correction removes only the gradient present at calibration, so tube orientation still matters.</p>
+
+<h3 id="s8-3-2-5">Image processing</h3>
+<p>CR and DR share their processing steps (Lessons 15 and 16) and the ways those steps fail. Raw radiation or a prosthesis counted as anatomy maps the image too light or too dark and corrupts the EI. Heavy range compression flattens real detail to mid-gray. Strong edge enhancement puts a dark halo beside metal that mimics loosening. Reprocessing the same data usually fixes these, whereas repeating the exposure only adds dose.</p>
+</section>
+
+<section><h2 id="s8-3-3">Computed radiography artifacts</h2>
+<p>A CR plate (europium-doped barium fluorohalide) stores a latent image. The reader releases it with a scanning laser, collects it as light and then erases the plate with bright light (Lesson 30). Each step can fail.</p>
+<p>At acquisition, a <strong>double exposure</strong> superimposes two images, and rescaling can hide the excess signal. A <strong>fogged plate</strong>, one exposed to scatter or background while stored, has lower contrast and more noise, so idle plates should be erased before use. The latent image also fades, so a plate that is read late is noisier.</p>
+<p>In the hardware, dust blocks light and gives white specks. Repeated bending cracks the phosphor near the edges and leaves lines that recur on every image from that plate. Incomplete erasure leaves a ghost of the previous exam. Dirt on the light guide draws a straight line along the direction of plate travel, and laser or scanning-mirror faults displace or drop whole scan lines. Ask whether the artifact follows the plate or the reader: a crack shows on one plate only, while a light-guide line shows in the same place on every plate that reader scans.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Off-center or angled collimation, several exposures on one plate or a large area of raw radiation can fool exposure-field recognition. The image is then mis-scaled and the EI is wrong although the exposure was correct. Re-identify the field and reprocess.</p>
+</section>
+
+<section><h2 id="s8-3-4">Digital radiography artifacts</h2>
+<p>A flat panel is read row by row and then corrected with an offset (dark) image, a gain (flat-field) map and a defect map. The artifacts specific to DR come from that chain.</p>
+
+<h3 id="s8-3-4-1">Readout errors</h3>
+<p>Readout faults appear as straight lines or bands along the readout rows. A power interruption or a lost wireless link can leave a partial image, and electromagnetic interference adds regular line patterns. A wireless panel that has been dropped may show dropout along readout lines or rounded areas where the scintillator has separated (<a class="xref" href="#x-phy16-p1">Figure 34.2</a>). Recalibration fixes gain shifts but not broken electronics.</p>
+
+<figure class="fig" id="x-phy16-p1"><img src="/api/img?k=phys/PHY16-p1.webp" width="643" height="492" alt="Portable chest radiograph from a damaged wireless detector with a large smooth white defect at the upper left and thin straight lines across the chest"><figcaption><b class="cap-label">Figure 34.2.</b> <span class="cap-p"><strong>A dropped wireless detector.</strong> The rounded white defect (horizontal arrow) suggests scintillator separation, and the straight lines along the readout direction (vertical arrow) point to damaged circuitry. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 2.</span></span></figcaption></figure>
+
+<h3 id="s8-3-4-2">Detector defects</h3>
+<p><strong>Dead pixels and lines</strong> are mapped and filled by interpolation from their neighbors. That works for isolated pixels but not for clusters or long lines. An uncorrected defect stays at the same detector position whatever the anatomy. Panels built from several tiles can show seams, and separation between scintillator and array can produce faint blobs that return months after a calibration.</p>
+<p><strong>Backscatter</strong> from the housing and electronics behind the panel can project their shadow onto the image (<a class="xref" href="#x-phy16-p2">Figure 34.3</a>). It happens mainly with large patients, wide fields and free-detector work, such as a cross-table lateral hip. Collimate tightly or put lead behind the detector. Changing the focal spot, the mAs or the processing does not help.</p>
+
+<figure class="fig" id="x-phy16-p2"><img src="/api/img?k=phys/PHY16-p2.webp" width="960" height="561" alt="Portable hip radiograph showing faint shadows of circuit boards, next to a direct image of the detector electronics with matching features outlined in yellow"><figcaption><b class="cap-label">Figure 34.3.</b> <span class="cap-p"><strong>Backscatter shows the detector's own electronics.</strong> Left, faint rectangles lie over a portable hip image. Right, the detector exposed upside down shows the circuit boards that cast them. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 5.</span></span></figcaption></figure>
+
+<p><strong>Saturation.</strong> Above its maximum signal a panel clips, and that limit can be lower than for CR: one vendor quoted about 90 µGy for a flat panel against about 440 µGy for a CR plate. Clipped regions are featureless, and processing cannot rescue them (<a class="xref" href="#x-phy16-p3">Figure 34.4</a>). <strong>Lag</strong> from a heavy previous exposure can leave a faint ghost on the next image.</p>
+
+<figure class="fig" id="x-phy16-p3"><img src="/api/img?k=phys/PHY16-p3.webp" width="1000" height="435" alt="Two portable abdominal radiographs: one with the lower pelvis and femurs lost to uniform dark saturation, and one with a featureless dark region at the right hemidiaphragm"><figcaption><b class="cap-label">Figure 34.4.</b> <span class="cap-p"><strong>Detector saturation.</strong> Left, about twice the intended manual technique erased the femurs. Right, 40% too much clipped the region at the diaphragm (arrow). <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 6.</span></span></figcaption></figure>
+
+<h3 id="s8-3-4-3">Calibration and uniformity correction</h3>
+<p>Anything present during calibration is built into the correction maps and then appears, inverted, on every later image. Examples are a pillow edge left in the beam, lead debris near the tube port (Lesson 9) and residual signal from the previous exposure. Skipping the offset calibration after a battery change can print an inverted ghost of the previous patient and laterality marker, and the fix is a new offset calibration. The inversion is the clue: lag and incomplete CR erasure leave positive ghosts.</p>
+<p>Check a flat-field image after every calibration, in every detector configuration. Faint stripes confined to raw-radiation areas reflect the limits of the correction at very high exposure and do not justify a repeat.</p>
+<p class="callout"><strong>What they ask.</strong> Match the artifact to its fix. Circuit-board shadows are backscatter, so collimate and put lead behind the detector. An inverted ghost is a bad calibration, so recalibrate. A featureless clipped region is saturation, and processing cannot recover it.</p>
+</section>
+
+<section><h2 id="pl34-key">If you remember nothing else</h2>
+<ul>
+<li>mAs controls noise, kV controls contrast, penetration and dose, geometry controls sharpness, and collimation and grids control scatter.</li>
+<li>Halving the noise costs four times the dose, and dose creep is visible only through the deviation index.</li>
+<li>Superimposed anatomy is solved with another view, dual-energy subtraction or tomosynthesis, never with more mAs.</li>
+<li>Grid cutoff patterns are a central band for an upside-down grid, symmetric edge loss for the wrong SID, and uniform loss for decentering or tilt.</li>
+<li>The heel effect lowers intensity on the anode side, so the thicker anatomy goes under the cathode.</li>
+<li>CR artifacts are double exposure, fog, dust, cracks, incomplete erasure and field-recognition errors.</li>
+<li>DR artifacts are readout lines, dead pixels, backscatter shadows, saturation and inverted calibration ghosts.</li>
+<li>Processing errors are fixed by reprocessing, whereas a repeat exposure only adds dose.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl34-refs">Sources</h2>
+<ol>
+<li>Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+</ol></section>

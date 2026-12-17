@@ -1,0 +1,95 @@
+{
+ "slot": "PL61",
+ "questions": [
+  {
+   "id": "PHY27-019",
+   "kind": "scenario",
+   "topic": "Duplex Scanning",
+   "stem": "During duplex scanning of a deep vessel the spectral trace aliases. The sonographer freezes the B-mode image while the spectrum keeps running. Why can this help?",
+   "options": [
+    "It gives Doppler all the transmit time, so the PRF and Nyquist limit rise",
+    "It lowers the transmitted frequency",
+    "It switches off the wall filter",
+    "It reduces the insonation angle"
+   ],
+   "answer": 0,
+   "explain": "In duplex mode B-mode and Doppler share transmit time, which lowers the PRF available to Doppler. Freezing the image restores the full PRF, raising the Nyquist limit. It changes neither frequency, wall filter nor angle.",
+   "ref": "s12-2-7-6"
+  },
+  {
+   "id": "PHY27-020",
+   "kind": "scenario",
+   "topic": "Color Doppler",
+   "stem": "In a straight segment of the common carotid artery, color in the center of the lumen changes abruptly from the brightest red shade to the brightest blue shade with no black boundary between them. What is the most likely explanation?",
+   "options": [
+    "True flow reversal at that point",
+    "Aliasing because the mean velocity exceeds the Nyquist limit",
+    "Flow perpendicular to the beam",
+    "Excessive wall filter"
+   ],
+   "answer": 1,
+   "explain": "Aliasing wraps the highest velocities in one direction to the highest in the other, so bright red meets bright blue directly. True reversal passes through zero velocity, shown as a black band. Flow at 90° gives no color rather than a color change.",
+   "ref": "s12-2-7-7"
+  },
+  {
+   "id": "PHY27-021",
+   "kind": "scenario",
+   "topic": "Power Doppler",
+   "stem": "For suspected testicular torsion with very slow intratesticular flow, power Doppler is selected. Which property explains its advantage?",
+   "options": [
+    "It shows the mean velocity and flow direction in each pixel",
+    "It maps signal strength, so it detects slow flow without aliasing",
+    "It is immune to flash artifact from patient and tissue motion",
+    "It has the highest frame rate of all the Doppler modes"
+   ],
+   "answer": 1,
+   "explain": "Power Doppler displays the strength of the Doppler signal rather than its frequency, so it does not alias, depends little on angle and detects slow, small-volume flow. It usually shows no direction, is prone to flash artifact and is slowed by frame averaging.",
+   "ref": "s12-2-7-8"
+  },
+  {
+   "id": "PHY27-022",
+   "kind": "scenario",
+   "topic": "Compound Imaging",
+   "stem": "An echogenic focus in the gallbladder shows no definite posterior shadow. Which change is most likely to reveal a shadow if it is a stone?",
+   "options": [
+    "Turn spatial compounding off",
+    "Turn tissue harmonic imaging off",
+    "Move the focal zone well deep to the echogenic focus",
+    "Widen the dynamic range"
+   ],
+   "answer": 0,
+   "explain": "Spatial compounding averages beams from several angles, which fills in shadows behind small stones; turning it off restores the shadow. Harmonics sharpen shadows, so turning them off would hurt, and the focal zone should be placed at the stone, not deep to it, so the beam is narrower than the stone. Widening the dynamic range softens contrast and does not create a shadow.",
+   "ref": "s12-2-8-1"
+  },
+  {
+   "id": "PHY27-023",
+   "kind": "concept",
+   "topic": "Harmonic Imaging",
+   "stem": "Compared with fundamental imaging at the same transmit frequency, tissue harmonic imaging:",
+   "options": [
+    "Improves penetration in a fatty liver because the harmonic is lower in frequency",
+    "Weakens acoustic shadowing behind stones",
+    "Doubles frame rate because two pulses are fired per line",
+    "Reduces reverberation and side-lobe artifacts but costs penetration"
+   ],
+   "answer": 3,
+   "explain": "Harmonics are generated beyond the body wall and mostly by the strong main lobe, so reverberation and side-lobe clutter fall and cysts clear. The harmonic is at twice the frequency and is weak, so penetration suffers. Shadows become sharper, and pulse inversion halves rather than doubles frame rate.",
+   "ref": "s12-2-8-2"
+  },
+  {
+   "id": "PHY27-024",
+   "kind": "calculation",
+   "topic": "Elastography",
+   "stem": "Two-dimensional shear-wave elastography of the liver measures a shear-wave speed of 2.0 m/s. Assuming tissue density of 1000 kg/m³, what is the approximate Young's modulus?",
+   "options": [
+    "4 kPa",
+    "6 kPa",
+    "12 kPa",
+    "36 kPa"
+   ],
+   "answer": 2,
+   "explain": "E = 3ρc² ≈ 3 × 2.0² = 12 kPa. Under the SRU rule of four this lies in the 9–13 kPa range that suggests compensated advanced chronic liver disease. Forgetting to square the speed gives 6 kPa; squaring 3 × 2 gives 36 kPa.",
+   "ref": "s12-2-8-5"
+  }
+ ]
+}

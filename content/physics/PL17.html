@@ -1,0 +1,96 @@
+<!--title: Displays, reading rooms and what the eye can detect-->
+<section><h2 id="s5-6">The display and the reading room</h2>
+<p>Display questions are number questions: the luminance targets, the room light, the pixel pitch, and the correct fix when a bright room washes out the dark end of an image.</p>
+
+<h3 id="s5-6-1">Display technology</h3>
+<p>Diagnostic displays are almost all <strong>liquid crystal displays (LCDs)</strong>. An LED backlight shines through a polarizer, a layer of liquid crystal cells and a second polarizer, and the voltage on each cell rotates the light's polarization to set how much gets through. The crystal never blocks light completely, so some backlight leaks and black is never truly black.</p>
+<p>Backlights dim with age. A medical-grade display measures its own output and drives the backlight harder to hold its calibration. A consumer display cannot, so the ACR discourages consumer displays for primary interpretation. An LCD should be fed a digital signal at its native resolution.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Self-emitting <strong>OLED</strong> panels give deep blacks but still have calibration, burn-in and QA problems, and CRTs are obsolete.</p>
+
+<h4 id="s5-6-1-color">Grayscale and color displays</h4>
+<p>A color LCD builds each pixel from red, green and blue subpixels behind filters that absorb much of the light. A <strong>monochrome</strong> medical LCD has no filters, so the same backlight gives a brighter image and lasts longer, which is why mammography was traditionally read on 5-megapixel grayscale displays. Bright color medical displays now meet the luminance targets and are standard for general reading, where fused PET/CT, Doppler and parametric maps need color. Displays used for the same purpose should share one white point (CIE illuminant D65), so that gray looks the same on each.</p>
+<p>Graphics systems drive 8 bits per channel, so a gray image has 256 display levels. There are 10-bit chains, but they have not been shown to change diagnoses. A 12-bit image (4,096 values) is therefore always mapped through a window/level lookup table (Lesson 16).</p>
+<p><strong>Tablets and phones</strong> are fast and portable for urgent consults, and that is where the good news ends. The screen is small (images are minified or must be panned), brightness changes with auto-dimming, there is no GSDF calibration or QC, room glare lifts the black level, and a lost unencrypted device is a privacy breach. Treat them as secondary displays unless they are tested and managed like a workstation.</p>
+
+<h3 id="s5-6-2">Display characteristics</h3>
+<h4 id="s5-6-2-luminance">Luminance</h4>
+<p><strong>Luminance</strong> is the light leaving a surface toward the eye, measured in cd/m² (nits) with a photometer. <strong>Illuminance</strong> is the light falling on a surface, measured in lux with an illuminance meter.</p>
+<p>L<sub>min</sub> and L<sub>max</sub> are the luminances of the darkest and brightest gray levels. L<sub>amb</sub> is room light reflected by the screen, measured with the display off. The eye sees the sums L′<sub>min</sub> = L<sub>min</sub> + L<sub>amb</sub> and L′<sub>max</sub> = L<sub>max</sub> + L<sub>amb</sub>.</p>
+<p>The <strong>luminance ratio</strong> L′<sub>max</sub>/L′<sub>min</sub> should be about 350 (range 250–450), which is close to a chest film on a light box; larger ratios exceed what the adapted eye can use. L′<sub>min</sub> should be at least 1.0 cd/m², because below that vision becomes mesopic and contrast sensitivity collapses. Those two numbers together are why a diagnostic display needs L′<sub>max</sub> ≥ 350 cd/m². A mammography display needs L′<sub>max</sub> ≥ 420 cd/m² with L′<sub>min</sub> ≥ 1.2 cd/m² (<a class="xref" href="#x-phy08-t1">Table 17.1</a>).</p>
+<p>The calculation question goes like this. A display has L<sub>min</sub> 0.8 and L<sub>max</sub> 349.8 cd/m², and the room adds an L<sub>amb</sub> of 0.2, so L′<sub>min</sub> is 1.0, L′<sub>max</sub> is 350 and the ratio is 350. Someone turns on the overhead lights and L<sub>amb</sub> rises to 2 cd/m². L′<sub>min</sub> becomes 2.8, L′<sub>max</sub> becomes 351.8, the ratio falls to about 126, and the darkest grays merge. A brighter backlight does not fix this. A darker room does.</p>
+
+<figure class="tbl" id="x-phy08-t1"><figcaption><b class="cap-label">Table 17.1.</b> <span class="cap-title">Current ACR–AAPM display targets and QC</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>Recommendation</th><th>When checked</th></tr></thead>
+<tbody>
+<tr><td>L′<sub>max</sub></td><td>≥ 350 cd/m² diagnostic; ≥ 420 mammography; ≥ 250 other uses</td><td>Setup, then annually (within 10% of target)</td></tr>
+<tr><td>L′<sub>min</sub></td><td>≥ 1.0 cd/m² diagnostic; ≥ 1.2 mammography; ≥ 0.8 other uses</td><td>Setup, then annually (within 10% of target)</td></tr>
+<tr><td>Ambient</td><td>25–75 lux; L<sub>amb</sub> &lt; ¼ L<sub>min</sub> unless built into calibration</td><td>Setup, annually, after room changes</td></tr>
+<tr><td>Luminance response</td><td>Within ±10% of the GSDF (±20% non-diagnostic)</td><td>Setup, then annually</td></tr>
+<tr><td>Uniformity</td><td>Deviation &lt; 15%</td><td>Setup</td></tr>
+<tr><td>Visual test patterns (TG270-sQC or TG18-QC, uniform fields)</td><td>All low-contrast targets and finest line pairs visible; no significant blemishes</td><td>At least quarterly</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>From the ACR–AAPM display standard (2024). Mammography workstations also have monthly checks (Lesson 38).</p></div>
+</figure>
+
+<h4 id="s5-6-2-pitch">Pixel pitch and matrix size</h4>
+<p><strong>Pixel pitch</strong> is the distance between display pixel centers, and the <strong>matrix</strong> is the pixel count: 1536 × 2048 is "3 MP" and 2048 × 2560 is "5 MP". Pitch decides what detail can be shown, because the highest displayable frequency is 1/(2 × pitch). A 3 MP panel with a 54 cm diagonal has a pitch of about 0.21 mm, so its Nyquist frequency is about 2.4 cycles/mm. That matches the roughly 2.5 cycles/mm the eye can resolve at 60 cm. The recommended pitch is about 0.2 mm (no larger than 0.215 mm), and a finer pitch adds nothing at arm's length.</p>
+<p>A display can lose detail but never add it. Only about 38% of a mammogram of about 3,300 × 4,100 pixels (13.6 million) fits at full resolution on a 5 MP display (5.2 million). Shown whole, the image is minified about 1.6-fold, and fine calcifications can be averaged away. The larger mammography matrix does not show finer detail than the eye can see. It lets more of the image sit on screen at 1:1, so you pan less.</p>
+<p class="callout"><strong>What they ask.</strong> Know the luminance and room-light numbers in the table and a pitch of about 0.2 mm. Search for calcifications at full-resolution (1:1) zoom, because leaning toward a fit-to-screen image cannot recover pixels that were never displayed.</p>
+
+<h4 id="s5-6-2-qc">Quality control</h4>
+<p>The exam asks who does what and how often. A trained user reviews a <strong>test pattern</strong> (AAPM TG18-QC or the newer TG270-sQC) and uniform gray fields at least quarterly, looking for faded low-contrast targets, dead pixels and blotchy nonuniformity. A medical physicist measures luminance, ambient light and the luminance response with a calibrated external photometer at installation and annually. Built-in sensors handle routine automatic calibration but must be cross-checked against an external meter roughly every 10,000 backlight hours. Displays on one workstation should be matched.</p>
+
+<h4 id="s5-6-2-gsdf">The GSDF and just noticeable differences</h4>
+<p>A <strong>just noticeable difference (JND)</strong> is the smallest luminance change an average observer can see at a given brightness. The eye is less sensitive in the dark: the just-visible relative change is about 2.4% at 1 cd/m² against 0.7% at 350 cd/m². Linear luminance steps would therefore waste levels in the bright range and lose contrast in the dark.</p>
+<p>From Barten's model of human contrast sensitivity, DICOM Part 14 defines the <strong>Grayscale Standard Display Function (GSDF)</strong>: 1,023 luminance levels from 0.05 to 4,000 cd/m², each one JND above the last. Calibrating to the GSDF sets each gray level so that equal pixel-value steps give equal perceived steps, in dark and bright regions alike (<a class="xref" href="#x-phy08-d1">Figure 17.1</a>). Windowing is a separate lookup-table step.</p>
+
+<figure class="fig" id="x-phy08-d1"><img src="/physics/img/PHY08-d1.svg" width="860" height="420" alt="Left, the DICOM GSDF curve of luminance against JND index with the range from 1 to 350 candela per square metre highlighted; right, the contrast of one JND falling from about 2.4 percent at 1 to 0.7 percent at 350 candela per square metre"><figcaption><b class="cap-label">Figure 17.1.</b> <span class="cap-p"><strong>Why displays are calibrated to the GSDF.</strong> (A) Luminance for each JND index. A display from 1 to 350 cd/m² spans about 580 JNDs, so each of its 256 gray steps is about two JNDs. (B) The just-visible relative change rises steeply in the dark.</span></figcaption></figure>
+
+<p>The payoff is consistency: GSDF-calibrated displays with the same L′<sub>min</sub> and L′<sub>max</sub> present an image identically. Conformance is tested at 18 equally spaced gray levels, and diagnostic displays must agree within ±10%.</p>
+
+<h3 id="s5-6-3">Viewing conditions</h3>
+<h4 id="s5-6-3-distance">Viewing distance</h4>
+<p>The recommendations assume arm's length, about 60 cm. At that distance one arcminute, the acuity of a 20/20 eye, spans about 0.17 mm, so a 0.2 mm pitch looks continuous. Contrast sensitivity peaks near 0.5 cycles/mm at this distance, so magnifying a subtle finding moves its detail toward the frequencies you see best. Zoom rather than lean in.</p>
+
+<h4 id="s5-6-3-angle">Viewing angle</h4>
+<p>LCD output depends on direction. Off axis, dark levels brighten and bright levels dim, so the luminance ratio shrinks and the GSDF calibration no longer holds. Medical displays use wide-angle panels (in-plane switching or better), but you should still sit centered and angle the side displays toward your eyes. Do not judge subtle densities from over a colleague's shoulder.</p>
+
+<h4 id="s5-6-3-ambient">Ambient lighting and illuminance</h4>
+<p>Reflected room light adds L<sub>amb</sub> to every gray level and hurts the dark end most, where the eye is already least sensitive (<a class="xref" href="#x-phy08-d1">Figure 17.1</a>B). The ACR recommends 25–75 lux and L<sub>amb</sub> below a quarter of L<sub>min</sub>. The older TG18 report (2005) favored darker rooms, especially for mammography, but low-reflection modern LCDs allow the current, less tiring levels. Use indirect, dimmable lighting and keep windows and light boxes out of view.</p>
+<p class="callout"><strong>What they ask.</strong> Ambient light lowers the effective luminance ratio and erases contrast in the darkest regions, such as lung on a chest radiograph. The fix is a darker room, not a brighter display, a wider window or a 10-bit graphics card.</p>
+</section>
+
+<section><h2 id="s5-7">The observer</h2>
+<h3 id="s5-7-1">Acuity, contrast sensitivity and conspicuity</h3>
+<p><strong>Visual acuity</strong> is the finest high-contrast detail the eye resolves, about one arcminute. <strong>Contrast sensitivity</strong> is the inverse of the faintest visible contrast. It depends on detail size (best at intermediate sizes, poor for very coarse and very fine patterns) and on brightness: in bright light the threshold ΔL/L is nearly constant (<strong>Weber's law</strong>), and in dim light it rises steeply.</p>
+<p>Detection in noise follows the <strong>Rose model</strong>: an object is reliably seen only when its signal-to-noise ratio exceeds about 3–5. For quantum noise, SNR ∝ C × d × √(fluence), where C is the contrast and d the diameter. Large or high-contrast objects survive heavy noise, and small faint ones vanish first (<a class="xref" href="#x-phy08-p1">Figure 17.2</a>). The square root is where the calculation questions come from: halve the diameter at the same contrast and the SNR halves, so √(fluence) must double, which means four times the dose.</p>
+
+<figure class="fig" id="x-phy08-p1"><img src="/api/img?k=phys/PHY08-p1.webp" width="1000" height="384" alt="Two CT pulmonary angiography images of the same segmental artery at 90 mAs and 10 mAs, with an arrow on a filling defect that is visible on both"><figcaption><b class="cap-label">Figure 17.2.</b> <span class="cap-p"><strong>Conspicuity in noise.</strong> CT pulmonary angiograms at 90 and 10 mAs (100 kVp). Cutting the dose ninefold triples the noise (√9 = 3), yet the segmental embolus (arrow) stays obvious, because a defect in a brightly enhanced artery is high contrast and large relative to the noise grain. A small low-contrast liver lesion would not survive the same cut. <span class="cap-src">Source: Litmanovich DE et al, RadioGraphics 2014, Figure 6.</span></span></figcaption></figure>
+
+<p><strong>Conspicuity</strong> is how much a lesion stands out. Beyond its own contrast and size, it depends on how complex the background is. Overlapping normal structures (<em>anatomical noise</em>) usually limit detection on radiographs and mammograms more than quantum noise does, which is why tomosynthesis, CT and dual-energy subtraction help.</p>
+<p>Eye-tracking studies sort misses into three types. A <strong>search</strong> error means the lesion was never fixated. A <strong>recognition</strong> error means it was fixated but not noticed. A <strong>decision</strong> error means it was noticed and judged normal. <strong>Satisfaction of search</strong>, stopping after the first finding, causes many second misses. Fatigue and interruptions worsen all types of error, which is awkward for a specialty that runs on both.</p>
+<p class="callout"><strong>What they ask.</strong> When noise rises, the small low-contrast lesion is lost first. A nodule that was looked at, noticed and dismissed as a vessel is a decision error, not a search or recognition error.</p>
+</section>
+
+<section><h2 id="pl17-key">If you remember nothing else</h2>
+<ul>
+<li>Luminance (cd/m²) leaves the display, illuminance (lux) falls on it, and the eye sees display luminance plus reflected ambient luminance.</li>
+<li>A diagnostic display needs L′<sub>max</sub> ≥ 350 cd/m² and L′<sub>min</sub> ≥ 1.0 cd/m² with a ratio of about 350, and a mammography display needs 420 and 1.2 cd/m².</li>
+<li>Reading rooms should be at 25–75 lux with L<sub>amb</sub> below a quarter of L<sub>min</sub>, and the fix for washed-out dark regions is a darker room.</li>
+<li>Pixel pitch is about 0.2 mm at about 60 cm, display Nyquist is 1/(2 × pitch), and calcifications are searched for at 1:1 zoom.</li>
+<li>The GSDF spaces gray levels in equal JNDs, and diagnostic displays must conform within ±10%.</li>
+<li>Users view test patterns at least quarterly, and the physicist tests annually.</li>
+<li>The Rose model says detection needs an SNR of about 3–5, small low-contrast objects are lost first, and misses are search, recognition or decision errors.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl17-refs">Sources</h2>
+<ol>
+<li>American College of Radiology, American Association of Physicists in Medicine. ACR–AAPM Technical Standard for Diagnostic Interpretation Displays (adopted 2024). https://gravitas.acr.org/PPTS/GetDocumentView?docId=59</li>
+<li>American College of Radiology, AAPM, SIIM. ACR–AAPM–SIIM Technical Standard for Electronic Practice of Medical Imaging (revised 2022). https://gravitas.acr.org/PPTS/GetDocumentView?docId=136</li>
+<li>Bevins N, Flynn M, Silosky M, Marsh R, Walz-Flannigan A, Badano A. Display Quality Assurance: The Report of AAPM Task Group 270 (AAPM Report No. 270). College Park, MD: AAPM; 2019. doi:10.37206/183</li>
+<li>Samei E, Badano A, Chakraborty D, et al. Assessment of display performance for medical imaging systems: executive summary of AAPM TG18 report. Med Phys 2005;32(4):1205–1225. doi:10.1118/1.1861159</li>
+<li>National Electrical Manufacturers Association. DICOM PS3.14: Grayscale Standard Display Function. https://dicom.nema.org/medical/dicom/current/output/chtml/part14/PS3.14.html</li>
+<li>Rose A. Vision: Human and Electronic. New York: Plenum Press; 1973.</li>
+<li>Litmanovich DE, Tack DM, Shahrzad M, Bankier AA. Dose reduction in cardiothoracic CT: review of currently available methods. RadioGraphics 2014;34(6):1469–1489. doi:10.1148/rg.346140084</li>
+<li>Kundel HL, Nodine CF, Carmody D. Visual scanning, pattern recognition and decision-making in pulmonary nodule detection. Invest Radiol 1978;13(3):175–181.</li>
+</ol></section>

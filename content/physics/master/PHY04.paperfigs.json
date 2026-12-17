@@ -1,0 +1,4 @@
+[
+  { "file": "PHY04-p1", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 8, "figure": "Figure 8", "panels": "a and b", "crop": [0.368, 0.1748, 0.884, 0.421], "note": "pinhole (inverse) images of the focal spot from lead debris near the tube port" },
+  { "file": "PHY04-p2", "pdf": "tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.pdf", "page": 11, "figure": "Figure 13", "panels": "all", "crop": [0.479, 0.060, 0.813, 0.321], "note": "bar-pattern resolution phantom at 45 degrees to the anode-cathode axis" }
+]

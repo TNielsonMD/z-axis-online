@@ -1,0 +1,230 @@
+{
+  "slot": "GI10",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old man had a difficult, traumatic endotracheal intubation and is now ventilated and unable to swallow contrast. Axial non-contrast CT of the upper chest displayed in a lung window is shown. Which finding does the arrow indicate?",
+      "image": {
+        "src": "5965460/bjr.20170629.g005.webp",
+        "crop": [
+          0,
+          0,
+          0.528,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the upper chest in lung window"
+      },
+      "options": [
+        "Pneumomediastinum",
+        "Normal gas in the esophageal lumen",
+        "Tracheal diverticulum",
+        "Apical lung bleb",
+        "Pneumopericardium"
+      ],
+      "answer": 0,
+      "explain": "Small gas locules dissecting along the mediastinal fat next to the trachea and esophagus are pneumomediastinum, here a sentinel sign of upper thoracic esophageal injury from intubation. Because the gas could come from either the trachea or the esophagus, endoscopy or further evaluation is needed to locate the injury. A non-contrast scan is valuable because a dense oral contrast bolus can obscure subtle mediastinal gas.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 63-year-old man has fever 2 weeks after esophagectomy with an upper thoracic anastomosis. Axial CT of the upper chest in a lung window is shown. Click the abnormality.",
+      "image": {
+        "src": "5965460/bjr.20170629.g007.webp",
+        "crop": [
+          0,
+          0.515,
+          0.325,
+          1
+        ],
+        "alt": "Axial CT of the upper chest in lung window"
+      },
+      "spot": [
+        0.03,
+        0.15,
+        0.45,
+        0.85
+      ],
+      "explain": "A thick-walled air- and fluid-containing collection lies in the right paramediastinal region and extends into the right upper lobe, next to the anastomosis and posterior to the gastric conduit. Such a collection may be an abscess, infected hematoma or an ongoing leak, so CT with oral contrast or a contrast esophagogram is needed to show whether it communicates with the lumen. Here an anastomotic leak was confirmed and treated with a covered stent.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 59-year-old woman has fever 6 days after Nissen fundoplication. Axial contrast-enhanced CT of the upper abdomen is shown. Before percutaneous drainage is planned, what is the next best step?",
+      "image": {
+        "src": "5965460/bjr.20170629.g006.webp",
+        "crop": [
+          0,
+          0,
+          0.483,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the upper abdomen"
+      },
+      "options": [
+        "Repeat CT after dilute water-soluble oral contrast",
+        "Immediate percutaneous drainage",
+        "Tc-99m labeled leukocyte scan",
+        "MRI of the upper abdomen",
+        "Repeat the same CT in 1 week"
+      ],
+      "answer": 0,
+      "explain": "A thick-walled perianastomotic collection with fluid and gas could be an abscess, infected hematoma or an esophageal leak. Oral contrast distinguishes them: extravasation into the collection indicates a leak, while a non-filling collection is usually an abscess, hematoma, seroma or chylous collection that can be drained or managed conservatively. In this case no extravasation was seen, and the abscess resolved with antibiotics and drainage.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 66-year-old woman develops fever and tachycardia 4 days after paraesophageal hernia repair. A frontal image from a water-soluble contrast upper GI study is shown. The surgical team remains concerned about a leak. What is the next best step?",
+      "image": {
+        "src": "5965460/bjr.20170629.g002.webp",
+        "crop": [
+          0,
+          0,
+          0.318,
+          1
+        ],
+        "alt": "Frontal fluoroscopic image from an upper GI contrast study"
+      },
+      "options": [
+        "CT of the chest and upper abdomen with oral contrast",
+        "Thin barium esophagogram",
+        "Repeat water-soluble study in 1 week",
+        "Start oral feeding",
+        "Chest radiograph"
+      ],
+      "answer": 0,
+      "explain": "The upper GI study shows smooth passage of contrast into the stomach without visible extravasation, but fluoroscopy can miss small leaks. When clinical suspicion persists, CT with oral contrast is the next step because it is more sensitive for small leaks and also characterizes collections, pleural and pulmonary complications. In this patient, CT showed contrast extravasating into the hernia sac.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old man underwent resection of an epiphrenic diverticulum with fundoplication. Postoperatively, a large air-filled structure appears above the left hemidiaphragm, does not decompress after nasogastric tube placement, and fills with oral contrast. Coronal CT is shown. What is the most likely explanation?",
+      "image": {
+        "src": "5965460/bjr.20170629.g008.webp",
+        "crop": [
+          0.31,
+          0.505,
+          0.655,
+          1
+        ],
+        "alt": "Coronal CT of the lower chest and upper abdomen"
+      },
+      "options": [
+        "Gastric fundus herniated above the wrap",
+        "Anastomotic leak with mediastinal abscess",
+        "Recurrent epiphrenic diverticulum",
+        "Loculated hydropneumothorax",
+        "Postoperative seroma"
+      ],
+      "answer": 0,
+      "explain": "The air-filled structure lies above the diaphragm, is in continuity with the stomach and has a bowel wall with mucosal folds, indicating herniation and incarceration of the gastric fundus above the wrap: a pseudoleak. Filling with oral contrast alone does not prove a leak. Mistaking a herniated viscus for a leak could lead to a drain being placed into the stomach, so relation to the diaphragm, a bowel signature and knowledge of the surgery are key.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 61-year-old man has persistent fever 2 weeks after esophagectomy. Axial non-contrast CT of the lower chest is shown, demonstrating a large multiloculated right pleural collection. Which underlying complication must be excluded?",
+      "image": {
+        "src": "5965460/bjr.20170629.g001.webp",
+        "crop": [
+          0.418,
+          0,
+          0.763,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the lower chest"
+      },
+      "options": [
+        "Anastomotic leak",
+        "Congestive heart failure",
+        "Pulmonary embolism",
+        "Hypoalbuminemia",
+        "Malignant pleural effusion"
+      ],
+      "answer": 0,
+      "explain": "A loculated pleural collection in a febrile patient after esophagectomy suggests empyema, and the most important cause to exclude is an anastomotic leak contaminating the pleural space. A non-contrast CT is inadequate to exclude a leak, so a contrast esophagogram or CT with oral contrast is required; in this patient a subsequent study confirmed the leak. Chylothorax is another postoperative cause of effusion but would not explain persistent fever.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "In a dual-phase CT esophageal leak protocol, a low-dose scan without oral or IV contrast is acquired before the oral contrast phase. What is the main purpose of this first phase?",
+      "options": [
+        "Identify sutures, hardware and residual contrast that can mimic a leak",
+        "Measure the attenuation of the oral contrast bolus",
+        "Time the arrival of IV contrast",
+        "Reduce the total radiation dose of the study",
+        "Assess esophageal peristalsis"
+      ],
+      "answer": 0,
+      "explain": "Surgical sutures, staples, drains and oral contrast retained from earlier studies are dense and can be mistaken for extravasated contrast on a single post-contrast scan. The baseline phase documents them before new contrast is given and also shows subtle sentinel pneumomediastinum that a dense contrast bolus can hide. It adds dose rather than reducing it, which is why it is performed at a lower dose.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A critically ill patient with suspected anastomotic leak after esophagectomy is at high risk of aspiration. Which statement about oral contrast for CT is most appropriate?",
+      "options": [
+        "Use dilute non-ionic water-soluble contrast, tailoring route and volume",
+        "Use undiluted high-density barium to maximize opacification",
+        "Use hyperosmolar ionic water-soluble contrast",
+        "Withhold oral contrast and rely on IV contrast alone",
+        "Give at least 1 liter of contrast to distend the conduit"
+      ],
+      "answer": 0,
+      "explain": "Dilute non-ionic water-soluble iodinated contrast is used for the leak protocol, with the route (oral or via feeding tube) and volume agreed with the surgical team and limited to what the patient tolerates. Aspiration can cause pneumonitis or pulmonary edema, a particular danger with hyperosmolar ionic agents. Omitting oral contrast greatly reduces sensitivity for small leaks.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A patient who had an esophagectomy is referred for a CT esophageal leak study. Which scan coverage is most appropriate?",
+      "options": [
+        "From the hyoid bone through the upper abdomen",
+        "From the thoracic inlet to the diaphragm only",
+        "From the carina to the diaphragm only",
+        "Upper abdomen only",
+        "Neck only"
+      ],
+      "answer": 0,
+      "explain": "Extended coverage from the hyoid through the chest and upper abdomen captures any cervical, mediastinal or intra-abdominal anastomosis and the collections associated with them in a single examination. A chest-only scan can miss a cervical anastomotic leak or an abdominal collection. Knowing the surgical approach and anastomosis site helps tailor the protocol.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "CT with oral contrast in a febrile patient after esophagectomy shows a rim-enhancing mediastinal collection that does not fill with oral contrast, with no extraluminal contrast elsewhere. Which is the most likely nature of the collection and its appropriate management?",
+      "options": [
+        "Abscess or other non-leak collection; drain or treat conservatively",
+        "Anastomotic leak; endoscopic stent placement",
+        "Anastomotic leak; urgent reoperation",
+        "Herniated viscus; endoscopic reduction",
+        "Normal postoperative appearance; no action"
+      ],
+      "answer": 0,
+      "explain": "Collections that do not fill with oral contrast usually represent abscesses, seromas, hematomas or chylous collections and can be drained percutaneously or managed conservatively. Collections that do fill with oral contrast usually represent leaks, which may need an endoscopic stent or reoperation, once a herniated or redundant viscus has been excluded.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 60-year-old man is clinically well 6 days after esophagectomy with an intrathoracic anastomosis, and the surgeon plans to start oral feeding. Which imaging is most appropriate?",
+      "options": [
+        "Routine water-soluble contrast esophagogram",
+        "CT chest with oral contrast",
+        "Dual-phase CT esophageal leak protocol",
+        "Chest radiograph only",
+        "No imaging before feeding"
+      ],
+      "answer": 0,
+      "explain": "In asymptomatic patients, a contrast esophagogram is obtained routinely before starting oral feeds to look for a leak and confirm there is no downstream obstruction or spasm; it is inexpensive and lower dose. CT with oral contrast is not used systematically but is reserved for symptomatic patients or those with a higher likelihood of a leak or other complication.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "Which esophagectomy anastomotic site is associated with lower mortality if an anastomotic leak occurs?",
+      "options": [
+        "Cervical anastomosis",
+        "Intrathoracic anastomosis at the level of the azygos vein",
+        "Intrathoracic anastomosis at the level of the carina",
+        "Intrathoracic anastomosis just above the diaphragm"
+      ],
+      "answer": 0,
+      "explain": "Leaks from a cervical anastomosis are associated with lower mortality than leaks from an intrathoracic anastomosis, because cervical leaks tend to drain locally instead of contaminating the mediastinum and pleural spaces. An intrathoracic leak can rapidly progress to mediastinitis, empyema, sepsis and multiorgan failure.",
+      "ref": "s2"
+    }
+  ]
+}

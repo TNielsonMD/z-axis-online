@@ -1,0 +1,91 @@
+{
+  "slot": "MK09",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 47-year-old woman has a soft, painless swelling of the palm that has been present for years. An axial T1-weighted MRI of the wrist is shown. The mass loses its signal completely on a fat-saturated sequence and does not enhance. What is the most likely diagnosis?",
+      "image": { "src": "3874501/WJR-5-455-g001.webp", "crop": [0.01, 0.1, 0.335, 0.9], "alt": "Axial T1-weighted MRI of the wrist" },
+      "options": ["Lipoma", "Subacute hematoma", "Ganglion cyst", "Giant cell tumor of tendon sheath", "Hemangioma"],
+      "answer": 0,
+      "explain": "A lobulated, homogeneous mass that is bright on T1, follows subcutaneous fat, suppresses completely with fat saturation and does not enhance is a lipoma, a determinate lesion that needs no biopsy. A subacute hematoma can also be bright on T1 from methemoglobin, but it stays bright on fat-saturated images. Ganglia are dark on T1 and bright on T2, and giant cell tumor of tendon sheath is low on T1 and T2.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 62-year-old man has a slowly enlarging, painless mass in the right thigh. An axial T1-weighted MRI of the thighs is shown, cropped to the right thigh. What is the most likely diagnosis?",
+      "image": { "src": "3874501/WJR-5-455-g014.webp", "crop": [0.1, 0.05, 0.52, 0.9], "alt": "Axial T1-weighted MRI of the right thigh" },
+      "options": ["Low-grade (well-differentiated) liposarcoma", "Simple lipoma", "Intramuscular hemangioma", "Subacute hematoma", "Myxoid liposarcoma"],
+      "answer": 0,
+      "explain": "A large, deep, lobulated, mostly fatty mass with thick, irregular or nodular septa (arrow) should be considered a low-grade liposarcoma (atypical lipomatous tumor) rather than a lipoma. A simple lipoma is homogeneous fat with at most a few thin septa. Low-grade liposarcoma is a classic malignant lesion with a deceptively benign appearance, so a fatty mass with thick septa or nodules needs biopsy. Myxoid liposarcoma usually contains little visible fat and is mostly fluid-bright on T2.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old man has paresthesias in the ulnar side of his hand and a firm mass in the forearm. A coronal T1-weighted MRI of the forearm is shown. Which sign do the arrows indicate?",
+      "image": { "src": "3874501/WJR-5-455-g006.webp", "crop": [0.02, 0.05, 0.51, 0.97], "alt": "Coronal T1-weighted MRI of the forearm" },
+      "options": ["Split-fat sign", "Target sign", "Fascicular sign", "Fascial tail sign", "Bowl-of-grapes sign"],
+      "answer": 0,
+      "explain": "A spindle-shaped intermuscular mass capped at its ends by a thin rim of fat, with a nerve entering it, is the split-fat sign of a peripheral nerve sheath tumor. Because the neurovascular bundle is normally surrounded by fat, a slowly growing nerve tumor keeps a fat rim around it. The target sign (bright periphery, dark center) and the fascicular sign (small ring-like bundles) are other nerve sheath tumor signs, but they are seen on T2-weighted images.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 60-year-old woman with knee osteoarthritis has fullness behind the knee. An axial gradient-echo MRI of the knee is shown. Which structure does the long arrow indicate?",
+      "image": { "src": "3874501/WJR-5-455-g004.webp", "crop": [0.51, 0.02, 0.99, 0.97], "alt": "Axial gradient-echo MRI of the knee" },
+      "options": ["Semimembranosus tendon", "Popliteal artery", "Tibial nerve", "Sartorius tendon", "Biceps femoris tendon"],
+      "answer": 0,
+      "explain": "The fluid-filled popliteal (Baker) cyst connects to the joint through a narrow neck (arrowhead) that passes between the semimembranosus tendon (arrow) and the medial head of the gastrocnemius. Seeing this neck between those two structures is what makes the lesion determinate, separating it from a cystic-looking tumor or a popliteal artery aneurysm. The popliteal artery and tibial nerve lie more centrally in the popliteal fossa.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 40-year-old woman has a slowly growing, painless, firm mass along the plantar aspect of a toe. The mass is low signal on T1-weighted images and enhances after contrast. An axial T2-weighted MRI through the toes is shown. What is the most likely diagnosis?",
+      "image": { "src": "3874501/WJR-5-455-g005.webp", "crop": [0.02, 0.335, 0.92, 0.6], "alt": "Axial T2-weighted MRI through the toes" },
+      "options": ["Giant cell tumor of tendon sheath", "Ganglion cyst", "Glomus tumor", "Lipoma", "Epidermoid inclusion cyst"],
+      "answer": 0,
+      "explain": "A solid mass wrapping a flexor tendon of a digit that stays heterogeneously low on T2 and enhances is giant cell tumor of tendon sheath; the low signal comes from hemosiderin. A ganglion is fluid-bright on T2 and only rim-enhances. A glomus tumor is small, subungual, and bright on T2 with avid enhancement.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old man has a tender lump at the lateral knee that appeared after a soccer injury 4 days ago. A coronal T1-weighted MRI of the knee is shown; on T2 the lesion is diffusely bright apart from a thin dark rim. What is the most likely diagnosis?",
+      "image": { "src": "3874501/WJR-5-455-g011.webp", "crop": [0.03, 0.05, 0.5, 0.95], "alt": "Coronal T1-weighted MRI of the knee" },
+      "options": ["Subacute hematoma", "Synovial sarcoma", "Lipoma", "Ganglion cyst", "Abscess"],
+      "answer": 0,
+      "explain": "A rim of T1 hyperintensity at the periphery of a collection (methemoglobin) with a thin, dark hemosiderin rim, a few days after injury, indicates an early subacute hematoma. Hematomas are a known mimic of malignancy, and sarcomas can bleed, so a presumed hematoma without a clear history should be followed to resolution or further evaluated. A lipoma is uniformly bright on T1, not just peripherally, and a ganglion is dark on T1.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 45-year-old man has a 7-cm deep mass in the anterior thigh. MRI shows a solid enhancing mass with heterogeneous T2 signal that does not match the appearance of any determinate lesion. What is the next best step?",
+      "options": ["Biopsy", "Follow-up MRI in 6 months", "Ultrasound for further characterization", "Dynamic contrast MRI to decide on biopsy", "Reassurance and discharge"],
+      "answer": 0,
+      "explain": "A soft-tissue mass that cannot be confidently assigned to a determinate category (lipoma, hemangioma, ganglion, nerve sheath tumor, hematoma and so on) is indeterminate and must be biopsied; a suspected malignancy should never be diagnosed on imaging alone. Dynamic enhancement curves and relaxation times overlap between benign and malignant tumors and cannot replace tissue. Imaging follow-up of a deep, large, heterogeneous mass risks delaying sarcoma treatment.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 55-year-old woman has a deep calf mass. MRI shows a well-circumscribed, encapsulated-appearing, solid enhancing mass with fairly homogeneous signal on T1 and T2. How should the well-defined margin be interpreted?",
+      "options": ["Non-aggressive local growth, but malignancy not excluded", "Reliable evidence that the mass is benign", "Evidence of a high-grade sarcoma", "Evidence of a lipoma", "An artifact of fat suppression"],
+      "answer": 0,
+      "explain": "Margins describe local behavior: a well-defined margin suggests non-aggressive growth and helps surgical planning, but it cannot separate benign from malignant tumors. Many sarcomas look well circumscribed because they push a pseudocapsule of compressed tissue ahead of them, and homogeneous signal does not guarantee a benign lesion either. Clinical data and, for indeterminate masses, biopsy decide the diagnosis.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 50-year-old man has biopsy-proven soft-tissue sarcoma of the thigh and needs local staging before surgery. Why is MRI preferred over CT for this purpose?",
+      "options": ["Better assessment of individual muscle involvement", "Much better measurement of tumor size", "Better depiction of tumor calcification", "Shorter scan time and lower cost", "Better detection of lung metastases"],
+      "answer": 0,
+      "explain": "MRI and CT measure tumor size and overall extent with similar accuracy, but MRI's superior soft-tissue contrast shows which individual muscles and compartments are involved, making it the local staging test of choice for extremity sarcoma. CT is better for calcification and is the test for lung metastases, which is part of distant, not local, staging.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 60-year-old woman had a thigh sarcoma resected and irradiated 2 years ago. Follow-up MRI shows enhancing tissue in the surgical bed. Which feature most strongly suggests recurrent tumor rather than postoperative change?",
+      "options": ["A nodular mass with mass effect", "Contrast enhancement of the tissue", "Linear high T2 signal along the scar", "Diffuse subcutaneous edema", "Low T2 signal throughout the tissue"],
+      "answer": 0,
+      "explain": "A discrete nodule or mass that displaces surrounding tissue is the most suggestive sign of recurrent sarcoma, and MRI is better than CT for finding it. Enhancement alone is unreliable because organizing scar and granulation tissue can enhance markedly too. Linear or sheet-like change along the surgical tract, diffuse edema and uniformly low T2 signal (mature fibrosis) favor post-treatment change.",
+      "ref": "s2"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!--title: Radiation units, prefixes and activity-->
+<section><h2 id="s3-1">The quantities and their units</h2>
+<p>Every dose limit, survey reading and radiopharmaceutical order is written in one of a handful of quantities, and each quantity has an SI unit and an older traditional unit. The exam tests three skills: picking the right quantity for the job, attaching the right unit, and converting between the two systems without slipping a factor of 10, 37 or 100. None of this is difficult. It is just very easy to get wrong when you are tired, which is why it is on the exam.</p>
+<p>The quantities form a ladder (<a class="xref" href="#x-phy03-d1">Figure 5.1</a>). Exposure and air kerma describe the beam. Absorbed dose is the energy left in tissue. Equivalent dose and effective dose add biological weighting, and they can only be calculated. This lesson covers the units themselves and activity. The next two lessons go up the ladder one rung at a time (Lessons 6 and 7).</p>
+
+<figure class="fig" id="x-phy03-d1"><img src="/physics/img/PHY03-d1.svg" width="860" height="560" alt="Staircase diagram linking exposure, air kerma, absorbed dose, equivalent dose and effective dose, with their units and the factor that converts each to the next"><figcaption><b class="cap-label">Figure 5.1.</b> <span class="cap-p"><strong>The ladder of radiation quantities.</strong> Each arrow carries the factor that converts one quantity into the next. The blue quantities can be measured, and the amber ones can only be computed.</span></figcaption></figure>
+
+<h3 id="s3-1-1">SI units</h3>
+<p>SI builds every quantity from seven base units, and the kilogram, meter, second and ampere are the ones that matter here. The radiation units are all derived from them, and there are four to know. The <strong>becquerel (Bq)</strong> is one nuclear decay per second and measures activity. The <strong>coulomb per kilogram (C/kg)</strong> measures exposure and has no special name. The <strong>gray (Gy)</strong> is 1 joule per kilogram and is used for kerma and absorbed dose. The <strong>sievert (Sv)</strong> is also 1 J/kg and is used for equivalent dose and effective dose.</p>
+<p>Gray and sievert have the same dimensions, but they are not interchangeable. A gray is a physical concentration of energy in a named material. A sievert has been weighted and refers to stochastic risk.</p>
+<p class="callout"><strong>What they ask.</strong> A skin dose written in mSv, or an effective dose written in mGy, is a classic distractor. If an answer choice has the right number attached to the wrong one of these two units, it is wrong.</p>
+
+<h4 id="s3-1-1-1-prefixes">Prefixes from nano to tera</h4>
+<p>Values in radiology run from nanograys of scatter behind a shielded wall to terabecquerels in a sealed source, so the prefixes do a lot of work (<a class="xref" href="#x-phy03-t1">Table 5.1</a>). Apart from centi, each step is a factor of 1,000.</p>
+<p>Two slips cause most of the errors. The first is case: m (milli) and M (mega) differ by 10<sup>9</sup>, and the only thing separating them is the shift key. The second is forgetting that a conversion often needs a change of prefix as well as a change of number. For example, 740 MBq = 0.74 GBq, and 0.5 mSv = 500 μSv.</p>
+
+<figure class="tbl" id="x-phy03-t1"><figcaption><b class="cap-label">Table 5.1.</b> <span class="cap-title">SI prefixes and where you meet them</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Prefix (symbol)</th><th>Factor</th><th>Where you meet it</th></tr></thead>
+<tbody>
+<tr><td>nano (n)</td><td>10<sup>−9</sup></td><td>nGy/h of scatter outside a shielded room</td></tr>
+<tr><td>micro (μ)</td><td>10<sup>−6</sup></td><td>μSv for an extremity radiograph</td></tr>
+<tr><td>milli (m)</td><td>10<sup>−3</sup></td><td>mGy of CTDI<sub>vol</sub>; mSv; mCi of a dosage</td></tr>
+<tr><td>centi (c)</td><td>10<sup>−2</sup></td><td>cGy in radiation oncology (1 cGy = 1 rad)</td></tr>
+<tr><td>kilo (k)</td><td>10<sup>3</sup></td><td>kBq of a small check source (1 μCi = 37 kBq); keV</td></tr>
+<tr><td>mega (M)</td><td>10<sup>6</sup></td><td>MBq of a diagnostic dosage; MeV</td></tr>
+<tr><td>giga (G)</td><td>10<sup>9</sup></td><td>GBq of a therapy dosage</td></tr>
+<tr><td>tera (T)</td><td>10<sup>12</sup></td><td>TBq of a sealed source</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s3-1-2">Traditional units</h3>
+<p>The traditional units come from the centimeter–gram–second era. They are the <strong>roentgen</strong> (R) for exposure, the <strong>rad</strong> for absorbed dose, the <strong>rem</strong> for dose equivalent and the <strong>curie</strong> (Ci) for activity. NIST accepts them because they remain common in the United States, but it discourages their use. The discouragement has had limited effect.</p>
+<p>The Nuclear Regulatory Commission (NRC) writes its rules in rem and curies, with the SI value in parentheses. FDA equipment rules give air kerma with the roentgen value beside it. Survey meters read in mR/h, and many departments still order dosages in mCi. You therefore need both systems, and <a class="xref" href="#x-phy03-t2">Table 5.2</a> puts every quantity and conversion in one place. It is worth noticing how few conversion factors there really are: 37 for activity, 100 for gray to rad and for sievert to rem, and about 8.76 mGy of air kerma for one roentgen.</p>
+
+<figure class="tbl" id="x-phy03-t2"><figcaption><b class="cap-label">Table 5.2.</b> <span class="cap-title">Radiation quantities, units and conversions</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>What it describes</th><th>SI unit</th><th>Traditional unit</th><th>Conversion</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Activity, A</td><td>Decays per second in a source</td><td>Bq</td><td>Ci</td><td>1 Ci = 3.7 × 10<sup>10</sup> Bq; 1 mCi = 37 MBq</td><td>Dosages, sealed sources</td></tr>
+<tr><td>Exposure, X</td><td>Ion charge made by x- or γ-rays per mass of air</td><td>C/kg</td><td>R</td><td>1 R = 2.58 × 10<sup>−4</sup> C/kg</td><td>Survey meters, legacy specifications</td></tr>
+<tr><td>Kerma, K</td><td>Kinetic energy given to charged particles per mass</td><td>Gy</td><td>none</td><td>1 R ≈ 8.76 mGy air kerma</td><td>Tube output, fluoroscopy dose displays</td></tr>
+<tr><td>Absorbed dose, D</td><td>Energy absorbed per mass of a stated material</td><td>Gy</td><td>rad</td><td>1 Gy = 100 rad; 1 rad = 10 mGy</td><td>Organ, skin and fetal doses</td></tr>
+<tr><td>Equivalent dose, H<sub>T</sub></td><td>Organ dose weighted for radiation type</td><td>Sv</td><td>rem</td><td>1 Sv = 100 rem; 1 rem = 10 mSv</td><td>Organ limits for workers</td></tr>
+<tr><td>Effective dose, E</td><td>Sum of weighted organ doses; stochastic detriment</td><td>Sv</td><td>rem</td><td>1 mSv = 100 mrem</td><td>Comparing exams; dose limits</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Exact definitions are from NIST and 10 CFR 20.1004–20.1005. The air kerma equivalent of the roentgen uses W<sub>air</sub>/e = 33.97 J/C.</p></div>
+</figure>
+</section>
+
+<section><h2 id="s3-2">Activity</h2>
+<p><strong>Activity</strong> is the number of nuclei that decay per unit time: A = λN, where λ is the decay constant and N is the number of radioactive atoms. It counts events. It says nothing about the energy emitted or the dose delivered, so 370 MBq of F-18 and 370 MBq of Tc-99m give very different patient doses. Decay, half-life and equilibrium have their own lesson (Lesson 77). Here they matter only for converting dosages and timing them.</p>
+
+<h3 id="s3-2-1">Dosage</h3>
+<p>In nuclear medicine, <strong>dosage</strong> means the amount of activity given to a patient. It is not a radiation dose. Dosage is in MBq or mCi, and dose is in mGy or mSv. The NRC uses the word this way throughout 10 CFR 35. A <em>prescribed dosage</em> is the activity, or range of activity, that the authorized user documents. A <em>unit dosage</em> is a single patient dosage prepared by a radiopharmacy that needs no further manipulation.</p>
+<p>Under 10 CFR 35.63, the activity of every dosage must be determined and recorded before it is given. This is done by direct measurement in a dose calibrator or, for a unit dosage, by decay correction from the licensed supplier's measurement. A dosage that is outside the prescribed range, or more than 20% from the prescribed dosage, may not be used unless the authorized user directs otherwise. The rule covers diagnostic dosages as well as therapy.</p>
+<p>Because the activity in the syringe falls continuously, the clock matters (<a class="xref" href="#x-phy03-d3">Figure 5.2</a>). Take a Tc-99m syringe that holds 20 mCi (740 MBq) at 08:00, for a prescribed dosage of 15 mCi (555 MBq). The 20% window is 12–18 mCi, so at 08:00 the syringe holds too much. The fraction remaining after time t is 2<sup>−t/6.01 h</sup>. The syringe reaches 18 mCi when that fraction is 0.9, at t ≈ 0.9 h, and it reaches 12 mCi when the fraction is 0.6, at t ≈ 4.4 h. It is therefore usable from about 08:55 to 12:26.</p>
+<p>Now suppose the patient arrives at 13:00. After 5 hours the fraction left is about 0.56, so the syringe holds about 11 mCi. That is below the 12 mCi lower bound, and it should not be given unless the authorized user says otherwise.</p>
+
+<figure class="fig" id="x-phy03-d3"><img src="/physics/img/PHY03-d3.svg" width="860" height="480" alt="Decay curve of a Tc-99m syringe from 20 mCi at 08:00, with matching MBq scale and a shaded band showing the 20 percent window around a 15 mCi prescription"><figcaption><b class="cap-label">Figure 5.2.</b> <span class="cap-p"><strong>One dosage, two scales and a clock.</strong> A Tc-99m syringe holds 20 mCi (740 MBq) at 08:00 and half of that after one 6-hour half-life. The shaded band is the 20% window around a prescribed dosage of 15 mCi (555 MBq), which is 12–18 mCi, and the syringe is inside it from about 08:55 to 12:26. The MBq axis is the mCi axis times 37.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Dosage is administered activity in MBq or mCi, not a dose. A dosage more than 20% from the prescription may not be given unless the authorized user directs otherwise. Expect to do the decay arithmetic yourself to find out which side of the line a late syringe falls on.</p>
+
+<h3 id="s3-2-2">Becquerel</h3>
+<p>One becquerel is one decay per second, which is a tiny amount of activity. Diagnostic dosages are therefore in MBq and therapy dosages are in GBq: about 370 MBq of F-18 FDG, 740–1,110 MBq of Tc-99m MDP, and several GBq of I-131 or Lu-177.</p>
+
+<h3 id="s3-2-3">Curie</h3>
+<p>The curie is defined as exactly 3.7 × 10<sup>10</sup> Bq, which is 37 GBq. Because the prefixes scale together, the same factor of 37 links every matching pair: 1 Ci = 37 GBq, 1 mCi = 37 MBq and 1 μCi = 37 kBq. To go from mCi to MBq, multiply by 37. To go from MBq to mCi, divide by 37, which is about the same as multiplying by 0.027.</p>
+<p>Some conversions to try: 10 mCi = 370 MBq, 25 mCi = 925 MBq and 100 mCi = 3.7 GBq. In the other direction, 555 MBq ÷ 37 = 15 mCi, and 1 MBq ≈ 27 μCi. The wrong answers on the exam are built from predictable mistakes. One is moving the decimal point instead of using 37. Another is multiplying by 27 when the factor should have been 37. The third is multiplying when you should have divided.</p>
+<p class="callout"><strong>What they ask.</strong> 1 mCi = 37 MBq exactly. To check an answer, round 37 to 40: 20 mCi is “about 800” MBq, so 740 MBq is right, and 74 or 7,400 MBq is a prefix slip.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The curie was first set as roughly the activity of one gram of radium-226, and only later given its exact definition. To see how small the becquerel is, the natural potassium-40 in an adult body amounts to several thousand becquerels. The NRC defines all four traditional units in 10 CFR 20.1004–20.1005.</p>
+</section>
+
+<section><h2 id="pl05-key">If you remember nothing else</h2>
+<ul>
+<li>The becquerel measures activity, the C/kg measures exposure, the gray measures kerma and absorbed dose, and the sievert measures equivalent dose and effective dose.</li>
+<li>Gray and sievert are both 1 J/kg but are not interchangeable: the gray is physical energy per mass in a named material, and the sievert is weighted for stochastic risk.</li>
+<li>Milli (m) and mega (M) differ by 10<sup>9</sup>, and every prefix step except centi is a factor of 1,000.</li>
+<li>1 Ci = 3.7 × 10<sup>10</sup> Bq, so 1 mCi = 37 MBq and 1 μCi = 37 kBq.</li>
+<li>1 Gy = 100 rad, 1 Sv = 100 rem, and 1 R is about 8.76 mGy of air kerma.</li>
+<li>Activity counts decays per second and says nothing about energy emitted or dose delivered.</li>
+<li>Dosage is administered activity in MBq or mCi, and under 10 CFR 35.63 it must be determined and recorded before it is given.</li>
+<li>A dosage more than 20% from the prescribed dosage may not be used unless the authorized user directs otherwise.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl05-refs">Sources</h2>
+<ol>
+<li>Thompson A, Taylor BN. Guide for the Use of the International System of Units (SI). NIST Special Publication 811, 2008 edition, Chapter 5 and Table 9. https://www.nist.gov/pml/special-publication-811</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 20.1004, Units of radiation dose, and 20.1005, Units of radioactivity. eCFR, current text checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30(k), Leakage radiation from the diagnostic source assembly, and 1020.32(d), Fluoroscopic air kerma rates. eCFR, checked December 2026. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-J/part-1020</li>
+<li>International Commission on Radiation Units and Measurements. Key Data for Ionizing-Radiation Dosimetry: Measurement Standards and Applications. ICRU Report 90. J ICRU 2014;14(1) (published 2016).</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 35.2, Definitions, and 35.63, Determination of dosages of unsealed byproduct material for medical use. eCFR, current text checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-35</li>
+</ol></section>

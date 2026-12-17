@@ -1,0 +1,98 @@
+<!--title: Technique charts, filtration, HVL and collimation-->
+<section><h2 id="s4-6-5">Technique charts</h2>
+<p>A <strong>technique chart</strong> lists the kV, the mAs (or the AEC cells and density), the focal spot, the grid and the SID for each projection, indexed by measured part thickness. Charts remain essential where AEC cannot be used: portables, extremities, small children and cross-table views.</p>
+<p>There are two classic designs. A <strong>fixed-kV, variable-mAs</strong> chart gives each anatomical region its optimal kV and scales the mAs with thickness. Because 3–4 cm of soft tissue is roughly one half-value layer at radiographic energies, the mAs must roughly double for every 3–4 cm of added thickness: 4 mAs for a 20 cm abdomen becomes about 8 mAs at 24 cm. A <strong>variable-kV</strong> chart holds the mAs fixed and adds kV as thickness grows (a traditional rule was about 2 kV per centimeter). Fixed-kV charts give more consistent contrast.</p>
+<p>Digital receptors made charts easier to use and easier to abuse. Processing normalizes image brightness, so an excessive technique is not visible, and techniques tend to drift upward over time. This is <strong>dose creep</strong>.</p>
+<p class="callout"><strong>What they ask.</strong> An overexposed digital image looks normal, so nobody catches dose creep by looking at images. A chart for a digital system should target an exposure index for each exam, and the deviation index of every image should be monitored (AAPM TG-116; Lesson 33).</p>
+<p>Children need size-based technique (thickness or weight bands, not age), as Image Gently promotes. In CT the protocol book plays the same role, with size-based reference settings that tube current modulation and automatic kV selection fine-tune (Lessons 50 and 53).</p>
+</section>
+
+<section><h2 id="s4-7">Beam modification</h2>
+<p>Filters change the spectrum of the beam and collimators change its shape. Both lower patient dose, and collimation also improves the image.</p>
+
+<h3 id="s4-7-1">Beam filtration</h3>
+<p>The low-energy photons in a raw bremsstrahlung spectrum are absorbed in the first few centimeters of tissue. They add skin dose and nothing to the image. <strong>Filtration</strong> removes them preferentially, because attenuation in the filter falls steeply with energy. The beam that emerges is <strong>harder</strong>: its mean energy and HVL are higher, its output is lower, and its maximum energy is unchanged, because the kVp sets that.</p>
+<p>For the same detector signal, more filtration means lower skin dose. It also means more mAs, more tube heat and slightly lower contrast.</p>
+
+<h4 id="s4-7-1-1">Inherent filtration</h4>
+<p><strong>Inherent filtration</strong> is everything built into the tube assembly: the glass or metal envelope, the insulating oil and the port window. In a general-purpose tube it is typically on the order of 0.5–1 mm aluminum equivalent, and the collimator's light-field mirror adds a little more. Mammography tubes use a beryllium window (Z = 4) to keep inherent filtration very low, so that the soft photons needed for breast contrast survive.</p>
+
+<h4 id="s4-7-1-2">Added filtration</h4>
+<p><strong>Added filtration</strong> is metal placed in the beam deliberately, usually at the tube port or in the collimator, and total filtration is inherent plus added. The exam expects you to match each material to its job.</p>
+<p><strong>Aluminum</strong> (Z = 13) is the standard radiographic filter. Many state regulations still require at least 2.5 mm Al total filtration for tubes operated above 70 kV, or proof that the HVL meets the federal table.</p>
+<p><strong>Copper</strong> (Z = 29) hardens the beam more per millimeter and is used in fluoroscopy, interventional and pediatric systems. Interventional units have selectable copper filters, commonly 0.1 to 0.9 mm, set by the protocol or by the automatic exposure rate control, with more copper for thin patients. An aluminum layer on the patient side of the filter absorbs copper's own fluorescence x-rays (about 8 keV, just below its 8.98 keV K-edge).</p>
+<p><strong>Molybdenum, rhodium and silver</strong> are the <strong>K-edge filters</strong> of mammography. Each is nearly transparent just below its K-edge (Mo 20.0, Rh 23.2, Ag 25.5 keV) and strongly absorbing just above it. A thin foil therefore passes a narrow energy window: it removes the very soft photons and also the higher-energy bremsstrahlung that would reduce contrast. Rhodium and silver shift the window up for thicker or denser breasts (Lessons 36 and 37).</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Since 2006 the FDA has required fluoroscopes with high-power tubes to offer selectable or automatic added filtration beyond the minimum HVL. Some CT scanners place a tin (Sn) prefilter in the beam for very low-dose lung and dual-energy work, and CT bowtie filters are commonly made of aluminum or Teflon.</p>
+
+<h4 id="s4-7-1-3">Minimum HVL</h4>
+<p>Regulators do not measure filters; they measure what the filters do. The <strong>half-value layer (HVL)</strong> is the thickness of aluminum that reduces the air kerma of the beam to half, measured in a narrow beam (Lesson 4). The FDA sets a minimum HVL at each kV (<a class="xref" href="#x-phy05-t2">Table 12.1</a>), and it raised the minimum for equipment made on or after 10 June 2006. There are therefore two sets of numbers, and a question that mentions the year of manufacture is not making conversation.</p>
+
+<figure class="tbl" id="x-phy05-t2"><figcaption><b class="cap-label">Table 12.1.</b> <span class="cap-title">FDA minimum HVL (mm Al) for diagnostic x-ray systems other than dental intraoral</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Tube voltage (kV)</th><th>Made before 10 June 2006</th><th>Made on or after 10 June 2006</th></tr></thead>
+<tbody>
+<tr><td>70</td><td>1.5</td><td>1.8</td></tr>
+<tr><td>80</td><td>2.3</td><td>2.9</td></tr>
+<tr><td>90</td><td>2.5</td><td>3.2</td></tr>
+<tr><td>100</td><td>2.7</td><td>3.6</td></tr>
+<tr><td>120</td><td>3.2</td><td>4.3</td></tr>
+<tr><td>150</td><td>4.1</td><td>5.4</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Values between the listed kV are interpolated. The 80 kV row is the one to memorize.</p></div>
+</figure>
+
+<p>The question usually runs like this. A radiographic room built in 2015 measures an HVL of 2.6 mm Al at 80 kV during its annual survey. That would have passed the old 2.3 mm limit, but it fails the 2.9 mm limit that applies to this unit, and filtration must be added before clinical use continues. A unit made in 1998 that measures 2.5 mm Al at 80 kV is compliant, because the old limit still applies to it. The minimum is a floor, not a ceiling: a typical modern radiographic beam at 80 kV has an HVL of about 3–4 mm Al.</p>
+<p>Mammography has its own rule: the HVL in mm Al must be at least kVp/100, for example 0.28 mm Al at 28 kVp.</p>
+<p class="callout"><strong>What they ask.</strong> Adding filtration raises the HVL and the mean energy, lowers output and skin dose, and leaves the maximum energy unchanged. The FDA minimum HVL at 80 kV is 2.9 mm Al for equipment made since June 2006 and 2.3 mm Al for older units.</p>
+
+<h4 id="s4-7-1-4">Shaped filters</h4>
+<p><strong>Shaped filters</strong> vary in thickness across the field to compensate for anatomy that varies in thickness. The one that gets tested is the CT <strong>bowtie filter</strong>, which is thin at the center and thick at the edges. It cuts dose to the thin periphery of the body, evens out the signal reaching the detector and reduces the range of intensities the detector must handle. The bowtie does not move with the patient, so it works only if the patient is centered. Off-centring gives asymmetric noise and extra dose to thin peripheral tissue such as the breasts and thyroid.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Many scanners pick a smaller or larger bowtie by field of view. In radiography, wedge filters place the thick end over thin anatomy, for example along the toes on a foot view or over the upper thoracic spine, and trough filters, thick at the sides, balance the lungs against the dense mediastinum on a chest view.</p>
+
+<h3 id="s4-7-2">Collimators</h3>
+<p>The <strong>collimator</strong> limits the field to the area of interest. It has upper lead blades near the port, which also stop off-focus radiation, lower adjustable shutters, and a lamp whose mirror image sits at the position of the focal spot, so that the light field traces the x-ray field.</p>
+
+<h4 id="s4-7-2-2">Light field and field size rules</h4>
+<p>The light field must match the x-ray field. The total misalignment of the edges along either the length or the width may not exceed 2% of the SID, which is 2 cm at 100 cm and 3.6 cm at 180 cm. A shifted mirror or bulb cuts off anatomy or irradiates tissue outside the intended area, so the physicist checks the alignment with radiopaque markers.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Federal rules require stepless adjustment of the field, a minimum field of 5 × 5 cm or less at 100 cm SID on general-purpose, mobile and portable systems, and a light of at least 160 lux at 100 cm. <strong>Positive beam limitation</strong> (PBL), which collimates automatically to the receptor size, is optional. If fitted, the x-ray field may not differ from the receptor by more than 3% of the SID in either dimension or 4% summed, and fluoroscopes with rectangular receptors follow the same limit against the visible image area. Do not confuse these with the 2% for the light field.</p>
+
+<h4 id="s4-7-2-3">Effect on dose and image quality</h4>
+<p>Collimation is the single most effective beam modification for both image quality and dose (<a class="xref" href="#x-phy05-d4">Figure 12.1</a>). Scatter originates in the irradiated tissue, so the amount of scatter, and the <strong>scatter-to-primary ratio</strong> at the detector, rise with field size and with patient thickness before levelling off for very large fields. Tighter collimation therefore improves subject contrast and leaves the grid less work to do.</p>
+
+<figure class="fig" id="x-phy05-d4"><img src="/physics/img/PHY05-d4.svg" width="880" height="470" alt="Left: wide and collimated x-ray fields through a patient slab with scatter arrows. Right: interventional field of view with collimator blades and a wedge filter"><figcaption><b class="cap-label">Figure 12.1.</b> <span class="cap-p"><strong>Collimation and beam shaping.</strong> (a) Halving each side of the field leaves the air kerma at the center of the entrance surface nearly unchanged but cuts the irradiated area, the kerma-area product and the scatter four-fold. (b) In interventional work, blades confine the field and a semi-transparent wedge evens out bright lung or the edge of the body.</span></figcaption></figure>
+
+<p>The dose effect has to be stated carefully, because the exam states it carelessly on purpose. Collimating does not change the incident air kerma at the center of the field, and the entrance surface air kerma, which includes backscatter, falls only slightly. What changes is the irradiated area, and with it the <strong>kerma-area product</strong> (KAP), the energy imparted to the patient, the number of organs irradiated, the effective dose and the scatter dose to staff. KAP falls with the area: collimating an abdomen field from 35 × 43 cm (1505 cm²) to 24 × 30 cm (720 cm²) at the same technique cuts KAP by about 52%.</p>
+<p><strong>Electronic cropping</strong> after the exposure improves the look of the image and nothing else. The irradiated area, the KAP and the scatter are those of the full field, and the crop hides the poor collimation from review. Good collimation, not lead shielding, is now the recommended way to protect tissue outside the area of interest.</p>
+<p class="callout"><strong>What they ask.</strong> Tighter collimation reduces scatter (better contrast), KAP, effective dose and staff dose. It does not reduce the entrance air kerma at the center of the field. Electronic cropping after the exposure reduces none of these.</p>
+
+<h4 id="s4-7-2-4">Beam shaping in interventional radiology</h4>
+<p>Long beam-on times and high dose rates make beam shaping matter most in interventional work. Collimator blades and the iris confine the field to the target, which lowers KAP and operator scatter. Semi-transparent wedge filters over bright lung or air even out the image and reduce flare without removing anatomy. Virtual collimation positions the blades and wedges on the last-image-hold frame without radiation.</p>
+<p>Collimation also interacts with dose metrics. The NCRP Report 168 substantial radiation dose level expressed as KAP, 500 Gy·cm², assumes a 100 cm² field at the skin. A tightly collimated procedure can reach a high skin dose at a lower KAP, so the reference air kerma at the interventional reference point is the better skin-dose trigger (Lesson 46).</p>
+<p>Heavy filtration helps the patient more than the staff. In a study of more than 5,000 cardiac procedures, a system using heavier copper filtration lowered the mean patient KAP from 63 to 40 Gy·cm², but the scatter dose per procedure recorded on the C-arm, a proxy for staff exposure, was almost unchanged, because scatter per unit KAP rose with the harder beam.</p>
+</section>
+
+<section><h2 id="pl12-key">If you remember nothing else</h2>
+<ul>
+<li>On a fixed-kV chart the mAs roughly doubles for every 3–4 cm of added soft tissue, and dose creep is caught by tracking the exposure and deviation indices.</li>
+<li>Filtration removes low-energy photons: HVL and mean energy rise, output and skin dose fall, and the maximum energy is unchanged.</li>
+<li>Molybdenum, rhodium and silver are mammography K-edge filters, nearly transparent just below the edge and strongly absorbing just above it.</li>
+<li>The FDA minimum HVL at 80 kV is 2.9 mm Al for units made since 10 June 2006 and 2.3 mm Al for older ones, and in mammography it is at least kVp/100 mm Al.</li>
+<li>A CT bowtie filter is thin at the center and thick at the edges, so an off-center patient gets asymmetric noise and extra dose to the breasts and thyroid.</li>
+<li>The light field and the x-ray field must agree within 2% of the SID; the 3% and 4% limits belong to positive beam limitation.</li>
+<li>Collimation cuts scatter, KAP, effective dose and staff dose but not the entrance air kerma at the field center, and cropping after the exposure saves nothing.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl12-refs">Sources</h2>
+<ol>
+<li>AAPM Diagnostic Radiology Residents Physics Curriculum, December 2018 (Module 2, soft-tissue HVL); Lawrence Berkeley National Laboratory. X-ray Data Booklet, Table 1-1, Electron binding energies. https://xdb.lbl.gov/Section1/Table_1-1b.htm</li>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li>Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. https://pmc.ncbi.nlm.nih.gov/articles/PMC3908678</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li>Commonwealth of Pennsylvania. 25 Pa. Code § 221.25, Diagnostic installations general requirements (total filtration and half-value layer). https://regulations.justia.com/states/pennsylvania/title-25/part-i/subpart-d/article-v/chapter-221/diagnostic-installations-general-requirements/section-221-25</li>
+<li>Sanchez RM, Vano E, Salinas P, Gonzalo N, Escaned J, Fernández JM. High filtration in interventional practices reduces patient radiation doses but not always scatter radiation doses. Br J Radiol 2021;94(1117):20200774. doi:10.1259/bjr.20200774</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30, Diagnostic x-ray systems and their major components (paragraph (h)(3), technique-factor accuracy; paragraph (m), beam quality). https://www.ecfr.gov/current/title-21/section-1020.30</li>
+<li>U.S. Food and Drug Administration. 21 CFR 900.12, Mammography quality standards (equipment and quality assurance, Table 2, minimum HVL). https://www.ecfr.gov/current/title-21/section-900.12</li>
+<li>Kalra MK, Sodickson AD, Mayo-Smith WW. CT radiation: key concepts for gentle and wise use. RadioGraphics 2015;35(6):1706–1721. doi:10.1148/rg.2015150118</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment (AEC, linearity, reproducibility, beam limitation, field alignment, positive beam limitation). https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.32, Fluoroscopic equipment (field limitation). https://www.ecfr.gov/current/title-21/section-1020.32; National Council on Radiation Protection and Measurements. NCRP Report No. 168, Radiation dose management for fluoroscopically guided interventional medical procedures. Bethesda, MD: NCRP; 2010.</li>
+<li>American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (approved April 2019). https://www.aapm.org/org/policies/details.asp?id=2552; National Council on Radiation Protection and Measurements. Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography (2021). https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+</ol></section>

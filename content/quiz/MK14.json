@@ -1,0 +1,91 @@
+{
+  "slot": "MK14",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 43-year-old obese woman who smokes and has insulin-treated type 2 diabetes is imaged for chronic knee pain. Coronal T1-weighted MRI of the knee is shown. What is the most likely explanation for the marrow signal in the distal femur?",
+      "image": { "src": "3529711/poljradiol-77-4-45-g002.webp", "crop": [0, 0, 0.5, 0.5], "alt": "Coronal T1-weighted MRI of the knee" },
+      "options": ["Red marrow reconversion", "Leukemic marrow infiltration", "Diffuse metastatic disease", "Bone marrow edema", "Osteonecrosis"],
+      "answer": 0,
+      "explain": "Patchy, intermediate T1 signal confined to the femoral metaphysis that stops at the physeal scar and spares the epiphysis is the typical appearance of red marrow reconversion. Smoking, obesity with related respiratory problems, and diabetes all raise hematopoietic demand and are recognized triggers. Infiltrative disease is less likely because it tends to be asymmetric, confluent, and is not respectful of the physeal scar, extending into the epiphysis.",
+      "ref": "s5"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 30-year-old long-distance runner twisted his knee. Coronal proton-density fat-suppressed MRI shows ill-defined intermediate signal in the femoral metaphysis and a separate, brighter marrow abnormality. Click the area of bone marrow edema.",
+      "image": { "src": "3529711/poljradiol-77-4-45-g003.webp", "crop": [0.5, 0, 1, 1], "alt": "Coronal proton-density fat-suppressed MRI of the knee" },
+      "spot": [0.28, 0.35, 0.5, 0.55],
+      "explain": "The bright, feathery signal in the lateral femoral condyle/epicondyle is post-traumatic bone marrow edema. On fluid-sensitive sequences edema is brighter than reconverted red marrow because its water-to-fat proton ratio is higher; the hazier, less intense metaphyseal signal above it is reconversion in an endurance athlete. Do not click the suprapatellar joint fluid, which lies outside the bone.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 30-year-old man who runs more than 70 km a week is imaged after a minor knee injury. Coronal T1-weighted MRI is shown. Which feature of the femoral marrow signal most strongly favors a physiologic process over marrow infiltration?",
+      "image": { "src": "3529711/poljradiol-77-4-45-g003.webp", "crop": [0, 0, 0.5, 1], "alt": "Coronal T1-weighted MRI of the knee" },
+      "options": ["It stops at the physeal scar, sparing the epiphysis", "It is centered in the metaphysis", "It is darker than the subcutaneous fat", "It has ill-defined, feathery margins", "It is limited to one bone"],
+      "answer": 0,
+      "explain": "Reconversion follows the reverse of the normal conversion pattern and characteristically does not extend beyond the physeal scar, so the epiphysis and articular ends remain fatty (bright on T1). Being darker than fat or centered in the metaphysis is true of both red marrow and many infiltrative lesions, so these features do not discriminate. Other reassuring features are symmetry and a typical distribution relative to the axial skeleton.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 45-year-old man has shoulder pain. Oblique T1-weighted MRI of the shoulder is shown. Which history best explains the marrow signal in the proximal humeral metaphysis?",
+      "image": { "src": "3529711/poljradiol-77-4-45-g004AB.webp", "crop": [0, 0, 0.5, 1], "alt": "Oblique T1-weighted MRI of the shoulder" },
+      "options": ["Heavy cigarette smoking", "Prior radiation therapy to the shoulder", "Prolonged immobilization of the arm", "Advanced age", "Long-term bisphosphonate therapy"],
+      "answer": 0,
+      "explain": "Patchy intermediate T1 signal in the humeral metaphysis that does not cross the physeal scar is red marrow reconversion, a response to increased hematopoietic demand. Heavy smoking (chronic carboxyhemoglobin-related hypoxia) is a classic nonmedical trigger, along with endurance sports, obesity, chronic anemia, and growth factor therapy. Radiation therapy and advanced age do the opposite, producing more fatty (yellow) marrow.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A healthy 40-year-old woman with no known systemic disease undergoes knee MRI for anterior knee pain. Coronal T1-weighted image is shown. What does the marrow signal in the distal femur and proximal tibia represent?",
+      "image": { "src": "3529711/poljradiol-77-4-45-g002.webp", "crop": [0.5, 0, 1, 0.5], "alt": "Coronal T1-weighted MRI of the knee" },
+      "options": ["Normal fatty (yellow) marrow", "Diffuse red marrow hyperplasia", "Diffuse marrow infiltration", "Serous atrophy of marrow", "Diffuse marrow edema"],
+      "answer": 0,
+      "explain": "In an adult, the marrow around the knee is almost entirely yellow (fatty) marrow, which is uniformly bright on T1, similar to subcutaneous fat. Red marrow hyperplasia or infiltration would lower the T1 signal toward that of muscle or below. Knowing this normal adult pattern is what lets you recognize metaphyseal T1 darkening as abnormal or as reconversion.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 33-year-old woman has fatigue and pallor. Coronal T1-weighted MRI of the pelvis is shown. Which underlying condition most likely accounts for the marrow appearance in the proximal femora?",
+      "image": { "src": "3529711/poljradiol-77-4-45-g005.webp", "crop": [0, 0, 0.5, 1], "alt": "Coronal T1-weighted MRI of the pelvis and hips" },
+      "options": ["Chronic microcytic anemia", "Prior pelvic radiation therapy", "Anorexia nervosa", "Bilateral transient osteoporosis of the hip", "Paget disease of bone"],
+      "answer": 0,
+      "explain": "Patchy, symmetric intermediate T1 signal in both proximal femora is red marrow reconversion, a physiologic response to increased hematopoietic demand such as chronic anemia. Prior radiation leads to fatty replacement (bright T1), and anorexia nervosa produces serous atrophy rather than red marrow. Transient osteoporosis causes edema-like signal centered in the femoral head and neck, usually bright on fluid-sensitive images, rather than symmetric islands of red marrow.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "You are protocoling an MRI to distinguish normal red marrow from yellow marrow and from marrow-replacing lesions. Which sequence is most sensitive for this purpose?",
+      "options": ["T1-weighted spin echo", "T2*-weighted gradient echo", "Post-contrast fat-suppressed T1-weighted", "Diffusion-weighted imaging", "Susceptibility-weighted imaging"],
+      "answer": 0,
+      "explain": "Marrow signal on T1-weighted spin-echo images is governed mainly by fat content: yellow marrow (about 80% fat) is bright, while red marrow (about 40% fat) is intermediate, and marrow-replacing processes are darker still. Gadolinium is not useful for routine marrow assessment because yellow marrow does not enhance and normal adult red marrow enhances only minimally. Fluid-sensitive (STIR or fat-suppressed) images are added to identify edema.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 28-year-old man has a whole-body MRI for an unrelated reason. In which location is marrow expected to consist entirely of yellow (fatty) marrow?",
+      "options": ["Phalanges of the feet", "Lumbar vertebral bodies", "Sacrum", "Medial iliac bones", "Proximal femoral metaphyses"],
+      "answer": 0,
+      "explain": "Conversion of red to yellow marrow proceeds from the peripheral (distal) appendicular skeleton toward the axial skeleton, so the most distal bones of the hands and feet become fatty first and are entirely yellow in adults. The adult pattern keeps red marrow in the vertebral bodies, sacrum, medial pelvis, and the proximal ends of the femora and humeri. Intermediate T1 signal in the proximal femoral metaphyses of a young adult is therefore usually normal.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "fixed": true,
+      "stem": "Physiologic conversion of red to yellow marrow follows a predictable pattern through childhood. By approximately what age is the adult distribution of red marrow reached?",
+      "options": ["5 years", "12 years", "25 years", "40 years", "60 years"],
+      "answer": 2,
+      "explain": "At birth the entire skeleton contains red marrow; conversion progresses through childhood and adolescence and the adult distribution is established by about 25 years of age. After that, slow further replacement by yellow marrow continues with aging, including in the spine and pelvis. In a teenager, more residual red marrow in the long bones is expected and should not be mistaken for disease.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 52-year-old woman receiving chemotherapy and granulocyte colony-stimulating factor for breast cancer has new, symmetric areas of intermediate T1 signal in both proximal femoral and humeral metaphyses that spare the epiphyses. What is the most important consideration before reporting metastases?",
+      "options": ["Reconversion induced by growth factor therapy", "Chemotherapy-induced osteonecrosis", "Radiation-induced fatty marrow", "Insufficiency fractures", "Chemotherapy-related marrow edema"],
+      "answer": 0,
+      "explain": "Hematopoietic growth factors stimulate the marrow and can produce red marrow reconversion that mimics diffuse metastatic disease. Symmetry, sparing of the epiphyses beyond the physeal scar, and a typical distribution favor reconversion, and the treatment history is essential for interpretation. Metastases are more often asymmetric, focal, and lower in T1 signal; if doubt remains, further imaging or follow-up is warranted.",
+      "ref": "s4"
+    }
+  ]
+}

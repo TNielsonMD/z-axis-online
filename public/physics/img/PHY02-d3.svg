@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ahv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<line x1="100.0" y1="450.0" x2="100.0" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="450.0" x2="100.0" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="100.0" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">20</text>
+<line x1="226.8" y1="450.0" x2="226.8" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="226.8" y1="450.0" x2="226.8" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="226.8" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">30</text>
+<line x1="316.7" y1="450.0" x2="316.7" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="316.7" y1="450.0" x2="316.7" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="316.7" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">40</text>
+<line x1="386.5" y1="450.0" x2="386.5" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="386.5" y1="450.0" x2="386.5" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="386.5" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">50</text>
+<line x1="443.5" y1="450.0" x2="443.5" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="443.5" y1="450.0" x2="443.5" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="443.5" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">60</text>
+<line x1="533.5" y1="450.0" x2="533.5" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="533.5" y1="450.0" x2="533.5" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="533.5" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">80</text>
+<line x1="603.3" y1="450.0" x2="603.3" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="603.3" y1="450.0" x2="603.3" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="603.3" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">100</text>
+<line x1="730.0" y1="450.0" x2="730.0" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="730.0" y1="450.0" x2="730.0" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="730.0" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">150</text>
+<line x1="820.0" y1="450.0" x2="820.0" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="820.0" y1="450.0" x2="820.0" y2="455.0" stroke="#374151" stroke-width="2"/>
+<text x="820.0" y="471.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">200</text>
+<line x1="100.0" y1="450.0" x2="820.0" y2="450.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="450.0" x2="100.0" y2="450.0" stroke="#374151" stroke-width="2"/>
+<text x="91.0" y="455.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">0.1</text>
+<line x1="100.0" y1="310.0" x2="820.0" y2="310.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="310.0" x2="100.0" y2="310.0" stroke="#374151" stroke-width="2"/>
+<text x="91.0" y="315.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">1</text>
+<line x1="100.0" y1="170.0" x2="820.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="170.0" x2="100.0" y2="170.0" stroke="#374151" stroke-width="2"/>
+<text x="91.0" y="175.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">10</text>
+<line x1="100.0" y1="30.0" x2="820.0" y2="30.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="95.0" y1="30.0" x2="100.0" y2="30.0" stroke="#374151" stroke-width="2"/>
+<text x="91.0" y="35.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1f2937">100</text>
+<line x1="97.0" y1="407.9" x2="100.0" y2="407.9" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="383.2" x2="100.0" y2="383.2" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="352.1" x2="100.0" y2="352.1" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="267.9" x2="100.0" y2="267.9" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="243.2" x2="100.0" y2="243.2" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="212.1" x2="100.0" y2="212.1" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="127.9" x2="100.0" y2="127.9" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="103.2" x2="100.0" y2="103.2" stroke="#374151" stroke-width="1.5"/>
+<line x1="97.0" y1="72.1" x2="100.0" y2="72.1" stroke="#374151" stroke-width="1.5"/>
+<line x1="100.0" y1="450.0" x2="820.0" y2="450.0" stroke="#374151" stroke-width="2"/>
+<line x1="100.0" y1="450.0" x2="100.0" y2="30.0" stroke="#374151" stroke-width="2"/>
+<text x="460.0" y="494.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937">Photon energy (keV, log scale)</text>
+<text font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" transform="translate(34,240.0) rotate(-90)">Mass attenuation coefficient μ/ρ (cm²/g)</text>
+<polyline points="100.0,38.9 129.8,53.9 157.0,67.6 182.0,80.2 205.2,91.8 226.8,102.6 247.0,112.8 265.9,122.4 283.8,131.4 300.7,139.9 316.7,148.0 332.0,155.8 346.5,163.1 360.4,170.1 373.8,176.8 386.5,183.2 398.8,189.5 410.6,195.4 422.0,201.1 432.9,206.6 443.5,211.9 468.6,224.4 491.7,235.9 513.3,246.5 533.5,256.3 552.4,265.4 563.3,270.7 563.3,186.0 570.3,189.5 587.2,197.9 603.3,205.8 618.5,213.3 633.1,220.4 647.0,227.2 660.3,233.7 673.0,239.9 685.3,245.8 697.1,251.5 708.5,257.0 719.4,262.3 730.0,267.4 740.3,272.3 750.2,277.1 759.8,281.7 769.2,286.2 778.2,290.5 787.1,294.7 795.6,298.7 804.0,302.6 812.1,306.4 820.0,310.1" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="100.0,113.3 129.8,128.9 157.0,143.2 182.0,156.2 205.2,168.3 226.8,179.4 247.0,189.9 258.2,195.7 258.2,92.4 265.9,96.3 283.8,105.2 300.7,113.7 316.7,121.8 332.0,129.5 346.5,136.8 360.4,143.9 373.8,150.7 386.5,157.3 398.8,163.7 410.6,169.8 422.0,175.6 432.9,181.4 443.5,186.9 468.6,199.9 491.7,212.0 513.3,223.2 533.5,233.7 552.4,243.5 570.3,252.7 587.2,261.4 603.3,269.6 618.5,277.4 633.1,284.7 647.0,291.7 660.3,298.4 673.0,304.6 685.3,310.6 697.1,316.3 708.5,321.7 719.4,326.9 730.0,331.9 740.3,336.6 750.2,341.1 759.8,345.5 769.2,349.6 778.2,353.6 787.1,357.4 795.6,361.0 804.0,364.5 812.1,367.8 820.0,371.1" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="100.0,225.7 129.8,241.9 157.0,256.5 182.0,269.7 205.2,281.7 226.8,292.6 247.0,302.6 265.9,311.7 283.8,320.1 300.7,327.7 316.7,334.8 332.0,341.2 346.5,347.1 360.4,352.5 373.8,357.5 386.5,362.1 398.8,366.4 410.6,370.3 422.0,373.9 432.9,377.2 443.5,380.3 468.6,387.0 491.7,392.6 513.3,397.3 533.5,401.3 552.4,404.7 570.3,407.6 587.2,410.2 603.3,412.4 618.5,414.4 633.1,416.2 647.0,417.8 660.3,419.3 673.0,420.7 685.3,421.9 697.1,423.1 708.5,424.2 719.4,425.2 730.0,426.1 740.3,427.1 750.2,427.9 759.8,428.7 769.2,429.5 778.2,430.3 787.1,431.0 795.6,431.7 804.0,432.4 812.1,433.0 820.0,433.6" fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="100.0,322.8 129.8,335.7 157.0,346.4 182.0,355.5 205.2,363.1 226.8,369.5 247.0,375.0 265.9,379.6 283.8,383.6 300.7,387.0 316.7,390.0 332.0,392.6 346.5,394.8 360.4,396.8 373.8,398.6 386.5,400.2 398.8,401.6 410.6,402.9 422.0,404.1 432.9,405.1 443.5,406.1 468.6,408.3 491.7,410.1 513.3,411.7 533.5,413.0 552.4,414.3 570.3,415.4 587.2,416.5 603.3,417.5 618.5,418.4 633.1,419.3 647.0,420.1 660.3,420.9 673.0,421.7 685.3,422.4 697.1,423.1 708.5,423.8 719.4,424.5 730.0,425.1 740.3,425.8 750.2,426.4 759.8,427.0 769.2,427.6 778.2,428.1 787.1,428.7 795.6,429.3 804.0,429.8 812.1,430.3 820.0,430.8" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="143.7" y="51.1" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#7c3aed">Lead</text>
+<text x="115.3" y="196.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#dc2626">Iodine</text>
+<text x="157.0" y="245.3" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#059669">Cortical bone</text>
+<text x="143.7" y="407.9" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#2563eb">Water (soft tissue)</text>
+<text x="266.2" y="84.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">I K-edge 33.2 keV</text>
+<text x="571.3" y="178.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">Pb K-edge 88.0 keV</text>
+<text x="587.2" y="352.1" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">Bone and water converge</text>
+<text x="587.2" y="369.1" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">as Compton takes over</text>
+</svg>

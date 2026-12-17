@@ -1,0 +1,110 @@
+{
+ "slot": "PL43",
+ "questions": [
+  {
+   "id": "PHY20-010",
+   "kind": "concept",
+   "topic": "Cone-Beam CT",
+   "stem": "Compared with a multidetector CT scanner, C-arm cone-beam CT typically has which image quality profile?",
+   "options": [
+    "Better spatial resolution but poorer low-contrast resolution, largely because the wide cone collects much scatter",
+    "Better low-contrast resolution because flat panels have no electronic noise",
+    "Poorer spatial resolution but better temporal resolution",
+    "Identical image quality, obtained at a higher dose"
+   ],
+   "answer": 0,
+   "explain": "Cone-beam CT gives excellent, nearly isotropic spatial resolution from small detector elements, but scatter from the wide cone, a slower panel and a limited field give poorer low-contrast resolution and more artifacts. Its rotation takes several seconds, so temporal resolution is worse, not better.",
+   "ref": "s10-2-1-7"
+  },
+  {
+   "id": "PHY20-011",
+   "kind": "scenario",
+   "topic": "Road Mapping",
+   "stem": "During a road-mapping procedure the patient shifts on the table. What happens, and what should the operator do?",
+   "options": [
+    "The guidewire disappears; raise the kV",
+    "The image darkens; activate high-level control",
+    "The vessel map no longer lines up with the live image; repeat the road-map injection",
+    "Nothing; the map is tied to the patient and follows the motion"
+   ],
+   "answer": 2,
+   "explain": "The road map is a subtraction mask captured at peak opacification. Any patient or table movement breaks the registration between mask and live frames, so the map must be redone. Motion does not darken the image or hide the wire, and the mask is fixed to the detector frame, not the patient.",
+   "ref": "s10-2-1-8"
+  },
+  {
+   "id": "PHY20-012",
+   "kind": "calculation",
+   "topic": "Frame Averaging",
+   "stem": "A fluoroscope displays the average of the last 9 frames of a stationary scene. Compared with a single frame, the noise standard deviation is reduced to about:",
+   "options": [
+    "one ninth",
+    "one half",
+    "one third",
+    "58%"
+   ],
+   "answer": 2,
+   "explain": "Averaging N frames of uncorrelated noise lowers the standard deviation by √N, so 9 frames give 1/3 at no extra dose. One ninth is the variance reduction, not the standard deviation, and 58% is the value for a recursive filter with α = 0.5.",
+   "ref": "s10-2-2-1"
+  },
+  {
+   "id": "PHY20-013",
+   "kind": "scenario",
+   "topic": "Recursive Filtering",
+   "stem": "During fast guidewire manipulation, a faint trailing copy of the wire tip follows the true tip across the screen. Which adjustment best fixes this?",
+   "options": [
+    "Increase the recursive filtering",
+    "Decrease the recursive (temporal) filtering",
+    "Increase edge enhancement",
+    "Select a larger field of view"
+   ],
+   "answer": 1,
+   "explain": "Recursive filtering blends previous frames into the display, so moving objects leave a fading trail (lag). Less filtering makes the display follow motion faster at the cost of more visible noise. More filtering would lengthen the trail; edge enhancement and field size do not change lag.",
+   "ref": "s10-2-2-1"
+  },
+  {
+   "id": "PHY20-014",
+   "kind": "scenario",
+   "topic": "Fluoro Frame Recording",
+   "stem": "During a voiding cystourethrogram in a 3-year-old, reflux is seen on live fluoroscopy. The resident wants a permanent record with no additional radiation. What should she do?",
+   "options": [
+    "Store the last-image-hold frame (fluoro store)",
+    "Acquire a digital spot image",
+    "Acquire a 2 frames/s serial run",
+    "Switch to high-level control and expose a spot image"
+   ],
+   "answer": 0,
+   "explain": "Saving the last-image-hold frame adds no dose because the frame has already been made. A spot image or run requires new, higher-dose exposures, and high-level control raises the dose rate. The stored frame is noisier but usually adequate to document reflux.",
+   "ref": "s10-2-2-4"
+  },
+  {
+   "id": "PHY20-015",
+   "kind": "numbers",
+   "topic": "Conventional Fluoroscopy",
+   "stem": "What is a representative effective dose for an upper GI series?",
+   "options": [
+    "About 0.06 mSv",
+    "About 0.6 mSv",
+    "About 60 mSv",
+    "About 6 mSv"
+   ],
+   "answer": 3,
+   "explain": "Representative values are about 6 mSv for an upper GI series, 5 mSv for a small-bowel series and 8 mSv for a barium enema, varying with fluoroscopy time and the number of recorded images. 0.06 mSv is near a chest radiograph, and 60 mSv is in the range of TIPS.",
+   "ref": "s10-2-3-1"
+  },
+  {
+   "id": "PHY20-016",
+   "kind": "scenario",
+   "topic": "Pediatric Fluoroscopy",
+   "stem": "An abdominal fluoroscopy study is being done on a 10 kg infant with the antiscatter grid in place. What is the most likely result of removing the grid?",
+   "options": [
+    "Dose rises because the AERC must make up for the lost scatter",
+    "A substantial dose reduction with little loss of contrast",
+    "No change in dose, because the AERC holds the detector signal constant",
+    "A large loss of contrast because infants produce more scatter than adults"
+   ],
+   "answer": 1,
+   "explain": "Thin body parts produce little scatter, so the grid mainly absorbs primary photons. Removing it lets the system lower its output by roughly the Bucky factor with little contrast penalty. Holding the detector signal constant is exactly why the patient dose falls when the grid's absorption is removed.",
+   "ref": "s10-2-3-3"
+  }
+ ]
+}

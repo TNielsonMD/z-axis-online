@@ -1,0 +1,107 @@
+{
+  "slot": "NR06",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old man has a slowly enlarging scalp swelling and headaches. CT showed a hyperdense dural-based mass without calcification. Coronal T1-weighted MRI is shown, demonstrating internal flow voids and destruction of the overlying calvarium. What is the most likely diagnosis?",
+      "image": { "src": "3314931/WJR-4-75-g002.webp", "crop": [0, 0, 0.52, 1], "alt": "Coronal T1-weighted MRI of the brain" },
+      "options": ["Hemangiopericytoma", "Meningioma", "Neurosarcoidosis", "Rosai-Dorfman disease", "Meningeal melanocytoma"],
+      "answer": 0,
+      "explain": "A heterogeneous dural-based mass with prominent internal flow voids and erosion of the adjacent bone, without calcification, is the classic picture of hemangiopericytoma (now grouped with solitary fibrous tumor). Meningioma is the main look-alike, but it typically calcifies and causes hyperostosis rather than bone destruction, and flow voids are less prominent.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 50-year-old woman has a large enhancing extra-axial parasagittal mass. On this coronal post-contrast T1-weighted MRI, what do the long arrows along the falx indicate?",
+      "image": { "src": "3314931/WJR-4-75-g001.webp", "crop": [0.508, 0.505, 1, 1], "alt": "Coronal post-contrast T1-weighted MRI of the brain" },
+      "options": ["Dural tail of enhancement", "Superior sagittal sinus thrombosis", "Falcine calcification", "Leptomeningeal carcinomatosis", "Subdural hematoma"],
+      "answer": 0,
+      "explain": "The tapering linear enhancement extending along the dura away from the mass is a dural tail. It is classically associated with meningioma, but it is not specific: solitary fibrous tumor, hemangiopericytoma, lymphoma, plasmacytoma and dural metastases can all show it, which is why these lesions are so easily mistaken for meningioma. Leptomeningeal tumor follows the sulci and cisterns rather than forming a smooth dural extension from a mass.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 36-year-old woman with a history of carcinoma presents with new headaches. The frontal extra-axial mass is heterogeneous and hyperintense on T2-weighted images. Axial post-contrast T1-weighted MRI is shown. Which diagnosis should be considered first in this clinical setting?",
+      "image": { "src": "3314931/WJR-4-75-g004.webp", "crop": [0.685, 0, 1, 1], "alt": "Axial post-contrast T1-weighted MRI of the brain" },
+      "options": ["Dural metastasis", "Rosai-Dorfman disease", "Neurosarcoidosis", "Gliosarcoma", "Plasma cell granuloma"],
+      "answer": 0,
+      "explain": "In a patient with a known malignancy, a new enhancing dural-based mass should be considered a dural metastasis until proven otherwise; breast, prostate, lung adenocarcinoma and renal cell carcinoma are the usual primaries. Metastases are often T2 hyperintense and can show a dural tail, so they closely mimic meningioma. A single resectable symptomatic lesion with controlled systemic disease may be treated with resection.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old man with HIV infection has a soft scalp swelling. Non-contrast CT showed a hyperdense mass on both sides of the calvarium with only a tiny lytic bone defect, and the mass is hypo- to isointense on T2-weighted images with edema in the underlying white matter. Axial post-contrast T1-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "3314931/WJR-4-75-g005.webp", "crop": [0.752, 0, 1, 1], "alt": "Axial post-contrast T1-weighted MRI of the brain" },
+      "options": ["Lymphoma", "Meningioma", "Hemangiopericytoma", "Meningeal melanocytoma", "Gliosarcoma"],
+      "answer": 0,
+      "explain": "Lymphoma typically permeates through the skull with a large soft-tissue component on both sides of the bone (epidural and subgaleal) and very little bone destruction, is hyperdense on CT and stays hypo- to isointense on T2 because of its dense cellularity. It enhances strongly and can have a dural tail, but there is no hyperostosis, which helps separate it from meningioma. Immunocompromise further raises the likelihood of lymphoma.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 62-year-old man has a dural-based frontal mass that enhances homogeneously with a dural tail (axial post-contrast T1-weighted MRI shown). Resection shows sheets of monoclonal plasma cells. What is the next best step?",
+      "image": { "src": "3314931/WJR-4-75-g006.webp", "crop": [0.72, 0, 1, 1], "alt": "Axial post-contrast T1-weighted MRI of the brain" },
+      "options": ["Systemic workup for multiple myeloma", "Follow-up MRI in 12 months", "Whole-brain radiation therapy alone", "Lumbar puncture for cytology", "Catheter angiography"],
+      "answer": 0,
+      "explain": "A dural plasmacytoma may be the first manifestation of multiple myeloma, and some patients develop marrow-proven myeloma within months, so a systemic evaluation (serum and urine protein studies, calcium, marrow assessment) is needed because it changes management and prognosis. Hypercalcemia, hyperproteinemia and a serum gamma globulin peak are clues pointing to this diagnosis even before surgery. Simple imaging follow-up would miss systemic disease.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 28-year-old man has fever, anemia and massive painless bilateral cervical lymphadenopathy, and now has a first seizure. Non-contrast head CT is shown; the lesion enhances homogeneously and is low signal on T2-weighted MRI. What is the most likely diagnosis?",
+      "image": { "src": "3314931/WJR-4-75-g007.webp", "crop": [0, 0, 0.29, 1], "alt": "Axial non-contrast head CT" },
+      "options": ["Rosai-Dorfman disease", "Neurosarcoidosis", "Meningioma", "Dural metastasis", "Plasmacytoma"],
+      "answer": 0,
+      "explain": "Rosai-Dorfman disease (sinus histiocytosis with massive lymphadenopathy) classically presents in young adults with fever and massive painless cervical nodes; CNS disease is a dural-based, hyperdense, enhancing mass that is T2 hypointense and often causes vasogenic edema. It is radiologically indistinguishable from meningioma, so the systemic picture is the key; biopsy showing emperipolesis confirms it. Sarcoidosis also causes adenopathy and dural masses, but typically hilar nodes in a patient with known systemic disease rather than massive painless neck nodes with fever.",
+      "ref": "s10"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 40-year-old woman with known pulmonary sarcoidosis develops headaches. Sagittal post-contrast T1-weighted MRI is shown. Click the abnormality.",
+      "image": { "src": "3314931/WJR-4-75-g008.webp", "crop": [0.51, 0, 1, 1], "alt": "Sagittal post-contrast T1-weighted MRI of the brain" },
+      "spot": [0.48, 0.03, 0.70, 0.18],
+      "explain": "There is an enhancing dural-based lesion at the vertex, with dural enhancement along the convexity. In a patient with known systemic sarcoidosis, a dural mass with pachymeningeal enhancement suggests neurosarcoidosis, although a dural mass is one of its less common manifestations. Lymphoma and idiopathic hypertrophic pachymeningitis are the main differentials, and steroids are the usual first-line treatment.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A dural-based convexity mass is found on CT in a 55-year-old woman. Which additional CT finding most favors meningioma over hemangiopericytoma?",
+      "options": ["Hyperostosis of the adjacent calvarium", "Erosion of the adjacent calvarium", "Heterogeneous enhancement", "Absence of calcification", "Hyperdensity on non-contrast CT"],
+      "answer": 0,
+      "explain": "Meningiomas commonly calcify and induce reactive hyperostosis of the adjacent bone. Hemangiopericytomas lack calcification and hyperostosis and instead erode bone in more than half of cases, with heterogeneous enhancement. Hyperdensity does not help because both tumors are usually hyperdense.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 38-year-old man has a large heterogeneous dural-based mass with numerous internal flow voids and bone erosion. Surgical resection is planned. Which preoperative step is most useful to reduce operative blood loss?",
+      "options": ["Transarterial embolization", "Stereotactic radiosurgery", "High-dose corticosteroids", "Ventriculoperitoneal shunt", "Lumbar drain placement"],
+      "answer": 0,
+      "explain": "The described lesion is a hypervascular hemangiopericytoma, and preoperative embolization of its arterial supply reduces intraoperative bleeding. Resection is the primary treatment, followed by postoperative radiation therapy because these tumors recur frequently and can metastasize outside the CNS. Radiosurgery is reserved for residual or recurrent disease, not as a preoperative step.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 42-year-old man with advanced HIV infection has an enhancing dural-based mass at the skull base. Besides lymphoma, which tumor, linked to Epstein-Barr virus in this population, should be included in the differential diagnosis?",
+      "options": ["Leiomyosarcoma", "Hemangiopericytoma", "Gliosarcoma", "Meningeal melanocytoma", "Solitary fibrous tumor"],
+      "answer": 0,
+      "explain": "Smooth muscle tumors, including leiomyosarcoma, occur with increased frequency in patients with AIDS and are associated with Epstein-Barr virus; intracranially they present as dural or skull-base masses that mimic meningioma. The other options are not associated with immunodeficiency or EBV.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 33-year-old woman has a well-circumscribed extra-axial posterior fossa mass that is hyperintense to brain on non-contrast T1-weighted images, hypointense on T2-weighted images, and enhances homogeneously. Which diagnosis best explains this signal pattern?",
+      "options": ["Meningeal melanocytoma", "Meningioma", "Hemangiopericytoma", "Dural metastasis from breast cancer", "Lymphoma"],
+      "answer": 0,
+      "explain": "Melanin shortens T1 and T2, so melanocytic tumors are iso- to hyperintense on T1 and iso- to hypointense on T2, in proportion to their melanin content. Meningeal melanocytomas arise from leptomeningeal melanocytes, which are most abundant in the posterior fossa. Meningiomas and lymphomas are usually isointense to gray matter on T1, not bright.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A dural-based mass is hypo- to isointense to gray matter on all MRI pulse sequences, including T2-weighted images. Which property of the lesion best explains this low T2 signal in lymphoma?",
+      "options": ["High cellularity with a high nuclear-to-cytoplasmic ratio", "Abundant intratumoral calcification", "Recent intratumoral hemorrhage", "High melanin content", "Prominent intratumoral flow voids"],
+      "answer": 0,
+      "explain": "Lymphoma deposits are densely cellular with little free water, so they stay hypo- to isointense on T2-weighted images (and are hyperdense on CT). Melanin also lowers T2 signal, but it would raise T1 signal and is a feature of melanocytic tumors, not lymphoma. Flow voids are typical of hemangiopericytoma.",
+      "ref": "s8"
+    }
+  ]
+}

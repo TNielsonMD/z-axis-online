@@ -1,0 +1,139 @@
+{
+  "slot": "GU11",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 66-year-old man with a PSA of 5.8 ng/mL undergoes multiparametric prostate MRI. Axial T2-weighted image of the mid gland is shown. The ADC map and high b-value DWI show no focal abnormality. Which PI-RADS v2.1 category best applies to the transition zone?",
+      "image": { "src": "8978244/bjr.20210916.g002.webp", "crop": [0, 0, 0.33, 0.497], "alt": "Axial T2-weighted MRI of the prostate" },
+      "options": ["PI-RADS 1", "PI-RADS 2", "PI-RADS 3", "PI-RADS 4", "PI-RADS 5"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "The transition zone is enlarged by multiple round nodules, each completely surrounded by a low-signal capsule: these are typical BPH nodules, which score 1 on T2 in PI-RADS v2.1. With no focal diffusion abnormality, the overall category is 1. A mostly (but not completely) encapsulated nodule, or a circumscribed nodule without a capsule, would score 2.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 70-year-old man with an enlarged prostate undergoes MRI. The T2-weighted images show many similar-appearing transition zone nodules. The ADC map is shown; the high b-value DWI shows no corresponding hyperintensity. How should these ADC findings be handled?",
+      "image": { "src": "8978244/bjr.20210916.g001.webp", "crop": [0.335, 0, 0.663, 1], "alt": "Axial ADC map of the prostate" },
+      "options": ["Not scored, as background BPH", "Score each focus as PI-RADS 3", "Score the largest focus as PI-RADS 4", "Score as diffuse PI-RADS 5", "Report as diffuse prostatitis"],
+      "answer": 0,
+      "explain": "Multiple similar foci of low ADC scattered throughout the transition zone, mirroring BPH nodules on T2 and without marked high b-value hyperintensity, are part of the background and should not be scored. PI-RADS v2.1 flags restricted diffusion only when it is greater than the background or confined to one lesion that differs from the other nodules. Scoring every nodule would generate many false-positive biopsies.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 63-year-old man with a PSA of 6.4 ng/mL has the transition zone nodule shown (arrow) on axial T2-weighted MRI. It has mild inhomogeneous hypointensity on the ADC map and no hyperintensity on high b-value DWI. Which PI-RADS v2.1 category is most appropriate?",
+      "image": { "src": "8978244/bjr.20210916.g004.webp", "crop": [0, 0, 0.33, 0.497], "alt": "Axial T2-weighted MRI of the prostate" },
+      "options": ["PI-RADS 1", "PI-RADS 2", "PI-RADS 3", "PI-RADS 4", "PI-RADS 5"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "A mostly encapsulated nodule is an atypical nodule and scores 2 on T2. Because the diffusion change is only mild (not marked on both ADC and high b-value DWI), there is no upgrade, so the final category is PI-RADS 2. Review the coronal and sagittal T2 images to confirm the capsule; a pseudo ill-defined margin on one plane often proves to be an encapsulated BPH nodule.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 68-year-old man has two mostly encapsulated, hypointense transition zone nodules in the left mid gland on T2-weighted MRI, each under 1.5 cm. High b-value DWI is shown (arrows); both nodules are also markedly hypointense on the ADC map. Which overall PI-RADS v2.1 category applies?",
+      "image": { "src": "8978244/bjr.20210916.g005.webp", "crop": [0.505, 0, 0.746, 1], "alt": "Axial high b-value diffusion-weighted MRI of the prostate" },
+      "options": ["PI-RADS 1", "PI-RADS 2", "PI-RADS 3", "PI-RADS 4", "PI-RADS 5"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "T2 is dominant in the transition zone, and these atypical (mostly encapsulated) nodules score 2 on T2. In v2.1, a T2 score of 2 is upgraded to an overall PI-RADS 3 when the DWI score is 4 or 5, as here with marked restriction on both ADC and high b-value images. DWI can never raise a T2 score of 2 directly to 4.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 61-year-old man with a rising PSA and a prior negative systematic biopsy undergoes MRI. Axial T2-weighted image at the apex is shown (arrow). Which T2 feature makes this lesion suspicious for clinically significant cancer?",
+      "image": { "src": "8978244/bjr.20210916.g008.webp", "crop": [0, 0, 0.497, 0.497], "alt": "Axial T2-weighted MRI of the prostatic apex" },
+      "options": ["Non-circumscribed, homogeneous, moderately hypointense area", "Round nodule with a complete low-signal capsule", "Mostly encapsulated heterogeneous nodule", "Markedly hypointense signal void on all sequences", "Markedly T2-hyperintense round focus"],
+      "answer": 0,
+      "explain": "Transition zone cancer typically looks like a homogeneous, moderately hypointense area with ill-defined (non-circumscribed) or lenticular margins that differs from the surrounding BPH nodules. Under 1.5 cm this scores 4 on T2; at 1.5 cm or more, or with extraprostatic extension, it scores 5. Encapsulation, complete or mostly, points to BPH, and a signal void on all sequences is a calcification. Anterior and apical transition zone tumors are easily missed by systematic biopsy.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 65-year-old man with a PSA of 9 ng/mL undergoes MRI. Axial T2-weighted image is shown (arrow). The lesion measures 1.8 cm and is markedly hypointense on the ADC map. Which PI-RADS v2.1 category is most appropriate?",
+      "image": { "src": "8978244/bjr.20210916.g009.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial T2-weighted MRI of the prostate" },
+      "options": ["PI-RADS 2", "PI-RADS 3", "PI-RADS 4", "PI-RADS 5"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "The anterior left transition zone contains a homogeneous, hypointense, teardrop-shaped area with ill-defined margins, the T2 appearance of category 4 or 5. Because it measures 1.5 cm or more, it is PI-RADS 5; the same lesion under 1.5 cm without extraprostatic extension would be PI-RADS 4. The marked ADC restriction confirms the T2 assessment but does not change the score, since T2 is dominant in the transition zone.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 72-year-old man treated two years ago with intravesical BCG for non-muscle-invasive bladder cancer has a rising PSA. The T2 images show inhomogeneous hypointensity of both the peripheral and transition zones, and DCE shows marked diffuse enhancement of the gland and periprostatic veins. The ADC map is shown; the arrow marks a small focus with rim enhancement and no central enhancement on DCE. What is the most likely diagnosis?",
+      "image": { "src": "8978244/bjr.20210916.g013.webp", "crop": [0.335, 0, 0.663, 1], "alt": "Axial ADC map of the prostate" },
+      "options": ["Granulomatous prostatitis", "Transition zone adenocarcinoma", "Stromal BPH nodule", "Post-biopsy hemorrhage", "Adenosis"],
+      "answer": 0,
+      "explain": "Granulomatous prostatitis is the greatest mimic of prostate cancer: it can cause diffuse or focal T2 hypointensity, very marked diffusion restriction and abnormal enhancement. A history of intravesical BCG is the key clue, and a well-circumscribed non-enhancing focus with rim enhancement suggests caseous necrosis. Cancer rarely involves both zones this diffusely with necrosis and periprostatic venous hyperemia, although biopsy is often still needed to confirm the diagnosis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 59-year-old man with a PSA of 7 ng/mL had urinary symptoms one month ago. Axial T2-weighted MRI shows the lesion indicated (arrow): a lenticular, ill-defined, homogeneous moderately hypointense area in the apical transition zone measuring 1.3 cm, with restricted diffusion and marked enhancement on DCE. Which PI-RADS v2.1 category should be assigned?",
+      "image": { "src": "8978244/bjr.20210916.g012.webp", "crop": [0, 0, 0.497, 0.497], "alt": "Axial T2-weighted MRI of the prostatic apex" },
+      "options": ["PI-RADS 1", "PI-RADS 2", "PI-RADS 3", "PI-RADS 4", "PI-RADS 5"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "A lenticular, non-circumscribed, homogeneous moderately hypointense lesion under 1.5 cm scores 4 on T2, and PI-RADS is assigned from imaging features, so the category is 4 even if prostatitis is suspected clinically. Targeted biopsy in this case showed exacerbated prostatitis; in retrospect the restriction was mild and heterogeneous while hypervascularity was striking, a pattern that favors inflammation. Downgrading on a clinical hunch risks missing cancer.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "In PI-RADS v2.1, which sequence is dominant for assigning the category of a transition zone lesion?",
+      "options": ["T2-weighted imaging", "Diffusion-weighted imaging", "Dynamic contrast-enhanced imaging", "T1-weighted imaging", "MR spectroscopy"],
+      "answer": 0,
+      "explain": "T2-weighted imaging is the dominant sequence in the transition zone, so it is read first and sets the score, with DWI used to upgrade selected lesions. In the peripheral zone, DWI is dominant and DCE can upgrade a DWI score of 3 to PI-RADS 4. DCE plays no role in the transition zone score.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A radiologist is reporting multiparametric prostate MRI using PI-RADS v2.1. How is the dynamic contrast-enhanced sequence scored, in contrast to T2-weighted and diffusion-weighted imaging?",
+      "options": ["Binary: positive or negative", "Five-point scale", "Three-point scale", "Quantitative Ktrans threshold", "Curve type I, II or III"],
+      "answer": 0,
+      "explain": "T2-weighted and diffusion-weighted images are each scored on a 5-point scale, whereas DCE is recorded only as positive or negative based on focal early enhancement matching a suspicious finding. Pharmacokinetic maps and curve types are not required by PI-RADS. In the transition zone, many benign BPH nodules enhance, which is why DCE does not affect the TZ score.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A transition zone lesion has heterogeneous T2 signal with obscured margins (T2 score 3). On DWI it is focally markedly hypointense on the ADC map and markedly hyperintense on high b-value images, measuring 1.7 cm (DWI score 5). What is the overall PI-RADS v2.1 category?",
+      "options": ["PI-RADS 2", "PI-RADS 3", "PI-RADS 4", "PI-RADS 5"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "In the transition zone, a T2 score of 3 is upgraded to PI-RADS 4 only when the DWI score is 5. It is not upgraded to 5, because the final TZ category cannot exceed one step above the T2 score through DWI. With a DWI score of 4 or less, the lesion would remain PI-RADS 3.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 67-year-old man has prostate MRI three weeks after a systematic biopsy. A focal area in the transition zone is iso- to hypointense on T2-weighted images and hyperintense on T1-weighted images. What is the most likely explanation?",
+      "options": ["Post-biopsy hemorrhage", "Clinically significant cancer", "Calcification", "Simple cyst", "Abscess"],
+      "answer": 0,
+      "explain": "Hemorrhage, common after biopsy and sometimes seen within BPH nodules, is bright on T1-weighted images and iso- to hypointense on T2. Cancer is not T1 hyperintense, and tumor actually tends to be spared by blood products. Calcifications are signal voids on all sequences, and simple cysts are markedly T2 hyperintense and T1 hypointense.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "Compared with peripheral zone cancers, prostate cancers arising in the transition zone are more likely to show which feature?",
+      "options": ["Organ-confined disease", "Early extraprostatic extension", "Seminal vesicle invasion", "Higher Gleason scores", "Higher rate of biochemical recurrence"],
+      "answer": 0,
+      "explain": "Transition zone cancers have a higher rate of organ-confined disease, probably because the stromal band around the transition zone acts as a barrier to the capsule, ejaculatory ducts and neurovascular bundles. They also tend to have lower Gleason scores and lower biochemical recurrence rates. However, because they were historically hard to detect, they were often found late and large.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "On axial T2-weighted MRI, a band of homogeneous low signal lies along the anterior midline of the prostate, symmetric on both sides, with low ADC but no focal mass effect or asymmetry. Which normal structure is the most likely explanation?",
+      "options": ["Anterior fibromuscular stroma", "Central zone", "Seminal vesicle", "Prostatic utricle", "Neurovascular bundle"],
+      "answer": 0,
+      "explain": "The anterior fibromuscular stroma is normally T2 hypointense with low ADC and can mimic an anterior transition zone tumor, but it is symmetric, band-like and continuous across the midline. A displaced central zone, the surgical capsule, stromal BPH nodules and chronic prostatitis are the other recognized transition zone mimics. The central zone lies posteriorly at the base around the ejaculatory ducts, not anteriorly.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A transition zone lesion biopsied as adenosis showed one imaging pattern that, in retrospect, favored a benign hypervascular process over cancer. Which combination best describes it?",
+      "options": ["Marked enhancement with mild, heterogeneous restriction", "Marked restriction with minimal enhancement", "Signal void on all sequences", "Marked T1 hyperintensity with T2 hypointensity", "Complete encapsulation with no restriction"],
+      "answer": 0,
+      "explain": "Prostatitis, post-atrophic hyperplasia and adenosis are markedly hypervascular, so they show striking DCE hyperenhancement with diffusion restriction that is milder and more heterogeneous than in cancer. Granulomatous prostatitis is the exception: it can restrict as markedly as cancer. Because these features overlap with cancer, such lesions are still scored by the usual criteria and often require biopsy.",
+      "ref": "s4"
+    }
+  ]
+}

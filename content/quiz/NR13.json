@@ -1,0 +1,107 @@
+{
+  "slot": "NR13",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 4-year-old girl has a white pupillary reflex in the left eye. Both globes are normal in size. Axial T2-weighted MRI of the orbits is shown. What is the most likely diagnosis?",
+      "image": { "src": "6095049/jbsr-102-1-1308-g2.webp", "crop": [0.345, 0, 0.665, 1], "alt": "Axial T2-weighted MRI of the orbits" },
+      "options": ["Retinoblastoma", "Persistent hyperplastic primary vitreous", "Coats disease", "Choroidal melanoma", "Coloboma"],
+      "answer": 0,
+      "explain": "A T2-hypointense intraocular mass in a normal-sized globe of a young child with leukocoria is retinoblastoma, the most common primary intraocular tumor of childhood; CT typically shows speckled calcification, and MRI is used to stage choroidal, optic nerve and intracranial spread. Persistent hyperplastic primary vitreous also causes leukocoria but comes with microphthalmia and enhancing vitreous tissue, without calcification. Choroidal melanoma is a tumor of adults.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 57-year-old man has decreased vision in the left eye. The intraocular mass is hyperintense on unenhanced T1 and enhances avidly. Axial T2-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "6095049/jbsr-102-1-1308-g4.webp", "crop": [0.345, 0, 0.665, 1], "alt": "Axial T2-weighted MRI of the orbits" },
+      "options": ["Choroidal melanoma", "Choroidal metastasis", "Retinoblastoma", "Persistent hyperplastic primary vitreous", "Optic nerve glioma"],
+      "answer": 0,
+      "explain": "Melanin shortens both T1 and T2, so a choroidal mass that is bright on T1 and dark on T2 in a middle-aged adult is typical of choroidal melanoma, the most common primary intraocular tumor of adults. Choroidal metastases (breast, lung, kidney) are the main differential but usually lack the T1 brightness of melanin. MRI is used to stage the tumor: extrascleral spread, ciliary body involvement and retinal detachment.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 7-year-old boy has progressive painless loss of vision in the left eye. Axial fat-suppressed T2-weighted MRI shows a fusiform mass of the left optic nerve (arrow). Which condition is most strongly associated with this lesion?",
+      "image": { "src": "6095049/jbsr-102-1-1308-g7.webp", "crop": [0.34, 0, 0.665, 1], "alt": "Axial fat-suppressed T2-weighted MRI of the orbits" },
+      "options": ["Neurofibromatosis type 1", "Neurofibromatosis type 2", "Von Hippel-Lindau disease", "Tuberous sclerosis complex", "Sturge-Weber syndrome"],
+      "answer": 0,
+      "explain": "Fusiform enlargement of the optic nerve in a young child is an optic nerve glioma, nearly always a pilocytic astrocytoma and classically associated with neurofibromatosis type 1. MRI is the test of choice to map extension to the chiasm, hypothalamus and optic tracts. Neurofibromatosis type 2 is linked instead with optic nerve sheath meningiomas and schwannomas.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 55-year-old woman with hyperthyroidism has bilateral painless proptosis. Sagittal T2-weighted MRI through the orbit is shown. What is the most likely diagnosis?",
+      "image": { "src": "6095049/jbsr-102-1-1308-g10.webp", "crop": [0.5, 0, 1, 1], "alt": "Sagittal T2-weighted MRI through the orbit" },
+      "options": ["Thyroid eye disease", "Orbital pseudotumor", "Orbital lymphoma", "Carotid-cavernous fistula", "Rhabdomyosarcoma"],
+      "answer": 0,
+      "explain": "The inferior rectus is enlarged in its belly with sparing of the tendinous insertion (the 'Coca-Cola bottle' shape), the hallmark of thyroid eye disease; the inferior and medial recti are most often involved, usually bilaterally. Orbital pseudotumor (myositis) typically involves the tendon and the adjacent fat and presents with pain. Lymphoma molds to structures and is not linked to thyroid dysfunction.",
+      "ref": "s13"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has acute pain on eye movement and diplopia on the right. Thyroid function is normal. Coronal fat-suppressed T2-weighted MRI of the orbits is shown. What is the most likely diagnosis?",
+      "image": { "src": "6095049/jbsr-102-1-1308-g12.webp", "crop": [0, 0, 0.37, 1], "alt": "Coronal fat-suppressed T2-weighted MRI of the orbits" },
+      "options": ["Orbital myositis", "Thyroid eye disease", "Cavernous hemangioma", "Rhabdomyosarcoma", "Optic neuritis"],
+      "answer": 0,
+      "explain": "A single edematous, T2-hyperintense extraocular muscle (here the lateral rectus) in a patient with acute painful diplopia is orbital myositis, a form of idiopathic orbital inflammation that usually involves one or two muscles and responds quickly to steroids. Thyroid eye disease is usually painless, bilateral and favors the inferior and medial recti. When tendon-sparing lateral rectus enlargement is seen, IgG4-related disease should also be considered.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 50-year-old man has severe right retro-orbital pain and double vision from third and sixth nerve palsies; a similar episode a year earlier resolved with steroids. Contrast-enhanced axial fat-suppressed T1-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "6095049/jbsr-102-1-1308-g14.webp", "crop": [0.5, 0, 1, 1], "alt": "Axial contrast-enhanced fat-suppressed T1-weighted MRI at the level of the cavernous sinuses" },
+      "options": ["Tolosa-Hunt syndrome", "Cavernous sinus meningioma", "Carotid-cavernous fistula", "Pituitary macroadenoma", "Trigeminal schwannoma"],
+      "answer": 0,
+      "explain": "Enhancing soft tissue expanding the cavernous sinus in a patient with recurrent painful ophthalmoplegia that responds to steroids is Tolosa-Hunt syndrome, an idiopathic granulomatous inflammation of the cavernous sinus or superior orbital fissure. It remains a diagnosis of exclusion: a meningioma can look similar, but it causes slowly progressive, usually painless deficits that do not remit with steroids.",
+      "ref": "s17"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 43-year-old woman has slowly progressive painless proptosis of the right eye. Axial fat-suppressed T2-weighted MRI of the orbits is shown. Click the abnormality.",
+      "image": { "src": "6095049/jbsr-102-1-1308-g17.webp", "crop": [0.345, 0, 0.65, 1], "alt": "Axial fat-suppressed T2-weighted MRI of the orbits" },
+      "spot": [0.14, 0.38, 0.47, 0.80],
+      "explain": "A smooth, oval, T2-hyperintense intraconal mass behind the right globe that is separate from the optic nerve and muscles and spares the orbital apex is typical of a cavernous hemangioma, the most common benign orbital mass in adults. It typically causes painless, slowly progressive proptosis in the second to fifth decades.",
+      "ref": "s20"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 3-month-old infant has a growing lesion of the upper eyelid and orbit. MRI shows a lobulated mass with thin septa, iso- to hyperintense on T2, with multiple serpiginous flow voids and homogeneous enhancement. What is the most likely diagnosis?",
+      "options": ["Capillary hemangioma", "Cavernous hemangioma", "Rhabdomyosarcoma", "Dermoid cyst", "Plexiform neurofibroma"],
+      "answer": 0,
+      "explain": "Capillary (infantile) hemangioma is the most common orbital tumor of infancy; lobulation with thin septa and internal flow voids are characteristic. Cavernous hemangioma is an adult lesion that is a smooth, well-circumscribed intraconal mass without flow voids. Rhabdomyosarcoma affects older children and does not show high-flow vessels.",
+      "ref": "s20"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 27-year-old woman has painful vision loss in the left eye for 1 week. Which MRI sequence is best for showing enhancement of the intraorbital optic nerve?",
+      "options": ["Fat-suppressed contrast-enhanced T1-weighted", "Contrast-enhanced T1-weighted without fat suppression", "Diffusion-weighted imaging", "Axial FLAIR of the brain", "Time-of-flight MR angiography"],
+      "answer": 0,
+      "explain": "Optic neuritis shows swelling, T2 hyperintensity and enhancement of the retrobulbar nerve, and enhancement is seen in most patients within the first weeks. Fat suppression is needed because bright orbital fat on a standard post-contrast T1 image surrounds the nerve and hides its enhancement.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 48-year-old woman has slowly progressive painless vision loss. Orbital MRI shows fusiform thickening along the optic nerve sheath, with linear enhancement on both sides of a non-enhancing optic nerve on axial images. What is the most likely diagnosis?",
+      "options": ["Optic nerve sheath meningioma", "Optic nerve glioma", "Optic neuritis", "Cavernous hemangioma", "Orbital lymphoma"],
+      "answer": 0,
+      "explain": "Enhancing tissue in the sheath that outlines a central non-enhancing nerve ('tram-track' enhancement) in a middle-aged woman is the classic sign of optic nerve sheath meningioma. An optic nerve glioma enlarges the nerve itself, occurs mostly in young children and does not produce a tram track. Sarcoidosis, granulomatosis with polyangiitis and metastases are the less common mimics.",
+      "ref": "s11"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 40-year-old man has acute painful unilateral proptosis. MRI shows an enlarged medial rectus. Which additional finding favors idiopathic orbital inflammation over thyroid eye disease?",
+      "options": ["Involvement of the muscle tendon", "Sparing of the orbital fat", "Bilateral symmetric muscle enlargement", "Enlargement of the inferior rectus", "Fatty infiltration of the muscle"],
+      "answer": 0,
+      "explain": "Idiopathic orbital inflammation (pseudotumor) involves the tendinous insertion and infiltrates the adjacent retro-orbital fat, and it is usually unilateral and painful. Thyroid eye disease spares the tendon, is usually bilateral, and typically involves the inferior and medial recti. Lymphoma and metastasis remain in the differential of pseudotumor, which is why rapid steroid response is a useful clinical clue.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 33-year-old woman has a slowly enlarging painless mass in the superolateral left orbit. It has smooth margins and is heterogeneously hyperintense on T1-weighted MRI. Its bright signal disappears on fat-suppressed images and it does not enhance. What is the most likely diagnosis?",
+      "options": ["Dermoid cyst", "Cavernous hemangioma", "Dacryocystocele", "Lacrimal gland lymphoma", "Choroidal melanoma"],
+      "answer": 0,
+      "explain": "Loss of T1 signal with fat suppression proves fat, and a smooth, non-enhancing cystic lesion containing fat is a dermoid cyst, which arises from embryonic rests often at the frontozygomatic suture. Dermoids may also restrict diffusion and calcify. A dacryocystocele is a simple fluid cyst at the medial canthus, and a cavernous hemangioma enhances.",
+      "ref": "s18"
+    }
+  ]
+}

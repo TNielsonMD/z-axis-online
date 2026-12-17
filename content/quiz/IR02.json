@@ -1,0 +1,133 @@
+{
+  "slot": "IR02",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 58-year-old man who smokes has right lower extremity claudication. Segmental pressures and pulse volume recordings are shown. Where is the hemodynamically significant lesion?",
+      "image": { "src": "6363559/10-1055-s-0038-1676328-i001107-4.webp", "crop": null, "alt": "Segmental pressures and pulse volume recordings of both lower extremities" },
+      "options": ["Right iliac artery", "Right femoropopliteal segment", "Right tibial arteries", "Left iliac artery", "Right iliac and femoropopliteal segments"],
+      "answer": 0,
+      "explain": "On the right, every waveform from the high thigh down is flattened with low amplitude and the pressure index is already about 0.5 at the high thigh, so the lesion sits above the first cuff (inflow/iliac). Below that, amplitude still augments from thigh to calf and is maintained at the ankle, and the pressures do not drop further, so there is no additional femoropopliteal or tibial lesion. Waveforms degrade everywhere distal to a culprit lesion, so the level is defined by the most proximal abnormal cuff plus the segment ratios.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 71-year-old woman has bilateral claudication. Segmental pressures and pulse volume recordings are shown. Which arterial segments of the RIGHT leg have hemodynamically significant disease?",
+      "image": { "src": "6363559/10-1055-s-0038-1676328-i001107-5.webp", "crop": null, "alt": "Segmental pressures and pulse volume recordings of both lower extremities" },
+      "options": ["Femoropopliteal and tibial", "Iliac only", "Iliac and femoropopliteal", "Tibial only", "Iliac, femoropopliteal, and tibial"],
+      "answer": 0,
+      "explain": "The right high-thigh waveform and index are normal, excluding iliac inflow disease. The calf waveform loses amplitude instead of augmenting 20-30% over the thigh (femoropopliteal disease), and the ankle amplitude falls rather than being maintained relative to the low thigh (tibial disease). Iliac plus femoropopliteal disease is the pattern in the left leg, where the high-thigh waveforms are already abnormal.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 62-year-old man has bilateral exertional thigh and calf pain. Resting ABIs are 0.77 on the right and 0.74 on the left. Results of treadmill exercise testing are shown. What do they indicate?",
+      "image": { "src": "6363559/10-1055-s-0038-1676328-i001107-6.webp", "crop": [0.665, 0, 1, 1], "alt": "Table and graph of ankle and brachial systolic pressures at rest and after exercise" },
+      "options": ["Hemodynamically significant arterial insufficiency", "Normal physiologic response to exercise", "Noncompressible calcified tibial arteries", "Neurogenic pseudoclaudication", "Venous outflow obstruction"],
+      "answer": 0,
+      "explain": "After exercise the ankle pressures and ABIs fall markedly (to 0.30 and 0.53) while the brachial pressure is preserved, confirming that arterial insufficiency causes the symptoms. In a normal limb, exercise vasodilation does not cause a significant drop in ankle pressure, and a normal pre- and post-exercise ABI in a nondiabetic patient essentially excludes arterial disease as the cause. Noncompressible vessels would give a falsely high, not falling, ABI.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 67-year-old man has thigh claudication. A schematic of the spectral Doppler waveform from his right common femoral artery is shown (dashed line = zero baseline). Which description best fits this waveform?",
+      "image": { "src": "6363559/10-1055-s-0038-1676328-i001107-7.webp", "crop": [0.52, 0, 0.76, 1], "alt": "Schematic spectral Doppler waveform with baseline" },
+      "options": ["Monophasic high-resistance, near a severe downstream stenosis or occlusion", "Triphasic, normal resting extremity artery", "Biphasic, proximal to a mild lesion", "Monophasic low-resistance, distal to an occlusion", "Normal waveform after exercise-induced vasodilation"],
+      "answer": 0,
+      "explain": "The waveform is a single systolic peak that returns to baseline with no early diastolic reversal and no diastolic flow: a monophasic high-resistance pattern, seen when the sample is close to a severe stenosis or occlusion downstream. A biphasic waveform keeps the early diastolic reversal and loses only the mid-diastolic forward component. Distal to an occlusion the waveform is instead low resistance, with continuous forward diastolic flow and delayed systolic acceleration.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 76-year-old man has ischemic rest pain in the right foot. A schematic of the spectral Doppler waveform recorded from the right posterior tibial artery at the ankle is shown (dashed line = zero baseline). What is the most likely explanation?",
+      "image": { "src": "6363559/10-1055-s-0038-1676328-i001107-7.webp", "crop": [0.77, 0, 1, 1], "alt": "Schematic spectral Doppler waveform with baseline" },
+      "options": ["Severe stenosis or occlusion upstream", "Normal resting waveform", "Stenosis just distal to the sample site", "Noncompressible calcified tibial artery", "Mild proximal stenosis"],
+      "answer": 0,
+      "explain": "This is a monophasic low-resistance (tardus parvus-type) waveform: low amplitude, slow systolic rise, and continuous antegrade diastolic flow because the distal bed is maximally dilated beyond a severe stenosis or occlusion. A normal lower extremity artery at rest is triphasic and high resistance. A sample just above a stenosis would show a high-resistance monophasic pattern, not persistent diastolic flow.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 74-year-old woman with an ABI of 1.10 undergoes pulse volume recording. A schematic of her calf waveform is shown. What does the arrow indicate?",
+      "image": { "src": "6363559/10-1055-s-0038-1676328-i001107-1.webp", "crop": [0.47, 0, 1, 1], "alt": "Schematic pulse volume recording waveform with arrow" },
+      "options": ["Inflection point of a normal waveform", "Loss of the dicrotic notch from a proximal stenosis", "Prolonged upstroke from inflow disease", "Reflected wave from a distal occlusion", "Motion artifact"],
+      "answer": 0,
+      "explain": "A normal PVR waveform has a brisk upstroke, narrow peak, brisk downstroke and either a dicrotic notch or a clear inflection point (change in slope) on the downstroke. In older patients the inflection point is common and normal. The first sign of degradation is loss of the notch or inflection point altogether, followed by slower upstroke, broader peak and lower amplitude, none of which is present here.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 66-year-old man had a right popliteal artery stent placed 9 months ago. Peak systolic velocity in the normal artery just proximal to the stent is 88 cm/s. Duplex sampling within the stent is shown. What is the next best step?",
+      "image": { "src": "6363559/10-1055-s-0038-1676328-i001107-8.webp", "crop": [0, 0.505, 0.64, 1], "alt": "Spectral Doppler ultrasound of the right popliteal artery" },
+      "options": ["Angiography with reintervention", "Repeat duplex in 3 months", "Repeat duplex in 6 months", "Annual ABI only", "Repeat duplex in 12 months"],
+      "answer": 0,
+      "explain": "In-stent peak systolic velocity is about 440 cm/s, giving a peak systolic velocity ratio of about 5 (440/88). A PSVR of 4 or more, or a PSV above 400 cm/s, indicates a stenosis greater than 75% and warrants angiography and reintervention because of the risk of stent thrombosis. Closer 3-month surveillance is for an intermediate PSVR between 2 and 4.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man with long-standing diabetes and chronic kidney disease has a nonhealing ulcer on the left great toe. Resting ABI is 1.45 bilaterally. What is the next best noninvasive test?",
+      "options": ["Toe-brachial index", "Post-exercise ABI", "Repeat resting ABI in 6 months", "No further testing; PAD is excluded", "Segmental pressures with thigh cuffs"],
+      "answer": 0,
+      "explain": "An ABI of 1.4 or higher means the tibial arteries are noncompressible from medial calcification, common in diabetes and advanced CKD, so the ABI is falsely elevated and nondiagnostic. Digital arteries are relatively spared, so the toe-brachial index is more reliable; a TBI below 0.7 is diagnostic of PAD and low toe pressures predict poor wound healing. Exercise ABI and segmental pressures rely on the same compressible cuff measurement and share the limitation.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 69-year-old woman has calf claudication after one block. Her resting ankle-brachial index is 0.55. How is this result classified?",
+      "options": ["Normal", "Borderline", "Mild arterial insufficiency", "Moderate arterial insufficiency", "Severe arterial insufficiency"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "ABI categories: 1.0-1.39 normal, 0.9-0.99 borderline, 0.7-0.89 mild, 0.4-0.69 moderate, and below 0.4 severe; 1.4 or higher indicates noncompressible vessels. A value of 0.55 therefore falls in the moderate range. Below 0.4 is the range usually seen with rest pain or tissue loss.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 60-year-old man who smokes has reproducible right calf pain after walking two blocks that resolves with rest. Pedal pulses are faint. Resting ABI is 1.05 bilaterally. What is the next best step?",
+      "options": ["Post-exercise ABI", "CTA of the lower extremities", "Reassure; PAD is excluded", "Catheter angiography", "Contrast-enhanced MRA"],
+      "answer": 0,
+      "explain": "A normal resting ABI does not exclude PAD in a patient with suggestive history or examination; the next step is a treadmill (post-exercise) ABI, ideally walking until symptoms appear. A drop in ankle pressure after exercise unmasks a hemodynamically significant lesion, whereas a normal ABI before and after exercise in a nondiabetic patient has a very high negative predictive value. Morphologic imaging (CTA, MRA, angiography) is reserved for established disease when revascularization is planned.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "Segmental pressures in a 63-year-old man show a 35 mm Hg drop between the right high-thigh and low-thigh cuffs, with no other significant gradients and normal pressures on the left. Where is the hemodynamically significant lesion most likely located?",
+      "options": ["Right superficial femoral artery", "Right common iliac artery", "Infrarenal aorta", "Right tibioperoneal trunk", "Right digital arteries"],
+      "answer": 0,
+      "explain": "A drop of 20 mm Hg or more between two adjacent cuff levels localizes a hemodynamically significant lesion to the arterial segment between them; between the high and low thigh that is the superficial femoral artery. An iliac or aortic lesion would already lower the high-thigh pressure relative to the brachial pressure. A tibial lesion would produce a gradient between the calf and ankle cuffs.",
+      "ref": "s2"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 55-year-old man with forefoot cellulitis has a normal ABI. Duplex of the dorsalis pedis artery shows a brisk systolic upstroke with persistent antegrade flow throughout diastole. What is the most likely explanation for the diastolic flow?",
+      "options": ["Reduced peripheral resistance from the foot infection", "Occlusion of the superficial femoral artery", "Critical stenosis of the dorsalis pedis", "Noncompressible tibial arteries", "Common iliac artery stenosis"],
+      "answer": 0,
+      "explain": "Resting lower extremity arteries are a high-resistance bed, but persistent antegrade diastolic flow is not by itself pathologic: it occurs whenever distal resistance falls, as with pedal infection, vascular malformations, paralysis or disuse. The brisk upstroke and normal ABI argue against upstream occlusive disease, which would also produce low-resistance flow but with delayed systolic acceleration (tardus parvus). Diastolic flow must be read together with the upstroke and clinical context.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 70-year-old man with diabetes and end-stage renal disease undergoes lower extremity CTA before planned revascularization. His tibial arteries are heavily calcified. How does this calcification most affect interpretation?",
+      "options": ["Blooming artifact exaggerates the degree of stenosis", "Calcium causes underestimation of stenosis severity", "Calcium has no effect on luminal assessment", "Calcium creates false hyperenhancing collaterals", "Calcium prevents detection of occlusions"],
+      "answer": 0,
+      "explain": "Dense mural calcium blooms on CTA and makes a stenosis look more severe than it is, a particular problem in small calcified tibial vessels. Dual-energy CTA can subtract calcified plaque to produce DSA-like images, and MRA is not susceptible to calcium artifact and may be superior to CTA for tibial vessels. CTA also gives no physiologic information about which of several lesions is hemodynamically significant.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 72-year-old man with critical limb ischemia and an eGFR of 25 mL/min/1.73 m2 (not on dialysis) is referred for contrast-enhanced MRA before revascularization. Which contrast agent is most appropriate?",
+      "options": ["Gadobutrol", "Gadodiamide", "Gadopentetate dimeglumine", "Gadoversetamide", "Iohexol"],
+      "answer": 0,
+      "explain": "Gadobutrol is a group II gadolinium-based contrast agent, associated with few if any cases of nephrogenic systemic fibrosis; the ACR considers NSF risk with group II agents low enough that routine renal function screening is not required. Gadodiamide, gadopentetate dimeglumine and gadoversetamide are group I agents, which carry the highest NSF risk in severe renal dysfunction. Iohexol is an iodinated agent and is not used for MRA.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 68-year-old woman had a superficial femoral artery stent placed 6 months ago and is asymptomatic. Surveillance duplex shows an in-stent peak systolic velocity ratio of 2.6 with no occlusion. What is the most appropriate next step?",
+      "options": ["Repeat duplex in 3 months", "Angiography with reintervention", "Repeat duplex in 12 months", "Discontinue surveillance", "Repeat duplex in 6 months"],
+      "answer": 0,
+      "explain": "After infrainguinal stenting, a PSVR between 2 and 4 within or at the edge of a stent calls for closer surveillance at 3-month intervals until the lesion stabilizes or progresses. A PSVR of 4 or more (or PSV above 400 cm/s, more than 75% stenosis), or occlusion, prompts angiography and reintervention. Six-month intervals are used only when the PSVR stays below 2.",
+      "ref": "s9"
+    }
+  ]
+}

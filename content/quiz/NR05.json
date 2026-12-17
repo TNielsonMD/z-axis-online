@@ -1,0 +1,195 @@
+{
+  "slot": "NR05",
+  "questions": [
+    {
+      "kind": "image-association",
+      "stem": "A 25-year-old man presents with a first seizure. Axial T2-weighted (left) and FLAIR (right) MR images of a non-enhancing left frontal mass are shown. This appearance is most characteristic of which tumor type?",
+      "image": {
+        "src": "10411771/rb-56-03-0157-g01.webp",
+        "crop": [
+          0,
+          0,
+          0.497,
+          1
+        ],
+        "alt": "Axial T2-weighted and FLAIR MRI of the brain, side by side"
+      },
+      "options": [
+        "Astrocytoma, IDH-mutant",
+        "Oligodendroglioma, IDH-mutant and 1p/19q-codeleted",
+        "Glioblastoma, IDH-wildtype",
+        "Diffuse midline glioma, H3 K27-altered",
+        "Angiocentric glioma"
+      ],
+      "answer": 0,
+      "explain": "The lesion is homogeneously bright on T2 but its center is relatively dark on FLAIR with a bright rim: the T2-FLAIR mismatch sign. It is highly specific (though not exclusive) for IDH-mutant, 1p/19q non-codeleted astrocytoma. Oligodendrogliomas look similarly infiltrative but are typically heterogeneous, cortically based, and calcified, and they do not show this sign.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 36-year-old man had partial resection of a non-enhancing IDH-mutant, CNS WHO grade 2 astrocytoma 11 years ago. Follow-up contrast-enhanced T1-weighted MRI is shown; perfusion imaging shows markedly elevated rCBV in the same region. What is the most likely explanation?",
+      "image": {
+        "src": "10411771/rb-56-03-0157-g01.webp",
+        "crop": [
+          0.5,
+          0,
+          0.748,
+          1
+        ],
+        "alt": "Axial contrast-enhanced fat-saturated T1-weighted MRI of the brain"
+      },
+      "options": [
+        "Transformation to a higher-grade astrocytoma",
+        "Expected postoperative granulation tissue",
+        "Radiation necrosis",
+        "Development of a new meningioma",
+        "Evolution into an oligodendroglioma"
+      ],
+      "answer": 0,
+      "explain": "New solid enhancement with high rCBV in a previously non-enhancing, low-perfusion IDH-mutant astrocytoma indicates progression to a higher grade (here, grade 4). Low-grade IDH-mutant astrocytomas typically lack enhancement and have low rCBV, so these changes are a red flag. Radiation necrosis also enhances but typically has low rCBV, and a tumor does not change lineage from astrocytoma to oligodendroglioma.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 26-year-old woman presents with new focal seizures. Axial non-contrast head CT is shown; MRI shows an infiltrative, poorly defined T2-hyperintense right frontal lesion involving the cortex. What is the most likely diagnosis?",
+      "image": {
+        "src": "10411771/rb-56-03-0157-g02.webp",
+        "crop": [
+          0,
+          0,
+          0.318,
+          1
+        ],
+        "alt": "Axial non-contrast CT of the brain"
+      },
+      "options": [
+        "Oligodendroglioma, IDH-mutant and 1p/19q-codeleted",
+        "Astrocytoma, IDH-mutant",
+        "Glioblastoma, IDH-wildtype",
+        "Cavernous malformation",
+        "Diffuse midline glioma, H3 K27-altered"
+      ],
+      "answer": 0,
+      "explain": "Coarse calcifications in an infiltrative, cortically based frontal mass in a young adult strongly suggest oligodendroglioma, which in WHO 2021 requires both an IDH mutation and 1p/19q codeletion. IDH-mutant astrocytomas look otherwise similar but gross calcification is much less typical. A cavernous malformation is a well-circumscribed lesion with a hemosiderin rim, not an infiltrative mass.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 9-year-old boy has 3 weeks of diplopia, facial weakness, and ataxia. An axial T2-weighted MR image is shown; the mass is centered in and expands the pons. Which molecular alteration is most likely?",
+      "image": {
+        "src": "10411771/rb-56-03-0157-g06.webp",
+        "crop": [
+          0,
+          0,
+          0.47,
+          0.93
+        ],
+        "alt": "Axial T2-weighted MRI through the posterior fossa"
+      },
+      "options": [
+        "H3 K27 alteration",
+        "H3 G34 mutation",
+        "IDH mutation with 1p/19q codeletion",
+        "NTRK gene fusion",
+        "MYB or MYBL1 alteration"
+      ],
+      "answer": 0,
+      "explain": "An expansile, infiltrative T2-hyperintense pontine mass in a child with short-history cranial neuropathies and ataxia is a diffuse midline glioma, H3 K27-altered. The pons is the most common site, but any midline structure (thalamus, midbrain, cerebellar vermis, spinal cord) can be involved. H3 G34-mutant tumors are hemispheric, not midline.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 32-year-old woman has headaches and left arm weakness. A heterogeneous right frontal mass with cystic and necrotic areas is present; its ADC map is shown, with the arrow on solid tumor. Molecular testing shows IDH wild-type status. Which alteration best fits this tumor?",
+      "image": {
+        "src": "10411771/rb-56-03-0157-g08.webp",
+        "crop": [
+          0.5,
+          0,
+          1,
+          0.93
+        ],
+        "alt": "Axial apparent diffusion coefficient map of the brain"
+      },
+      "options": [
+        "H3 G34 mutation",
+        "H3 K27 alteration",
+        "IDH mutation with 1p/19q codeletion",
+        "NTRK gene fusion",
+        "MAPK pathway alteration"
+      ],
+      "answer": 0,
+      "explain": "A hemispheric high-grade glioma in an adolescent or young adult with marked restricted diffusion (low ADC) in its solid parts is typical of diffuse hemispheric glioma, H3 G34-mutant. H3 K27-altered tumors are by definition midline. The tumor is IDH wild-type, which excludes IDH-mutant astrocytoma and oligodendroglioma.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 53-year-old man has a non-enhancing right temporal infiltrative lesion with only a tiny focus of enhancement. Histology shows a grade 2 diffuse astrocytic glioma without necrosis or microvascular proliferation, but molecular testing shows IDH wild-type status, a TERT promoter mutation, and EGFR amplification. What is the integrated diagnosis under the 2021 WHO classification?",
+      "options": [
+        "Glioblastoma, IDH-wildtype, CNS WHO grade 4",
+        "Diffuse astrocytoma, IDH-wildtype, grade 2",
+        "Astrocytoma, IDH-mutant, CNS WHO grade 2",
+        "Anaplastic astrocytoma, IDH-wildtype, grade 3",
+        "Diffuse hemispheric glioma, H3 G34-mutant"
+      ],
+      "answer": 0,
+      "explain": "In an adult IDH-wildtype diffuse astrocytic glioma, any one of TERT promoter mutation, EGFR amplification, or combined chromosome 7 gain/10 loss is enough to diagnose glioblastoma, even without necrosis or microvascular proliferation (molecular glioblastoma). This is why a bland-looking or low-grade-appearing IDH-wildtype tumor in an adult should not be assumed indolent. 'Anaplastic' is no longer used in WHO 2021.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 40-year-old woman has a resected IDH-mutant astrocytoma. Histology shows no necrosis or microvascular proliferation, but molecular testing reveals a homozygous CDKN2A/B deletion. What CNS WHO grade is assigned?",
+      "options": [
+        "Grade 1",
+        "Grade 2",
+        "Grade 3",
+        "Grade 4"
+      ],
+      "fixed": true,
+      "answer": 3,
+      "explain": "In IDH-mutant astrocytomas, homozygous CDKN2A/B deletion is a molecular marker of aggressive behavior and upgrades the tumor to CNS WHO grade 4, regardless of the histologic features. It is one of the main examples of molecular data overriding histology in WHO 2021. Without it, the tumor would be graded 2 or 3 on histology.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 30-year-old man has a calcified, infiltrative frontal tumor proven to be an IDH-mutant, 1p/19q-codeleted oligodendroglioma, grade 2. MRI shows a small focus of contrast enhancement and mildly elevated rCBV. How should these findings be interpreted?",
+      "options": [
+        "They can occur in low-grade oligodendroglioma",
+        "They establish transformation to grade 3",
+        "They indicate the diagnosis is glioblastoma",
+        "They indicate superimposed abscess",
+        "They indicate a coexisting metastasis"
+      ],
+      "answer": 0,
+      "explain": "Oligodendrogliomas are richly vascular with a dense capillary network, so small foci of enhancement and elevated rCBV are acceptable even in grade 2 tumors. The same findings in an IDH-mutant astrocytoma would raise concern for high-grade transformation. Imaging cannot grade an oligodendroglioma on enhancement or perfusion alone.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A neuropathology report on a 45-year-old man's frontal tumor uses WHO 2021 terminology. The tumor would formerly have been called 'anaplastic astrocytoma, IDH-mutant.' How is it now reported?",
+      "options": [
+        "Astrocytoma, IDH-mutant, CNS WHO grade 3",
+        "Anaplastic astrocytoma, IDH-mutant, WHO grade III",
+        "Glioblastoma, IDH-mutant, WHO grade IV",
+        "Diffuse astrocytoma, IDH-mutant, grade II",
+        "High-grade astrocytoma, not otherwise specified"
+      ],
+      "answer": 0,
+      "explain": "WHO 2021 dropped modifiers such as 'anaplastic', grades tumors within each type, and uses Arabic numerals (grade 2, 3, 4) instead of Roman numerals. The term glioblastoma is now reserved for adult IDH-wildtype tumors, so an IDH-mutant grade 4 tumor is called 'astrocytoma, IDH-mutant, CNS WHO grade 4,' not glioblastoma.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 10-year-old girl has a necrotic, heterogeneously enhancing high-grade glioma of the right temporal lobe that is H3 wild-type and IDH wild-type. Which statement about its classification under WHO 2021 is correct?",
+      "options": [
+        "It is a pediatric-type high-grade glioma, not glioblastoma",
+        "It is classified as glioblastoma, IDH-wildtype",
+        "It is classified as a diffuse midline glioma",
+        "It is classified as an adult-type diffuse glioma",
+        "It is graded on histology alone"
+      ],
+      "answer": 0,
+      "explain": "WHO 2021 separates adult-type from pediatric-type diffuse gliomas, and 'glioblastoma' now refers only to the adult-type IDH-wildtype astrocytic glioma. A child's hemispheric H3 wild-type, IDH wild-type high-grade tumor is a pediatric-type diffuse high-grade glioma, even though its imaging can look identical to glioblastoma. In pediatric gliomas, molecular status predicts behavior better than histology.",
+      "ref": "s8"
+    }
+  ]
+}

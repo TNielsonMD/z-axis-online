@@ -1,0 +1,91 @@
+{
+  "slot": "NR12",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has progressive left-sided hearing loss and tinnitus. Contrast-enhanced coronal T1-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "6383528/rb-52-01-0054-g01.webp", "crop": null, "alt": "Coronal contrast-enhanced T1-weighted MRI through the internal auditory canals" },
+      "options": ["Vestibular schwannoma", "Meningioma", "Epidermoid cyst", "Arachnoid cyst", "Lipoma"],
+      "answer": 0,
+      "explain": "An avidly enhancing oval mass filling and expanding the internal auditory canal in a patient with unilateral sensorineural hearing loss and tinnitus is a vestibular schwannoma, the most common cerebellopontine angle tumor. Meningiomas usually sit eccentric to the porus with a broad dural base and rarely expand the canal. Epidermoid and arachnoid cysts do not enhance, and a lipoma is bright before contrast and suppresses with fat saturation.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old woman has left pulsatile tinnitus and hearing loss. A vascular mass is seen behind an intact tympanic membrane. Contrast-enhanced axial CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "6383528/rb-52-01-0054-g02.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the skull base" },
+      "options": ["Paraganglioma", "Endolymphatic sac tumor", "Cholesteatoma", "Vestibular schwannoma", "Petrous apex cholesterol granuloma"],
+      "answer": 0,
+      "explain": "An intensely enhancing mass centered on the jugular bulb with irregular erosion of the adjacent temporal bone is a jugular paraganglioma, the most common primary tumor of the jugular foramen. On MRI, larger lesions show flow voids (salt-and-pepper appearance). An endolymphatic sac tumor arises more posteriorly from the posterior petrous surface, not from the jugular bulb.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 28-year-old man has right hearing loss and vertigo. Axial CT shows an erosive lesion along the posterior petrous temporal bone (arrow); on MRI the lesion is heterogeneous with intrinsic T1-hyperintense foci. Which syndrome is associated with this tumor?",
+      "image": { "src": "6383528/rb-52-01-0054-g03.webp", "crop": [0, 0, 1, 0.545], "alt": "Axial CT of the skull base in bone window" },
+      "options": ["Von Hippel-Lindau disease", "Neurofibromatosis type 2", "Neurofibromatosis type 1", "Tuberous sclerosis complex", "Gorlin syndrome"],
+      "answer": 0,
+      "explain": "A locally destructive retrolabyrinthine lesion of the posterior petrous bone with T1-bright foci (blood products and cholesterol) is an endolymphatic sac tumor, which is associated with von Hippel-Lindau disease; bilateral tumors are virtually diagnostic of it. Neurofibromatosis type 2 also causes hearing loss but through bilateral vestibular schwannomas in the internal auditory canals.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 34-year-old man has chronic right ear discharge and conductive hearing loss. Otoscopy shows a pars flaccida retraction pocket. Coronal temporal bone CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "6383528/rb-52-01-0054-g04.webp", "crop": [0, 0, 1, 0.43], "alt": "Coronal CT of the temporal bones in bone window" },
+      "options": ["Acquired cholesteatoma", "Uncomplicated otomastoiditis", "Cholesterol granuloma", "Glomus tympanicum", "Fenestral otosclerosis"],
+      "answer": 0,
+      "explain": "Soft tissue in the attic (Prussak space) with erosion of the scutum and ossicles is the classic CT picture of an acquired pars flaccida cholesteatoma. Uncomplicated otomastoiditis fills the middle ear with fluid or soft tissue but does not erode bone. Glomus tympanicum is an enhancing mass on the cochlear promontory, lower in the middle ear.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old woman has slowly progressive bilateral conductive hearing loss with normal tympanic membranes. Axial temporal bone CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "6383528/rb-52-01-0054-g11.webp", "crop": [0, 0, 1, 0.465], "alt": "Axial CT of both temporal bones in bone window" },
+      "options": ["Fenestral otosclerosis", "Paget disease of bone", "Labyrinthitis ossificans", "Cochlear schwannoma", "Tympanosclerosis"],
+      "answer": 0,
+      "explain": "Bilateral lucent foci just anterior to the oval window, at the fissula ante fenestram, in a young woman with conductive hearing loss are diagnostic of fenestral otosclerosis; noncontrast thin-section CT is the test of choice. Paget disease also causes demineralization of the otic capsule but occurs in older patients with diffuse, coarse thickening of the skull base. Labyrinthitis ossificans causes increased density in the labyrinth, not lucency.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 25-year-old man was struck on the right side of the head and now has right conductive hearing loss. Axial temporal bone CT is shown; the arrowhead marks a fracture line. What does the arrow indicate?",
+      "image": { "src": "6383528/rb-52-01-0054-g09.webp", "crop": null, "alt": "Axial CT of both temporal bones in bone window" },
+      "options": ["Incudomalleolar joint subluxation", "Labyrinthine fistula", "Fracture through the cochlea", "Facial nerve canal fracture", "Normal ossicular chain"],
+      "answer": 0,
+      "explain": "A fracture parallel to the long axis of the petrous bone after a temporoparietal blow is a longitudinal (extralabyrinthine) fracture; its typical complications are hemotympanum and ossicular injury, here widening of the incudomalleolar joint, which explains the conductive loss. Fractures through the cochlea or labyrinth are typical of transverse fractures and cause sensorineural loss.",
+      "ref": "s14"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 40-year-old man had a canal wall-up mastoidectomy for cholesteatoma 1 year ago. CT shows nonspecific soft tissue in the operated cavity. Which MRI sequence best distinguishes recurrent cholesteatoma from granulation tissue?",
+      "options": ["Non-echo-planar diffusion-weighted imaging", "Echo-planar diffusion-weighted imaging", "Fat-suppressed T1-weighted imaging", "Heavily T2-weighted 3D CISS", "Susceptibility-weighted imaging"],
+      "answer": 0,
+      "explain": "Cholesteatoma contains keratin and shows restricted diffusion, whereas granulation tissue does not. Non-echo-planar diffusion-weighted imaging is preferred because it lacks the skull-base susceptibility artifact that degrades echo-planar diffusion and can detect lesions as small as about 2 mm. Heavily T2-weighted images cannot separate the two, because both are bright.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 4-year-old child with bilateral fluctuating sensorineural hearing loss has temporal bone CT. Which measurement defines an enlarged vestibular aqueduct?",
+      "options": ["Midpoint diameter of 1.5 mm or more", "Midpoint diameter of 0.5 mm or more", "Width less than the lateral semicircular canal", "Length of more than 10 mm", "Opening wider than the internal auditory canal"],
+      "answer": 0,
+      "explain": "The vestibular aqueduct is considered enlarged when its midpoint diameter is 1.5 mm or more, or when it is wider than the adjacent posterior semicircular canal. Enlarged vestibular aqueduct is the most common congenital imaging abnormality of the inner ear in children with sensorineural hearing loss and may be isolated or syndromic.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 3-year-old boy is deaf in both ears 2 months after bacterial meningitis and is being evaluated for cochlear implantation. Temporal bone CT is normal. Which finding on high-resolution T2-weighted MRI would indicate early labyrinthitis ossificans?",
+      "options": ["Loss of normal fluid signal in the cochlea", "Increased fluid signal in the vestibule", "Enlarged endolymphatic sac", "Absent cochlear nerve", "Dehiscent superior semicircular canal"],
+      "answer": 0,
+      "explain": "In labyrinthitis ossificans, fibrosis replaces the fluid of the membranous labyrinth before it calcifies, so heavily T2-weighted MRI shows loss of the normal bright fluid signal (with early enhancement) months before CT shows bone density. Detecting this early matters because cochlear obliteration can make implantation difficult or impossible if it is delayed. Meningitis is the most common cause.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old woman with bilateral mixed hearing loss has temporal bone CT showing a lucent halo around both cochleae (a double-ring appearance) in addition to lucency anterior to the oval windows. What is the most likely diagnosis?",
+      "options": ["Retrofenestral (cochlear) otosclerosis", "Paget disease of bone", "Osteogenesis imperfecta", "Labyrinthitis ossificans", "Fibrous dysplasia"],
+      "answer": 0,
+      "explain": "Pericochlear demineralization producing a double-ring outline is cochlear (retrofenestral) otosclerosis, which causes sensorineural or mixed loss and is almost always accompanied by fenestral disease. Paget disease can also demineralize the otic capsule but affects older adults and thickens the whole skull base with coarse trabeculae. Fibrous dysplasia causes ground-glass expansion and usually spares the otic capsule.",
+      "ref": "s17"
+    }
+  ]
+}

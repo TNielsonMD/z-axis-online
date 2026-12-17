@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="70" font-size="15" font-weight="bold" fill="#1f2937">Pitch 0.5</text>
+<text x="20" y="90" font-size="13" fill="#1f2937">feed 20 mm/rot</text>
+<text x="20" y="108" font-size="13" fill="#1f2937">6 rotations</text>
+<path d="M 190 50 L 190.0 50.0 L 192.0 50.6 L 194.0 52.3 L 196.0 54.9 L 198.0 58.3 L 200.0 62.0 L 202.0 65.7 L 204.0 69.1 L 206.0 71.7 L 208.0 73.4 L 210.0 74.0 L 212.0 73.4 L 214.0 71.7 L 216.0 69.1 L 218.0 65.7 L 220.0 62.0 L 222.0 58.3 L 224.0 54.9 L 226.0 52.3 L 228.0 50.6 L 230.0 50.0 L 232.0 50.6 L 234.0 52.3 L 236.0 54.9 L 238.0 58.3 L 240.0 62.0 L 242.0 65.7 L 244.0 69.1 L 246.0 71.7 L 248.0 73.4 L 250.0 74.0 L 252.0 73.4 L 254.0 71.7 L 256.0 69.1 L 258.0 65.7 L 260.0 62.0 L 262.0 58.3 L 264.0 54.9 L 266.0 52.3 L 268.0 50.6 L 270.0 50.0 L 272.0 50.6 L 274.0 52.3 L 276.0 54.9 L 278.0 58.3 L 280.0 62.0 L 282.0 65.7 L 284.0 69.1 L 286.0 71.7 L 288.0 73.4 L 290.0 74.0 L 292.0 73.4 L 294.0 71.7 L 296.0 69.1 L 298.0 65.7 L 300.0 62.0 L 302.0 58.3 L 304.0 54.9 L 306.0 52.3 L 308.0 50.6 L 310.0 50.0 L 312.0 50.6 L 314.0 52.3 L 316.0 54.9 L 318.0 58.3 L 320.0 62.0 L 322.0 65.7 L 324.0 69.1 L 326.0 71.7 L 328.0 73.4 L 330.0 74.0 L 332.0 73.4 L 334.0 71.7 L 336.0 69.1 L 338.0 65.7 L 340.0 62.0 L 342.0 58.3 L 344.0 54.9 L 346.0 52.3 L 348.0 50.6 L 350.0 50.0 L 352.0 50.6 L 354.0 52.3 L 356.0 54.9 L 358.0 58.3 L 360.0 62.0 L 362.0 65.7 L 364.0 69.1 L 366.0 71.7 L 368.0 73.4 L 370.0 74.0 L 372.0 73.4 L 374.0 71.7 L 376.0 69.1 L 378.0 65.7 L 380.0 62.0 L 382.0 58.3 L 384.0 54.9 L 386.0 52.3 L 388.0 50.6 L 390.0 50.0 L 392.0 50.6 L 394.0 52.3 L 396.0 54.9 L 398.0 58.3 L 400.0 62.0 L 402.0 65.7 L 404.0 69.1 L 406.0 71.7 L 408.0 73.4 L 410.0 74.0 L 412.0 73.4 L 414.0 71.7 L 416.0 69.1 L 418.0 65.7 L 420.0 62.0 L 422.0 58.3 L 424.0 54.9 L 426.0 52.3 L 428.0 50.6 L 430.0 50.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+<rect x="150" y="84" width="80" height="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="190" y="95" width="80" height="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="230" y="106" width="80" height="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="270" y="117" width="80" height="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="310" y="128" width="80" height="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="350" y="139" width="80" height="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="390" y="150" width="80" height="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="20" y="210" font-size="15" font-weight="bold" fill="#1f2937">Pitch 1.0</text>
+<text x="20" y="230" font-size="13" fill="#1f2937">feed 40 mm/rot</text>
+<text x="20" y="248" font-size="13" fill="#1f2937">3 rotations</text>
+<path d="M 190 190 L 190.0 190.0 L 192.0 190.1 L 194.0 190.6 L 196.0 191.3 L 198.0 192.3 L 200.0 193.5 L 202.0 194.9 L 204.0 196.6 L 206.0 198.3 L 208.0 200.1 L 210.0 202.0 L 212.0 203.9 L 214.0 205.7 L 216.0 207.4 L 218.0 209.1 L 220.0 210.5 L 222.0 211.7 L 224.0 212.7 L 226.0 213.4 L 228.0 213.9 L 230.0 214.0 L 232.0 213.9 L 234.0 213.4 L 236.0 212.7 L 238.0 211.7 L 240.0 210.5 L 242.0 209.1 L 244.0 207.4 L 246.0 205.7 L 248.0 203.9 L 250.0 202.0 L 252.0 200.1 L 254.0 198.3 L 256.0 196.6 L 258.0 194.9 L 260.0 193.5 L 262.0 192.3 L 264.0 191.3 L 266.0 190.6 L 268.0 190.1 L 270.0 190.0 L 272.0 190.1 L 274.0 190.6 L 276.0 191.3 L 278.0 192.3 L 280.0 193.5 L 282.0 194.9 L 284.0 196.6 L 286.0 198.3 L 288.0 200.1 L 290.0 202.0 L 292.0 203.9 L 294.0 205.7 L 296.0 207.4 L 298.0 209.1 L 300.0 210.5 L 302.0 211.7 L 304.0 212.7 L 306.0 213.4 L 308.0 213.9 L 310.0 214.0 L 312.0 213.9 L 314.0 213.4 L 316.0 212.7 L 318.0 211.7 L 320.0 210.5 L 322.0 209.1 L 324.0 207.4 L 326.0 205.7 L 328.0 203.9 L 330.0 202.0 L 332.0 200.1 L 334.0 198.3 L 336.0 196.6 L 338.0 194.9 L 340.0 193.5 L 342.0 192.3 L 344.0 191.3 L 346.0 190.6 L 348.0 190.1 L 350.0 190.0 L 352.0 190.1 L 354.0 190.6 L 356.0 191.3 L 358.0 192.3 L 360.0 193.5 L 362.0 194.9 L 364.0 196.6 L 366.0 198.3 L 368.0 200.1 L 370.0 202.0 L 372.0 203.9 L 374.0 205.7 L 376.0 207.4 L 378.0 209.1 L 380.0 210.5 L 382.0 211.7 L 384.0 212.7 L 386.0 213.4 L 388.0 213.9 L 390.0 214.0 L 392.0 213.9 L 394.0 213.4 L 396.0 212.7 L 398.0 211.7 L 400.0 210.5 L 402.0 209.1 L 404.0 207.4 L 406.0 205.7 L 408.0 203.9 L 410.0 202.0 L 412.0 200.1 L 414.0 198.3 L 416.0 196.6 L 418.0 194.9 L 420.0 193.5 L 422.0 192.3 L 424.0 191.3 L 426.0 190.6 L 428.0 190.1 L 430.0 190.0" fill="none" stroke="#059669" stroke-width="2"/>
+<rect x="150" y="224" width="80" height="9" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<rect x="230" y="235" width="80" height="9" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<rect x="310" y="246" width="80" height="9" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<rect x="390" y="257" width="80" height="9" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="20" y="350" font-size="15" font-weight="bold" fill="#1f2937">Pitch 1.5</text>
+<text x="20" y="370" font-size="13" fill="#1f2937">feed 60 mm/rot</text>
+<text x="20" y="388" font-size="13" fill="#1f2937">2 rotations</text>
+<path d="M 190 330 L 190.0 330.0 L 192.0 330.1 L 194.0 330.3 L 196.0 330.6 L 198.0 331.0 L 200.0 331.6 L 202.0 332.3 L 204.0 333.1 L 206.0 334.0 L 208.0 334.9 L 210.0 336.0 L 212.0 337.1 L 214.0 338.3 L 216.0 339.5 L 218.0 340.7 L 220.0 342.0 L 222.0 343.3 L 224.0 344.5 L 226.0 345.7 L 228.0 346.9 L 230.0 348.0 L 232.0 349.1 L 234.0 350.0 L 236.0 350.9 L 238.0 351.7 L 240.0 352.4 L 242.0 353.0 L 244.0 353.4 L 246.0 353.7 L 248.0 353.9 L 250.0 354.0 L 252.0 353.9 L 254.0 353.7 L 256.0 353.4 L 258.0 353.0 L 260.0 352.4 L 262.0 351.7 L 264.0 350.9 L 266.0 350.0 L 268.0 349.1 L 270.0 348.0 L 272.0 346.9 L 274.0 345.7 L 276.0 344.5 L 278.0 343.3 L 280.0 342.0 L 282.0 340.7 L 284.0 339.5 L 286.0 338.3 L 288.0 337.1 L 290.0 336.0 L 292.0 334.9 L 294.0 334.0 L 296.0 333.1 L 298.0 332.3 L 300.0 331.6 L 302.0 331.0 L 304.0 330.6 L 306.0 330.3 L 308.0 330.1 L 310.0 330.0 L 312.0 330.1 L 314.0 330.3 L 316.0 330.6 L 318.0 331.0 L 320.0 331.6 L 322.0 332.3 L 324.0 333.1 L 326.0 334.0 L 328.0 334.9 L 330.0 336.0 L 332.0 337.1 L 334.0 338.3 L 336.0 339.5 L 338.0 340.7 L 340.0 342.0 L 342.0 343.3 L 344.0 344.5 L 346.0 345.7 L 348.0 346.9 L 350.0 348.0 L 352.0 349.1 L 354.0 350.0 L 356.0 350.9 L 358.0 351.7 L 360.0 352.4 L 362.0 353.0 L 364.0 353.4 L 366.0 353.7 L 368.0 353.9 L 370.0 354.0 L 372.0 353.9 L 374.0 353.7 L 376.0 353.4 L 378.0 353.0 L 380.0 352.4 L 382.0 351.7 L 384.0 350.9 L 386.0 350.0 L 388.0 349.1 L 390.0 348.0 L 392.0 346.9 L 394.0 345.7 L 396.0 344.5 L 398.0 343.3 L 400.0 342.0 L 402.0 340.7 L 404.0 339.5 L 406.0 338.3 L 408.0 337.1 L 410.0 336.0 L 412.0 334.9 L 414.0 334.0 L 416.0 333.1 L 418.0 332.3 L 420.0 331.6 L 422.0 331.0 L 424.0 330.6 L 426.0 330.3 L 428.0 330.1 L 430.0 330.0" fill="none" stroke="#d97706" stroke-width="2"/>
+<rect x="150" y="364" width="80" height="9" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<rect x="270" y="375" width="80" height="9" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<rect x="390" y="386" width="80" height="9" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="300" y="30" font-size="13" fill="#1f2937">Tube path (side view of the helix)</text>
+<text x="480" y="114" font-size="13" fill="#1f2937">Bars: 40 mm beam footprint</text>
+<text x="480" y="132" font-size="13" fill="#1f2937">each time the tube passes</text>
+<text x="480" y="150" font-size="13" fill="#1f2937">the same angle</text>
+<text x="480" y="254" font-size="13" fill="#1f2937">Contiguous footprints</text>
+<text x="480" y="272" font-size="13" fill="#1f2937">at every angle</text>
+<text x="480" y="394" font-size="13" fill="#1f2937">Gaps between footprints are</text>
+<text x="480" y="412" font-size="13" fill="#1f2937">filled by helical interpolation</text>
+<line x1="150" y1="470" x2="480" y2="470" stroke="#374151" stroke-width="2"/>
+<polygon points="480,470 470,465 470,475" fill="#374151"/>
+<line x1="150" y1="465" x2="150" y2="475" stroke="#374151" stroke-width="1.5"/><text x="150" y="490" font-size="12" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="230" y1="465" x2="230" y2="475" stroke="#374151" stroke-width="1.5"/><text x="230" y="490" font-size="12" fill="#1f2937" text-anchor="middle">40</text>
+<line x1="310" y1="465" x2="310" y2="475" stroke="#374151" stroke-width="1.5"/><text x="310" y="490" font-size="12" fill="#1f2937" text-anchor="middle">80</text>
+<line x1="390" y1="465" x2="390" y2="475" stroke="#374151" stroke-width="1.5"/><text x="390" y="490" font-size="12" fill="#1f2937" text-anchor="middle">120</text>
+<line x1="470" y1="465" x2="470" y2="475" stroke="#374151" stroke-width="1.5"/><text x="470" y="490" font-size="12" fill="#1f2937" text-anchor="middle">160</text>
+<text x="495" y="475" font-size="13" fill="#1f2937">z (mm), same 160 mm covered</text>
+<rect x="652" y="40" width="212" height="300" rx="8" fill="#f9fafb" stroke="#374151" stroke-width="1.5"/>
+<text x="666" y="68" font-size="14" fill="#1f2937" font-weight="bold">Beam width = N × T</text>
+<text x="666" y="87.5" font-size="14" fill="#1f2937">= 64 × 0.625 mm = 40 mm</text>
+<text x="666" y="107" font-size="14" fill="#1f2937"></text>
+<text x="666" y="126.5" font-size="14" fill="#1f2937" font-weight="bold">Pitch = table feed per</text>
+<text x="666" y="146" font-size="14" fill="#1f2937">rotation ÷ (N × T)</text>
+<text x="666" y="165.5" font-size="14" fill="#1f2937"></text>
+<text x="666" y="185" font-size="14" fill="#1f2937">Rotations ∝ 1/pitch,</text>
+<text x="666" y="204.5" font-size="14" fill="#1f2937">so scan time ∝ 1/pitch</text>
+<text x="666" y="224" font-size="14" fill="#1f2937"></text>
+<text x="666" y="243.5" font-size="14" fill="#1f2937">At fixed mA and rotation</text>
+<text x="666" y="263" font-size="14" fill="#1f2937">time: CTDIvol ∝ 1/pitch</text>
+<text x="666" y="282.5" font-size="14" fill="#1f2937"></text>
+<text x="666" y="302" font-size="14" fill="#1f2937" font-weight="bold">Effective mAs =</text>
+<text x="666" y="321.5" font-size="14" fill="#1f2937">mAs per rotation ÷ pitch</text>
+</svg>

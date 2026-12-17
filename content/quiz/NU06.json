@@ -1,0 +1,106 @@
+{
+  "slot": "NU06",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 62-year-old woman with exertional chest tightness undergoes a two-day 99mTc-sestamibi SPECT study. Stress (left column) and rest (right column) short-axis, horizontal long-axis and vertical long-axis slices are shown. Which perfusion pattern is present?",
+      "image": { "src": "5701596/KITP-14-30762-g005.webp", "crop": [0, 0, 0.262, 0.965], "alt": "Stress and rest SPECT myocardial perfusion slices in short-axis and long-axis planes" },
+      "options": ["Reversible defect", "Fixed defect", "Fixed defect with peri-infarct ischemia", "Transient ischemic dilatation", "Normal perfusion"],
+      "answer": 0,
+      "explain": "Tracer uptake in the inferolateral wall is reduced on the stress slices but normal on the matching rest slices, which is a reversible defect, the hallmark of stress-induced ischemia. A fixed defect (reduced on both stress and rest) indicates scar; scar with surrounding ischemia would show a rest defect that enlarges or deepens with stress.",
+      "ref": "s3"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 62-year-old woman has a stress 99mTc-sestamibi SPECT study. The stress polar map is displayed in blackout mode, in which regions falling below the gender-matched normal database are blackened. Click the perfusion deficit.",
+      "image": { "src": "5701596/KITP-14-30762-g005.webp", "crop": [0.265, 0.01, 0.525, 0.345], "alt": "Stress SPECT myocardial perfusion polar map" },
+      "spot": [0.33, 0.5, 0.93, 0.98],
+      "explain": "On a blackout polar map, every pixel whose counts fall below the lower limit of normal is blacked out, so the extent of the defect can be read directly and expressed in cm2 or as a percentage of the left ventricle. Here the blackened area occupies the inferolateral and inferior basal-to-mid wall at the lower right of the map, a territory that may belong to the RCA or the circumflex artery.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old woman with atypical chest pain has a stress 99mTc-sestamibi SPECT study with attenuation correction. The stress polar map is shown; rest images and quantitative scores were also normal. What is the best explanation for the lower counts along the outer rim of the map and, to a lesser extent, at the center?",
+      "image": { "src": "5701596/KITP-14-30762-g003.webp", "crop": [0.25, 0.01, 0.515, 0.345], "alt": "Stress SPECT myocardial perfusion polar map" },
+      "options": ["Normal appearance of the basal segments and apex", "Circumferential basal ischemia", "Apical infarct", "Balanced three-vessel ischemia", "Breast attenuation artifact"],
+      "answer": 0,
+      "explain": "On a polar map the apex is at the center and the basal segments form the outer ring. Normal studies show relatively lower activity at the base (toward the valve plane) and, to a lesser degree, at the apex, so this pattern alone is not a defect. Quantitative comparison with a normal database is what separates true deficits from this expected count fall-off.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 66-year-old man with exertional angina has a SPECT myocardial perfusion study. The stress segmental scores on the 17-segment polar map are shown (0 = normal, 4 = absent uptake); all rest scores are 0. Which coronary artery territory is ischemic?",
+      "image": { "src": "5701596/KITP-14-30762-g007.webp", "crop": [0, 0, 0.335, 0.92], "alt": "17-segment polar map with stress segmental perfusion scores" },
+      "options": ["Left anterior descending artery", "Left circumflex artery", "Right coronary artery", "Left main coronary artery"],
+      "answer": 0,
+      "explain": "Abnormal scores sit in the anterior wall, anteroseptal segments, apical segments and the apex (segment 17), the classic LAD territory. The circumflex supplies the lateral wall and the RCA the inferior wall and inferior septum, which score 0 here. A left main lesion would also involve the lateral (circumflex) segments.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "In the same patient, the 17-segment difference scores (stress minus rest) are shown. Using the summed difference score, how should the ischemia be graded?",
+      "image": { "src": "5701596/KITP-14-30762-g007.webp", "crop": [0.665, 0, 1, 0.92], "alt": "17-segment polar map with segmental difference scores" },
+      "options": ["No ischemia", "Mild ischemia", "Moderate ischemia", "Severe ischemia"],
+      "answer": 3,
+      "fixed": true,
+      "explain": "The segmental values add up to an SDS of 12 (SSS 12 minus SRS 0). An SDS of 0-1 means no ischemia, 2-4 mild, 5-6 moderate, and 7 or more severe ischemia. The tempting answer is moderate because an SSS of 12 falls in the 9-13 moderately abnormal band, but the question asks about reversibility, which is graded by the SDS.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A nuclear medicine lab uses 99mTc-sestamibi for all myocardial perfusion studies. Why must the tracer be injected twice, once at peak stress and once at rest?",
+      "options": ["It does not redistribute after myocardial uptake", "Its physical half-life is too long for a single injection", "It is cleared by the kidneys within minutes", "Its uptake is inversely proportional to blood flow", "It requires cyclotron production for each phase"],
+      "answer": 0,
+      "explain": "Technetium-labeled agents such as sestamibi and tetrofosmin are taken up in proportion to blood flow at the moment of injection and then stay fixed, so separate stress and rest injections are needed. Thallium-201 is the agent that redistributes, allowing stress and delayed redistribution images from one injection; it is cyclotron produced and has a long half-life, which limits the dose and image quality.",
+      "ref": "s1"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 54-year-old obese woman with large breasts has an apparent anterior wall defect on non-corrected stress SPECT images. Which technique is most specifically intended to eliminate this kind of false-positive defect?",
+      "options": ["CT-based attenuation correction", "ECG gating of the acquisition", "Switching to thallium-201", "Phase analysis of the gated data", "Increasing the rest dose of tracer"],
+      "answer": 0,
+      "explain": "Soft tissue between the heart and the camera (breast, diaphragm) attenuates photons and can mimic a perfusion defect. A SPECT-CT system uses the CT transmission data to correct for attenuation, removing such false deficits. Gating helps indirectly by showing normal wall motion and thickening in the region, but it does not correct the counts themselves.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 50-year-old woman with a low pretest probability of coronary artery disease is scheduled for a one-day 99mTc-sestamibi study. Her stress SPECT-CT images with attenuation correction show normal perfusion and normal wall motion. What is the next best step?",
+      "options": ["No rest imaging is needed", "Perform rest imaging after 3 hours", "Perform rest imaging the next day", "Repeat stress imaging with thallium-201", "Refer for invasive coronary angiography"],
+      "answer": 0,
+      "explain": "In low-risk patients the stress study is done first precisely so that, if perfusion and contractility are normal, the rest study can be omitted, cutting radiation dose and time. A rest injection is only needed when the stress images are abnormal or equivocal, to decide whether a defect is reversible or fixed.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 71-year-old diabetic man has a stress SPECT study with no significant regional perfusion defect, but the left ventricular cavity appears larger on the stress images than on the rest images. What does this finding most likely indicate?",
+      "options": ["Balanced multivessel coronary disease", "Normal variant without clinical significance", "Right ventricular hypertrophy", "Single-vessel disease of the circumflex artery", "Prior inferior wall infarction"],
+      "answer": 0,
+      "explain": "Transient ischemic dilatation reflects diffuse subendocardial ischemia involving all walls, as in balanced multivessel disease, so relative perfusion can look deceptively uniform. It should be treated as a positive result and prompts coronary angiography even without a discrete defect. Right ventricular hypertrophy instead shows up as increased right ventricular tracer uptake.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman with dyspnea has a SPECT myocardial perfusion study in which the right ventricular free wall is clearly visible, with uptake approaching that of the left ventricle. What does this finding suggest?",
+      "options": ["Right ventricular hypertrophy", "Right coronary artery occlusion", "Normal finding at rest", "Transient ischemic dilatation", "Attenuation artifact from the diaphragm"],
+      "answer": 0,
+      "explain": "The normal right ventricle is thin walled and almost invisible on perfusion imaging. Clearly increased right ventricular uptake indicates right ventricular hypertrophy, for example from pulmonary hypertension. RCA occlusion would reduce, not increase, uptake.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man with stable angina has a stress SPECT study with a reversible defect; the normalized summed difference score (SD%) is 14%. Left ventricular ejection fraction is 58%. Which management is most supported by the perfusion result?",
+      "options": ["Coronary angiography with a view to revascularization", "Optimal medical therapy and lifestyle change alone", "Repeat SPECT in 12 months", "Resting perfusion study for viability", "Coronary CT angiography"],
+      "answer": 0,
+      "explain": "An ischemic burden above 10% of the left ventricle (SD% > 10%) identifies patients who benefit from revascularization regardless of ejection fraction, so referral for invasive angiography is appropriate. Optimal medical therapy with lifestyle change is preferred when SD% is below 10%. A viability study is used before revascularization in patients with fixed defects, not to confirm ischemia already shown.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 68-year-old man with stage 4 chronic kidney disease and an intermediate risk of coronary artery disease has an equivocal exercise ECG test. Which test is most appropriate to assess for hemodynamically significant ischemia?",
+      "options": ["Stress SPECT myocardial perfusion imaging", "Coronary CT angiography", "Coronary artery calcium scoring alone", "Repeat exercise ECG test", "Contrast-enhanced cardiac MRI"],
+      "answer": 0,
+      "explain": "SPECT myocardial perfusion imaging is indicated in intermediate-risk patients when other functional tests are equivocal, and unlike coronary CT angiography it needs no iodinated contrast, so it is not limited by kidney failure. A calcium score shows plaque burden but not whether a lesion causes ischemia, and high calcium scores often coexist with normal perfusion.",
+      "ref": "s2"
+    }
+  ]
+}

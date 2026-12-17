@@ -1,0 +1,102 @@
+<!--title: Radiography: geometry and the imaging chain-->
+<section><h2 id="s8-1-1">Geometry</h2>
+<p>A radiograph is a shadow cast by a small source onto a large detector. Treat the focal spot as a point: intensity falls with distance, the field grows with distance, and anything not lying on the detector is enlarged (<a class="xref" href="#x-phy14-d1">Figure 29.1</a>). Expect short calculations on the inverse-square law and on magnification.</p>
+
+<figure class="fig" id="x-phy14-d1"><img src="/physics/img/PHY14-d1.svg" width="860" height="450" alt="Left: a diverging beam whose cross-section covers 1, 4 and 9 unit squares at distances d, 2d and 3d. Right: a finite focal spot projecting an object onto a detector, with SID, SOD and OID marked and penumbra at the shadow edges"><figcaption><b class="cap-label">Figure 29.1.</b> <span class="cap-p"><strong>Projection geometry.</strong> (a) Intensity falls as 1/d² while field width grows as d. (b) A shadow is enlarged by SID/SOD, and a focal spot of width f blurs each edge by f × OID/SOD.</span></figcaption></figure>
+
+<h3 id="s8-1-1-1">Inverse-square law</h3>
+<p>X-rays travel in straight lines and air absorbs almost none of them over a few meters, so air kerma falls as 1/d²: I<sub>2</sub> = I<sub>1</sub> × (d<sub>1</sub>/d<sub>2</sub>)². Doubling the distance quarters the intensity.</p>
+<p>To keep the detector air kerma constant when the source-to-image distance (SID) changes, mAs<sub>2</sub> = mAs<sub>1</sub> × (SID<sub>2</sub>/SID<sub>1</sub>)². Moving from 100 cm (40 in) to 180 cm (72 in) needs (180/100)² = 3.24 times the mAs, so 4 mAs becomes about 13 mAs.</p>
+
+<h3 id="s8-1-1-2">Beam divergence and field size</h3>
+<p>Because the beam diverges, field width is proportional to distance from the focal spot. A 20 × 20 cm field at 100 cm is 36 × 36 cm at 180 cm, and the field at the skin is smaller than at the detector. Away from the central ray, structures are projected obliquely and parts at different depths are magnified differently, so the central ray is centered on the joint or disc space of interest.</p>
+<p>Air kerma falls as 1/d² while field area grows as d², so their product, the <strong>kerma-area product (KAP)</strong>, is the same at any distance from the source. A KAP meter on the collimator can therefore report what enters the patient (Lesson 35).</p>
+<p>The anode limits field size, because photons aimed toward the anode side leave through more target and are absorbed (the heel effect, Lesson 9). With a 12° anode at 100 cm SID, the field reaches only about 100 × tan 12° ≈ 21 cm from the central ray toward the anode. A centered field is twice that, about 43 cm long, just enough for a 43 cm detector. Smaller anode angles give smaller effective focal spots but less coverage.</p>
+
+<h3 id="s8-1-1-3">SID, SOD, OID and magnification</h3>
+<p>Three distances describe every projection, and SID = SOD + OID. The SID is typically 100 cm for table and portable work and 180 cm for an upright chest. The <strong>source-to-object distance (SOD)</strong> runs from the focal spot to the structure, and its special case, the source-to-skin distance, must be at least 30 cm for mobile radiography. The <strong>object-to-image distance (OID)</strong> is never zero, because the table, grid and detector cover add centimeters and the structure lies inside the body.</p>
+<p><strong>Geometric magnification</strong> is M = SID/SOD = 1 + OID/SOD. An object halfway between source and detector is magnified twice, and M rises when the SID shortens or the OID grows. To get an object's true size, divide the size of its image by M.</p>
+<p>The heart is the classic case. On a PA chest at 180 cm the heart lies about 8 cm from the detector, so M = 180/172 ≈ 1.05. On an AP portable at 100 cm, with the heart about 15 cm from the detector, M = 100/85 ≈ 1.18. The same heart looks about 12% wider on the portable (1.18/1.05), so cardiac size is judged on PA views. Every “heart size exaggerated by AP technique” you have dictated is this calculation.</p>
+<p>Magnification brings <strong>focal-spot blur</strong>. A spot of width f casts a penumbra of f × OID/SOD = f(M − 1) at each edge. A 1.2 mm spot imaging a structure 10 cm above the detector at 100 cm SID gives 1.2 × 10/90 ≈ 0.13 mm, about one detector element, and the 0.6 mm spot halves it. Deliberate magnification, such as a 1.5× neonatal airway view, needs a very small spot, because this blur grows with M − 1 while detector blur, referred to the patient, shrinks by M (Lesson 33).</p>
+<p>SID also changes patient dose under automatic exposure control (AEC), which fixes the detector air kerma. Entrance air kerma then depends on the inverse-square gain between skin and detector. For a 20 cm patient lying 5 cm above the detector, that factor is (100/75)² ≈ 1.78 at 100 cm SID but (180/155)² ≈ 1.35 at 180 cm. The longer SID gives about a quarter less entrance air kerma for the same image, at 3.24 times the tube output and so a longer exposure (<a class="xref" href="#x-phy14-t1">Table 29.1</a>).</p>
+
+<figure class="tbl" id="x-phy14-t1"><figcaption><b class="cap-label">Table 29.1.</b> <span class="cap-title">What each geometric change does</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Change</th><th>Magnification</th><th>Focal-spot blur</th><th>Detector kerma, fixed mAs</th><th>Entrance kerma under AEC</th></tr></thead>
+<tbody>
+<tr><td>Longer SID</td><td>Less</td><td>Less</td><td>Falls as 1/SID²</td><td>Falls</td></tr>
+<tr><td>Larger OID</td><td>More</td><td>More</td><td>Little change</td><td>Rises</td></tr>
+<tr><td>Larger focal spot</td><td>None</td><td>More (∝ f)</td><td>None</td><td>None</td></tr>
+<tr><td>AP instead of PA chest, same SID</td><td>Heart larger</td><td>More for heart</td><td>None</td><td>Similar</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> M = SID/SOD, and focal-spot blur = f × OID/SOD. A long SID and a short OID reduce both, and under AEC they also lower entrance kerma.</p>
+</section>
+
+<section><h2 id="s8-1-2">The imaging chain</h2>
+<p>A radiographic room is a chain run from a console: generator, tube, filters, collimator, patient, table, grid, AEC chambers and detector (<a class="xref" href="#x-phy14-d2">Figure 29.2</a>).</p>
+
+<figure class="fig" id="x-phy14-d2"><img src="/physics/img/PHY14-d2.svg" width="760" height="610" alt="Side view of a radiographic system: generator feeding an x-ray tube, filter and collimator above a patient on a table, with a grid, three AEC chambers and the detector below, and a control console box"><figcaption><b class="cap-label">Figure 29.2.</b> <span class="cap-p"><strong>The radiographic imaging chain.</strong> The AEC chambers sit between the grid and the detector, and their signal ends the exposure.</span></figcaption></figure>
+
+<h3 id="s8-1-2-1">X-ray tube and generator</h3>
+<p>Radiographic tubes have rotating tungsten anodes, anode angles near 12–15° and two focal spots of about 0.6 and 1.0–1.2 mm. The small spot serves extremities and fine bone detail at low mA, the large spot carries the high mA needed for short trunk exposures, and thicker anatomy goes under the cathode because of the heel effect. General radiography uses about 40–150 kV from high-frequency generators (Lesson 11). A falling-load mode starts at the tube's highest allowed mA and lowers it during the exposure, giving the shortest time for the requested mAs.</p>
+
+<h3 id="s8-1-2-2">Filtration: inherent, added and compensation</h3>
+<p><strong>Inherent filtration</strong> is the tube window, oil and housing. <strong>Added filtration</strong> is aluminum, sometimes with copper, at the port or in the collimator. Together they must meet the FDA minimum half-value layer, 2.9 mm Al at 80 kV for equipment made since June 2006. Selectable copper, common in pediatric rooms, lowers skin dose further for the same detector signal (Lesson 12).</p>
+<p><strong>Compensation filters</strong> even out uneven anatomy: a wedge with its thick end over the toes, a trough filter for lungs beside a dense mediastinum, a boomerang filter around the shoulder. Processing can equalize displayed density, but only a filter lowers dose to the thin part and keeps it out of saturation.</p>
+
+<h3 id="s8-1-2-3">Collimator and light field</h3>
+<p>The collimator holds paired lead blades, fixed upper blades that trim off-focus radiation, a lamp and a mirror. The mirror puts the lamp's virtual image at the focal spot, so the light field traces the x-ray field at any distance. Light and x-ray field edges must agree within 2% of the SID, which is 3.6 cm along one axis at 180 cm. On stationary general-purpose units the field and receptor centers must also agree within 2% of the SID, and the SID indicator must be accurate to 2%. Collimation is the cheapest way to cut scatter and dose (Lessons 12 and 32).</p>
+
+<h3 id="s8-1-2-4">Anti-scatter grid and Bucky</h3>
+<p>A grid is a plate of thin lead strips separated by a low-attenuation interspace (fiber, plastic or older aluminum), placed between patient and detector. Primary photons travel along the strips, while scattered photons arrive obliquely and are mostly absorbed. The <strong>grid ratio</strong> is strip height divided by interspace width, often 10:1 or 12:1 in a Bucky, and the <strong>strip frequency</strong> is lines per centimeter. A representative 10:1 grid has 40 lines/cm and strips 0.05 mm thick and 2 mm tall. Focused grids tilt their strips toward the focal spot from a stated <strong>focal distance</strong>, so they work only within a range of SIDs.</p>
+<p>A good grid removes most of the scatter, but its strips also absorb some primary photons, so the mAs and the patient dose must rise by the <strong>Bucky factor</strong>, typically 3–6.</p>
+<p>The <strong>Bucky</strong> is the tray in the table or wall stand that holds grid, AEC chambers and detector. It moves the grid during the exposure so the strip shadows blur out instead of aliasing against the pixel matrix as lines or moiré. Stationary portable grids use high strip frequencies and suppression software instead.</p>
+<p>Software scatter correction, a “virtual” or simulated grid, is now common in portable work. It subtracts an estimate of the scatter after detection, so it restores contrast but not the noise the scatter added, and its higher detector targets make saturation more likely.</p>
+
+<h3 id="s8-1-2-5">Automatic exposure control</h3>
+<p>One to three thin ionization chambers between grid and detector integrate the signal and end the exposure at a preset detector air kerma. A backup must end it by 600 mAs (or 60 kWs) per exposure at 51 kV and above, and by 2,000 mAs below 51 kV. A PA chest uses the two lateral cells under the lungs, and a lateral chest uses the center cell.</p>
+<p>Because the AEC targets a detector air kerma, it must be calibrated across kV for each receptor type. Replacing computed radiography (CR) with flat-panel digital radiography (DR), or one panel with another, requires recalibration, or dose stays at the old receptor's level. A cesium iodide (CsI) panel needs less air kerma than CR for the same noise, so the old setting overexposes, the images look excellent, and only a high exposure index gives it away. Because detector kerma is held constant, geometry changes show up as patient dose and exposure time, not noise.</p>
+<p class="callout"><strong>What they ask.</strong> The Bucky factor, typically 3–6, is the dose price of a grid, and moving the grid only hides its lines. A new receptor type means recalibrating the AEC.</p>
+
+<h3 id="s8-1-2-6">Detector</h3>
+<p>The detector sits last, behind a carbon-fiber cover. It is either built into the table or wall stand or a wireless, battery-powered 35 × 43 cm panel that slides into the Bucky or is used free for portables. Free use brings drops, fluid damage, missing grids and backscatter that images the panel's own electronics.</p>
+
+<h3 id="s8-1-2-7">Control console</h3>
+<p>The technologist picks an exam program that loads the kV, the mAs or AEC settings, the focal spot, the receptor and the image processing for the body part. FDA rules require the technique to be shown before exposure, a visible signal while x-rays are produced, an audible signal at the end, and the ability to stop any exposure longer than half a second. Afterward the console reports delivered mAs, the exposure index (EI) and deviation index (DI), and KAP if a meter is fitted. The EI comes from IEC and AAPM practice, not from the FDA rule. The wrong program applies the wrong processing and EI target even when the exposure was right.</p>
+</section>
+
+<section><h2 id="s8-1-3">Radiographic detectors</h2>
+<p>Every digital detector absorbs x-rays, converts the energy into a signal (light, trapped charge or free charge), collects it pixel by pixel and digitizes it. CR does the last steps in a separate reader, and DR does all of them in the panel.</p>
+
+<h3 id="s8-1-3-1">Detector characteristics</h3>
+<p>Three properties decide how a detector behaves across exposures: dynamic range, noise and saturation, and detection efficiency (<a class="xref" href="#x-phy14-d3">Figure 29.3</a>). The last two open Lesson 30.</p>
+
+<figure class="fig" id="x-phy14-d3"><img src="/physics/img/PHY14-d3.svg" width="820" height="450" alt="Log-log graph of relative noise against detector air kerma, showing an electronic-noise region at very low kerma, a quantum-limited slope through the typical target band, and a saturated region above about 90 microgray for a flat panel"><figcaption><b class="cap-label">Figure 29.3.</b> <span class="cap-p"><strong>Where a digital detector works.</strong> Electronic noise dominates only at very low exposure. Over the clinical range, relative noise falls as 1/√K. Above saturation (about 90 µGy for one flat panel and 440 µGy for one CR plate) pixels are clipped. The curves are illustrative.</span></figcaption></figure>
+
+<h4 id="s8-1-3-1-1">Dynamic range</h4>
+<p><strong>Dynamic range</strong> is the ratio of the largest exposure recorded before saturation to the smallest distinguishable from noise. CR and DR respond linearly over about four decades (10,000 to 1), far wider than the narrow latitude of screen-film. The transmitted exposures within one clinical image usually span only about 100 to 400 to 1.</p>
+<p>The spare range forgives exposure errors and also hides them. Processing rescales the image to its usual brightness, so an image at four times the needed dose looks normal, only less noisy. Nobody has ever complained that a radiograph was too clean, so dose creeps up unless someone watches the EI (Lesson 33).</p>
+<p class="callout"><strong>What they ask.</strong> A digital image at four times the target exposure has normal brightness and half the noise, and it does not turn dark as film did. Only the exposure index reveals this dose creep.</p>
+</section>
+
+<section><h2 id="pl29-key">If you remember nothing else</h2>
+<ul>
+<li>Intensity falls as 1/d², so going from 100 to 180 cm SID needs 3.24 times the mAs, while KAP is the same at any distance.</li>
+<li>M = SID/SOD and focal-spot blur = f × OID/SOD, and the heart looks about 12% wider on an AP portable than on a PA chest.</li>
+<li>Light and x-ray fields must agree within 2% of the SID, and the AEC backup limit is 600 mAs at 51 kV and above.</li>
+<li>Grid ratio is strip height divided by interspace width, and the Bucky moves the grid to blur its lines.</li>
+<li>Under AEC a longer SID or shorter OID lowers entrance air kerma for the same image, and the AEC must be recalibrated when the receptor type changes.</li>
+<li>Digital detectors are linear over about 10,000 to 1, so overexposure looks good and dose creeps up unless the EI is watched.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl29-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment (technique indication, exposure indication and termination, AEC, minimum source-to-skin distance, field alignment). https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li>Dance DR, Christofides S, Maidment ADA, McLean ID, Ng KH, eds. Diagnostic Radiology Physics: A Handbook for Teachers and Students. Vienna: International Atomic Energy Agency; 2014. Chapter 5 (X ray production), Chapter 6 (Poletti JL, Projection radiography) and Chapter 7 (Rowlands JA, Neitzel U, Receptors for projection radiography). https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.30, Diagnostic x-ray systems and their major components (minimum half-value layer). https://www.ecfr.gov/current/title-21/section-1020.30</li>
+<li>Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li>Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914.</li>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li>Seibert JA, Bogucki TM, Ciona T, et al. Acceptance testing and quality control of photostimulable storage phosphor imaging systems. AAPM Report No. 93 (Task Group 10). College Park, MD: American Association of Physicists in Medicine; 2006.</li>
+</ol></section>

@@ -1,0 +1,140 @@
+{
+ "slot": "PL54",
+ "questions": [
+  {
+   "id": "PHY25-001",
+   "kind": "calculation",
+   "topic": "Wavelength",
+   "stem": "A linear probe operates at 7.5 MHz in soft tissue. What is the wavelength?",
+   "options": [
+    "0.1 mm",
+    "0.2 mm",
+    "0.5 mm",
+    "2 mm"
+   ],
+   "answer": 1,
+   "explain": "λ = c/f = 1.54 mm/µs ÷ 7.5 MHz ≈ 0.21 mm. 0.5 mm is the wavelength at about 3 MHz and 0.1 mm at about 15 MHz; 2 mm comes from a misplaced power of ten.",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-002",
+   "kind": "calculation",
+   "topic": "Range Equation",
+   "stem": "An echo is received 78 µs after the pulse is transmitted. Assuming 1540 m/s, at what depth does the scanner display the reflector?",
+   "options": [
+    "3 cm",
+    "12 cm",
+    "6 cm",
+    "7.8 cm"
+   ],
+   "answer": 2,
+   "explain": "Depth = ct/2 = 1.54 mm/µs × 78 µs ÷ 2 ≈ 60 mm, or 78 ÷ 13 µs per cm = 6 cm. Answering 12 cm forgets that the time covers the trip down and back; 3 cm halves twice.",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-003",
+   "kind": "scenario",
+   "topic": "Speed Errors",
+   "stem": "A 4 cm layer of subcutaneous fat (about 1450 m/s) lies over the liver. How are structures deep to the fat displayed?",
+   "options": [
+    "Slightly deeper than their true depth",
+    "Slightly shallower than their true depth",
+    "At the correct depth, because frequency is unchanged",
+    "At the correct depth, because attenuation is compensated"
+   ],
+   "answer": 0,
+   "explain": "Sound is slower in fat, so echoes from beyond it return later than the scanner expects at 1540 m/s, and the range equation places them too deep. Frequency and attenuation compensation do not affect the timing that sets depth.",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-004",
+   "kind": "concept",
+   "topic": "Wavelength and Medium",
+   "stem": "A 5 MHz pulse passes from liver (about 1550 m/s) into a fatty lesion (about 1450 m/s). What happens to the wave inside the lesion?",
+   "options": [
+    "Its frequency falls and its wavelength is unchanged",
+    "Its wavelength lengthens and its frequency rises",
+    "Both its frequency and its wavelength are unchanged",
+    "Its wavelength shortens and its frequency is unchanged"
+   ],
+   "answer": 3,
+   "explain": "Frequency is fixed by the transducer and does not change between tissues; speed is set by the medium. Since λ = c/f, the slower speed in fat shortens the wavelength (about 0.29 mm at 5 MHz).",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-005",
+   "kind": "concept",
+   "topic": "Compressibility and Elasticity",
+   "stem": "Cortical bone is nearly twice as dense as soft tissue, yet sound travels in it more than twice as fast. What explains this?",
+   "options": [
+    "Speed rises in direct proportion to density",
+    "Bone's high attenuation removes the slower part of the pulse",
+    "Bone's high impedance accelerates the transmitted wave",
+    "Bone's stiffness (bulk modulus) is far higher, outweighing its density"
+   ],
+   "answer": 3,
+   "explain": "c = √(B/ρ): stiffness raises speed and density lowers it. Bone's bulk modulus is so much larger that it more than offsets the higher density. Attenuation and impedance do not set propagation speed.",
+   "ref": "s12-1-2-4"
+  },
+  {
+   "id": "PHY25-006",
+   "kind": "numbers",
+   "topic": "Speed of Sound",
+   "stem": "Which list orders the tissues from slowest to fastest speed of sound?",
+   "options": [
+    "Fat, lung, liver, bone",
+    "Lung, fat, liver, bone",
+    "Lung, liver, fat, bone",
+    "Fat, liver, lung, bone"
+   ],
+   "answer": 1,
+   "explain": "Aerated lung is about 600 m/s, fat about 1450 m/s, liver about 1550 m/s and bone 3500–4080 m/s. Fat is the slow soft-tissue outlier but is still far faster than lung.",
+   "ref": "s12-1-2-5"
+  },
+  {
+   "id": "PHY25-007",
+   "kind": "concept",
+   "topic": "Longitudinal and Transverse Waves",
+   "stem": "Which statement about transverse (shear) waves in soft tissue is correct?",
+   "options": [
+    "They travel a few meters per second and are timed in elastography",
+    "They form the B-mode image and travel at about 1540 m/s",
+    "They pass easily through the fluid of cysts and the bladder",
+    "Their particle motion is parallel to the direction of travel"
+   ],
+   "answer": 0,
+   "explain": "Soft tissue resists shear only weakly, so shear waves are slow (about 1–10 m/s) and are what shear wave elastography measures. The B-mode image uses longitudinal waves at about 1540 m/s; fluids carry no shear waves; particle motion in a shear wave is perpendicular to travel.",
+   "ref": "s12-1-1-3"
+  },
+  {
+   "id": "PHY25-008",
+   "kind": "numbers",
+   "topic": "Definition of Ultrasound",
+   "stem": "By definition, ultrasound is sound with a frequency above",
+   "options": [
+    "20 kHz",
+    "20 Hz",
+    "1 MHz",
+    "2 MHz"
+   ],
+   "answer": 0,
+   "explain": "Human hearing extends to about 20 kHz, and ultrasound is anything above that. 20 Hz is the lower limit of hearing (below it is infrasound); 1–2 MHz is the low end of diagnostic imaging, not the definition.",
+   "ref": "s12-1-1"
+  },
+  {
+   "id": "PHY25-010",
+   "kind": "calculation",
+   "topic": "Particle Velocity",
+   "stem": "A plane wave with peak pressure 0.8 MPa travels in tissue of impedance 1.6 MRayl. What is the peak particle velocity?",
+   "options": [
+    "0.05 m/s",
+    "2 m/s",
+    "1540 m/s",
+    "0.5 m/s"
+   ],
+   "answer": 3,
+   "explain": "For a plane wave u = p/Z = 0.8 × 10⁶ Pa ÷ 1.6 × 10⁶ rayl = 0.5 m/s. 1540 m/s is the propagation speed of the wave, which is a different quantity; particles oscillate far more slowly than the wave travels.",
+   "ref": "s12-1-2-3"
+  }
+ ]
+}

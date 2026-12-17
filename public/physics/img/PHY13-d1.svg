@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="bold" fill="#1f2937">Decay-in-storage: activity falls by half each half-life</text>
+<!-- axes -->
+<g stroke="#374151" stroke-width="2" fill="none">
+<line x1="90" y1="60" x2="90" y2="340"/>
+<line x1="90" y1="340" x2="470" y2="340"/>
+</g>
+<!-- grid (decades) y = 60 + (-log10 f)/3*280 -->
+<g stroke="#d1d5db" stroke-width="1">
+<line x1="90" y1="153.3" x2="470" y2="153.3"/>
+<line x1="90" y1="246.7" x2="470" y2="246.7"/>
+<line x1="90" y1="60" x2="470" y2="60"/>
+</g>
+<g font-size="13" fill="#1f2937" text-anchor="end">
+<text x="82" y="64">1</text>
+<text x="82" y="157">0.1</text>
+<text x="82" y="251">0.01</text>
+<text x="82" y="344">0.001</text>
+</g>
+<!-- x ticks: 0..10 half-lives, 38 px each -->
+<g stroke="#374151" stroke-width="1.5">
+<line x1="90" y1="340" x2="90" y2="346"/><line x1="166" y1="340" x2="166" y2="346"/><line x1="242" y1="340" x2="242" y2="346"/><line x1="318" y1="340" x2="318" y2="346"/><line x1="394" y1="340" x2="394" y2="346"/><line x1="470" y1="340" x2="470" y2="346"/>
+</g>
+<g font-size="13" fill="#1f2937" text-anchor="middle">
+<text x="90" y="362">0</text><text x="166" y="362">2</text><text x="242" y="362">4</text><text x="318" y="362">6</text><text x="394" y="362">8</text><text x="470" y="362">10</text>
+<text x="280" y="388" font-size="14">Time elapsed (number of physical half-lives)</text>
+</g>
+<text x="30" y="200" font-size="14" fill="#1f2937" text-anchor="middle" transform="rotate(-90 30 200)">Fraction of activity remaining (log scale)</text>
+<!-- decay line: f=2^-n, y=60+0.30103*n/3*280 => slope 28.096 per half-life; x=90+38n -->
+<line x1="90" y1="60" x2="470" y2="340.96" stroke="#2563eb" stroke-width="2.5"/>
+<!-- markers -->
+<circle cx="356" cy="256.7" r="5" fill="#d97706"/>
+<text x="344" y="276" font-size="13" fill="#1f2937" text-anchor="end">7 half-lives: 1/128 (&lt;1%)</text>
+<circle cx="470" cy="341" r="5" fill="#dc2626"/>
+<text x="444" y="336" font-size="13" fill="#1f2937" text-anchor="end">10 half-lives: 1/1024 (≈0.1%)</text>
+<circle cx="128" cy="88.1" r="5" fill="#059669"/>
+<text x="140" y="84" font-size="13" fill="#1f2937">1 half-life: 1/2</text>
+<!-- right panel table -->
+<rect x="500" y="60" width="276" height="300" fill="#f9fafb" stroke="#374151" stroke-width="1.5"/>
+<text x="514" y="84" font-size="14" font-weight="bold" fill="#1f2937">Nuclide</text>
+<text x="600" y="84" font-size="14" font-weight="bold" fill="#1f2937">T½</text>
+<text x="672" y="84" font-size="14" font-weight="bold" fill="#1f2937">10 × T½</text>
+<line x1="500" y1="94" x2="776" y2="94" stroke="#374151" stroke-width="1"/>
+<g font-size="13" fill="#1f2937">
+<text x="514" y="116">F-18</text><text x="600" y="116">110 min</text><text x="672" y="116">18 h</text>
+<text x="514" y="140">Tc-99m</text><text x="600" y="140">6.0 h</text><text x="672" y="140">2.5 d</text>
+<text x="514" y="164">I-131</text><text x="600" y="164">8.0 d</text><text x="672" y="164">80 d</text>
+<text x="514" y="188">Lu-177</text><text x="600" y="188">6.6 d</text><text x="672" y="188">66 d</text>
+<text x="514" y="212">I-125</text><text x="600" y="212">59 d</text><text x="672" y="212">1.6 y</text>
+</g>
+<line x1="500" y1="224" x2="776" y2="224" stroke="#059669" stroke-width="2"/>
+<text x="514" y="242" font-size="12" fill="#059669">All above: T½ ≤ 120 d, may decay in storage</text>
+<g font-size="13" fill="#1f2937">
+<text x="514" y="270">Gd-153</text><text x="600" y="270">240 d</text>
+<text x="514" y="294">Ge-68</text><text x="600" y="294">271 d</text>
+<text x="514" y="318">Co-57</text><text x="600" y="318">272 d</text>
+</g>
+<text x="672" y="294" font-size="12" fill="#dc2626">not eligible</text>
+<text x="514" y="346" font-size="12" fill="#dc2626">T½ &gt; 120 d: return or transfer</text>
+<text x="24" y="420" font-size="12" fill="#1f2937">Release rule (10 CFR 35.92): survey at the container surface, no shielding, reads background; labels removed.</text>
+</svg>

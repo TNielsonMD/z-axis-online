@@ -1,0 +1,84 @@
+<!--title: Color and power Doppler, harmonics and elastography-->
+<section><h2 id="s12-2-7-6">Duplex, color and power Doppler</h2>
+<p>Lesson 60 covered spectral Doppler from a single gate. This lesson adds the image: Doppler combined with B-mode, Doppler spread over a color box, and then the special imaging modes. The exam asks what each mode shows, what it costs, and which artifact it removes or creates.</p>
+<p><strong>Duplex</strong> scanning combines a B-mode image, which you use to place the gate and the angle cursor, with a pulsed Doppler spectrum. <strong>Triplex</strong> adds color. The modes share transmit time, so interleaving them lowers both the B-mode frame rate and the PRF available to Doppler, and a lower PRF means a lower Nyquist limit.</p>
+<p class="callout"><strong>What they ask.</strong> Freezing the B-mode image while the spectrum runs gives Doppler all of the transmit time, which restores the full PRF and raises the Nyquist limit. It is a fix for aliasing in duplex mode, and it changes neither the frequency, the wall filter nor the angle.</p>
+
+<h3 id="s12-2-7-7">Color flow imaging</h3>
+<p><strong>Color Doppler</strong> estimates flow at many gates along each line inside a color box. For each line the scanner sends an <strong>ensemble</strong> (packet) of pulses, typically 3–20 and often about 10, and an autocorrelation estimator measures the average phase change between successive echoes. Each pixel is coded with the <strong>mean</strong> velocity and the direction, and optionally the variance. Red and blue mean toward and away only as the color bar says. They do not mean artery and vein, however much the colors suggest it.</p>
+<p>Color Doppler is a pulsed method, so it aliases. Color aliasing appears as an abrupt change from the brightest shade of one color to the brightest shade of the other. True flow reversal passes through black (zero velocity) between the two colors. Flow at 90° to the beam gives no color at all, which is why linear arrays steer the color box so that the angle is not near 90°.</p>
+<p>Color is costly in time. At 10 cm the PRF is at most 7,700 Hz. A color box of 64 lines with an ensemble of 10, plus 128 B-mode lines, needs (640 + 128)/7,700 ≈ 0.10 s for each frame, which is 10 frames/s. Halving the box width gives about 17. A wider box or a longer ensemble gives better flow coverage or sensitivity and a lower frame rate, so keep the color box as small as the clinical question allows.</p>
+<p class="callout"><strong>What they ask.</strong> Brightest red directly against brightest blue is aliasing. Red and blue separated by a black band is true reversal. Color shows the mean velocity in each pixel, not the peak.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Newer microvascular-flow modes use adaptive clutter filters to separate slow flow from tissue motion. Microbubbles make Doppler signals bloom beyond the vessel, so do the Doppler before a contrast injection.</p>
+
+<h3 id="s12-2-7-8">Power Doppler</h3>
+<p><strong>Power Doppler</strong> maps the integrated strength of the Doppler signal, which depends on how many cells are moving and not on how fast. It therefore <strong>does not alias</strong> and depends little on angle, although flow near 90° still drops below the wall filter. It is more <strong>sensitive</strong> to slow flow and small vessels, because noise is shown as a uniform background, and that permits high gain.</p>
+<p>The costs are three. Power Doppler usually shows no direction, it is slowed by heavy frame averaging, and it is very prone to <strong>flash artifact</strong> from tissue motion. It suits testicular, ovarian and transplant perfusion. <a class="xref" href="#x-phy27-t2">Table 61.1</a> compares the four Doppler modes, and it is worth being able to rebuild it from memory.</p>
+
+<figure class="tbl" id="x-phy27-t2"><figcaption><b class="cap-label">Table 61.1.</b> <span class="cap-title">Doppler modes compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Mode</th><th>Shows</th><th>Depth-specific</th><th>Aliases</th><th>Angle-dependent</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>CW</td><td>Full spectrum along the beam</td><td>No</td><td>No</td><td>Yes</td><td>Very high velocities</td></tr>
+<tr><td>Pulsed (spectral)</td><td>Full spectrum in one gate</td><td>Yes</td><td>Yes (PRF/2)</td><td>Yes</td><td>Velocities, waveforms, indices</td></tr>
+<tr><td>Color</td><td>Mean velocity and direction per pixel</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Finding vessels, jets, direction</td></tr>
+<tr><td>Power</td><td>Signal strength, usually no direction</td><td>Yes</td><td>No</td><td>Little</td><td>Slow flow, perfusion</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h2 id="s12-2-8">Special imaging modes</h2>
+<h3 id="s12-2-8-1">Compound imaging</h3>
+<p><strong>Spatial compounding</strong> electronically steers several frames, commonly three to nine angles, over the same region and averages them. Speckle averages down. Boundaries become continuous, because from some angle each one is struck more nearly perpendicular. Refractive edge shadows fill in (<a class="xref" href="#x-phy27-p3">Figure 61.1</a>).</p>
+<p>The costs are longer acquisition, motion blur and weaker diagnostic artifacts: shadowing, enhancement, comet-tail and ring-down. Turn compounding off to show a stone's shadow or a cyst's enhancement. Contrast modes disable compounding, so shadows there look stronger.</p>
+
+<figure class="fig" id="x-phy27-p3"><img src="/api/img?k=phys/PHY27-p3.webp" width="806" height="310" alt="Two liver images of a small hemangioma, grainy without compounding and smoother with spatial compounding"><figcaption><b class="cap-label">Figure 61.1.</b> <span class="cap-p"><strong>Spatial compounding.</strong> The same liver hemangioma (arrow) without compounding (left) and with it (right). The speckle is smoother and the edge of the lesion is clearer. <span class="cap-src">Source: Yu TT et al, RadioGraphics 2019, online presentation (Spatial Compounding), panels a and b.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> An echogenic focus has no definite shadow, and you want to know whether it is a stone. Turn spatial compounding off, leave harmonics on because they sharpen shadows, and put the focal zone at the suspected stone rather than deep to it.</p>
+<p><strong>Extended field of view</strong> imaging registers overlapping frames as the probe slides and stitches them into one long panoramic image.</p>
+
+<h3 id="s12-2-8-2">Harmonic imaging</h3>
+<p>The speed of sound depends slightly on pressure: compressions travel a little faster than rarefactions. As a strong pulse propagates, its waveform steepens and energy moves into multiples of the transmitted frequency (<a class="xref" href="#x-phy27-d5">Figure 61.2</a>). The second-harmonic amplitude grows roughly with the square of the local fundamental pressure and with distance, until attenuation outweighs the growth. <strong>Tissue harmonic imaging</strong> (THI) transmits at f<sub>0</sub> and forms the image from the echoes at 2f<sub>0</sub>.</p>
+
+<figure class="fig" id="x-phy27-d5"><img src="/physics/img/PHY27-d5.svg" width="880" height="540" alt="Waveforms becoming progressively steepened with depth, an echo spectrum with a large 2 MHz fundamental peak and a smaller 4 MHz harmonic peak inside a shaded receive filter, and pulse-inversion echoes summing to a pure harmonic signal"><figcaption><b class="cap-label">Figure 61.2.</b> <span class="cap-p"><strong>Tissue harmonic imaging.</strong> (a) Nonlinear propagation distorts the wave. (b) A receive filter keeps the 2f<sub>0</sub> band. (c) Pulse inversion cancels the linear echo and doubles the second harmonic without a narrow filter, at the cost of two transmissions per line.</span></figcaption></figure>
+
+<p>Both advantages follow from where harmonics are made. They are generated beyond the body wall, so near-field reverberation and haze shrink. The strong main lobe also produces them far more efficiently than the weak side and grating lobes, so the effective beam is narrower and has lower side lobes. The result is better lateral and contrast resolution and cleaner cysts (<a class="xref" href="#x-phy27-p2">Figure 61.3</a>). Shadows sharpen and comet-tails become more conspicuous.</p>
+
+<figure class="fig" id="x-phy27-p2"><img src="/api/img?k=phys/PHY27-p2.webp" width="1000" height="330" alt="Two longitudinal images of a right renal cyst, with low-level echoes inside the cyst without harmonics and a clear cyst with posterior enhancement with harmonics on"><figcaption><b class="cap-label">Figure 61.3.</b> <span class="cap-p"><strong>Harmonics clear a cyst.</strong> Without THI (left), side-lobe echoes fill a renal cyst (red arrow). With THI (right), the cyst is cleaner and the back wall and the enhancement (blue arrow) are sharper. <span class="cap-src">Source: Yu TT et al, RadioGraphics 2019, online presentation (Frequency and Tissue Harmonic Imaging), panels a and b.</span></span></figcaption></figure>
+
+<p>The main cost is penetration. The harmonic signal is weak, and the 2f<sub>0</sub> echo attenuates more on its way back. In a very fatty liver, turning THI off can restore the deep image. There are two ways to separate the harmonic, and each has its own price. Filtering forces a narrow transmit band, which means longer pulses and poorer axial resolution. <strong>Pulse inversion</strong> keeps the bandwidth but needs two pulses per line, which halves the frame rate and adds motion sensitivity.</p>
+<p class="callout"><strong>What they ask.</strong> Harmonic imaging reduces reverberation, side-lobe and grating-lobe artifacts and improves contrast and lateral resolution. It strengthens shadowing and comet-tails. It costs penetration and, with pulse inversion, frame rate.</p>
+<p><strong>Contrast harmonic imaging</strong> exploits microbubbles, which resonate at about 1–3 MHz and oscillate nonlinearly at peak pressures of roughly 100–500 kPa. Above about 500 kPa their shells break. Contrast modes therefore run at a low mechanical index (ideally about 0.1, usually below 0.2–0.3; the Lumason label allows up to 0.4 for liver) and use phase or amplitude modulation to cancel the linear tissue echo. A deliberate high-MI flash destroys the bubbles so that refilling can be watched.</p>
+
+<h3 id="s12-2-8-3">3D and 4D imaging</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> A volume is acquired by a freehand sweep, by a mechanical probe that rocks a 1D array through an arc, or by a 2D matrix array steered electronically. It is shown as multiplanar reformats, including planes that cannot be scanned directly such as the coronal uterus, or as surface renderings such as the fetal face, and irregular volumes can be measured directly. 4D is 3D in real time, and time is the problem. A volume of 100 lines × 50 planes at 10 cm needs 5,000 lines, which at 7,700 Hz is about 1.5 volumes/s with one line per transmit. That is a slideshow, so matrix arrays rely on heavy parallel receive beamforming. For the fetal heart, spatiotemporal image correlation reconstructs one cardiac cycle from a slow sweep.</p>
+
+<h3 id="s12-2-8-5">Elastography</h3>
+<p>Stiff tissue (fibrosis, many cancers) deforms less and carries shear waves faster, and each kind of elastography measures one of those two things. <strong>Strain elastography</strong> compares images before and after gentle compression, applied by hand or by pulsation, and maps the relative deformation. It is qualitative and operator-dependent, it is reported as a color map or a lesion-to-fat strain ratio, and it is used in breast and thyroid.</p>
+<p><strong>Shear-wave elastography</strong> is quantitative. A long, focused acoustic radiation force impulse (ARFI) pushes the tissue and launches shear waves that travel sideways at a few meters per second, which is slow enough for ultrafast tracking to time them. Assuming elastic, incompressible tissue with a density of about 1000 kg/m³, Young's modulus is E = 3ρc<sub>s</sub><sup>2</sup>, so E in kPa ≈ 3 × c<sub>s</sub><sup>2</sup> with c<sub>s</sub> in m/s. A speed of 1.7 m/s corresponds to about 9 kPa. Square the speed first and then multiply by three; the wrong answers come from doing it in any other order.</p>
+<p>Point shear-wave elastography reports one region, and 2D shear-wave elastography gives a color map. Transient elastography (FibroScan) uses an external mechanical push and one-dimensional tracking.</p>
+<p>For ARFI methods in the liver, the Society of Radiologists in Ultrasound consensus gives a “rule of four”. A value of 5 kPa (1.3 m/s) or less is likely normal. A value below 9 kPa (1.7 m/s) rules out compensated advanced chronic liver disease when there are no other signs. A value of 9–13 kPa suggests it, and a value above 13 kPa (2.1 m/s) is highly suggestive. Transient elastography has its own cutoffs.</p>
+<p>Measure with the patient fasting, through an intercostal window, at least 1.5–2 cm below the capsule. Ultrasound reports Young's modulus, so its kPa are about three times the kPa of MR elastography, which reports the shear modulus. ARFI deposits more heat than any other routine mode.</p>
+</section>
+
+<section><h2 id="pl61-key">If you remember nothing else</h2>
+<ul>
+<li>In duplex scanning the modes share transmit time, so freezing the B-mode image restores the full PRF and raises the Nyquist limit.</li>
+<li>Color Doppler shows the mean velocity and direction, and it costs frame rate in proportion to box width and ensemble length.</li>
+<li>Color aliasing goes from brightest shade to brightest shade, whereas true reversal passes through black.</li>
+<li>Power Doppler is sensitive to slow flow, does not alias and depends little on angle, but it usually shows no direction and is prone to flash.</li>
+<li>Spatial compounding lowers speckle but weakens shadowing and enhancement, so turn it off to see a stone's shadow.</li>
+<li>Harmonic imaging reduces reverberation and side lobes, sharpens shadows and comet-tails, and costs penetration.</li>
+<li>Contrast imaging runs at a low mechanical index because microbubble shells break above about 500 kPa.</li>
+<li>In shear-wave elastography E in kPa ≈ 3 × c<sub>s</sub><sup>2</sup>, and the SRU liver cutoffs are 5, 9 and 13 kPa.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl61-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 14 (Ultrasound).</li>
+<li>Fetzer DT, Vijay K, Caserta MP, Patterson-Lachowicz A, Dahiya N, Rodgers SK. Artifacts and technical considerations at contrast-enhanced US. RadioGraphics 2023;43(2):e220093. doi:10.1148/rg.220093</li>
+<li>Yu TT, Wnorowski AM, Lane BF, Wong-You-Cheong JJ. Performing a basic US examination: road map for radiology residents. RadioGraphics 2019;39(4):1075–1076 and online presentation. doi:10.1148/rg.2019190008</li>
+<li>Anvari A, Forsberg F, Samir AE. A primer on the physical principles of tissue harmonic imaging. RadioGraphics 2015;35(7):1955–1964. doi:10.1148/rg.2015140338</li>
+<li>Lumason (sulfur hexafluoride lipid-type A microspheres) prescribing information. Bracco Diagnostics. DailyMed. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c679424-c3f7-ed02-892f-20ca0d775089</li>
+<li>Barr RG, Wilson SR, Rubens D, Garcia-Tsao G, Ferraioli G. Update to the Society of Radiologists in Ultrasound liver elastography consensus statement. Radiology 2020;296(2):263–274. doi:10.1148/radiol.2020192437</li>
+<li>American Institute of Ultrasound in Medicine. Statement on the biological effects of ultrasound in vivo. Approved August 19, 2021. https://www.aium.org/resources/official-statements/view/statement-on-biological-effects-of-ultrasound-in-vivo</li>
+</ol></section>

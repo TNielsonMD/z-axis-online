@@ -1,0 +1,107 @@
+{
+  "slot": "US09",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 47-year-old woman has a soft, slowly enlarging lump in the right neck. Transverse ultrasound of the right thyroid lobe is shown. On real-time scanning, each of the bright internal foci produces a short reverberation (comet-tail) artifact. What do the foci most likely represent?",
+      "image": { "src": "4729706/13244_2015_446_Fig2_HTML.webp", "crop": [0.262, 0.184, 0.684, 0.279], "alt": "Gray-scale ultrasound of the thyroid" },
+      "options": ["Inspissated colloid", "Microcalcifications", "Coarse calcifications", "Intranodular vessels", "Septations"],
+      "answer": 0,
+      "explain": "Bright echogenic foci that trail a comet-tail (ring-down) artifact inside a cystic or partly cystic nodule are inspissated colloid, a reassuring benign feature. The trap is microcalcification: microcalcifications are tiny punctate echogenic foci in a solid, usually hypoechoic nodule and do not show a comet tail. Calling colloid 'microcalcification' leads to unnecessary aspiration.",
+      "ref": "s5"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 52-year-old woman has a palpable lump in the left neck. Transverse ultrasound of the left thyroid lobe is shown. Click the abnormality.",
+      "image": { "src": "4729706/13244_2015_446_Fig4_HTML.webp", "crop": [0.262, 0.264, 0.719, 0.445], "alt": "Transverse gray-scale ultrasound of the thyroid" },
+      "spot": [0.2, 0.36, 0.64, 0.99],
+      "explain": "The rounded solid nodule in the posterior lobe is markedly hypoechoic: darker than the surrounding thyroid and darker even than the strap muscles anteriorly. Hypoechogenicity of a predominantly solid nodule is the first suspicious feature, and marked hypoechogenicity (below strap muscle) raises concern further, so this nodule warrants FNA. Do not confuse a solid hypoechoic nodule with a cyst: a cyst is anechoic with posterior acoustic enhancement.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old man has a thyroid nodule found on a CT scan done for cough. Transverse ultrasound of the nodule is shown. Which finding is shown?",
+      "image": { "src": "4729706/13244_2015_446_Fig4_HTML.webp", "crop": [0.262, 0.483, 0.706, 0.723], "alt": "Transverse gray-scale ultrasound of the thyroid" },
+      "options": ["Interrupted peripheral rim calcification", "Complete eggshell calcification", "Comet-tail colloid artifact", "Punctate microcalcifications", "Thin hypoechoic halo"],
+      "answer": 0,
+      "explain": "The nodule is hypoechoic and its peripheral calcified rim is broken, with gaps along its margin. Interrupted rim calcification, especially with soft tissue at the gaps, is a suspicious feature that warrants FNA. A complete, unbroken eggshell calcification around an otherwise bland nodule is instead regarded as reassuring, so the integrity of the rim matters.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 41-year-old man has a solitary nodule in the left thyroid lobe. Transverse ultrasound is shown. Which thyroid malignancy is classically associated with the calcification pattern in this nodule?",
+      "image": { "src": "4729706/13244_2015_446_Fig5a_HTML.webp", "crop": [0.262, 0.275, 0.625, 0.512], "alt": "Transverse gray-scale ultrasound of the thyroid" },
+      "options": ["Medullary carcinoma", "Papillary carcinoma", "Follicular carcinoma", "Anaplastic carcinoma", "Primary thyroid lymphoma"],
+      "answer": 0,
+      "explain": "The hypoechoic nodule with an irregular contour contains a single coarse, globular central calcification, a pattern classically associated with medullary thyroid carcinoma. Coarse calcifications are common and nonspecific in multinodular goiter, but a coarse calcification in a solitary solid nodule carries a substantial cancer risk. Papillary carcinoma is the tempting answer, but it is linked to microcalcifications: tiny punctate echogenic foci rather than one large focus.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 36-year-old woman has a 2-cm solid thyroid nodule. Power Doppler ultrasound is shown. Which vascular pattern does the nodule show, and how is it interpreted?",
+      "image": { "src": "4729706/13244_2015_446_Fig5a_HTML.webp", "crop": [0.262, 0.558, 0.728, 0.744], "alt": "Power Doppler ultrasound of the thyroid" },
+      "options": ["Intranodular flow, suspicious for malignancy", "Peripheral rim flow, favoring a benign nodule", "Diffuse glandular hyperemia, consistent with thyroiditis", "No flow, consistent with a simple cyst", "Hilar flow, consistent with a lymph node"],
+      "answer": 0,
+      "explain": "Flow is distributed throughout the center of the nodule (intranodular vascularity), which is associated with malignancy; this nodule proved to be papillary carcinoma. A benign nodule more typically shows a peripheral rim of flow, and a mix of peripheral and central flow is treated as indeterminate. Vascularity is only a supporting feature: gray-scale morphology (composition, echogenicity, shape, margin, echogenic foci) carries more weight, and some systems such as ACR TI-RADS do not score Doppler at all.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 34-year-old woman has a firm thyroid nodule. Transverse ultrasound shows a solid nodule containing several tiny punctate echogenic foci without posterior shadowing. What is the most likely diagnosis?",
+      "image": { "src": "4729706/13244_2015_446_Fig5a_HTML.webp", "crop": [0.262, 0.051, 0.73, 0.218], "alt": "Transverse gray-scale ultrasound of the thyroid" },
+      "options": ["Papillary carcinoma", "Follicular adenoma", "Colloid (adenomatous) nodule", "Medullary carcinoma", "Anaplastic carcinoma"],
+      "answer": 0,
+      "explain": "A solid hypoechoic nodule with an irregular, lobulated margin and punctate microcalcifications is the classic appearance of papillary carcinoma, the most common thyroid malignancy; the microcalcifications correspond to psammoma bodies. Microcalcifications are fairly specific but insensitive, so their absence does not exclude cancer. Medullary carcinoma is more often linked to coarse calcification, and a colloid nodule shows comet-tail foci rather than punctate ones.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 45-year-old woman has a left thyroid nodule. Transverse gray-scale (left) and power Doppler (right) images are shown; the arrows mark echogenic foci with comet-tail artifact. TSH is normal. What is the next best step?",
+      "image": { "src": "4729706/13244_2015_446_Fig6_HTML.webp", "crop": null, "alt": "Transverse gray-scale and power Doppler ultrasound of the thyroid" },
+      "options": ["Ultrasound-guided fine-needle aspiration", "Discharge; benign colloid nodule", "Repeat ultrasound in 12 months", "Radionuclide thyroid scan", "Contrast-enhanced neck CT"],
+      "answer": 0,
+      "explain": "The comet-tail foci indicate colloid, a benign feature, but the nodule is hypoechoic (close to strap muscle), has an irregular lobulated posterior margin and marked intranodular vascularity. Suspicious features take precedence over benign ones, so the nodule needs FNA (it proved to be papillary carcinoma). Discharging it because of the colloid is the trap; a radionuclide scan is reserved for patients with a suppressed TSH.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 29-year-old woman has a solid hypoechoic thyroid nodule. When you assess whether the nodule is 'taller than wide,' which comparison do you make?",
+      "options": ["Anteroposterior vs transverse diameter on a transverse image", "Craniocaudal vs anteroposterior diameter on a longitudinal image", "Craniocaudal vs transverse diameter on any plane", "Longest diameter vs the thickness of the lobe"],
+      "answer": 0,
+      "explain": "Taller-than-wide means that, on a transverse (axial) image, the anteroposterior diameter exceeds the transverse diameter. The shape implies growth across tissue planes rather than along them and raises the risk of malignancy. Comparing craniocaudal length is the common error: most benign nodules are elongated along the lobe, so a long craniocaudal dimension is not the sign.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old woman with a multinodular thyroid is worried because her largest nodule measures 4 cm. Which principle best guides your estimate of malignancy risk for each nodule?",
+      "options": ["Sonographic morphology predicts risk better than size", "Risk rises steadily with nodule diameter", "Multiple nodules carry a higher risk than a solitary nodule", "Palpable nodules carry a higher risk than incidental ones", "Any nodule over 4 cm is presumed malignant"],
+      "answer": 0,
+      "explain": "Nodule size and the number of nodules are not reliable predictors of malignancy; morphologic features such as composition, echogenicity, margin, shape and echogenic foci are what stratify risk. Palpable, non-palpable and incidentally found nodules carry a similar cancer risk. Size matters for deciding whether a nodule with a given appearance reaches the threshold for FNA, not for judging how suspicious it looks.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 62-year-old man has two nodules in the right thyroid lobe: a 3.5-cm spongiform nodule and a 1.2-cm solid, markedly hypoechoic nodule with an irregular margin and punctate echogenic foci. Which nodule should drive the ultrasound classification and be sampled?",
+      "options": ["The 1.2-cm solid nodule", "The 3.5-cm spongiform nodule", "Both nodules equally", "Neither; repeat ultrasound in 1 year", "Whichever nodule is palpable"],
+      "answer": 0,
+      "explain": "With multiple nodules, the most suspicious nodule, not the largest, is used for classification and targeted for FNA. The small solid, markedly hypoechoic, irregular nodule with microcalcifications is highly suspicious. A spongiform nodule (aggregated microcysts making up most of its volume) is almost always benign, so its size alone does not justify sampling it.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 31-year-old woman has a thyroid nodule that is isoechoic with a thin hypoechoic halo. On the same side, a level IV cervical lymph node is round, has lost its echogenic hilum and shows chaotic internal flow. What is the next best step?",
+      "options": ["FNA of the lymph node and the thyroid nodule", "Reassurance; the thyroid nodule looks benign", "Repeat ultrasound in 6 months", "Antibiotics and repeat ultrasound in 2 weeks", "Radionuclide thyroid scan"],
+      "answer": 0,
+      "explain": "A normal or reactive node is oval with an echogenic fatty hilum and, if vascular, hilar flow; loss of the hilum, rounding, irregular contour, heterogeneous echotexture and abnormal vascularity suggest metastasis. An abnormal node overrides benign-appearing features of the thyroid nodule, so both the node and the nodule should be aspirated for diagnosis and staging. Nodal spread is most common in papillary carcinoma, which often presents with a neck node.",
+      "ref": "s9"
+    },
+    {
+      "kind": "physics",
+      "stem": "A sonographer is setting up a thyroid nodule ultrasound in an adult of average build. Which transducer is most appropriate?",
+      "options": ["Linear array, 10–15 MHz", "Curvilinear array, 2–5 MHz", "Phased array, 1–4 MHz", "Endocavitary, 5–9 MHz"],
+      "answer": 0,
+      "explain": "The thyroid is superficial, so a high-frequency linear transducer (about 10–15 MHz) gives the best spatial resolution needed to see small nodules, margins and microcalcifications. Lower-frequency curvilinear or phased array probes penetrate deeper at the cost of resolution, which is wasted in the neck. The patient lies supine with the neck slightly extended, and every nodule is examined in both transverse and longitudinal planes.",
+      "ref": "s4"
+    }
+  ]
+}

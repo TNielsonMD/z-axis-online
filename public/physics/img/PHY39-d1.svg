@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" font-weight="bold" fill="#1f2937">Two readings set the label</text>
+
+<!-- package -->
+<rect x="50" y="120" width="150" height="140" rx="4" fill="#dbeafe" stroke="#374151" stroke-width="2"/>
+<!-- label diamond -->
+<polygon points="125,140 170,185 125,230 80,185" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="125" y="174" font-size="12" text-anchor="middle" fill="#1f2937">RADIO-</text>
+<text x="125" y="189" font-size="12" text-anchor="middle" fill="#1f2937">ACTIVE</text>
+<text x="125" y="207" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">II</text>
+<text x="125" y="282" font-size="13" text-anchor="middle" fill="#1f2937">Package</text>
+
+<!-- contact reading -->
+<circle cx="200" cy="140" r="6" fill="#dc2626"/>
+<line x1="200" y1="134" x2="200" y2="92" stroke="#dc2626" stroke-width="2"/>
+<text x="200" y="70" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="bold">1. Surface reading</text>
+<text x="200" y="86" font-size="13" text-anchor="middle" fill="#1f2937">on contact</text>
+
+<!-- 1 m reading -->
+<line x1="200" y1="230" x2="318" y2="230" stroke="#374151" stroke-width="1.5"/>
+<polygon points="200,230 210,225 210,235" fill="#374151"/>
+<polygon points="318,230 308,225 308,235" fill="#374151"/>
+<text x="259" y="222" font-size="14" text-anchor="middle" fill="#1f2937">1 m</text>
+<rect x="320" y="212" width="30" height="36" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<line x1="328" y1="222" x2="342" y2="222" stroke="#2563eb" stroke-width="2"/>
+<text x="300" y="276" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="bold">2. Reading at 1 m</text>
+<text x="190" y="322" font-size="13" text-anchor="middle" fill="#1f2937">Transport index (TI) = dose rate at 1 m</text>
+<text x="190" y="340" font-size="13" text-anchor="middle" fill="#1f2937">expressed in mrem/h</text>
+<text x="190" y="358" font-size="13" text-anchor="middle" fill="#1f2937">(0.01 mSv/h at 1 m → TI 1)</text>
+
+<!-- ladder -->
+<g font-size="13" fill="#1f2937">
+<text x="400" y="80" font-weight="bold">Label</text>
+<text x="560" y="80" font-weight="bold">Surface, at most</text>
+<text x="752" y="80" font-weight="bold">TI, at most</text>
+</g>
+<line x1="390" y1="90" x2="840" y2="90" stroke="#374151" stroke-width="1.5"/>
+
+<rect x="390" y="98" width="450" height="46" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<text x="400" y="126" font-size="14" font-weight="bold" fill="#1f2937">White-I</text>
+<text x="560" y="126" font-size="13" fill="#1f2937">0.005 mSv/h (0.5 mrem/h)</text>
+<text x="752" y="126" font-size="13" fill="#1f2937">0</text>
+
+<rect x="390" y="152" width="450" height="46" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="400" y="180" font-size="14" font-weight="bold" fill="#1f2937">Yellow-II</text>
+<text x="560" y="180" font-size="13" fill="#1f2937">0.5 mSv/h (50 mrem/h)</text>
+<text x="752" y="180" font-size="13" fill="#1f2937">1</text>
+
+<rect x="390" y="206" width="450" height="46" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="400" y="234" font-size="14" font-weight="bold" fill="#1f2937">Yellow-III</text>
+<text x="560" y="234" font-size="13" fill="#1f2937">2 mSv/h (200 mrem/h)</text>
+<text x="752" y="234" font-size="13" fill="#1f2937">10</text>
+
+<rect x="390" y="260" width="450" height="46" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="400" y="281" font-size="14" font-weight="bold" fill="#1f2937">Yellow-III,</text>
+<text x="400" y="298" font-size="13" fill="#1f2937">exclusive use only</text>
+<text x="560" y="288" font-size="13" fill="#1f2937">10 mSv/h (1,000 mrem/h)</text>
+<text x="752" y="288" font-size="13" fill="#1f2937">above 10</text>
+
+<!-- rule and example -->
+<text x="390" y="340" font-size="14" font-weight="bold" fill="#1f2937">Take the higher category of the two tests.</text>
+<text x="390" y="364" font-size="13" fill="#1f2937">Example: surface 0.3 mSv/h → Yellow-II; TI 1.2 → Yellow-III.</text>
+<text x="390" y="384" font-size="13" fill="#1f2937">Label: Yellow-III.</text>
+<text x="390" y="410" font-size="12" fill="#1f2937">Limits from 49 CFR 172.403 and 10 CFR 71.47.</text>
+</svg>

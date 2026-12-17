@@ -1,0 +1,106 @@
+{
+  "slot": "GU04",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 25-year-old woman has vague lower abdominal pain. A transvaginal ultrasound image of the adnexa is shown. Which descriptor best characterizes this lesion?",
+      "image": { "src": "4181738/ijwh-6-857Fig1.webp", "crop": null, "alt": "Transvaginal grayscale and color Doppler ultrasound of the adnexa" },
+      "options": ["Unilocular anechoic cyst with a smooth thin wall", "Unilocular cyst with diffuse low-level echoes", "Multilocular cyst with thick septations", "Cyst with a vascular papillary projection", "Tubular cystic structure with incomplete septations"],
+      "answer": 0,
+      "explain": "The lesion is unilocular, anechoic, thin walled and smooth, with flow only in the surrounding ovarian tissue: a simple cyst. Most simple cysts in reproductive-age women are functional or benign (follicular cyst, serous cystadenoma), and malignancy in a truly simple cyst is rare. Diffuse low-level ('ground glass') echoes would instead suggest an endometrioma.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 16-year-old girl presents with acute left pelvic pain. Transabdominal ultrasound of the left adnexa is shown; the internal echogenic material moves with transducer ballottement and has no flow on color Doppler. What is the most likely diagnosis?",
+      "image": { "src": "4181738/ijwh-6-857Fig2.webp", "crop": null, "alt": "Transabdominal grayscale ultrasound of the left adnexa" },
+      "options": ["Hemorrhagic corpus luteum cyst", "Mature cystic teratoma", "Mucinous cystadenoma", "Tubo-ovarian abscess", "Cystic ovarian carcinoma"],
+      "answer": 0,
+      "explain": "A hypoechoic cyst containing a retracting echogenic clot and fine lace-like strands in a reproductive-age girl with acute pain is a hemorrhagic corpus luteum cyst. The clot is avascular and moves with ballottement, which separates it from a true solid nodule. A dermoid would show a hyperechoic component with acoustic shadowing or dermoid mesh rather than a mobile clot.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 31-year-old woman has an avascular adnexal cyst containing fine internal lines on transvaginal ultrasound. Which feature favors a resolving hemorrhagic cyst over a septated neoplasm?",
+      "options": ["Thin lines that do not reach the opposite wall", "Lines that measure more than 3 mm thick", "Septations that span the entire cyst", "Color flow within the internal lines", "A solid nodule arising from a septation"],
+      "answer": 0,
+      "explain": "The fibrin strands of a resolving hemorrhagic cyst form a fine reticular, cobweb or lace-like pattern of thin lines that do not cross the full diameter of the cyst. True septations of a cystic neoplasm are thicker and extend from wall to wall. Flow in the lines or thick septations would raise concern rather than reassure.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 22-year-old woman has an incidental 5-cm adnexal mass on ultrasound. It is a hyperechoic mass with marked posterior acoustic shadowing that obscures the structures behind it, plus multiple fine hyperechoic lines. What is the most likely diagnosis?",
+      "options": ["Mature cystic teratoma", "Endometrioma", "Hemorrhagic corpus luteum cyst", "Fibrothecoma", "Serous cystadenoma"],
+      "answer": 0,
+      "explain": "Sebaceous material and hair make a dermoid hyperechoic, with acoustic shadowing (the 'tip of the iceberg'); dispersed hair produces fine hyperechoic lines, the 'dermoid mesh'. An endometrioma has homogeneous low-level ground-glass echoes without shadowing. When ultrasound cannot separate a dermoid from a hemorrhagic cyst or endometrioma, CT or MRI showing fat settles the diagnosis.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 28-year-old nulligravida with a history of pelvic inflammatory disease is evaluated for infertility. In the orthogonal plane, a structure that first looked like a simple cyst is shown. What is the most likely diagnosis?",
+      "image": { "src": "4181738/ijwh-6-857Fig5.webp", "crop": [0, 0, 1, 0.77], "alt": "Transvaginal grayscale ultrasound of the right adnexa" },
+      "options": ["Hydrosalpinx", "Paratubal cyst", "Multilocular cystadenoma", "Peritoneal inclusion cyst", "Endometrioma"],
+      "answer": 0,
+      "explain": "A tubular, elongated fluid-filled structure with incomplete septations and wall indentations (waist sign, cogwheel) is a hydrosalpinx from distal tubal occlusion after pelvic inflammatory disease. Turning the probe 90 degrees shows the tubular shape that a single plane can hide. A cystadenoma has complete septations that run wall to wall, and a paratubal cyst is round and unilocular.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 15-year-old girl has a 6-cm unilocular, thin-walled anechoic adnexal cyst on ultrasound. Which observation best distinguishes a paraovarian (paratubal) cyst from a simple ovarian cyst?",
+      "options": ["The ipsilateral ovary is seen separate from the cyst", "The cyst wall has peripheral color flow", "The cyst contains low-level internal echoes", "The cyst measures more than 5 cm", "Free fluid is present in the cul-de-sac"],
+      "answer": 0,
+      "explain": "Paratubal cysts look exactly like simple ovarian cysts (unilocular, thin walled, anechoic), so the key is seeing a normal ipsilateral ovary separate from the cyst. Size does not separate them; paratubal cysts often grow large before diagnosis. In adolescents they are a common lead point for adnexal torsion.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 25-year-old woman has chronic pelvic pain and dysmenorrhea. Transvaginal ultrasound shows the adnexal cyst below; color Doppler shows flow only in the cyst wall. What is the most likely diagnosis?",
+      "image": { "src": "4181738/ijwh-6-857Fig6.webp", "crop": null, "alt": "Transvaginal grayscale ultrasound of the adnexa" },
+      "options": ["Endometrioma", "Mature cystic teratoma", "Simple follicular cyst", "Hydrosalpinx", "Granulosa cell tumor"],
+      "answer": 0,
+      "explain": "A unilocular cyst filled with diffuse homogeneous low-level echoes (ground glass) is the typical appearance of an endometrioma, seen in most surgically proven cases. Doppler adds little because flow is confined to the wall. A dermoid would show echogenic, shadowing components rather than uniform fine echoes, and a follicular cyst is anechoic.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 8-year-old girl presents with sudden pelvic pain and repeated vomiting. Transabdominal ultrasound through a full bladder shows the right adnexa. What is the most likely diagnosis?",
+      "image": { "src": "4181738/ijwh-6-857Fig7.webp", "crop": null, "alt": "Transabdominal grayscale ultrasound of the pelvis" },
+      "options": ["Adnexal torsion", "Tubo-ovarian abscess", "Hemorrhagic corpus luteum cyst", "Endometrioma", "Hydrosalpinx"],
+      "answer": 0,
+      "explain": "A markedly enlarged ovary with edematous stroma and loss of the normal follicular pattern, in a child with acute pain and vomiting, indicates adnexal torsion; the solid-looking ovary suggests a longer ischemic interval. Torsion occurs mostly in premenarchal and reproductive-age girls and may involve a normal adnexa. A tubo-ovarian abscess requires a setting of pelvic inflammatory disease and appears as a thick-walled complex collection.",
+      "ref": "s11"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 19-year-old woman has acute right pelvic pain and vomiting. Ultrasound shows an enlarged edematous right ovary with peripheral follicles, but arterial and venous flow are present on Doppler. Why does preserved flow not exclude torsion?",
+      "options": ["The ovary has a dual arterial supply", "Doppler cannot detect venous flow in the ovary", "Torsion affects only the fallopian tube", "Ovarian stroma has no measurable flow", "Edema increases the Doppler shift"],
+      "answer": 0,
+      "explain": "The ovary receives blood from both the ovarian artery and the uterine (utero-ovarian) artery, so flow can persist in a torsed adnexa and Doppler has a high false-negative rate. The diagnosis rests on the clinical picture and grayscale findings: an enlarged ovary with peripheral follicles or a solid edematous appearance, often with free fluid. Normal Doppler must never reassure when the clinical suspicion is high.",
+      "ref": "s11"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 64-year-old postmenopausal woman has abdominal bloating and a palpable pelvic mass. Transvaginal ultrasound of the left adnexa is shown. Click the largest solid component of the mass.",
+      "image": { "src": "4181738/ijwh-6-857Fig8.webp", "crop": null, "alt": "Transvaginal grayscale ultrasound of the left adnexa" },
+      "spot": [0.55, 0.37, 0.75, 0.67],
+      "explain": "The irregular papillary solid tissue projecting from the right wall of this large septated cyst is the feature most suggestive of epithelial malignancy, together with wall thickening and thick septations. Solid components and their internal vascularity matter more than overall size. Surgery confirmed ovarian adenocarcinoma.",
+      "ref": "s12"
+    },
+    {
+      "kind": "management",
+      "stem": "A 38-year-old woman with prior pelvic surgeries and severe endometriosis has an irregularly shaped, thin-walled pelvic fluid collection that conforms to adjacent structures, with the normal ipsilateral ovary seen at its margin. What is the best management?",
+      "options": ["Conservative management without surgery", "Laparoscopic cystectomy", "Oophorectomy", "Percutaneous drainage and antibiotics", "Serum CA-125 and gynecologic oncology referral"],
+      "answer": 0,
+      "explain": "This is a peritoneal inclusion cyst (pseudocyst): fluid trapped between adhesions, with no true wall, shaped by surrounding structures, and the ovary seen beside it. Recognizing it avoids unnecessary surgery, which risks injury to nearby structures in a pelvis full of adhesions. Drainage with antibiotics is for a tubo-ovarian abscess in a febrile patient.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old postmenopausal woman has a 4-cm multilocular cystic ovarian mass. Which ultrasound feature most strongly suggests epithelial malignancy?",
+      "options": ["Solid component with internal color flow", "Overall diameter greater than 3 cm", "Thin septations less than 2 mm", "Posterior acoustic enhancement", "Smooth thin outer wall"],
+      "answer": 0,
+      "explain": "Solid components (nodules, papillations, larger solid areas), thick septations over 2 to 3 mm and wall thickening are the grayscale features of malignancy, and flow within a solid area raises suspicion further. Diameter is less predictive than morphology; cancers occur even in 3 to 4 cm cysts. Thin septations without increased flow are typical of benign lesions such as a mucinous cystadenoma.",
+      "ref": "s12"
+    }
+  ]
+}

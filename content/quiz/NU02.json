@@ -1,0 +1,91 @@
+{
+  "slot": "NU02",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old man undergoes 68Ga-PSMA PET/CT for staging of newly diagnosed prostate cancer. There is intense PSMA uptake throughout the L1 vertebral body. The axial CT image at that level is shown. What is the most likely diagnosis?",
+      "image": { "src": "10567088/rb-56-04-0220-g09.webp", "crop": [0, 0, 0.535, 1], "alt": "Axial unenhanced CT of the upper lumbar spine, bone window" },
+      "options": ["Paget disease of bone", "Osteoblastic prostate cancer metastasis", "Vertebral hemangioma", "Fibrous dysplasia", "Acute vertebral compression fracture"],
+      "answer": 0,
+      "explain": "The vertebral body shows coarse, thickened trabeculae with cortical thickening and sclerosis at the margins (picture frame vertebra), which is typical of Paget disease. Paget disease can be markedly PSMA avid, probably because the new vessels it induces have PSMA-expressing endothelium, so uptake intensity does not separate it from a metastasis. A blastic metastasis would not thicken the cortex or coarsen the trabeculae in this organized way, and hemangiomas show vertically oriented thick trabeculae in a body of normal size and outline.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old man undergoes 68Ga-PSMA PET/CT before prostatectomy. Moderate PSMA uptake is present in the right temporal bone. The CT image at that level is shown. What is the most likely diagnosis?",
+      "image": { "src": "10567088/rb-56-04-0220-g08.webp", "crop": [0, 0, 0.49, 1], "alt": "Axial unenhanced CT of the skull base, bone window" },
+      "options": ["Fibrous dysplasia", "Osteoblastic metastasis", "Paget disease of bone", "Intraosseous meningioma", "Osteomyelitis"],
+      "answer": 0,
+      "explain": "The right temporal bone is expanded with homogeneous ground-glass matrix and loss of the normal trabecular pattern, the classic CT appearance of fibrous dysplasia, which may show moderate PSMA uptake. Paget disease is the main differential, but it typically has coarse thickened trabeculae and cortical thickening rather than smooth, uniform ground-glass matrix. A blastic metastasis would not produce a smoothly expanded bone with uniform hazy density.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "An 83-year-old man has biochemical recurrence after radical prostatectomy. 68Ga-PSMA PET/CT shows band-like uptake in the T11 and L1 vertebral bodies. A sagittal CT reconstruction is shown. What do the arrows indicate?",
+      "image": { "src": "10567088/rb-56-04-0220-g03.webp", "crop": [0.565, 0, 1, 1], "alt": "Sagittal CT reconstruction of the thoracolumbar spine, bone window" },
+      "options": ["Vertebral compression fractures", "Osteoblastic metastases", "Schmorl nodes", "Vertebral hemangiomas", "Bridging osteophytes"],
+      "answer": 0,
+      "explain": "The arrows mark loss of height with endplate deformity and a sclerotic band at T11 and L1, consistent with compression fractures. Healing fractures of the ribs and vertebral bodies take up PSMA and are a well-known false-positive cause on PSMA PET. A blastic metastasis would appear as a sclerotic focus without vertebral collapse along the endplate, which is why the unfused CT must always be reviewed before calling a PSMA-avid spinal focus metastatic.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 63-year-old man has biochemical recurrence after prostatectomy. 68Ga-PSMA PET/CT shows focal uptake in the right iliac bone. The corresponding CT image is shown. What is the most likely diagnosis?",
+      "image": { "src": "10567088/rb-56-04-0220-g05.webp", "crop": [0.45, 0, 1, 1], "alt": "Axial unenhanced CT of the pelvis at the sacroiliac joints, bone window" },
+      "options": ["Subchondral cyst (geode)", "Lytic bone metastasis", "Giant cell tumor", "Brown tumor", "Chondrosarcoma"],
+      "answer": 0,
+      "explain": "A small, well-defined lytic lesion with a sclerotic margin immediately beneath the articular surface of the sacroiliac joint is a geode (subchondral cyst). Geodes are common in osteoarthritis and also in rheumatoid arthritis and CPPD, and they can show mild PSMA uptake. A lytic metastasis would usually have an ill-defined or non-sclerotic margin and is not tied to the joint surface.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 78-year-old man with high-risk prostate cancer undergoes staging 68Ga-PSMA PET/CT. Coronal T1-weighted MRI confirms a corresponding marrow-replacing lesion without benign features. What is the most likely explanation for the uptake indicated by the arrow?",
+      "image": { "src": "10567088/rb-56-04-0220-g02.webp", "crop": [0, 0, 0.497, 1], "alt": "Coronal fused PET/CT of the pelvis" },
+      "options": ["Bone metastasis", "Physiologic urinary activity", "Insufficiency fracture", "Ischiopubic bursitis", "Fibrous cortical defect"],
+      "answer": 0,
+      "explain": "Intense focal uptake in the left ischiopubic ramus with a matching marrow-replacing lesion on T1-weighted MRI is a bone metastasis in this staging setting; PSMA PET is used precisely to find occult distant disease in high-risk patients, and higher Gleason grade tumors express more PSMA. The rounded central activity is the urinary bladder, a normal site of intense uptake because the tracer is excreted renally. A fracture would be expected to show a fracture line rather than replacement of marrow fat.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 71-year-old man has biochemical recurrence after radical prostatectomy. 68Ga-PSMA PET/CT shows moderate focal uptake at the L5 vertebral body. The sagittal CT is shown. What is the most likely diagnosis of the lesion at the arrow?",
+      "image": { "src": "10567088/rb-56-04-0220-g06.webp", "crop": [0.518, 0, 1, 1], "alt": "Sagittal CT reconstruction of the lumbosacral spine, bone window" },
+      "options": ["Schmorl node", "Lytic metastasis", "Vertebral hemangioma", "Bone island", "Discitis-osteomyelitis"],
+      "answer": 0,
+      "explain": "A small lucent defect with a sclerotic rim that opens onto the vertebral endplate is a Schmorl node, an intravertebral disc herniation through the endplate. Schmorl nodes are most often in the lower thoracic and lumbar spine and can be PSMA avid, mimicking a metastasis. A metastasis is not centered on the endplate and lacks a mature sclerotic rim; stability compared with prior studies confirms the benign diagnosis.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A resident is reviewing a normal 68Ga-PSMA PET/CT maximum-intensity projection. Which structure normally shows intense physiologic PSMA uptake?",
+      "options": ["Parotid glands", "Cerebral cortex", "Myocardium", "Thyroid gland", "Skeletal muscle"],
+      "answer": 0,
+      "explain": "Intense physiologic PSMA activity is seen in the kidneys, ureters, and bladder (renal excretion), the lacrimal, parotid, and submandibular glands, and the small bowel, especially the duodenum. The liver and spleen show moderate uptake and the celiac and stellate ganglia faint uptake. Unlike FDG, PSMA tracers do not accumulate in the cerebral cortex or myocardium.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man with prostate cancer has a PSMA-avid vertebral hemangioma and a PSMA-avid focus of Paget disease on 68Ga-PSMA PET/CT. What is the main proposed mechanism of PSMA uptake in these benign lesions?",
+      "options": ["PSMA expression by endothelium of new vessels", "Tracer binding to hydroxyapatite crystals", "Increased glucose transporter expression", "Somatostatin receptor overexpression", "Trapping by tissue macrophages"],
+      "answer": 0,
+      "explain": "Despite its name, PSMA (a folate hydrolase) is expressed in the endothelium of neovasculature, and the angiogenesis of Paget disease and the vascular endothelium of hemangiomas are thought to cause their uptake. Hydroxyapatite binding is the mechanism of bone-seeking agents such as Tc-99m MDP and 18F-sodium fluoride, not of PSMA ligands. Understanding that bone remodeling and vascularity drive benign uptake explains why so many benign bone lesions can mimic metastasis.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 52-year-old man with biochemical recurrence of prostate cancer has mild focal PSMA uptake in a small lucent lesion with a thin sclerotic rim in the lateral right fourth rib. There is no periosteal reaction or soft-tissue mass. What is the best next step?",
+      "options": ["Compare with prior cross-sectional imaging", "CT-guided biopsy of the rib lesion", "Upstage to metastatic disease", "Stereotactic radiation to the rib", "Repeat PSMA PET/CT in 3 months"],
+      "answer": 0,
+      "explain": "A small lucent lesion with a thin sclerotic rim and no periosteal reaction has benign features (for example a fibrous cortical defect), and stability over years on prior studies confirms that it is benign without further workup. Comparison with prior examinations is the same tool used to clear PSMA-avid Schmorl nodes. Biopsy or upstaging on the basis of mild uptake alone ignores the benign morphology on the unfused CT.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 67-year-old man with biochemical recurrence after prostatectomy has a solitary PSMA-avid focus in the L1 vertebral body. CT shows thickened vertical trabeculae. Which MRI finding best supports a benign diagnosis?",
+      "options": ["High signal on both T1- and T2-weighted images", "Low signal on T1 and high signal on STIR", "Low signal on both T1- and T2-weighted images", "Restricted diffusion with marrow edema", "Enhancing epidural soft-tissue component"],
+      "answer": 0,
+      "explain": "A typical vertebral hemangioma contains fat (high T1 signal) and water (high T2 signal), and on CT shows thickened trabeculae; hemangiomas can take up PSMA through endothelial PSMA expression and mimic a metastasis. Low T1 signal with high STIR signal is the pattern of marrow replacement or edema expected with metastasis or acute fracture. Low signal on both T1 and T2 suggests a sclerotic (blastic) lesion.",
+      "ref": "s12"
+    }
+  ]
+}

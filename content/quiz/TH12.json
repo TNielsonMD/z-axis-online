@@ -1,0 +1,87 @@
+{
+  "slot": "TH12",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 45-year-old woman has an incidental anterior mediastinal mass on a chest radiograph. On non-contrast CT the mass measures 50 HU. The contrast-enhanced CT is shown; the mass does not enhance. What is the next best step?",
+      "image": { "src": "8794345/med-03-17-f1.webp", "crop": [0.335, 0, 0.665, 0.49], "alt": "Axial contrast-enhanced CT of the upper chest" },
+      "options": ["MRI of the chest", "CT-guided core biopsy", "FDG PET/CT", "Thymectomy", "Repeat CT in 3 months"],
+      "answer": 0,
+      "explain": "A thymic cyst complicated by hemorrhage or infection can have soft-tissue attenuation on CT and be mistaken for a solid tumor; lack of enhancement is the clue. MRI resolves the question: the lesion is fluid signal on T2-weighted images, loses signal on a water-suppression sequence, and does not enhance. Biopsy or resection of what is really a benign cyst is the error to avoid.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old woman has a well-defined prevascular mediastinal mass. Axial T2-weighted MRI is shown. The lesion does not enhance after gadolinium and loses signal uniformly on a water-suppressed T2-weighted sequence. What is the most likely diagnosis?",
+      "image": { "src": "8794345/med-03-17-f1.webp", "crop": [0, 0.505, 0.33, 1], "alt": "Axial T2-weighted MRI of the upper chest" },
+      "options": ["Thymic cyst", "Thymoma", "Mature teratoma", "Seminoma", "Hodgkin lymphoma"],
+      "answer": 0,
+      "explain": "Homogeneous high T2 signal, no enhancement, and uniform signal loss when water is suppressed establish that the lesion is fluid, so it is a thymic cyst (here with proteinaceous or hemorrhagic content, which raised its CT attenuation). Thymoma and the other solid tumors enhance after contrast; a teratoma would show fat, calcium, and soft-tissue components.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old woman has chest pressure. CT shows a multilocular cystic prevascular mass with a thin capsule, enhancing internal septa, a focus of calcification, and a fat-fluid level. What is the most likely diagnosis?",
+      "options": ["Mature teratoma", "Multilocular thymic cyst", "Seminoma", "Thymoma with cystic change", "Lymphangioma"],
+      "answer": 0,
+      "explain": "A cystic prevascular mass that combines fluid, soft tissue, calcium, and fat is highly specific for mature teratoma, and a fat-fluid level from lipid-rich cyst fluid is especially specific. A multilocular thymic cyst has fluid and a visible wall but no macroscopic fat; cystic thymoma and necrotic seminoma do not contain fat either.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man has weight loss and dyspnea. CT shows a large heterogeneous prevascular mass with necrosis that invades the left brachiocephalic vein, with enlarged mediastinal lymph nodes, an elevated left hemidiaphragm, and liver lesions. What is the most likely diagnosis?",
+      "options": ["Thymic carcinoma", "Thymoma", "Mature teratoma", "Thymic cyst", "Thymic hyperplasia"],
+      "answer": 0,
+      "explain": "Great-vessel invasion, lymphadenopathy, phrenic nerve palsy (elevated hemidiaphragm), and extrathoracic metastases all point to thymic carcinoma rather than thymoma. Thymoma, even when invasive, is usually a well-defined round or lobulated mass and rarely causes nodal or distant metastases; its typical spread is to the ipsilateral pleura.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 55-year-old man had an invasive thymoma resected 3 years ago. CT now shows multiple left pleural nodules that coalesce into rind-like thickening encasing the left lung, with no pleural effusion. What is the most likely explanation?",
+      "options": ["Pleural drop metastases from thymoma", "Malignant pleural mesothelioma", "Organized empyema", "Fibrothorax after hemothorax", "Calcified asbestos-related pleural plaques"],
+      "answer": 0,
+      "explain": "Thymoma spreads by drop metastases to the ipsilateral pleura, and the nodules can coalesce to encase the lung, mimicking diffuse malignant mesothelioma. A useful clue is that effusion is rare even with extensive pleural tumor, whereas mesothelioma usually has an effusion. In a patient with a thymoma history, recurrence is the leading diagnosis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 50-year-old woman has a well-defined, lobulated, uniformly enhancing prevascular mass. On CT there is no visible fat plane between the mass and the pericardium. How should this finding be interpreted?",
+      "options": ["It does not by itself establish invasion", "It confirms pericardial invasion", "It indicates thymic carcinoma", "It makes the mass unresectable", "It favors lymphoma over thymoma"],
+      "answer": 0,
+      "explain": "Absence of a tissue plane between a thymoma and an adjacent structure does not necessarily mean invasion, and the surgeon's in situ assessment remains the most reliable. Findings that more strongly suggest capsular invasion are an irregular contour or interface with the lung, calcification, necrotic or cystic areas, and encasement of mediastinal structures.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 42-year-old man with primary hyperparathyroidism and a resected pancreatic neuroendocrine tumor has a newly detected solid prevascular mediastinal mass. What is the most likely diagnosis?",
+      "options": ["Thymic carcinoid", "Thymoma", "Seminoma", "Hodgkin lymphoma", "Intrathoracic goiter"],
+      "answer": 0,
+      "explain": "Hyperparathyroidism plus a pancreatic neuroendocrine tumor indicates multiple endocrine neoplasia type 1, and about a quarter of thymic carcinoids occur in MEN-1, almost always in adult men. On CT a thymic carcinoid is usually indistinguishable from thymoma or thymic carcinoma, so the clinical syndrome is what tips the diagnosis.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 25-year-old man has chest pain and a markedly elevated serum alpha-fetoprotein. CT shows a large prevascular mass extending across the midline with extensive central low attenuation, an enhancing peripheral rim, obliterated fat planes, and pleural and pericardial effusions. What is the most likely diagnosis?",
+      "options": ["Nonseminomatous germ cell tumor", "Seminoma", "Mature teratoma", "Thymoma", "Multilocular thymic cyst"],
+      "answer": 0,
+      "explain": "Nonseminomatous malignant germ cell tumors are large and heterogeneous with central necrosis and hemorrhage, a peripheral enhancing rim, invasion of adjacent structures, and frequent pleural and pericardial effusions; elevated AFP supports the diagnosis. Seminoma is the main differential in a young man, but it is typically homogeneous soft tissue with only slight uniform enhancement, and pure seminoma does not raise AFP.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 16-year-old boy has dyspnea. CT shows a smooth, non-lobulated prevascular mass with cervical and inguinal lymphadenopathy and a pericardial effusion. Which lymphoma subtype is most likely?",
+      "options": ["Precursor T-lymphoblastic lymphoma", "Hodgkin lymphoma", "Primary mediastinal large B-cell lymphoma", "Follicular lymphoma", "MALT lymphoma"],
+      "answer": 0,
+      "explain": "Precursor T-lymphoblastic lymphoma affects older children, adolescents, and young adults, mostly male, and is associated with cervical or inguinal nodes, pericardial effusion, and a mass without surface lobulation. Hodgkin lymphoma tends to have a lobulated, irregular contour with contiguous mediastinal nodal spread, and primary mediastinal large B-cell lymphoma usually lacks cervical and abdominal lymphadenopathy.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old woman has a mass arising from the thymus. Using the International Thymic Malignancy Interest Group (ITMIG) CT-based classification, in which mediastinal compartment is this mass located?",
+      "options": ["Prevascular", "Visceral", "Paravertebral", "Superior"],
+      "answer": 0,
+      "explain": "The ITMIG model divides the mediastinum into three compartments defined on cross-sectional imaging: prevascular (anterior), visceral (middle), and paravertebral (posterior). The thymus lies in the prevascular compartment, which also contains most germ cell tumors and many lymphomas. 'Superior mediastinum' belongs to the older radiograph-based anatomic division and is not an ITMIG compartment.",
+      "ref": "s1"
+    }
+  ]
+}

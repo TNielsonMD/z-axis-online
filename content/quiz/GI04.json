@@ -1,0 +1,109 @@
+{
+  "slot": "GI04",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 22-year-old man has epigastric pain radiating to the back and a serum lipase five times the upper limit of normal. Contrast-enhanced CT is obtained 4 days after symptom onset. Which category of the revised Atlanta classification best fits these findings?",
+      "image": { "src": "4760067/gov036f1p.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Interstitial edematous pancreatitis", "Necrotizing pancreatitis, combined parenchymal and peripancreatic", "Necrotizing pancreatitis, peripancreatic necrosis alone", "Necrotizing pancreatitis, parenchymal necrosis alone"],
+      "answer": 0,
+      "explain": "The gland enhances homogeneously and the only finding is mild fat stranding around the bulky tail (arrow): interstitial edematous pancreatitis, the form seen in most patients, which usually settles within a week. Peripancreatic necrosis is the tempting answer, but it appears as heterogeneous peripancreatic collections with non-liquefied components, not thin inflammatory stranding. Parenchymal necrosis would show non-enhancing pancreas, and by day 4 (beyond 72 hours) it should be visible.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 53-year-old man presents 3 days after the onset of acute pancreatitis. On contrast-enhanced CT the pancreas enhances homogeneously (dashed arrow). Which term best describes the collection indicated by the solid arrow?",
+      "image": { "src": "4760067/gov036f3p.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial contrast-enhanced CT of the abdomen at the level of the kidneys" },
+      "options": ["Acute peripancreatic fluid collection", "Pancreatic pseudocyst", "Acute necrotic collection", "Walled-off necrosis", "Infected pancreatic necrosis"],
+      "answer": 0,
+      "explain": "A homogeneous fluid-attenuation collection with no definable wall, confined by the normal retroperitoneal fascial planes, in the first 4 weeks of interstitial edematous pancreatitis is an acute peripancreatic fluid collection (APFC). Most resolve on their own. A pseudocyst requires a well-defined wall, which takes more than 4 weeks to form, and an acute necrotic collection requires necrosis, which is excluded by the homogeneously enhancing gland.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 21-year-old man had an episode of acute pancreatitis 5 weeks ago; contrast-enhanced CT at that time showed a homogeneously enhancing gland. He now has mild persistent epigastric discomfort. Axial T2-weighted MRI is shown. What is the most likely diagnosis of the lesion indicated by the arrow?",
+      "image": { "src": "4760067/gov036f4p.webp", "crop": [0, 0, 0.5, 1], "alt": "Axial T2-weighted MRI of the upper abdomen" },
+      "options": ["Pancreatic pseudocyst", "Walled-off necrosis", "Acute peripancreatic fluid collection", "Acute necrotic collection", "Mucinous cystic neoplasm"],
+      "answer": 0,
+      "explain": "A homogeneous, uniformly T2-bright collection with a well-defined wall, more than 4 weeks after interstitial edematous pancreatitis, is a pseudocyst. It forms from continued leakage of pancreatic juice from a disrupted duct and often communicates with the duct, as shown on MRCP in this patient. Walled-off necrosis is also encapsulated after 4 weeks, but it follows necrotizing pancreatitis and contains non-liquefied debris, which is absent here.",
+      "ref": "s16"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 26-year-old man has severe acute pancreatitis. Contrast-enhanced CT is performed 10 days after symptom onset. What is the correct term for the collection indicated by the dashed arrow?",
+      "image": { "src": "4760067/gov036f5p.webp", "crop": [0.275, 0, 0.643, 0.5], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Acute necrotic collection", "Acute peripancreatic fluid collection", "Walled-off necrosis", "Pancreatic pseudocyst", "Infected pancreatic necrosis"],
+      "answer": 0,
+      "explain": "A heterogeneous collection with mixed fluid and non-liquefied soft-tissue attenuation, no perceptible wall, involving the pancreatic neck and peripancreatic tissues within the first 4 weeks is an acute necrotic collection (ANC). An APFC is homogeneous fluid with no solid component and occurs only in interstitial edematous pancreatitis. The same collection becomes walled-off necrosis only once it develops a well-defined wall, usually after 4 weeks.",
+      "ref": "s18"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 51-year-old woman was hospitalized 7 weeks ago with acute pancreatitis that required intensive care. Follow-up contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "4760067/gov036f6p.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Walled-off necrosis", "Pancreatic pseudocyst", "Acute necrotic collection", "Acute peripancreatic fluid collection", "Pancreatic abscess"],
+      "answer": 0,
+      "explain": "More than 4 weeks after necrotizing pancreatitis, a pancreatic and peripancreatic collection with a thick, well-defined enhancing wall and heterogeneous contents (including trapped fat and other non-liquefied material) is walled-off necrosis (WON). A pseudocyst also has a wall but contains only fluid with no solid component. 'Pancreatic abscess' has been dropped from the revised Atlanta lexicon; an infected collection is now described as infected ANC or WON.",
+      "ref": "s19"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 26-year-old man had necrotizing pancreatitis 5 weeks ago. Axial T2-weighted MRI is obtained to characterize a collection seen on CT. Which finding at the arrow most reliably distinguishes this collection from a pseudocyst?",
+      "image": { "src": "4760067/gov036f5p.webp", "crop": [0.65, 0.505, 1, 1], "alt": "Axial T2-weighted MRI of the upper abdomen" },
+      "options": ["Nonliquefied necrotic debris within the collection", "Communication with the main pancreatic duct", "A thin, smooth enhancing wall", "Fluid–fluid level from hemorrhage", "Uniformly high T2 signal throughout"],
+      "answer": 0,
+      "explain": "The collection contains dark, irregular solid material on T2-weighted MRI: non-liquefied necrotic debris, which defines walled-off necrosis. MRI (and ultrasound) shows solid components better than CT, where debris can look like fluid. Ductal communication does not separate the two, because both pseudocysts and WON can communicate with the duct, and a pseudocyst is uniformly fluid without solid content.",
+      "ref": "s18"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 44-year-old man had necrotizing pancreatitis 6 weeks ago and had a biliary stent placed. He is afebrile with a normal white blood cell count. Contrast-enhanced CT is shown. Other than infection, which explanation must be considered for the finding at the black arrowheads?",
+      "image": { "src": "4760067/gov036f8p.webp", "crop": [0, 0, 0.5, 1], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Fistulous communication with adjacent bowel", "Rupture of a splenic artery pseudoaneurysm", "Thrombosis of the splenic vein", "Calcification of necrotic debris", "Disconnection of the pancreatic duct"],
+      "answer": 0,
+      "explain": "The arrowheads show gas within a thick-walled collection after necrotizing pancreatitis. Gas in a collection is highly specific for infection, but it also appears when the collection erodes into adjacent bowel (here the duodenum, seen on a lower slice) or after instrumentation, so clinical signs and, if needed, fine-needle aspiration should confirm infection. Calcified debris would be much denser than this, not black like air.",
+      "ref": "s20"
+    },
+    {
+      "kind": "management",
+      "stem": "A 38-year-old woman presents to the emergency department with acute epigastric pain radiating to the back and a serum lipase six times the upper limit of normal. She is hemodynamically stable. What is the most appropriate imaging to establish the diagnosis of acute pancreatitis?",
+      "options": ["No imaging is required for diagnosis", "Contrast-enhanced CT in the pancreatic phase", "MRI with MRCP", "Non-contrast CT of the abdomen", "Endoscopic ultrasound"],
+      "answer": 0,
+      "explain": "Acute pancreatitis is diagnosed when two of three criteria are met: typical pain, lipase or amylase at least three times normal, and characteristic imaging. She already meets two, so imaging is not needed for diagnosis; contrast-enhanced CT is reserved for diagnostic uncertainty or for suspected complications. Early CT is also less useful because necrosis may not be visible in the first days. Ultrasound is still reasonable to look for gallstones, but not to diagnose pancreatitis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 60-year-old man with gallstone pancreatitis is clinically worsening, and the team requests CT to assess for pancreatic necrosis. After symptom onset, from when is contrast-enhanced CT most reliable for showing the full extent of parenchymal necrosis?",
+      "options": ["Within 12 hours", "At 24 hours", "At 72 hours or later", "Only after 4 weeks"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Impaired pancreatic perfusion and peripancreatic necrosis develop over several days, so CT in the first 48 hours can underestimate or miss necrosis. Necrosis becomes reliably evident from about 72 hours, ideally 5–7 days, when it appears as non-enhancing parenchyma. There is no need to wait 4 weeks; that is the threshold for a wall to mature around a collection, not for detecting necrosis.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old woman with acute pancreatitis develops respiratory failure (modified Marshall respiratory score 2) that resolves within 24 hours with supportive care. CT on day 8 shows an acute necrotic collection. How is the severity of her pancreatitis classified under the revised Atlanta classification?",
+      "options": ["Moderately severe", "Mild", "Severe", "Critical"],
+      "answer": 0,
+      "explain": "Moderately severe acute pancreatitis is defined by transient organ failure (resolving within 48 hours) and/or local or systemic complications; she has both. Severe pancreatitis requires persistent organ failure, a Marshall score of 2 or more lasting more than 48 hours. Mild disease has no organ failure and no complications, and 'critical' is not a revised Atlanta category.",
+      "ref": "s10"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 47-year-old man is imaged 3 days after the onset of acute pancreatitis. Contrast-enhanced CT shows a non-enhancing segment of the pancreatic body and a homogeneous, fluid-attenuation peripancreatic collection without a wall. What is the correct term for the collection?",
+      "options": ["Acute necrotic collection", "Acute peripancreatic fluid collection", "Pancreatic pseudocyst", "Walled-off necrosis"],
+      "answer": 0,
+      "explain": "In the first week, ANC and APFC can both look like homogeneous fluid, because the necrotic debris has not yet become visible. Any collection that occurs with pancreatic parenchymal necrosis is by definition an acute necrotic collection, not an APFC. Calling it an APFC is the classic error; MRI or ultrasound can help show its solid content.",
+      "ref": "s18"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old man recovering from necrotizing pancreatitis has CT showing necrosis of more than 2 cm of the pancreatic neck, a viable, enhancing pancreatic tail, and a collection that meets the pancreatic duct at nearly a right angle. Which complication do these findings indicate?",
+      "options": ["Disconnected pancreatic duct syndrome", "Infected pancreatic necrosis", "Splenic vein thrombosis", "Pancreatic divisum", "Main-duct intraductal papillary mucinous neoplasm"],
+      "answer": 0,
+      "explain": "Necrosis of at least 2 cm of the gland with viable upstream pancreas and a collection meeting the duct at about 90° (with leakage from the duct) indicates disconnected pancreatic duct syndrome: the viable tail keeps secreting juice that can no longer reach the duodenum. This leads to persistent or recurrent collections and pancreatic fistulas and often changes management. Infection would be suggested by gas or clinical sepsis, not by this anatomic pattern.",
+      "ref": "s21"
+    }
+  ]
+}

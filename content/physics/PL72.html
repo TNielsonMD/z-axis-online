@@ -1,0 +1,105 @@
+<!--title: Phase contrast, diffusion, perfusion and parallel imaging-->
+<section><h2 id="s13-2-3-1-3">Phase-contrast angiography</h2>
+<p>Phase contrast completes the angiography methods begun in Lesson 71, and its favorite exam question is velocity aliasing.</p>
+<p>A <strong>bipolar gradient</strong> is a lobe +G followed by an equal −G. Stationary spins end with zero net phase. A spin moving along the gradient is elsewhere during the second lobe, so it keeps a phase proportional to its velocity. Two acquisitions with different encoding are subtracted, which cancels phase errors common to both, such as susceptibility.</p>
+<p>The <strong>VENC</strong> is the velocity that produces 180° of phase. Phase is measured only from −180° to +180°, so faster flow wraps. With VENC 150 cm/s, a 200 cm/s jet appears as 200 − 2 × 150 = −100 cm/s, flowing the wrong way (<a class="xref" href="#x-phy32-d3">Figure 72.1</a>). On the image the jet's center flips abruptly from white to black. A stronger or longer bipolar gradient lowers VENC. Velocity noise scales with VENC, so set it just above the highest expected velocity, within about 25%. Typical starting values are 150–250 cm/s for the aorta (more across stenotic valves), about 70–80 cm/s for intracranial arteries, and only about 8–20 cm/s for aqueductal CSF and venography.</p>
+<figure class="fig" id="x-phy32-d3"><img src="/physics/img/PHY32-d3.svg" width="880" height="420" alt="Left: a bipolar gradient with a positive then a negative lobe, under which the phase of a stationary spin returns to zero and that of a moving spin ends offset. Right: displayed velocity equals true velocity up to plus or minus VENC of 150 centimeters per second, then wraps to the opposite sign"><figcaption><b class="cap-label">Figure 72.1.</b> <span class="cap-p"><strong>Phase-contrast encoding and aliasing.</strong> Moving spins keep a phase proportional to velocity. Displayed velocity is correct only between −VENC and +VENC, then wraps.</span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> Velocity above VENC aliases to the opposite direction, and the fix is to raise the VENC. Too high a VENC gives noisy velocities and loses slow flow.</p>
+<p>Flow quantification needs a plane <strong>perpendicular</strong> to the vessel. A plane tilted by θ measures v·cos θ, so 15° costs about 3.5% and 45° about 29%. Phase contrast is used for regurgitant fraction, Qp/Qs for shunts, peak velocity for the Bernoulli gradient ΔP = 4v² (4 m/s gives 64 mm Hg), aqueductal CSF stroke volume in suspected normal pressure hydrocephalus, and CSF flow in Chiari I. Software subtracts background phase from eddy currents using stationary tissue. <strong>4D flow</strong> encodes three directions over the cardiac cycle at the cost of long scans.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> <strong>MR elastography</strong> uses the same motion encoding: a passive driver vibrates the liver at 60 Hz, synchronized motion-encoding gradients image the shear waves, and an inversion converts wavelength to a stiffness map in kPa. Normal liver is below about 3 kPa, and 5 kPa suggests cirrhosis. Patients fast 4–6 hours, and iron overload makes gradient-echo MRE fail.</p>
+</section>
+
+<section><h2 id="s13-2-3-1-4">Flow compensation versus saturation</h2>
+<p class="lowyield"><strong>Low-yield, read once.</strong> <strong>Flow compensation</strong> (gradient moment nulling) adds lobes so that constant-velocity spins are rephased at TE: vessels stay bright and ghosts shrink, at the cost of a longer minimum TE, and accelerating flow is not corrected. <strong>Spatial saturation</strong> darkens blood before it arrives, removing both its ghosts and its signal. TOF uses both, compensation to keep arteries bright and a band to remove veins.</p>
+</section>
+
+<section><h2 id="s13-2-3-1-5">Contrast-enhanced MRA</h2>
+<p>CE-MRA does not depend on flow. A gadolinium bolus shortens blood T1 from about 1,400 ms to well under 100 ms, and a 3D spoiled gradient echo with very short TR and TE suppresses everything else. It covers large territories in a breath hold and is insensitive to in-plane or turbulent flow.</p>
+<p>The center of k-space holds the contrast, so it must be filled at peak arterial gadolinium. Too early gives faint arteries with ringing at their edges. Too late brings veins (arteriovenous transit in brain and kidney is about 6 s). Timing uses a 1–2 mL <strong>test bolus</strong>, <strong>bolus tracking</strong> that starts the scan when contrast arrives, or <strong>time-resolved MRA</strong>, which refreshes the k-space center every few seconds and shares peripheral data between frames. Centric and elliptical-centric ordering fill the center first. Subtracting a precontrast mask removes background fat.</p>
+</section>
+
+<section><h2 id="s13-2-3-1-6">Magnetization transfer</h2>
+<p>Protons bound to macromolecules have a very short T2 and a broad, invisible resonance. An RF pulse 1–2 kHz off the water frequency saturates this pool, and exchange carries the saturation to free water. Macromolecule-rich tissue (brain, muscle, cartilage) darkens, while blood, CSF and fat change little. This darkens brain in 3D TOF so that small vessels stand out, makes enhancement more conspicuous on T1-weighted images, and gives the MT ratio as a myelin marker. It costs SAR and time. <a class="xref" href="#x-phy32-t2">Table 72.1</a> compares the angiographic methods.</p>
+<figure class="tbl" id="x-phy32-t2"><figcaption><b class="cap-label">Table 72.1.</b> <span class="cap-title">MR angiography techniques</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Technique</th><th>Source of vessel signal</th><th>Strengths</th><th>Weaknesses</th></tr></thead>
+<tbody>
+<tr><td>2D TOF</td><td>Inflow, slice by slice</td><td>Slow flow; veins; neck</td><td>In-plane saturation, thick slices</td></tr>
+<tr><td>3D TOF</td><td>Inflow into a slab</td><td>High resolution; circle of Willis</td><td>Slow flow fades; T1 shine-through</td></tr>
+<tr><td>Phase contrast</td><td>Velocity-encoded phase</td><td>Measures speed and direction; no shine-through</td><td>VENC choice; long scans; aliasing</td></tr>
+<tr><td>CE-MRA</td><td>Gadolinium T1 shortening</td><td>Large coverage; flow-independent</td><td>Timing; venous contamination; contrast</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h2 id="s13-2-3-2">Diffusion and perfusion</h2>
+<p>Diffusion imaging measures how far water moves in tens of milliseconds, and perfusion imaging measures capillary blood delivery. Both use single-shot echo-planar imaging and share its distortion (Lesson 74).</p>
+
+<h3 id="s13-2-3-2-1">Diffusion-weighted imaging</h3>
+<p>The Stejskal–Tanner design places two equal, strong gradient lobes on either side of the 180° pulse of a spin echo (<a class="xref" href="#x-phy32-d4">Figure 72.2</a>). For a stationary proton the second lobe undoes the first. A proton that diffused between the lobes keeps a random phase, and the voxel loses signal:</p>
+<p>S = S<sub>0</sub> · e<sup>−b·D</sup>, with b = γ<sup>2</sup>G<sup>2</sup>δ<sup>2</sup>(Δ − δ/3)</p>
+<p>The <strong>b-value</strong> (s/mm²) rises with gradient amplitude G, lobe duration δ and separation Δ. Brain DWI uses b = 1,000. Body DWI uses a low value (about 50, which also darkens vessels) plus 800–1,000, and prostate uses 1,400 or more. In densely packed tissue water moves less and keeps its signal, as in the cytotoxic edema of acute ischemia, abscess, lymphoma and other hypercellular tumors. Three orthogonal directions are combined into a trace image. Fat suppression is essential because EPI shifts fat by many pixels. The long TE also makes DWI strongly T2-weighted.</p>
+<figure class="fig" id="x-phy32-d4"><img src="/physics/img/PHY32-d4.svg" width="880" height="420" alt="Left: timing diagram of 90 and 180 degree pulses with equal diffusion gradient lobes on either side of the 180 and an echo-planar readout. Right: semilog plot of signal against b-value with straight lines whose slopes are the ADCs of acute infarct, normal brain and CSF"><figcaption><b class="cap-label">Figure 72.2.</b> <span class="cap-p"><strong>Diffusion weighting.</strong> Left, lobes of duration δ separated by Δ set the b-value. Right, log signal falls linearly with slope −ADC. At b = 1,000 CSF keeps about 5% of its signal, brain 45% and acute infarct 67%.</span></figcaption></figure>
+
+<h3 id="s13-2-3-2-2">Apparent diffusion coefficient</h3>
+<p>From two b-values, ADC = ln(S<sub>1</sub>/S<sub>2</sub>)/(b<sub>2</sub> − b<sub>1</sub>). A signal of 1,000 at b = 0 and 450 at b = 1,000 gives ln(2.22)/1,000 = 0.80 × 10<sup>−3</sup> mm²/s, typical of normal brain. Free water at body temperature is about 3 × 10<sup>−3</sup> mm²/s. “Apparent” admits that perfusion and barriers contribute, and a lowest b of about 50 reduces the perfusion part. The ADC map removes the T2 weighting, so the two are read together.</p>
+<p class="callout"><strong>What they ask.</strong> Bright DWI with dark ADC is restricted diffusion. Bright on both is <strong>T2 shine-through</strong>, a long-T2 lesion that stays bright despite free diffusion (<a class="xref" href="#x-phy32-p3">Figure 72.3</a>), not restriction.</p>
+<p>Dark DWI from very short T2, as with hemosiderin, is T2 blackout. An infarct's ADC falls within minutes, is lowest at about 3–5 days and pseudonormalizes at about 1–2 weeks (often quoted as 7–10 days).</p>
+<figure class="fig" id="x-phy32-p3"><img src="/api/img?k=phys/PHY32-p3.webp" width="962" height="299" alt="Three axial liver images of multiple hemangiomas: bright on T2-weighted HASTE, bright on diffusion-weighted b 800, and also bright on the ADC map"><figcaption><b class="cap-label">Figure 72.3.</b> <span class="cap-p"><strong>T2 shine-through.</strong> Hepatic hemangiomas (arrows) are bright on T2-weighted and b = 800 images but also bright on ADC, so diffusion is not restricted. <span class="cap-src">Source: Shetty AS et al, RadioGraphics 2024, DWI: ADC slide.</span></span></figcaption></figure>
+
+<h3 id="s13-2-3-2-3">Diffusion-tensor imaging</h3>
+<p>Water in white matter moves more easily along axons than across them. DTI measures diffusion in at least six non-collinear directions (usually 30 or more) and fits a tensor in each voxel. Its eigenvalues give <strong>mean diffusivity</strong> and <strong>fractional anisotropy</strong> (FA), which is 0 when diffusion is isotropic and near 1 when there is one dominant direction. Color maps code the main direction: red left–right, green anterior–posterior, blue superior–inferior. Tractography follows that direction from voxel to voxel for surgical planning. Crossing fibers lower FA and mislead tractography.</p>
+
+<h3 id="s13-2-3-2-4">DSC perfusion</h3>
+<p>Dynamic susceptibility contrast (DSC) perfusion images the first pass of a rapid gadolinium bolus with T2*-weighted gradient-echo EPI, one brain volume every 1–2 s. Concentrated gadolinium in capillaries dephases the surrounding water and the signal dips. The rate change ΔR2* = −ln(S/S<sub>0</sub>)/TE is taken as proportional to concentration. The area under the concentration curve gives cerebral blood volume (CBV), deconvolution with an arterial input function gives flow (CBF), and MTT = CBV/CBF (the central volume theorem). Watch the units: a CBV of 4 mL/100 g and a CBF of 50 mL/100 g/min give 0.08 min, which is 4.8 s.</p>
+<p>Relative CBV separates high-grade glioma (high) from radiation necrosis (low). Leakage through a broken blood–brain barrier distorts the curve, and a preload dose and leakage correction reduce the error. The alternatives are T1 dynamic contrast-enhanced imaging and contrast-free arterial spin labeling.</p>
+</section>
+
+<section><h2 id="s13-2-3-3">Parallel imaging</h2>
+<p>Scan time is proportional to the number of phase-encoding lines. Parallel imaging acquires only every R-th line, which folds the image, and then unfolds it using the different sensitivities of the phased-array elements (Lesson 70). <strong>SENSE</strong> unfolds in image space using coil sensitivity maps. <strong>GRAPPA</strong> synthesizes the missing k-space lines from fully sampled central calibration lines. Time falls by R, and SNR falls too:</p>
+<p>SNR<sub>R</sub> = SNR<sub>full</sub> / (g · √R)</p>
+<p>The √R reflects fewer data. The <strong>geometry factor</strong> g (≥ 1) reflects how well the coil layout separates folded pixels, and it climbs steeply at high R. With R = 2 and g = 1.2, time halves and 1/(1.2 × 1.41) = 59% of SNR remains. In 3D, R = 4 split as 2 × 2 over two phase directions keeps g lower. The saved time buys shorter breath holds, less EPI distortion or higher resolution. The failures are residual aliasing in the middle of the field of view and nonuniform noise (Lesson 74).</p>
+<p class="callout"><strong>What they ask.</strong> Parallel imaging with factor R cuts time by R and SNR by g√R, so R = 2 loses at least 29% of SNR.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Simultaneous multislice excites several slices at once and separates them with coil information. It shortens TR for DWI and functional MRI without the √R loss, and only a g-factor penalty remains. Compressed sensing and vendor deep-learning reconstruction are now routine for further acceleration and denoising.</p>
+</section>
+
+<section><h2 id="s13-2-3-4">Cardiac imaging</h2>
+<p>Data are synchronized to the ECG. <strong>Prospective triggering</strong> starts at each R wave and misses late diastole. <strong>Retrospective gating</strong> acquires continuously and sorts the data by cardiac phase afterward. Arrhythmia degrades both. Inside the bore, blood moving through B<sub>0</sub> induces a voltage (the magnetohydrodynamic effect) that raises the T wave, which can then be mistaken for the R wave. Vector ECG is therefore used for triggering, and the in-bore ECG is unreliable for ST monitoring.</p>
+<p>The core sequences are <strong>cine balanced SSFP</strong> for function, with bright blood from T2/T1 contrast; <strong>black-blood double inversion</strong> fast spin echo for anatomy; phase contrast for valves and shunts; T1 and T2 <strong>mapping</strong>; and <strong>late gadolinium enhancement</strong>. The last is an inversion-recovery gradient echo acquired about 10 minutes after contrast. Its TI, chosen from a TI scout, nulls normal myocardium, so that scar, where gadolinium lingers, is bright. Phase-sensitive reconstruction makes it less dependent on the exact TI.</p>
+</section>
+
+<section><h2 id="s13-2-3-5">Susceptibility-weighted imaging</h2>
+<p>SWI is a high-resolution, flow-compensated 3D gradient echo with long TE that keeps both magnitude and phase. Materials whose susceptibility differs from tissue shift the local phase. The phase image is high-pass filtered, turned into a mask and multiplied into the magnitude image several times (typically four), which darkens paramagnetic regions. A minimum-intensity projection shows veins as continuous dark lines.</p>
+<p>Deoxyhemoglobin, hemosiderin and ferritin are paramagnetic and calcium is diamagnetic, so they shift phase in opposite directions. Blood products and calcium are both dark and bloom on the magnitude and minimum-intensity images, so it is the phase image that separates microbleeds from calcification. Which of the two looks bright depends on the vendor's convention. SWI is used for traumatic microhemorrhage, amyloid angiopathy, cavernous malformations and venous thrombosis. Its effects grow with field strength and TE.</p>
+</section>
+
+<section><h2 id="s13-2-3-6">Breast MRI</h2>
+<p>Breast MRI images both breasts at once, prone, in a dedicated bilateral breast coil, usually at 1.5 T or higher (ACR accreditation sets no minimum field). The core is a 3D T1-weighted gradient echo before and several times after gadolinium. For ACR accreditation, slices are 3 mm or less, in-plane pixels are 1 mm or less in both directions, and the first postcontrast series is complete within 4 minutes of the injection. Fat suppression (spectral or Dixon) is needed because fat is bright on T1. Subtraction is the backup, but it fails with motion.</p>
+<p>Kinetics come from the signal–time curve. The early phase, the first 60–120 seconds, is slow (&lt; 50% signal increase), medium (50–100%) or fast (&gt; 100%). The delayed phase, compared with the early peak, is persistent (still rising by more than 10%), plateau (within 10%) or washout (falling by more than 10%). Washout is the most suspicious. T2-weighted and diffusion images add specificity, and abbreviated and ultrafast protocols shorten the study. Implant studies use no contrast, and silicone-only images show rupture signs such as the linguine sign. Radiology remains unable to name a finding after anything but food.</p>
+</section>
+
+<section><h2 id="pl72-key">If you remember nothing else</h2>
+<ul>
+<li>Velocity above VENC aliases to the wrong direction, so set VENC just above the peak velocity and image perpendicular to flow.</li>
+<li>CE-MRA fills the center of k-space at peak arterial gadolinium: too early gives ringing, and too late gives veins.</li>
+<li>Restriction is DWI bright and ADC dark, whereas bright on both is T2 shine-through.</li>
+<li>Parallel imaging divides time by R and SNR by g√R.</li>
+<li>On SWI, blood products and calcium shift phase in opposite directions.</li>
+<li>Breast washout is a fall of more than 10% from the early peak and is the most suspicious pattern.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl72-refs">Sources</h2>
+<ol>
+<li>Wymer DT, Patel KP, Burke WF III, Bhatia VK. Phase-contrast MRI: physics, techniques, and clinical applications. RadioGraphics 2020;40(1):122–140. doi:10.1148/rg.2020190039</li>
+<li>Guglielmo FF, Venkatesh SK, Mitchell DG. Liver MR elastography technique and image interpretation: pearls and pitfalls. RadioGraphics 2019;39(7):1983–2002. doi:10.1148/rg.2019190034</li>
+<li>Primrose CW, Hecht EM, Roditi G, et al. MR angiography series: fundamentals of contrast-enhanced MR angiography. RadioGraphics 2021;41:E138–E139 (online slide presentation). doi:10.1148/rg.2021200215</li>
+<li>Stejskal EO, Tanner JE. Spin diffusion measurements: spin echoes in the presence of a time-dependent field gradient. J Chem Phys 1965;42(1):288–292.</li>
+<li>Shetty AS, Nigogosyan Z, Stephen V, et al. Body MRI pulse sequences: atlas and user guide. RadioGraphics 2024;44(1):e230085 and online slide presentation. doi:10.1148/rg.230085</li>
+<li>Basser PJ, Mattiello J, LeBihan D. MR diffusion tensor spectroscopy and imaging. Biophys J 1994;66(1):259–267.</li>
+<li>Boxerman JL, Quarles CC, Hu LS, et al. Consensus recommendations for a dynamic susceptibility contrast MRI protocol for use in high-grade gliomas. Neuro Oncol 2020;22(9):1262–1275.</li>
+<li>Pruessmann KP, Weiger M, Scheidegger MB, Boesiger P. SENSE: sensitivity encoding for fast MRI. Magn Reson Med 1999;42(5):952–962.</li>
+<li>Griswold MA, Jakob PM, Heidemann RM, et al. Generalized autocalibrating partially parallel acquisitions (GRAPPA). Magn Reson Med 2002;47(6):1202–1210.</li>
+<li>Kramer CM, Barkhausen J, Bucciarelli-Ducci C, et al. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson 2020;22:17.</li>
+<li>Haacke EM, Xu Y, Cheng YC, Reichenbach JR. Susceptibility weighted imaging (SWI). Magn Reson Med 2004;52(3):612–618.</li>
+<li>American College of Radiology. MRI accreditation: exam-specific parameters, breast (revised March 19, 2025) and Equipment: breast MRI (revised October 17, 2025). ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000114407 ; https://accreditationsupport.acr.org/support/solutions/articles/11000045909</li>
+<li>American College of Radiology. ACR BI-RADS Atlas, v2025 manual: Appendix A, MRI lexicon summary form (enhancement kinetics). https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BI-RADS-Summary-Form-MRI.pdf</li>
+</ol></section>

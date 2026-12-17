@@ -1,0 +1,107 @@
+{
+  "slot": "GI06",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 64-year-old woman with prior hysterectomy presents with 12 hours of colicky abdominal pain and vomiting. Bedside ultrasound with a convex probe shows vigorous peristalsis in the loops shown. Which sign is demonstrated?",
+      "image": { "src": "8065936/diagnostics-11-00617-g001.webp", "crop": [0, 0, 1, 0.495], "alt": "Abdominal ultrasound, convex probe, through the mid abdomen" },
+      "options": ["Keyboard sign", "Target sign", "Pseudokidney sign", "Small-bowel feces sign", "Whirlpool sign"],
+      "answer": 0,
+      "explain": "Fluid-distended small bowel shows the valvulae conniventes as regularly spaced echogenic folds projecting into the lumen, like piano keys (the keyboard sign). In early, simple obstruction the upstream loops are hyperkinetic and the folds look crowded and prominent. The target sign describes a thickened, stratified bowel wall in cross-section, a staging feature of compromised bowel, not of this early stage.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old man with suspected small bowel obstruction is scanned with a convex probe. What does the dashed arrow indicate?",
+      "image": { "src": "8065936/diagnostics-11-00617-g001.webp", "crop": [0, 0.505, 1, 1], "alt": "Abdominal ultrasound, convex probe, through the mid abdomen" },
+      "options": ["Comet-tail reverberation artifact from intraluminal gas", "Acoustic shadowing from an obstructing gallstone", "Posterior acoustic enhancement behind a fluid-filled loop", "Mirror-image artifact from the diaphragm", "Edge refraction artifact from the bowel wall"],
+      "answer": 0,
+      "explain": "The parallel, tapering bright bands extending deep to a loop are comet-tail (reverberation) artifacts, produced where the beam meets gas at an air–fluid level within the obstructed bowel. Intraluminal gas can hide deeper loops; moving the probe laterally to look through fluid (the bypass technique) helps. A gallstone would cast a clean, dark acoustic shadow rather than bright repeating echoes.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 78-year-old woman has had abdominal distension and vomiting for 4 days. Ultrasound of a small bowel loop is shown, with calipers across the loop. Which sign is demonstrated?",
+      "image": { "src": "8065936/diagnostics-11-00617-g002.webp", "crop": null, "alt": "Abdominal ultrasound, convex probe, of a bowel loop with caliper measurement" },
+      "options": ["Small-bowel feces sign", "Keyboard sign", "Target sign", "Whirlpool sign", "Pseudokidney sign"],
+      "answer": 0,
+      "explain": "The loop is dilated beyond 3 cm and filled with mottled, particulate, feces-like contents: the small-bowel feces sign, which reflects prolonged stasis. The walls are thin and the folds have flattened, showing that the upstream loop is exhausted rather than in the early hyperkinetic phase. The keyboard sign needs clear fluid outlining prominent valvulae conniventes, which are no longer visible here.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 59-year-old man with prior appendectomy has colicky pain and distension. On ultrasound, the white arrow marks one group of loops and the black arrow marks another. Which ancillary sign of mechanical obstruction does this comparison show?",
+      "image": { "src": "8065936/diagnostics-11-00617-g003a.webp", "crop": null, "alt": "Abdominal ultrasound, convex probe, of small bowel loops" },
+      "options": ["Caliber jump", "Kinesis jump", "Keyboard sign", "Target sign", "Whirlpool sign"],
+      "answer": 0,
+      "explain": "Dilated, fluid-filled loops upstream (white arrow) next to collapsed loops downstream (black arrow) form a 'caliber jump', which raises confidence that there is a mechanical obstruction and points to the region of the transition. A kinesis jump is a similar contrast in peristalsis between upstream and downstream loops and can only be judged in real time, not on a still image.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 72-year-old woman with known small bowel obstruction has been on nasogastric decompression for 2 days. Repeat ultrasound shows the loop shown, with no peristalsis on real-time imaging and free fluid in the abdominal cavity. What is the most appropriate next step?",
+      "image": { "src": "8065936/diagnostics-11-00617-g005a.webp", "crop": null, "alt": "Abdominal ultrasound, convex probe, of a small bowel loop" },
+      "options": ["Urgent surgical exploration", "Continue nonoperative management for 72 hours", "Oral water-soluble contrast challenge", "Repeat ultrasound in 24 hours", "Add a prokinetic agent"],
+      "answer": 0,
+      "explain": "A dilated loop with a thickened (more than 3 mm), stratified wall, no peristalsis and free fluid indicates complicated obstruction with vascular compromise (in this case the loop was necrotic at surgery). Complicated obstruction is a surgical emergency because of the risk of perforation and peritonitis. A water-soluble contrast challenge or continued nonoperative management is only appropriate for simple adhesive obstruction with preserved peristalsis and no signs of decompensation.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "On ultrasound, what is the minimum small bowel diameter, measured from outer wall to outer wall, that defines loop dilation in suspected small bowel obstruction?",
+      "options": ["1.5 cm", "2.0 cm", "2.5 cm", "3.5 cm"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Small bowel is considered dilated at 2.5 cm or more, measured outer wall to outer wall. Diameter is not absolute in early obstruction: loops may still be of normal caliber but fluid-filled, hyperkinetic and with crowded valvulae conniventes, so these signs must be weighed too. Lower thresholds would overcall normal fluid-filled jejunum.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old man with adhesive small bowel obstruction is managed nonoperatively and monitored with serial ultrasound. On day 2 the loops remain dilated. Which new finding is the earliest sign that the obstruction has become decompensated?",
+      "options": ["Free fluid between bowel loops", "Hyperkinetic peristalsis", "Crowded, prominent valvulae conniventes", "Air–fluid levels within the lumen", "Collapsed loops downstream of the obstruction"],
+      "answer": 0,
+      "explain": "As obstruction persists, the upstream loop can no longer reabsorb fluid, and fluid first collects in the recesses between loops and the mesentery (the 'sign of the thong'). This first sign of decompensation shortens the window for nonoperative management and should prompt surgical review. Hyperkinesis and crowded valvulae are features of early, simple obstruction, and collapsed downstream loops are a diagnostic sign at any stage.",
+      "ref": "s1"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "During ultrasound for suspected small bowel obstruction, a resident reports normal peristalsis in a group of dilated loops. On review, the loop movement occurs only with each breath. What is the most likely explanation?",
+      "options": ["Transmitted diaphragmatic respiratory motion", "Hyperkinesis of early simple obstruction", "Effective peristalsis indicating resolution", "To-and-fro motion of decompensated obstruction", "Arterial pulsation transmitted from the aorta"],
+      "answer": 0,
+      "explain": "Bowel movement that is synchronous with breathing is passive movement transmitted from the diaphragm, not true peristalsis, and mistaking it for kinesis can falsely reassure. True peristalsis is independent of the respiratory cycle; in decompensated or complicated obstruction it is reduced, to-and-fro or absent, so these loops may actually be akinetic.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 55-year-old man with prior colectomy presents with 8 hours of colicky pain and vomiting and is hemodynamically stable. Ultrasound shows fluid-filled small bowel loops of 2.8 cm with hyperkinetic peristalsis, walls of 2 mm, and no free fluid. What is the most appropriate management?",
+      "options": ["Nonoperative management with decompression and serial ultrasound", "Immediate laparotomy", "Contrast-enhanced CT followed by laparotomy", "Discharge with oral analgesia", "Colonoscopic decompression"],
+      "answer": 0,
+      "explain": "Dilated loops with preserved, even increased, peristalsis, normal wall thickness and no free fluid indicate simple obstruction without vascular compromise. Stable patients are managed nonoperatively (nasogastric decompression, fluids, bowel rest) for 48–72 hours, with serial ultrasound to check that distension falls and peristalsis returns. Surgery is reserved for failure of this approach or signs of decompensation or complication.",
+      "ref": "s1"
+    },
+    {
+      "kind": "physics",
+      "stem": "During ultrasound for suspected small bowel obstruction, gas-distended loops in the mid abdomen hide the underlying bowel. Which maneuver is most likely to improve visualization of the fluid-filled obstructed loops?",
+      "options": ["Move the probe laterally to scan through fluid-filled bowel", "Switch to a higher-frequency linear probe", "Increase overall gain", "Ask the patient to perform a Valsalva maneuver", "Apply color Doppler to the gas-filled loops"],
+      "answer": 0,
+      "explain": "In the bypass technique, the probe is moved more laterally to avoid intraluminal gas and show the fluid-filled stasis that characterizes obstruction; graded compression also helps by displacing gas. A high-frequency linear probe is useful for examining wall and folds once loops are found, but it penetrates less and does not get through gas. Raising the gain only brightens the artifact.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A segment of small bowel is obstructed at two points along its length, for example by a single adhesive band. Why is this configuration managed as a surgical emergency even before signs of ischemia appear?",
+      "options": ["It carries a high risk of strangulation and bowel necrosis", "It reliably responds to water-soluble contrast", "It is usually caused by an obstructing neoplasm", "It always produces a gasless abdomen on radiographs", "It causes early hyperkinesis that exhausts the bowel"],
+      "answer": 0,
+      "explain": "In a closed-loop obstruction the trapped segment cannot decompress in either direction, and the mesentery is often twisted with it, so venous congestion and arterial compromise progress quickly to strangulation, necrosis and perforation. For this reason it is a surgical emergency. Fever, leukocytosis and acidosis are late signs that suggest necrosis has already occurred, so waiting for them is unsafe.",
+      "ref": "s1"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 74-year-old woman with vomiting and abdominal pain has supine and upright abdominal radiographs that show no dilated gas-filled loops. Bedside ultrasound shows multiple dilated small bowel loops. What best explains the normal radiographs?",
+      "options": ["The dilated loops are filled with fluid and contain little gas", "Ultrasound overestimates bowel diameter", "The obstruction is in the colon rather than the small bowel", "Radiographs are more sensitive for early obstruction", "The patient has paralytic ileus rather than obstruction"],
+      "answer": 0,
+      "explain": "Radiographs depend on intraluminal gas to show dilated loops, so obstruction with predominantly fluid-filled bowel, including closed-loop and strangulating obstruction, can look normal or nonspecific; radiographs have low specificity and only moderate accuracy. Ultrasound shows fluid-filled loops directly, which makes it well suited to this situation. A normal radiograph therefore does not exclude small bowel obstruction.",
+      "ref": "s1"
+    }
+  ]
+}

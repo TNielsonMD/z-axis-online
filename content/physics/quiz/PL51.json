@@ -1,0 +1,140 @@
+{
+ "slot": "PL51",
+ "questions": [
+  {
+   "id": "PHY23-001",
+   "kind": "scenario",
+   "topic": "Localizer and centering",
+   "stem": "A patient lies 5 cm below isocenter and only a PA localizer (tube under the table) is acquired before an ATCM body scan. What happens?",
+   "options": [
+    "The patient looks smaller, so mA falls and noise rises",
+    "The patient looks larger, so mA rises: more dose, less noise",
+    "Magnification cancels, so mA is unchanged",
+    "The scanner refuses to modulate until the patient is centered"
+   ],
+   "answer": 1,
+   "explain": "In a PA localizer the low-lying patient is closer to the source and is projected wider (about 57/52 ≈ 1.10 times). The modulation reads this as a bigger patient and adds tube current, so dose rises and noise falls.",
+   "ref": "s11-2-3-3"
+  },
+  {
+   "id": "PHY23-002",
+   "kind": "calculation",
+   "topic": "Localizer magnification",
+   "stem": "On a scanner whose source is 57 cm from isocenter, a patient lies 5 cm below isocenter and is planned from an AP localizer (tube above the table). By about what factor is the patient's width misjudged?",
+   "options": [
+    "1.10 (looks wider)",
+    "0.92 (looks narrower)",
+    "0.83 (looks narrower)",
+    "1.00 (no change)"
+   ],
+   "answer": 1,
+   "explain": "With the tube above, the low-lying patient is 57 + 5 = 62 cm from the source, so the projection scales by 57/62 ≈ 0.92. The patient looks narrower, ATCM chooses too little mA and noise rises; 1.10 is the PA-localizer answer (57/52).",
+   "ref": "s11-2-3-3"
+  },
+  {
+   "id": "PHY23-016",
+   "kind": "calculation",
+   "topic": "Cardiac CT",
+   "stem": "A retrospective cardiac helix runs at pitch 0.2. Compared with a pitch-1 helix at the same mA and rotation time, what is its CTDIvol?",
+   "options": [
+    "One fifth",
+    "The same",
+    "Twice",
+    "Five times"
+   ],
+   "answer": 3,
+   "explain": "CTDIvol is inversely proportional to pitch at fixed mAs per rotation. Pitch 0.2 overlaps each position five times, so CTDIvol is five times higher.",
+   "ref": "s11-2-3-1"
+  },
+  {
+   "id": "PHY23-019",
+   "kind": "concept",
+   "topic": "Dual-energy CT",
+   "stem": "Why does iodine plot along a steeper line than calcium on a low-kV versus high-kV CT number graph?",
+   "options": [
+    "Iodine has a lower electron density than calcium",
+    "Iodine has higher Z and a K-edge near 33 keV",
+    "Calcium has a K-edge within the diagnostic range",
+    "Compton scattering by iodine rises at high energy"
+   ],
+   "answer": 1,
+   "explain": "Photoelectric absorption grows steeply with atomic number and falls with energy. Iodine (Z = 53, K-edge 33.2 keV) gains much more at low energy than calcium (Z = 20), giving a low/high ratio near 2.2 versus 1.4 for bone.",
+   "ref": "s11-2-1-8"
+  },
+  {
+   "id": "PHY23-020",
+   "kind": "pitfall",
+   "topic": "Dual-energy CT",
+   "stem": "On an iodine map, a renal stone appears to contain iodine. What is the most likely explanation?",
+   "options": [
+    "The stone is enhancing",
+    "Two-material decomposition forces calcium into the iodine basis",
+    "The VMI energy was set too high",
+    "Uric acid has a K-edge near iodine"
+   ],
+   "answer": 1,
+   "explain": "The decomposition assumes a limited set of basis materials, so calcium is misassigned and appears on iodine maps. Bismuth and barium can do the same.",
+   "ref": "s11-2-1-8"
+  },
+  {
+   "id": "PHY23-021",
+   "kind": "scenario",
+   "topic": "Dual-energy CT",
+   "stem": "A hyperattenuating renal lesion is bright on the contrast-enhanced image, still bright on the virtual noncontrast image, and shows no iodine on the iodine map. What is it most likely to be?",
+   "options": [
+    "An enhancing solid tumor",
+    "A simple cyst",
+    "A hemorrhagic or proteinaceous cyst",
+    "A uric acid stone"
+   ],
+   "answer": 2,
+   "explain": "Brightness that persists on VNC without iodine reflects intrinsic density such as blood or protein, not enhancement. Dual-energy answers the question without a separate unenhanced acquisition.",
+   "ref": "s11-2-1-8"
+  },
+  {
+   "id": "PHY23-022",
+   "kind": "pitfall",
+   "topic": "Quantitative HU",
+   "stem": "An adrenal nodule measures 14 HU on a dual-energy virtual noncontrast image. Why is caution needed before calling it indeterminate?",
+   "options": [
+    "VNC values tend to read about 10–15 HU above true unenhanced values",
+    "VNC always reads lower than true unenhanced values",
+    "Adrenal thresholds apply only to 80 kV images",
+    "VNC images cannot be measured"
+   ],
+   "answer": 0,
+   "explain": "The 10 HU adrenal threshold was set on true unenhanced 120 kV images. VNC tends to overestimate by about 10–15 HU, so a lipid-rich adenoma can measure above 10 HU on VNC.",
+   "ref": "s11-2-2"
+  },
+  {
+   "id": "PHY23-023",
+   "kind": "pitfall",
+   "topic": "Quantitative HU",
+   "stem": "A small renal cyst measures 4 HU before and 26 HU after contrast on a low-kV scan. What is the likely explanation for the apparent enhancement?",
+   "options": [
+    "True enhancement from a solid component",
+    "Pseudoenhancement, increased by low kV and small lesion size",
+    "Beam hardening raising unenhanced values",
+    "Increased mA during the postcontrast scan"
+   ],
+   "answer": 1,
+   "explain": "Low kV raises CT numbers of nearby iodine-containing tissue, and small cysts adjacent to enhancing parenchyma can cross the 20 HU line. mA changes noise, not mean HU.",
+   "ref": "s11-2-2"
+  },
+  {
+   "id": "PHY23-024",
+   "kind": "pitfall",
+   "topic": "Patient shielding",
+   "stem": "A bismuth breast shield is placed before the localizer for an ATCM chest CT. What is the most likely consequence?",
+   "options": [
+    "Tube current is unchanged because shields are ignored",
+    "Breast dose falls with no effect on the chest images",
+    "ATCM reads extra attenuation and raises the tube current",
+    "The scanner switches automatically to organ dose modulation"
+   ],
+   "answer": 2,
+   "explain": "A shield on the localizer looks like extra patient attenuation, so the modulation adds current. The shield also adds noise, streaks and CT number shifts; AAPM prefers organ dose modulation or a global mA reduction.",
+   "ref": "s11-2-3-4-2"
+  }
+ ]
+}

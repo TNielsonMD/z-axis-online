@@ -1,0 +1,107 @@
+{
+  "slot": "PD14",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 4-month-old boy is brought in after his caregiver reports he fell about 80 cm onto a hard floor. A lateral skull radiograph is obtained. What does the arrow indicate?",
+      "image": { "src": "3306566/431_2011_1611_Fig1_HTML.webp", "crop": null, "alt": "Lateral skull radiograph of an infant" },
+      "options": ["Linear skull fracture", "Normal cranial suture", "Vascular groove", "Wormian bone", "Venous lake"],
+      "answer": 0,
+      "explain": "A thin, straight lucent line running across the parietal bone without sclerotic margins is a linear skull fracture. Linear fractures are the most common skull fracture in both accidental and abusive trauma and can follow a short fall, so on its own this finding is not specific for abuse. A suture is wavy/serrated with corticated margins and lies in a predictable location, and vascular grooves are branching and better defined.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "An infant with suspected abusive head trauma has a skull fracture on CT. Which fracture characteristic is most suggestive of abuse rather than a reported short fall?",
+      "options": ["Multiple bilateral fractures with diastasis greater than 3 mm", "Single nondepressed linear parietal fracture", "Fracture that shows no callus on follow-up", "Fracture best seen on 3D surface reconstruction", "Fracture seen only on skull radiograph"],
+      "answer": 0,
+      "explain": "No skull fracture type is pathognomonic for abuse, but bilateral, multiple, depressed, occipital, and widely diastatic (more than 3 mm) fractures are seen more often in abuse. A single linear parietal fracture is the most common pattern overall and is compatible with a short fall. Skull fractures normally heal without callus, so absent callus carries no meaning and skull fractures cannot be dated radiographically.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 2-month-old girl presents with seizures and lethargy; head CT shows intracranial injury. A radiograph from her skeletal survey is shown. In this clinical setting, the finding indicated by the arrow is most suggestive of which condition?",
+      "image": { "src": "3306566/431_2011_1611_Fig2_HTML.webp", "crop": [0.338, 0, 0.665, 1], "alt": "Frontal radiograph of the distal leg and ankle of an infant" },
+      "options": ["Nonaccidental trauma", "Osteogenesis imperfecta", "Rickets", "Congenital syphilis", "Menkes disease"],
+      "answer": 0,
+      "explain": "The arrow marks a metaphyseal corner fracture (classic metaphyseal lesion) of the distal tibia, which together with intracranial injury in an infant is highly indicative of abusive head trauma. Bone fragility disorders such as osteogenesis imperfecta are part of the differential, which is exactly why a full skeletal survey is performed, but they would be suggested by osteopenia, wormian bones, or deformity rather than an isolated corner fracture. Rickets causes generalized metaphyseal fraying and cupping, not a discrete corner fragment.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 5-month-old boy with rapidly increasing head circumference and normal development has cranial ultrasound showing widened extra-axial spaces over the frontal convexities with normal-sized ventricles. Which finding best indicates benign enlargement of the subarachnoid spaces rather than a subdural collection?",
+      "options": ["Bridging vessels crossing the fluid on color Doppler", "Extra-axial width greater than 5 mm", "Echogenic debris layering in the fluid", "A visible membrane separating two fluid compartments", "Absence of flow within the fluid on color Doppler"],
+      "answer": 0,
+      "explain": "In benign enlargement of the subarachnoid spaces, cortical veins traverse the enlarged subarachnoid space and are seen as crossing vessels on color Doppler. In a subdural collection the vessels are displaced inward and do not cross the fluid, and a border between the subdural and subarachnoid compartments is often visible. Width alone does not separate the two, and BESS itself is a risk factor for subdural hemorrhage after minimal trauma.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "An infant is brought in unresponsive with no history of trauma. Non-contrast head CT is shown. Which sign is demonstrated?",
+      "image": { "src": "3306566/431_2011_1611_Fig4_HTML.webp", "crop": [0.57, 0, 1, 1], "alt": "Axial non-contrast head CT of an infant" },
+      "options": ["Reversal sign", "Swirl sign", "Insular ribbon sign", "Hyperdense dural sinus sign", "Dense MCA sign"],
+      "answer": 0,
+      "explain": "Diffusely low-attenuation cerebral cortex and white matter with relatively higher attenuation of the deep gray nuclei is the reversal sign. It reflects diffuse hypoxic-ischemic injury and carries a poor prognosis. The insular ribbon sign is focal loss of insular gray-white differentiation in an MCA infarct, not a global pattern, and the swirl sign describes active bleeding within a hematoma.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 3-year-old boy is brought to the emergency department with decreased consciousness. The arrow marks the abnormality on non-contrast head CT. What is the most likely diagnosis?",
+      "image": { "src": "3306566/431_2011_1611_Fig5_HTML.webp", "crop": null, "alt": "Axial non-contrast head CT of a child" },
+      "options": ["Subdural hematoma", "Epidural hematoma", "Subarachnoid hemorrhage", "Cortical contusion", "Subdural empyema"],
+      "answer": 0,
+      "explain": "A thin crescentic extra-axial collection along the right convexity with midline shift and asymmetric ventricles is a subdural hematoma. Subdural hemorrhage is the most common intracranial finding in abusive head trauma, but it also occurs after accidental trauma and is not by itself discriminating. An epidural hematoma is biconvex, is limited by sutures, and suggests impact trauma.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "An MRI is ordered in a 9-month-old with suspected abusive head trauma. Which sequence is most sensitive for small parenchymal hemorrhages such as those of diffuse axonal injury?",
+      "options": ["Susceptibility-weighted imaging", "Diffusion-weighted imaging", "T2 FLAIR", "T1-weighted spin echo", "Contrast-enhanced T1"],
+      "answer": 0,
+      "explain": "Susceptibility-weighted imaging exploits magnetic susceptibility differences, using phase information, and is highly sensitive to blood products, venous blood, and iron, so it detects microhemorrhages invisible on other sequences. The number and extent of these microhemorrhages correlate with poor long-term outcome. DWI is the key sequence for cytotoxic edema from hypoxia-ischemia, not for hemorrhage, and both SWI and DWI belong in the protocol for suspected abuse.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 2-year-old girl with a subdural hematoma from suspected abuse undergoes MRI. A diffusion-weighted image is shown; the corresponding ADC map is dark in the same regions. What does the bright signal represent?",
+      "image": { "src": "3306566/431_2011_1611_Fig6_HTML.webp", "crop": [0.338, 0, 0.665, 0.495], "alt": "Axial diffusion-weighted MRI of the brain" },
+      "options": ["Cytotoxic edema", "Vasogenic edema", "T2 shine-through", "Subacute hemorrhage", "Susceptibility artifact"],
+      "answer": 0,
+      "explain": "High signal on DWI with low signal on the ADC map means restricted diffusion, which here reflects cytotoxic edema from hypoxic-ischemic injury. Restricted diffusion often shows injury more extensive than conventional MRI or CT and correlates with poor outcome. T2 shine-through is bright on DWI but not dark on ADC, and vasogenic edema has increased ADC.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 6-month-old boy with seizures and retinal hemorrhages has a non-contrast head CT showing a left convexity subdural hematoma. A skeletal survey has been ordered. What is the next best imaging step for the brain?",
+      "options": ["Early MRI including DWI and SWI", "Cranial ultrasound with color Doppler", "Contrast-enhanced head CT", "Repeat non-contrast CT in 6 weeks", "No further brain imaging"],
+      "answer": 0,
+      "explain": "When initial CT is abnormal in suspected abusive head trauma, early MRI with DWI and SWI should follow, because MRI adds new information (additional subdurals, shearing injury, ischemia, contusions) in a substantial share of children. Contrast is not needed for trauma imaging. Cranial ultrasound misses convexity subdurals and subarachnoid blood and is not a diagnostic tool for this question.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 2-year-old girl was admitted 2 months ago with severe head injury from abuse and diffuse brain swelling. Follow-up axial MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "3306566/431_2011_1611_Fig6_HTML.webp", "crop": [0.67, 0.52, 1, 1], "alt": "Axial MRI of the brain" },
+      "options": ["Multicystic encephalomalacia", "Hydranencephaly", "Open-lip schizencephaly", "Alobar holoprosencephaly", "Periventricular leukomalacia"],
+      "answer": 0,
+      "explain": "Extensive cystic tissue loss with ex vacuo widening of the sulci and ventricles weeks after a diffuse hypoxic-ischemic insult is multicystic encephalomalacia, with bilateral subdural hygromas (asterisks) over the convexities. It is the end stage of severe abusive head trauma. Hydranencephaly is a congenital near-total absence of the cerebral hemispheres with an intact falx and preserved posterior fossa structures, not a sequela of later injury.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "In a case of suspected abusive head trauma, an attorney asks the radiologist to state the exact date of injury from a convexity subdural hematoma that is partly hyperdense and partly hypodense on CT. What is the most appropriate response?",
+      "options": ["Imaging cannot reliably time the injury precisely", "The hyperdense part proves injury within 24 hours", "The mixed density proves two separate assaults", "The hypodense part proves injury over 3 weeks ago", "MRI signal can fix the date to within one day"],
+      "answer": 0,
+      "explain": "Clinically, hyperdense subdural blood is generally acute and hypodense blood older, but these rules come from small adult studies with overlapping time phases and have not been validated for forensic timing in abused children. In abuse cases with confessed repetitive shaking, subdural density did not track the number or timing of episodes, so density cannot prove repeated injury. The report should stay objective and reflect the uncertainty in the literature.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "While reading a head CT on a 3-month-old brought in after a reported roll off a sofa, a radiologist finds subdural hemorrhage and suspects abuse. What is the most appropriate immediate action?",
+      "options": ["Call the referring clinician directly to report the concern", "Issue a routine report and wait for the skeletal survey", "Diagnose abuse in the report and close the case", "Contact the parents to discuss the suspicion", "Defer reporting until MRI is completed"],
+      "answer": 0,
+      "explain": "A suspicion of abusive head trauma raised by imaging must be communicated to the clinician immediately so protective measures can be put in place while the workup continues. The diagnosis of abuse is never made on imaging alone; it is reached by a multidisciplinary child abuse team that combines clinical, social, and imaging information. Delaying communication until further imaging puts the child at risk.",
+      "ref": "s10"
+    }
+  ]
+}

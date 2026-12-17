@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="90" y1="390" x2="560" y2="390" stroke="#374151" stroke-width="1.5"/>
+<line x1="90" y1="50" x2="90" y2="390" stroke="#374151" stroke-width="1.5"/>
+<line x1="90.0" y1="390" x2="90.0" y2="395" stroke="#374151" stroke-width="1.5"/>
+<text x="90.0" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="168.33333333333331" y1="390" x2="168.33333333333331" y2="395" stroke="#374151" stroke-width="1.5"/>
+<text x="168.33333333333331" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="246.66666666666666" y1="390" x2="246.66666666666666" y2="395" stroke="#374151" stroke-width="1.5"/>
+<text x="246.66666666666666" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="325.0" y1="390" x2="325.0" y2="395" stroke="#374151" stroke-width="1.5"/>
+<text x="325.0" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">12</text>
+<line x1="403.3333333333333" y1="390" x2="403.3333333333333" y2="395" stroke="#374151" stroke-width="1.5"/>
+<text x="403.3333333333333" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">16</text>
+<line x1="481.6666666666667" y1="390" x2="481.6666666666667" y2="395" stroke="#374151" stroke-width="1.5"/>
+<text x="481.6666666666667" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">20</text>
+<line x1="560.0" y1="390" x2="560.0" y2="395" stroke="#374151" stroke-width="1.5"/>
+<text x="560.0" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">24</text>
+<line x1="85" y1="390" x2="90" y2="390" stroke="#374151" stroke-width="1.5"/>
+<text x="81" y="394" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">0%</text>
+<line x1="85" y1="305.0" x2="90" y2="305.0" stroke="#374151" stroke-width="1.5"/>
+<text x="81" y="309.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">25%</text>
+<line x1="85" y1="220.0" x2="90" y2="220.0" stroke="#374151" stroke-width="1.5"/>
+<text x="81" y="224.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">50%</text>
+<line x1="85" y1="135.0" x2="90" y2="135.0" stroke="#374151" stroke-width="1.5"/>
+<text x="81" y="139.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">75%</text>
+<line x1="85" y1="50.0" x2="90" y2="50.0" stroke="#374151" stroke-width="1.5"/>
+<text x="81" y="54.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937" text-anchor="end">100%</text>
+<line x1="90" y1="84.0" x2="560" y2="84.0" stroke="#374151" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="556" y="100.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="end">90%</text>
+<text x="325.0" y="432" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">New frames since the scene changed (15 frames = 1 s at 15 pulses/s)</text>
+<text transform="translate(32,220.0) rotate(-90)" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">Displayed fraction of the new scene</text>
+<polyline points="90.0,390.0 109.6,220.0 129.2,135.0 148.8,92.5 168.3,71.2 187.9,60.6 207.5,55.3 227.1,52.7 246.7,51.3 266.2,50.7 285.8,50.3 305.4,50.2 325.0,50.1 344.6,50.0 364.2,50.0 383.8,50.0 403.3,50.0 422.9,50.0 442.5,50.0 462.1,50.0 481.7,50.0 501.2,50.0 520.8,50.0 540.4,50.0 560.0,50.0" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<circle cx="109.6" cy="220.0" r="2.6" fill="#2563eb"/>
+<circle cx="129.2" cy="135.0" r="2.6" fill="#2563eb"/>
+<circle cx="148.8" cy="92.5" r="2.6" fill="#2563eb"/>
+<circle cx="168.3" cy="71.2" r="2.6" fill="#2563eb"/>
+<circle cx="187.9" cy="60.6" r="2.6" fill="#2563eb"/>
+<circle cx="207.5" cy="55.3" r="2.6" fill="#2563eb"/>
+<circle cx="227.1" cy="52.7" r="2.6" fill="#2563eb"/>
+<circle cx="246.7" cy="51.3" r="2.6" fill="#2563eb"/>
+<circle cx="266.2" cy="50.7" r="2.6" fill="#2563eb"/>
+<circle cx="285.8" cy="50.3" r="2.6" fill="#2563eb"/>
+<circle cx="305.4" cy="50.2" r="2.6" fill="#2563eb"/>
+<circle cx="325.0" cy="50.1" r="2.6" fill="#2563eb"/>
+<circle cx="344.6" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="364.2" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="383.8" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="403.3" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="422.9" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="442.5" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="462.1" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="481.7" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="501.2" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="520.8" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="540.4" cy="50.0" r="2.6" fill="#2563eb"/>
+<circle cx="560.0" cy="50.0" r="2.6" fill="#2563eb"/>
+<polyline points="90.0,390.0 109.6,305.0 129.2,241.2 148.8,193.4 168.3,157.6 187.9,130.7 207.5,110.5 227.1,95.4 246.7,84.0 266.2,75.5 285.8,69.1 305.4,64.4 325.0,60.8 344.6,58.1 364.2,56.1 383.8,54.5 403.3,53.4 422.9,52.6 442.5,51.9 462.1,51.4 481.7,51.1 501.2,50.8 520.8,50.6 540.4,50.5 560.0,50.3" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<circle cx="109.6" cy="305.0" r="2.6" fill="#d97706"/>
+<circle cx="129.2" cy="241.2" r="2.6" fill="#d97706"/>
+<circle cx="148.8" cy="193.4" r="2.6" fill="#d97706"/>
+<circle cx="168.3" cy="157.6" r="2.6" fill="#d97706"/>
+<circle cx="187.9" cy="130.7" r="2.6" fill="#d97706"/>
+<circle cx="207.5" cy="110.5" r="2.6" fill="#d97706"/>
+<circle cx="227.1" cy="95.4" r="2.6" fill="#d97706"/>
+<circle cx="246.7" cy="84.0" r="2.6" fill="#d97706"/>
+<circle cx="266.2" cy="75.5" r="2.6" fill="#d97706"/>
+<circle cx="285.8" cy="69.1" r="2.6" fill="#d97706"/>
+<circle cx="305.4" cy="64.4" r="2.6" fill="#d97706"/>
+<circle cx="325.0" cy="60.8" r="2.6" fill="#d97706"/>
+<circle cx="344.6" cy="58.1" r="2.6" fill="#d97706"/>
+<circle cx="364.2" cy="56.1" r="2.6" fill="#d97706"/>
+<circle cx="383.8" cy="54.5" r="2.6" fill="#d97706"/>
+<circle cx="403.3" cy="53.4" r="2.6" fill="#d97706"/>
+<circle cx="422.9" cy="52.6" r="2.6" fill="#d97706"/>
+<circle cx="442.5" cy="51.9" r="2.6" fill="#d97706"/>
+<circle cx="462.1" cy="51.4" r="2.6" fill="#d97706"/>
+<circle cx="481.7" cy="51.1" r="2.6" fill="#d97706"/>
+<circle cx="501.2" cy="50.8" r="2.6" fill="#d97706"/>
+<circle cx="520.8" cy="50.6" r="2.6" fill="#d97706"/>
+<circle cx="540.4" cy="50.5" r="2.6" fill="#d97706"/>
+<circle cx="560.0" cy="50.3" r="2.6" fill="#d97706"/>
+<polyline points="90.0,390.0 109.6,347.5 129.2,310.3 148.8,277.8 168.3,249.3 187.9,224.4 207.5,202.6 227.1,183.5 246.7,166.8 266.2,152.2 285.8,139.4 305.4,128.3 325.0,118.5 344.6,109.9 364.2,102.4 383.8,95.9 403.3,90.1 422.9,85.1 442.5,80.7 462.1,76.9 481.7,73.5 501.2,70.6 520.8,68.0 540.4,65.8 560.0,63.8" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<circle cx="109.6" cy="347.5" r="2.6" fill="#dc2626"/>
+<circle cx="129.2" cy="310.3" r="2.6" fill="#dc2626"/>
+<circle cx="148.8" cy="277.8" r="2.6" fill="#dc2626"/>
+<circle cx="168.3" cy="249.3" r="2.6" fill="#dc2626"/>
+<circle cx="187.9" cy="224.4" r="2.6" fill="#dc2626"/>
+<circle cx="207.5" cy="202.6" r="2.6" fill="#dc2626"/>
+<circle cx="227.1" cy="183.5" r="2.6" fill="#dc2626"/>
+<circle cx="246.7" cy="166.8" r="2.6" fill="#dc2626"/>
+<circle cx="266.2" cy="152.2" r="2.6" fill="#dc2626"/>
+<circle cx="285.8" cy="139.4" r="2.6" fill="#dc2626"/>
+<circle cx="305.4" cy="128.3" r="2.6" fill="#dc2626"/>
+<circle cx="325.0" cy="118.5" r="2.6" fill="#dc2626"/>
+<circle cx="344.6" cy="109.9" r="2.6" fill="#dc2626"/>
+<circle cx="364.2" cy="102.4" r="2.6" fill="#dc2626"/>
+<circle cx="383.8" cy="95.9" r="2.6" fill="#dc2626"/>
+<circle cx="403.3" cy="90.1" r="2.6" fill="#dc2626"/>
+<circle cx="422.9" cy="85.1" r="2.6" fill="#dc2626"/>
+<circle cx="442.5" cy="80.7" r="2.6" fill="#dc2626"/>
+<circle cx="462.1" cy="76.9" r="2.6" fill="#dc2626"/>
+<circle cx="481.7" cy="73.5" r="2.6" fill="#dc2626"/>
+<circle cx="501.2" cy="70.6" r="2.6" fill="#dc2626"/>
+<circle cx="520.8" cy="68.0" r="2.6" fill="#dc2626"/>
+<circle cx="540.4" cy="65.8" r="2.6" fill="#dc2626"/>
+<circle cx="560.0" cy="63.8" r="2.6" fill="#dc2626"/>
+<text x="325.0" y="32" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2937" text-anchor="middle">Lag: response to a sudden change (e.g., catheter moves)</text>
+<text x="600" y="60" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2937">Weight α on the new frame</text>
+<text x="600" y="90" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2937">α</text>
+<text x="646" y="90" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2937">Noise SD</text>
+<text x="716" y="90" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2937">Frames</text>
+<text x="776" y="90" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2937">To 90%</text>
+<line x1="566" y1="119" x2="592" y2="119" stroke="#2563eb" stroke-width="3"/>
+<text x="600" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">0.5</text>
+<text x="646" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">0.58</text>
+<text x="716" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">≈ 3</text>
+<text x="776" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">4 frames</text>
+<line x1="566" y1="153" x2="592" y2="153" stroke="#d97706" stroke-width="3"/>
+<text x="600" y="158" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">0.25</text>
+<text x="646" y="158" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">0.38</text>
+<text x="716" y="158" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">≈ 7</text>
+<text x="776" y="158" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">9 frames</text>
+<line x1="566" y1="187" x2="592" y2="187" stroke="#dc2626" stroke-width="3"/>
+<text x="600" y="192" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">0.125</text>
+<text x="646" y="192" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">0.26</text>
+<text x="716" y="192" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">≈ 15</text>
+<text x="776" y="192" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">18 frames</text>
+<text x="566" y="240" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">Noise SD is relative to one unfiltered</text>
+<text x="566" y="259" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">frame; "Frames" is the number of</text>
+<text x="566" y="278" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">equally weighted frames giving the</text>
+<text x="566" y="297" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">same noise. Stronger filtering</text>
+<text x="566" y="316" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">(smaller α) lowers noise but smears</text>
+<text x="566" y="335" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">anything that moves.</text>
+<text x="566" y="354" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937"></text>
+<text x="566" y="373" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">Output = α × new frame +</text>
+<text x="566" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2937">(1 − α) × previous output</text>
+</svg>

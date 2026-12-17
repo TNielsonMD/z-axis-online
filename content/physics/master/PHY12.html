@@ -1,0 +1,233 @@
+<section><h2 id="s7-5">7.5 Radiation Detectors</h2>
+<p>This chapter covers the tools of everyday radiation safety: the badges staff wear, the meters that survey rooms and find contamination, time, distance, shielding and ALARA, and the organizations that advise, regulate and accredit. Dose limits are in Chapter 11; surveys, spills, authorized users and medical events in Chapter 13. The exam asks which instrument fits which job, where the badge goes, inverse-square arithmetic, and who advises versus who enforces.</p>
+
+<section><h3 id="s7-5-1">7.5.1 Personnel Dosimeters</h3>
+<p>A personnel dosimeter records a worker's dose over a wear period, usually a month for fluoroscopy and interventional staff, and its reading is the legal dose record. Badges report dose at three tissue depths: deep dose at 1 cm, Hp(10), used for effective dose; lens dose at 0.3 cm, Hp(3); and shallow dose at 0.007 cm, Hp(0.07), for skin and extremities (<a class="xref" href="#ref-1">1</a>).</p>
+<p>The NRC requires monitoring of adults likely to exceed 10% of any annual limit (for example 5 mSv effective dose), and of minors and declared pregnant workers likely to exceed 1 mSv (<a class="xref" href="#ref-1">1</a>). Workers whose annual dose exceeds 1 mSv receive a written annual report (<a class="xref" href="#ref-2">2</a>). A <strong>control badge</strong>, kept away from radiation, travels with each batch, and its reading is subtracted from every worker's.</p>
+<h4 id="s7-5-1-tld">7.5.1.1 Thermoluminescent dosimeters (TLDs)</h4>
+<p>A TLD is a small lithium fluoride crystal doped with magnesium and titanium (LiF:Mg,Ti). Radiation lifts electrons into the conduction band, and some fall into traps in the band gap. In the reader the crystal is heated; the electrons escape, recombine at luminescence centers and emit light measured by a photomultiplier tube (<a class="xref" href="#x-phy12-d1">Figure 12.1</a>). The light-versus-temperature plot is the <strong>glow curve</strong>; its area is proportional to dose.</p>
+<p>LiF's effective atomic number (about 8.2) is close to soft tissue, so its response hardly changes with photon energy, and its small chips make it the usual <strong>ring dosimeter</strong>. Drawbacks: heating empties the traps, so a TLD is read only once; some signal fades over weeks; and many systems cannot report below about 0.1 mSv (<a class="xref" href="#ref-3">3</a>).</p>
+<figure class="fig" id="x-phy12-d1"><img src="/physics/img/PHY12-d1.svg" width="860" height="470" alt="Energy band diagrams of a luminescent dosimeter showing electrons trapped in the band gap during exposure and released by heat or light during readout, giving blue light"><figcaption><b class="cap-label">Figure 12.1.</b> <span class="cap-p"><strong>How TLD and OSL badges store dose.</strong> Radiation lifts electrons that are caught in traps in proportion to dose. In the reader, heat (TLD) or green light (OSL) frees them, and the light they give on recombining is counted. Heating empties every trap; a short light pulse empties only a few, so an OSL badge can be read again.</span></figcaption></figure>
+<h4 id="s7-5-1-osl">7.5.1.2 Optically stimulated luminescent (OSL) dosimeters</h4>
+<p>The OSL badge is the standard whole-body dosimeter in U.S. hospitals. Its detector, carbon-doped aluminum oxide (Al<sub>2</sub>O<sub>3</sub>:C), stores charge like a TLD but is read with green light and emits blue light. A brief stimulation frees only a small fraction of the trapped charge, so the badge can be re-read to confirm a high result. One commercial system reports photon doses from 0.01 mSv to 10 Sv, about ten times more sensitive than many TLD systems (<a class="xref" href="#ref-3">3</a>).</p>
+<p>Al<sub>2</sub>O<sub>3</sub> has a higher effective atomic number (about 11) than tissue, so it over-responds to low-energy photons. Small filters over parts of the element correct this: comparing readings behind each filter tells the processor the beam energy and separates deep from shallow dose (<a class="xref" href="#x-phy12-t1">Table 12.1</a>).</p>
+<figure class="tbl" id="x-phy12-t1"><figcaption><b class="cap-label">Table 12.1.</b> <span class="cap-title">Personnel dosimeters compared</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Type</th><th>Readout</th><th>Strengths</th><th>Weaknesses</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Film (historical)</td><td>Film darkening</td><td>Permanent record</td><td>Heat and light fog; low-energy over-response</td><td>Largely retired</td></tr>
+<tr><td>TLD (LiF)</td><td>Heat → light</td><td>Tissue-equivalent; tiny</td><td>Read once; fading</td><td>Ring badge</td></tr>
+<tr><td>OSL (Al<sub>2</sub>O<sub>3</sub>:C)</td><td>Green light → blue light</td><td>0.01 mSv sensitivity; re-readable</td><td>Needs energy filters</td><td>Collar and waist badges</td></tr>
+<tr><td>Direct ion storage</td><td>Charge lost from a floating gate</td><td>Read on demand</td><td>Not real time</td><td>Self-read badges</td></tr>
+<tr><td>Electronic</td><td>Silicon diode, live display</td><td>Instant feedback; alarms</td><td>May under-read pulsed beams</td><td>IR and cardiology feedback</td></tr>
+</tbody></table></div>
+</figure>
+<h4 id="s7-5-1-dis">7.5.1.3 Direct-ion storage dosimeters</h4>
+<p>A direct-ion storage (DIS) dosimeter is a tiny ion chamber over a transistor whose floating gate holds a charge. Ions made by radiation discharge the gate in proportion to dose, and the charge can be read without erasing it, by docking or wireless upload, whenever the wearer wants (<a class="xref" href="#ref-4">4</a>).</p>
+<h4 id="s7-5-1-realtime">7.5.1.4 Real-time dosimeters</h4>
+<p>Electronic dosimeters use a silicon diode and display dose and dose rate live; some send every operator's dose rate to a screen in the room. They are excellent feedback tools, but may under-respond to short fluoroscopy pulses and are often not the dose of record.</p>
+<h4 id="s7-5-1-wear">7.5.1.5 Applications: appropriate use and wearing</h4>
+<p>Badge position decides what is measured (<a class="xref" href="#x-phy12-d2">Figure 12.2</a>). With one badge and an apron, wear it <strong>at the collar, outside the apron and thyroid shield</strong>. It then approximates lens and thyroid dose and is the badge most likely to reveal a problem. A single badge under the apron misses the head and neck and can underestimate effective dose many times over (<a class="xref" href="#ref-5">5</a>).</p>
+<p>A second badge goes at the waist under the apron, and a formula combines the two. The NRC accepts the CRCPD (Webster) formula, EDE = 1.5 H<sub>W</sub> + 0.04 H<sub>N</sub>, where H<sub>W</sub> is the waist reading and H<sub>N</sub> the collar reading; NCRP Report 122 uses E ≈ 0.5 H<sub>W</sub> + 0.025 H<sub>N</sub> (<a class="xref" href="#ref-5">5</a>, <a class="xref" href="#ref-39">39</a>).</p>
+<p><strong>Worked example.</strong> An interventionalist's monthly readings are 10 mSv at the collar and 0.2 mSv at the waist. EDE = 1.5 × 0.2 + 0.04 × 10 = 0.3 + 0.4 = 0.7 mSv. Calling the collar reading "effective dose" would overstate it about 14-fold. With a collar badge alone, the CRCPD method accepted by the NRC reports the collar reading itself as EDE, or, once that reading exceeds 25% of the annual limit, 0.3 × the collar dose (here 3 mSv, still conservative) (<a class="xref" href="#ref-39">39</a>).</p>
+<p>A ring badge goes under the glove on the hand nearest the beam or the syringe, chip facing the source. A declared pregnant worker wears a fetal badge at the waist under the apron, usually exchanged monthly (limits in Chapter 11). Never share a badge, wear it during your own medical imaging, or leave it on an apron in the room.</p>
+<figure class="fig" id="x-phy12-d2"><img src="/physics/img/PHY12-d2.svg" width="860" height="460" alt="Left, a figure in a lead apron with collar badge outside the thyroid shield, waist badge under the apron, ring badge and lead glasses; right, side view of an under-table x-ray tube showing larger scatter contours below the table than above"><figcaption><b class="cap-label">Figure 12.2.</b> <span class="cap-p"><strong>Badge placement and the scatter field.</strong> Left: collar badge outside the apron and thyroid shield, waist badge under the apron, ring on the hand nearest the beam. Right: scatter is strongest where the beam enters the patient, so with an under-table tube the highest dose is below the table. In a lateral projection, stand on the detector side.</span></figcaption></figure>
+<h4 id="s7-5-1-limits">7.5.1.6 Limitations and challenges in use</h4>
+<p>The commonest failure is human: badges not worn, worn under the apron instead of outside it, swapped, or left in the room. Poor compliance makes recorded doses falsely low and hides poor technique. A badge also measures only one spot in a very non-uniform scatter field, depends somewhat on energy and angle, and reports weeks after the exposure. A collar badge overestimates lens dose when leaded glasses are worn, and it should be clipped on the side of the body facing the patient and tube, where the head receives most scatter. When lens dose approaches its limit, a dedicated dosimeter at the eyes is better. High readings should trigger an investigation.</p>
+</section>
+
+<section><h3 id="s7-5-2">7.5.2 Area Monitors</h3>
+<p>Area monitors measure radiation at a place rather than on a person.</p>
+<h4 id="s7-5-2-dosimeters">7.5.2.1 Dosimeters</h4>
+<p>OSL or TLD badges posted in control booths, corridors, hot labs and PET uptake rooms confirm that shielding works and that occupied areas meet the design goals in 7.6.4. Alarming electronic monitors guard places where rates change quickly, such as cyclotron vaults.</p>
+<h4 id="s7-5-2-gas">Gas-filled detectors</h4>
+<p>Ion chambers and Geiger–Müller (GM) counters are gas-filled tubes with a voltage across them. Radiation ionizes the gas, spending about 34 eV per ion pair in air, and the ions drift to the electrodes. The voltage sets the gas multiplication (<a class="xref" href="#x-phy12-d3">Figure 12.3</a>).</p>
+<figure class="fig" id="x-phy12-d3"><img src="/physics/img/PHY12-d3.svg" width="860" height="512" alt="Curve of collected ion pairs against applied voltage for alpha and beta particles, with recombination, ionization chamber, proportional, limited proportional, Geiger-Müller and discharge regions and the instruments that use each"><figcaption><b class="cap-label">Figure 12.3.</b> <span class="cap-p"><strong>The gas-detector response curve.</strong> On the ionization-chamber plateau every primary ion is collected with no gain, so signal tracks energy deposited. In the proportional region the signal is multiplied but stays proportional. In the Geiger–Müller region each event triggers an avalanche along the whole wire, giving identical pulses.</span></figcaption></figure>
+<h4 id="s7-5-2-ion">7.5.2.2 Ion chambers</h4>
+<p>An ion chamber collects all primary ions without multiplication. The current is tiny but proportional to the rate of energy deposition, so it reads exposure or air kerma rate accurately and nearly independent of photon energy. It is the instrument for <strong>measuring</strong> dose rate: at 1 m from a therapy patient before release, at a package surface, around a fluoroscope, behind a new wall. Its weakness is low sensitivity; it cannot find a small spill. The dose calibrator (Chapter 40) and the physicist's x-ray and CT chambers work the same way.</p>
+<h4 id="s7-5-2-gm">7.5.2.3 Geiger–Müller (GM) counters</h4>
+<p>In a GM tube one ionizing event sets off an avalanche along the whole anode wire, so every event gives the same large pulse: very sensitive, but with no energy information and no way to identify a radionuclide. After each discharge comes a <strong>dead time</strong> (tens to a few hundred microseconds) when the tube cannot respond, so a GM meter reads low in strong fields and can even paralyze and read near zero beside a large source.</p>
+<p>The thin-window <strong>pancake probe</strong> is the standard tool for finding contamination on benches, hands and shoes. It detects energetic betas well (roughly 15–40% efficiency for phosphorus-32, a pure beta emitter) but gamma rays at under 1% (<a class="xref" href="#ref-6">6</a>). Survey meters are calibrated before first use, annually and after repair (<a class="xref" href="#ref-7">7</a>).</p>
+<p class="callout"><strong>Exam point.</strong> To <em>find</em> a spill or check hands, use a GM meter with a pancake probe. To <em>measure</em> exposure or dose rate (patient release, package surface, room survey), use an ion chamber. A GM meter can read falsely low in a very high field because of dead time.</p>
+<h4 id="s7-5-2-scint">7.5.2.4 Scintillators</h4>
+<p>A scintillator turns absorbed energy into light, which a photomultiplier converts into a pulse proportional to the energy deposited. Thallium-doped sodium iodide, NaI(Tl), is dense and contains iodine (Z = 53), so it stops gamma rays far better than gas. A NaI probe is therefore much more sensitive to photons than a GM tube, and its pulse heights can identify a radionuclide. Thin NaI probes are the right choice for iodine-125 seeds, which a pancake probe barely sees (<a class="xref" href="#ref-6">6</a>). NaI "micro-R" meters measure rates near background; the same crystal serves the well counter and thyroid probe (Chapter 40). Large plastic scintillators at loading docks catch radioactive trash, such as diapers from iodine-131 patients (<a class="xref" href="#x-phy12-t2">Table 12.2</a>).</p>
+<figure class="tbl" id="x-phy12-t2"><figcaption><b class="cap-label">Table 12.2.</b> <span class="cap-title">Choosing a survey instrument</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Instrument</th><th>Sensitivity</th><th>Energy information</th><th>Best job</th><th>Pitfall</th></tr></thead>
+<tbody>
+<tr><td>Ion chamber</td><td>Low</td><td>No, but flat response</td><td>Measuring exposure or dose rate</td><td>Misses low-level contamination</td></tr>
+<tr><td>GM, pancake probe</td><td>Very high for betas; poor for gammas</td><td>None</td><td>Finding contamination</td><td>Dead time in high fields</td></tr>
+<tr><td>NaI(Tl) probe</td><td>Very high for gammas</td><td>Yes</td><td>I-125, nuclide identification, very low rates</td><td>Fragile, temperature-sensitive</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+</section>
+
+<section><h2 id="s7-6">7.6 Principles of Radiation Protection</h2>
+<p>Time, distance and shielding control external dose; contamination control keeps material off and out of people; ALARA and justification decide how much exposure is acceptable at all.</p>
+<section><h3 id="s7-6-1">7.6.1 Time</h3>
+<p>Dose equals dose rate times time. In fluoroscopy, tap the pedal rather than hold it, use last-image hold, and save a fluoroscopy loop instead of acquiring a run when it suffices. Halving the pulse rate (15 to 7.5 per second) roughly halves dose rate at a fixed dose per pulse. In PET, an apron does little against the injected patient, so time at the bedside (together with distance) is what the technologist controls.</p>
+</section>
+<section><h3 id="s7-6-2">7.6.2 Distance</h3>
+<p>For a point source, D<sub>2</sub> = D<sub>1</sub> × (d<sub>1</sub>/d<sub>2</sub>)<sup>2</sup>: double the distance, a quarter of the dose; triple it, a ninth. A meter or more away, patient scatter behaves roughly like a point source.</p>
+<p><strong>Worked example.</strong> The patient's entrance air kerma rate is 20 mGy/min with a 20 × 20 cm field. Scatter at 1 m and 90° is about 0.1% of entrance kerma, so the operator receives 0.02 mGy/min, or 1.2 mGy/h. At 0.5 m that becomes 4.8 mGy/h; at 2 m, 0.3 mGy/h (<a class="xref" href="#ref-8">8</a>).</p>
+<p>Scatter comes mainly from where the beam enters the patient (<a class="xref" href="#x-phy12-d2">Figure 12.2</a>): below the table for an under-table tube, and on the tube side in a lateral view. In nuclear medicine, tongs that move fingers from 1 cm to 10 cm from a vial cut dose 100-fold.</p>
+<p class="callout"><strong>Exam point.</strong> Inverse square: 1 m → 2 m cuts dose rate to 1/4; 1 m → 3 m, to 1/9; 2 m → 1 m raises it 4-fold. Scatter is greatest on the beam-entrance (tube) side.</p>
+</section>
+<section><h3 id="s7-6-3">7.6.3 Shielding (Personal)</h3>
+<p>Aprons come in 0.25, 0.35 and 0.5 mm lead equivalence. A 0.25 mm apron removes about 90% of typical fluoroscopic scatter and a 0.5 mm apron about 97%, less at higher kVp (<a class="xref" href="#ref-9">9</a>). Weight causes back injury, so many interventionalists wear 0.35 mm front and 0.25 mm back, or overlapping 0.25 mm wrap-arounds. Lead-free aprons with the same label may transmit more at high kVp. Aprons are commonly checked yearly for cracks under fluoroscopy or CT.</p>
+<p>A thyroid shield at least halves the wearer's effective dose (<a class="xref" href="#ref-5">5</a>). Leaded glasses (typically 0.75 mm lead-equivalent) cut lens dose about 8–10 times on a phantom facing the source, but much less when the head turns and scatter enters from the side (<a class="xref" href="#ref-10">10</a>). In a second phantom study, a disposable shielding drape on the patient or leaded glasses each gave reductions somewhere between 5- and 25-fold depending on geometry; the biggest savings came from using both together or from a ceiling-mounted shield (<a class="xref" href="#ref-11">11</a>).</p>
+<p>Aprons are built for diagnostic x-rays. Lead's half-value layer (HVL) is about 0.25 mm at 140 keV (Tc-99m) and about 4 mm at 511 keV (narrow beam, from NIST attenuation data, <a class="xref" href="#ref-12">12</a>). <strong>Worked example:</strong> a 0.5 mm apron is 2 HVLs at 140 keV and transmits 2<sup>−2</sup> = 25%; at 511 keV it is 0.13 HVL and transmits 2<sup>−0.13</sup> ≈ 91%. PET staff rely instead on tungsten syringe shields, L-block benches, automated dispensing, distance and time.</p>
+<h4 id="s7-6-3-patient">Shielding the patient</h4>
+<p>Routine gonadal and fetal shielding is no longer recommended in radiography (AAPM 2019; NCRP Statement 13, 2021): the benefit is negligible, and a shield can hide anatomy or, over the automatic exposure control sensor, raise dose (<a class="xref" href="#ref-13">13</a>, <a class="xref" href="#ref-14">14</a>). Some state rules still mention shields. For CT, AAPM advises against routine bismuth breast shields; lowering tube current or organ-based modulation saves similar dose without artifacts (<a class="xref" href="#ref-15">15</a>).</p>
+</section>
+<section><h3 id="s7-6-4">7.6.4 Shielding (Structural)</h3>
+<p>A qualified medical physicist designs room shielding, usually by NCRP Report 147 for x-ray rooms and AAPM Task Group 108 for PET (<a class="xref" href="#ref-8">8</a>, <a class="xref" href="#ref-16">16</a>). A <strong>primary barrier</strong> is hit by the useful beam; a <strong>secondary barrier</strong> stops scatter and leakage only. Fluoroscopy, CT and mammography rooms need only secondary barriers because the receptor stops the primary beam. The calculation uses workload, use factor, occupancy factor (T) and distance.</p>
+<h4 id="s7-6-4-1">7.6.4.1 Uncontrolled vs. controlled areas</h4>
+<p>In NCRP 147, a <strong>controlled area</strong> has limited access and trained, monitored occupants; its design goal is 0.1 mGy air kerma per week (5 mGy a year). <strong>Uncontrolled</strong> areas (offices, waiting rooms, corridors) have a goal of 0.02 mGy per week (1 mGy a year), matching the public limit (<a class="xref" href="#ref-8">8</a>). T ranges from 1 (offices, control rooms) through 1/5 (corridors) to 1/40 (stairways). NRC rules use different terms, restricted and unrestricted areas (<a class="xref" href="#ref-1">1</a>).</p>
+<p><strong>Worked example.</strong> Unshielded kerma behind a wall would be 0.4 mGy per week. For an office (uncontrolled, T = 1) the barrier must transmit at most 0.02/(1 × 0.4) = 0.05; for a corridor (T = 1/5), 0.02/(0.2 × 0.4) = 0.25.</p>
+</section>
+<section><h3 id="s7-6-5">7.6.5 Contamination Control</h3>
+<p>External exposure stops when you walk away. Contamination travels with you, and material swallowed, inhaled or absorbed irradiates tissue from inside, where no shield helps. So the aim is containment: gloves and lab coats, absorbent pads and trays, labeled shielded containers, no eating or drinking where radionuclides are used, volatile iodine-131 in a fume hood, xenon-133 in negative-pressure rooms. Workers check hands and shoes with a pancake probe before leaving. Iodine-131 therapy rooms are covered beforehand and surveyed afterward. Wipe tests, survey schedules and spills are in Chapter 13.</p>
+</section>
+<section><h3 id="s7-6-6">7.6.6 As Low as Reasonably Achievable (ALARA)</h3>
+<p>ALARA means making every reasonable effort to keep exposures as far below the limits as is practical, weighing purpose, technology, cost and benefit. Being under the limit is not the goal. NRC licensees must use procedures and engineering controls to keep doses ALARA and review their program at least annually (<a class="xref" href="#ref-1">1</a>). Programs set investigation levels, commonly about 10% and 30% of an annual limit; exceeding one prompts review of practice, not punishment.</p>
+<p>Examples: tight collimation, the lowest acceptable pulse rate, detector close to the patient, hands out of the beam, size-based CT protocols, shielded syringe preparation. For patients the same idea is <strong>optimization</strong>, with diagnostic reference levels as its tool (Chapter 11).</p>
+<p><strong>2026 update.</strong> A July 2026 NRC proposal would remove ALARA and the 0.02 mSv-in-any-hour unrestricted-area limit from Part 20 while keeping the 50 mSv and 1 mSv annual limits and the linear no-threshold model (<a class="xref" href="#ref-17">17</a>). No final rule had been published by December 2026, so ALARA remains required.</p>
+</section>
+<section><h3 id="s7-6-7">7.6.7 Procedure Appropriateness (Justification)</h3>
+<p>ICRP's first principle, <strong>justification</strong>, requires that an exposure do more good than harm (<a class="xref" href="#ref-18">18</a>). In medicine it works at three levels: radiology as a whole, a procedure for a stated clinical question, and the examination for this patient; the last is the radiologist's daily task. Dose limits never apply to patients.</p>
+<p>The ACR Appropriateness Criteria rate examinations for each clinical scenario from 1 to 9: 7–9 usually appropriate, 4–6 may be appropriate, 1–3 usually not appropriate. Each also carries a relative radiation level of 0 to 5 symbols; for adults, 0 means no ionizing radiation, then below 0.1, 0.1–1, 1–10, 10–30 and 30–100 mSv (<a class="xref" href="#ref-19">19</a>). To apply them, match the clinical question to a scenario, choose among usually appropriate studies, prefer the lower radiation level when performance is similar, and adjust for pregnancy, age and prior imaging. Medicare's mandate to consult appropriate use criteria before advanced imaging was paused and its regulations rescinded from January 2024 (<a class="xref" href="#ref-20">20</a>).</p>
+</section>
+</section>
+
+<section><h2 id="s7-7">7.7 Advisory Bodies</h2>
+<p>Advisory bodies recommend; they cannot license, inspect or fine. Their advice binds only when regulators or accreditors adopt it (<a class="xref" href="#x-phy12-d4">Figure 12.4</a>).</p>
+<section><h3 id="s7-7-1">7.7.1 International Commission on Radiological Protection (ICRP)</h3>
+<p>The ICRP (1928) sets the international protection system: justification, optimization and dose limitation, tissue weighting factors and recommended limits, currently Publication 103 (2007). In 2011 it cut its occupational lens recommendation to 20 mSv a year averaged over 5 years, with no single year above 50 mSv (<a class="xref" href="#ref-18">18</a>, <a class="xref" href="#ref-21">21</a>). The NRC has not adopted it; the U.S. regulatory lens limit is still 150 mSv (Chapter 11).</p>
+</section>
+<section><h3 id="s7-7-2">7.7.2 National Council on Radiation Protection and Measurements (NCRP)</h3>
+<p>The U.S. NCRP (1929, chartered by Congress in 1964) issues reports such as 116 (limits), 147 (shielding), 160 and 184 (population dose), 168 (fluoroscopy) and 180 (protection guidance) (<a class="xref" href="#ref-22">22</a>).</p>
+</section>
+<section><h3 id="s7-7-3">7.7.3 Conference of Radiation Control Program Directors (CRCPD)</h3>
+<p>CRCPD is the association of state radiation programs. Its Suggested State Regulations for Control of Radiation (SSRCR) are model rules states adopt, including Part F for diagnostic x-ray (<a class="xref" href="#ref-23">23</a>).</p>
+</section>
+<section><h3 id="s7-7-4">7.7.4 International Atomic Energy Agency (IAEA)</h3>
+<p>The IAEA (1957), an intergovernmental agency in the United Nations family, turns ICRP advice into the International Basic Safety Standards (GSR Part 3, 2014) that many countries enact, including the 20 mSv lens limit (<a class="xref" href="#ref-24">24</a>).</p>
+</section>
+<section><h3 id="s7-7-5">7.7.5 American College of Radiology (ACR)</h3>
+<p>The ACR, a professional society, writes practice parameters and the Appropriateness Criteria, runs the Dose Index Registry, and accredits CT, MRI, nuclear medicine, PET, ultrasound and breast imaging (it is an FDA-approved MQSA accrediting body). Its parameters are not law, but since 2012 Medicare pays for outpatient advanced imaging (CT, MRI, nuclear medicine, PET) under the physician fee schedule only at sites accredited by a CMS-approved body such as the ACR.</p>
+</section>
+<section><h3 id="s7-7-6">7.7.6 National Electrical Manufacturers Association (NEMA) (Medical Imaging and Technology Alliance or MITA)</h3>
+<p>MITA, NEMA's imaging division, publishes DICOM, the NU performance standards for gamma cameras and PET, XR-25 (CT Dose Check) and XR-29. Since 2016 Medicare pays less for CT on scanners lacking XR-29 features: dose structured reports, Dose Check, automatic exposure control and reference protocols (<a class="xref" href="#ref-25">25</a>).</p>
+</section>
+<section><h3 id="s7-7-7">7.7.7 International Commission on Radiation Units</h3>
+<p>The International Commission on Radiation Units and Measurements (ICRU, 1925) defines quantities and units: absorbed dose, kerma and the operational quantities badges report. Its Report 95 (2020) proposed new operational quantities not yet in U.S. rules (<a class="xref" href="#ref-26">26</a>).</p>
+</section>
+</section>
+
+<section><h2 id="s7-8">7.8 Regulatory Agencies</h2>
+<p>Regulators enforce rules through licenses, registrations, inspections and penalties. Which applies depends on the source: radioactive material, machine, drug, shipment, workplace or research subject (<a class="xref" href="#x-phy12-d4">Figure 12.4</a>).</p>
+<figure class="fig" id="x-phy12-d4"><img src="/physics/img/PHY12-d4.svg" width="860" height="520" alt="Three-tier diagram with advisory bodies at the top, regulators in the middle and accreditors and payers at the bottom"><figcaption><b class="cap-label">Figure 12.4.</b> <span class="cap-p"><strong>Who recommends, who regulates, who accredits.</strong> Advisory bodies (top) have no legal force until adopted. Regulators (middle) divide the field by source. Accreditors and payers (bottom) set conditions for operating and billing.</span></figcaption></figure>
+<section><h3 id="s7-8-1">7.8.1 U.S. Nuclear Regulatory Commission and Agreement States</h3>
+<p>The NRC regulates byproduct, source and special nuclear material, and since 2005 accelerator-produced radionuclides such as fluorine-18. It does <strong>not</strong> regulate x-ray machines. States may take over this authority with compatible rules; Indiana became the 41st Agreement State on 30 September 2026 (<a class="xref" href="#ref-27">27</a>).</p>
+<h4 id="s7-8-1-1">7.8.1.1 10 CFR Parts 19, 20, 30, 32, 35, 110</h4>
+<p>NRC rules are in Title 10 of the Code of Federal Regulations (<a class="xref" href="#x-phy12-t3">Table 12.3</a>). Part 19 requires posting NRC Form 3, training workers likely to exceed 1 mSv a year, and dose reports (<a class="xref" href="#ref-2">2</a>). A July 2026 Part 35 proposal (not final by December 2026) would, among other changes, allow decay-in-storage for half-lives up to 275 days (<a class="xref" href="#ref-28">28</a>).</p>
+<figure class="tbl" id="x-phy12-t3"><figcaption><b class="cap-label">Table 12.3.</b> <span class="cap-title">NRC rules a radiology department meets</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>10 CFR Part</th><th>Subject</th><th>In practice</th></tr></thead>
+<tbody>
+<tr><td>19</td><td>Notices and reports to workers</td><td>Postings, training, dose reports</td></tr>
+<tr><td>20</td><td>Standards for protection against radiation</td><td>Limits, monitoring, posting, ALARA, package receipt</td></tr>
+<tr><td>30</td><td>General rules for byproduct material licenses</td><td>Licensing, incident reports</td></tr>
+<tr><td>32</td><td>Licenses to manufacture or transfer byproduct products</td><td>Radiopharmacies, kit makers</td></tr>
+<tr><td>35</td><td>Medical use of byproduct material</td><td>Authorized users, written directives, patient release, medical events</td></tr>
+<tr><td>37</td><td>Security of category 1 and 2 quantities</td><td>Blood irradiators</td></tr>
+<tr><td>71</td><td>Packaging and transportation</td><td>Package standards</td></tr>
+<tr><td>110</td><td>Export and import</td><td>Cross-border source shipments</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Part titles from the eCFR (<a class="xref" href="#ref-29">29</a>).</p></div>
+</figure>
+<h4 id="s7-8-1-2">7.8.1.2 The Joint Commission (TJC)</h4>
+<p>TJC is a private accreditor; CMS accepts its accreditation as meeting Medicare conditions ("deemed status"). Its imaging standards require CT dose indices recorded for every scan, review of doses above protocol expectations, annual physicist evaluation of CT, MRI, nuclear medicine and PET equipment, and staff dose monitoring (<a class="xref" href="#ref-30">30</a>). Its fluoroscopy sentinel event is now defined by permanent tissue injury, replacing the older 15 Gy skin-dose threshold (Chapter 11).</p>
+<h4 id="s7-8-1-3">7.8.1.3 Guidance Documents (NUREG 1556, Vols. 9 &amp; 11)</h4>
+<p>NUREG-1556 Volume 9 (Revision 3, 2019) guides medical use licenses, with model procedures for surveys, spills, dose calibrators and patient release (<a class="xref" href="#ref-6">6</a>). Volume 11 (Revision 1, 2017) covers broad-scope licenses, where a large center's radiation safety committee approves users internally (<a class="xref" href="#ref-31">31</a>). Both are guidance, not rules.</p>
+<h4 id="s7-8-1-4">7.8.1.4 Regulatory Guides</h4>
+<p>Regulatory Guides describe acceptable methods, for example RG 8.13 (prenatal exposure instruction), RG 8.36 (embryo/fetus dose), RG 8.39 (patient release; a revision was drafted in 2026) and RG 8.40 (effective dose equivalent methods) (<a class="xref" href="#ref-32">32</a>).</p>
+</section>
+<section><h3 id="s7-8-2">7.8.2 States: For Machine-Produced Sources</h3>
+<p>No federal agency licenses x-ray use. Every state registers radiography, fluoroscopy and CT units, reviews shielding plans, inspects equipment and usually credentials operators.</p>
+<h4 id="s7-8-2-1">7.8.2.1 Suggested State Regulations</h4>
+<p>Most state x-ray rules derive from the CRCPD SSRCR, so they are similar, but details vary by state (<a class="xref" href="#ref-23">23</a>).</p>
+</section>
+<section><h3 id="s7-8-3">7.8.3 U.S. Food and Drug Administration (FDA)</h3>
+<p>The FDA regulates x-ray equipment <strong>manufacturers</strong> through 21 CFR 1020, including fluoroscopic air kerma rate limits of 88 mGy/min normally and 176 mGy/min in high-level mode (<a class="xref" href="#ref-33">33</a>). It also certifies mammography facilities under MQSA (21 CFR 900), approves radiopharmaceuticals as drugs, and oversees Radioactive Drug Research Committees for basic research (21 CFR 361.1) (<a class="xref" href="#ref-34">34</a>, <a class="xref" href="#ref-35">35</a>).</p>
+</section>
+<section><h3 id="s7-8-4">7.8.4 U.S. Office of Human Research Protections (OHRP)</h3>
+<p>OHRP oversees the Common Rule (45 CFR 46) for federally funded research: institutional review boards must weigh research radiation, which gives the subject no direct benefit, and consent forms must explain it plainly (<a class="xref" href="#ref-36">36</a>).</p>
+</section>
+<section><h3 id="s7-8-5">7.8.5 U.S. Department of Transportation (DOT)</h3>
+<p>DOT regulates shipping (49 CFR 171–180) alongside NRC Part 71. Labels depend on surface dose rate and the <strong>transport index</strong> (TI), the maximum dose rate at 1 m in mrem/h (<a class="xref" href="#ref-37">37</a>): White-I (surface ≤ 0.005 mSv/h, TI 0), Yellow-II (≤ 0.5 mSv/h, TI ≤ 1), Yellow-III (≤ 2 mSv/h, TI ≤ 10). Both criteria are checked and the higher category applies: a package reading 0.3 mSv/h at the surface (Yellow-II range) but 3 mrem/h at 1 m (TI 3) is Yellow-III.</p>
+</section>
+<section><h3 id="s7-8-6">7.8.6 U.S. Department of Labor (OSHA)</h3>
+<p>OSHA's 29 CFR 1910.1096 covers sources not regulated by the NRC or states and still lists pre-1991 quarterly limits, such as 12.5 mSv per quarter to the whole body (<a class="xref" href="#ref-38">38</a>).</p>
+</section>
+<section><h3 id="s7-8-7">7.8.7 International Electro-Technical Commission (IEC)</h3>
+<p>The IEC writes device standards that manufacturers follow and regulators cite: the 60601 series (60601-2-44 defines the CT dose display), 62494-1 (exposure index) and 61331 (protective aprons). Like NEMA, it advises.</p>
+</section>
+</section>
+
+<section><h2 id="phy12-key">Key Points</h2>
+<ul>
+<li>OSL (Al<sub>2</sub>O<sub>3</sub>:C, light readout, re-readable, 0.01 mSv) is the standard whole-body badge; TLD (LiF, heat readout, read once) is the usual ring badge.</li>
+<li>One badge: collar, outside apron and thyroid shield. Second badge: waist, under the apron (also the fetal badge).</li>
+<li>CRCPD two-badge formula: EDE = 1.5 H<sub>W</sub> + 0.04 H<sub>N</sub>; the raw collar reading overstates effective dose.</li>
+<li>Ion chamber: no gain, accurate dose rate, insensitive; use it to measure. GM: avalanche, very sensitive, no energy information, dead-time losses; use it to find contamination.</li>
+<li>NaI(Tl) is most sensitive to gamma rays and gives energy; use a thin NaI probe for I-125.</li>
+<li>Dose ∝ time; ∝ 1/distance²; transmission = 2<sup>−(thickness/HVL)</sup>.</li>
+<li>Scatter at 1 m ≈ 0.1% of entrance kerma (20 × 20 cm field), highest on the tube side.</li>
+<li>A 0.5 mm apron stops about 97% of fluoroscopic scatter, 75% of 140 keV photons and under 10% of 511 keV photons.</li>
+<li>NCRP 147 design goals: controlled 0.1 mGy/week; uncontrolled 0.02 mGy/week.</li>
+<li>ALARA remains an NRC requirement; the July 2026 proposal to remove it was not final by December 2026.</li>
+<li>ACR Appropriateness Criteria: 7–9 usually appropriate; relative radiation levels guide choice. Limits never apply to patients.</li>
+<li>Advisory: ICRP, NCRP, ICRU, IAEA, CRCPD, ACR, NEMA/MITA, IEC. Regulators: NRC and 41 Agreement States, states (x-ray), FDA, DOT, OSHA, OHRP. TJC accredits.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="phy12-refs">References</h2><ol>
+<li id="ref-1">U.S. Nuclear Regulatory Commission. 10 CFR Part 20, Standards for protection against radiation (§§ 20.1003, 20.1101, 20.1201, 20.1502). Electronic Code of Federal Regulations, current to December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20</li>
+<li id="ref-2">U.S. Nuclear Regulatory Commission. 10 CFR Part 19, Notices, instructions and reports to workers: inspection and investigations (§§ 19.11–19.13). https://www.ecfr.gov/current/title-10/chapter-I/part-19</li>
+<li id="ref-3">Landauer. Luxel+ optically stimulated luminescence dosimeter: specifications; and TLD dosimetry education pages. https://www.landauer.com/luxel</li>
+<li id="ref-4">Mirion Technologies. Dosimetry apparatus, systems, and methods (direct ion storage dosimeter). U.S. Patent 8,841,622, 2014. https://patents.google.com/patent/US8841622</li>
+<li id="ref-5">Strzelczyk J, Elder D. Monitoring occupational radiation doses in fluoroscopy applications. Council on Ionizing Radiation Measurements and Standards (CIRMS) meeting, October 2010. https://cirms.org/wp-content/uploads/cirms2010/medical/CIRMS2010_Med_Strzelczyk.pdf</li>
+<li id="ref-6">U.S. Nuclear Regulatory Commission. NUREG-1556, Vol. 9, Rev. 3: Consolidated guidance about materials licenses: program-specific guidance about medical use licenses. 2019 (Appendices K, N and R). https://www.nrc.gov/docs/ML1925/ML19256C219.pdf</li>
+<li id="ref-7">U.S. Nuclear Regulatory Commission. 10 CFR Part 35, Medical use of byproduct material (§ 35.61, calibration of survey instruments). https://www.ecfr.gov/current/title-10/chapter-I/part-35</li>
+<li id="ref-8">National Council on Radiation Protection and Measurements. NCRP Report No. 147: Structural shielding design for medical x-ray imaging facilities. Bethesda, MD: NCRP, 2004; as presented in Simpkin DJ, AAPM 2004 annual meeting. https://www.aapm.org/meetings/04am/pdf/14-2347-98919.pdf</li>
+<li id="ref-9">Livingstone RS, Varghese A. A simple quality control tool for assessing integrity of lead equivalent aprons. Indian J Radiol Imaging 2018;28(2):258–262. doi:10.4103/ijri.IJRI_374_17</li>
+<li id="ref-10">van Rooijen BD, de Haan MW, Das M, et al. Efficacy of radiation safety glasses in interventional radiology. Cardiovasc Intervent Radiol 2014;37(5):1149–1155. doi:10.1007/s00270-013-0766-0</li>
+<li id="ref-11">Thornton RH, Dauer LT, Altamirano JP, et al. Comparing strategies for operator eye protection in the interventional radiology suite. J Vasc Interv Radiol 2010;21(11):1703–1707. doi:10.1016/j.jvir.2010.07.019</li>
+<li id="ref-12">Hubbell JH, Seltzer SM. Tables of x-ray mass attenuation coefficients and mass energy-absorption coefficients (NIST Standard Reference Database 126): lead, Z = 82. https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z82.html</li>
+<li id="ref-13">American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (PS 8-A, approved 2019). https://www.aapm.org/org/policies/details.asp?id=2552</li>
+<li id="ref-14">National Council on Radiation Protection and Measurements. NCRP Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography. 2021. https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+<li id="ref-15">American Association of Physicists in Medicine. Position statement on the use of bismuth shielding for the purpose of dose reduction in CT scanning (PS 3-B, 2022; first issued 2012). https://www.aapm.org/org/policies/details.asp?id=3590</li>
+<li id="ref-16">Madsen MT, Anderson JA, Halama JR, et al. AAPM Task Group 108: PET and PET/CT shielding requirements. Med Phys 2006;33(1):4–15. doi:10.1118/1.2135911</li>
+<li id="ref-17">U.S. Nuclear Regulatory Commission. Reforming and modernizing the NRC's radiation protection framework (proposed rule). Federal Register 2026;91:43456 (15 July 2026). https://www.federalregister.gov/documents/2026/07/15/2026-14208/reforming-and-modernizing-the-nrcs-radiation-protection-framework</li>
+<li id="ref-18">International Commission on Radiological Protection. The 2007 recommendations of the ICRP. ICRP Publication 103. Ann ICRP 2007;37(2–4). https://www.icrp.org/publication.asp?id=ICRP%20Publication%20103</li>
+<li id="ref-19">American College of Radiology. ACR Appropriateness Criteria: overview, rating methodology and relative radiation level designations. https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria</li>
+<li id="ref-20">Centers for Medicare &amp; Medicaid Services. CY 2024 Physician Fee Schedule final rule: pause of the Appropriate Use Criteria program and rescission of 42 CFR 414.94. Federal Register 2023;88:78818 (16 November 2023). https://www.cms.gov/medicare/quality/appropriate-use-criteria-program</li>
+<li id="ref-21">International Commission on Radiological Protection. Statement on tissue reactions (Seoul, 21 April 2011). https://www.icrp.org/docs/2011%20Seoul.pdf</li>
+<li id="ref-22">National Council on Radiation Protection and Measurements. Reports, commentaries and statements (catalog). https://ncrponline.org</li>
+<li id="ref-23">Conference of Radiation Control Program Directors. Suggested State Regulations for Control of Radiation (SSRCR), including Part F, Diagnostic x-rays and imaging systems in the healing arts. https://www.crcpd.org</li>
+<li id="ref-24">International Atomic Energy Agency. Radiation protection and safety of radiation sources: international basic safety standards. General Safety Requirements Part 3. Vienna: IAEA, 2014. https://www.iaea.org/publications/8930/radiation-protection-and-safety-of-radiation-sources-international-basic-safety-standards</li>
+<li id="ref-25">American Association of Physicists in Medicine. CT protocols, NEMA XR-25 Dose Check and XR-29 resources. https://www.aapm.org/pubs/CTProtocols/</li>
+<li id="ref-26">International Commission on Radiation Units and Measurements. ICRU Report 95: Operational quantities for external radiation exposure. 2020. https://www.icru.org</li>
+<li id="ref-27">U.S. Nuclear Regulatory Commission. Indiana becomes 41st state to assume oversight of radioactive materials (news release, September 2026). https://www.nrc.gov/about-nrc/news-releases/2026/indiana-becomes-41st-state-assume-oversight-radioactive-materials</li>
+<li id="ref-28">U.S. Nuclear Regulatory Commission. Reducing barriers to medical use licensing (proposed rule). Federal Register 2026;91:47042 (27 July 2026). https://www.federalregister.gov/documents/2026/07/27/2026-15080/reducing-barriers-to-medical-use-licensing</li>
+<li id="ref-29">Electronic Code of Federal Regulations. Title 10, Chapter I (Nuclear Regulatory Commission), table of parts. https://www.ecfr.gov/current/title-10/chapter-I</li>
+<li id="ref-30">The Joint Commission. Diagnostic imaging requirements (R3 Report, 2015) and Sentinel Event Data 2024 Annual Review. https://www.jointcommission.org</li>
+<li id="ref-31">U.S. Nuclear Regulatory Commission. NUREG-1556, Vol. 11, Rev. 1: Program-specific guidance about licenses of broad scope. 2017 (ML17059D332). https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1556/v11/</li>
+<li id="ref-32">U.S. Nuclear Regulatory Commission. Regulatory Guide 8.39, Rev. 1: Release of patients administered radioactive material. 2020; and Division 8 regulatory guides list. https://www.nrc.gov/docs/ML1923/ML19232A081.pdf</li>
+<li id="ref-33">U.S. Food and Drug Administration. 21 CFR 1020.30–1020.33, Performance standards for ionizing radiation emitting products. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-J/part-1020</li>
+<li id="ref-34">U.S. Food and Drug Administration. 21 CFR Part 900, Mammography. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-900</li>
+<li id="ref-35">U.S. Food and Drug Administration. 21 CFR 361.1, Radioactive drugs for certain research uses. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-361/section-361.1</li>
+<li id="ref-36">U.S. Department of Health and Human Services, Office for Human Research Protections. 45 CFR 46, Protection of human subjects. https://www.hhs.gov/ohrp/</li>
+<li id="ref-37">U.S. Department of Transportation. 49 CFR 172.403, Class 7 (radioactive) material labels; 49 CFR 173.403, definitions (transport index). https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-E/section-172.403</li>
+<li id="ref-38">Occupational Safety and Health Administration. 29 CFR 1910.1096, Ionizing radiation. https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1096</li>
+<li id="ref-39">U.S. Nuclear Regulatory Commission. Regulatory Issue Summary 2002-06: Evaluating occupational dose for individuals exposed to NRC-licensed material and medical x-rays (Attachment 1, CRCPD methods). 2002. https://www.nrc.gov/reading-rm/doc-collections/gen-comm/reg-issues/2002/ri02006.pdf</li>
+</ol></section>

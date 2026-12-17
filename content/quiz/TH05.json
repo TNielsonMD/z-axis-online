@@ -1,0 +1,102 @@
+{
+  "slot": "TH05",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 61-year-old man has CT of the chest after a motor vehicle collision. A 7-mm solid noncalcified nodule is seen in the left lower lobe. He is not enrolled in a lung cancer screening program and has no history of cancer or immunosuppression. Which system should guide management of the nodule?",
+      "options": ["Fleischner Society guidelines", "Lung-RADS", "BI-RADS", "LI-RADS", "TNM classification"],
+      "answer": 0,
+      "explain": "The Fleischner Society guidelines cover incidental nodules found on diagnostic CT done for other reasons, such as trauma or infection, in adults older than 35. Lung-RADS is tempting because it also grades lung nodules, but it applies only to nodules found on low-dose CT done for lung cancer screening in high-risk patients.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "Each patient below has a 5-mm solid pulmonary nodule. For which patient are the Fleischner Society guidelines appropriate?",
+      "options": ["A 28-year-old woman on CT for suspected pulmonary embolism", "A 63-year-old man receiving chemotherapy for colon cancer", "A 57-year-old renal transplant recipient on immunosuppression", "A 66-year-old former smoker on his annual screening low-dose CT", "A 54-year-old woman on abdominal CT for suspected kidney stones"],
+      "answer": 4,
+      "explain": "Fleischner guidelines apply to incidental nodules in adults older than 35 who have no known primary cancer and no immunosuppression, which describes the patient with the kidney stone CT. They do not apply to patients younger than 35, to patients with cancer or immunosuppression (where a nodule may be metastatic or infectious), or to screening CTs, which are managed with Lung-RADS.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old woman with a 40 pack-year history has a screening low-dose CT. A nodule is assigned Lung-RADS category 3 (probably benign). What is the recommended next step?",
+      "options": ["Annual screening low-dose CT in 12 months", "Low-dose CT in 6 months", "Low-dose CT in 3 months", "CT-guided biopsy", "Discharge from the screening program"],
+      "answer": 1,
+      "explain": "Lung-RADS category 3 is a probably benign finding with a low risk of malignancy and is managed with a 6-month follow-up low-dose CT. A 3-month low-dose CT, or PET/CT, is the step for category 4A. Returning to routine annual screening would be appropriate for categories 1 and 2.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 69-year-old man in a lung cancer screening program has a nodule on low-dose CT assigned Lung-RADS category 4A (suspicious, with roughly a 5–15% chance of malignancy). Which management is recommended?",
+      "options": ["Low-dose CT in 3 months or PET/CT", "Annual screening low-dose CT", "Low-dose CT in 6 months", "Surgical resection without further imaging", "No further imaging"],
+      "answer": 0,
+      "explain": "Category 4A is managed with a 3-month low-dose CT, or PET/CT when the solid component is large enough. A 6-month low-dose CT is the recommendation for category 3. Lung-RADS uses a stepwise approach for categories 3 and 4A so that probably benign nodules do not get invasive workup.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 58-year-old woman who currently smokes has her first (baseline) screening low-dose CT. It shows a single 4-mm solid nodule in the right middle lobe and no other findings. How should she be managed?",
+      "options": ["Continue annual screening low-dose CT in 12 months", "Low-dose CT in 6 months", "Low-dose CT in 3 months", "PET/CT", "Bronchoscopic biopsy"],
+      "answer": 0,
+      "explain": "Small solid nodules (under 6 mm at baseline) in a screening program need no extra workup, and the patient returns for routine annual low-dose CT (Lung-RADS category 2). A 6-month follow-up applies to probably benign category 3 nodules, which are larger. Continued participation in annual screening is part of the reason a higher size threshold is acceptable.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 67-year-old man has an annual screening low-dose CT that shows a solid nodule that was not present on last year's scan. Below what size can a NEW solid nodule be managed with routine annual screening?",
+      "options": ["Less than 4 mm", "Less than 6 mm", "Less than 8 mm", "Less than 10 mm"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "Lung-RADS uses a lower size threshold for new nodules than for nodules seen at baseline: new nodules under 4 mm need no extra workup, compared with under 6 mm at baseline. A nodule that has appeared since the prior screen is more likely to be clinically significant, so even a small new solid nodule is treated with more suspicion than a baseline nodule of the same size.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 52-year-old woman who has never smoked and has no other risk factors has CT of the abdomen for abdominal pain. A single 4-mm solid nodule is seen at the right lung base. What is the most appropriate recommendation?",
+      "options": ["No routine follow-up", "CT of the chest in 3 months", "CT of the chest in 6–12 months", "PET/CT", "Enrollment in annual low-dose CT screening"],
+      "answer": 0,
+      "explain": "For an incidental solid nodule under 6 mm in a low-risk patient, the Fleischner guidelines recommend no routine follow-up because the cancer risk is below about 1%. Short-interval CT in this setting leads to unnecessary imaging and radiation. Enrolling her in screening is not appropriate, because a never-smoker does not meet screening eligibility.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 68-year-old man with a 45 pack-year history has CT of the chest for suspected pneumonia. A 15-mm solid nodule with irregular, spiculated margins is seen in the right upper lobe, away from the consolidation. What is the most appropriate next step?",
+      "options": ["Further evaluation with PET/CT or tissue sampling", "No follow-up", "CT of the chest in 12 months", "Enrollment in annual screening low-dose CT", "Chest radiograph in 6 weeks"],
+      "answer": 0,
+      "explain": "For an incidental solid nodule larger than 8 mm, especially one with suspicious features such as irregular or spiculated margins, Fleischner management moves to PET/CT, tissue sampling, or short-interval CT rather than long-term surveillance. Routing him into a screening program instead would delay diagnosis of a nodule that already needs a diagnostic workup.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "Which asymptomatic patient meets current US Preventive Services Task Force criteria for lung cancer screening with low-dose CT?",
+      "options": ["A 46-year-old woman with 30 pack-years who currently smokes", "A 60-year-old man with 15 pack-years who currently smokes", "A 72-year-old woman with 40 pack-years who quit 20 years ago", "A 55-year-old man with 25 pack-years who quit 10 years ago", "An 83-year-old man with 50 pack-years who currently smokes"],
+      "answer": 3,
+      "explain": "Screening is recommended for asymptomatic adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years. Only the 55-year-old meets all three criteria. The 72-year-old has enough pack-years and is the right age, but she quit more than 15 years ago.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 62-year-old man with a 50 pack-year history who currently smokes is referred for a screening low-dose CT. On review he has had hemoptysis and an unintentional 6-kg weight loss over 2 months. What is the most appropriate imaging?",
+      "options": ["Diagnostic CT of the chest", "Screening low-dose CT with Lung-RADS reporting", "Screening low-dose CT in 12 months", "No imaging, as he is too old for screening"],
+      "answer": 0,
+      "explain": "Lung cancer screening is only for people with no symptoms of lung cancer. A patient with hemoptysis and weight loss needs a diagnostic workup, not a screening exam. He meets the age and smoking criteria, which makes screening tempting, but symptoms take him out of the screening pathway.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old woman's screening low-dose CT shows only a small benign-appearing nodule, plus moderate to severe coronary artery calcification. How is the clinically significant non-lung-cancer finding flagged in Lung-RADS?",
+      "options": ["S modifier", "Category 4X", "Category 0", "Category 3", "C modifier"],
+      "answer": 0,
+      "explain": "The S modifier is added to the Lung-RADS category to flag clinically significant findings that are not suspicious for lung cancer, such as significant coronary artery calcification. Category 4X is for nodules with extra suspicious features. Category 0 means the exam is incomplete or needs comparison.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old woman smoked 1 pack per day for 15 years, then 0.5 packs per day for 10 years, and quit 8 years ago. She is asymptomatic. How many pack-years has she smoked, and is she eligible for screening?",
+      "options": ["20 pack-years; eligible", "15 pack-years; not eligible", "25 pack-years; eligible", "12.5 pack-years; not eligible"],
+      "answer": 0,
+      "explain": "Pack-years are packs per day multiplied by years smoked, summed over each period: 1 × 15 + 0.5 × 10 = 20. That meets the 20 pack-year minimum, and she is 50–80, asymptomatic and quit less than 15 years ago, so she is eligible. Counting only the heaviest period (15) or adding the years without weighting (25) are common errors that can wrongly exclude or include patients.",
+      "ref": "s4"
+    }
+  ]
+}

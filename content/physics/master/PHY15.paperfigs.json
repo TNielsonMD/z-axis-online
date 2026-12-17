@@ -1,0 +1,4 @@
+[
+  { "file": "PHY15-p1", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 5, "figure": "Figure 5", "panels": "a, b and c", "crop": [0.115, 0.06, 0.892, 0.293], "note": "backscatter shadow of detector electronics on portable free-detector hip image" },
+  { "file": "PHY15-p2", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 6, "figure": "Figure 6", "panels": "a and b", "crop": [0.226, 0.06, 0.882, 0.274], "note": "detector saturation from oversized manual technique with simulated-grid acquisition" }
+]

@@ -1,0 +1,6 @@
+[
+  { "file": "PHY07-p1", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 13, "figure": "Figure 17", "panels": "all (image and magnified inset)", "crop": [0.115, 0.4, 0.672, 0.609], "note": "grid lines visible after grid-line suppression failure (grid frequency vs sampling)" },
+  { "file": "PHY07-p2", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 10, "figure": "Figure 12", "panels": "all", "crop": [0.51, 0.06, 0.883, 0.291], "note": "skipped offset calibration: inverse ghost of previous abdomen and marker" },
+  { "file": "PHY07-p3", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 11, "figure": "Figure 14", "panels": "a and b", "crop": [0.113, 0.06, 0.63, 0.32], "note": "values of interest include raw radiation: washed-out patella; reprocessed after reshuttering" },
+  { "file": "PHY07-p4", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 13, "figure": "Figure 16", "panels": "a and b", "crop": [0.115, 0.06, 0.812, 0.298], "note": "excess edge enhancement creates false lucency at metal-bone interface" }
+]

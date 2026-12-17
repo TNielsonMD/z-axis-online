@@ -1,0 +1,125 @@
+{
+ "slot": "PL55",
+ "questions": [
+  {
+   "id": "PHY25-012",
+   "kind": "calculation",
+   "topic": "Decibel Scale",
+   "stem": "Echo A is 20 dB weaker than echo B. What is the ratio of their pressure amplitudes (A/B)?",
+   "options": [
+    "1/400",
+    "1/100",
+    "1/20",
+    "1/10"
+   ],
+   "answer": 3,
+   "explain": "For amplitude, dB = 20 log(p₂/p₁), so −20 dB is a ratio of 1/10. The intensity ratio would be 1/100, the tempting answer if the factor of 10 for intensity is used.",
+   "ref": "s12-1-3-1"
+  },
+  {
+   "id": "PHY25-013",
+   "kind": "concept",
+   "topic": "Impedance",
+   "stem": "Materials A and B have the same speed of sound, but A is twice as dense. How does the impedance of A compare, and does their boundary produce an echo?",
+   "options": [
+    "Equal; no echo, because the speeds match",
+    "Twice as high; an echo forms at the boundary",
+    "Half as high; an echo forms at the boundary",
+    "Four times as high; nearly total reflection"
+   ],
+   "answer": 1,
+   "explain": "Z = ρc, so with equal speeds doubling density doubles impedance. Echoes depend on the impedance difference, not the speed difference, so the boundary reflects (about 11% for a 2:1 impedance ratio). Matching speeds only means no refraction.",
+   "ref": "s12-1-4-2"
+  },
+  {
+   "id": "PHY25-014",
+   "kind": "calculation",
+   "topic": "Reflection Coefficient",
+   "stem": "Two tissues have impedances of 1.5 and 2.0 MRayl. At normal incidence, what fraction of the incident intensity is reflected?",
+   "options": [
+    "0.2%",
+    "2%",
+    "14%",
+    "25%"
+   ],
+   "answer": 1,
+   "explain": "R = [(2.0 − 1.5)/(2.0 + 1.5)]² = (0.143)² ≈ 0.02, or 2%. 14% is the pressure coefficient before squaring; 25% divides the difference by the larger impedance instead of the sum.",
+   "ref": "s12-1-5-2"
+  },
+  {
+   "id": "PHY25-015",
+   "kind": "calculation",
+   "topic": "Power and Intensity",
+   "stem": "At the focal zone, the beam's cross-sectional area is one-quarter of its area at the transducer face, and total acoustic power is unchanged. Compared with the face, the intensity at the focus is",
+   "options": [
+    "One-quarter as high",
+    "Unchanged",
+    "Twice as high",
+    "Four times as high"
+   ],
+   "answer": 3,
+   "explain": "Intensity is power per unit area. The same power through one-quarter of the area gives four times the intensity. Focusing raises intensity without raising transducer power.",
+   "ref": "s12-1-3"
+  },
+  {
+   "id": "PHY25-016",
+   "kind": "scenario",
+   "topic": "Coupling and Transmission",
+   "stem": "A new sonographer leaves a thin layer of air under part of the probe, and that part of the image is blank. Why?",
+   "options": [
+    "Air's impedance is far below skin's, so about 99.9% of the sound reflects",
+    "Air absorbs the ultrasound as heat at the probe face",
+    "Air raises the speed of sound so the beam defocuses",
+    "Air causes Rayleigh scattering that rises with f⁴"
+   ],
+   "answer": 0,
+   "explain": "The impedance mismatch between tissue and air is so large that nearly all the sound reflects and only about 0.1% is transmitted, and any echo must cross the gap again. Gel removes the air layer. Air is slower, not faster, than tissue.",
+   "ref": "s12-1-5-5"
+  },
+  {
+   "id": "PHY25-017",
+   "kind": "scenario",
+   "topic": "Oblique Incidence",
+   "stem": "On a longitudinal view the Achilles tendon is hypoechoic in one segment. When the probe is tilted so the beam is perpendicular to the fibers, the segment becomes normally echogenic. What is the best explanation?",
+   "options": [
+    "Speed of sound in tendon changes with the probe angle",
+    "Attenuation by the tendon rose when the probe was tilted",
+    "Rayleigh scattering by fibers depends on the beam angle",
+    "Specular echoes from the fibers were reflected away from the probe"
+   ],
+   "answer": 3,
+   "explain": "Tendon fibers act as specular reflectors: the echo leaves at an angle equal to the angle of incidence, so an oblique beam sends it away from the transducer. This anisotropy can mimic a tear until the beam is made perpendicular.",
+   "ref": "s12-1-5-3"
+  },
+  {
+   "id": "PHY25-018",
+   "kind": "calculation",
+   "topic": "Refraction",
+   "stem": "A beam passes from muscle (1580 m/s) into fat (1450 m/s), striking the interface at 30° to the perpendicular. The transmitted angle is closest to",
+   "options": [
+    "23°",
+    "27°",
+    "30°",
+    "33°"
+   ],
+   "answer": 1,
+   "explain": "Snell's law: sin θt = sin 30° × 1450/1580 = 0.5 × 0.918 ≈ 0.46, so θt ≈ 27°. Entering a slower medium the beam bends toward the perpendicular; 33° would be the answer for fat into muscle.",
+   "ref": "s12-1-5-3"
+  },
+  {
+   "id": "PHY25-019",
+   "kind": "concept",
+   "topic": "Specular and Diffuse Reflection",
+   "stem": "At 5 MHz (wavelength about 0.3 mm), which of these acts as a specular reflector?",
+   "options": [
+    "Red blood cells in the portal vein",
+    "Fat droplets within hepatocytes",
+    "The smooth surface of the diaphragm",
+    "The microstructure of liver parenchyma"
+   ],
+   "answer": 2,
+   "explain": "Specular reflection needs a smooth interface much larger than the wavelength, such as the diaphragm. Red cells, lipid droplets and parenchymal microstructure are comparable to or smaller than λ and scatter sound rather than mirror it.",
+   "ref": "s12-1-5-4"
+  }
+ ]
+}

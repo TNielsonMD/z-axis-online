@@ -1,0 +1,106 @@
+{
+  "slot": "PD07",
+  "questions": [
+    {
+      "kind": "image-association",
+      "stem": "A 7-month-old boy has persistent biphasic stridor and recurrent wheeze since the neonatal period. Coronal minimum intensity projection CT shows funnel-like narrowing of the distal trachea and left main bronchus with no wall thickening. Which associated vascular anomaly should be specifically sought?",
+      "image": { "src": "7747119/10.1177_2058460120972694-fig4.webp", "crop": [0, 0, 0.565, 1], "alt": "Coronal minimum intensity projection CT of the chest of an infant with two arrows" },
+      "options": ["Pulmonary artery sling", "Patent ductus arteriosus", "Partial anomalous pulmonary venous return", "Scimitar vein", "Persistent left superior vena cava"],
+      "answer": 0,
+      "explain": "Congenital tracheal stenosis is caused by complete or near-complete cartilaginous rings, producing smooth funnel-like narrowing without wall thickening; the long-segment symptomatic forms are strongly associated with pulmonary artery slings and vascular rings (the ring-sling complex). In a sling the left pulmonary artery arises from the right pulmonary artery and passes between the trachea and esophagus. The other options are vascular anomalies that do not encircle or compress the airway.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 20-day-old boy coughs and becomes cyanotic during feeds and has had two episodes of aspiration pneumonia. A lateral esophagogram is performed. What does the arrow indicate?",
+      "image": { "src": "7747119/10.1177_2058460120972694-fig6.webp", "crop": [0, 0, 0.33, 1], "alt": "Lateral contrast esophagogram of a neonate with an arrow" },
+      "options": ["Tracheoesophageal fistula", "Laryngeal penetration of contrast", "Esophageal duplication cyst", "Aberrant right subclavian artery impression", "Cricopharyngeal bar"],
+      "answer": 0,
+      "explain": "The arrow marks contrast passing anteriorly from the esophagus into the trachea through an abnormal tract, a tracheoesophageal fistula. The esophagogram is the gold-standard study for a fistula, with CT as a problem-solving adjunct. Laryngeal penetration fills the airway from above at the larynx, not through a mid-thoracic tract arising from the esophagus.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 4-month-old boy has noisy breathing and feeding difficulty. Axial contrast-enhanced MR angiography at the level of the upper thorax is shown. What is the most likely diagnosis?",
+      "image": { "src": "7747119/10.1177_2058460120972694-fig8.webp", "crop": [0, 0, 0.48, 0.49], "alt": "Axial contrast-enhanced T1 MR angiography of the upper chest of an infant with an arrow" },
+      "options": ["Double aortic arch", "Pulmonary artery sling", "Innominate artery compression", "Left aortic arch with normal branching", "Bronchogenic cyst"],
+      "answer": 0,
+      "explain": "Two enhancing arches pass on either side of the trachea and esophagus and join behind them, forming a complete ring that encircles and compresses the airway: a double aortic arch. A pulmonary artery sling is a single vessel arising from the right pulmonary artery that crosses between the trachea and esophagus at a lower level, and innominate artery compression indents only the anterior tracheal wall.",
+      "ref": "s17"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 6-year-old boy with a history of prolonged intubation has a barking cough and expiratory wheeze. Paired inspiratory and forced-expiratory CT was obtained; the forced-expiratory axial image is shown. Click the abnormality.",
+      "image": { "src": "7747119/10.1177_2058460120972694-fig9.webp", "crop": [0.51, 0, 1, 0.53], "alt": "Axial expiratory CT of the upper chest of a child, lung window" },
+      "spot": [0.43, 0.33, 0.58, 0.48],
+      "explain": "On forced expiration the trachea collapses into a flattened crescent, with mosaic air trapping in the lungs; on the paired inspiratory image it was round and normal in caliber. This is tracheomalacia, diagnosed when the anteroposterior tracheal diameter decreases by at least 50% on expiration. Acquired tracheomalacia follows intubation, infection, surgery, or extrinsic vascular compression.",
+      "ref": "s19"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 3-year-old boy has had a persistent cough and right-sided wheeze for one week. Radiograph shows volume loss at the right base. Coronal CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7747119/10.1177_2058460120972694-fig10.webp", "crop": [0, 0.46, 0.31, 1], "alt": "Coronal CT of the chest of a toddler, lung window, with two arrows" },
+      "options": ["Aspirated foreign body", "Bronchial carcinoid tumor", "Tuberculous lymphadenopathy", "Bronchogenic cyst", "Congenital bronchial atresia"],
+      "answer": 0,
+      "explain": "Small intraluminal opacities in the right bronchus intermedius with distal collapse in a toddler indicate an aspirated foreign body (here, fragments of nut). The right bronchial tree is the most frequent site because the right main bronchus is wider and more vertical. A carcinoid is a solitary enhancing endobronchial mass in an older child, and nodes compress the bronchus from outside rather than filling its lumen.",
+      "ref": "s21"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 12-year-old girl had laryngeal lesions resected repeatedly in early childhood. Coronal chest CT shows a nodule projecting into the tracheal lumen (arrow); other images showed several similar tracheal nodules. Which agent is responsible?",
+      "image": { "src": "7747119/10.1177_2058460120972694-fig11.webp", "crop": [0, 0, 0.41, 0.37], "alt": "Coronal CT of the chest, lung window, with an arrow at the trachea" },
+      "options": ["Human papillomavirus", "Epstein-Barr virus", "Mycobacterium tuberculosis", "Histoplasma capsulatum", "Aspergillus fumigatus"],
+      "answer": 0,
+      "explain": "Multiple nodules projecting into the tracheal lumen, in a child with recurrent laryngeal lesions, indicate recurrent respiratory (tracheobronchial) papillomatosis caused by human papillomavirus. It usually starts in the larynx and can spread distally to the trachea and bronchi. Tuberculosis instead causes edematous wall thickening of the distal trachea and main bronchi or extrinsic compression by enlarged nodes.",
+      "ref": "s22"
+    },
+    {
+      "kind": "management",
+      "stem": "A 2-year-old boy had a choking episode while eating peanuts and now has a mild cough. The frontal chest radiograph is normal and no radiopaque object is seen. Which radiographic approach best increases the chance of detecting the problem?",
+      "options": ["Paired inspiratory and expiratory views to look for air trapping", "Repeat the frontal radiograph in 2 weeks", "Apical lordotic view", "Soft-tissue neck radiograph to look for a steeple sign", "Abdominal radiograph to look for the swallowed object"],
+      "answer": 0,
+      "explain": "About 90% of aspirated foreign bodies (food such as nuts) are radiolucent, so the diagnosis rests on secondary signs: air trapping on the affected side, best shown with inspiratory and expiratory views, or atelectasis. CT can then detect both radiolucent and radiopaque foreign bodies when radiographs are inconclusive. A normal radiograph should not delay further evaluation in a convincing history.",
+      "ref": "s21"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 2-year-old with suspected tracheomalacia is referred for CT. Which protocol best demonstrates the abnormality?",
+      "options": ["Paired end-inspiratory and forced-expiratory acquisitions", "Single end-inspiratory acquisition with thin sections", "Single acquisition with intravenous contrast in the arterial phase", "Prone and supine inspiratory acquisitions", "Delayed venous-phase acquisition"],
+      "answer": 0,
+      "explain": "Tracheomalacia is a dynamic abnormality, so a single inspiratory scan can look entirely normal. A paired end-inspiration and forced-expiration protocol, or cine or 4D-CT during free breathing or cough, shows the expiratory collapse; dynamic MRI is a non-ionizing alternative. Contrast does not help show airway collapse, although it is used when a compressing vascular anomaly is suspected.",
+      "ref": "s19"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 5-year-old girl who spent 3 weeks intubated in the neonatal intensive care unit has progressive stridor. CT shows a short narrowing of the proximal trachea. Which feature best distinguishes this acquired lesion from congenital tracheal stenosis?",
+      "options": ["Eccentric or concentric soft-tissue thickening of the tracheal wall", "Complete cartilaginous rings without wall thickening", "Long-segment funnel-shaped narrowing", "Association with a pulmonary artery sling", "Involvement of the distal trachea and main bronchi"],
+      "answer": 0,
+      "explain": "Post-intubation or post-tracheostomy stenosis is focal, typically in the proximal trachea, with soft-tissue wall thickening from pressure necrosis, ischemia, and fibrosis. Congenital stenosis is caused by complete or near-complete rings, has no wall thickening, may be long-segment and funnel-like, and is associated with vascular rings and slings.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 6-month-old girl has stridor that worsens with feeding and a right aortic arch on chest radiograph. What is the most appropriate first-line imaging study to define a suspected vascular ring?",
+      "options": ["CT or MR angiography", "Barium esophagogram", "Echocardiography alone", "Catheter angiography", "Airway fluoroscopy"],
+      "answer": 0,
+      "explain": "CT or MR angiography shows both the anomalous vessels and the degree of tracheal and esophageal compression and can be the first investigation for a suspected vascular ring or sling. An esophagogram may suggest a ring through its posterior or bilateral indentations, but it does not define the anatomy and is being abandoned. Catheter angiography is no longer needed for diagnosis.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 16-year-old boy has an incidental finding on CT: a branching, mucus-filled tubular opacity in the left upper lobe surrounded by a region of hyperlucent lung. What is the most likely diagnosis?",
+      "options": ["Bronchial atresia", "Allergic bronchopulmonary aspergillosis", "Pulmonary arteriovenous malformation", "Intralobar sequestration", "Congenital lobar emphysema"],
+      "answer": 0,
+      "explain": "Bronchial atresia is focal obliteration of a segmental bronchus with normal distal airways: the airway beyond the atretic segment fills with mucus (a V- or Y-shaped bronchocele) and the lung it supplies is hyperlucent from collateral air trapping, best shown with minimum intensity projection. It most often involves the left upper lobe. ABPA causes bilateral central bronchiectasis with mucus plugging, and an AVM is a vascular nodule with a feeding artery and draining vein rather than mucus-filled bronchi.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 10-year-old boy has chronic cough and wheeze. CT shows a calcified soft-tissue mass in the right paratracheal and subcarinal regions narrowing the right main bronchus. Which organism is the most common cause of this condition in children?",
+      "options": ["Histoplasma capsulatum", "Mycobacterium avium complex", "Coccidioides immitis", "Aspergillus fumigatus", "Nocardia asteroides"],
+      "answer": 0,
+      "explain": "A calcified infiltrative mediastinal soft-tissue mass in the right paratracheal, subcarinal, or hilar regions that narrows the airways is the focal form of fibrosing mediastinitis, most commonly caused by Histoplasma capsulatum in children. The diffuse form lacks calcification and may accompany other fibrosing disorders such as retroperitoneal fibrosis. Mycobacterial nodes are discrete, often necrotic conglomerates rather than an infiltrating fibrotic mass.",
+      "ref": "s23"
+    }
+  ]
+}

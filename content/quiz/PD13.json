@@ -1,0 +1,273 @@
+{
+  "slot": "PD13",
+  "questions": [
+    {
+      "kind": "image-association",
+      "stem": "A 6-year-old boy fell onto his outstretched hand from playground equipment and has a swollen, deformed elbow. A lateral radiograph is shown. Which nerve is most commonly injured with this fracture pattern?",
+      "image": {
+        "src": "12535551/43465_2025_1458_Fig1_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.535,
+          1
+        ],
+        "alt": "Lateral radiograph of the elbow"
+      },
+      "options": [
+        "Anterior interosseous nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve",
+        "Axillary nerve"
+      ],
+      "answer": 0,
+      "explain": "This is a completely displaced extension-type supracondylar fracture, with the distal fragment displaced posteriorly after a fall on an outstretched hand. The anterior interosseous branch of the median nerve is the nerve most often injured in extension-type fractures, followed by the median, radial, and ulnar nerves; it is tested with the OK sign. The ulnar nerve is the typical injury in the rare flexion type and with medial pinning.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 9-year-old boy has elbow pain and deformity after a fall. A lateral radiograph is shown. How should this supracondylar fracture be classified by mechanism and displacement?",
+      "image": {
+        "src": "12535551/43465_2025_1458_Fig1_HTML.webp",
+        "crop": [
+          0.535,
+          0,
+          1,
+          1
+        ],
+        "alt": "Lateral radiograph of the elbow"
+      },
+      "options": [
+        "Flexion type",
+        "Extension type, posteromedial",
+        "Extension type, posterolateral",
+        "Extension type, undisplaced"
+      ],
+      "answer": 0,
+      "explain": "In the flexion type, a direct blow to the flexed elbow drives the distal fragment anteriorly, so the anterior humeral line passes posterior to the capitellum. It accounts for only a few percent of supracondylar fractures, is most associated with ulnar nerve injury, and is reduced in extension, which makes pinning harder. Extension types, by far the most common, displace the distal fragment posteriorly.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 5-year-old girl fell from monkey bars and has elbow pain and swelling. A lateral radiograph is shown; the AP view shows no rotation or translation. Which modified Gartland type is this?",
+      "image": {
+        "src": "12535551/43465_2025_1458_Fig2_HTML.webp",
+        "crop": [
+          0.275,
+          0.12,
+          0.475,
+          1
+        ],
+        "alt": "Lateral radiograph of the elbow"
+      },
+      "options": [
+        "Type I",
+        "Type IIA",
+        "Type IIB",
+        "Type III",
+        "Type IV"
+      ],
+      "fixed": true,
+      "answer": 1,
+      "explain": "The distal fragment is angulated into extension so the anterior humeral line passes anterior to the capitellum, but the fragment remains hinged on an intact posterior cortex without rotation or translation: Gartland IIA. Type I is undisplaced (often only a posterior fat pad), IIB adds rotation or translation, and type III has no cortical continuity. IIA can be treated with closed reduction and casting with close follow-up.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 7-year-old boy fell onto his outstretched hand. The hand is warm with a normal radial pulse and intact nerve function. A lateral radiograph shows an extension fracture with rotation and partial loss of cortical contact. What is the most appropriate definitive treatment?",
+      "image": {
+        "src": "12535551/43465_2025_1458_Fig2_HTML.webp",
+        "crop": [
+          0.48,
+          0.12,
+          0.73,
+          1
+        ],
+        "alt": "Lateral radiograph of the elbow"
+      },
+      "options": [
+        "Closed reduction and percutaneous pinning",
+        "Above-elbow cast without reduction",
+        "Collar and cuff sling",
+        "Open reduction through a posterior approach",
+        "Elastic stable intramedullary nailing"
+      ],
+      "answer": 0,
+      "explain": "Displacement with rotation or translation (Gartland IIB) or complete displacement (type III) is unstable and is treated with closed reduction and percutaneous pinning. A cast alone suits undisplaced type I and selected stable IIA fractures. Open reduction is reserved for failed closed reduction or vascular indications, and the posterior approach is avoided because the posterior periosteum is usually intact.",
+      "ref": "s15"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 6-year-old girl fell from a trampoline and has a markedly swollen, deformed elbow. A lateral radiograph is shown. Click the fracture.",
+      "image": {
+        "src": "12535551/43465_2025_1458_Fig2_HTML.webp",
+        "crop": [
+          0.735,
+          0.12,
+          1,
+          1
+        ],
+        "alt": "Lateral radiograph of the elbow"
+      },
+      "spot": [
+        0.42,
+        0.55,
+        0.8,
+        0.88
+      ],
+      "explain": "The distal humeral metaphysis is broken through the thin supracondylar region between the olecranon and coronoid fossae, and the distal fragment with the capitellum is displaced posteriorly without cortical contact: a Gartland type III extension fracture. This thin bony bridge acts as a stress riser during hyperextension. Type III fractures need reduction and pinning and carry the highest risk of neurovascular injury.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 7-year-old boy is seen at follow-up after fixation of a supracondylar humerus fracture. Postoperative AP and lateral radiographs are shown. Which complication is most specifically associated with this wire configuration?",
+      "image": {
+        "src": "12535551/43465_2025_1458_Fig4_HTML.webp",
+        "crop": [
+          0.51,
+          0.1,
+          1,
+          1
+        ],
+        "alt": "AP and lateral radiographs of the elbow after wire fixation"
+      },
+      "options": [
+        "Iatrogenic ulnar nerve injury",
+        "Iatrogenic radial nerve injury",
+        "Brachial artery laceration",
+        "Physeal arrest of the radial head",
+        "Heterotopic ossification of brachialis"
+      ],
+      "answer": 0,
+      "explain": "Crossed wires (lateral plus a medial wire) are biomechanically strong, but the medial wire passes close to the ulnar nerve in the cubital tunnel and carries a several-fold higher risk of iatrogenic ulnar nerve injury than lateral-only fixation. Two or three lateral divergent wires are generally preferred, with a medial wire reserved for patterns such as medial oblique fractures or medial column comminution and placed through a mini-open incision with the elbow partly extended.",
+      "ref": "s21"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 7-year-old has elbow pain after a fall. On a true lateral radiograph of a normal elbow at this age, where does the anterior humeral line intersect the capitellum?",
+      "options": [
+        "Middle third of the capitellum",
+        "Anterior to the capitellum",
+        "Posterior third of the capitellum",
+        "Posterior to the capitellum",
+        "Through the radial head"
+      ],
+      "answer": 0,
+      "explain": "The anterior humeral line, drawn along the anterior humeral cortex on a true lateral view, normally passes through the middle third of the capitellum; in children under about 4 years it may pass through the anterior third. In an extension-type supracondylar fracture it passes anterior to the capitellum, and in a flexion type it passes posterior to it.",
+      "ref": "s12"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 4-year-old girl fell on her outstretched arm and will not move her elbow. AP and lateral radiographs show no fracture line, but the posterior fat pad is visible on the lateral view. What is the most appropriate interpretation?",
+      "options": [
+        "Occult nondisplaced fracture, Gartland type I",
+        "Normal finding in a child under 5 years",
+        "Elbow dislocation that has spontaneously reduced",
+        "Septic arthritis until proven otherwise",
+        "Gartland type IIA fracture"
+      ],
+      "answer": 0,
+      "explain": "The posterior fat pad sits deep in the olecranon fossa and should not be visible on a normal lateral view; elevation by an effusion after trauma indicates an occult fracture, most often a nondisplaced (Gartland I) supracondylar fracture. It should not be dismissed as normal. Type I fractures are treated with an above-elbow cast for 3 to 4 weeks.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 8-year-old with a displaced supracondylar fracture has a warm, pink hand with brisk capillary refill but no palpable radial pulse. Why can the hand remain well perfused?",
+      "options": [
+        "Collateral vessels arise proximal to the fracture",
+        "The ulnar artery arises above the elbow",
+        "The radial pulse is unreliable in children",
+        "Venous congestion maintains hand color",
+        "Brachial artery spasm never reduces flow"
+      ],
+      "answer": 0,
+      "explain": "The collateral circulation around the elbow originates proximal to the fracture, so the hand can stay perfused even when the brachial artery is kinked or injured. That is why perfusion of the hand, not the pulse, is the key sign, and fractures are grouped as perfused with pulse, pink pulseless, and poorly perfused. A poorly perfused hand is a surgical emergency.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 6-year-old with a type III supracondylar fracture and a cold, pale hand undergoes urgent closed reduction and percutaneous pinning. After 20 minutes of observation, the hand remains pale and Doppler signal is absent at the wrist. What is the next best step?",
+      "options": [
+        "Explore the brachial artery through an anterior approach",
+        "Remove the wires and apply a cast in flexion",
+        "Observe with pulse oximetry for 48 hours",
+        "Obtain conventional angiography the next day",
+        "Perform a posterior approach open reduction"
+      ],
+      "answer": 0,
+      "explain": "If perfusion does not return within 15 to 20 minutes after reduction and pinning, the artery should be explored immediately through an anterior approach, ideally with a vascular surgeon. Expectant monitoring for 24 to 48 hours is appropriate only for a pink, well-perfused hand without a pulse. Delayed angiography wastes ischemic time, and the posterior approach does not give access to the vessels.",
+      "ref": "s27"
+    },
+    {
+      "kind": "management",
+      "stem": "A 7-year-old boy has a closed Gartland type III supracondylar fracture at 11 PM. Which finding would most justify emergency surgery rather than fixation on the next routine operating list?",
+      "options": [
+        "Skin puckering in the antecubital fossa",
+        "Posteromedial displacement of the fragment",
+        "Isolated elbow swelling without deformity",
+        "Intact radial pulse with normal perfusion",
+        "Age younger than 8 years"
+      ],
+      "answer": 0,
+      "explain": "Without neurovascular compromise, outcomes are similar if the fracture is fixed on the next routine list within about 12 to 18 hours. Emergency treatment is indicated for an open fracture, floating elbow, dysvascular limb, skin puckering or tenting, median nerve palsy, impending compartment syndrome, or a child who cannot be examined reliably. Puckering indicates the proximal spike has buttonholed the brachialis and threatens the brachial artery and median nerve.",
+      "ref": "s17"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 6-year-old boy has a displaced supracondylar humerus fracture on elbow radiographs and pain along the forearm. What should the radiologist specifically look for next?",
+      "options": [
+        "An ipsilateral distal forearm fracture",
+        "A contralateral supracondylar fracture",
+        "A proximal humeral physeal fracture",
+        "A cervical spine fracture",
+        "An ipsilateral clavicle fracture"
+      ],
+      "answer": 0,
+      "explain": "A small percentage of children with supracondylar fractures have an additional ipsilateral injury, most often of the distal forearm; the combination (floating elbow) is unstable and is an indication for urgent treatment. Satisfaction of search after finding an obvious elbow fracture is a classic error, so the forearm and wrist should be imaged and checked.",
+      "ref": "s11"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 5-year-old is admitted overnight after pinning of a displaced supracondylar fracture. Which finding is the most important early warning of forearm compartment syndrome?",
+      "options": [
+        "Increasing analgesic requirement with agitation",
+        "Absent radial pulse with a pink hand",
+        "Mild swelling at the pin sites",
+        "Low-grade fever on the first night",
+        "Paresthesia only in the ulnar nerve distribution"
+      ],
+      "answer": 0,
+      "explain": "In children, compartment syndrome is recognized early by the three As: anxiety, agitation, and an increasing analgesic requirement. For this reason brachial plexus blocks are avoided, because they mask pain. Loss of pulse is a late or unrelated sign, and a pink pulseless hand reflects collateral flow rather than compartment pressure.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "A 7-year-old had intact median nerve function before closed reduction of a type III supracondylar fracture. After reduction, he cannot flex the thumb interphalangeal joint, and the fracture gap remains widened. What is the most appropriate management?",
+      "options": [
+        "Surgical exploration for nerve entrapment",
+        "Observation for 3 to 6 months",
+        "Nerve conduction studies at 6 weeks",
+        "Cast immobilization in 90 degrees of flexion",
+        "Ultrasound follow-up at 3 months"
+      ],
+      "answer": 0,
+      "explain": "Most nerve injuries in supracondylar fractures are neurapraxias present at injury and recover with observation. A new deficit after reduction, especially with a persistent fracture gap, suggests the nerve is trapped in the fracture site and warrants surgical release. Simple observation is appropriate only for a deficit present before reduction with an acceptable reduction.",
+      "ref": "s28"
+    },
+    {
+      "kind": "management",
+      "stem": "A 10-year-old has a displaced fracture of the humerus at the metaphyseal-diaphyseal junction, well above the olecranon fossa. Percutaneous wires are difficult to place with bicortical purchase. Which fixation is an acceptable alternative?",
+      "options": [
+        "Elastic stable intramedullary nailing",
+        "Crossed wires through the olecranon fossa",
+        "Trans-olecranon wire alone",
+        "Above-elbow cast without reduction",
+        "External fixation across the elbow"
+      ],
+      "answer": 0,
+      "explain": "In high metaphyseal-diaphyseal junction fractures, the wire angle needed for a bicortical hold tends to make wires intramedullary, so elastic stable intramedullary nailing is an accepted, reliable option where available. The trans-olecranon wire is a temporary aid used in flexion-type fractures, not definitive fixation, and casting without reduction does not address a displaced unstable fracture.",
+      "ref": "s24"
+    }
+  ]
+}

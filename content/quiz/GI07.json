@@ -1,0 +1,107 @@
+{
+  "slot": "GI07",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 26-year-old woman with known ileal Crohn disease has worsening abdominal pain and diarrhea. Coronal image from a CT enterography is shown. What do the arrows indicate?",
+      "image": { "src": "10165970/rb-56-02-0095-g09.webp", "crop": null, "alt": "Coronal contrast-enhanced CT enterography of the abdomen" },
+      "options": ["Engorged vasa recta (comb sign)", "Fibrofatty proliferation", "Chronic mesenteric venous occlusion with collaterals", "Reactive mesenteric lymph nodes", "Inflammatory mass"],
+      "answer": 0,
+      "explain": "Multiple parallel, prominent vessels running perpendicular to an inflamed loop are engorged vasa recta, the comb sign, reflecting increased blood flow to a segment with active inflammation. Chronic mesenteric venous occlusion instead shows narrowed central mesenteric veins with tortuous collaterals, and fibrofatty proliferation is an expansion of fat density that separates the loop from its neighbors rather than a row of enhancing vessels.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 22-year-old man has abdominal pain, diarrhea and an elevated C-reactive protein. Contrast-enhanced coronal fat-suppressed T1-weighted MR enterography image is shown. Which mural enhancement pattern do the arrowed loops demonstrate?",
+      "image": { "src": "10165970/rb-56-02-0095-g01.webp", "crop": [0.311, 0, 0.653, 1], "alt": "Coronal contrast-enhanced fat-suppressed T1-weighted MR enterography" },
+      "options": ["Stratified (trilaminar) hyperenhancement", "Homogeneous transmural hyperenhancement", "Mural hypoenhancement", "Normal enhancement of collapsed loops", "Isolated serosal enhancement"],
+      "answer": 0,
+      "explain": "The arrowed loops show a bright inner layer and bright outer layer separated by a less-enhancing, edematous middle layer: stratified (trilaminar) hyperenhancement, which in this setting accompanies mural edema and active inflammation. Homogeneous hyperenhancement involves all layers uniformly and is less specific, since it can also be seen with fibrosis, ischemia or collagen deposition.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 41-year-old man has had ileal Crohn disease for 15 years. Axial contrast-enhanced CT enterography image is shown. What do the arrows indicate?",
+      "image": { "src": "10165970/rb-56-02-0095-g10.webp", "crop": null, "alt": "Axial contrast-enhanced CT enterography of the abdomen" },
+      "options": ["Fibrofatty proliferation", "Perienteric edema", "Inflammatory mass", "Mesenteric abscess", "Engorged vasa recta"],
+      "answer": 0,
+      "explain": "The arrows mark an expanded collar of fat-density tissue that pushes neighboring loops away from the diseased ileum: fibrofatty proliferation (creeping fat), a sign of long-standing disease. Perienteric edema would increase the attenuation of the fat (stranding) next to an actively inflamed loop rather than add clean fat volume, and an abscess requires a walled, enhancing fluid collection.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 33-year-old woman with Crohn disease has persistent pain despite biologic therapy. Axial CT enterography image is shown. Using the consensus Crohn disease nomenclature, how should the finding indicated by the arrows be described?",
+      "image": { "src": "10165970/rb-56-02-0095-g06.webp", "crop": null, "alt": "Axial contrast-enhanced CT enterography of the abdomen" },
+      "options": ["Complex fistula", "Simple fistula", "Sinus tract", "Inflammatory mass", "Abscess"],
+      "answer": 0,
+      "explain": "Multiple tracts converging between several tethered bowel loops in a star or asterisk configuration define a complex fistula. A simple fistula is a single extraenteric tract linking one loop to another loop or organ, and a sinus tract is a blind-ending tract into the perienteric fat that does not reach another structure.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 29-year-old man with active ileal Crohn disease presents to the emergency department with sudden worsening of abdominal pain. Coronal contrast-enhanced CT image is shown. What is the next best step?",
+      "image": { "src": "10165970/rb-56-02-0095-g07.webp", "crop": null, "alt": "Coronal contrast-enhanced CT of the abdomen" },
+      "options": ["Urgent surgical evaluation", "Escalate biologic therapy and reassess in 3 months", "Elective MR enterography", "CT-guided percutaneous drainage", "Ileocolonoscopy within 24 hours"],
+      "answer": 0,
+      "explain": "Small extraluminal gas bubbles next to an actively inflamed loop indicate free perforation, a form of penetrating disease that requires surgical evaluation. Percutaneous drainage is appropriate for a walled abscess, not for free perforation, and endoscopy or delayed imaging would postpone needed surgical care.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 35-year-old woman with Crohn disease has postprandial cramping and bloating. Axial T2-weighted MR enterography image is shown. The narrowed ileal segment (arrows) has more than 50% luminal narrowing relative to normal bowel. Which additional finding shown here is required to call this a stenosis under the consensus definition?",
+      "image": { "src": "10165970/rb-56-02-0095-g03.webp", "crop": [0, 0.705, 1, 1], "alt": "Axial T2-weighted MR enterography of the pelvis" },
+      "options": ["Unequivocal upstream dilation greater than 3 cm", "Wall thickness greater than 10 mm", "Restricted diffusion in the narrowed wall", "Engorged vasa recta at the narrowed segment", "Antimesenteric sacculations"],
+      "answer": 0,
+      "explain": "In the consensus lexicon, stenosis requires at least 50% luminal narrowing compared with adjacent normal bowel plus unequivocal upstream dilation above 3 cm; here the loops proximal to the narrowed segment are markedly distended with fluid. Narrowing without upstream dilation is only probable stenosis, and wall thickness, diffusion restriction or the comb sign describe inflammation, not obstruction.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "On MR enterography in a patient with Crohn disease, a segment of terminal ileum has a thickened wall that is hyperintense on single-shot T2-weighted images without fat suppression. Which sequence best determines whether the high signal represents mural edema or intramural fat?",
+      "options": ["Fat-suppressed T2-weighted imaging", "Non-fat-suppressed T1-weighted imaging", "Balanced steady-state free precession cine", "Diffusion-weighted imaging", "Delayed post-contrast T1-weighted imaging"],
+      "answer": 0,
+      "explain": "Both edema and fat are bright on T2-weighted images without fat suppression. With fat suppression, edema stays hyperintense while mural fat loses signal, so the fat-suppressed T2 sequence separates active inflammation from chronic fat deposition. Diffusion-weighted imaging is tempting but restricts nonspecifically, including in collapsed loops and luminal content.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 52-year-old man with long-standing ileal Crohn disease undergoes CT enterography. A focal segment of distal ileum shows asymmetric wall thickening measuring 18 mm. What is the most important consideration?",
+      "options": ["Neoplasia should be suspected", "Typical severe active inflammation", "Chronic fibrotic stenosis", "Expected fibrofatty proliferation", "Artifact from inadequate distention"],
+      "answer": 0,
+      "explain": "Crohn wall thickening is graded mild (3–5 mm), moderate (5–10 mm) or severe (over 10 mm), but thickening over 15 mm, especially when asymmetric, is not expected from inflammation and should raise concern for malignancy such as adenocarcinoma or lymphoma. Calling it simply severe active disease risks missing a tumor.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "CT enterography in a patient with long-standing Crohn disease shows narrowed central mesenteric veins supplying the diseased ileum, with numerous small collateral vessels and no intraluminal filling defect. How should this be reported?",
+      "options": ["Chronic mesenteric venous occlusion", "Acute mesenteric venous thrombosis", "Engorged vasa recta", "Mesenteric venous tumor thrombus", "Portal hypertensive varices"],
+      "answer": 0,
+      "explain": "Narrowed central mesenteric veins with chronic-appearing collaterals represent chronic mesenteric venous occlusion. The consensus reserves the word thrombosis for acute cases, in which the vein is distended by thrombus, because labeling chronic occlusion as thrombosis can lead to unnecessary anticoagulation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "CT enterography in a patient with active terminal ileal Crohn disease shows ill-defined inflammatory soft tissue in the adjacent mesenteric fat, with no wall and no organized fluid component. What is the preferred consensus term?",
+      "options": ["Inflammatory mass", "Phlegmon", "Abscess", "Sinus tract", "Fibrofatty proliferation"],
+      "answer": 0,
+      "explain": "Ill-defined inflammation of the fat next to an actively inflamed loop, without a wall or organized fluid, is termed an inflammatory mass; the older word phlegmon is on the list of terms to avoid. An abscess requires a fluid collection with a well-defined enhancing wall, a distinction that matters because only an abscess is a drainage target.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 24-year-old man with Crohn disease has MR enterography for disease monitoring. The small bowel findings are stable, but several small focal dilatations of the intrahepatic bile ducts are noted. What is the next best step?",
+      "options": ["MR cholangiopancreatography", "Repeat MR enterography in 12 months", "Endoscopic ultrasound of the pancreas", "Hepatobiliary scintigraphy", "Percutaneous liver biopsy"],
+      "answer": 0,
+      "explain": "Primary sclerosing cholangitis is an important extraintestinal manifestation of inflammatory bowel disease, and its early form may be seen on enterography as small focal intrahepatic ductal dilatations. Dedicated MRCP is the appropriate next study to evaluate the biliary tree for strictures and beading; liver biopsy is not the first step.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 17-year-old girl with Crohn disease needs imaging to decide whether an ileal stenosis is driven mainly by active inflammation or by fibrosis. She is stable and cooperative. Which examination is best suited?",
+      "options": ["MR enterography", "CT enterography", "Contrast-enhanced CT with positive oral contrast", "Small bowel follow-through", "Abdominal radiograph"],
+      "answer": 0,
+      "explain": "MR enterography offers superior tissue contrast, multiple sequences and cine assessment of peristalsis, making it the best tool to separate active inflammation from fibrosis, and it avoids ionizing radiation in a young patient who will need repeated imaging. CT enterography is faster with better spatial resolution and suits emergency or less cooperative patients, but it is weaker at tissue characterization.",
+      "ref": "s1"
+    }
+  ]
+}

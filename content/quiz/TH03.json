@@ -1,0 +1,108 @@
+{
+  "slot": "TH03",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 35-year-old previously healthy man has abrupt fever, rigors and productive cough. Axial chest CT is shown. Which morphological pattern of pneumonia is present?",
+      "image": { "src": "6717952/PJR-84-36884-g001.webp", "crop": [0.497, 0, 1, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Lobar pneumonia", "Bronchopneumonia", "Interstitial pneumonia", "Miliary nodular pattern", "Septic emboli"],
+      "answer": 0,
+      "explain": "Dense, confluent consolidation with air bronchograms confined to a single lobe (here the right lower lobe) is the lobar pattern, the most common appearance of pneumococcal community-acquired pneumonia. Bronchopneumonia starts as centrilobular nodules and patchy peribronchial opacities that coalesce, often in several lobes. Interstitial pneumonia shows septal thickening, nodules and ground glass rather than lobar consolidation.",
+      "ref": "s1"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 20-year-old college student has 10 days of low-grade fever, headache and dry cough. Axial chest CT is shown. Which organism is most likely?",
+      "image": { "src": "6717952/PJR-84-36884-g003.webp", "crop": null, "alt": "Axial chest CT, lung window" },
+      "options": ["Mycoplasma pneumoniae", "Klebsiella pneumoniae", "Streptococcus pneumoniae", "Nocardia asteroides", "Legionella pneumophila"],
+      "answer": 0,
+      "explain": "Peribronchial lobular consolidation with centrilobular nodules, surrounding ground glass and bronchial wall thickening in a young patient is typical of Mycoplasma pneumonia. Pneumococcus usually produces lobar consolidation, and Klebsiella dense lobar consolidation with an expanded lobe in older, debilitated or alcoholic patients. Nocardia is mainly a disease of immunocompromised hosts.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 60-year-old man with alcohol use disorder and chronic lung disease has fever and cough. Axial chest CT is shown; the arrow marks the posterior margin of the opacity. Which organism is classically associated with this appearance?",
+      "image": { "src": "6717952/PJR-84-36884-g005.webp", "crop": [0.54, 0, 1, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Klebsiella pneumoniae", "Streptococcus pneumoniae", "Staphylococcus aureus", "Mycoplasma pneumoniae", "Legionella pneumophila"],
+      "answer": 0,
+      "explain": "Dense right upper lobe consolidation with air bronchograms and a bulging interlobar fissure reflects the large inflammatory exudate of Klebsiella (Friedlander) pneumonia, which increases lobar volume. Pneumococcal lobar pneumonia typically leaves lung volume unchanged. Klebsiella can be complicated by abscess and pulmonary gangrene.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old man with diabetes has 3 weeks of fever and productive cough. Contrast-enhanced axial CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "6717952/PJR-84-36884-g006.webp", "crop": [0.515, 0, 1, 0.755], "alt": "Axial contrast-enhanced chest CT, mediastinal window" },
+      "options": ["Lung abscess", "Empyema", "Pneumatocele", "Infected bulla", "Bronchogenic cyst"],
+      "answer": 0,
+      "explain": "A round, thick-walled cavity with an air-fluid level within the right upper lobe parenchyma is a lung abscess; Gram-negative organisms such as E. coli cavitate and cause effusions more often than other pneumonias. An empyema lies in the pleural space and conforms to the chest wall rather than forming a round intrapulmonary cavity. A pneumatocele is thin walled and usually contains no fluid.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 50-year-old man with alcohol use disorder has fever and foul-smelling sputum. Axial chest CT is shown. Which organisms are most likely responsible?",
+      "image": { "src": "6717952/PJR-84-36884-g007.webp", "crop": [0, 0.555, 1, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Mixed oral anaerobes", "Legionella pneumophila", "Cytomegalovirus", "Mycoplasma pneumoniae", "Respiratory syncytial virus"],
+      "answer": 0,
+      "explain": "Bilateral cavitating consolidations in the dependent posterior lower lobes in a patient with alcohol use disorder indicate aspiration pneumonia with abscess formation. Aspiration infections are usually polymicrobial and dominated by oropharyngeal anaerobes such as Bacteroides, Fusobacterium and Actinomyces. Legionella causes rapidly progressive multilobar consolidation but cavitation in dependent segments points to aspiration.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 25-year-old woman has had recurrent left-sided chest infections since early childhood. Axial chest CT in lung window is shown. Which childhood infection is classically implicated in this condition?",
+      "image": { "src": "6717952/PJR-84-36884-g011.webp", "crop": [0, 0.505, 0.49, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Adenovirus", "Respiratory syncytial virus", "Varicella-zoster virus", "Influenza virus", "Staphylococcus aureus"],
+      "answer": 0,
+      "explain": "A small left lung with reduced vascularity and cystic bronchiectasis in the left lower lobe is the Swyer-James-MacLeod pattern of postinfectious obliterative bronchiolitis. Adenovirus infection before about 2 years of age is the classic cause and can lead to bronchiectasis and obliterative bronchiolitis. RSV causes bronchiolitis in infants but is not the classic cause of this syndrome.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old man develops cough and dyspnea 3 days after a diffuse vesicular rash appeared. Axial chest CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "6717952/PJR-84-36884-g013.webp", "crop": [0.485, 0, 1, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Varicella pneumonia", "Miliary tuberculosis", "Cytomegalovirus pneumonia", "Mycoplasma pneumonia", "Hematogenous metastases"],
+      "answer": 0,
+      "explain": "Innumerable tiny nodules scattered throughout both lungs alongside a vesicular rash indicate varicella pneumonia, which is more common in adults than in children. The nodules usually resolve but may rarely persist and calcify. Miliary tuberculosis can look identical on CT, so the concurrent rash is what points to varicella.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "Several workers in the same office building develop severe pneumonia, and the building's air-conditioning system is implicated. Radiographs show peripheral segmental consolidation that progresses rapidly and becomes bilateral. Which organism is most likely?",
+      "options": ["Legionella pneumophila", "Mycoplasma pneumoniae", "Klebsiella pneumoniae", "Staphylococcus aureus", "Respiratory syncytial virus"],
+      "answer": 0,
+      "explain": "Legionella occurs in outbreaks spread by droplets of contaminated water from air conditioners and humidifiers. It begins as peripheral segmental consolidation that progresses rapidly and becomes bilateral in about half of cases. Imaging lags behind clinical improvement, so persistent opacities after successful treatment should not by themselves suggest treatment failure.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 2-year-old recovering from Staphylococcus aureus pneumonia has new thin-walled, air-filled cystic spaces in the right upper lobe on a follow-up radiograph. He is improving clinically. What is the most appropriate management?",
+      "options": ["Expectant management with imaging follow-up", "Surgical resection of the cysts", "Percutaneous catheter drainage", "Bronchoscopy for a foreign body", "CT angiography for sequestration"],
+      "answer": 0,
+      "explain": "These are pneumatoceles, thin-walled air cysts that appear during the first week of staphylococcal pneumonia and resolve spontaneously over weeks to months. Follow-up is appropriate, watching for the main complication, pneumothorax. Drainage or resection would be appropriate for an abscess or empyema, not for uncomplicated pneumatoceles.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old woman with community-acquired right lower lobe pneumonia has not improved after 10 days of appropriate antibiotics. What is the most appropriate next imaging study?",
+      "options": ["Chest CT", "Repeat chest radiograph in 6 weeks", "Chest MRI", "Ventilation-perfusion scan", "FDG PET-CT"],
+      "answer": 0,
+      "explain": "CT is not used for the initial evaluation of pneumonia but is indicated when response to treatment is unusually slow. It can detect complications such as abscess or empyema, reveal an underlying lung disease or lesion, and characterize complex pneumonia. Waiting 6 weeks would delay recognition of a drainable collection or an obstructing tumor.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A bedridden patient aspirates oropharyngeal contents while lying supine. Which lung segments are most likely to be affected?",
+      "options": ["Posterior upper lobe and superior lower lobe segments", "Basal segments of the lower lobes", "Anterior segments of the upper lobes", "Lingula and right middle lobe", "Apical segments of the upper lobes"],
+      "answer": 0,
+      "explain": "Aspiration follows gravity: in a recumbent patient the dependent posterior segments of the upper lobes and superior segments of the lower lobes are involved. In an upright patient the basal segments of the lower lobes are affected instead. The right lung is involved more often than the left.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 4-month-old infant has cough and wheeze during the winter. The chest radiograph shows peribronchial opacities with hyperinflation. Which virus is the most likely cause?",
+      "options": ["Respiratory syncytial virus", "Cytomegalovirus", "Varicella-zoster virus", "Adenovirus", "Influenza B virus"],
+      "answer": 0,
+      "explain": "RSV is the most common cause of viral lower respiratory tract infection in young children, producing bronchiolitis and bronchopneumonia with peribronchial opacities and hyperinflation. Early CT shows centrilobular nodules and tree-in-bud opacities. Adenovirus is a less common cause in infants, and CMV mainly affects immunocompromised patients.",
+      "ref": "s3"
+    }
+  ]
+}

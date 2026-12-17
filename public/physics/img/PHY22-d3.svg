@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" width="880" height="470" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="28" font-size="14" fill="#1f2937" font-weight="bold">(a) Object and one projection</text>
+<circle cx="140" cy="200" r="100" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+<line x1="140" y1="70" x2="140" y2="352" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="200" y1="70" x2="200" y2="352" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="140" cy="200" r="7" fill="#2563eb"/><circle cx="200" cy="155" r="7" fill="#dc2626"/>
+<line x1="140" y1="200" x2="200" y2="155" stroke="#374151" stroke-width="1.5"/>
+<text x="158" y="166" font-size="14" fill="#1f2937">r</text>
+<rect x="30" y="352" width="220" height="12" fill="#374151"/>
+<line x1="50" y1="56" x2="50" y2="70" stroke="#374151" stroke-width="1.5"/><polygon points="50,76 46,68 54,68" fill="#374151"/>
+<line x1="80" y1="56" x2="80" y2="70" stroke="#374151" stroke-width="1.5"/><polygon points="80,76 76,68 84,68" fill="#374151"/>
+<line x1="110" y1="56" x2="110" y2="70" stroke="#374151" stroke-width="1.5"/><polygon points="110,76 106,68 114,68" fill="#374151"/>
+<line x1="140" y1="56" x2="140" y2="70" stroke="#374151" stroke-width="1.5"/><polygon points="140,76 136,68 144,68" fill="#374151"/>
+<line x1="170" y1="56" x2="170" y2="70" stroke="#374151" stroke-width="1.5"/><polygon points="170,76 166,68 174,68" fill="#374151"/>
+<line x1="200" y1="56" x2="200" y2="70" stroke="#374151" stroke-width="1.5"/><polygon points="200,76 196,68 204,68" fill="#374151"/>
+<line x1="230" y1="56" x2="230" y2="70" stroke="#374151" stroke-width="1.5"/><polygon points="230,76 226,68 234,68" fill="#374151"/>
+<text x="140" y="50" font-size="13" fill="#1f2937" text-anchor="middle">parallel rays at angle θ</text>
+<text x="140" y="386" font-size="13" fill="#1f2937" text-anchor="middle">Detector: projection at angle θ</text>
+<text x="140" y="410" font-size="13" fill="#1f2937" text-anchor="middle">each reading = ln(I₀/I) = Σ μ·Δx</text>
+<text x="140" y="440" font-size="13" fill="#1f2937" text-anchor="middle">Off-center point lands at s = r cos(θ − φ)</text>
+<text x="300" y="28" font-size="14" fill="#1f2937" font-weight="bold">(b) Sinogram</text>
+<rect x="310" y="70" width="230" height="300" fill="#f9fafb" stroke="#374151" stroke-width="1.5"/>
+<line x1="425" y1="70" x2="425" y2="370" stroke="#2563eb" stroke-width="3"/>
+<path d="M 484.9 70.0 L 487.9 73.3 L 490.6 76.7 L 493.0 80.0 L 495.0 83.3 L 496.7 86.7 L 498.1 90.0 L 499.1 93.3 L 499.7 96.7 L 500.0 100.0 L 499.9 103.3 L 499.4 106.7 L 498.6 110.0 L 497.4 113.3 L 495.9 116.7 L 494.0 120.0 L 491.8 123.3 L 489.3 126.7 L 486.4 130.0 L 483.3 133.3 L 479.9 136.7 L 476.1 140.0 L 472.2 143.3 L 468.0 146.7 L 463.6 150.0 L 459.0 153.3 L 454.3 156.7 L 449.4 160.0 L 444.4 163.3 L 439.3 166.7 L 434.1 170.0 L 428.9 173.3 L 423.7 176.7 L 418.5 180.0 L 413.3 183.3 L 408.1 186.7 L 403.1 190.0 L 398.1 193.3 L 393.3 196.7 L 388.6 200.0 L 384.2 203.3 L 379.9 206.7 L 375.8 210.0 L 372.0 213.3 L 368.4 216.7 L 365.1 220.0 L 362.1 223.3 L 359.4 226.7 L 357.0 230.0 L 355.0 233.3 L 353.3 236.7 L 351.9 240.0 L 350.9 243.3 L 350.3 246.7 L 350.0 250.0 L 350.1 253.3 L 350.6 256.7 L 351.4 260.0 L 352.6 263.3 L 354.1 266.7 L 356.0 270.0 L 358.2 273.3 L 360.7 276.7 L 363.6 280.0 L 366.7 283.3 L 370.1 286.7 L 373.9 290.0 L 377.8 293.3 L 382.0 296.7 L 386.4 300.0 L 391.0 303.3 L 395.7 306.7 L 400.6 310.0 L 405.6 313.3 L 410.7 316.7 L 415.9 320.0 L 421.1 323.3 L 426.3 326.7 L 431.5 330.0 L 436.7 333.3 L 441.9 336.7 L 446.9 340.0 L 451.9 343.3 L 456.7 346.7 L 461.4 350.0 L 465.8 353.3 L 470.1 356.7 L 474.2 360.0 L 478.0 363.3 L 481.6 366.7 L 484.9 370.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+<line x1="518" y1="70" x2="518" y2="370" stroke="#d97706" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="425" y="392" font-size="13" fill="#1f2937" text-anchor="middle">Detector position s</text>
+<text x="300" y="280" font-size="13" fill="#1f2937" transform="rotate(-90 300 280)">Projection angle θ: 0 → 360°</text>
+<text x="314" y="418" font-size="13" fill="#2563eb">Blue: point at isocenter (straight line)</text>
+<text x="314" y="438" font-size="13" fill="#dc2626">Red: off-center point (sine curve)</text>
+<text x="314" y="458" font-size="13" fill="#d97706">Amber: dead channel → ring artifact</text>
+<text x="590" y="28" font-size="14" fill="#1f2937" font-weight="bold">(c) Back projection</text>
+<rect x="625" y="48" width="200" height="194" fill="#f9fafb" stroke="#374151" stroke-width="1.5"/>
+<line x1="630.0" y1="145.0" x2="820.0" y2="145.0" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="637.2" y1="108.6" x2="812.8" y2="181.4" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="657.8" y1="77.8" x2="792.2" y2="212.2" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="688.6" y1="57.2" x2="761.4" y2="232.8" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="725.0" y1="50.0" x2="725.0" y2="240.0" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="761.4" y1="57.2" x2="688.6" y2="232.8" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="792.2" y1="77.8" x2="657.8" y2="212.2" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="812.8" y1="108.6" x2="637.2" y2="181.4" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="725" cy="145" r="6" fill="#7c3aed"/>
+<text x="725" y="262" font-size="13" fill="#1f2937" text-anchor="middle">Unfiltered: star, 1/r blur</text>
+<line x1="630" y1="360" x2="820" y2="360" stroke="#374151" stroke-width="1.5"/>
+<path d="M 630 360.0 L 631 360.0 L 632 360.0 L 633 360.0 L 634 360.0 L 635 360.0 L 636 360.0 L 637 360.0 L 638 360.0 L 639 360.0 L 640 360.0 L 641 360.0 L 642 360.1 L 643 360.1 L 644 360.1 L 645 360.1 L 646 360.1 L 647 360.1 L 648 360.1 L 649 360.1 L 650 360.1 L 651 360.1 L 652 360.1 L 653 360.1 L 654 360.1 L 655 360.1 L 656 360.1 L 657 360.1 L 658 360.1 L 659 360.1 L 660 360.1 L 661 360.1 L 662 360.1 L 663 360.1 L 664 360.1 L 665 360.1 L 666 360.1 L 667 360.1 L 668 360.1 L 669 360.1 L 670 360.1 L 671 360.1 L 672 360.1 L 673 360.1 L 674 360.1 L 675 360.1 L 676 360.1 L 677 360.2 L 678 360.2 L 679 360.2 L 680 360.2 L 681 360.2 L 682 360.2 L 683 360.2 L 684 360.2 L 685 360.2 L 686 360.2 L 687 360.2 L 688 360.3 L 689 360.3 L 690 360.3 L 691 360.3 L 692 360.3 L 693 360.3 L 694 360.4 L 695 360.4 L 696 360.4 L 697 360.4 L 698 360.5 L 699 360.5 L 700 360.6 L 701 360.6 L 702 360.7 L 703 360.7 L 704 360.8 L 705 360.9 L 706 361.0 L 707 361.1 L 708 361.2 L 709 361.4 L 710 361.6 L 711 361.8 L 712 362.1 L 713 362.4 L 714 362.9 L 715 363.5 L 716 364.3 L 717 365.5 L 718 367.1 L 719 369.7 L 720 374.0 L 721 358.8 L 722 343.6 L 723 328.4 L 724 313.2 L 725 298.0 L 726 313.2 L 727 328.4 L 728 343.6 L 729 358.8 L 730 374.0 L 731 369.7 L 732 367.1 L 733 365.5 L 734 364.3 L 735 363.5 L 736 362.9 L 737 362.4 L 738 362.1 L 739 361.8 L 740 361.6 L 741 361.4 L 742 361.2 L 743 361.1 L 744 361.0 L 745 360.9 L 746 360.8 L 747 360.7 L 748 360.7 L 749 360.6 L 750 360.6 L 751 360.5 L 752 360.5 L 753 360.4 L 754 360.4 L 755 360.4 L 756 360.4 L 757 360.3 L 758 360.3 L 759 360.3 L 760 360.3 L 761 360.3 L 762 360.3 L 763 360.2 L 764 360.2 L 765 360.2 L 766 360.2 L 767 360.2 L 768 360.2 L 769 360.2 L 770 360.2 L 771 360.2 L 772 360.2 L 773 360.2 L 774 360.1 L 775 360.1 L 776 360.1 L 777 360.1 L 778 360.1 L 779 360.1 L 780 360.1 L 781 360.1 L 782 360.1 L 783 360.1 L 784 360.1 L 785 360.1 L 786 360.1 L 787 360.1 L 788 360.1 L 789 360.1 L 790 360.1 L 791 360.1 L 792 360.1 L 793 360.1 L 794 360.1 L 795 360.1 L 796 360.1 L 797 360.1 L 798 360.1 L 799 360.1 L 800 360.1 L 801 360.1 L 802 360.1 L 803 360.1 L 804 360.1 L 805 360.1 L 806 360.1 L 807 360.1 L 808 360.1 L 809 360.0 L 810 360.0 L 811 360.0 L 812 360.0 L 813 360.0 L 814 360.0 L 815 360.0 L 816 360.0 L 817 360.0 L 818 360.0 L 819 360.0 L 820 360.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+<text x="725" y="294" font-size="13" fill="#1f2937" text-anchor="middle">Ramp-filtered projection</text>
+<text x="725" y="398" font-size="13" fill="#1f2937" text-anchor="middle">Negative side lobes cancel</text>
+<text x="725" y="416" font-size="13" fill="#1f2937" text-anchor="middle">the blur when back-projected</text>
+<text x="725" y="444" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">FBP: filter every view, then smear back</text>
+</svg>

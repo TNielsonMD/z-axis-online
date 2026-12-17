@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" font-family="Inter, Helvetica, Arial, sans-serif" fill="#1f2937">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<!-- incoming x-rays -->
+<g stroke="#d97706" stroke-width="2">
+<line x1="24" y1="130" x2="92" y2="130"/><line x1="24" y1="180" x2="86" y2="180"/><line x1="24" y1="230" x2="84" y2="230"/><line x1="24" y1="280" x2="86" y2="280"/><line x1="24" y1="330" x2="92" y2="330"/>
+</g>
+<g fill="#d97706">
+<polygon points="98,130 88,125 88,135"/><polygon points="92,180 82,175 82,185"/><polygon points="90,230 80,225 80,235"/><polygon points="92,280 82,275 82,285"/><polygon points="98,330 88,325 88,335"/>
+</g>
+<text x="24" y="96" font-size="13" fill="#d97706">X-rays from</text>
+<text x="24" y="112" font-size="13" fill="#d97706">the patient</text>
+<!-- vacuum envelope -->
+<path d="M126,90 L430,90 L560,196 L560,264 L430,370 L126,370 Q92,230 126,90 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+<!-- input phosphor and photocathode -->
+<path d="M134,98 Q102,230 134,362" fill="none" stroke="#059669" stroke-width="6"/>
+<path d="M143,98 Q111,230 143,362" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<!-- focusing electrodes -->
+<g fill="#9ca3af" stroke="#374151" stroke-width="1">
+<rect x="230" y="96" width="50" height="8"/><rect x="230" y="356" width="50" height="8"/>
+<rect x="340" y="104" width="50" height="8"/><rect x="340" y="348" width="50" height="8"/>
+</g>
+<!-- anode -->
+<g fill="#fee2e2" stroke="#dc2626" stroke-width="1.5">
+<rect x="500" y="170" width="20" height="10"/><rect x="500" y="280" width="20" height="10"/>
+</g>
+<!-- electron paths, full field -->
+<g fill="none" stroke="#2563eb" stroke-width="2">
+<path d="M140,112 Q330,140 470,230 L556,250"/>
+<path d="M128,230 L556,230"/>
+<path d="M140,348 Q330,320 470,230 L556,210"/>
+</g>
+<!-- electron paths, magnification mode -->
+<g fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4">
+<path d="M131,175 Q330,190 470,230 L556,252"/>
+<path d="M131,285 Q330,270 470,230 L556,208"/>
+</g>
+<!-- output phosphor -->
+<line x1="556" y1="204" x2="556" y2="256" stroke="#059669" stroke-width="6"/>
+<!-- optics -->
+<g stroke="#d97706" stroke-width="1.5" opacity="0.8">
+<line x1="560" y1="212" x2="612" y2="216"/><line x1="560" y1="248" x2="612" y2="244"/>
+<line x1="616" y1="216" x2="690" y2="226"/><line x1="616" y1="244" x2="690" y2="234"/>
+</g>
+<ellipse cx="614" cy="230" rx="7" ry="34" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="648" y="190" width="6" height="30" fill="#374151"/><rect x="648" y="240" width="6" height="30" fill="#374151"/>
+<rect x="692" y="200" width="100" height="60" rx="6" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<text x="742" y="226" font-size="13" text-anchor="middle">Video camera</text>
+<text x="742" y="244" font-size="13" text-anchor="middle">(tube or CCD)</text>
+<line x1="792" y1="230" x2="830" y2="230" stroke="#374151" stroke-width="2"/>
+<polygon points="838,230 828,225 828,235" fill="#374151"/>
+<text x="742" y="284" font-size="13" text-anchor="middle">to digitizer and display</text>
+<!-- labels top -->
+<g font-size="13">
+<text x="24" y="52">Input window and</text>
+<text x="24" y="68" fill="#059669">CsI input phosphor</text>
+<line x1="132" y1="74" x2="130" y2="100" stroke="#374151" stroke-width="1"/>
+<text x="170" y="44" fill="#7c3aed">Photocathode</text>
+<line x1="190" y1="50" x2="146" y2="100" stroke="#374151" stroke-width="1"/>
+<text x="292" y="68">Focusing electrodes</text>
+<line x1="320" y1="74" x2="262" y2="96" stroke="#374151" stroke-width="1"/>
+<line x1="350" y1="74" x2="362" y2="104" stroke="#374151" stroke-width="1"/>
+<text x="470" y="68" fill="#dc2626">Anode, +25 to 35 kV</text>
+<line x1="520" y1="74" x2="512" y2="170" stroke="#374151" stroke-width="1"/>
+<text x="580" y="130" fill="#059669">Output phosphor</text>
+<text x="580" y="146" fill="#059669">(about 2.5 cm)</text>
+<line x1="590" y1="150" x2="560" y2="202" stroke="#374151" stroke-width="1"/>
+<text x="600" y="306">Lens</text>
+<line x1="612" y1="294" x2="614" y2="266" stroke="#374151" stroke-width="1"/>
+<text x="646" y="306">Aperture</text>
+<line x1="660" y1="294" x2="652" y2="272" stroke="#374151" stroke-width="1"/>
+</g>
+<text x="300" y="395" font-size="13" text-anchor="middle">Electrons cross at a focal point, so the output image is inverted.</text>
+<!-- legend -->
+<line x1="560" y1="356" x2="592" y2="356" stroke="#2563eb" stroke-width="2"/>
+<text x="600" y="361" font-size="13">Full field of view</text>
+<line x1="560" y1="380" x2="592" y2="380" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="600" y="385" font-size="13">Magnification mode: central input only</text>
+<!-- equations -->
+<rect x="20" y="414" width="840" height="72" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1"/>
+<text x="36" y="438" font-size="14"><tspan font-weight="700">Brightness gain</tspan> = minification gain × flux gain</text>
+<text x="36" y="462" font-size="14">Minification gain = (d<tspan font-size="12" dy="4">input</tspan><tspan dy="-4"> / d</tspan><tspan font-size="12" dy="4">output</tspan><tspan dy="-4">)² = (23 cm / 2.5 cm)² ≈ 85</tspan></text>
+<text x="36" y="480" font-size="14">Flux gain ≈ 50, so brightness gain ≈ 85 × 50 ≈ 4,200</text>
+<text x="490" y="438" font-size="14">Switch 23 cm → 15 cm mode:</text>
+<text x="490" y="462" font-size="14">minification gain falls by (15/23)² = 0.43,</text>
+<text x="490" y="480" font-size="14">so AERC raises input dose rate ≈ 2.4×</text>
+</svg>

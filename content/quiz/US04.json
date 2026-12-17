@@ -1,0 +1,102 @@
+{
+  "slot": "US04",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with alcohol-related cirrhosis undergoes transjugular hepatic venous pressure gradient (HVPG) measurement before elective surgery. Above which HVPG is portal hypertension considered clinically significant?",
+      "options": ["5 mm Hg", "10 mm Hg", "20 mm Hg", "30 mm Hg"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "HVPG, the difference between wedged and free hepatic venous pressure, is the reference surrogate for portal pressure. Clinically significant portal hypertension is defined as HVPG of 10 mm Hg or more, the level at which varices and decompensation can develop, and above about 12 mm Hg the risk of variceal bleeding rises (severe portal hypertension). Values above 5 mm Hg are abnormal but subclinical.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 64-year-old woman with decompensated cirrhosis and ascites has a liver Doppler ultrasound. Color and spectral Doppler of the main portal vein show flow directed away from the liver throughout the cardiac cycle. What does this finding indicate?",
+      "options": ["Advanced portal hypertension with a poor prognosis", "A normal variant of portal venous flow", "Acute portal vein thrombosis", "Tricuspid regurgitation transmitted to the portal vein", "Doppler aliasing from too low a velocity scale"],
+      "answer": 0,
+      "explain": "Hepatofugal (reversed) portal flow means intrahepatic resistance has risen so high that portal blood is diverted away from the liver into portosystemic collaterals; in decompensated cirrhosis it marks advanced portal hypertension and predicts poor outcome. Normal portal flow is hepatopetal at all times. Aliasing would show wrap-around of the highest velocities, not consistent reversal throughout the cycle, so check the color map and spectral baseline before calling reversal.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 55-year-old man with compensated hepatitis C cirrhosis has a surveillance Doppler ultrasound. The main portal vein is patent with hepatopetal flow, but its mean velocity is markedly reduced compared with normal. What is the significance of this finding?",
+      "options": ["Higher risk of future decompensation", "Reassurance that portal pressure is normal", "Evidence of a transjugular shunt malfunction", "An expected effect of fasting before the study", "A sign of hepatic artery stenosis"],
+      "answer": 0,
+      "explain": "As intrahepatic resistance rises in cirrhosis, portal inflow slows; a markedly reduced portal trunk velocity in compensated cirrhosis is associated with progression to decompensation, and with further worsening flow may become to-and-fro or reversed. Low velocity is therefore a marker of portal hypertension rather than reassurance. Doppler parameters are useful markers of hemodynamics but do not precisely predict the HVPG on their own.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 61-year-old woman with cirrhosis has spectral Doppler of the middle hepatic vein. Instead of the expected pattern, the waveform is flattened with little difference between its minimum and maximum velocities. Which statement best describes this finding?",
+      "options": ["Dampened waveform associated with stiffer liver and more severe portal hypertension", "Normal triphasic waveform in a healthy liver", "Exaggerated pulsatility typical of tricuspid regurgitation", "Reversed flow indicating Budd-Chiari syndrome", "Artifact from an insonation angle near 0 degrees"],
+      "answer": 0,
+      "explain": "The normal hepatic vein waveform is phasic (triphasic), reflecting right heart pressure changes transmitted into a compliant liver. In cirrhosis the stiff, fibrotic parenchyma damps these pulsations, producing a flattened, monophasic waveform; a high damping index (minimum divided by maximum velocity) is associated with severe portal hypertension, and the waveform pattern tracks liver stiffness. Tricuspid regurgitation does the opposite and makes the waveform more pulsatile.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A resident measures portal vein velocity in a patient with cirrhosis. The vessel runs nearly perpendicular to the beam, and the angle between the Doppler beam and the vessel is 78 degrees. What is the main problem, and what should be done?",
+      "options": ["Velocity error is large; reposition to an angle of 60 degrees or less", "Velocity is underestimated; increase the wall filter", "Flow direction will be reversed; invert the color map", "Aliasing will occur; decrease the velocity scale", "Signal will saturate; reduce the sample volume to 1 mm"],
+      "answer": 0,
+      "explain": "Doppler shift depends on the cosine of the beam-vessel angle; as the angle approaches 90 degrees the cosine becomes tiny and changes steeply, so small angle-correction errors produce large velocity errors. Measurements should be made with an angle of 60 degrees or less, with the sample volume sized to cover the vessel lumen. A wall filter removes slow flow and would worsen underestimation, not fix the angle problem.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "Portal venous flow volume is to be estimated with duplex Doppler in a patient with suspected portal hypertension. Which calculation is used?",
+      "options": ["Time-averaged mean velocity multiplied by cross-sectional area", "Peak systolic velocity multiplied by vessel diameter", "Peak velocity divided by minimum velocity", "Maximum velocity multiplied by sample volume length", "Mean velocity divided by cross-sectional area"],
+      "answer": 0,
+      "explain": "Flow volume equals the time-averaged mean velocity across the lumen multiplied by the vessel's cross-sectional area, which is why the sample volume should span the whole vessel and the angle should be 60 degrees or less. Using peak velocity overestimates flow because velocities near the wall are slower than in the center. Peak divided by minimum velocity is a waveform index, not a flow volume.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 52-year-old man with cirrhosis is brought in confused, with asterixis but no infection or bleeding. Ultrasound shows splenomegaly, ascites and a large spontaneous splenorenal shunt. What is the link between the shunt and his presentation?",
+      "options": ["Portosystemic shunting bypasses hepatic clearance, causing encephalopathy", "The shunt causes acute portal vein thrombosis", "The shunt raises portal pressure, causing hepatorenal syndrome", "The shunt is a normal variant unrelated to his symptoms", "The shunt compresses the left renal vein, causing uremia"],
+      "answer": 0,
+      "explain": "Collateral pathways that develop in portal hypertension divert portal blood directly to the systemic circulation, so gut-derived toxins such as ammonia escape hepatic clearance and can cause hepatic encephalopathy. The same collateral network produces gastroesophageal and ectopic varices. Spontaneous shunts are a consequence of portal hypertension, not a normal variant, and they decompress rather than raise portal pressure.",
+      "ref": "s1"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 66-year-old man with cirrhosis and moderate ascites is referred for liver stiffness measurement to assess portal hypertension. Which ultrasound elastography approach is most likely to succeed technically?",
+      "options": ["Shear wave elastography under gray-scale guidance", "Transient elastography with the standard probe", "Strain elastography with manual compression", "Transient elastography after a fatty meal", "Color Doppler of the hepatic artery"],
+      "answer": 0,
+      "explain": "Transient elastography sends a mechanical shear wave from a probe without a gray-scale image, and ascites blocks its propagation, so technical success is low in patients with fluid around the liver. Shear wave elastography (including ARFI-based methods) generates the shear wave with an acoustic push inside the liver under B-mode guidance and works in the presence of ascites. Eating raises liver stiffness, so measurements should be taken fasting.",
+      "ref": "s14"
+    },
+    {
+      "kind": "physics",
+      "stem": "A technologist obtains liver stiffness by transient elastography and wants to know whether the median value is reliable. Under traditional quality criteria, which combination indicates a reliable examination?",
+      "options": ["At least 10 valid measurements with IQR/median below 0.30", "At least 3 valid measurements with IQR/median above 0.30", "A single valid measurement taken after a meal", "At least 10 valid measurements with IQR/median above 0.50", "Any number of measurements if the median exceeds 7.1 kPa"],
+      "answer": 0,
+      "explain": "Traditional transient elastography quality criteria require at least 10 valid measurements, a success rate above 60%, and an interquartile range to median ratio below 0.30. A wide IQR/median shows the readings scatter too much to trust the median. Newer criteria allow more variability when the median is low, but a high-variability study with an elevated median is considered poorly reliable.",
+      "ref": "s11"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 70-year-old man with decompensated right heart failure and raised jugular venous pressure has a liver stiffness of 28 kPa on transient elastography. His liver tests are only mildly abnormal. What is the most likely explanation for the high value?",
+      "options": ["Hepatic congestion falsely elevating stiffness", "Established cirrhosis with severe portal hypertension", "Hepatic steatosis lowering the measured stiffness", "Technical error from a fasting examination", "Portal vein thrombosis lowering hepatic inflow"],
+      "answer": 0,
+      "explain": "Liver stiffness reflects anything that makes the liver firmer, not only fibrosis: raised central venous pressure (hepatic congestion), active hepatitis with high aminotransferases, extrahepatic cholestasis and recent food intake all increase the measured value. In a congested liver, a high stiffness cannot be equated with cirrhosis or portal hypertension until the confounder is addressed. Fasting is the recommended condition, not a source of error.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 57-year-old woman with cirrhosis has severe portal hypertension (HVPG 18 mm Hg). Her hepatologist asks which ultrasound elastography target best reflects further changes in portal pressure at this advanced stage. What is the best answer?",
+      "options": ["Spleen stiffness", "Liver stiffness alone", "Hepatic artery resistive index", "Gallbladder wall thickness", "Main portal vein diameter alone"],
+      "answer": 0,
+      "explain": "Liver stiffness correlates well with HVPG in mild to moderate portal hypertension, but the relationship weakens at higher pressures because extrahepatic factors, such as the hyperdynamic splanchnic circulation and collaterals, drive portal pressure independently of liver fibrosis. The spleen sits upstream in the portal circulation and its stiffness reflects that congestion, correlating with HVPG and with varices, and it falls when portal hypertension resolves, for example after liver transplantation.",
+      "ref": "s13"
+    },
+    {
+      "kind": "management",
+      "stem": "A 60-year-old man with newly diagnosed compensated cirrhosis has a liver stiffness of 35 kPa on transient elastography and a platelet count of 85,000/µL. He has never had endoscopy. What is the most appropriate next step regarding varices?",
+      "options": ["Upper endoscopy to screen for varices", "No varices screening is needed", "Repeat elastography in 5 years", "Portal vein Doppler alone to exclude varices", "Contrast-enhanced ultrasound alone to grade varices"],
+      "answer": 0,
+      "explain": "Elastography is sensitive but not specific enough to replace endoscopy for diagnosing esophageal varices; it is mainly useful, combined with platelet count, to identify low-risk patients (low stiffness and normal or near-normal platelets) who may safely avoid screening. A very high liver stiffness with thrombocytopenia places this patient at high risk, so endoscopy is required. No Doppler or contrast parameter reliably detects or grades varices on its own.",
+      "ref": "s10"
+    }
+  ]
+}

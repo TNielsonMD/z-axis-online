@@ -1,0 +1,91 @@
+{
+  "slot": "CA04",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 79-year-old woman underwent transcatheter aortic valve implantation (TAVI) several months ago. Follow-up echocardiography shows rising transprosthetic gradients. An ECG-gated contrast-enhanced cardiac CT image through the prosthesis is shown. What is the most likely diagnosis?",
+      "image": { "src": "6435053/bjr.20180237.g001.webp", "crop": [0, 0, 0.608, 1], "alt": "ECG-gated contrast-enhanced cardiac CT, short-axis reformat through the aortic valve prosthesis" },
+      "options": ["Hypoattenuated leaflet thickening (leaflet thrombosis)", "Pannus formation", "Calcific structural valve degeneration", "Paravalvular pseudoaneurysm", "Paraprosthetic root abscess"],
+      "answer": 0,
+      "explain": "Low-attenuation material thickening a bioprosthetic leaflet within the stent frame early after TAVI is hypoattenuated leaflet thickening, which behaves like subacute thrombus: contrast fails to opacify the thrombus, so the leaflet looks thick and dark, similar to a left ventricular thrombus. Pannus is a later complication (typically beyond a year) that grows in from beneath the sewing ring and has higher attenuation, similar to myocardium. When several leaflets are involved, leaflet motion is restricted and gradients rise.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 74-year-old man has elevated transprosthetic gradients 3 months after TAVI. Gated cardiac CT shows the finding at the arrow, with similar changes on all three cusps and restricted leaflet excursion in systole. He has no contraindication to bleeding. What is the next best step?",
+      "image": { "src": "6435053/bjr.20180237.g001.webp", "crop": [0.63, 0.53, 0.993, 0.99], "alt": "ECG-gated cardiac CT, long-axis reformat through a transcatheter valve leaflet" },
+      "options": ["Therapeutic anticoagulation and follow-up imaging", "Urgent valve-in-valve TAVI", "Redo surgical aortic valve replacement", "Six weeks of intravenous antibiotics", "Reassurance with no further follow-up"],
+      "answer": 0,
+      "explain": "Laminar low-attenuation material on the aortic side of the leaflet is hypoattenuated leaflet thickening, which represents subacute leaflet thrombosis. CT registries show complete resolution, with restoration of normal leaflet motion, after therapeutic anticoagulation, so this is the first step rather than reintervention. Valve-in-valve or surgical replacement is reserved for failure that does not respond, and antibiotics would only be appropriate if there were clinical evidence of endocarditis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 70-year-old woman had a surgical bioprosthetic aortic valve replacement 9 years ago and now has slowly rising transprosthetic gradients. Gated cardiac CT image just below the sewing ring is shown; the abnormal tissue (arrows) is heterogeneous, contains small foci of calcification, and enhances to a level similar to the septal myocardium. What is the most likely diagnosis?",
+      "image": { "src": "6435053/bjr.20180237.g002.webp", "crop": [0.555, 0, 1, 0.5], "alt": "ECG-gated contrast-enhanced cardiac CT, short-axis reformat at the base of an aortic valve prosthesis" },
+      "options": ["Pannus formation", "Leaflet thrombosis", "Prosthetic valve vegetation", "Aortic root abscess", "Patient-prosthesis mismatch"],
+      "answer": 0,
+      "explain": "Circumferential tissue growing in from beneath the sewing ring years after surgery, with calcification, neovascular enhancement and attenuation similar to myocardium (typically above about 145 HU), is pannus, a fibroblastic and microvascular biofilm that restricts the leaflet bases. Leaflet thrombosis is the main differential: it occurs earlier, sits on the leaflets and is low in attenuation (below about 90 HU, darker than myocardium). Patient-prosthesis mismatch is a sizing problem present from implantation, with no abnormal tissue.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 76-year-old man with a surgical bioprosthetic aortic valve placed 10 years ago develops new severe prosthetic regurgitation; transesophageal echocardiography is limited by acoustic shadowing. A gated cardiac CT reformat through the left ventricular outflow tract is shown (dashed line marks the valve plane). What does the arrow indicate?",
+      "image": { "src": "6435053/bjr.20180237.g004.webp", "crop": [0, 0, 0.715, 1], "alt": "ECG-gated contrast-enhanced cardiac CT, oblique long-axis reformat of the aortic root and left ventricular outflow tract" },
+      "options": ["Prolapse of a prosthetic cusp into the outflow tract", "Hypoattenuating thrombus on the aortic side of a leaflet", "Subvalvular pannus from the sewing ring", "Infective vegetation on the aortic side of a cusp", "Paravalvular pseudoaneurysm of the root"],
+      "answer": 0,
+      "explain": "A prosthetic cusp sags below the valve plane into the left ventricular outflow tract, so the cusps fail to coapt and the valve leaks. This is structural valve degeneration, a calcification-driven process of leaflet thickening, retraction, perforation or prolapse that limits bioprosthesis durability and causes stenosis, regurgitation or both. CT shows the mechanism when echo windows are poor and helps plan valve-in-valve TAVI. Thrombus and vegetations appear as low-attenuation masses on the leaflet rather than a displaced cusp.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "An 80-year-old man who had a surgical bioprosthetic aortic valve replacement 7 years ago presents with fever, back pain from vertebral discitis, and streptococcal bacteremia. Transesophageal echocardiography is nondiagnostic. Gated cardiac CT is shown; the lesion at the arrow measures 84 HU and is attached to a cusp commissure. What is the most likely diagnosis?",
+      "image": { "src": "6435053/bjr.20180237.g005.webp", "crop": [0, 0, 0.59, 1], "alt": "ECG-gated contrast-enhanced cardiac CT, three-chamber reformat" },
+      "options": ["Vegetation of prosthetic valve endocarditis", "Pannus formation", "Calcific structural valve degeneration", "Sinus of Valsalva pseudoaneurysm", "Patient-prosthesis mismatch"],
+      "answer": 0,
+      "explain": "In a bacteremic patient with a prosthetic valve and a septic focus, a low-attenuation mass adherent to a cusp is a vegetation; its attenuation below myocardium is in keeping with a thrombotic vegetation. Cardiac CT can identify large vegetations and the paraprosthetic complications (abscess, pseudoaneurysm) that change management when echo is limited by prosthetic artifact. Pannus would be higher attenuation, similar to myocardium, and arise from beneath the sewing ring rather than form a discrete mass on a cusp.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old man has had a mechanical aortic valve replacement. Gated cardiac CT angiography is performed for a mass adjacent to the aortic root seen on echocardiography. An oblique reformat is shown; the round structure (asterisk, arrow) fills with contrast to the same degree as the aorta. What is the most likely diagnosis?",
+      "image": { "src": "6435053/bjr.20180237.g006.webp", "crop": [0, 0, 0.338, 1], "alt": "ECG-gated contrast-enhanced cardiac CT, oblique reformat of the aortic root" },
+      "options": ["Saccular pseudoaneurysm of the aortic root", "Paraprosthetic root abscess", "Pericardial cyst", "Left atrial appendage thrombus", "Fluid in the superior pericardial recess"],
+      "answer": 0,
+      "explain": "A saccular outpouching from the aortic root that opacifies like the blood pool after valve surgery is a pseudoaneurysm, a complication of suture dehiscence or infection. CT shows its size and relation to the coronary arteries and great vessels; a pseudoaneurysm tracking along the left side of the root can compress the left main coronary artery in systole. A root abscess is a low-attenuation, non-opacifying paraprosthetic collection, and a cyst or recess fluid would be water attenuation.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 68-year-old man with a mechanical aortic valve and a large body habitus is referred for gated cardiac CT for suspected prosthetic obstruction. Which protocol adjustment best reduces the dark photon starvation artifact adjacent to the valve frame?",
+      "options": ["Increase tube voltage to 140 kV", "Decrease tube voltage to 80 kV", "Reconstruct with a smoother kernel", "Acquire without ECG gating", "Use a lower contrast injection rate"],
+      "answer": 0,
+      "explain": "Dense metal causes photon starvation and dark streaks next to the frame. Higher-energy beams penetrate better, so 120 kV is used for prosthetic valves, raised to 140 kV for dense mechanical valves or large patients. Lowering kV, the usual dose-saving move for coronary CT, makes metal artifact worse. A sharper (not smoother) kernel improves definition of the frame margins, and ECG gating is mandatory because the annulus moves through the cardiac cycle.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 72-year-old woman with a bioprosthetic aortic valve has an elevated transprosthetic gradient, and the clinical question is whether leaflet opening is restricted. Prospective ECG-gated cardiac CT is planned. Which acquisition window best answers this question?",
+      "options": ["Systolic phase with padding to end-systole", "Mid-diastolic phase only", "Non-gated arterial phase", "Delayed venous phase", "Non-contrast calcium-scoring acquisition"],
+      "answer": 0,
+      "explain": "The leaflets open in systole, so restricted opening and prosthetic obstruction are judged on systolic images; prospective gating with padding at end-systole covers this. Mid-diastole, the standard quiet phase for coronary CT, is best for anatomic detail of leaflet thickening and for transprosthetic regurgitation (when the valve should be closed), but it cannot show how far the leaflets open. Choosing the phase according to the clinical question is a key step in protocoling valve CT.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "Gated cardiac CT in a patient with prosthetic aortic valve obstruction shows abnormal tissue at the valve. The radiologist compares its attenuation with the interventricular septum. Which finding most favors thrombus over pannus?",
+      "options": ["Attenuation lower than myocardium, below about 90 HU", "Attenuation similar to septal myocardium", "Small foci of calcification within the tissue", "Enhancement from neovascularity", "Origin beneath the sewing ring"],
+      "answer": 0,
+      "explain": "Thrombus is not opacified by contrast and measures below about 90 HU, lower than the adjacent myocardium. Pannus is fibroblastic, neovascularized tissue with attenuation similar to the septum (typically above about 145 HU), often with calcification and enhancement, and it grows in from beneath the sewing ring. Using the myocardium as an internal reference is a simple way to separate the two, which matters because thrombus may resolve with anticoagulation while pannus needs reintervention.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 66-year-old man with a mechanical aortic valve has persistent bacteremia. Transesophageal echocardiography is limited by acoustic shadowing from the prosthesis, and there is concern for paraprosthetic extension. Which imaging test best evaluates for root abscess or pseudoaneurysm?",
+      "options": ["ECG-gated contrast-enhanced cardiac CT", "Repeat transthoracic echocardiography", "Non-contrast chest CT", "Cardiac MRI with phase-contrast imaging", "Chest radiography"],
+      "answer": 0,
+      "explain": "Gated cardiac CT gives a high-resolution 3D dataset that is not limited by body habitus or acoustic shadowing and accurately shows vegetations, abscesses and pseudoaneurysms, changing management in a meaningful minority of patients with suspected prosthetic valve endocarditis. Repeat transthoracic echo has the same prosthetic shadowing problem with worse windows. MRI suffers from metal artifact and limited spatial resolution near a mechanical valve, and non-contrast CT cannot show a perfused pseudoaneurysm or an abscess rim.",
+      "ref": "s7"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "slot": "PHY34",
+  "questions": [
+    {
+      "id": "PHY34-001",
+      "kind": "scenario",
+      "topic": "Projectile hazards",
+      "stem": "A transporter carries a small steel oxygen cylinder from the doorway of a 3 T magnet room toward the scanner. Where along this path is the translational force pulling the cylinder toward the magnet greatest?",
+      "options": [
+        "At the 5 G line painted on the floor, where the fringe field begins",
+        "At isocentre, where the static field is strongest and most uniform",
+        "Near the bore entrance, where field and spatial gradient are both large",
+        "Evenly along the whole path, because the magnet is always on"
+      ],
+      "answer": 2,
+      "explain": "Translational force needs a field that changes with position; for unsaturated steel it scales with B × dB/dz, which peaks near the bore entrance. At isocentre the field is uniform, so the pull is zero even though torque is maximal there. The 5 G line marks a hazard to implanted electronics, not a projectile boundary.",
+      "ref": "s13-4-1-1"
+    },
+    {
+      "id": "PHY34-002",
+      "kind": "calculation",
+      "topic": "SAR and field strength",
+      "stem": "A fast spin-echo protocol produces a whole-body SAR of 0.8 W/kg on a 1.5 T scanner. The same protocol, with identical flip angles, TR and slices, is loaded on a 3 T scanner. What whole-body SAR should be expected?",
+      "options": [
+        "About 3.2 W/kg",
+        "About 1.6 W/kg",
+        "About 0.8 W/kg",
+        "About 6.4 W/kg"
+      ],
+      "answer": 0,
+      "explain": "SAR scales with the square of B0, so doubling the field from 1.5 T to 3 T multiplies SAR by about 4: 0.8 × 4 = 3.2 W/kg. A linear scaling would give 1.6 W/kg, which is the common mistake. At 3.2 W/kg the sequence exceeds the 2 W/kg Normal Mode limit.",
+      "ref": "s13-4-1-2"
+    },
+    {
+      "id": "PHY34-003",
+      "kind": "calculation",
+      "topic": "Reducing SAR",
+      "stem": "At 3 T a fast spin-echo sequence with 180° refocusing pulses exceeds the Normal Mode SAR limit at 3.0 W/kg. The technologist lowers the refocusing flip angle to 120° and changes nothing else. Assuming the refocusing pulses dominate SAR, about what SAR results?",
+      "options": [
+        "About 2.0 W/kg",
+        "About 1.3 W/kg",
+        "About 0.9 W/kg",
+        "About 2.6 W/kg"
+      ],
+      "answer": 1,
+      "explain": "SAR scales with the square of the flip angle: (120/180)² ≈ 0.44, and 3.0 × 0.44 ≈ 1.3 W/kg, now within the 2 W/kg Normal Mode limit. Scaling linearly with flip angle (× 0.67) would give 2.0 W/kg. This is why lowering refocusing angles is a standard SAR fix at 3 T.",
+      "ref": "s13-4-1-2"
+    },
+    {
+      "id": "PHY34-004",
+      "kind": "regulation",
+      "topic": "FDA static field criteria",
+      "stem": "Under FDA guidance, above what static field strength is MR imaging of a 2-week-old neonate considered a significant-risk investigation?",
+      "options": [
+        "1.5 T",
+        "3 T",
+        "8 T",
+        "4 T"
+      ],
+      "answer": 3,
+      "explain": "FDA's significant-risk level for the static field is above 4 T for neonates (1 month or younger) and above 8 T for adults, children and infants older than 1 month. These are thresholds for needing an investigational device exemption, not a cap on equipment. 3 T is the Normal Operating Mode ceiling in the IEC standard, not the FDA criterion.",
+      "ref": "s13-4-1-1"
+    },
+    {
+      "id": "PHY34-005",
+      "kind": "regulation",
+      "topic": "IEC operating modes",
+      "stem": "A body sequence on a clinical scanner is limited by whole-body SAR. What is the whole-body SAR limit in the IEC Normal Operating Mode?",
+      "options": [
+        "2 W/kg",
+        "3.2 W/kg",
+        "4 W/kg",
+        "8 W/kg"
+      ],
+      "answer": 0,
+      "explain": "The IEC whole-body limit is 2 W/kg in Normal Mode and 4 W/kg in First Level Controlled Mode, which needs operator confirmation and medical supervision. 3.2 W/kg is the head SAR limit. 4 W/kg (over 15 min) is also the FDA significant-risk level, which is a different kind of threshold.",
+      "ref": "s13-4-1-2"
+    },
+    {
+      "id": "PHY34-006",
+      "kind": "scenario",
+      "topic": "RF burns: loops",
+      "stem": "After a 30-minute pelvic MRI with normal displayed SAR, a patient has a blistered burn on the inner aspect of both calves. The legs were uncrossed but the calves were touching. What is the most likely mechanism and the preventive step?",
+      "options": [
+        "Excess whole-body SAR from the sequence; reduce the number of slices",
+        "Peripheral nerve stimulation by the gradients; lower the slew rate",
+        "A tissue loop closed at the calf contact; pad between the legs",
+        "Acoustic energy deposited by the gradient coil; use hearing protection"
+      ],
+      "answer": 2,
+      "explain": "Skin-to-skin contact closes a loop through the legs and pelvis, and RF-induced current crowds through the small contact area, burning it even at normal SAR. Insulating pads that keep the calves, thighs and hands apart prevent it. Nerve stimulation and noise do not cause burns, and whole-body SAR was within limits.",
+      "ref": "s13-4-1-2"
+    },
+    {
+      "id": "PHY34-007",
+      "kind": "scenario",
+      "topic": "RF burns: resonant leads",
+      "stem": "A patient monitored with a non-MR-Conditional pulse oximeter suffers a fingertip burn under the probe, although the cable was padded and not looped. Which mechanism best explains this?",
+      "options": [
+        "Torque on the probe's metal parts from the static magnetic field",
+        "The cable acting as a resonant antenna, concentrating RF energy at its tip",
+        "Ferromagnetic heating of the probe as it moved through the fringe field",
+        "Currents induced by the static field as the table moved into the bore"
+      ],
+      "answer": 1,
+      "explain": "A straight conductor whose length is near half the RF wavelength in tissue resonates like an antenna and deposits energy at its tip, so padding alone does not prevent it. The static field does not heat tissue, and torque does not burn. Only MR Conditional monitoring equipment, placed per its instructions, should be used, and unneeded leads removed.",
+      "ref": "s13-4-1-2"
+    },
+    {
+      "id": "PHY34-008",
+      "kind": "pitfall",
+      "topic": "SAR estimation",
+      "stem": "A 60-kg patient is registered by mistake as 120 kg before a 3 T examination. What is the consequence for RF safety?",
+      "options": [
+        "None, because SAR is measured directly with temperature probes",
+        "The scanner will under-power the pulses and images will be noisy but safe",
+        "The scanner will refuse to run any spin-echo sequence at all",
+        "The scanner may allow too much RF power, so true SAR exceeds the display"
+      ],
+      "answer": 3,
+      "explain": "SAR is not measured; the scanner estimates it from transmitted power, the entered weight and a body model. An overstated weight makes the same power look like a lower SAR, so the scanner permits more power and the real SAR in the smaller patient is higher than shown. Accurate weight entry is part of RF safety.",
+      "ref": "s13-4-1-2"
+    },
+    {
+      "id": "PHY34-009",
+      "kind": "calculation",
+      "topic": "Peripheral nerve stimulation",
+      "stem": "A diffusion sequence uses gradients slewing at 200 T/m/s. What dB/dt is experienced by tissue 0.30 m from isocentre along that gradient axis?",
+      "options": [
+        "About 20 T/s",
+        "About 200 T/s",
+        "About 60 T/s",
+        "About 6.7 T/s"
+      ],
+      "answer": 2,
+      "explain": "The gradient field grows linearly with distance from isocentre, so dB/dt = slew rate × distance = 200 × 0.30 = 60 T/s. This is why stimulation is felt peripherally (shoulders, nose, buttocks) rather than at isocentre, where dB/dt is zero. Dividing instead of multiplying gives the wrong small value.",
+      "ref": "s13-4-1-3"
+    },
+    {
+      "id": "PHY34-010",
+      "kind": "scenario",
+      "topic": "NSF and GBCA groups",
+      "stem": "An outpatient with no known kidney disease is scheduled for brain MRI with gadobutrol, an ACR Group II agent. According to current ACR guidance, what renal assessment is required before injection?",
+      "options": [
+        "None; renal function screening is optional before Group II agents",
+        "An eGFR measured within 2 days of the injection for every patient",
+        "An eGFR within 6 weeks for every patient older than 40 years",
+        "A 24-hour urine creatinine clearance measured before the scan"
+      ],
+      "answer": 0,
+      "explain": "For Group II agents, which have few if any unconfounded NSF cases, ACR makes renal function assessment optional. Group I agents are contraindicated in patients at risk (dialysis, CKD 4–5 or acute kidney injury). Older blanket eGFR rules are out of date.",
+      "ref": "s13-4-1-4"
+    },
+    {
+      "id": "PHY34-011",
+      "kind": "calculation",
+      "topic": "Acoustic noise",
+      "stem": "An echo-planar sequence at 3 T produces 112 dB(A) at the patient's ear. The patient wears foam earplugs that attenuate 10 dB. How does this compare with the FDA significant-risk criterion for noise?",
+      "options": [
+        "Acceptable, because the level is below the 140 dB peak criterion",
+        "Exceeds it, because 102 dB(A) with protection is above 99 dB(A)",
+        "Acceptable, because 102 dB(A) is below the 120 dB(A) criterion",
+        "Exceeds it only if the scan lasts longer than 15 minutes in total"
+      ],
+      "answer": 1,
+      "explain": "Significant risk is an A-weighted level above 99 dB(A) with hearing protection in place, or above 140 dB peak unweighted. 112 − 10 = 102 dB(A), which is too high, so better protection, such as earplugs plus muffs, is needed. The 140 dB figure is the separate peak criterion, not a reason to accept the rms level.",
+      "ref": "s13-4-1-3"
+    },
+    {
+      "id": "PHY34-012",
+      "kind": "calculation",
+      "topic": "Specific energy dose",
+      "stem": "A long research protocol runs for 40 minutes at an average whole-body SAR of 3 W/kg in First Level Mode. How does the specific energy dose compare with the current IEC provisions?",
+      "options": [
+        "7.2 W·min/kg, far below the level that triggers any warning",
+        "120 W/kg, which exceeds the First Level whole-body SAR limit",
+        "Over the 14.4 kJ/kg hard stop, so the scanner must end the scan",
+        "120 W·min/kg (7.2 kJ/kg), the level at which IEC proposes a warning"
+      ],
+      "answer": 3,
+      "explain": "Specific energy dose (specific absorption) is SAR × time: 3 W/kg × 40 min = 120 W·min/kg = 7.2 kJ/kg. The 2022 IEC edition removed the old 14.4 kJ/kg hard stop; IEC now proposes a warning at 120 W·min/kg, and manufacturers set their own alerts. The SAR itself (3 W/kg) is within the 4 W/kg First Level limit.",
+      "ref": "s13-4-1-2"
+    },
+    {
+      "id": "PHY34-013",
+      "kind": "regulation",
+      "topic": "Safety zones",
+      "stem": "A site survey shows the fringe field of a new 3 T magnet reaches 12 G in part of a storage room next to the magnet room. Under current ACR guidance, how should that part of the storage room be designated?",
+      "options": [
+        "Zone I, because it is outside the magnet room",
+        "Zone II, because only screening areas are restricted",
+        "Zone III, because areas outside Zone IV above 9 G belong to Zone III",
+        "Zone IV, because any area above 5 G is part of the magnet room"
+      ],
+      "answer": 2,
+      "explain": "ACR includes in Zone III any area outside the magnet room where the field exceeds 9 G (0.9 mT), so it must be access-controlled like the control room. Zone IV is the magnet room itself. The old 5 G line was a pacemaker hazard line, not a Zone IV boundary.",
+      "ref": "s13-4-2-6"
+    },
+    {
+      "id": "PHY34-014",
+      "kind": "scenario",
+      "topic": "MR personnel",
+      "stem": "A housekeeping employee has completed basic MR safety training this year and has been screened. Which statement describes this person's access?",
+      "options": [
+        "Must be accompanied by Level 2 staff in Zone III at all times",
+        "Free access to Zones III and IV, but may not admit Non-MR Personnel",
+        "May screen patients and admit visitors to Zone IV on their own",
+        "No access beyond Zone II, because only technologists may enter Zone III"
+      ],
+      "answer": 1,
+      "explain": "This is Level 1 MR Personnel: basic yearly training gives free access to Zones III and IV after screening, but not authority over Non-MR Personnel. Screening others and controlling access is the job of Level 2 personnel. Non-MR Personnel are the ones who must be accompanied.",
+      "ref": "s13-4-2-5"
+    },
+    {
+      "id": "PHY34-015",
+      "kind": "regulation",
+      "topic": "Patient screening",
+      "stem": "A conscious outpatient fills out an MR screening form at check-in. What additional screening does the ACR require before the patient enters Zone IV?",
+      "options": [
+        "A second screening, at least one done verbally by Level 2 MR Personnel",
+        "Nothing further, provided the patient has signed the written form",
+        "A walk-through ferromagnetic detector in place of a second screening",
+        "Skull and chest radiographs for every patient before entering Zone IV"
+      ],
+      "answer": 0,
+      "explain": "ACR requires at least two screenings for conscious, non-emergent patients, with at least one spoken, interactive review by Level 2 MR Personnel. Ferromagnetic detection supplements screening but never replaces it. Radiographs are used for specific indications, such as metal injury to the eye or an unknown history.",
+      "ref": "s13-4-2-1"
+    },
+    {
+      "id": "PHY34-016",
+      "kind": "pitfall",
+      "topic": "Ferromagnetic detection",
+      "stem": "A patient walks through a ferromagnetic detection system (FMDS) at the Zone III entrance without an alarm. What is the correct conclusion?",
+      "options": [
+        "No metal of any kind is present, so screening can stop here",
+        "Any implants the patient has must therefore be labelled MR Safe",
+        "The patient may enter Zone IV without a Level 2 interview",
+        "Only ferromagnetic objects were excluded; implants still need screening"
+      ],
+      "answer": 3,
+      "explain": "An FMDS responds only to ferromagnetic material, so titanium implants, aluminum patches or a pacemaker lead may pass silently yet still pose RF or device risks. ACR recommends FMDS as an addition to screening, never a substitute. Only nonmetallic items can be MR Safe.",
+      "ref": "s13-4-2-1"
+    },
+    {
+      "id": "PHY34-017",
+      "kind": "pitfall",
+      "topic": "Quench and emergency power-off",
+      "stem": "During a fire alarm a technologist presses the emergency power-off button in the control room. What is the state of the magnet afterward?",
+      "options": [
+        "The field is off, so firefighters may enter Zone IV with their equipment",
+        "The magnet stays at full field; only electrical power is cut",
+        "The field ramps down slowly over several hours after power loss",
+        "The magnet quenches, venting helium through the quench pipe"
+      ],
+      "answer": 1,
+      "explain": "Emergency power-off cuts electricity but leaves the superconducting magnet at full field. Only the quench button ends the field, by boiling off the helium, and it is reserved for life-threatening emergencies or fire. Confusing the two buttons can send responders with steel tools into a live magnet room.",
+      "ref": "s13-4-2-2"
+    },
+    {
+      "id": "PHY34-018",
+      "kind": "scenario",
+      "topic": "Cardiac arrest in Zone IV",
+      "stem": "A patient becomes pulseless on the table of a 1.5 T scanner. What should happen first?",
+      "options": [
+        "Bring the crash cart and defibrillator to the bore to begin resuscitation",
+        "Press the quench button so the code team can enter Zone IV safely",
+        "Start basic life support and move the patient out of Zone IV",
+        "Call the code team into Zone IV and screen its members afterward"
+      ],
+      "answer": 2,
+      "explain": "MR Personnel begin basic life support and move the patient on an MR Conditional stretcher out of Zone IV, where the code team works with its ferromagnetic equipment. Defibrillators, crash carts and unscreened responders never enter Zone IV. Quench is not routine for a code; CPR may start in Zone IV only if moving the patient will take more than a few seconds.",
+      "ref": "s13-4-2-2"
+    },
+    {
+      "id": "PHY34-019",
+      "kind": "scenario",
+      "topic": "Pregnant patients",
+      "stem": "A woman at 10 weeks' gestation has right lower quadrant pain, and ultrasound does not show the appendix. Which approach follows current ACR guidance?",
+      "options": [
+        "Non-contrast MRI at 1.5 T in Normal Operating Mode",
+        "Wait until the second trimester, then perform MRI",
+        "Contrast-enhanced MRI at 7 T for higher signal",
+        "MRI with routine gadolinium to avoid a repeat scan"
+      ],
+      "answer": 0,
+      "explain": "ACR supports MRI in pregnancy at 3 T or less in Normal Mode when it is expected to help and no practical alternative exists, with no trimester restriction. Risks above 3 T are unknown. Gadolinium is not given routinely in pregnancy because it crosses the placenta and recirculates in amniotic fluid.",
+      "ref": "s13-4-2-3"
+    },
+    {
+      "id": "PHY34-020",
+      "kind": "scenario",
+      "topic": "Lactation and GBCA",
+      "stem": "A breast-feeding mother receives a standard dose of a Group II gadolinium agent. She asks whether she must stop nursing. What is the best advice?",
+      "options": [
+        "Stop breast-feeding for 48 hours and discard all expressed milk",
+        "Stop breast-feeding permanently, since gadolinium is excreted in milk",
+        "Stop for 7 days, because gadolinium is retained in the infant's bone",
+        "Continue; she may pump and discard for 12–24 hours if she prefers"
+      ],
+      "answer": 3,
+      "explain": "Less than 0.04% of the dose reaches breast milk and less than 1% of that is absorbed by the infant, so breast-feeding can continue. A mother who prefers may pump and discard for 12–24 hours; stopping longer gains nothing. Longer interruptions are not supported.",
+      "ref": "s13-4-2-3"
+    },
+    {
+      "id": "PHY34-021",
+      "kind": "regulation",
+      "topic": "Pregnant staff",
+      "stem": "An MR technologist is 30 weeks pregnant. Which activity does ACR guidance advise her to avoid?",
+      "options": [
+        "Working in the control room (Zone III)",
+        "Positioning patients and placing coils in Zone IV",
+        "Remaining in Zone IV while the scanner is acquiring images",
+        "Injecting contrast before the scan"
+      ],
+      "answer": 2,
+      "explain": "Pregnant staff may work in Zones III and IV throughout pregnancy, including positioning patients, placing coils and injecting contrast. ACR recommends only that they not stay in Zone IV during active scanning. Zone III work is unrestricted.",
+      "ref": "s13-4-2-3"
+    },
+    {
+      "id": "PHY34-022",
+      "kind": "scenario",
+      "topic": "MR Conditional labeling",
+      "stem": "A neurostimulator is labelled MR Conditional for 1.5 T only, with whole-body SAR below 2 W/kg. The only available scanner is 3 T. What is correct?",
+      "options": [
+        "It may be scanned at 3 T as long as whole-body SAR is kept below 0.5 W/kg",
+        "Scanning at 3 T is off-label and needs a documented MR medical director decision",
+        "It may be scanned at 3 T, because the label shows the device is MR Safe",
+        "It may be scanned at 3 T, because higher fields always reduce implant heating"
+      ],
+      "answer": 1,
+      "explain": "MR Conditional conditions apply only to the field strengths tested; a lead may resonate differently at another frequency, so lowering SAR does not make 3 T on-label. MR Safe is reserved for nonmetallic, nonconducting items. Off-label scanning requires a documented decision by the MR medical director.",
+      "ref": "s13-4-2-4"
+    },
+    {
+      "id": "PHY34-023",
+      "kind": "numbers",
+      "topic": "Fringe field lines",
+      "stem": "Under the current IEC standard recognized by FDA and endorsed by ACR, which fringe-field contour defines the static-field hazard area for people with implanted cardiac devices?",
+      "options": [
+        "9 G (0.9 mT)",
+        "5 G (0.5 mT)",
+        "200 G (20 mT)",
+        "1 G (0.1 mT)"
+      ],
+      "answer": 0,
+      "explain": "The hazard line is now 9 G (0.9 mT), because cardiac devices must tolerate 10 G and 9 G leaves a 1 G margin. The 5 G (0.5 mT) line is the older convention that sites may keep, since it lies outside the 9 G line. The 200 G line marks where many MR Conditional devices may not go.",
+      "ref": "s13-4-2-6"
+    },
+    {
+      "id": "PHY34-024",
+      "kind": "scenario",
+      "topic": "Quality control",
+      "stem": "During weekly QC, the technologist notes that the scanner's centre frequency has shifted noticeably since last week, while transmitter gain is unchanged. What does this most likely indicate?",
+      "options": [
+        "A failing receive coil element",
+        "A slice-position error by the operator",
+        "Excess acoustic noise from the gradients",
+        "A change in the main magnetic field B0"
+      ],
+      "answer": 3,
+      "explain": "The centre frequency is the Larmor frequency, set by B0, so a drift means the static field has changed. A jump in transmitter gain or attenuation would point instead to an RF chain or coil fault. Slice-position errors are found with the ACR phantom, not the frequency check.",
+      "ref": "s13-4-2-7"
+    }
+  ]
+}

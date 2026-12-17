@@ -1,0 +1,90 @@
+{
+  "slot": "IR10",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 51-year-old woman has had constant leakage of fluid from the vagina since a total abdominal hysterectomy 6 weeks ago. Contrast is injected through a catheter placed in the vagina. What is the most likely diagnosis?",
+      "image": { "src": "3312173/sir28392-1.webp", "crop": null, "alt": "Frontal fluoroscopic image of the pelvis during contrast injection" },
+      "options": ["Vesicovaginal fistula", "Ureterovaginal fistula", "Rectovaginal fistula", "Colovesical fistula", "Urethral diverticulum"],
+      "answer": 0,
+      "explain": "Contrast injected into the vagina passes directly into and opacifies the bladder, establishing a vesicovaginal communication, a classic complication of hysterectomy. A ureterovaginal fistula would be shown by contrast leaking from the distal ureter (best seen on CT urography or retrograde study), not by filling of the bladder from the vagina. A rectovaginal fistula would opacify the rectum.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A urologist asks about the most likely origin of a newly diagnosed nonvascular lower urinary tract fistula in a woman with no history of malignancy or pelvic radiation. Which prior event is the most common cause of these fistulas?",
+      "options": ["Hysterectomy", "Diverticulitis", "Cesarean delivery", "Crohn disease", "Pelvic fracture"],
+      "answer": 0,
+      "explain": "Prior pelvic surgery is the leading cause of nonvascular lower urinary tract fistulas, and hysterectomy (abdominal or vaginal) accounts for the large majority of them. Diverticulitis is the classic cause of a colovesical fistula and other inflammatory, malignant, radiation and traumatic causes also occur, but each is less frequent than post-hysterectomy fistula.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 58-year-old woman develops intermittent vaginal leakage of urine after a radical hysterectomy. A ureterovaginal or vesicovaginal fistula is suspected. Which examination is now the first-line imaging test in most centers for evaluating a suspected lower urinary tract fistula?",
+      "options": ["CT urography", "Intravenous pyelography", "Voiding cystourethrography", "Retrograde pyelography", "Contrast enema"],
+      "answer": 0,
+      "explain": "CT urography has largely replaced the older fluoroscopic examinations because it is fast, well tolerated and shows both the urinary tract and the surrounding pelvis in one study. Intravenous pyelography, retrograde studies, cystography and fistulography remain problem-solving tools when CT fails to show the exact fistula site; a contrast enema is reserved for occasional enteric fistulas.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 63-year-old woman has a ureterovaginal fistula after pelvic radiation for cervical cancer. Surgery is judged unsuitable because of a fibrotic, hostile pelvis. Her life expectancy is several years. What is the most appropriate initial interventional treatment?",
+      "options": ["Percutaneous nephrostomy for urinary diversion", "Immediate bilateral ureteral coil embolization", "Endovascular covered stent graft placement", "Transrectal drainage catheter placement", "Observation with oral antibiotics"],
+      "answer": 0,
+      "explain": "Diverting urine away from the fistula with a percutaneous nephrostomy is the first step and allows many fistula tracts to heal over time. Ureteral embolization is effective but irreversible, committing the patient to lifelong nephrostomy drainage, so it is reserved for failure of diversion or when prompt healing is needed. A covered stent graft treats ureteroarterial, not nonvascular, fistulas.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 66-year-old woman with a refractory vesicovaginal fistula after pelvic radiation underwent the procedure shown, using coils and gelatin sponge. Before the procedure, what consequence must she be counseled about?",
+      "image": { "src": "3312173/sir28392-3.webp", "crop": null, "alt": "Frontal fluoroscopic image of the abdomen and pelvis with bilateral catheters" },
+      "options": ["Lifelong dependence on nephrostomy drainage", "Spontaneous ureteral recanalization within weeks", "Routine ureteral stent exchange every 3 months", "Need for long-term anticoagulation", "Coil passage per urethra in most patients"],
+      "answer": 0,
+      "explain": "Ureteral embolization with coils and gelatin sponge provokes inflammation, fibrosis and stricture that permanently occlude the ureters, so the kidneys must drain through nephrostomy catheters indefinitely. Occlusion rates approach 100%, and a nephrostogram a few weeks later confirms that the ureters are closed; recanalization is not the expected outcome.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 69-year-old woman has intermittent hematuria. With the patient prone, contrast is injected through a catheter advanced into the left ureter. What is the most likely diagnosis?",
+      "image": { "src": "3312173/sir28392-5.webp", "crop": [0, 0.15, 1, 1], "alt": "Digital subtraction image of the left pelvis during contrast injection" },
+      "options": ["Ureteroarterial fistula", "Pyelovenous backflow", "Pyelolymphatic backflow", "Ureteroenteric fistula", "Retroperitoneal urine leak"],
+      "answer": 0,
+      "explain": "Contrast injected into the ureter fills a branching arterial tree in the pelvis through a communication with the iliac artery (arrow), diagnostic of a ureteroarterial fistula, which most often occurs where the ureter crosses the iliac artery at the pelvic brim. Pyelovenous backflow opacifies veins that drain centrally toward the IVC rather than arteries that branch peripherally, and a urine leak produces an amorphous collection.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old woman with long-term indwelling ureteral stents after pelvic surgery and radiation has had several episodes of brisk hematuria, one during a routine stent exchange. CT urography with an arterial phase shows no abnormality. What is the next best step?",
+      "options": ["Catheter arteriography of the iliac arteries", "Repeat CT urography in 3 months", "Exchange the stents and observe", "Retrograde ureterography alone", "Reassurance and oral iron"],
+      "answer": 0,
+      "explain": "This is the classic setting for a secondary ureteroarterial fistula (prior surgery, radiation, long-term stent), and bleeding at stent exchange is a common presentation. The fistula is usually tiny, so CT and ureterography are often negative; arteriography is required to confirm the diagnosis and to treat it, using provocative maneuvers if the first run is negative. Repeating noninvasive imaging risks catastrophic hemorrhage.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 70-year-old woman has a ureteroarterial fistula involving the left common iliac artery. Before a covered stent graft is placed, the step shown is performed in the ipsilateral internal iliac artery. What is its purpose?",
+      "image": { "src": "3312173/sir28392-6.webp", "crop": null, "alt": "Frontal fluoroscopic image of the left pelvis showing an intervention" },
+      "options": ["Prevent retrograde flow into the fistula around the graft", "Prevent stent graft infection", "Reduce the risk of buttock claudication", "Allow later ureteral stent exchange", "Lower the iodinated contrast dose"],
+      "answer": 0,
+      "explain": "Coils in the internal iliac artery stop back-bleeding: once the graft covers the internal iliac origin, the vessel could otherwise refill retrogradely through collaterals and feed the fistula as an endoleak. Buttock claudication is a recognized consequence of internal iliac occlusion, not a reason to perform it, and covered grafts across these fistulas have not shown an increased infection risk.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old woman had massive hematuria from a fistula between the left ureter and the left iliac artery. A pelvic angiogram after treatment is shown. What has been placed at the black arrow?",
+      "image": { "src": "3312173/sir28392-7.webp", "crop": null, "alt": "Digital subtraction angiogram of the aortic bifurcation and iliac arteries" },
+      "options": ["Covered stent graft", "Bare-metal self-expanding stent", "Embolization coils", "Double-J ureteral stent", "Occlusion balloon catheter"],
+      "answer": 0,
+      "explain": "A covered stent graft across the arterial side of the fistula excludes it, and the completion angiogram shows no further contrast entering the ureter (a wire remains in the ureter for access). A bare-metal stent has open interstices and would not seal the communication. Despite the contaminated field, covered grafts have not shown an increased infection risk.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 74-year-old man with a long-term ureteral stent has hematuria. Arteriography shows a ureteroarterial fistula arising from a branch of the internal iliac artery. If the artery is treated by embolization, how should it be done?",
+      "options": ["Embolize both distal and proximal to the fistula", "Embolize only proximal to the fistula", "Embolize only the ureter at the fistula", "Inject gelatin sponge into the ureter", "Place coils in the common iliac artery"],
+      "answer": 0,
+      "explain": "Embolization is a reasonable alternative to a stent graft when the fistula arises from the internal iliac artery, but the vessel must be occluded beyond and before the fistula (closing the back door and the front door). Occluding only the proximal vessel leaves the fistula supplied by retrograde collateral flow, so bleeding continues.",
+      "ref": "s4"
+    }
+  ]
+}

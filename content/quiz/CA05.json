@@ -1,0 +1,108 @@
+{
+  "slot": "CA05",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 21-year-old man is brought in after blunt chest trauma. A frontal chest radiograph is shown. What is the most likely diagnosis?",
+      "image": { "src": "12175212/ARA-69-468-g005.webp", "crop": [0.46, 0, 1, 1], "alt": "Frontal chest radiograph" },
+      "options": ["Pneumopericardium", "Large pericardial effusion", "Medial pneumothorax", "Congenital absence of the pericardium", "Calcific constrictive pericarditis"],
+      "answer": 0,
+      "explain": "A lucent band (halo) of gas outlines the heart, with the thin parietal pericardium seen as a fine white line outside it (arrows). This is pneumopericardium, which implies a breach of the pericardium and is seen mainly after trauma or surgery, or with barotrauma in ventilated children. A medial pneumothorax produces lucency along only one heart border with a visceral pleural line, not a halo around the heart. Small amounts of pericardial gas may be invisible on radiographs; CT can show it and its cause, while MRI is impractical because gas degrades the images.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old woman has progressive exertional dyspnea. A lateral chest radiograph is shown. Which sign is present at the arrows?",
+      "image": { "src": "12175212/ARA-69-468-g007.webp", "crop": [0.61, 0, 1, 0.53], "alt": "Lateral chest radiograph" },
+      "options": ["Oreo cookie (epicardial fat pad) sign", "Continuous diaphragm sign", "Variable density sign", "Double density sign", "Silhouette sign"],
+      "answer": 0,
+      "explain": "Behind the sternum, a band of water density is sandwiched between the lucent epicardial fat (inside) and pericardial fat (outside), the Oreo cookie or sandwich sign of pericardial effusion. It is usually most obvious in front of the right ventricle. The variable density sign is also an effusion sign, but it is seen on the frontal view as a slightly less dense outer rim of a large cardiac silhouette, where no heart lies under the fluid.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old woman has several weeks of increasing dyspnea. A radiograph a year earlier showed a normal heart size. The current frontal chest radiograph is shown, and the lungs are clear without vascular congestion. What is the most likely cause of the abnormal cardiac silhouette?",
+      "image": { "src": "12175212/ARA-69-468-g007.webp", "crop": [0, 0, 0.585, 0.53], "alt": "Frontal chest radiograph" },
+      "options": ["Pericardial effusion", "Dilated cardiomyopathy", "Pericardial cyst", "Pneumopericardium", "Congenital absence of the pericardium"],
+      "answer": 0,
+      "explain": "A rapidly enlarging, symmetric, globular (water bottle) cardiac silhouette with clear lungs is the classic radiographic appearance of pericardial effusion, and enlargement of the silhouette is the most sensitive radiographic sign. Effusions under about 200 mL are usually not visible on radiographs. Dilated cardiomyopathy enlarges the heart more slowly and usually brings pulmonary venous congestion; on the lateral view, the Oreo cookie sign and loss of the retrosternal space favor fluid.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 61-year-old man had aortic valve replacement 30 days ago and now has worsening dyspnea and hypotension. Contrast-enhanced axial CT of the chest is shown. What is the most likely diagnosis?",
+      "image": { "src": "12175212/ARA-69-468-g004.webp", "crop": [0, 0.55, 0.525, 1], "alt": "Axial contrast-enhanced CT of the chest, mediastinal window" },
+      "options": ["Loculated postoperative pericardial collection", "Pericardial cyst", "Infarcted epipericardial fat pad", "Pericardial mesothelioma", "Pericardial varices"],
+      "answer": 0,
+      "explain": "A slightly dense, mass-like collection containing gas bubbles extends from the pericardium into the prevascular mediastinum and compresses the right heart, typical of a loculated postsurgical pericardial collection. Loculated collections can cause focal tamponade even when they are not large. Gas is expected soon after surgery, but without recent surgery it suggests infection or a fistula. A pericardial cyst is a thin-walled, uniform water-density lesion, usually at the right cardiophrenic angle, without gas or mass effect.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 24-year-old man with a known malignant small round cell tumor has increasing dyspnea. Contrast-enhanced axial CT of the chest is shown. What is the most likely diagnosis?",
+      "image": { "src": "12175212/ARA-69-468-g001.webp", "crop": [0, 0, 0.5, 1], "alt": "Axial contrast-enhanced CT of the chest, mediastinal window" },
+      "options": ["Metastatic pericardial disease", "Constrictive pericarditis", "Uncomplicated acute viral pericarditis", "Pericardial cyst", "Infarcted epipericardial fat pad"],
+      "answer": 0,
+      "explain": "A large pericardial effusion with diffuse nodular, enhancing pericardial thickening in a patient with cancer indicates pericardial malignancy, and metastases are far more common than primary pericardial tumors (mesothelioma is the most common primary). Implants may extend into the epicardial fat and are often FDG avid. Acute pericarditis also causes effusion and enhancement, but the thickening is smooth and thin rather than nodular, and constriction does not produce a large effusion.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 51-year-old man without symptoms has leftward displacement of the cardiac silhouette on a chest radiograph, without lung volume loss. Contrast-enhanced axial CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "12175212/ARA-69-468-g002.webp", "crop": [0.555, 0.49, 1, 1], "alt": "Axial contrast-enhanced CT of the chest at the level of the heart" },
+      "options": ["Congenital absence of the left pericardium", "Left lower lobe collapse", "Pectus excavatum", "Large left pericardial cyst", "Right-sided tension pneumothorax"],
+      "answer": 0,
+      "explain": "The heart is rotated and displaced into the left hemithorax with normal lungs and a normal chest wall, the typical appearance of congenital absence of the pericardium, which is usually left-sided and complete. Another CT clue is lung interposed between the aorta and main pulmonary artery. Pectus excavatum also pushes the heart to the left, but the sternum would be depressed. Failure to see the pericardium is not enough for the diagnosis, because parts of the normal pericardium are not visible either.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old man has heart failure symptoms after prior cardiac surgery. On CT, above which pericardial thickness is the pericardium considered abnormally thickened, supporting constrictive pericarditis in the right clinical setting?",
+      "options": ["2 mm", "4 mm", "6 mm", "10 mm"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "The normal pericardium is a thin line of about 1 to 2 mm, and a thickness below 4 mm is considered normal. Thickening above 4 mm, with or without calcification, supports constriction when the clinical picture fits. Choosing 2 mm would label normal pericardium as thickened.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 48-year-old man with prior tuberculous pericarditis has edema, ascites, and elevated jugular venous pressure. Real-time cine cardiac MRI is performed. Which finding most strongly supports constrictive physiology?",
+      "options": ["Diastolic septal bounce exaggerated by deep inspiration", "Late diastolic collapse of the right atrial wall", "Systolic anterior motion of the mitral valve", "Subendocardial late gadolinium enhancement", "Thin pericardium of low signal on all sequences"],
+      "answer": 0,
+      "explain": "In constriction the rigid pericardium fixes total cardiac volume, so filling of one ventricle comes at the expense of the other. The septum bounces and flattens in diastole, and this worsens with inspiration as right heart filling increases (ventricular interdependence), which is highly suggestive of constriction. Right atrial and right ventricular collapse are signs of tamponade, a different physiology caused by raised intrapericardial pressure from fluid.",
+      "ref": "s14"
+    },
+    {
+      "kind": "management",
+      "stem": "A 62-year-old woman treated with mediastinal radiation 20 years ago has progressive dyspnea, edema, and elevated jugular venous pressure. Echocardiography is equivocal. CT shows a pericardium 3 mm thick without calcification. What is the next best step?",
+      "options": ["Cine cardiac MRI to assess septal motion and compliance", "Reassurance, as constriction has been excluded", "Pericardiocentesis", "Repeat CT in 12 months", "Coronary artery calcium scoring"],
+      "answer": 0,
+      "explain": "Normal pericardial thickness and absence of calcification do not exclude constrictive pericarditis, and radiation is a recognized cause. Functional cine MRI can show loss of pericardial compliance, with diastolic septal flattening or bounce that increases on inspiration. Treating a normal-thickness pericardium as proof against constriction is the classic pitfall, and pericardiocentesis has no role without a significant effusion.",
+      "ref": "s14"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 67-year-old man becomes hypotensive 4 days after a myocardial infarction. Contrast-enhanced CT shows a moderate pericardial effusion. Which additional CT finding most suggests cardiac tamponade?",
+      "options": ["Flattened heart with distended venae cavae", "Fluid in the superior aortic recess", "Pericardial thickness of 3 mm", "Lung interposed between aorta and pulmonary artery", "Fat-density mass at the cardiophrenic angle"],
+      "answer": 0,
+      "explain": "Raised intrapericardial pressure compresses the heart, giving the flattened heart sign (reduced anteroposterior diameter with a flat anterior surface), and backs up venous return, producing distended superior and inferior venae cavae, contrast reflux into the IVC, azygos and hepatic veins, and periportal edema. Compression of the coronary sinus and diastolic collapse of the right ventricular free wall are further signs. Fluid in the superior aortic recess is a normal finding even with physiologic amounts of pericardial fluid.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 74-year-old woman on anticoagulation develops acute chest pain after cardiac catheterization. Non-contrast CT shows a pericardial effusion measuring 50 HU. What does the effusion most likely represent?",
+      "options": ["Hemopericardium", "Simple transudate", "Chylous effusion", "Uremic effusion", "Hypothyroid effusion"],
+      "answer": 0,
+      "explain": "Pericardial fluid above about 30 HU suggests blood, and the setting (anticoagulation and an invasive procedure) supports hemopericardium. Other causes include type A dissection, ruptured ascending aortic aneurysm, trauma, myocardial infarction and malignancy, and rapid accumulation can cause tamponade even when the volume is small. Transudates measure near water. On MRI, high T1 signal is the clue to hemorrhage.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old woman without symptoms has a smooth, oval opacity touching the right hemidiaphragm and anterior chest wall on chest radiography. CT shows a thin-walled lesion of uniform water attenuation at the right cardiophrenic angle, without enhancement. What is the most likely diagnosis?",
+      "options": ["Pericardial cyst", "Morgagni hernia", "Infarcted epipericardial fat pad", "Thymoma", "Pericardial metastasis"],
+      "answer": 0,
+      "explain": "Pericardial cysts are benign mesothelial-lined cysts that most often occur at the right cardiophrenic angle and appear as thin-walled, round or oval lesions with uniform internal fluid attenuation or signal. A pericardial diverticulum looks the same but keeps a small communication with the pericardial space. A Morgagni hernia contains fat or bowel, and an infarcted fat pad is an encapsulated fat-density lesion with surrounding stranding in a patient with acute pain.",
+      "ref": "s18"
+    }
+  ]
+}

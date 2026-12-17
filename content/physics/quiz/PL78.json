@@ -1,0 +1,170 @@
+{
+ "slot": "PL78",
+ "questions": [
+  {
+   "id": "PHY35-014",
+   "kind": "calculation",
+   "topic": "Mo-99 breakthrough",
+   "stem": "At 07:00 an eluate contains 800 mCi of Tc-99m and 80 µCi of Mo-99. At 13:00 a technologist wants to use it. What is the Mo-99 ratio then, and can it be administered?",
+   "options": [
+    "About 0.19 µCi/mCi; above the limit, so it cannot be used",
+    "0.10 µCi/mCi; below the limit, so it can be used",
+    "About 0.05 µCi/mCi; below the limit, so it can be used",
+    "About 0.38 µCi/mCi; above the limit, so it cannot be used"
+   ],
+   "answer": 0,
+   "explain": "After 6 h the Tc-99m has halved to about 400 mCi, while Mo-99 (1% per hour) is about 75 µCi, giving about 0.19 µCi/mCi, above the 0.15 µCi/mCi limit. The ratio at elution (0.10) is no longer valid because Tc-99m decays much faster than Mo-99. The ratio rises with time, so it cannot fall to 0.05.",
+   "ref": "s14-1-3-qc"
+  },
+  {
+   "id": "PHY35-015",
+   "kind": "regulation",
+   "topic": "Rb-82 generator",
+   "stem": "Under NRC rules, what breakthrough testing is required for a Sr-82/Rb-82 generator?",
+   "options": [
+    "Mo-99 breakthrough on every elution",
+    "Sr-82 only, once a week",
+    "No testing; the label replaces NRC limits",
+    "Sr-82 and Sr-85, before the first patient each day"
+   ],
+   "answer": 3,
+   "explain": "The eluate is tested before the first patient each day against limits of 0.02 µCi Sr-82 and 0.2 µCi Sr-85 per mCi of Rb-82. Mo-99 testing applies to Tc-99m generators. The CardioGen-82 label adds stricter alert levels on top of the NRC limits, not instead of them.",
+   "ref": "s14-1-3-other"
+  },
+  {
+   "id": "PHY35-016",
+   "kind": "scenario",
+   "topic": "Aluminum breakthrough",
+   "stem": "A Tc-99m sulfur colloid liver–spleen scan shows unexpected diffuse lung activity. Which problem with the generator eluate is the most likely cause?",
+   "options": [
+    "Mo-99 breakthrough",
+    "Free pertechnetate",
+    "Excess aluminum ion",
+    "Low specific activity of Tc-99m"
+   ],
+   "answer": 2,
+   "explain": "Aluminum ion leaching from the alumina column makes colloid particles clump, so they lodge in the lungs; the USP limit is 10 µg/mL. Mo-99 adds dose but does not change distribution. Free pertechnetate goes to thyroid, salivary glands and stomach, not lungs.",
+   "ref": "s14-1-3-qc"
+  },
+  {
+   "id": "PHY35-017",
+   "kind": "scenario",
+   "topic": "Radiochemical purity",
+   "stem": "A Tc-99m MDP bone scan shows activity in the thyroid, salivary glands and stomach. The kit vial had been punctured repeatedly with a vented needle. What is the most likely explanation?",
+   "options": [
+    "Free pertechnetate after air oxidized the stannous ion",
+    "Hydrolyzed-reduced technetium colloid",
+    "Mo-99 breakthrough in the eluate",
+    "Aluminum ion in the eluate"
+   ],
+   "answer": 0,
+   "explain": "Air oxidizes the stannous reducing agent, so pertechnetate is not reduced and does not bind MDP; free pertechnetate goes to thyroid, salivary glands and stomach. Hydrolyzed-reduced colloid goes to liver and spleen. Mo-99 and aluminum do not produce this pattern.",
+   "ref": "s14-1-4-qc"
+  },
+  {
+   "id": "PHY35-018",
+   "kind": "calculation",
+   "topic": "Thin-layer chromatography",
+   "stem": "A Tc-99m MDP preparation is tested by thin-layer chromatography. In acetone, 4% of the activity is at the solvent front. In saline, 3% of the activity is at the origin. What is the radiochemical purity, and does it meet a 90% requirement?",
+   "options": [
+    "89%; fails",
+    "93%; passes",
+    "96%; passes",
+    "97%; passes"
+   ],
+   "answer": 1,
+   "explain": "The acetone front holds free pertechnetate (4%) and the saline origin holds hydrolyzed-reduced colloid (3%), so the labeled fraction is 100 − 4 − 3 = 93%, which passes. 96% and 97% each ignore one impurity, and 89% double-counts.",
+   "ref": "s14-1-4-qc"
+  },
+  {
+   "id": "PHY35-019",
+   "kind": "concept",
+   "topic": "Specific activity",
+   "stem": "Which carrier-free radionuclide has the highest specific activity (activity per unit mass)?",
+   "options": [
+    "I-131",
+    "Mo-99",
+    "Tc-99m",
+    "F-18"
+   ],
+   "answer": 3,
+   "explain": "Maximum specific activity is proportional to λ divided by mass number, so it rises as half-life and mass number fall. F-18 has both the shortest half-life (110 min) and the lowest mass number of these, about 3.5 GBq per nanogram against about 0.2 GBq/ng for Tc-99m. I-131 and Mo-99 are longer-lived and heavier.",
+   "ref": "s14-1-4-sa"
+  },
+  {
+   "id": "PHY35-020",
+   "kind": "concept",
+   "topic": "Neutron activation",
+   "stem": "Lu-177 can be made by irradiating Lu-176 directly or by irradiating Yb-176, which becomes Yb-177 and decays to Lu-177. What is the disadvantage of the direct route?",
+   "options": [
+    "Stable carrier lowers specific activity, and Lu-177m is co-produced",
+    "The product is proton-rich and decays mainly by positron emission",
+    "It needs a high-energy cyclotron rather than a nuclear reactor",
+    "The Lu-177 emits no gamma rays, so the therapy cannot be imaged"
+   ],
+   "answer": 0,
+   "explain": "In (n,γ) activation the product is the same element as the target, so unreacted Lu-176 stays as carrier and lowers specific activity, and the direct route also makes Lu-177m (160 days). The indirect route yields a different element from the target, so Lu-177 is separated carrier-free. Neutron capture makes neutron-rich β− emitters in a reactor, and Lu-177 emits 113 and 208 keV gamma rays that allow imaging.",
+   "ref": "s14-1-3-reactor"
+  },
+  {
+   "id": "PHY35-021",
+   "kind": "scenario",
+   "topic": "Positron-emitting isotopes",
+   "stem": "A hospital with no cyclotron and no nearby radiopharmacy that makes short-lived tracers wants to start myocardial perfusion PET. Which tracer is practical?",
+   "options": [
+    "N-13 ammonia",
+    "O-15 water",
+    "Rb-82 from a Sr-82/Rb-82 generator",
+    "C-11 acetate"
+   ],
+   "answer": 2,
+   "explain": "Rb-82 comes from an on-site generator whose 25-day parent can be shipped, so no cyclotron is needed. N-13 (10 min), O-15 (2 min) and C-11 (20 min) decay too fast to transport and must be made by a cyclotron next to the scanner.",
+   "ref": "s14-1-3-pet"
+  },
+  {
+   "id": "PHY35-022",
+   "kind": "scenario",
+   "topic": "Radiopharmaceutical dose",
+   "stem": "A referring cardiologist asks why a Tl-201 stress–rest study using 185 MBq gives a higher effective dose than a Tc-99m sestamibi study using about 1,100 MBq. What is the main reason?",
+   "options": [
+    "Tl-201 emits β particles that deposit local dose",
+    "Its long half-life and low-energy emissions give more dose per MBq",
+    "Tc-99m is excreted before it can deposit much dose",
+    "Thallium has much higher myocardial uptake than sestamibi"
+   ],
+   "answer": 1,
+   "explain": "Tl-201 lives 73 hours and emits low-energy photons and electrons that are largely absorbed, giving about 0.22 mSv per MBq against about 0.0085 mSv/MBq for sestamibi, so one sixth of the activity yields about four times the dose. Tl-201 decays by electron capture, not β emission.",
+   "ref": "s14-1-4-drl"
+  },
+  {
+   "id": "PHY35-023",
+   "kind": "scenario",
+   "topic": "Diagnostic reference levels",
+   "stem": "A department finds that its typical adult bone scan activity is above the national diagnostic reference level. What does this mean?",
+   "options": [
+    "The department has violated an NRC dose limit",
+    "Every patient above the level must be reported as a medical event",
+    "The level applies to each patient, so dosages must be reduced to it",
+    "The protocol should be reviewed to see whether the higher activity is justified"
+   ],
+   "answer": 3,
+   "explain": "A DRL, set at about the 75th percentile of facility values, is an investigation trigger for protocols, not a limit. It does not apply to individual patients and exceeding it is not a regulatory violation or a medical event.",
+   "ref": "s14-1-4-drl"
+  },
+  {
+   "id": "PHY35-024",
+   "kind": "concept",
+   "topic": "Tracer concept",
+   "stem": "Which property is desirable in a therapeutic radiopharmaceutical but undesirable in a diagnostic one?",
+   "options": [
+    "Abundant β− or α particle emission",
+    "High target-to-background uptake",
+    "Stable attachment of the label",
+    "Administration in tracer (very small) mass"
+   ],
+   "answer": 0,
+   "explain": "Particles deposit their energy within millimeters or less, which kills tumor cells in therapy but only adds dose without signal in imaging. High target uptake, a stable label and tracer mass are wanted in both kinds of agent.",
+   "ref": "s14-1-5"
+  }
+ ]
+}

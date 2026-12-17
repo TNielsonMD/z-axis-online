@@ -1,0 +1,83 @@
+<!--title: PET scanners: coincidence detection, TOF and gating-->
+<section><h2 id="s14-1-7">How a PET scanner finds a decay</h2>
+<p>A positron annihilates with an electron, and two 511 keV photons leave in almost opposite directions (Lesson 3). If two detectors register a photon at the same moment, the decay happened somewhere on the line joining them. This is <strong>electronic collimation</strong>. No lead collimator is needed, so PET records a far larger fraction of decays than a gamma camera does. A current digital scanner with a 26 cm axial field detects about 16 coincidences per second for every kBq in it (about 1.6%), while a parallel-hole collimator passes only on the order of 0.01% of emitted photons.</p>
+
+<h3 id="s14-1-7-1">Detector materials</h3>
+<p>A PET detector is a scintillation crystal read by a light sensor. At 511 keV the crystal must do three things. It must <strong>stop the photon</strong>, which takes high density and a high effective atomic number (a high linear attenuation coefficient μ). It must be <strong>fast</strong>, because a short decay time allows a narrow timing window (fewer randoms), less dead time and precise time stamps for time-of-flight. It must be <strong>bright</strong>, because more light improves energy resolution (scatter rejection), timing and crystal identification.</p>
+<p>A coincidence needs both photons, so pair efficiency is single-photon efficiency <em>squared</em>. A 2 cm NaI crystal (μ = 0.34 cm<sup>−1</sup>) interacts with 1 − e<sup>−0.68</sup> = 49% of 511 keV photons, so 2 cm on each side catches both photons of a pair only 0.49<sup>2</sup> ≈ 24% of the time. Two centimeters of LSO catch about 82% of singles and 68% of pairs, which is almost three times better (<a class="xref" href="#x-phy37-t1">Table 82.1</a>).</p>
+
+<figure class="tbl" id="x-phy37-t1"><figcaption><b class="cap-label">Table 82.1.</b> <span class="cap-title">Scintillators for 511 keV photons</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Property</th><th>NaI(Tl)</th><th>BGO</th><th>LSO / LYSO</th></tr></thead>
+<tbody><tr><td>Density (g/cm<sup>3</sup>)</td><td>3.67</td><td>7.1</td><td>7.1–7.4</td></tr>
+<tr><td>Effective Z</td><td>51</td><td>75</td><td>65–66</td></tr>
+<tr><td>μ at 511 keV (cm<sup>−1</sup>)</td><td>0.34</td><td>0.96</td><td>0.82–0.87</td></tr>
+<tr><td>Light yield (photons/keV)</td><td>about 41</td><td>about 9</td><td>26–34</td></tr>
+<tr><td>Decay time (ns)</td><td>230</td><td>300</td><td>38–44</td></tr>
+<tr><td>Single photons stopped by 2 cm</td><td>49%</td><td>85%</td><td>81–82%</td></tr>
+<tr><td>Pairs detected (2 cm each side)</td><td>24%</td><td>73%</td><td>65–68%</td></tr>
+<tr><td>Use</td><td>Gamma cameras; obsolete for PET</td><td>Non-TOF PET; some newer designs</td><td>Current TOF PET</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> BGO stops photons best, but it is dim and slow. LSO/LYSO replaced it by being faster and brighter, not by stopping more photons: it decays in about 40 ns against 300 ns and gives about three times as much light, which allows narrow timing windows and made routine time-of-flight possible.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> The lutetium in LSO contains radioactive Lu-176, a small constant background that is harmless clinically. Photomultiplier tubes (PMTs) are giving way to <strong>silicon photomultipliers</strong> (SiPMs), which are compact, fast and insensitive to magnetic fields, so they work in PET/MR. “Digital PET” usually means SiPM readout.</p>
+
+<h3 id="s14-1-7-2">Rings, blocks, and 2D versus 3D</h3>
+<p>Clinical scanners arrange the detectors in complete <strong>rings</strong> around the patient, stacked axially to cover a field of view (FOV) about 15–32 cm long on standard systems. Each ring is built from <strong>blocks</strong>. The classic block is a slab of crystal cut into a grid of small elements (for example 8 × 8 elements of about 4 mm) viewed by four PMTs, and the sharing of light among the tubes identifies the element that was hit. Smaller elements mean better resolution. Modern SiPM designs often couple each crystal to its own sensor, which removes the decoding error. A failed block leaves a gap in the data (“block loss”, Lesson 85).</p>
+<p>Early scanners placed thin tungsten or lead <strong>septa</strong> between the rings, so that only coincidences within a ring or between neighboring rings were accepted. That is <strong>2D mode</strong>, and it cut scatter and randoms but also discarded most true events. Removing the septa gives <strong>3D mode</strong>, which accepts oblique lines between any rings and multiplies sensitivity roughly five-fold, at the cost of a higher scatter fraction and more randoms. Fast crystals and model-based scatter correction made the trade worthwhile, and current scanners are 3D only.</p>
+<p>In 3D the sensitivity is highest at the axial center and falls toward the ends of the FOV, because fewer oblique lines reach there. Whole-body scans therefore overlap successive bed positions or move the bed continuously. <strong>Long-axial-FOV</strong> (“total-body”) scanners extend coverage to about 1–2 m, which raises sensitivity by roughly an order of magnitude and allows faster scans, lower activity or delayed imaging.</p>
+
+<h3 id="s14-1-7-3">Coincidence detection</h3>
+<p>Each detected photon is a <strong>single</strong>. It is checked against an energy window around 511 keV (roughly 430–650 keV on LSO systems) and given a time stamp. The coincidence processor pairs singles whose time stamps differ by less than the <strong>coincidence timing window</strong>, written 2τ, which is a few nanoseconds for LSO and longer for slow BGO. A single with no partner is discarded. So is a triple, where three singles fall in one window and the correct pair cannot be identified.</p>
+
+<h4 id="s14-1-7-3-1">Lines of response</h4>
+<p>Every accepted pair defines a <strong>line of response</strong> (LOR) between the two crystals. Counts on parallel LORs at one angle form a projection, and stacking all the angles gives a <strong>sinogram</strong>, the same data structure as in CT, in which a point source traces a sine wave. LORs differ in efficiency, so a <strong>normalization</strong> measured with a uniform source corrects each one. Without it, rings and streaks appear.</p>
+<p>Data are often stored in <strong>list mode</strong>, where every event is saved with its crystal pair and time. One acquisition can then be sorted later into static, dynamic or gated images. If a cardiac study was stored this way with its ECG trigger times and someone asks for an ejection fraction afterwards, the events are re-sorted into ECG bins and reconstructed. Nobody is reinjected.</p>
+
+<h4 id="s14-1-7-3-2">Trues, scatter and randoms</h4>
+<p>The scanner sees only “prompts”, meaning all pairs inside the timing window, and they are a mixture of three kinds of event (<a class="xref" href="#x-phy37-d1">Figure 82.1</a>).</p>
+<p>A <strong>true</strong> is both photons from one annihilation, with neither scattered. The LOR contains the decay, and this is the signal.</p>
+<p>A <strong>scatter coincidence</strong> is a genuine pair in which one or both photons Compton-scattered in the patient, so the LOR is displaced. A photon scattered through 30° still has about 450 keV, which is inside the energy window, because energy resolution (about 10% for LSO, worse for BGO) is too coarse to reject small-angle scatter. Scatter adds a haze that lowers contrast and biases SUV, and in 3D whole-body imaging it can be a third or more of prompts. It is modeled from the emission and attenuation images and removed during reconstruction.</p>
+<p>A <strong>random</strong> (accidental) coincidence is two photons from unrelated annihilations, whose partners were missed, that happen to arrive within the window. The LOR is unrelated to either decay, so randoms add a nearly uniform background.</p>
+<figure class="fig" id="x-phy37-d1"><img src="/physics/img/PHY37-d1.svg" width="880" height="440" alt="Three PET detector rings around a patient showing a true coincidence whose line passes through the annihilation, a scatter coincidence recorded on a displaced line, and a random coincidence formed by photons from two separate annihilations."><figcaption><b class="cap-label">Figure 82.1.</b> <span class="cap-p"><strong>The three kinds of prompt coincidence.</strong> Only the true event puts the decay on the recorded line of response. Scatter displaces the line, and a random joins two unrelated decays.</span></figcaption></figure>
+<p>Trues are proportional to activity A. The randoms rate on a detector pair is</p>
+<p>R = 2τ · S<sub>1</sub> · S<sub>2</sub></p>
+<p>where S<sub>1</sub> and S<sub>2</sub> are the singles rates on the two detectors. Each singles rate is proportional to A, so randoms rise as A<sup>2</sup>. Doubling the injected activity doubles the trues but quadruples the randoms, so the randoms-to-trues ratio doubles. The timing window appears only once in the formula, so randoms are directly proportional to it, not to its square.</p>
+<p>Randoms are reduced by a narrower window, which needs fast crystals, and by keeping activity outside the FOV (bladder, arms) low. They are corrected by the <strong>delayed-window</strong> method. Pairing singles with a deliberate delay of tens of nanoseconds counts coincidences that can only be random, and that estimate is subtracted or modeled.</p>
+<p>Because randoms outgrow trues and dead time caps the count rate, more activity is not always better. The <strong>noise-equivalent count rate</strong>, NECR = T<sup>2</sup>/(T + S + R), rises with activity, peaks, and then falls.</p>
+<p class="callout"><strong>What they ask.</strong> Trues are proportional to activity, and randoms to activity<sup>2</sup> and to the timing window. Scatter fraction depends on patient size and on 2D or 3D geometry, not on activity. Randoms are corrected with a delayed window and scatter with a model, and the wrong answers swap the two.</p>
+
+<h4 id="s14-1-7-3-3">Time-of-flight</h4>
+<p><strong>Time-of-flight</strong> (TOF) PET also measures which photon arrived first, and by how much. If the decay is Δx from the midpoint of the LOR, one photon travels 2Δx farther, so the arrival-time difference is Δt = 2Δx/c, and the scanner estimates</p>
+<p>Δx = c · Δt / 2</p>
+<p>With c = 30 cm/ns, a timing resolution of 500 ps localizes the event to about 7.5 cm along the LOR, and 200 ps to about 3 cm (<a class="xref" href="#x-phy37-d2">Figure 82.2</a>). Forget the factor of 2 and you get double the right answer, which will be among the choices.</p>
+<figure class="fig" id="x-phy37-d2"><img src="/physics/img/PHY37-d2.svg" width="880" height="470" alt="A line of response between two detectors with an annihilation 8 cm from its centre, and below it the weighting along the line: flat without time-of-flight, a 7.5 cm wide Gaussian at 500 ps and a 3 cm wide Gaussian at 200 ps."><figcaption><b class="cap-label">Figure 82.2.</b> <span class="cap-p"><strong>Time-of-flight.</strong> The arrival-time difference places each event within a Gaussian whose width is c·Δt/2. Without TOF the event is spread evenly over the whole 40 cm chord. TOF places counts better and does not add any.</span></figcaption></figure>
+<p>Current SiPM–LSO systems reach about 210 ps, and vendors quote under 200 ps for the newest. That still leaves a few centimeters of uncertainty, which is much coarser than the 4 mm image resolution, so TOF does not sharpen the intrinsic resolution. It reduces noise instead. Back projection spreads each event over a few centimeters instead of the whole chord through the patient, so noise from distant parts of the body propagates less. A common approximation for the gain in signal-to-noise ratio is √(D/Δx), where D is the patient's diameter. For a 40 cm abdomen and 200 ps (Δx = 3 cm), that is √(40/3) ≈ 3.7. The benefit is therefore largest in large patients, and it can be spent on detectability, shorter scans or lower activity. TOF also speeds convergence of the reconstruction and tolerates small data errors. It does not remove the need to correct for attenuation and randoms.</p>
+<p class="callout"><strong>What they ask.</strong> TOF improves signal-to-noise ratio and lesion detection, most in heavy patients. It does not improve spatial resolution, and it needs fast, bright crystals such as LSO or LYSO.</p>
+</section>
+
+<section><h2 id="s14-1-8">Cardiac and respiratory gating</h2>
+<p>A PET bed position takes minutes, so the image averages many heartbeats and breaths. Gating sorts the list-mode events by phase of the motion cycle, so each phase is reconstructed with less blur.</p>
+<p><strong>Cardiac gating</strong> uses the ECG R wave to divide each R–R interval into typically 8 or 16 bins, exactly as in gated SPECT (Lesson 80). Summing the same bin over hundreds of beats gives a cine loop for wall motion, left ventricular volumes and ejection fraction in Rb-82, N-13 ammonia or FDG studies. Beats of abnormal length are rejected.</p>
+<p><strong>Respiratory gating</strong> uses an external signal (a pressure belt or an optical marker on the abdomen) or, increasingly, a <strong>data-driven</strong> signal extracted from the PET data themselves. Bins are defined by phase (the fraction of each cycle) or by amplitude (the displacement). Lesions near the diaphragm move by a centimeter or more, so in an ungated image a small lesion at the lung base or liver dome is smeared over a larger volume. Its apparent volume rises and its SUV<sub>max</sub> falls.</p>
+<p>The price is counts. One bin of eight holds one-eighth of the events, and noise scales as 1/√counts, so noise rises about √8 ≈ 2.8-fold unless the scan time increases. The compromises are to keep only the quiet end-expiration part of each cycle, or to register all the bins to one (motion-corrected reconstruction) and keep every count. Breathing also causes PET–CT mismatch (Lesson 83).</p>
+</section>
+
+<section><h2 id="pl82-key">If you remember nothing else</h2>
+<ul>
+<li>Coincidence detection needs no collimator, which is why PET is far more sensitive than a gamma camera.</li>
+<li>Pair efficiency is single-crystal efficiency squared, and LSO/LYSO beat BGO by being fast (about 40 ns) and bright, not by stopping more photons.</li>
+<li>Current scanners run in 3D without septa, which gives roughly five-fold higher sensitivity along with more scatter and randoms.</li>
+<li>Trues are proportional to activity, while randoms equal 2τS<sub>1</sub>S<sub>2</sub> and so rise with activity<sup>2</sup> and with the timing window.</li>
+<li>Randoms are corrected with a delayed window and scatter with a model; the energy window cannot reject scatter, because a photon scattered through 30° still has about 450 keV.</li>
+<li>Time-of-flight places each event within Δx = c·Δt/2 (500 ps is about 7.5 cm, 200 ps about 3 cm), which improves signal-to-noise ratio but not spatial resolution.</li>
+<li>Gating reduces motion blur at the cost of counts; an ungated lesion near the diaphragm looks larger and has a lower SUV<sub>max</sub>.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl82-refs">Sources</h2>
+<ol>
+<li>van Sluis J, de Jong J, Schaar J, et al. Performance characteristics of the digital Biograph Vision PET/CT system. J Nucl Med 2019;60(7):1031–1036.</li>
+<li>Zatcepin A, Ziegler SI. Detectors in positron emission tomography. Z Med Phys 2023;33(1):4–12. https://pmc.ncbi.nlm.nih.gov/articles/PMC10082375/</li>
+<li>National Institute of Standards and Technology. XCOM: photon cross sections database (water; Na, I, Bi, Ge, O, Lu, Si elemental data). https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html</li>
+<li>Siemens Healthineers. Biograph Vision Quadra product page (TOF resolution 183 ps, vendor value; accessed December 2026). https://www.siemens-healthineers.com/molecular-imaging/pet-ct/biograph-vision-quadra</li>
+<li>Surti S. Update on time-of-flight PET imaging. J Nucl Med 2015;56(1):98–105.</li>
+</ol></section>

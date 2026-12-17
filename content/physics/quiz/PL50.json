@@ -1,0 +1,230 @@
+{
+ "slot": "PL50",
+ "questions": [
+  {
+   "id": "PHY23-003",
+   "kind": "calculation",
+   "topic": "Noise index",
+   "stem": "A radiologist doubles the noise index on a CTA protocol, and the tube current never reaches its limits. Approximately how does CTDIvol change?",
+   "options": [
+    "Halves",
+    "Unchanged",
+    "Falls to about one quarter",
+    "Doubles"
+   ],
+   "answer": 2,
+   "explain": "Noise varies as one over the square root of mAs, so doubling the permitted noise allows one quarter of the mAs. The endoleak example in the chapter fell from 14.24 to 2.76 mGy when the index went from 30 to 60.",
+   "ref": "s11-2-1-1"
+  },
+  {
+   "id": "PHY23-004",
+   "kind": "calculation",
+   "topic": "Size and attenuation",
+   "stem": "Assume about 4 cm of tissue halves transmission. An adult abdomen is 32 cm and a child's is 20 cm in effective diameter. Roughly what fraction of the adult mAs gives the child the same noise?",
+   "options": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/8"
+   ],
+   "answer": 3,
+   "explain": "The child is 12 cm thinner, which is three halving thicknesses, so transmission is 2³ = 8 times higher. About one eighth of the mAs gives equal photon counts and noise; in practice children are scanned at slightly lower noise, but the reduction is still several-fold.",
+   "ref": "s11-2-1-3"
+  },
+  {
+   "id": "PHY23-005",
+   "kind": "concept",
+   "topic": "Angular modulation",
+   "stem": "Why does angular (x–y) modulation lower mA for AP and PA projections in a typical body?",
+   "options": [
+    "The AP–PA path is shorter, and the most attenuated views set the final noise",
+    "The detector array is more sensitive to photons arriving in the AP direction",
+    "The bow-tie filter is thicker in the AP direction, so less current is needed",
+    "AP and PA projections contribute little information to the reconstruction"
+   ],
+   "answer": 0,
+   "explain": "The body is wider than it is deep, so lateral projections are the most attenuated and dominate final noise. Lowering mA in the short AP–PA views costs little noise, and the dose-efficient rule sets mA roughly proportional to the square root of attenuation.",
+   "ref": "s11-2-1-1"
+  },
+  {
+   "id": "PHY23-006",
+   "kind": "pitfall",
+   "topic": "Low kV and noise index",
+   "stem": "A technologist lowers a body protocol from 120 to 100 kV but keeps the same noise index on a noise-index scanner. What is a likely result?",
+   "options": [
+    "Dose falls by about a third because each photon carries less energy",
+    "Image noise rises above the target because modulation is disabled",
+    "Modulation raises mA to restore the old noise, so dose may even rise",
+    "Iodine CT numbers fall because the beam is further from the K-edge"
+   ],
+   "answer": 2,
+   "explain": "The noise index is a noise target; at lower kV the scanner must add mA to reach it, so the expected saving can vanish or reverse. A low-kV protocol needs a higher noise target to realize its dose saving. Iodine CT numbers rise, not fall, at lower kV because the spectrum moves toward iodine's K-edge.",
+   "ref": "s11-2-1-2"
+  },
+  {
+   "id": "PHY23-007",
+   "kind": "scenario",
+   "topic": "Automatic kV selection",
+   "stem": "For which examination is automatic kV selection least likely to reduce dose?",
+   "options": [
+    "Pulmonary CT angiography in a child",
+    "Contrast-enhanced chest and abdomen CT",
+    "Aortic CTA",
+    "Noncontrast CT for a subtle low-contrast task"
+   ],
+   "answer": 3,
+   "explain": "The tool works by exploiting the larger iodine contrast at low kV. Without iodine there is little contrast gain, so it tends to keep higher kV; the pediatric data showed 26% savings for enhanced chest-abdomen and 68% for chest CTA.",
+   "ref": "s11-2-1-2"
+  },
+  {
+   "id": "PHY23-008",
+   "kind": "numbers",
+   "topic": "Automatic kV selection",
+   "stem": "In the pediatric study described in the chapter, by how much did automatic kV selection reduce median CTDIvol for chest CT angiography?",
+   "options": [
+    "About 10%",
+    "About 26%",
+    "About 68%",
+    "About 90%"
+   ],
+   "answer": 2,
+   "explain": "Median CTDIvol fell by 68% for chest CTA and 26% for contrast-enhanced chest and abdomen CT. Angiography gains most because iodine contrast drives the kV choice.",
+   "ref": "s11-2-1-2"
+  },
+  {
+   "id": "PHY23-009",
+   "kind": "calculation",
+   "topic": "Multiphase exams",
+   "stem": "A liver protocol acquires unenhanced, arterial and portal venous phases over the same 40 cm, each at CTDIvol 10 mGy. What is the exam DLP?",
+   "options": [
+    "400 mGy·cm",
+    "1200 mGy·cm",
+    "30 mGy·cm",
+    "10 mGy·cm"
+   ],
+   "answer": 1,
+   "explain": "Each phase contributes CTDIvol × length = 10 × 40 = 400 mGy·cm, and phase DLPs add. Three phases give 1200 mGy·cm, about three times a single portal venous scan.",
+   "ref": "s11-2-1-4"
+  },
+  {
+   "id": "PHY23-010",
+   "kind": "concept",
+   "topic": "Bolus tracking",
+   "stem": "Repeated bolus-tracking monitor scans at one table position can show a summed CTDIvol higher than the diagnostic helical scan. Why is their DLP still small?",
+   "options": [
+    "They are reconstructed with iterative reconstruction",
+    "They use a higher kV",
+    "The irradiated length is very short",
+    "Monitor scans are not included in CTDIvol"
+   ],
+   "answer": 2,
+   "explain": "DLP is CTDIvol times scan length. Monitor scans repeat over a narrow slab, so even a high summed CTDIvol is multiplied by a very short length.",
+   "ref": "s11-2-1-4"
+  },
+  {
+   "id": "PHY23-011",
+   "kind": "regulation",
+   "topic": "Perfusion CT",
+   "stem": "What CTDIvol notification value does AAPM suggest for brain perfusion CT?",
+   "options": [
+    "600 mGy",
+    "80 mGy",
+    "150 mGy",
+    "1000 mGy"
+   ],
+   "answer": 0,
+   "explain": "AAPM suggests 600 mGy for brain perfusion, reflecting repeated scanning at one table position. The 150 mGy figure is the notification value for retrospective cardiac scans.",
+   "ref": "s11-2-1-5"
+  },
+  {
+   "id": "PHY23-012",
+   "kind": "scenario",
+   "topic": "Perfusion CT",
+   "stem": "After a brain perfusion study, a patient develops patchy hair loss about three weeks later. Which explanation fits best?",
+   "options": [
+    "A delayed reaction to the iodinated contrast medium",
+    "Use of 80 kV, which raises skin dose at any mAs",
+    "Repeated scans of one slab gave a skin dose over 3 Gy",
+    "A scan range that extended too far along the head"
+   ],
+   "answer": 2,
+   "explain": "Perfusion scans irradiate the same slab dozens of times. Temporary epilation begins near 3 Gy with onset around three weeks; overexposures in 2008–2009 produced exactly this picture and led to Dose Check features.",
+   "ref": "s11-2-1-5"
+  },
+  {
+   "id": "PHY23-013",
+   "kind": "concept",
+   "topic": "Perfusion CT",
+   "stem": "Which relation links the perfusion parameters derived from time–attenuation curves?",
+   "options": [
+    "MTT = CBF × CBV",
+    "CBF = CBV / MTT",
+    "CBV = CBF / MTT",
+    "CBF = MTT / CBV"
+   ],
+   "answer": 1,
+   "explain": "The central volume principle states that blood flow equals blood volume divided by mean transit time. CT can measure these because CT number rises linearly with iodine concentration.",
+   "ref": "s11-2-1-5"
+  },
+  {
+   "id": "PHY23-014",
+   "kind": "scenario",
+   "topic": "Cardiac CT",
+   "stem": "A patient with a steady heart rate of 55 beats/min needs coronary CTA only (no functional data). Which acquisition gives the lowest dose?",
+   "options": [
+    "Retrospective helical gating without ECG modulation",
+    "Retrospective gating with ECG modulation",
+    "Prospective triggering with wide padding",
+    "High-pitch dual-source helical acquisition in one diastole"
+   ],
+   "answer": 3,
+   "explain": "At low, steady heart rates a high-pitch dual-source scan (or a single-beat wide-detector scan) covers the heart in one diastole, often below 1 mSv. Retrospective modes keep the tube on through the cycle, and padding adds dose in proportion.",
+   "ref": "s11-2-1-6"
+  },
+  {
+   "id": "PHY23-015",
+   "kind": "numbers",
+   "topic": "Cardiac CT",
+   "stem": "ECG-based tube current modulation during retrospective gating typically lowers mA outside the reconstruction window to what level?",
+   "options": [
+    "About 20% of full current",
+    "About 50%",
+    "About 80%",
+    "Zero"
+   ],
+   "answer": 0,
+   "explain": "Modulation typically drops mA to about 20% (one system to 4%) outside the window, saving up to about half the dose. Zero current describes prospective triggering, where the tube is off outside the window.",
+   "ref": "s11-2-1-6"
+  },
+  {
+   "id": "PHY23-017",
+   "kind": "numbers",
+   "topic": "Calcium scoring",
+   "stem": "In Agatston scoring, which voxels are counted?",
+   "options": [
+    "At least 130 HU over at least 1 mm²",
+    "At least 100 HU over any area",
+    "At least 200 HU over at least 3 mm²",
+    "At least 400 HU only"
+   ],
+   "answer": 0,
+   "explain": "Plaques of at least 130 HU and 1 mm² are counted, each weighted by peak density from 1 (130–199 HU) to 4 (400 HU or more). Changing kV or applying strong iterative reconstruction shifts the score.",
+   "ref": "s11-2-1-6"
+  },
+  {
+   "id": "PHY23-018",
+   "kind": "calculation",
+   "topic": "CT angiography",
+   "stem": "A pulmonary CTA covers 15 cm instead of a 25 cm routine chest at the same CTDIvol. By what fraction does DLP fall?",
+   "options": [
+    "About 15%",
+    "About 25%",
+    "About 40%",
+    "About 60%"
+   ],
+   "answer": 2,
+   "explain": "DLP is proportional to scan length: 15/25 = 0.6, a 40% saving with no effect on image quality. Scan length is the cheapest dose reduction available.",
+   "ref": "s11-2-1-7"
+  }
+ ]
+}

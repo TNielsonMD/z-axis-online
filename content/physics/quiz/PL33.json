@@ -1,0 +1,125 @@
+{
+ "slot": "PL33",
+ "questions": [
+  {
+   "id": "PHY16-001",
+   "kind": "calculation",
+   "topic": "Focal Spot Blur",
+   "stem": "A radiograph is taken at 100 cm SID with the 1.2 mm focal spot. A small bone fragment lies 20 cm above the detector. What is the width of the focal spot penumbra at the detector?",
+   "options": [
+    "0.24 mm",
+    "0.30 mm",
+    "0.60 mm",
+    "1.50 mm"
+   ],
+   "answer": 1,
+   "explain": "Geometric blur U = f × OID/SOD. SOD = 100 − 20 = 80 cm, so U = 1.2 × 20/80 = 0.30 mm. Using SID instead of SOD gives 0.24 mm, and 1.5 mm is the focal spot multiplied by the magnification, not the penumbra.",
+   "ref": "s8-3-1-1-1"
+  },
+  {
+   "id": "PHY16-002",
+   "kind": "scenario",
+   "topic": "Magnification",
+   "stem": "A 1.6× geometric magnification view of the small bones of the hand is planned on a tube with 0.3 mm and 1.2 mm focal spots. Which choice most improves sharpness?",
+   "options": [
+    "Double the mAs",
+    "Raise the kV by 10 kV",
+    "Select the 0.3 mm focal spot",
+    "Use a thicker scintillator detector"
+   ],
+   "answer": 2,
+   "explain": "At magnification, focal spot blur f × (M − 1) dominates: 0.18 mm with the 0.3 mm spot versus 0.72 mm with the 1.2 mm spot. More mAs only lowers noise, kV changes contrast and dose, and a thicker scintillator adds blur.",
+   "ref": "s8-3-1-1-3"
+  },
+  {
+   "id": "PHY16-004",
+   "kind": "pitfall",
+   "topic": "Detector Blur",
+   "stem": "To show a subtle hairline fracture better on a flat-panel system, a technologist doubles the mAs. Which statement is correct?",
+   "options": [
+    "Limiting spatial resolution doubles with the extra photons",
+    "Noise and blur both fall by about half",
+    "Subject contrast doubles because more photons arrive",
+    "Noise falls by about 29%; limiting resolution is unchanged"
+   ],
+   "answer": 3,
+   "explain": "Doubling mAs raises SNR by √2, so relative noise falls to 0.71 of its value. Limiting resolution is set by element pitch and detector spread, not by dose, and subject contrast depends on kV and tissue, not on mAs.",
+   "ref": "s8-3-1-1-2"
+  },
+  {
+   "id": "PHY16-005",
+   "kind": "calculation",
+   "topic": "Magnification",
+   "stem": "On a portable AP chest at 100 cm SID, the centre of the heart is 15 cm from the detector. By about what factor is the heart magnified?",
+   "options": [
+    "1.15",
+    "1.18",
+    "1.05",
+    "0.85"
+   ],
+   "answer": 1,
+   "explain": "M = SID/SOD = 100/(100 − 15) = 1.18. Adding OID/SID gives 1.15, inverting the ratio gives 0.85, and 1.05 is typical of a PA chest at 180 cm with the heart close to the detector.",
+   "ref": "s8-3-1-1-3"
+  },
+  {
+   "id": "PHY16-006",
+   "kind": "calculation",
+   "topic": "Scatter and Contrast",
+   "stem": "A lateral lumbar spine image without a grid has a scatter-to-primary ratio of 4. What fraction of the scatter-free subject contrast remains?",
+   "options": [
+    "25%",
+    "75%",
+    "20%",
+    "80%"
+   ],
+   "answer": 2,
+   "explain": "Contrast is reduced by 1/(1 + SPR) = 1/5 = 20%. The value 25% wrongly uses 1/SPR, and 80% is the fraction of contrast lost, not kept.",
+   "ref": "s8-3-1-2-2"
+  },
+  {
+   "id": "PHY16-007",
+   "kind": "calculation",
+   "topic": "SNR",
+   "stem": "A technique is changed from 5 mAs to 20 mAs at the same kV with no other change. What happens to the quantum signal-to-noise ratio?",
+   "options": [
+    "It doubles",
+    "It is unchanged",
+    "It rises by about 1.4 times",
+    "It quadruples"
+   ],
+   "answer": 0,
+   "explain": "Detector air kerma rises 4 times, and SNR is proportional to its square root, so SNR doubles. Quadrupling is the change in dose, not in SNR; a 1.4-fold rise would need only a doubling of mAs.",
+   "ref": "s8-3-1-3"
+  },
+  {
+   "id": "PHY16-008",
+   "kind": "calculation",
+   "topic": "Deviation Index",
+   "stem": "The target exposure index for a PA chest is 400. An image is acquired with EI 800. What is the deviation index?",
+   "options": [
+    "+0.3",
+    "+6.0",
+    "+10",
+    "+3.0"
+   ],
+   "answer": 3,
+   "explain": "DI = 10 × log10(800/400) = 10 × 0.301 = +3.0, meaning twice the intended detector exposure. +0.3 omits the factor 10; +10 would mean ten times the target.",
+   "ref": "s8-3-1-3-1"
+  },
+  {
+   "id": "PHY16-010",
+   "kind": "scenario",
+   "topic": "Deviation Index",
+   "stem": "An AP pelvis is displayed with a deviation index of −3.5. According to the AAPM TG-116 action levels, what should happen?",
+   "options": [
+    "Accept it, because it lies within the target range",
+    "Repeat the image, because it is underexposed beyond the repeat level",
+    "Repeat only if the relevant anatomy is saturated",
+    "Report excessive patient exposure to management"
+   ],
+   "answer": 1,
+   "explain": "A DI below −3 means less than half the target exposure, and TG-116 advises a repeat. Between −1 and −3 the radiologist should be consulted first. Saturation and management follow-up apply to high, not low, DI values.",
+   "ref": "s8-3-1-3-1"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "slot": "PL40",
+ "questions": [
+  {
+   "id": "PHY19-001",
+   "kind": "calculation",
+   "topic": "Brightness Gain",
+   "stem": "An image intensifier has a 25 cm input field and a 2.5 cm output phosphor. Its flux gain is about 50. What is its brightness gain?",
+   "options": [
+    "100",
+    "500",
+    "5,000",
+    "250,000"
+   ],
+   "answer": 2,
+   "explain": "Minification gain is (25/2.5)² = 100, and brightness gain is minification gain × flux gain = 100 × 50 = 5,000. 100 is the minification gain alone, 500 forgets to square the diameter ratio, and 250,000 wrongly squares the flux gain as well.",
+   "ref": "s10-1-1-6-5"
+  },
+  {
+   "id": "PHY19-002",
+   "kind": "calculation",
+   "topic": "II Electronic Magnification",
+   "stem": "An image-intensifier fluoroscope is switched from its 30 cm mode to its 20 cm mode. If the AERC keeps output brightness and quantum noise constant, by about how much must the input air kerma rate rise?",
+   "options": [
+    "About 2.25×",
+    "About 1.5×",
+    "About 3.4×",
+    "Unchanged, because only the displayed image is enlarged"
+   ],
+   "answer": 0,
+   "explain": "In the smaller mode only the central input area is mapped onto the output phosphor, so minification gain falls by (20/30)². Holding brightness requires (30/20)² = 2.25 times the input air kerma rate. 1.5× is the linear ratio, which is closer to flat-panel behavior; the dose rate is not unchanged on an II.",
+   "ref": "s10-1-1-6-6"
+  },
+  {
+   "id": "PHY19-008",
+   "kind": "calculation",
+   "topic": "AERC and Patient Thickness",
+   "stem": "On one angiography system the patient entrance air kerma rate doubles for about every 4.3 cm of added acrylic. Below the regulatory limit, roughly how much does the entrance rate rise if 13 cm of acrylic is added?",
+   "options": [
+    "About 3×",
+    "About 6×",
+    "About 8×",
+    "About 13×"
+   ],
+   "answer": 2,
+   "explain": "13 cm is about three doubling thicknesses, so the rate rises 2³ ≈ 8 times; the relationship is exponential, not linear. 3× counts the doublings without compounding them, and 6× adds them linearly.",
+   "ref": "s10-1-1-5"
+  },
+  {
+   "id": "PHY19-009",
+   "kind": "scenario",
+   "topic": "AERC Sensing Area",
+   "stem": "During fluoroscopy of the hip, the operator centers a large metal prosthesis in the AERC sensing area. What happens?",
+   "options": [
+    "The entrance dose rate falls, because the receptor saturates around the metal",
+    "Nothing changes, because the AERC weights the whole field equally",
+    "The image becomes noisier, because the AERC lowers the tube current",
+    "The entrance dose rate rises, because the dense metal looks like thick anatomy"
+   ],
+   "answer": 3,
+   "explain": "The AERC reads a central sensing region and raises output when the signal there falls. Metal, dense contrast or a lead shield in that region therefore drives the dose rate up; it does not sample the whole field equally. Air or lung in the sensing area does the opposite and lowers output.",
+   "ref": "s10-1-1-5"
+  },
+  {
+   "id": "PHY19-010",
+   "kind": "pitfall",
+   "topic": "Collimation",
+   "stem": "During an interventional case the operator collimates the field to half its area without changing the magnification mode. What happens to the kerma-area product and to the entrance air kerma rate at the field center?",
+   "options": [
+    "KAP and the central entrance rate both halve",
+    "KAP is unchanged; the central entrance rate halves",
+    "KAP halves; the central entrance rate stays about the same",
+    "KAP halves; the central entrance rate doubles"
+   ],
+   "answer": 2,
+   "explain": "KAP scales with field area, so it halves, lowering stochastic risk and staff scatter. The entrance rate at the field center is set by the receptor signal the AERC is holding, not by field size, so it barely changes. Collimation does not raise the dose rate the way a smaller magnification mode does.",
+   "ref": "s10-1-1-3"
+  },
+  {
+   "id": "PHY19-011",
+   "kind": "concept",
+   "topic": "kV and mA Selection",
+   "stem": "Two technique pairs give the same receptor air kerma rate through the same phantom: 65 kV with high mA, or 85 kV with lower mA. Compared with the 65 kV pair, the 85 kV pair gives",
+   "options": [
+    "lower entrance dose rate and higher iodine contrast",
+    "lower entrance dose rate and lower iodine contrast",
+    "higher entrance dose rate and lower iodine contrast",
+    "the same entrance dose rate, since the receptor signal is the same"
+   ],
+   "answer": 1,
+   "explain": "A more penetrating beam needs fewer photons at the entrance surface to deliver the same receptor signal, so skin dose falls; TG-125 showed pairs with equal receptor rates differing twofold at the entrance. The cost is contrast, because the spectrum moves away from iodine's 33.2 keV K-edge.",
+   "ref": "s10-1-1-5"
+  },
+  {
+   "id": "PHY19-012",
+   "kind": "concept",
+   "topic": "Copper Filtration",
+   "stem": "An angiography system inserts 0.6 mm of copper into the beam. Which statement is correct?",
+   "options": [
+    "Skin dose per unit receptor signal falls, but the tube must supply more current",
+    "The HVL falls, so the softer beam raises iodine contrast",
+    "Tube loading falls, because the filter removes useless photons",
+    "Skin dose rises, because the copper scatters photons toward the patient"
+   ],
+   "answer": 0,
+   "explain": "Copper removes low-energy photons that would be absorbed in the first centimeters of tissue without reaching the receptor, so skin dose per unit receptor signal falls. The beam hardens (HVL rises, to 6–9 mm Al in TG-125's measurements), and the generator must raise output to restore the signal, which is why controllers withdraw copper as the tube nears its power limit.",
+   "ref": "s10-1-1-2"
+  },
+  {
+   "id": "PHY19-013",
+   "kind": "regulation",
+   "topic": "Half-Value Layer",
+   "stem": "A fluoroscope manufactured in 2020 is tested at 80 kV. What is the FDA minimum half-value layer it must meet?",
+   "options": [
+    "2.9 mm Al",
+    "2.3 mm Al",
+    "4.0 mm Al",
+    "6.0 mm Al"
+   ],
+   "answer": 0,
+   "explain": "For systems made after June 2006 the FDA requires an HVL of at least 2.9 mm Al at 80 kV; 2.3 mm Al was the limit for older units. Values of 6 mm Al and more are what heavy copper filtration typically produces, not a regulatory floor.",
+   "ref": "s10-1-1-2"
+  },
+  {
+   "id": "PHY19-014",
+   "kind": "scenario",
+   "topic": "Grids in Pediatric Fluoroscopy",
+   "stem": "A 6 kg infant is having an upper GI study on a unit whose grid can be removed. Which change lowers dose most with little loss of image quality?",
+   "options": [
+    "Switch to a smaller image-intensifier magnification mode",
+    "Remove the antiscatter grid and rely on the air gap",
+    "Lower the table toward the tube to magnify the anatomy",
+    "Raise the image receptor away from the infant"
+   ],
+   "answer": 1,
+   "explain": "A small patient produces little scatter, so the grid mostly absorbs primary photons and makes the AERC raise output; Image Gently suggests removing it for children under about 20 kg. A smaller II mode, moving the patient toward the tube and raising the receptor all increase the entrance dose rate.",
+   "ref": "s10-1-1-4"
+  },
+  {
+   "id": "PHY19-015",
+   "kind": "concept",
+   "topic": "Fluoroscopic Tube",
+   "stem": "Why are interventional fluoroscopy tubes grid-controlled?",
+   "options": [
+    "To absorb scattered radiation in the tube housing before it leaves the port",
+    "To switch rapidly between the small and large focal spots during acquisitions",
+    "To end each pulse sharply despite charge stored in the high-voltage cables",
+    "To keep the anode rotating at full speed in the intervals between pulses"
+   ],
+   "answer": 2,
+   "explain": "The long high-voltage cables keep the tube energized for a moment after the generator turns off, adding dose that does not help the image. A negatively biased electrode near the filament cuts off the electron stream, giving clean pulse edges. It has nothing to do with the antiscatter grid, despite the name.",
+   "ref": "s10-1-1-1"
+  },
+  {
+   "id": "PHY19-016",
+   "kind": "scenario",
+   "topic": "Pulsed Fluoroscopy",
+   "stem": "During pulsed cardiac fluoroscopy at 15 pulses per second, moving vessel edges look blurred on each frame. Which change most directly sharpens each frame?",
+   "options": [
+    "Raise the pulse rate to 30 pulses per second",
+    "Lower the pulse rate to 7.5 pulses per second",
+    "Switch to a larger field of view",
+    "Shorten the pulse width"
+   ],
+   "answer": 3,
+   "explain": "Motion blur within a frame depends on how long the beam is on for that frame, the pulse width, not on the interval between frames. Changing the pulse rate changes temporal sampling and dose, not the blur in each frame. A larger field lowers resolution rather than sharpening moving edges.",
+   "ref": "s10-1-1-1"
+  },
+  {
+   "id": "PHY19-018",
+   "kind": "scenario",
+   "topic": "Conversion Factor",
+   "stem": "A physicist finds that an image intensifier's conversion factor has fallen substantially since installation, yet the clinical images look unchanged. What is the main consequence?",
+   "options": [
+    "Patient entrance dose rate has risen, because the AERC compensates for the lost gain",
+    "Patient dose rate has fallen, because the intensifier now produces less output light",
+    "Image noise has risen at an unchanged dose rate, because fewer light photons are made",
+    "Spatial resolution has fallen at an unchanged dose rate, because the phosphor has aged"
+   ],
+   "answer": 0,
+   "explain": "The conversion factor is output luminance per input air kerma rate. When it falls, the AERC raises the input dose rate to restore brightness, so image appearance is maintained at the cost of higher patient dose. That is why a fading II silently raises dose and is tracked in quality control.",
+   "ref": "s10-1-1-6-3"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+  "slot": "IR07",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old man with alcoholic cirrhosis had a TIPS created for refractory ascites, and the ascites has recurred. A portal venogram through the shunt is shown. What does the arrow indicate?",
+      "image": { "src": "11570155/2432-0935-9-3-0142-g001.webp", "crop": [0.704, 0, 1, 0.457], "alt": "Digital subtraction venogram of the upper abdomen" },
+      "options": ["Stenosis at the hepatic venous end of the shunt", "Thrombus in the main portal vein", "Normal hepatocaval junction", "Opacified gastric varix", "Fracture of the stent graft"],
+      "answer": 0,
+      "explain": "The arrow marks narrowing where the stent ends within the hepatic vein: the stent does not reach the hepatocaval junction, so the uncovered hepatic vein outflow has narrowed. Patency is better when the stent ends at the hepatocaval junction than when it ends in the hepatic vein. The portal end and the stent body opacify well, so this is not portal vein thrombosis.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A patient with a 10-mm covered TIPS has recurrent ascites and an outflow stenosis on venography. Coronal contrast-enhanced CT is shown; the hepatic venous end of the stent graft ends inside the right hepatic vein, short of the IVC. What is the most appropriate next step?",
+      "image": { "src": "11570155/2432-0935-9-3-0142-g001.webp", "crop": [0, 0.466, 0.396, 1], "alt": "Coronal contrast-enhanced CT of the upper abdomen" },
+      "options": ["Extend the shunt to the hepatocaval junction with a stent", "Reduce the shunt diameter with a constrained stent", "Occlude the shunt with a plug", "Continue serial large-volume paracentesis only", "Refer for a surgical portocaval shunt"],
+      "answer": 0,
+      "explain": "An outflow stenosis caused by a stent that ends in the hepatic vein is treated by extending the shunt into the proximal hepatic vein up to the hepatocaval junction, usually with an additional stent. This restores flow and controls the ascites. Reducing or occluding the shunt treats encephalopathy, not a failing shunt with recurrent ascites.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 63-year-old woman with cirrhosis and refractory ascites is being evaluated for TIPS. Which finding on her workup is a contraindication to the procedure?",
+      "options": ["Mean pulmonary artery pressure of 50 mmHg", "Right-sided hepatic hydrothorax", "Budd-Chiari syndrome", "Variceal rebleeding despite band ligation", "Ascites recurring every 2 weeks after paracentesis"],
+      "answer": 0,
+      "explain": "TIPS suddenly sends a large volume of portal blood to the right heart, so congestive heart failure, severe tricuspid regurgitation, and severe pulmonary hypertension (mean pulmonary pressure above 45 mmHg) are contraindications. Hepatic hydrothorax, Budd-Chiari syndrome, recurrent variceal bleeding, and refractory ascites are all indications.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with cirrhosis and refractory ascites is referred for an elective TIPS. Which scoring system was developed to predict his mortality after the procedure and is used to exclude high-risk candidates?",
+      "options": ["MELD score", "Child-Pugh score", "Milan criteria", "BCLC stage", "Glasgow-Blatchford score"],
+      "answer": 0,
+      "explain": "The MELD score was originally developed to predict survival after elective TIPS and remains the standard risk stratifier. Scores above about 15 to 18 carry a high risk of death after the procedure, and many operators exclude such patients. Child-Pugh class is used to select patients for early TIPS in acute variceal bleeding, but it was not built to predict post-TIPS mortality.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "After placing a TIPS stent graft, the operator considers dilating the shunt further. By the Hagen-Poiseuille law, shunt flow is proportional to which power of the shunt radius?",
+      "options": ["First power", "Second power", "Third power", "Fourth power"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Flow through a tube rises with the fourth power of the radius, so a small increase in diameter diverts far more portal blood from the liver. Over-dilating the shunt therefore sharply raises the risk of hepatic encephalopathy. This is why operators dilate conservatively and why smaller (8-mm) or controlled-expansion grafts are favored.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "Early TIPS series using bare metal stents had high rates of shunt dysfunction, which fell markedly with ePTFE-covered stent grafts. What was the most common cause of shunt obstruction that the covering prevents?",
+      "options": ["Bile leaking into the parenchymal tract", "Thrombosis of the main portal vein", "Fracture of the stent", "Injury to the hepatic artery", "An excessively wide shunt diameter"],
+      "answer": 0,
+      "explain": "The needle tract crosses bile ducts. With bare stents, bile leaking into the tract promotes thrombosis and pseudointimal hyperplasia, the leading cause of shunt obstruction. An ePTFE covering seals the tract from bile, and covered grafts have better patency than bare stents, although some still lose patency over time.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "The dedicated TIPS stent graft has an ePTFE-covered segment that lines the parenchymal tract and an uncovered bare segment that sits in the portal vein. What is the purpose of leaving the portal segment bare?",
+      "options": ["To avoid blocking portal flow to the liver", "To allow later balloon dilation of the shunt", "To anchor the stent in the hepatic vein", "To reduce radiation dose during deployment", "To let bile drain into the portal vein"],
+      "answer": 0,
+      "explain": "The covered segment seals the tract from bile, while the bare portal segment lets blood keep flowing through the stent struts into the portal branches it crosses. The shunt is created without obstructing portal perfusion of the liver. Adjustable diameter is a separate feature of newer controlled-expansion grafts.",
+      "ref": "s12"
+    },
+    {
+      "kind": "management",
+      "stem": "A 55-year-old man with alcoholic cirrhosis (Child-Pugh C, score 11) presents with acute esophageal variceal hemorrhage. Bleeding is controlled with a vasoactive drug, antibiotics, and endoscopic band ligation. What is the most appropriate next step?",
+      "options": ["Preemptive TIPS within 72 hours", "Nonselective beta-blocker and repeat banding only", "Balloon-occluded retrograde transvenous obliteration", "Surgical splenorenal shunt", "Rescue TIPS only if he rebleeds"],
+      "answer": 0,
+      "explain": "Patients at high risk of treatment failure, such as Child-Pugh C 10 to 13 or Child-Pugh B with active bleeding, benefit from early (preemptive) TIPS, ideally within 72 hours after endoscopic therapy. This lowers rebleeding and improves survival compared with standard medical and endoscopic therapy. Waiting to place a rescue TIPS until he rebleeds is the standard pathway for lower-risk patients, not for this one. Child-Pugh C scores of 14 to 15 are a contraindication, and transplant listing takes priority.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "In a patient with cirrhosis and acute variceal bleeding, which hepatic venous pressure gradient (HVPG) identifies a high risk of failure to control bleeding and of early death?",
+      "options": ["≥ 6 mmHg", "≥ 10 mmHg", "≥ 12 mmHg", "≥ 20 mmHg"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "An HVPG of 20 mmHg or more is associated with a several-fold higher rate of failure to control bleeding and with higher in-hospital and 1-year mortality, so it marks candidates for early TIPS. A value of 12 mmHg is the tempting distractor: it is the threshold above which varices can bleed, not the marker of high-risk bleeding.",
+      "ref": "s10"
+    },
+    {
+      "kind": "physics",
+      "stem": "During TIPS, the needle is advanced from the proximal right hepatic vein toward the right portal vein after the cannula is rotated. In which direction is the cannula typically turned?",
+      "options": ["Anteriorly", "Posteriorly", "Medially", "Laterally", "Cranially"],
+      "answer": 0,
+      "explain": "The right portal vein lies anterior and inferior to the right hepatic vein, so the cannula is turned about 90 degrees anteriorly before the puncture. Guidance with CO2 wedged hepatic venography, a guidewire in the right hepatic artery, ultrasound, or intracardiac echo helps target the vein and reduces passes. A left internal jugular approach can help when the portal vein sits at an acute angle to the right hepatic vein.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 66-year-old woman with refractory ascites needs a TIPS, but the team is concerned about post-TIPS hepatic encephalopathy. Which stent choice best lets them start with a smaller shunt that can be enlarged later if the ascites persists?",
+      "options": ["Controlled-expansion graft dilatable from 8 to 10 mm", "Bare metal stent dilated to 12 mm", "Covered stent extended into the main portal vein", "Uncovered stent within the parenchymal tract", "Covered stent dilated to 12 mm at placement"],
+      "answer": 0,
+      "explain": "Smaller (8-mm) shunts are associated with less encephalopathy and better survival than 10-mm shunts, but conventional grafts cannot be reliably dilated later. Controlled-expansion grafts have a parenchymal segment that can be dilated from 8 to 10 mm, so the shunt can start small and be enlarged only if needed. Bare stents lose patency, and a 12-mm shunt raises the encephalopathy risk.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man with refractory ascites asks how TIPS compares with continuing serial large-volume paracentesis. Compared with paracentesis, what is the main drawback of TIPS?",
+      "options": ["More hepatic encephalopathy", "Lower transplant-free survival", "More recurrent ascites", "More hepatorenal syndrome", "More liver-related deaths"],
+      "answer": 0,
+      "explain": "Compared with paracentesis, TIPS improves transplant-free survival and reduces recurrent ascites, hepatorenal syndrome, and liver-related death. The price is more hepatic encephalopathy, including severe encephalopathy, because portal blood bypasses hepatic detoxification. The other options are outcomes that TIPS improves.",
+      "ref": "s7"
+    }
+  ]
+}

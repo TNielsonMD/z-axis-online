@@ -1,0 +1,108 @@
+{
+  "slot": "US02",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 66-year-old man has a carotid ultrasound for an asymptomatic bruit. A spectral Doppler tracing from the internal carotid artery is shown. Which waveform feature best distinguishes this vessel from the external carotid artery?",
+      "image": { "src": "4058969/usg-33-1-11-4f1.webp", "crop": [0, 0, 0.5, 0.85], "alt": "Color and spectral Doppler ultrasound of a neck artery" },
+      "options": ["Low-resistance pattern with continuous forward diastolic flow", "High-resistance pattern with minimal diastolic flow", "Triphasic pattern with early diastolic flow reversal", "Spectral broadening filling the systolic window", "Flow below the baseline throughout the cardiac cycle"],
+      "answer": 0,
+      "explain": "The ICA supplies the brain, a low-resistance vascular bed, so it shows a broad systolic peak and generous forward flow throughout diastole, with a relatively small systolic-diastolic difference. The ECA supplies the high-resistance scalp and face, so its waveform is sharper with much lower diastolic flow. Spectral broadening is a sign of turbulence from stenosis, not a vessel identifier.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 71-year-old woman has a carotid Doppler study. While sampling a vessel near the bifurcation, the sonographer taps repeatedly just in front of the ipsilateral ear during the second half of the tracing (W) but not the first half (S). Which vessel is being sampled?",
+      "image": { "src": "4058969/usg-33-1-11-4f1.webp", "crop": [0.505, 0, 1, 0.92], "alt": "Color and spectral Doppler ultrasound of a neck artery" },
+      "options": ["External carotid artery", "Internal carotid artery", "Common carotid artery", "Vertebral artery", "Internal jugular vein"],
+      "answer": 0,
+      "explain": "Tapping the superficial temporal artery, a terminal ECA branch, transmits pressure oscillations back into the ECA and produces a serrated, saw-tooth pattern on its spectral tracing, most visible in diastole. The ICA has no branches in the neck and does not show this artifact. Confident ICA/ECA separation matters most when one of them is occluded and the other could be misidentified.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old man undergoes carotid ultrasound for cardiovascular risk assessment. A longitudinal gray-scale image of the distal common carotid artery far wall is shown. What do the two arrows mark?",
+      "image": { "src": "4058969/usg-33-1-11-4f2.webp", "crop": [0, 0, 0.5, 0.92], "alt": "Longitudinal grayscale ultrasound of the common carotid artery" },
+      "options": ["Lumen-intima and media-adventitia interfaces", "Intima-media and media-adventitia interfaces", "Lumen-intima and intima-media interfaces", "Media-adventitia and adventitia-periadventitial interfaces"],
+      "answer": 0,
+      "explain": "The far wall shows two parallel echogenic lines: the upper is the blood-intima interface and the lower is the media-adventitia interface. The boundary between intima and media produces no separate echo, so the distance between the two lines is the combined intima-media thickness. It is measured on the far wall of the distal common carotid artery, in a segment free of focal plaque, with the vessel parallel to the transducer.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 68-year-old woman with hyperlipidemia has a carotid ultrasound. A longitudinal image of the distal common carotid artery is shown. What does the arrowhead indicate?",
+      "image": { "src": "4058969/usg-33-1-11-4f3.webp", "crop": [0, 0, 0.495, 0.92], "alt": "Longitudinal grayscale ultrasound of the common carotid artery" },
+      "options": ["Calcification within the plaque", "Plaque ulceration", "Intraplaque hemorrhage", "Intimal dissection flap", "Reverberation artifact"],
+      "answer": 0,
+      "explain": "The arrowhead marks a bright echogenic focus at the base of the plaque with acoustic shadowing beneath it, the appearance of calcification within a mixed-echogenicity plaque. Ulceration would appear as a surface depression (more than about 2 mm) or crater on the luminal side, and intraplaque hemorrhage is hypoechoic rather than bright. Dense calcification can block the beam and hide the lumen from Doppler interrogation.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 74-year-old man with an asymptomatic carotid bruit has a transverse image of the distal common carotid artery. A plaque with a predominantly low-echogenicity center is indicated by the arrow. Compared with a uniformly echogenic plaque, this appearance is most associated with which of the following?",
+      "image": { "src": "4058969/usg-33-1-11-4f3.webp", "crop": [0.505, 0, 1, 0.92], "alt": "Transverse grayscale ultrasound of the neck vessels" },
+      "options": ["Higher risk of ischemic stroke", "Lower risk of ischemic stroke", "Falsely elevated peak systolic velocity", "Pseudo-normalized peak systolic velocity", "Acoustic shadowing obscuring the lumen"],
+      "answer": 0,
+      "explain": "Echolucent (hypoechoic) plaques are lipid- or hemorrhage-rich and more vulnerable, and they are associated with symptomatic disease and a higher risk of stroke, including during carotid stenting. Echogenic, fibrous or calcified plaque is more stable. Plaque description should therefore include echogenicity, surface (smooth, irregular, ulcerated) and any ulceration, not just the degree of stenosis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 62-year-old man has dizziness when exercising his left arm. Color and spectral Doppler of the right vertebral artery is shown, with normal antegrade flow. If the same examination of the left vertebral artery showed flow in the opposite direction, what would be the most likely diagnosis?",
+      "image": { "src": "4058969/usg-33-1-11-4f6.webp", "crop": null, "alt": "Color and spectral Doppler ultrasound of the right vertebral artery" },
+      "options": ["Subclavian steal from proximal left subclavian stenosis", "Left internal carotid artery occlusion", "Left vertebral artery dissection", "Left common carotid artery stenosis", "Basilar artery thrombosis"],
+      "answer": 0,
+      "explain": "The normal vertebral artery has a low-resistance waveform like the ICA, with flow toward the head, opposite to the adjacent vertebral vein. When the proximal subclavian artery is severely stenosed or occluded, the ipsilateral arm is supplied by blood flowing down the vertebral artery from the basilar system, reversing its direction (subclavian steal). That is why flow direction must be documented for each vertebral artery.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man has a right internal carotid artery peak systolic velocity of 260 cm/s, end-diastolic velocity of 115 cm/s and an ICA/CCA peak systolic velocity ratio of 4.6, with visible plaque. According to the consensus Doppler criteria, what is the estimated diameter stenosis?",
+      "options": ["Less than 50%", "50-69%", "70% or more, short of near occlusion", "Near occlusion", "Total occlusion"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "Consensus criteria grade ICA stenosis of 70% or more when PSV exceeds 230 cm/s, supported by EDV above 100 cm/s and an ICA/CCA ratio above 4. A 50-69% stenosis has PSV 125-230 cm/s, EDV 40-100 cm/s and a ratio of 2-4. Near occlusion is suggested by a markedly narrowed lumen with variable, sometimes deceptively low, velocities, not by uniformly high values like these.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "During carotid color Doppler with the velocity scale set just above normal common carotid velocities, a short segment of the proximal ICA shows a mosaic of colors with abrupt red-to-blue wrap-around in the center of the lumen. What does this most likely indicate?",
+      "options": ["Aliasing from accelerated flow at a stenosis", "Normal flow reversal in the carotid bulb", "Occlusion of the internal carotid artery", "Wall filter set too high", "Insonation angle of exactly 90 degrees"],
+      "answer": 0,
+      "explain": "Because flow volume is constant, velocity rises where the lumen narrows. When the color scale is set appropriately for the normal vessel, the faster jet exceeds the Nyquist limit and wraps around to the opposite color, so focal aliasing flags a stenotic segment for spectral Doppler measurement. Bulb flow reversal is a lower-velocity swirl along the outer wall, not central high-velocity wrap-around.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A pulsed-wave Doppler sample is placed in an ICA stenosis caused by an eccentric plaque, where the high-velocity jet is directed obliquely across the lumen. How should the angle-correction cursor be aligned?",
+      "options": ["Parallel to the direction of the jet", "Parallel to the vessel wall", "Perpendicular to the transducer face", "Perpendicular to the direction of the jet", "At a fixed 0 degrees for every measurement"],
+      "answer": 0,
+      "explain": "The Doppler equation uses the angle between the beam and the direction of blood flow, so the correction cursor must follow the flow (the jet), not the wall. Usually the two coincide, but with eccentric plaque they can diverge, and aligning to the wall then misestimates velocity and stenosis grade. The insonation angle itself should be kept in the 30-60 degree range, achievable in the shallow carotid by heel-and-toe pressure on the probe.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 69-year-old man has a known occlusion of the left internal carotid artery. The right ICA shows mild plaque on gray-scale imaging, but its peak systolic velocity is 150 cm/s. What is the most likely explanation for the right ICA velocity?",
+      "options": ["Compensatory increased flow overestimating the stenosis", "A hidden high-grade right ICA stenosis", "Pseudo-normalization from critical stenosis", "Subclavian steal phenomenon", "Doppler angle below 30 degrees"],
+      "answer": 0,
+      "explain": "When the contralateral ICA is severely stenosed or occluded, the remaining ICA carries collateral flow to both hemispheres, and its velocities rise without a corresponding luminal narrowing. Relying on PSV alone would then overgrade the stenosis, so gray-scale and color findings and the ICA/CCA ratio should be weighed. Pseudo-normalization is the opposite problem, falsely low velocities at a critical stenosis.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 77-year-old woman with a recent transient ischemic attack has a severely narrowed proximal left ICA on gray-scale imaging, with only a thin trickle of flow on color Doppler. The peak systolic velocity at the narrowing is 95 cm/s. How should this be interpreted?",
+      "options": ["Possible critical stenosis with pseudo-normalized velocity", "Less than 50% stenosis based on velocity", "Normal artery with plaque artifact", "Total occlusion of the internal carotid artery", "Contralateral compensatory flow"],
+      "answer": 0,
+      "explain": "Velocity rises with narrowing only up to a point: at a critical, near-occlusive stenosis so little blood gets through that the peak velocity can fall back into a normal-looking range. A thin string of flow on color Doppler is the clue that velocity criteria are misleading here. Grading this as less than 50% stenosis on velocity alone would be a serious error, and the visible flow excludes total occlusion.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old man has a heavily calcified plaque in the proximal ICA that casts an acoustic shadow over an 8 mm segment, preventing Doppler sampling there. The waveforms and velocities immediately proximal and distal to the shadow are normal. What is the most appropriate conclusion?",
+      "options": ["No hemodynamically significant stenosis", "Study nondiagnostic; CT angiography is required", "Presumed 50-69% stenosis", "Presumed 70% or greater stenosis", "Presumed near occlusion"],
+      "answer": 0,
+      "explain": "When a calcified plaque obscures a short segment (less than about 1 cm) and the flow just before and after it is normal, a significant stenosis can be excluded, since a hemodynamically significant lesion would disturb the downstream waveform. Alternative windows such as a posterolateral approach should still be tried. Only when calcification hides a long segment is another modality, such as MR or CT angiography, needed.",
+      "ref": "s6"
+    }
+  ]
+}

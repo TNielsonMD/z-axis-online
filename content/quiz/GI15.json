@@ -1,0 +1,234 @@
+{
+  "slot": "GI15",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 58-year-old woman has abdominal distension and an elevated CA-125. Contrast-enhanced CT is shown. What do the asterisks indicate?",
+      "image": {
+        "src": "8589944/13244_2021_1110_Fig8_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.535,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the upper abdomen"
+      },
+      "options": [
+        "Omental cake",
+        "Sclerosing mesenteritis",
+        "Fluid-filled transverse colon",
+        "Rectus sheath hematoma",
+        "Lesser sac abscess"
+      ],
+      "answer": 0,
+      "explain": "A thick, confluent sheet of soft tissue replacing the fat just deep to the anterior abdominal wall is diffuse tumor infiltration of the greater omentum, the omental cake. The omentum is a major site of peritoneal fluid resorption, so it is one of the most common sites of carcinomatosis, especially from ovarian cancer. Early involvement looks subtler: hazy fat, a fine reticulonodular pattern, or discrete nodules. Sclerosing mesenteritis involves the small bowel mesenteric root, not the anterior omental apron.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old woman has slowly progressive abdominal distension. Contrast-enhanced CT of the upper abdomen is shown. What is the most likely diagnosis?",
+      "image": {
+        "src": "8589944/13244_2021_1110_Fig16_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.52,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the upper abdomen"
+      },
+      "options": [
+        "Pseudomyxoma peritonei",
+        "Simple transudative ascites",
+        "Multiple hepatic and splenic abscesses",
+        "Subcapsular hematomas of the liver and spleen",
+        "Tuberculous peritonitis"
+      ],
+      "answer": 0,
+      "explain": "Low-attenuation intraperitoneal material with mass effect that scallops the liver and spleen surfaces is the hallmark of pseudomyxoma peritonei (jelly belly), usually from a ruptured low-grade appendiceal or ovarian mucinous neoplasm. Septa, higher-attenuation areas, and curvilinear calcifications support it. Simple ascites is free-flowing and does not indent the visceral surfaces. A subcapsular hematoma would be a lentiform collection, not diffuse mass-like material around both organs.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 61-year-old woman with known peritoneal carcinomatosis has a staging CT. Coronal reformat is shown. Which primary tumor is most likely?",
+      "image": {
+        "src": "8589944/13244_2021_1110_Fig2_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.86,
+          1
+        ],
+        "alt": "Coronal contrast-enhanced CT of the abdomen and pelvis"
+      },
+      "options": [
+        "Serous ovarian cystadenocarcinoma",
+        "Pancreatic ductal adenocarcinoma",
+        "Renal cell carcinoma",
+        "Malignant melanoma",
+        "Small cell lung carcinoma"
+      ],
+      "answer": 0,
+      "explain": "The arrows show bulky, densely calcified peritoneal implants. Calcified peritoneal deposits suggest a serous ovarian cystadenocarcinoma (psammomatous calcification) or a gastric carcinoma primary. Calcification can also appear after chemotherapy, so check the treatment history. Pancreatic adenocarcinoma commonly spreads to the peritoneum, but its implants are typically soft tissue without calcification.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 49-year-old woman with ovarian cancer is being evaluated for cytoreductive surgery. Enhanced CT of the liver is shown. The arrows indicate tumor along which structure?",
+      "image": {
+        "src": "8589944/13244_2021_1110_Fig6_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.405,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the liver"
+      },
+      "options": [
+        "Falciform ligament",
+        "Hepatoduodenal ligament",
+        "Gastrosplenic ligament",
+        "Right triangular ligament",
+        "Phrenicocolic ligament"
+      ],
+      "answer": 0,
+      "explain": "The plaque-like soft tissue lies in the anterior fissure between the left lateral and medial segments, the course of the falciform ligament and ligamentum teres. Peritoneal ligaments are peritoneal reflections and can be involved as nodules, masses, or plaques, so they should be reported site by site. The hepatoduodenal ligament lies more posteriorly and inferiorly at the porta hepatis around the portal triad. Its involvement matters more because it is linked to incomplete cytoreduction.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 60-year-old woman with recurrent ovarian cancer and ascites has contrast-enhanced CT before planned cytoreductive surgery. Which finding is indicated by the arrow?",
+      "image": {
+        "src": "8589944/13244_2021_1110_Fig15_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.495,
+          1
+        ],
+        "alt": "Axial contrast-enhanced CT of the mid abdomen"
+      },
+      "options": [
+        "Frozen mesentery",
+        "Misty mesentery",
+        "Mesenteric whirl sign",
+        "Sandwich sign of mesenteric lymphoma",
+        "Normal small bowel mesentery"
+      ],
+      "answer": 0,
+      "explain": "The small bowel and its mesentery are retracted, thickened, distorted, and fixed into a clump surrounded by ascites, with irregular bowel wall thickening. This is the frozen mesentery of extensive mesenteric carcinomatosis, a very poor prognostic sign that usually rules out complete cytoreduction. Misty mesentery is only hazy increased fat attenuation without retraction or bowel fixation. The whirl sign shows vessels twisting around a torsion axis.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 55-year-old woman with peritoneal carcinomatosis from ovarian cancer is referred for possible cytoreductive surgery with HIPEC. CT enteroclysis is shown. How does the finding indicated by the arrows most affect management?",
+      "image": {
+        "src": "8589944/13244_2021_1110_Fig10_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.53,
+          1
+        ],
+        "alt": "Axial CT enteroclysis of the lower abdomen"
+      },
+      "options": [
+        "It is a major contraindication to cytoreductive surgery",
+        "It favors complete cytoreduction with HIPEC",
+        "It needs only an omentectomy",
+        "It reflects benign adhesions and can be ignored",
+        "It calls for a repeat CT after bowel cleansing"
+      ],
+      "answer": 0,
+      "explain": "Diffuse wall thickening and stiffness of small bowel loops is the layered type of involvement. In this pattern, thin tumor plaques coat the serosa over long segments. Removing it would mean resecting so much small bowel that short bowel syndrome would follow. It is therefore a major contraindication to cytoreduction. Adhesions do not cause diffuse enhancing serosal thickening, and the finding should not be dismissed.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "During preoperative CT staging of peritoneal carcinomatosis, the largest implant in the right paracolic gutter measures 3 cm. What lesion-size score does this region receive when calculating the peritoneal cancer index?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "The peritoneal cancer index scores each of 13 regions (9 abdominopelvic and 4 small bowel) by the largest implant: 0 is no tumor, 1 is less than 0.5 cm, 2 is 0.5 to 5 cm, and 3 is more than 5 cm or confluent disease. A 3 cm implant scores 2. The total ranges from 0 to 39. A score of 3 is reserved for implants over 5 cm or confluent tumor, such as an omental cake.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 57-year-old man with colorectal peritoneal metastases has a CT-based peritoneal cancer index calculated before referral for cytoreductive surgery. At approximately what score does the likelihood of complete cytoreduction become low?",
+      "options": [
+        "5 or greater",
+        "10 or greater",
+        "20 or greater",
+        "30 or greater",
+        "39"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "A CT-PCI of 20 or more makes complete cytoreduction unlikely, so it is a key threshold to report. CT-PCI uses the same 13 regions and size scores as the surgical PCI and correlates well with it. The distribution of disease also matters: jejunal involvement (regions 9 and 10) carries a worse prognosis than ileal involvement (regions 11 and 12).",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 54-year-old woman with appendiceal adenocarcinoma and peritoneal metastases is being considered for cytoreductive surgery. Which CT finding most strongly predicts that complete cytoreduction will not be achievable?",
+      "options": [
+        "Tumor infiltrating the hepatoduodenal ligament",
+        "A 2 cm implant in the pouch of Douglas",
+        "Omental nodularity in the left upper quadrant",
+        "Small-volume ascites in the right paracolic gutter",
+        "A plaque along the right hemidiaphragm"
+      ],
+      "answer": 0,
+      "explain": "Findings linked to incomplete cytoreduction include hepatoduodenal ligament involvement, bulky gastrohepatic ligament disease, and extensive small bowel or mesenteric root disease (clumped bowel). Others are mesenteric or para-aortic adenopathy, ureteral obstruction, psoas or pelvic sidewall invasion, and antral encasement with gastric outlet obstruction. Pelvic, omental, paracolic, and subdiaphragmatic deposits are common, but peritonectomy and omentectomy can usually remove them.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 63-year-old woman with ovarian cancer and ascites has implants in the right subphrenic space but none in the left. Which structure best explains the relative sparing of the left subphrenic space?",
+      "options": [
+        "Phrenicocolic ligament",
+        "Falciform ligament",
+        "Sigmoid mesocolon",
+        "Coronary ligament",
+        "Gastrocolic ligament"
+      ],
+      "answer": 0,
+      "explain": "Negative subdiaphragmatic pressure during respiration draws ascites cranially along the paracolic gutters. The right gutter is wider and opens freely into the right subhepatic (Morison pouch) and right subphrenic spaces, so implants are common there. The left gutter is shallow, and the phrenicocolic ligament limits flow into the left subphrenic space. The falciform ligament separates right from left subphrenic spaces anteriorly but does not explain why flow from below is limited.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 50-year-old woman is a candidate for cytoreductive surgery. Routine portal venous CT with positive oral contrast underestimates small serosal implants on collapsed small bowel loops. Which technique best improves their detection on CT?",
+      "options": [
+        "CT enteroclysis with negative enteral contrast",
+        "Noncontrast thin-section CT",
+        "Arterial-phase-only CT angiography",
+        "Delayed excretory-phase CT",
+        "Prone CT with positive rectal contrast"
+      ],
+      "answer": 0,
+      "explain": "Small serosal implants are easily missed on collapsed or partially distended loops, and CT sensitivity is lowest for the small bowel and its mesentery. CT enteroclysis delivers a large volume of negative enteral contrast through a nasojejunal tube. With an antiperistaltic agent, it distends the loops so enhancing serosal nodules and plaques stand out against dark lumen. Noncontrast or arterial-only imaging lacks the portal venous enhancement and luminal distension needed to see these implants.",
+      "ref": "s10"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 47-year-old woman with a mucinous ovarian carcinoma has several well-defined, near-water-attenuation intraperitoneal collections on CT, without enhancing nodules. What is the most important pitfall to avoid?",
+      "options": [
+        "Dismissing cystic peritoneal implants as loculated benign fluid",
+        "Calling bowel loops with oral contrast calcified implants",
+        "Mistaking the falciform ligament for an omental cake",
+        "Calling normal pelvic fluid in the pouch of Douglas an implant",
+        "Mistaking splenic lobulation for scalloping"
+      ],
+      "answer": 0,
+      "explain": "Most peritoneal implants are solid and heterogeneously enhancing. Implants from mucinous ovarian or colonic carcinoma can be cystic and closely mimic loculated or septated ascites. In a patient with a mucinous primary, cystic collections with mass effect should be reported as possible implants. Loculated ascites from adhesions can also look like a cystic mass, so the clinical context matters.",
+      "ref": "s5"
+    }
+  ]
+}

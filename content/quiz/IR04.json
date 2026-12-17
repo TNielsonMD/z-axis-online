@@ -1,0 +1,238 @@
+{
+  "slot": "IR04",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 79-year-old man underwent EVAR 3 years ago. Follow-up CTA is shown as a coronal thin-slab MIP; the asterisk marks contrast within the aneurysm sac. The graft lies lower than on prior studies. Which type of endoleak is present?",
+      "image": {
+        "src": "3481079/13244_2012_173_Fig9_HTML.webp",
+        "crop": [
+          0.39,
+          0,
+          1,
+          1
+        ],
+        "alt": "Coronal thin-slab MIP of CT angiography after EVAR"
+      },
+      "options": [
+        "Type I",
+        "Type II",
+        "Type III",
+        "Type IV",
+        "Type V"
+      ],
+      "fixed": true,
+      "answer": 0,
+      "explain": "A large leak contiguous with the proximal end of the device, in a graft that has migrated caudally, is a type I (attachment-site) endoleak: blood enters the sac between the graft and the aortic wall at the seal zone. Type II leaks are peripheral in the sac, away from the graft, and fed by lumbar arteries or the IMA. Type I leaks pressurize the sac and need prompt treatment because of the risk of rupture.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 74-year-old man had EVAR with a bifurcated graft and an iliac extension. Surveillance CTA shows sac enhancement immediately adjacent to the right iliac limb, with no lumbar artery or IMA opacification. A curved planar reformation of the right limb is shown. Which type of endoleak is most likely?",
+      "image": {
+        "src": "3481079/13244_2012_173_Fig12_HTML.webp",
+        "crop": [
+          0.755,
+          0,
+          1,
+          1
+        ],
+        "alt": "Curved planar reformation of CT angiography after EVAR"
+      },
+      "options": [
+        "Type I",
+        "Type II",
+        "Type III",
+        "Type IV",
+        "Type V"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "The overlapping limb components have separated, so blood leaks through the junction into the sac: a type III endoleak from modular disconnection (or fabric tear). It lies right against the device, without feeding branch vessels, and is more likely when several components overlap only briefly. Like type I, it pressurizes the sac and needs prompt repair, usually by relining or bridging the gap with another stent-graft.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 76-year-old man has a 12-month post-EVAR CTA. Arterial-phase images show a thin linear hyperdensity in the anterior aneurysm sac. The same level on the unenhanced acquisition is shown (arrows). What is the hyperdensity?",
+      "image": {
+        "src": "3481079/13244_2012_173_Fig8_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.335,
+          1
+        ],
+        "alt": "Axial unenhanced CT of the abdomen after EVAR"
+      },
+      "options": [
+        "Mural calcification",
+        "Type II endoleak",
+        "Type I endoleak",
+        "Contrast-filled inferior mesenteric artery",
+        "Acute sac hemorrhage"
+      ],
+      "answer": 0,
+      "explain": "An endoleak is contrast and therefore absent on unenhanced images; a hyperdensity that is already present before contrast and does not change between arterial and delayed phases is calcification. This is why an unenhanced acquisition is part of the post-EVAR protocol: it prevents false-positive endoleak diagnoses. A true endoleak appears or grows on arterial and/or delayed images.",
+      "ref": "s11"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 72-year-old man had EVAR with a suprarenal-fixation device 6 months ago, and his serum creatinine has risen. A coronal MIP from follow-up CTA is shown. Click the abnormality.",
+      "image": {
+        "src": "3481079/13244_2012_173_Fig14_HTML.webp",
+        "crop": [
+          0.54,
+          0,
+          1,
+          1
+        ],
+        "alt": "Coronal MIP of abdominal CT angiography after EVAR"
+      },
+      "spot": [
+        0.03,
+        0.13,
+        0.44,
+        0.5
+      ],
+      "explain": "The right kidney is small with heterogeneous, reduced parenchymal enhancement from a proximal right renal artery stenosis and infarction. Renal artery stenosis or occlusion is a key concern after EVAR, particularly with suprarenal fixation, where uncovered struts cross the renal ostia; MIP and curved reformats complement axial images for the tortuous renal arteries. Renal infarcts appear as sharply demarcated, wedge-shaped areas of low attenuation.",
+      "ref": "s12"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old man's aneurysm was treated with an endograft extending from the infrarenal aorta into the right iliac artery, plus a surgical femoro-femoral bypass. A coronal MIP from follow-up CTA is shown. What does the arrow indicate?",
+      "image": {
+        "src": "3481079/13244_2012_173_Fig2_HTML.webp",
+        "crop": [
+          0.5,
+          0,
+          1,
+          1
+        ],
+        "alt": "Coronal MIP of CT angiography of the abdomen and pelvis"
+      },
+      "options": [
+        "Occluder device in the contralateral common iliac artery",
+        "Detached iliac limb from type III endoleak",
+        "Fractured stent strut",
+        "Migrated proximal graft segment",
+        "Coil pack in a type II endoleak"
+      ],
+      "answer": 0,
+      "explain": "This is an aorto-uni-iliac device: the endograft runs from the aorta into one iliac artery, the opposite common iliac is closed with an endovascular occluder to stop retrograde flow into the sac, and a femoro-femoral crossover graft perfuses the contralateral leg. The occluder is expected hardware, not a disconnected limb. Knowing normal device configurations prevents mistaking them for complications.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 78-year-old man has sagittal MIP images from CTA 1 month (left) and 1 year (right) after EVAR. Which complication is shown?",
+      "image": {
+        "src": "3481079/13244_2012_173_Fig7_HTML.webp",
+        "crop": null,
+        "alt": "Sagittal MIP images of CT angiography after EVAR at two time points"
+      },
+      "options": [
+        "Caudal stent-graft migration",
+        "Type II endoleak",
+        "Iliac limb occlusion",
+        "Stent-graft fracture",
+        "Access-site dissection"
+      ],
+      "answer": 0,
+      "explain": "Comparing the top of the device with a fixed landmark (a lumbar vertebral body on 3D or sagittal images, or the lowest renal artery origin on axial images) shows that the graft has moved caudally, from L1 to the L1-L2 level, with new angulation of the main body. Migration comes from poor proximal fixation (short, conical or angulated neck, neck dilatation) and can cause a type I endoleak and rupture. It usually needs treatment by proximal extension or open conversion.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 75-year-old woman develops bilateral leg claudication 8 months after EVAR. An axial CTA image through the stent-graft is shown. Which finding is present?",
+      "image": {
+        "src": "3481079/13244_2012_173_Fig5_HTML.webp",
+        "crop": [
+          0,
+          0,
+          0.375,
+          0.48
+        ],
+        "alt": "Axial contrast-enhanced CT through an aortic stent-graft"
+      },
+      "options": [
+        "Intraluminal thrombus narrowing the stent-graft",
+        "Type II endoleak in the aneurysm sac",
+        "Type I endoleak at the attachment site",
+        "Normal homogeneous graft opacification",
+        "Stent-graft fracture"
+      ],
+      "answer": 0,
+      "explain": "Contrast fills only a narrow central channel, surrounded by hypodense material inside the stent struts: intragraft thrombus causing stenosis. A patent graft shows uniform, homogeneous enhancement inside the stent, and complete occlusion appears as a non-enhancing lumen. Endoleaks lie outside the graft, within the sac, not inside the device.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 78-year-old man has an aneurysm sac that has grown from 5.5 to 6.5 cm in the 6 months since EVAR. Arterial and delayed-phase CTA show no contrast outside the graft, and the device is intact and in position. What is the best classification?",
+      "options": [
+        "Type V endoleak (endotension)",
+        "Type II endoleak",
+        "Type IV endoleak",
+        "Normal post-EVAR remodeling",
+        "Type I endoleak"
+      ],
+      "answer": 0,
+      "explain": "Sac enlargement without any demonstrable endoleak on multiphase CTA is endotension, classified as type V. After successful exclusion the sac should stay stable or shrink; only a slight early increase (a few mm) from perigraft thrombus is accepted, so 1 cm of growth is not normal remodeling. Type II and type IV leaks show contrast on CT or angiography.",
+      "ref": "s11"
+    },
+    {
+      "kind": "physics",
+      "stem": "A post-EVAR CTA protocol includes unenhanced, arterial-phase and delayed-phase acquisitions. What is the main purpose of the delayed phase (60-120 s after injection)?",
+      "options": [
+        "Detect low-flow endoleaks not seen in the arterial phase",
+        "Differentiate calcification from endoleak",
+        "Assess renal artery patency",
+        "Measure sac diameter accurately",
+        "Locate the graft markers for planning"
+      ],
+      "answer": 0,
+      "explain": "Endoleaks fill at variable rates, and slow-flow leaks (often type II) may opacify only on delayed images, so the delayed phase increases sensitivity. Separating calcification from endoleak is the job of the unenhanced acquisition. Renal artery patency is assessed on arterial-phase images with MIP and curved reformats.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 73-year-old man has surveillance CTA 1 year after EVAR. There is a contrast collection in the anterior aneurysm sac, away from the stent-graft, that is continuous with a vessel arising from the left anterior sac wall. Which vessel most likely supplies this endoleak?",
+      "options": [
+        "Inferior mesenteric artery",
+        "Lumbar artery",
+        "Median sacral artery",
+        "Renal artery",
+        "Internal iliac artery"
+      ],
+      "answer": 0,
+      "explain": "A type II endoleak is retrograde filling of the sac from excluded branch vessels and lies at the periphery of the sac, with little or no contact with the graft. Posterior or lateral type II leaks are usually fed by lumbar arteries, while an anterior leak suggests the inferior mesenteric artery, which arises from the anterior aortic wall. Type II is the most common endoleak overall.",
+      "ref": "s11"
+    },
+    {
+      "kind": "management",
+      "stem": "Surveillance CTA after EVAR in four different patients shows the following findings. Which one most urgently requires reintervention?",
+      "options": [
+        "Contrast leak at the proximal seal zone",
+        "Small posterior sac leak from a lumbar artery with a stable sac",
+        "3-mm increase in sac diameter at 1 month",
+        "Sac shrinkage without contrast in the sac",
+        "Linear hyperdensity in the sac present on unenhanced images"
+      ],
+      "answer": 0,
+      "explain": "A leak at the proximal attachment site is a type I endoleak, which, like a type III leak, exposes the sac to systemic pressure and carries a high risk of rupture, so it needs prompt treatment. A lumbar-fed type II endoleak with a stable sac is the most common endoleak and is not an emergency. A small early sac increase from perigraft thrombus, a shrinking sac and calcification are expected or benign findings.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old woman is being evaluated for EVAR, which is delivered through large-caliber sheaths from a transfemoral approach. Approximately what minimum iliofemoral artery diameter is needed for device passage?",
+      "options": [
+        "3-4 mm",
+        "7-8 mm",
+        "12-13 mm",
+        "16-18 mm"
+      ],
+      "fixed": true,
+      "answer": 1,
+      "explain": "EVAR delivery systems use sheaths up to about 26 Fr, so iliofemoral access vessels must be at least about 7-8 mm in diameter. Small, calcified or tortuous access vessels raise the risk of access-site complications: dissection (an intimal flap), rupture with extravasation, pseudoaneurysm and groin hematoma. Preprocedural CTA measures these access vessels as part of planning.",
+      "ref": "s13"
+    }
+  ]
+}

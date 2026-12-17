@@ -1,0 +1,103 @@
+<!--title: Fluoroscopy dose tracking and staff protection-->
+<section><h2 id="s10-4-6">Tracking patient dose</h2>
+<p>Lesson 46 covered what the console numbers mean. This lesson covers what you do with them during and after a case, what drives them up, and how the staff keep their own dose down. The notification levels, the sentinel event and the scatter rule of thumb are all standard questions.</p>
+<p>Since January 2019 The Joint Commission (TJC) has required that a dose index (the reference air kerma, K<sub>a,r</sub>, or the kerma-area product, KAP) be documented for fluoroscopic procedures, with mini C-arms excepted. The facility must also define a <strong>substantial radiation dose level (SRDL)</strong> and review the cases that exceed it. Dose-monitoring software captures the values automatically, as it does for CT.</p>
+<p>During the case, staff should announce K<sub>a,r</sub> at <strong>3 Gy</strong> and at every further <strong>1 Gy</strong>. The KAP equivalents are 300 Gy·cm² and then every 100. On a biplane system the two planes are added, so a frontal plane at 2.2 Gy and a lateral plane at 0.9 Gy have already reached the first notification. The announcements are a staff protocol, not a limit, and there is no regulatory limit on patient dose.</p>
+<p>The SRDL is <strong>5 Gy K<sub>a,r</sub></strong>, 3 Gy peak skin dose (PSD), a KAP of 500 Gy·cm² or 60 min of fluoroscopy time. Above it, the operator documents the dose, tells the patient and arranges a skin check at about 4 weeks. Skin that looks normal at the end of the case tells you nothing about later reactions. Doses to the same skin within 60 days are added together. <a class="xref" href="#x-phy21-t4">Table 47.1</a> links PSD to the expected effects, and the biology is in Lesson 20.</p>
+
+<figure class="tbl" id="x-phy21-t4"><figcaption><b class="cap-label">Table 47.1.</b> <span class="cap-title">Single-procedure peak skin dose and expected effects</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Peak skin dose</th><th>Expected effects</th><th>Follow-up</th></tr></thead>
+<tbody>
+<tr><td>0–2 Gy</td><td>None observable</td><td>None needed</td></tr>
+<tr><td>2–5 Gy</td><td>Transient erythema (hours); temporary epilation at about 3 weeks</td><td>Tell the patient erythema is possible</td></tr>
+<tr><td>5–10 Gy</td><td>Erythema, epilation; at higher doses permanent partial epilation, atrophy</td><td>Patient self-exam (about 2–10 weeks)</td></tr>
+<tr><td>10–15 Gy</td><td>Possible desquamation at about 4 weeks; permanent epilation; telangiectasia</td><td>Medical follow-up appropriate</td></tr>
+<tr><td>&gt;15 Gy</td><td>Moist desquamation, ulceration; dermal necrosis after 10 weeks or more</td><td>Medical follow-up essential</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> Notify at 3 Gy K<sub>a,r</sub> and then at every further 1 Gy, adding the two planes of a biplane system. At 5 Gy K<sub>a,r</sub>, document the dose, tell the patient and arrange a skin check at about 4 weeks. Transient erythema starts near 2 Gy, and necrosis needs more than 15 Gy.</p>
+
+<h3 id="s10-4-6-1">The Joint Commission sentinel event</h3>
+<p>This definition changed, and you need both versions. From 2005 through 2021 TJC defined a fluoroscopy sentinel event by dose: a <strong>cumulative skin dose above 15 Gy (1500 rad) to a single field</strong>, summed over 6–12 months. Many question banks still expect “15 Gy”.</p>
+<p>Since <strong>January 2022</strong> the definition has been based on outcome: fluoroscopy that causes <strong>permanent tissue injury</strong> when clinical and technical optimization was not done or recognized practice parameters were not followed. It contains no dose number, and it was still current in TJC's July 2026 policy. A sentinel event requires a root-cause analysis. The 5 Gy and 60-minute levels above are follow-up triggers, not sentinel events.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> TJC has announced that it will adopt the National Quality Forum list of serious reportable events from 2027. How that changes the fluoroscopy entry is not yet clear.</p>
+
+<h3 id="s10-4-6-2">What the console numbers miss</h3>
+<p>K<sub>a,r</sub> is reported free in air at a fixed point, and the real skin may be somewhere else. If the skin lies farther from the tube than the interventional reference point (IRP), as with a thin patient or a table raised toward the receptor, K<sub>a,r</sub> <strong>overestimates</strong> skin dose. If the skin is closer, as with a large patient or a low table, K<sub>a,r</sub> <strong>underestimates</strong> it. This is the inverse square law, and the usual wrong answer applies it backwards.</p>
+<p>K<sub>a,r</sub> also ignores the table, backscatter and beam movement, and it may legally be 35% off. KAP gives no dose distribution, and fluoroscopy time misses the acquisitions. As with CTDI<sub>vol</sub> in CT, the console numbers describe the machine's output, not this patient's dose. Skin-dose maps that track the table and gantry position are the best current tool.</p>
+</section>
+
+<section><h2 id="s10-4-7">Typical doses and dose rates</h2>
+<p>Typical adult entrance skin dose rates in normal fluoroscopy are <strong>20–50 mGy/min</strong>. An hour at 30 mGy/min gives 1.8 Gy from fluoroscopy alone, and the acquisitions, which use far more dose per frame, come on top of that. In one study of interventional procedures, 6% exceeded 5 Gy cumulative dose, and those were mostly embolizations, TIPS and renal or visceral stents.</p>
+<p>Typical effective doses are 6 mSv for an upper GI series, 8 mSv for a barium enema, 7 mSv for diagnostic coronary angiography, 15 mSv for a coronary intervention and 70 mSv for a TIPS.</p>
+</section>
+
+<section><h2 id="s10-4-8">What drives the dose</h2>
+<p>The automatic exposure rate control (AERC) holds the receptor dose roughly constant. Anything that reduces what reaches the receptor therefore makes the system raise its output, and the skin dose rises with it.</p>
+<p><strong>Thickness and angle</strong> come first. Each extra 3–4 cm of soft tissue roughly doubles the entrance dose, and steep obliques and laterals lengthen the path through the patient.</p>
+<p><strong>Geometry</strong> is the one you control with the table and the detector: keep the tube far from the patient and the detector close. With the receptor air kerma fixed by the AERC, entrance air kerma scales as (SID/SSD)<sup>2</sup>, where SSD is the source-to-skin distance. In <a class="xref" href="#x-phy21-d3">Figure 47.1</a>, lowering the table so that the SSD falls from 70 to 45 cm multiplies skin dose by (70/45)<sup>2</sup> ≈ 2.4. It also raises magnification and the scatter reaching staff.</p>
+
+<figure class="fig" id="x-phy21-d3"><img src="/physics/img/PHY21-d3.svg" width="860" height="560" alt="Two side-by-side diagrams of the same 25 cm patient and 100 cm SID: in A the table is high with a 70 cm source-to-skin distance and 5 cm air gap; in B the table is low with a 45 cm source-to-skin distance and 30 cm air gap"><figcaption><b class="cap-label">Figure 47.1.</b> <span class="cap-p"><strong>Geometry alone changes skin dose 2.4-fold.</strong> The patient and the SID are the same in both panels. The low table (B) puts the skin at 45 cm from the source instead of 70 cm.</span></figcaption></figure>
+
+<p><strong>Technique</strong> comes next. A higher kV with a lower mA, and copper filtration, lower skin dose at some cost in iodine contrast. Going from 15 to 7.5 pulses/s halves the dose rate if the dose per pulse is unchanged. Collimation lowers KAP and scatter, and last-image hold or a saved loop replaces extra runs.</p>
+<p><strong>Electronic magnification</strong> usually costs dose on either detector. On an image intensifier (II), the dose rate rises by as much as (FOV<sub>large</sub>/FOV<sub>small</sub>)<sup>2</sup>, so one step from 32 to 23 cm nearly doubles it. In practice patient dose rises about 1.4–2 times per step. A flat panel needs no increase in principle, because its pixel size is unchanged, but most systems raise the dose roughly as 1/FOV to hide the more visible noise.</p>
+<p class="callout"><strong>What they ask.</strong> Under AERC, moving the detector away from the patient or the tube toward the patient raises skin dose by the inverse square law. Going from a 32 cm to a 16 cm II field can quadruple the entrance dose rate.</p>
+</section>
+
+<section><h2 id="s10-4-9">Operator and staff dose</h2>
+<p>Staff dose is almost entirely <strong>scatter from the patient</strong>. It is proportional to patient dose and to field size, so everything that lowers patient dose also protects the staff.</p>
+
+<h3 id="s10-4-9-1">Typical values</h3>
+<p>The rule of thumb is that <strong>scatter at 1 m from the patient is about 0.1% of the entrance air kerma</strong>. At an entrance rate of 30 mGy/min, that is 30 µGy/min at 1 m and, by the inverse square law, 120 µGy/min at 0.5 m. Standing at 0.5 m for 20 minutes gives 2.4 mGy to unshielded eyes.</p>
+<p>Scatter is highest on the <strong>tube side</strong>, where the beam enters the patient (<a class="xref" href="#x-phy21-d4">Figure 47.2</a>). With an under-table tube, that means the legs and lower torso. In a lateral view, it means the side opposite the receptor.</p>
+
+<figure class="fig" id="x-phy21-d4"><img src="/physics/img/PHY21-d4.svg" width="860" height="640" alt="End-on diagram of a patient on a table with the x-ray tube below and receptor above, dashed isokerma lines centred on the beam entrance and bulging toward the tube, and an operator wearing an apron standing beside a ceiling-mounted shield and table skirt"><figcaption><b class="cap-label">Figure 47.2.</b> <span class="cap-p"><strong>Scatter comes from where the beam enters.</strong> The isokerma lines (schematic) are largest on the tube side. With an under-table tube, the table skirt protects the legs, and a ceiling-mounted shield between the patient and the operator protects the eyes and thyroid.</span></figcaption></figure>
+
+<p>In a large US study of badge data from staff in fluoroscopically guided procedures, the median annual lens dose was about 7 mSv, and 15% of person-years exceeded 20 mSv. The median effective dose was 2.1 mSv by the one-badge method and 0.4 mSv by the two-badge method.</p>
+<p>The US limits (10 CFR 20, mirrored in state x-ray rules) are 50 mSv a year for effective dose and 150 mSv for the lens. The ICRP recommends 20 mSv a year for the lens, averaged over 5 years, and the NCRP recommends 50 mGy a year. A lens dose of 35 mSv in a year is legal in the US, above the ICRP recommendation and below the NCRP one. The lens is the limiting organ for busy operators.</p>
+
+<h3 id="s10-4-9-2">Optimization</h3>
+<p>Start with what lowers patient dose: less beam-on time, lower pulse rates, tight collimation, a close detector, and no magnification or runs that you do not need. Then think about where you are standing. Step back or behind a shield during acquisitions, stand on the receptor side for laterals, and keep your hands out of the beam.</p>
+<p>Wear a collar badge outside the apron, or a collar badge plus a waist badge under the apron. Badges are preferably exchanged monthly and reviewed at least quarterly. Monitoring is usually required for anyone likely to exceed 10% of the annual limit, and operators generally are.</p>
+</section>
+
+<section><h2 id="s10-4-10">Time, distance and shielding</h2>
+<p>For <strong>time</strong>, dose is proportional to beam-on time. For <strong>distance</strong>, scatter falls with the inverse square of distance, so stepping back from 0.5 to 1 m cuts it fourfold.</p>
+<p>For <strong>shielding</strong>, a 0.25 mm lead-equivalent apron stops about 90% of typical fluoroscopic scatter, and a 0.5 mm apron stops about 95–98%. Both stop less at higher kV, and so do some lead-free materials. Wrap-around aprons protect the back, and a thyroid collar should be added. Table skirts and rolling shields protect the legs and nearby staff.</p>
+<p>For the eyes, lead glasses (typically 0.75 mm lead equivalent, with side shields) cut lens dose about twofold in practice, and a ceiling-mounted shield cuts it about fivefold. The shield that keeps getting pushed out of the way is the better of the two.</p>
+<p>A declared pregnant worker can usually continue with a well-fitting apron and a waist badge. The embryo limit is 5 mSv for the pregnancy (Lesson 24).</p>
+<p class="callout"><strong>What they ask.</strong> Scatter at 1 m is about 0.1% of the patient's entrance air kerma. It is highest where the beam enters the patient, so stand on the image-receptor side for laterals. Doubling your distance quarters your dose.</p>
+</section>
+
+<section><h2 id="pl47-key">If you remember nothing else</h2>
+<ul>
+<li>Staff announce K<sub>a,r</sub> at 3 Gy and at every further 1 Gy, adding both planes of a biplane system.</li>
+<li>Above the SRDL of 5 Gy K<sub>a,r</sub> (or 3 Gy peak skin dose), the operator documents the dose, tells the patient and arranges a skin check at about 4 weeks.</li>
+<li>The TJC sentinel event was formerly more than 15 Gy to a single field, and since January 2022 it is permanent tissue injury when optimization was not done or practice parameters were not followed, with no dose number.</li>
+<li>K<sub>a,r</sub> overestimates skin dose when the skin is farther from the tube than the IRP and underestimates it when the skin is closer.</li>
+<li>Typical entrance skin dose rates are 20–50 mGy/min, and each extra 3–4 cm of soft tissue roughly doubles the entrance dose.</li>
+<li>Under AERC, entrance air kerma scales as (SID/SSD)<sup>2</sup>, so keep the tube far from the patient and the detector close.</li>
+<li>Scatter at 1 m is about 0.1% of the entrance air kerma and is highest on the tube side, so stand on the receptor side for laterals.</li>
+<li>The lens is the limiting organ for operators: the US limit is 150 mSv a year, and the ICRP recommends 20 mSv a year.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl47-refs">Sources</h2>
+<ol>
+<li>Fisher RF, Applegate KE, Berkowitz LK, et al. AAPM Medical Physics Practice Guideline 12.a: Fluoroscopy dose management. J Appl Clin Med Phys 2022;23(3):e13526. doi:10.1002/acm2.13526</li>
+<li>Kalra MK, Sodickson AD, Mayo-Smith WW. CT radiation: key concepts for gentle and wise use. RadioGraphics 2015;35(6):1706–1721. doi:10.1148/rg.2015150118</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Report No. 168, Radiation dose management for fluoroscopically-guided interventional medical procedures. Bethesda, MD: NCRP, 2010.</li>
+<li>Image Wisely. High-dose interventional procedures: patient follow-up. https://www.imagewisely.org/Imaging-Modalities/Fluoroscopy/High-Dose-Interventional-Procedures</li>
+<li>Balter S, Hopewell JW, Miller DL, Wagner LK, Zelefsky MJ. Fluoroscopically guided interventional procedures: a review of radiation effects on patients' skin and hair. Radiology 2010;254(2):326–341. doi:10.1148/radiol.2542082312</li>
+<li>International Commission on Radiological Protection. ICRP Publication 118: ICRP statement on tissue reactions and early and late effects of radiation in normal tissues and organs. Ann ICRP 2012;41(1–2). doi:10.1016/j.icrp.2012.02.001</li>
+<li>Jaschke W, Schmuth M, Trianni A, Bartal G. Radiation-induced skin injuries to patients: what the interventional radiologist needs to know. Cardiovasc Intervent Radiol 2017;40(8):1131–1140. doi:10.1007/s00270-017-1674-5</li>
+<li>The Joint Commission. Sentinel Event Policy and Procedures (CAMNCC update, July 2026). https://digitalassets.jointcommission.org/api/public/content/419ec16a9c9f4198ae703ca97d6893ce</li>
+<li>U.S. Food and Drug Administration. Public health advisory: avoidance of serious x-ray-induced skin injuries to patients during fluoroscopically-guided procedures (September 1994). https://www.fda.gov/media/74894/download</li>
+<li>Miller DL, Balter S, Cole PE, et al. Radiation doses in interventional radiology procedures: the RAD-IR study. Part I: overall measures of dose. J Vasc Interv Radiol 2003;14(6):711–727. doi:10.1097/01.rvi.0000079980.80153.4b</li>
+<li>Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li>Nickoloff EL. AAPM/RSNA physics tutorial for residents: physics of flat-panel fluoroscopy systems. Survey of modern fluoroscopy imaging: flat-panel detectors versus image intensifiers and more. RadioGraphics 2011;31(2):591–602. doi:10.1148/rg.312105185</li>
+<li>Health Physics Society. Ask the Experts, question 13856: Concerned about dose after forgetting lead apron (2021). https://hps.org/publicinformation/ate/q13856/</li>
+<li>Borrego D, Kitahara CM, Balter S, Yoder C. Occupational doses to medical staff performing or assisting with fluoroscopically guided interventional procedures. Radiology 2020;294(2):353–359. doi:10.1148/radiol.2019190018</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 20.1201, Occupational dose limits for adults. https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-C/section-20.1201 ; International Commission on Radiological Protection. Statement on Tissue Reactions (Seoul, 2011). https://www.icrp.org/docs/2011%20Seoul.pdf</li>
+<li>Livingstone RS, Varghese A. A simple quality control tool for assessing integrity of lead equivalent aprons. Indian J Radiol Imaging 2018;28(2):258–262. doi:10.4103/ijri.IJRI_374_17</li>
+<li>van Rooijen BD, de Haan MW, Das M, et al. Efficacy of radiation safety glasses in interventional radiology. Cardiovasc Intervent Radiol 2014;37(5):1149–1155. doi:10.1007/s00270-013-0766-0</li>
+</ol></section>

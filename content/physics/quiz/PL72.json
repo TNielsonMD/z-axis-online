@@ -1,0 +1,185 @@
+{
+ "slot": "PL72",
+ "questions": [
+  {
+   "id": "PHY32-013",
+   "kind": "calculation",
+   "topic": "VENC aliasing",
+   "stem": "A phase-contrast acquisition uses VENC = 100 cm/s. Forward flow in a stenotic jet reaches 160 cm/s. What velocity is displayed at the jet's center?",
+   "options": [
+    "+160 cm/s",
+    "+60 cm/s",
+    "−40 cm/s",
+    "−60 cm/s"
+   ],
+   "answer": 2,
+   "explain": "Phase is defined only between −180° and +180°, so velocities above VENC wrap: displayed = true − 2 × VENC = 160 − 200 = −40 cm/s, apparent reverse flow. +60 cm/s subtracts only one VENC, and +160 cm/s ignores aliasing.",
+   "ref": "s13-2-3-1-3"
+  },
+  {
+   "id": "PHY32-014",
+   "kind": "scenario",
+   "topic": "Choosing VENC",
+   "stem": "Through-plane phase-contrast imaging of the ascending aorta in a patient with aortic stenosis uses VENC 250 cm/s. The center of the jet shows an abrupt black-to-white transition with no intermediate gray. What should be done?",
+   "options": [
+    "Lower the VENC to 150 cm/s to increase sensitivity",
+    "Repeat with a higher VENC, such as 400 cm/s",
+    "Switch to a 2D time-of-flight acquisition",
+    "Tilt the imaging plane 45° to the jet"
+   ],
+   "answer": 1,
+   "explain": "An abrupt sign reversal inside a high-velocity jet is velocity aliasing: the jet exceeds VENC. Raising VENC above the peak velocity fixes it. Lowering VENC worsens aliasing, TOF does not measure velocity, and tilting the plane underestimates velocity by cos θ.",
+   "ref": "s13-2-3-1-3"
+  },
+  {
+   "id": "PHY32-015",
+   "kind": "calculation",
+   "topic": "Plane angle error",
+   "stem": "A phase-contrast plane for flow measurement is tilted 45° from perpendicular to the vessel. Approximately what fraction of the true through-plane velocity is measured?",
+   "options": [
+    "71%",
+    "50%",
+    "87%",
+    "141%"
+   ],
+   "answer": 0,
+   "explain": "Phase contrast measures the velocity component along the encoding direction, v·cos θ. cos 45° ≈ 0.71, an underestimate of about 29%. 87% is cos 30°, 50% is cos 60°, and the measurement can never exceed the true velocity.",
+   "ref": "s13-2-3-1-3"
+  },
+  {
+   "id": "PHY32-016",
+   "kind": "scenario",
+   "topic": "Breast DCE kinetics",
+   "stem": "On a breast MRI, an enhancing mass reaches peak enhancement 90 seconds after injection; its signal then falls by 20% between 2 and 6 minutes. How is the delayed phase described?",
+   "options": [
+    "Persistent",
+    "Plateau",
+    "Fast initial",
+    "Washout"
+   ],
+   "answer": 3,
+   "explain": "The delayed phase (after the first 60–120 seconds), compared with the early peak, is washout when signal falls by more than 10%, plateau when it stays within about 10%, and persistent when it keeps rising by more than 10%. Fast describes the initial phase, not the delayed phase. Washout is the most suspicious pattern.",
+   "ref": "s13-2-3-6"
+  },
+  {
+   "id": "PHY32-017",
+   "kind": "concept",
+   "topic": "Cardiac gating",
+   "stem": "Inside the bore, a patient's ECG shows a tall, distorted T wave, so vector ECG is used for triggering and ST segments cannot be trusted for monitoring. What causes the distortion?",
+   "options": [
+    "Gradient switching induces voltages that erase the R wave",
+    "Blood moving through B0 induces a voltage across the chest",
+    "RF heating of the leads lengthens the QRS complex",
+    "The static field slows conduction through the AV node"
+   ],
+   "answer": 1,
+   "explain": "The magnetohydrodynamic effect: conductive blood moving through B0 induces a voltage that adds to the ECG, mainly raising the T wave, which can be mistaken for the R wave or for ST changes. Vector ECG separates the true R wave more reliably. It is not a physiological conduction effect.",
+   "ref": "s13-2-3-4"
+  },
+  {
+   "id": "PHY32-018",
+   "kind": "scenario",
+   "topic": "CE-MRA timing",
+   "stem": "On a contrast-enhanced MRA of the renal arteries, the arteries are faint and show ringing along their edges, and the veins are not enhanced. What is the most likely cause?",
+   "options": [
+    "The center of k-space was acquired before peak arterial contrast",
+    "The center of k-space was acquired after the venous phase began",
+    "The contrast dose was too high, causing T2* signal loss",
+    "The VENC was set below the arterial velocity"
+   ],
+   "answer": 0,
+   "explain": "Contrast lives in the center of k-space. If it is filled before gadolinium peaks in the arteries, the arteries are faint and the rapidly rising concentration during the edge-weighted part of the acquisition produces ringing. Late timing would show venous enhancement; VENC applies only to phase contrast.",
+   "ref": "s13-2-3-1-5"
+  },
+  {
+   "id": "PHY32-019",
+   "kind": "concept",
+   "topic": "DTI",
+   "stem": "In diffusion-tensor imaging of the brain, what does a fractional anisotropy near 0 in a voxel indicate?",
+   "options": [
+    "Diffusion is highly restricted in every direction",
+    "Fibers in the voxel run left to right",
+    "Diffusion is equal in all directions",
+    "The voxel contains a single coherent tract"
+   ],
+   "answer": 2,
+   "explain": "Fractional anisotropy measures how unequal the tensor's eigenvalues are: 0 for isotropic diffusion (CSF, gray matter, or crossing fibers) and near 1 for a single dominant direction. Restriction is measured by mean diffusivity or ADC, not FA, and direction is shown by the color code, not FA magnitude.",
+   "ref": "s13-2-3-2-3"
+  },
+  {
+   "id": "PHY32-020",
+   "kind": "calculation",
+   "topic": "ADC",
+   "stem": "A lesion's signal is 800 at b = 0 and 400 at b = 1,000 s/mm². What is its apparent diffusion coefficient?",
+   "options": [
+    "0.40 × 10⁻³ mm²/s",
+    "0.50 × 10⁻³ mm²/s",
+    "1.44 × 10⁻³ mm²/s",
+    "0.69 × 10⁻³ mm²/s"
+   ],
+   "answer": 3,
+   "explain": "ADC = ln(S1/S2)/(b2 − b1) = ln 2/1,000 = 0.69 × 10⁻³ mm²/s. 0.50 comes from the signal ratio without a logarithm (0.5/1,000), 0.40 from the b = 1,000 signal divided by 1,000, and 1.44 is the reciprocal of ln 2.",
+   "ref": "s13-2-3-2-2"
+  },
+  {
+   "id": "PHY32-021",
+   "kind": "scenario",
+   "topic": "T2 shine-through",
+   "stem": "A liver lesion is markedly hyperintense on b = 800 diffusion-weighted images and also hyperintense on the ADC map. What is the best interpretation?",
+   "options": [
+    "Restricted diffusion, as in a hypercellular tumor",
+    "T2 shine-through from a long-T2 lesion",
+    "T2 blackout from hemosiderin",
+    "Perfusion contamination at low b-value"
+   ],
+   "answer": 1,
+   "explain": "True restriction is bright on DWI and dark on ADC. A lesion bright on both has free diffusion but long T2, which carries through the T2-weighted DWI: T2 shine-through, as in hemangiomas. T2 blackout makes DWI dark, and perfusion effects matter at low b-values.",
+   "ref": "s13-2-3-2-2"
+  },
+  {
+   "id": "PHY32-022",
+   "kind": "calculation",
+   "topic": "Parallel imaging SNR",
+   "stem": "A sequence is accelerated with parallel imaging factor R = 4 and a geometry factor g = 1.25. What fraction of the original SNR remains?",
+   "options": [
+    "0.40",
+    "0.25",
+    "0.50",
+    "0.80"
+   ],
+   "answer": 0,
+   "explain": "SNR_R = SNR_full/(g√R) = 1/(1.25 × 2) = 0.40. 0.50 ignores g, 0.25 is 1/R, which divides by R instead of √R and ignores g, and 0.80 is only 1/g. Scan time falls by a factor of 4.",
+   "ref": "s13-2-3-3"
+  },
+  {
+   "id": "PHY32-023",
+   "kind": "concept",
+   "topic": "SWI",
+   "stem": "How can susceptibility-weighted imaging help separate a microhemorrhage from a small calcification?",
+   "options": [
+    "Calcium is bright on the magnitude image while blood is dark",
+    "Only blood products cause blooming on the minimum-intensity projection",
+    "Calcium shortens T1, so it is bright on the source images",
+    "They shift the filtered phase in opposite directions"
+   ],
+   "answer": 3,
+   "explain": "Hemosiderin and deoxyhemoglobin are paramagnetic and calcium is diamagnetic, so they produce phase shifts of opposite sign; which looks bright depends on the vendor's convention. Both are dark and bloom on magnitude and minIP images, so magnitude alone cannot separate them.",
+   "ref": "s13-2-3-5"
+  },
+  {
+   "id": "PHY32-024",
+   "kind": "calculation",
+   "topic": "DSC perfusion",
+   "stem": "DSC perfusion of a brain region gives CBV = 4 mL/100 g and CBF = 50 mL/100 g/min. What is the mean transit time?",
+   "options": [
+    "2.4 s",
+    "12.5 s",
+    "4.8 s",
+    "0.08 s"
+   ],
+   "answer": 2,
+   "explain": "By the central volume theorem, MTT = CBV/CBF = 4/50 min = 0.08 min = 4.8 s. 0.08 s forgets to convert minutes to seconds, 12.5 s inverts the ratio (CBF/CBV), and 2.4 s halves the answer.",
+   "ref": "s13-2-3-2-4"
+  }
+ ]
+}

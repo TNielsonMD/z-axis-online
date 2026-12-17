@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="220" y="34" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="16" font-weight="700">PET: both photons must escape</text>
+<rect x="80" y="80" width="280" height="130" fill="#dbeafe" stroke="#374151" stroke-width="1.5"/>
+<rect x="34" y="115" width="18" height="60" fill="#9ca3af" stroke="#374151" stroke-width="1.5"/><rect x="388" y="115" width="18" height="60" fill="#9ca3af" stroke="#374151" stroke-width="1.5"/>
+<line x1="155" y1="145" x2="50" y2="145" stroke="#2563eb" stroke-width="2.2"/><path d="M59,140 L50,145 L59,150" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<line x1="155" y1="145" x2="386" y2="145" stroke="#2563eb" stroke-width="2.2"/><path d="M377,140 L386,145 L377,150" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<circle cx="155" cy="145" r="6" fill="#d97706" stroke="#1f2937" stroke-width="1"/>
+<text x="155" y="131" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13">source</text>
+<line x1="80" y1="228" x2="155" y2="228" stroke="#374151" stroke-width="1.5"/><line x1="80" y1="222" x2="80" y2="234" stroke="#374151" stroke-width="1.5"/><line x1="155" y1="222" x2="155" y2="234" stroke="#374151" stroke-width="1.5"/><text x="117.5" y="248" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">a</text>
+<line x1="155" y1="228" x2="360" y2="228" stroke="#374151" stroke-width="1.5"/><line x1="155" y1="222" x2="155" y2="234" stroke="#374151" stroke-width="1.5"/><line x1="360" y1="222" x2="360" y2="234" stroke="#374151" stroke-width="1.5"/><text x="257.5" y="248" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">D − a</text>
+<line x1="80" y1="274" x2="360" y2="274" stroke="#374151" stroke-width="1.5"/><line x1="80" y1="268" x2="80" y2="280" stroke="#374151" stroke-width="1.5"/><line x1="360" y1="268" x2="360" y2="280" stroke="#374151" stroke-width="1.5"/><text x="220" y="294" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">D = 30 cm of water</text>
+<text x="220" y="330" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="16">P = e<tspan baseline-shift="super" font-size="12">−μa</tspan> × e<tspan baseline-shift="super" font-size="12">−μ(D−a)</tspan> = e<tspan baseline-shift="super" font-size="12">−μD</tspan></text>
+<text x="220" y="358" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">Same for every source depth on the LOR</text>
+<text x="220" y="384" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">μ<tspan baseline-shift="sub" font-size="12">511</tspan> = 0.096 cm<tspan baseline-shift="super" font-size="12">−1</tspan>:  e<tspan baseline-shift="super" font-size="12">−0.096×30</tspan> = e<tspan baseline-shift="super" font-size="12">−2.88</tspan> = 0.056</text>
+<text x="220" y="408" font-size="14" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#059669" font-weight="700">one correction factor per LOR: 1/0.056 ≈ 18</text>
+<line x1="440" y1="24" x2="440" y2="410" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="660" y="34" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="16" font-weight="700">SPECT or planar: one photon, depth matters</text>
+<rect x="520" y="80" width="280" height="130" fill="#dbeafe" stroke="#374151" stroke-width="1.5"/>
+<rect x="828" y="100" width="18" height="90" fill="#9ca3af" stroke="#374151" stroke-width="1.5"/>
+<text x="837" y="72" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="13">camera</text>
+<line x1="781.3333333333334" y1="118" x2="826" y2="118" stroke="#2563eb" stroke-width="2.2"/><path d="M817,113 L826,118 L817,123" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<line x1="706.6666666666666" y1="175" x2="826" y2="175" stroke="#2563eb" stroke-width="2.2"/><path d="M817,170 L826,175 L817,180" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<circle cx="781.3333333333334" cy="118" r="6" fill="#d97706" stroke="#1f2937" stroke-width="1"/><circle cx="706.6666666666666" cy="175" r="6" fill="#d97706" stroke="#1f2937" stroke-width="1"/>
+<text x="769.3333333333334" y="123" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="end" font-size="13">2 cm deep</text>
+<text x="694.6666666666666" y="180" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="end" font-size="13">10 cm deep</text>
+<line x1="520" y1="274" x2="800" y2="274" stroke="#374151" stroke-width="1.5"/><line x1="520" y1="268" x2="520" y2="280" stroke="#374151" stroke-width="1.5"/><line x1="800" y1="268" x2="800" y2="280" stroke="#374151" stroke-width="1.5"/><text x="660" y="294" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">patient thickness 30 cm</text>
+<text x="660" y="330" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-size="16">P = e<tspan baseline-shift="super" font-size="12">−μ·depth</tspan></text>
+<text x="660" y="358" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">Tc-99m:  μ<tspan baseline-shift="sub" font-size="12">140</tspan> = 0.154 cm<tspan baseline-shift="super" font-size="12">−1</tspan> (narrow beam)</text>
+<text x="660" y="384" font-size="14" fill="#1f2937" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">2 cm: 0.73 transmitted;  10 cm: 0.21</text>
+<text x="660" y="408" font-size="14" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#dc2626" font-weight="700">correction depends on unknown source depth</text>
+</svg>

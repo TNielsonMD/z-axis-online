@@ -1,0 +1,90 @@
+<!--title: Ultrasound transducers: elements, damping and arrays-->
+<section><h2 id="s12-1">Inside the probe</h2>
+<p>The same piezoelectric elements transmit a short pulse and then spend almost all of their time listening for echoes. The design of the probe fixes the frequency band, the pulse length (axial resolution), the beam width (lateral and elevational resolution) and the image format. Beam shape, focusing and steering are covered in Lesson 58.</p>
+
+<h3 id="s12-1-7-1">Piezoelectric materials</h3>
+<p>A <strong>piezoelectric</strong> material develops a voltage across its faces when it is squeezed or stretched (the direct effect, used on receive) and changes thickness when a voltage is applied (the converse effect, used on transmit).</p>
+<p>Natural quartz shows the effect, but clinical probes use engineered materials, and the standard one is <strong>lead zirconate titanate (PZT)</strong>, a ceramic. It is made piezoelectric by <em>poling</em>: it is heated above its <strong>Curie temperature</strong> and cooled in a strong electric field, so that its dipoles stay aligned. Reheating it past the Curie temperature erases the alignment completely, and partial, cumulative depoling starts well below that. The soft PZT grades used in imaging have a Curie point near 190 °C and already depole at steam-autoclave temperatures.</p>
+<p class="callout"><strong>What they ask.</strong> Probes are never autoclaved, because heat depoles PZT and erases what makes it piezoelectric. The lens and bonding materials are heat-sensitive as well.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> <strong>Composites</strong> (fine PZT pillars set in polymer) have a lower acoustic impedance and a broader bandwidth than solid ceramic. <strong>Single crystals</strong> such as PMN-PT convert energy more efficiently, with wider bandwidth and better sensitivity. <strong>Micromachined transducers</strong> (CMUT, PMUT) are tiny membranes etched on silicon that make large, cheap arrays on a chip for several handheld point-of-care probes.</p>
+
+<h3 id="s12-1-7-2">How an element is built</h3>
+<p>Each element is a layered sandwich (<a class="xref" href="#x-phy26-d1">Figure 57.1</a>). <strong>Electrodes</strong> on both faces carry the drive pulse in and the echo signal out. Behind the element sits the <strong>backing (damping) block</strong>, typically tungsten powder in epoxy, which absorbs the element's ringing. In front are one or more <strong>matching layers</strong>, each a quarter wavelength thick, which bridge the impedance gap to skin. At the very front is an <strong>acoustic lens</strong>, usually silicone rubber, which focuses the beam in the elevational (slice-thickness) direction.</p>
+<p>The <strong>piezoelectric element</strong> itself resonates when its thickness equals half a wavelength <em>in the element material</em>, not in tissue: f<sub>0</sub> = c<sub>element</sub>/2t. Sound travels at about 4000 m/s in PZT, so a 5-MHz element is 0.4 mm thick and a 10-MHz element is 0.2 mm. A thinner element gives a higher frequency.</p>
+
+<figure class="fig" id="x-phy26-d1"><img src="/physics/img/PHY26-d1.svg" width="880" height="500" alt="Left: cross-section of one transducer element showing housing, backing block, electrodes, PZT element of half-wavelength thickness, quarter-wave matching layer and acoustic lens against the patient. Right: a heavily damped two-cycle pulse with a wide frequency spectrum compared with a lightly damped ringing pulse with a narrow spectrum"><figcaption><b class="cap-label">Figure 57.1.</b> <span class="cap-p"><strong>Inside an element.</strong> (a) The layers of one element. (b) Heavy damping gives a short pulse with a broad spectrum (low Q), which imaging needs, and light damping gives a long, narrowband pulse (high Q).</span></figcaption></figure>
+
+<p><strong>Matching.</strong> PZT has an acoustic impedance near 30 MRayl and soft tissue about 1.6 MRayl. A bare interface would reflect [(30 − 1.6)/(30 + 1.6)]<sup>2</sup> ≈ 81% of the intensity back into the probe. A quarter-wave layer of intermediate impedance makes the reflections from its two faces cancel, so far more energy gets through. The ideal impedance for a single layer is the geometric mean, √(30 × 1.6) ≈ 7 MRayl, and not the simple average. Several graded layers widen the band. Gel closes the last gap, because an air film reflects almost everything.</p>
+<p><strong>Damping.</strong> An undamped element rings for many cycles after a voltage spike, and the backing stops it after about 2–3 cycles. That shortens the spatial pulse length (number of cycles × λ), and because axial resolution is half the spatial pulse length, axial resolution improves. At 5 MHz (λ = 0.31 mm) a 2-cycle pulse is 0.62 mm long and resolves reflectors 0.31 mm apart (Lesson 62). The price is sensitivity, because the absorbed energy never reaches the patient.</p>
+<p><strong>Bandwidth and Q.</strong> A short pulse contains a wide range of frequencies, and a long one is nearly a single tone. The <strong>quality factor</strong>, Q = f<sub>0</sub>/bandwidth, describes this. Imaging probes have a low Q, roughly the number of cycles in the pulse, so about 1–3. Undamped continuous-wave Doppler and therapy transducers have a high Q. Imaging is one of the few places in medicine where you want the low-quality option.</p>
+<p class="callout"><strong>What they ask.</strong> A thinner element means a higher resonant frequency. More damping means a shorter pulse, a broader bandwidth, a lower Q, better axial resolution and less sensitivity. The matching layer is λ/4 thick with an impedance between those of the element and skin.</p>
+
+<h3 id="s12-1-7-3">Resonance and broadband transducers</h3>
+<p>A <strong>resonance</strong> (narrowband) transducer is driven at its single natural frequency. It is efficient but inflexible, and it is what continuous-wave Doppler uses: little damping, a narrow bandwidth and a high Q.</p>
+<p>Modern imaging probes are <strong>broadband</strong>. Because the pulse is short, its spectrum spans a wide band around f<sub>0</sub>, and the system can transmit and receive anywhere in that band. The probe label states the band: a “C5-1” is a curved array covering about 1–5 MHz. The resolution, general and penetration settings shift the transmit center frequency within it. A wide band also allows harmonic imaging (transmit at f, listen at 2f; Lesson 61), and Doppler often runs lower in the band than B-mode.</p>
+
+<h3 id="s12-1-7-4">Linear and curvilinear arrays</h3>
+<p>An <strong>array</strong> is a row of many narrow elements, typically 128 to several hundred, each with its own electronic channel. Choosing a probe means choosing a footprint, an image shape and a frequency (<a class="xref" href="#x-phy26-p1">Figure 57.2</a>, <a class="xref" href="#x-phy26-t1">Table 57.1</a>). In general, pick the highest frequency whose penetration still covers the target.</p>
+
+<figure class="fig" id="x-phy26-p1"><img src="/api/img?k=phys/PHY26-p1.webp" width="830" height="622" alt="Photograph of three ultrasound probes in their holders: a curved array labelled C5-1, a linear array labelled L12-3 and a small round-faced sector probe labelled C8-5"><figcaption><b class="cap-label">Figure 57.2.</b> <span class="cap-p"><strong>Three everyday probes.</strong> A is a curvilinear array (1–5 MHz), B is a linear array (3–12 MHz), and C is a tightly curved (microconvex) array with a small footprint and a sector-shaped image, for narrow windows such as the neonatal fontanelle. The label on each probe gives its frequency band. <span class="cap-src">Source: Yu TT et al, RadioGraphics 2019, online presentation, transducer selection slide.</span></span></figcaption></figure>
+
+<p>In a <strong>linear (sequenced) array</strong> a small group of adjacent elements fires together to make one scan line straight down from the face. The system then steps the group along by one element and fires again, so the lines are parallel and spaced by the element pitch, and the image is a rectangle as wide as the footprint (<a class="xref" href="#x-phy26-d2">Figure 57.3</a>). Linear probes are the high-frequency (5–15+ MHz) choice for vessels, thyroid, breast, scrotum and musculoskeletal work. Steering the outermost lines outward gives a trapezoidal “virtual convex” format with a wider deep field.</p>
+<p>A <strong>curvilinear (convex) array</strong> fires the same way, but its face is curved, so each line leaves perpendicular to the surface and the lines fan out. A modest footprint therefore gives a wide field deep in the body, ideal for abdomen and obstetrics at 1–6 MHz. The cost is that line spacing grows with depth, so deep lateral sampling is coarse and the scanner interpolates between lines. A <strong>microconvex</strong> probe has a tight radius and a small footprint for intercostal, neonatal and endocavitary use.</p>
+
+<figure class="fig" id="x-phy26-d2"><img src="/physics/img/PHY26-d2.svg" width="880" height="540" alt="Top row: image formats of a linear array (rectangle of parallel lines), a curvilinear array (fan of lines from a convex face) and a phased array (sector of lines from a small face, about plus or minus 45 degrees). Bottom row: probe faces of a 1D array with one row, a 1.5D array with a few paired rows and a 2D matrix array with a grid of elements"><figcaption><b class="cap-label">Figure 57.3.</b> <span class="cap-p"><strong>Array formats and element layouts.</strong> Top, the three image formats. Bottom, extra rows in elevation focus the slice electronically (1.5D) or steer in three dimensions (2D).</span></figcaption></figure>
+
+<figure class="tbl" id="x-phy26-t1"><figcaption><b class="cap-label">Table 57.1.</b> <span class="cap-title">Transducer types at a glance</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Type</th><th>Footprint and image</th><th>Typical band</th><th>Typical uses</th><th>Limitation</th></tr></thead>
+<tbody>
+<tr><td>Linear</td><td>Long flat face; rectangle</td><td>5–15+ MHz</td><td>Carotid and peripheral vessels, thyroid, breast, scrotum, MSK</td><td>Limited depth; field no wider than the probe</td></tr>
+<tr><td>Curvilinear</td><td>Convex face; fan with curved top</td><td>1–6 MHz</td><td>Abdomen, obstetrics, pelvis</td><td>Line spacing widens with depth</td></tr>
+<tr><td>Phased</td><td>Small flat face; sector from a point</td><td>1–5 MHz (cardiac 2–4)</td><td>Heart, intercostal and transcranial windows</td><td>Narrow near field; grating lobes if pitch is too coarse</td></tr>
+<tr><td>2D matrix</td><td>Square grid; volumes and biplanes</td><td>1–7 MHz</td><td>Real-time 3D echocardiography and TEE, volume OB</td><td>Thousands of channels; costly</td></tr>
+<tr><td>Endocavitary</td><td>Small curved or end-fire face on a shaft</td><td>5–9 MHz</td><td>Endovaginal, endorectal (prostate), TEE</td><td>Needs cover and high-level disinfection</td></tr>
+<tr><td>Intravascular</td><td>Catheter tip; 360° cross-section</td><td>20–60 MHz</td><td>Coronary plaque, stent apposition</td><td>Penetration of about a centimeter or less</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Ranges are typical, not limits, and they vary by vendor.</p></div>
+</figure>
+
+<h3 id="s12-1-7-5">Phased arrays</h3>
+<p>A <strong>phased array</strong> packs typically 64 to 128 narrow elements into a face roughly 2 cm wide. Every element fires for every line. A different set of timing delays steers each line to a new angle, and the lines sweep a sector of about 90° (±45°) from a point at the skin. The small face fits between ribs and through the temporal bone window, so this is the probe for echocardiography, intercostal views and transcranial Doppler.</p>
+<p>The trade-offs are a narrow near field and line spacing that widens with depth. The elements must also be spaced no more than about λ/2 apart, or steering creates grating lobes (Lesson 58).</p>
+<p class="callout"><strong>What they ask.</strong> The curvilinear array pays for its wide deep field with line spacing that coarsens with depth. The phased array steers every line from a small footprint, so it is the answer for the heart through an intercostal window.</p>
+
+<h3 id="s12-1-7-6">Annular arrays</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> An <strong>annular array</strong> is a disk cut into concentric rings. Delaying the rings focuses the beam at a chosen depth equally in the lateral and elevational planes, which gives a round, thin beam throughout the field. It cannot steer, so the whole assembly is rocked mechanically to sweep a sector. Annular arrays are now rare, except in question banks.</p>
+
+<h3 id="s12-1-7-7">1.5D, 2D and 3D arrays</h3>
+<p>A conventional <strong>1D array</strong> has one row of elements. Its lateral focus is electronic and adjustable, but its elevational focus is fixed by the lens. Slice thickness is therefore set at manufacture and is the worst of the three resolutions. A thick slice averages in echoes from beside the plane, which produces low-level echoes in the bladder or gallbladder that mimic debris (the section-thickness artifact, Lesson 62).</p>
+<p><strong>1.25D and 1.5D arrays</strong> split each element into a few rows in elevation. A 1.25D array switches the outer rows in or out to change the elevational aperture. A 1.5D array also delays them, symmetrically about the center, to focus the slice electronically and dynamically, so the slice stays thin over more depths.</p>
+<p><strong>2D (matrix) arrays</strong> have a full grid of thousands of elements and can steer and focus in both directions. They acquire pyramidal volumes in real time (3D and 4D echocardiography, matrix TEE) and simultaneous orthogonal planes. That many channels cannot all run down the cable, so part of the beamforming (microbeamforming) is done in the probe handle.</p>
+<p><strong>3D (volume) probes</strong> without a matrix use a 1D array rocked by a motor inside a fluid-filled housing (a “wobbler”), which sweeps a stack of planes for obstetric surface rendering. Freehand 3D with position sensors is another route.</p>
+
+<h3 id="s12-1-7-8">Endocavitary probes</h3>
+<p><strong>Endocavitary probes</strong> (endovaginal, endorectal, transesophageal) put the array close to the target. Less tissue attenuates the beam, so higher frequencies, typically 5–9 MHz for endovaginal probes, can be used for better resolution. Endorectal probes are often biplane (end-fire and side-fire) for prostate work, and TEE probes carry a phased or matrix array on a gastroscope tip.</p>
+<p>These probes touch mucous membranes, which makes them semicritical devices. A cover is used, and the probe is still cleaned and given <strong>high-level disinfection</strong> between patients, because covers can leak.</p>
+
+<h3 id="s12-1-7-9">Intravascular probes</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> <strong>Intravascular ultrasound (IVUS)</strong> puts a transducer on a catheter tip about 1 mm across, either a single rotating element or a ring of elements fired as a circumferential phased array. At 20–60 MHz it resolves plaque, vessel wall layers and stent struts in a 360° cross-section, but it penetrates only a few millimeters to about a centimeter, which is enough inside a coronary artery. <strong>Intracardiac echocardiography (ICE)</strong> catheters carry a lower-frequency (roughly 5–10 MHz) phased array to guide cardiac procedures.</p>
+</section>
+
+<section><h2 id="pl57-key">If you remember nothing else</h2>
+<ul>
+<li>Heat depoles PZT, completely above the Curie temperature, so probes are never autoclaved.</li>
+<li>The element is half a wavelength thick in the element material, so a thinner element resonates at a higher frequency.</li>
+<li>The matching layer is λ/4 thick with an impedance between those of the element and skin, and gel removes the air gap.</li>
+<li>Backing damps the ringing, which gives a shorter pulse, a wider bandwidth, a lower Q (f<sub>0</sub>/bandwidth) and better axial resolution at the cost of sensitivity.</li>
+<li>Linear arrays give a high-frequency rectangle for superficial work, curvilinear arrays a wide fan for abdomen and obstetrics, and phased arrays a steered sector from a small footprint for the heart.</li>
+<li>A 1D array has a fixed lens focus in elevation, a 1.5D array focuses the slice electronically, and a 2D matrix array steers in both directions.</li>
+<li>Endocavitary probes need a cover plus cleaning and high-level disinfection between patients.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl57-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 14 (Ultrasound).</li>
+<li>Szabo TL. Diagnostic Ultrasound Imaging: Inside Out. 2nd ed. Oxford: Academic Press; 2014.</li>
+<li>Baad M, Lu ZF, Reiser I, Paushter D. Clinical significance of US artifacts. RadioGraphics 2017;37(5):1408–1423. doi:10.1148/rg.2017160175</li>
+<li>Yu TT, Wnorowski AM, Lane BF, Wong-You-Cheong JJ. Performing a basic US examination: road map for radiology residents. RadioGraphics 2019;39(4):1075–1076 (online presentation). doi:10.1148/rg.2019190008</li>
+<li>Szabo TL, Lewin PA. Ultrasound transducer selection in clinical imaging practice. J Ultrasound Med 2013;32(4):573–582. doi:10.7863/jum.2013.32.4.573</li>
+<li>American Institute of Ultrasound in Medicine. Guidelines for cleaning and preparing external- and internal-use ultrasound transducers and equipment between patients as well as safe handling and use of ultrasound coupling gel. Laurel, MD: AIUM. https://www.aium.org/resources/official-statements</li>
+</ol></section>

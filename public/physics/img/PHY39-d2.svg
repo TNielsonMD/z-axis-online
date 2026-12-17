@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" font-weight="bold" fill="#1f2937">Shielding a Y-90 syringe (cross-section)</text>
+
+<!-- LEFT PANEL: lead only -->
+<text x="215" y="66" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle">Lead next to the source</text>
+<circle cx="215" cy="210" r="56" fill="#374151" fill-opacity="0.3" stroke="#374151" stroke-width="2"/>
+<circle cx="215" cy="210" r="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="215" y="215" font-size="13" text-anchor="middle" fill="#1f2937">Y-90</text>
+<!-- betas into lead, stopping around r=38 -->
+<g stroke="#2563eb" stroke-width="2" fill="none">
+<polyline points="215,188 219,181 212,175 217,170"/>
+<polyline points="237,210 244,214 249,207 254,211"/>
+<polyline points="215,232 211,239 218,245 213,250"/>
+<polyline points="193,210 186,206 181,213 176,209"/>
+</g>
+<!-- bremsstrahlung escaping -->
+<g stroke="#7c3aed" stroke-width="2" fill="none" stroke-dasharray="6 4">
+<line x1="217" y1="170" x2="217" y2="106"/>
+<line x1="254" y1="211" x2="322" y2="211"/>
+<line x1="213" y1="250" x2="213" y2="314"/>
+<line x1="176" y1="209" x2="108" y2="209"/>
+</g>
+<g fill="#7c3aed">
+<polygon points="217,98 212,108 222,108"/>
+<polygon points="330,211 320,206 320,216"/>
+<polygon points="213,322 208,312 218,312"/>
+<polygon points="100,209 110,204 110,214"/>
+</g>
+<text x="292" y="150" font-size="13" fill="#1f2937">Lead</text>
+<line x1="290" y1="155" x2="258" y2="178" stroke="#374151" stroke-width="1.5"/>
+<text x="215" y="350" font-size="13" text-anchor="middle" fill="#1f2937">Betas stop, but about 6% of their energy</text>
+<text x="215" y="368" font-size="13" text-anchor="middle" fill="#1f2937">becomes bremsstrahlung (Z = 82)</text>
+<text x="215" y="386" font-size="13" text-anchor="middle" fill="#1f2937">that escapes the shield</text>
+
+<!-- divider -->
+<line x1="430" y1="56" x2="430" y2="390" stroke="#374151" stroke-width="1" stroke-dasharray="4 4"/>
+
+<!-- RIGHT PANEL: acrylic then lead -->
+<text x="645" y="66" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">Acrylic first, lead outside</text>
+<circle cx="645" cy="210" r="86" fill="#374151" fill-opacity="0.3" stroke="#374151" stroke-width="2"/>
+<circle cx="645" cy="210" r="76" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<circle cx="645" cy="210" r="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="645" y="215" font-size="13" text-anchor="middle" fill="#1f2937">Y-90</text>
+<g stroke="#2563eb" stroke-width="2" fill="none">
+<polyline points="645,188 650,178 641,168 649,158 643,148"/>
+<polyline points="667,210 677,215 687,206 697,213 707,207"/>
+<polyline points="645,232 640,242 649,252 641,262 647,272"/>
+<polyline points="623,210 613,205 603,214 593,207 583,213"/>
+</g>
+<!-- weak bremsstrahlung absorbed in outer lead -->
+<g stroke="#7c3aed" stroke-width="2" fill="none" stroke-dasharray="5 4">
+<line x1="707" y1="207" x2="726" y2="207"/>
+</g>
+<polygon points="730,207 722,203 722,211" fill="#7c3aed"/>
+<text x="540" y="120" font-size="13" fill="#1f2937" text-anchor="end">Acrylic,</text>
+<text x="540" y="136" font-size="13" fill="#1f2937" text-anchor="end">about 1 cm</text>
+<line x1="545" y1="130" x2="606" y2="172" stroke="#374151" stroke-width="1.5"/>
+<text x="748" y="140" font-size="13" fill="#1f2937">Thin lead</text>
+<line x1="746" y1="145" x2="720" y2="160" stroke="#374151" stroke-width="1.5"/>
+<text x="645" y="350" font-size="13" text-anchor="middle" fill="#1f2937">Betas stop in low-Z plastic (about 0.5% becomes</text>
+<text x="645" y="368" font-size="13" text-anchor="middle" fill="#1f2937">bremsstrahlung); the thin lead absorbs most of it</text>
+
+<!-- legend -->
+<polyline points="40,414 48,408 56,416 64,410 72,414" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="82" y="418" font-size="13" fill="#1f2937">beta particle (range about 1 cm in tissue for Y-90)</text>
+<line x1="470" y1="414" x2="510" y2="414" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="520" y="418" font-size="13" fill="#1f2937">bremsstrahlung x-ray (yield rises with Z)</text>
+</svg>

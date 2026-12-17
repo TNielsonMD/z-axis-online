@@ -1,0 +1,90 @@
+<!--title: Statistics, image domains and contrast-->
+<section><h2 id="s5-1">Statistics for measurements</h2>
+<p>The exam tests statistics as relationships, and the arithmetic rarely goes beyond a square root.</p>
+
+<h3 id="s5-1-1">Systematic and random error</h3>
+<p><strong>Random error</strong> scatters repeated measurements unpredictably around their average: the number of photons reaching a pixel, electronic fluctuation, where a reader places the caliper. It shrinks with averaging, because the mean of n independent readings is uncertain by 1/√n as much as one reading.</p>
+<p><strong>Systematic error</strong>, or bias, shifts every measurement the same way: a CT scanner whose water calibration has drifted reads +6 HU in every water region. Averaging does nothing to bias, and only calibration against a known standard removes it.</p>
+<p class="callout"><strong>What they ask.</strong> Averaging more measurements, photons or frames reduces random error by √n and never reduces systematic error. A water phantom that reads +6 HU every day needs recalibration; a larger region of interest only gives a more precise wrong answer.</p>
+
+<h3 id="s5-1-2">Precision, accuracy and reproducibility</h3>
+<p><strong>Accuracy</strong> is closeness of the average to the true value, and bias spoils it. <strong>Precision</strong> is closeness of repeated measurements to each other. Random error spoils precision, which is quoted as a standard deviation (SD) or coefficient of variation. The two are independent (<a class="xref" href="#x-phy06-d1">Figure 13.1</a>). Water readings of 4, 4, 5, 4, 5 HU are precise but slightly biased, while readings from −6 to +8 HU that average 0 are accurate but imprecise. The ACR criterion for water, a mean within −7 to +7 HU, tests accuracy.</p>
+
+<figure class="fig" id="x-phy06-d1"><img src="/physics/img/PHY06-d1.svg" width="820" height="456" alt="Four panels of measurement distributions around a true value showing the combinations of accuracy and precision"><figcaption><b class="cap-label">Figure 13.1.</b> <span class="cap-p"><strong>Accuracy and precision are separate properties.</strong> A shifted mean is systematic error, and the width of the distribution is random error.</span></figcaption></figure>
+
+<p><strong>Repeatability</strong> is agreement under identical conditions (same scanner, same operator, short interval). <strong>Reproducibility</strong> is agreement when conditions change: another day, reader, scanner or site. It is always the larger spread and the one that matters clinically, since a nodule that “grew” 1 mm between two scanners and two readers may not have changed at all. Radiology calls these intra-observer and inter-observer variability.</p>
+
+<h3 id="s5-1-3">Poisson and normal distributions</h3>
+<p>The <strong>Poisson distribution</strong> governs counts of independent random events, such as photons or decays. Its variance equals its mean, so for an expected count N the standard deviation is σ = √N and the relative uncertainty is 1/√N. A pixel expecting 100 photons fluctuates by ±10 (10%), and one expecting 10,000 by ±100 (1%). Quadrupling the counts halves the relative uncertainty. This is the origin of quantum mottle (Lesson 14).</p>
+<p>The <strong>normal (Gaussian) distribution</strong> is the symmetric bell curve set by a mean and an SD. About 68% of values lie within ±1σ, 95% within ±2σ (more precisely ±1.96σ) and 99.7% within ±3σ. Above about 20 counts a Poisson distribution is practically normal with σ = √N, which is why the ±2σ rule is applied to counts (<a class="xref" href="#x-phy06-d2">Figure 13.2</a>). The 1% from 10,000 counts is at 1σ. For 1% at 95% confidence you need N = (1.96/0.01)² ≈ 38,400.</p>
+
+<figure class="fig" id="x-phy06-d2"><img src="/physics/img/PHY06-d2.svg" width="860" height="400" alt="Left, a Poisson histogram with mean 4 overlaid by a normal curve; right, a normal curve with shaded one, two and three standard deviation bands"><figcaption><b class="cap-label">Figure 13.2.</b> <span class="cap-p"><strong>Poisson and normal distributions.</strong> Left, with 4 counts expected the Poisson distribution is discrete and skewed, because counts cannot be negative, and σ = √4 = 2 (50% relative noise). Right, the normal curve with its 68%, 95% and 99.7% bands.</span></figcaption></figure>
+
+<h3 id="s5-1-4">Mean, median and mode</h3>
+<p>The <strong>mean</strong> is the sum divided by the count, the <strong>median</strong> is the middle sorted value (the 50th percentile), and the <strong>mode</strong> is the most frequent value, or a histogram peak. The three coincide for a symmetric distribution. In a skewed one the mean is dragged toward the long tail: CTDI<sub>vol</sub> values of 8, 9, 10, 11 and 42 mGy have a median of 10 mGy but a mean of 16 mGy, and the median better represents a typical exam.</p>
+<p>Dose surveys therefore use medians and percentiles. The U.S. <strong>diagnostic reference level (DRL)</strong> is the 75th percentile of facility median doses, and the <strong>achievable dose</strong> is the 50th.</p>
+
+<h3 id="s5-1-5">Spread: SD, variance, range and percentiles</h3>
+<p>The <strong>range</strong> is the maximum minus the minimum, which makes it sensitive to outliers. The <strong>variance</strong> is the average squared deviation from the mean, s² = Σ(x<sub>i</sub> − x̄)²/(n − 1). Variances of independent quantities add, which makes variance the working quantity in error propagation. The <strong>standard deviation</strong> is the square root of the variance, in the original units. Image “noise” is the SD of pixel values in a uniform region of interest (ROI). The <strong>coefficient of variation (CV)</strong> is SD/mean, a unitless relative spread.</p>
+<p>The interquartile range (25th–75th percentile) ignores outliers and pairs with the median, so report skewed data as median with interquartile range and symmetric data as mean ± SD.</p>
+<p>ROI values of 2, 4, 6, 4 and 4 HU have a mean of 4. The squared deviations sum to 8, so the variance is 8/4 = 2 HU², the SD is about 1.4 HU and the range is 4 HU. The divisor is n − 1, not n.</p>
+
+<h3 id="s5-1-6">Correlation</h3>
+<p>Pearson's r measures how closely two variables follow a straight line, from −1 (perfect inverse) through 0 to +1 (perfect direct). Its square is the fraction of variance explained, so r = 0.8 gives r² = 0.64. There are three traps. Correlation is not causation. Pearson's r captures only <em>linear</em> association, so ranked or non-normal data need Spearman's rank correlation. And correlation is not agreement: two volume methods can correlate at r = 0.98 while one reads 20% high throughout. Agreement is assessed with a <strong>Bland–Altman plot</strong> of the difference between methods against their mean, which gives the bias and the 95% limits of agreement (bias ± 1.96 SD of the differences).</p>
+
+<h3 id="s5-1-7">Standard error and confidence intervals</h3>
+<p>The SD describes the spread of individual measurements. The <strong>standard error of the mean</strong>, SE = SD/√n, describes how precisely the mean is known. More measurements leave the SD unchanged but shrink the SE. A <strong>95% confidence interval (CI)</strong> is about mean ± 1.96 SE, slightly wider for small samples.</p>
+<p>Sixteen water measurements with a mean of 3.0 HU and an SD of 2.0 HU have an SE of 2.0/4 = 0.5 HU and a 95% CI of 2.0 to 4.0 HU. The interval excludes 0, so there is a small real bias. If the CI of a difference between groups includes zero, the difference is not significant at the 5% level. Unlike a p-value, the CI also shows how large the effect might be.</p>
+
+<h3 id="s5-1-8">Propagation of error</h3>
+<p>When independent quantities are added <em>or</em> subtracted, their variances add: σ = √(σ<sub>1</sub>² + σ<sub>2</sub>²). Subtraction removes signal but never noise. A gross count of 10,000 with a background of 2,500 gives a net of 7,500 with σ = √12,500 ≈ 112 counts, or 1.5% of the net, which is worse than the 1% of the gross count alone. The tempting mistake is to take the square root of the net count.</p>
+<p>Subtracting two images of noise σ gives √2 σ, which is 41% more, while the unchanged anatomy cancels. Digital subtraction angiography pays this penalty (Lesson 15). Averaging works the other way: n independent frames averaged have noise σ/√n, so averaging four fluoroscopic frames halves the noise at the cost of lag. For products and ratios, such as SUV, the relative uncertainties add in quadrature.</p>
+<p class="callout"><strong>What they ask.</strong> Variances add for sums and for differences. Subtracting two equally noisy images raises noise by √2 (an SD of 5 in each becomes about 7.1), and averaging n frames lowers it by √n.</p>
+</section>
+
+<section><h2 id="s5-2">Hypothesis testing and regression</h2>
+<p>A study comparing two protocols starts from the <strong>null hypothesis</strong> of no difference. The <strong>p-value</strong> is the probability of a difference at least as large as observed <em>if</em> the null hypothesis were true. It is not the probability that the null is true, however many discussion sections read as though it were. By convention p &lt; 0.05 (the significance level α) is “significant”. Significance is not importance: a huge study can make 1 HU significant.</p>
+<p>A <strong>type I error</strong> is a false positive (rejecting a true null), with probability α. A <strong>type II error</strong> is a false negative (missing a real difference), with probability β. <strong>Power</strong> is 1 − β, usually designed at 80%, and it rises with sample size, effect size and lower variability. A small study that misses a real difference has made a type II error, and it has not proved equivalence.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Match the test to the data. Two means of roughly normal data take a t-test, paired when the same patients are measured twice, as with two reconstructions of one scan. More than two groups take ANOVA, skewed data or ranks take nonparametric tests (Mann–Whitney, Wilcoxon), and categorical counts take chi-square or Fisher exact. Running 20 tests at α = 0.05 usually yields at least one false positive, and a Bonferroni correction divides α by the number of tests. <strong>Linear regression</strong> fits y = a + bx by least squares, with r² as the goodness of fit, and extrapolating beyond the data is unreliable.</p>
+</section>
+
+<section><h2 id="s5-3">Image quality: domains and contrast</h2>
+<p>Image quality rests on contrast, spatial resolution and noise, plus temporal resolution and dynamic range, and each trades against dose and against the others.</p>
+
+<h3 id="s5-3-1">Image domains</h3>
+<p>The <strong>spatial domain</strong> is the familiar image: a value at each position, in pixels or voxels. Blur is described here by the <strong>point spread function (PSF)</strong>. Every object point is replaced by a small blob, and the image is the object convolved with the PSF.</p>
+<p>The <strong>frequency domain</strong> builds the same image by adding sine patterns of different spatial frequencies. The Fourier transform converts between the two without losing information. Spatial frequency is measured in <strong>line pairs per mm (lp/mm)</strong>, where a line pair is one bright bar plus one gap. Bars 0.1 mm wide with 0.1 mm gaps give f = 1/(2 × 0.1 mm) = 5 lp/mm. Fine detail and edges need high frequencies, large structures sit at low frequencies, and noise spans all of them.</p>
+<p>Blur is simpler in this domain: convolution in space is multiplication in frequency, so a system passes the product of what each stage passes (Lesson 14). MRI acquires its data in frequency space (k-space, Lesson 69). A sampled image can hold frequencies only up to the <strong>Nyquist limit</strong>, 1/(2 × pixel spacing), so a 200 µm pixel cannot show anything finer than 2.5 lp/mm.</p>
+<p>The <strong>temporal domain</strong> describes how signal changes with time, as in CT perfusion, a renogram or cardiac cine. It has the same tools as space: a sampling interval (the frame time), a temporal blur (how long each frame integrates) and a temporal Nyquist limit (sample at least twice as fast as the fastest change).</p>
+
+<h3 id="s5-3-2">Contrast: physical, image and display</h3>
+<p>Contrast is the signal difference between an object and its background, often relative to the background: C = (S<sub>object</sub> − S<sub>background</sub>)/S<sub>background</sub>. A lesion's contrast passes through three stages (<a class="xref" href="#x-phy06-d3">Figure 13.3</a>).</p>
+
+<figure class="fig" id="x-phy06-d3"><img src="/physics/img/PHY06-d3.svg" width="880" height="360" alt="Block diagram of three boxes, subject contrast, image contrast and display contrast, joined by arrows"><figcaption><b class="cap-label">Figure 13.3.</b> <span class="cap-p"><strong>Three stages of contrast.</strong> In digital imaging only the first two depend on the acquisition.</span></figcaption></figure>
+
+<p><strong>Physical (subject) contrast</strong> is the difference in the physical quantity leaving the patient. For x-rays it comes from differences in attenuation coefficient (density, atomic number, energy) and thickness. Lower kV raises it, because photoelectric absorption grows and depends strongly on atomic number; iodine and calcium gain the most. In MRI it comes from proton density, T1 and T2 (weighted by TR and TE), in ultrasound from impedance differences, and in nuclear medicine from uptake.</p>
+<p><strong>Image contrast</strong> is the difference in recorded values. Scatter adds a nearly uniform background that dilutes contrast by 1/(1 + S/P), where S/P is the scatter-to-primary ratio. With S/P = 3 only a quarter of the contrast survives, hence grids and collimation (Lesson 32). Blur lowers the contrast of small objects, which is what the modulation transfer function (MTF) describes. Film's S-shaped characteristic curve tied image contrast to exposure, whereas digital detectors respond linearly (Lesson 14).</p>
+<p><strong>Display contrast</strong> is the luminance difference on the monitor, set by the look-up table. Narrowing a CT window from 400 to 100 HU makes a 10 HU difference four times more visible, and the noise four times more visible too.</p>
+<p class="callout"><strong>What they ask.</strong> Windowing scales contrast and visible noise together, so it cannot change the contrast-to-noise ratio (CNR). Only acquisition (kV, contrast agent, scatter control, dose) or noise-reducing processing improves CNR.</p>
+</section>
+
+<section><h2 id="pl13-key">If you remember nothing else</h2>
+<ul>
+<li>Random error falls as 1/√n with averaging, whereas systematic error (bias) is removed only by calibration.</li>
+<li>Accuracy is closeness to the truth, and precision is closeness of repeats to each other.</li>
+<li>For Poisson counts σ = √N and the relative noise is 1/√N; a normal distribution holds about 68%, 95% and 99.7% within ±1σ, ±2σ and ±3σ.</li>
+<li>Doses are skewed, so the DRL is the 75th percentile of facility medians and the achievable dose is the 50th.</li>
+<li>SE = SD/√n, and the 95% confidence interval is about mean ± 1.96 SE.</li>
+<li>Variances add for sums and differences, so subtraction raises noise by √2 and averaging n frames lowers it by √n.</li>
+<li>A line pair is one bar plus one gap, and the Nyquist limit is 1/(2 × pixel spacing).</li>
+<li>Windowing changes display contrast but cannot change CNR.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl13-refs">Sources</h2>
+<ol>
+<li>American College of Radiology. Phantom Testing: CT (revised 11-9-2022). https://accreditationsupport.acr.org/support/solutions/articles/11000056197-phantom-testing-ct</li>
+<li>Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012. Chapter 9, Nuclear counting statistics.</li>
+<li>American College of Radiology, AAPM, SPR. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-ray Imaging (revised 2023). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li>Bland JM, Altman DG. Statistical methods for assessing agreement between two methods of clinical measurement. Lancet 1986;1(8476):307–310. doi:10.1016/S0140-6736(86)90837-8</li>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+</ol></section>

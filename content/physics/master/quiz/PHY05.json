@@ -1,0 +1,365 @@
+{
+  "slot": "PHY05",
+  "questions": [
+    {
+      "id": "PHY05-001",
+      "kind": "calculation",
+      "topic": "Tube voltage and the 15% rule",
+      "stem": "An AP abdomen is taken at 80 kV and 20 mAs. The technologist changes to 92 kV and 10 mAs, which keeps the detector exposure about the same. Assuming entrance air kerma scales as kV² × mAs, the new entrance air kerma is closest to what fraction of the original?",
+      "options": [
+        "0.33",
+        "0.50",
+        "0.66",
+        "1.32"
+      ],
+      "answer": 2,
+      "explain": "(92/80)² = 1.32, and halving the mAs gives 1.32 × 0.5 ≈ 0.66, a reduction of about one-third. Choosing 0.50 ignores the higher output per mAs at 92 kV, and 1.32 forgets that the mAs was halved.",
+      "ref": "s4-6-1"
+    },
+    {
+      "id": "PHY05-002",
+      "kind": "concept",
+      "topic": "Spectrum and mAs",
+      "stem": "Two spectra from the same tungsten tube have the same maximum energy, the same low-energy cutoff and the same characteristic peaks, but one is twice as high at every energy. Which single change explains this?",
+      "options": [
+        "The kV was doubled",
+        "Aluminum filtration was added",
+        "The target angle was reduced",
+        "The mAs was doubled"
+      ],
+      "answer": 3,
+      "explain": "Changing mA or time scales the number of photons at every energy without changing the spectral shape or end points. A kV change would move the maximum energy, and added filtration would remove low-energy photons preferentially and raise the cutoff.",
+      "ref": "s4-6-2"
+    },
+    {
+      "id": "PHY05-003",
+      "kind": "calculation",
+      "topic": "Tube current and noise",
+      "stem": "A radiologist wants the relative quantum noise in a radiograph taken at 5 mAs cut in half, with kV and geometry unchanged. What mAs is needed?",
+      "options": [
+        "7 mAs",
+        "10 mAs",
+        "14 mAs",
+        "20 mAs"
+      ],
+      "answer": 3,
+      "explain": "Relative noise falls as 1/√N, so halving it needs four times the detected photons and four times the mAs: 5 × 4 = 20 mAs, with four times the dose. Doubling the mAs to 10 only lowers noise by √2.",
+      "ref": "s4-6-2"
+    },
+    {
+      "id": "PHY05-004",
+      "kind": "calculation",
+      "topic": "Generator power",
+      "stem": "A radiographic room has an 80 kW high-frequency generator. What is the highest tube current it can supply for a short exposure at 125 kV?",
+      "options": [
+        "640 mA",
+        "800 mA",
+        "1000 mA",
+        "1250 mA"
+      ],
+      "answer": 0,
+      "explain": "Power in kW equals kV × mA / 1000, so mA = 80,000 / 125 = 640 mA. The 800 mA value is what the same generator can deliver at 100 kV; higher kV leaves less current for the same power.",
+      "ref": "s4-5-1"
+    },
+    {
+      "id": "PHY05-005",
+      "kind": "concept",
+      "topic": "High-frequency generators",
+      "stem": "Why can a complete high-frequency generator fit inside a mobile radiography cart or the tube head of a dental unit?",
+      "options": [
+        "It needs no transformer because the inverter produces kilovolts directly",
+        "It draws its energy from a capacitor bank instead of the mains",
+        "It runs the tube at lower kV, so less insulation is needed",
+        "Its transformer core shrinks because it operates at kilohertz frequencies"
+      ],
+      "answer": 3,
+      "explain": "The core needed to transfer a given power shrinks as frequency rises, so a transformer driven at kilohertz rather than 60 Hz is small and light. A transformer is still required to reach kilovolts, and capacitor discharge is a different, older mobile design.",
+      "ref": "s4-5-1"
+    },
+    {
+      "id": "PHY05-006",
+      "kind": "concept",
+      "topic": "Voltage ripple",
+      "stem": "A clinic replaces an old single-phase radiographic unit with a high-frequency unit. At the same kVp, why does the new unit need fewer mAs for the same detector exposure?",
+      "options": [
+        "Its focal spot is smaller, so more photons reach the detector",
+        "Its tube current is more stable, so each mAs contains more electrons",
+        "Its voltage stays near kVp, giving more and harder photons per mAs",
+        "Its inherent filtration is lower, so more soft photons reach the detector"
+      ],
+      "answer": 2,
+      "explain": "A single-phase waveform has 100% ripple and spends much of each half-cycle well below kVp, where few, soft x-rays are made. A nearly constant voltage yields more photons and a more penetrating beam per mAs. One mAs is the same charge on any generator.",
+      "ref": "s4-5"
+    },
+    {
+      "id": "PHY05-007",
+      "kind": "pitfall",
+      "topic": "Electronic cropping",
+      "stem": "A technologist routinely opens the collimators to the full detector and then electronically crops the processed image to the area of interest. Compared with collimating to the same area before the exposure, this practice:",
+      "options": [
+        "delivers the same patient dose, because the displayed field is identical",
+        "lowers scatter in the image, because cropping removes the scattered signal",
+        "raises the kerma-area product and the scatter, with no benefit to the patient",
+        "lowers the entrance air kerma, because the AEC sees a larger field"
+      ],
+      "answer": 2,
+      "explain": "Cropping after the exposure changes only the display; the irradiated area, the kerma-area product and the scatter produced are those of the full field. It also hides the poor collimation from quality review.",
+      "ref": "s4-7-2-3"
+    },
+    {
+      "id": "PHY05-008",
+      "kind": "calculation",
+      "topic": "Exposure time",
+      "stem": "A lateral lumbar spine needs 60 mAs. The large focal spot allows 600 mA; the small focal spot is rated to 250 mA. How long is the exposure on the small focal spot?",
+      "options": [
+        "0.10 s",
+        "0.24 s",
+        "0.42 s",
+        "2.4 s"
+      ],
+      "answer": 1,
+      "explain": "Time = mAs / mA = 60 / 250 = 0.24 s, compared with 0.10 s on the large spot. The longer exposure makes motion blur more likely, which can cancel the geometric sharpness gained from the small spot.",
+      "ref": "s4-6-3"
+    },
+    {
+      "id": "PHY05-009",
+      "kind": "scenario",
+      "topic": "AEC pitfalls",
+      "stem": "An AP pelvis is taken with AEC, and the selected chamber lies directly under a metal hip prosthesis. What is the most likely result?",
+      "options": [
+        "The exposure ends early and the image is noisy",
+        "The kV rises automatically to penetrate the metal",
+        "The exposure runs long and the patient dose is higher",
+        "The AEC ignores the prosthesis and gives a normal exposure"
+      ],
+      "answer": 2,
+      "explain": "The chamber under the metal receives little radiation, so the integrated signal reaches the reference late and the mAs rises, possibly to the backup limit. A radiographic AEC controls mAs, not kV; early termination happens when a cell lies under lung or air.",
+      "ref": "s4-6-4"
+    },
+    {
+      "id": "PHY05-010",
+      "kind": "scenario",
+      "topic": "AEC pitfalls",
+      "stem": "A thin patient is positioned off-center for an AEC radiograph, so the selected chamber lies partly under air beside the body. What is the most likely effect on the image of the anatomy of interest?",
+      "options": [
+        "Underexposed and noisy, because the exposure ends too early",
+        "Overexposed, because the chamber sees too little radiation",
+        "Unaffected, because the AEC averages all three chambers",
+        "Low in contrast, because the AEC raises the kV"
+      ],
+      "answer": 0,
+      "explain": "Unattenuated radiation reaching the chamber through air quickly satisfies the reference, so the generator stops the exposure before the anatomy has received enough. Only the selected chambers contribute, and the AEC changes mAs, not kV.",
+      "ref": "s4-6-4"
+    },
+    {
+      "id": "PHY05-011",
+      "kind": "regulation",
+      "topic": "AEC backup timer",
+      "stem": "Under the FDA performance standard, an AEC exposure at 80 kV must be terminated by the backup at no more than:",
+      "options": [
+        "60 mAs",
+        "200 mAs",
+        "2000 mAs",
+        "600 mAs"
+      ],
+      "answer": 3,
+      "explain": "At 51 kV and above the backup limit is 600 mAs (or 60 kWs); 2000 mAs applies below 51 kV. The unit must also show that the backup ended the exposure and require a manual reset.",
+      "ref": "s4-6-4"
+    },
+    {
+      "id": "PHY05-012",
+      "kind": "scenario",
+      "topic": "CT tube current modulation",
+      "stem": "Before an abdominal CT with tube current modulation, the patient is positioned off isocenter so that the localizer shows the abdomen wider than it really is. What happens?",
+      "options": [
+        "The scanner lowers the kV to compensate",
+        "The scanner sets a higher tube current than needed, raising dose",
+        "The scanner sets a lower tube current, producing a noisy scan",
+        "Nothing, because modulation uses only the noise index"
+      ],
+      "answer": 1,
+      "explain": "Modulation estimates attenuation from the localizer. An inflated apparent width makes the patient look larger, so the scanner raises the mA and the dose without a matching gain in image quality. The noise index sets the target, but the localizer sets the estimate.",
+      "ref": "s4-6-4"
+    },
+    {
+      "id": "PHY05-013",
+      "kind": "scenario",
+      "topic": "Automatic kV selection",
+      "stem": "For a CT pulmonary angiogram in a slim adult, automatic kV selection chooses 80 kV instead of 120 kV. What is the main physical reason this works well?",
+      "options": [
+        "Lower kV raises iodine attenuation, so contrast holds while dose falls",
+        "Lower kV reduces image noise at the same mAs",
+        "Lower kV removes beam hardening from the bowtie filter",
+        "Lower kV increases the tube output per mAs"
+      ],
+      "answer": 0,
+      "explain": "At lower kV more of the spectrum lies near the iodine K-edge at 33.2 keV, so iodine enhancement rises and dose can fall. Lower kV actually increases noise and lowers output per mAs, which the scanner offsets with more mAs or stronger reconstruction.",
+      "ref": "s4-6-1"
+    },
+    {
+      "id": "PHY05-014",
+      "kind": "numbers",
+      "topic": "CT kV and dose",
+      "stem": "In CT, with all other factors held constant, a 15% reduction in tube voltage lowers the dose by approximately:",
+      "options": [
+        "15%",
+        "25%",
+        "60%",
+        "35%"
+      ],
+      "answer": 3,
+      "explain": "Kalra and colleagues give about 35% for a 15% kV cut, compared with 15% for a 15% cut in mAs, because output falls faster than linearly with kV. The 15% option confuses kV with mAs.",
+      "ref": "s4-6-1"
+    },
+    {
+      "id": "PHY05-015",
+      "kind": "calculation",
+      "topic": "Technique charts",
+      "stem": "A fixed-kV portable technique chart lists 4 mAs for a 20 cm abdomen. The patient measures 24 cm. Assuming about one soft-tissue HVL per 3–4 cm, which mAs is most appropriate?",
+      "options": [
+        "5 mAs",
+        "8 mAs",
+        "16 mAs",
+        "32 mAs"
+      ],
+      "answer": 1,
+      "explain": "Four extra centimeters is roughly one half-value layer, which halves the transmitted signal, so the mAs roughly doubles to 8. Sixteen would suit about 8 cm more tissue, and 5 mAs would leave the image underexposed.",
+      "ref": "s4-6-5"
+    },
+    {
+      "id": "PHY05-016",
+      "kind": "pitfall",
+      "topic": "Dose creep",
+      "stem": "Over two years, technologists in a digital radiography room have gradually increased manual techniques, yet the images still look normal. Why did no one notice, and what monitoring would have caught it?",
+      "options": [
+        "The grid absorbed the excess; checking grid alignment",
+        "The detector saturated silently; checking detector uniformity",
+        "Processing normalizes brightness; tracking the exposure and deviation indices",
+        "The AEC compensated automatically; checking the backup timer"
+      ],
+      "answer": 2,
+      "explain": "A digital detector's wide, linear dynamic range and automatic processing make an overexposed image look normal, so techniques drift upward (dose creep). The exposure index and deviation index reveal the detector exposure. Manual techniques do not involve the AEC.",
+      "ref": "s4-6-5"
+    },
+    {
+      "id": "PHY05-017",
+      "kind": "concept",
+      "topic": "Effects of filtration",
+      "stem": "Adding 0.2 mm of copper to a 100 kV beam leaves which of the following unchanged?",
+      "options": [
+        "The half-value layer",
+        "The mean photon energy",
+        "The air kerma output per mAs",
+        "The maximum photon energy"
+      ],
+      "answer": 3,
+      "explain": "Filtration removes low-energy photons preferentially, so HVL and mean energy rise and output falls, but the maximum energy is set by the kVp and does not change.",
+      "ref": "s4-7-1"
+    },
+    {
+      "id": "PHY05-018",
+      "kind": "regulation",
+      "topic": "Minimum HVL",
+      "stem": "During an annual survey, a radiographic unit manufactured in 1998 measures an HVL of 2.5 mm Al at 80 kV. How should the physicist classify this result against the FDA minimum?",
+      "options": [
+        "Compliant, because the minimum for this unit is 2.3 mm Al",
+        "Noncompliant, because every unit must now meet 2.9 mm Al",
+        "Noncompliant, because the minimum at 80 kV is 3.2 mm Al",
+        "Not assessable, because the FDA regulates total filtration, not HVL"
+      ],
+      "answer": 0,
+      "explain": "Units made before 10 June 2006 must meet 2.3 mm Al at 80 kV; the 2.9 mm Al minimum applies to units made on or after that date. 3.2 mm Al is the newer minimum at 90 kV, and the FDA specifies HVL rather than filter thickness.",
+      "ref": "s4-7-1-3"
+    },
+    {
+      "id": "PHY05-019",
+      "kind": "calculation",
+      "topic": "Mammography HVL",
+      "stem": "A mammography unit is tested at 30 kVp. What is the minimum acceptable HVL under the MQSA rule?",
+      "options": [
+        "0.30 mm Al",
+        "0.03 mm Al",
+        "0.60 mm Al",
+        "3.0 mm Al"
+      ],
+      "answer": 0,
+      "explain": "The mammography minimum HVL in mm Al is kVp/100, so 30/100 = 0.30 mm Al. The general-radiography table values in millimeters of aluminum are an order of magnitude larger.",
+      "ref": "s4-7-1-3"
+    },
+    {
+      "id": "PHY05-020",
+      "kind": "concept",
+      "topic": "K-edge filters",
+      "stem": "Why does a thin molybdenum filter shape a mammography beam into a narrow energy band?",
+      "options": [
+        "It absorbs strongly just below its 20.0 keV K-edge and weakly just above it",
+        "It absorbs strongly just above its 20.0 keV K-edge and weakly just below it",
+        "It is more transparent to high-energy photons than aluminum",
+        "It attenuates all energies equally, so only the beam quantity changes"
+      ],
+      "answer": 1,
+      "explain": "Molybdenum is nearly transparent just below its K-edge at 20.0 keV and absorbs strongly just above it, so it removes both very soft photons and higher-energy bremsstrahlung. The reversed statement gets the K-edge backwards, and aluminum, not molybdenum, is the relatively transparent filter at higher energies.",
+      "ref": "s4-7-1-2"
+    },
+    {
+      "id": "PHY05-021",
+      "kind": "scenario",
+      "topic": "Bowtie filters",
+      "stem": "A patient is positioned well below isocenter for a chest CT on a scanner with a bowtie filter. What is the most likely consequence?",
+      "options": [
+        "Lower dose overall, because the patient is farther from the tube",
+        "Extra dose to peripheral tissue such as the breasts, and uneven image noise",
+        "No effect, because the bowtie filter adapts to the patient's position",
+        "Better spatial resolution, because the patient is magnified less"
+      ],
+      "answer": 1,
+      "explain": "The bowtie is thin at the center and thick at the edges, matched to a centered patient. Off-center, thin peripheral tissue such as breast or thyroid falls under the thinner central part of the filter and receives extra dose, and image noise becomes asymmetric. The filter does not move with the patient.",
+      "ref": "s4-7-1-4"
+    },
+    {
+      "id": "PHY05-022",
+      "kind": "calculation",
+      "topic": "Collimation and dose",
+      "stem": "With technique unchanged, a technologist collimates a 30 × 30 cm field down to 15 × 30 cm. What happens to the kerma-area product (KAP) and to the entrance air kerma at the center of the field?",
+      "options": [
+        "KAP halves; central entrance air kerma stays about the same",
+        "KAP and central entrance air kerma both halve",
+        "KAP falls to one-quarter; central entrance air kerma halves",
+        "KAP stays the same; central entrance air kerma halves"
+      ],
+      "answer": 0,
+      "explain": "The area falls from 900 to 450 cm², so KAP halves. The air kerma at the center of the entrance surface depends on technique and distance, not on field size (apart from a small loss of backscatter).",
+      "ref": "s4-7-2-3"
+    },
+    {
+      "id": "PHY05-023",
+      "kind": "regulation",
+      "topic": "Light field alignment",
+      "stem": "An upright chest unit is checked at an SID of 180 cm. What is the largest total misalignment between the light-field and x-ray-field edges allowed along one dimension?",
+      "options": [
+        "1.8 cm",
+        "3.6 cm",
+        "5.4 cm",
+        "7.2 cm"
+      ],
+      "answer": 1,
+      "explain": "The limit is 2% of the SID along the length or width: 0.02 × 180 cm = 3.6 cm. The 3% and 4% values belong to positive beam limitation, not to light-field alignment.",
+      "ref": "s4-7-2-2"
+    },
+    {
+      "id": "PHY05-024",
+      "kind": "scenario",
+      "topic": "Copper filtration in IR",
+      "stem": "A cardiac catheterization lab moves to a system that uses heavier copper filtration, and patient KAP per procedure falls substantially. In a large study of this change, what happened to the scatter dose per procedure recorded on the C-arm, a proxy for staff exposure?",
+      "options": [
+        "It fell in proportion to patient KAP",
+        "It rose several-fold because of copper fluorescence",
+        "It was almost unchanged because scatter per unit KAP rose",
+        "It fell to near zero because the harder beam scatters less"
+      ],
+      "answer": 2,
+      "explain": "Sanchez and colleagues found patient KAP fell from 63 to 40 Gy·cm², but the scatter dose per procedure measured on the C-arm was nearly the same, because the harder beam produced more scatter per unit KAP. Copper fluorescence is absorbed by the aluminum layer, and a harder beam does not scatter less.",
+      "ref": "s4-7-2-4"
+    }
+  ]
+}

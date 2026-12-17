@@ -1,0 +1,89 @@
+<!--title: Collimators and gamma camera acquisition-->
+<section><h2 id="s14-1-6-3-1">Collimator geometries</h2>
+<p>Lesson 79 ended with a collimator that passes roughly one or two of every 10,000 photons. The collimator sets the camera's sensitivity and, beyond a few centimeters, its resolution, and improving one costs you the other. The second half of the lesson covers acquisition. Expect short calculations on magnification, system resolution, pixel size and frame time.</p>
+<p>There are four geometries (<a class="xref" href="#x-phy36-d3">Figure 80.1</a>). Know what each does to the size and orientation of the image.</p>
+<p><strong>Parallel-hole</strong> collimators, with hexagonal holes in most designs, project the object at 1:1 regardless of depth, so the field of view equals the detector. They are the default for planar imaging and SPECT.</p>
+<p><strong>Pinhole</strong> collimators have a single aperture a few millimeters wide at the tip of a lead cone. The image is inverted and magnified by f ÷ z, where f is the pinhole-to-crystal distance and z is the object-to-pinhole distance. A thyroid placed close to the aperture is therefore enlarged several times. Parts of the object at different depths are magnified by different amounts, which is called parallax. Parallel-hole and converging collimators, by contrast, give upright images.</p>
+<p><strong>Converging</strong> collimators have holes aimed at a focal point in front of the camera, and they include fan-beam and cone-beam designs. They magnify, and they gain sensitivity for small organs such as the brain and heart, at the cost of a smaller field of view. <strong>Diverging</strong> collimators minify, to fit a large organ onto a small camera, with poorer resolution and sensitivity. Slant-hole and multi-pinhole designs are variations.</p>
+
+<figure class="fig" id="x-phy36-d3"><img src="/physics/img/PHY36-d3.svg" width="880" height="400" alt="Four panels showing ray paths through parallel-hole, pinhole, converging and diverging collimators, with the object drawn above and its projected image on the crystal below: same size, inverted and enlarged, enlarged, and reduced"><figcaption><b class="cap-label">Figure 80.1.</b> <span class="cap-p"><strong>The four collimator geometries.</strong> Parallel holes give a 1:1 image at any depth. The pinhole inverts and magnifies by f/z. Converging holes magnify and diverging holes minify. Magnification changes with depth for every design except the parallel-hole.</span></figcaption></figure>
+
+<h3 id="s14-1-6-3-2">Sensitivity</h3>
+<p><strong>Sensitivity</strong>, or geometric efficiency, is the fraction of emitted photons that pass the collimator. For a parallel-hole collimator with hole diameter d, hole length L and septal thickness t, it scales approximately as (d/L)² × [d/(d + t)]². Wider or shorter holes pass more photons, and thicker septa pass fewer. Doubling the hole diameter roughly quadruples sensitivity.</p>
+<p>The counterintuitive part, and therefore the tested part, is distance. <strong>Parallel-hole sensitivity does not change with source distance</strong> in air. Moving a source away loses photons by the inverse square law, but each hole now sees a larger area, and the two effects cancel (<a class="xref" href="#x-phy36-d4">Figure 80.2</a>). In a patient, extra depth still costs counts, but through attenuation. Pinhole sensitivity falls steeply with distance, roughly as 1/z², and a converging collimator gains sensitivity as the source approaches its focal point.</p>
+
+<h3 id="s14-1-6-3-3">Resolution</h3>
+<p>Collimator resolution for a parallel-hole collimator is R<sub>coll</sub> ≈ d(L + z)/L, where z is the distance from the collimator to the source. Two things follow. Resolution <strong>worsens linearly with distance</strong>. It also worsens with wider holes, so doubling the hole diameter gives about four times the sensitivity but about twice the collimator FWHM. You cannot improve both by changing the hole size.</p>
+<p>System resolution combines the collimator with the detector's intrinsic resolution in quadrature: R<sub>sys</sub> = √(R<sub>int</sub>² + R<sub>coll</sub>²). The result is always at least as large as the larger term, and smaller than the two simply added. Beyond a few centimeters, the collimator term dominates.</p>
+<p>Take illustrative LEHR holes with d = 1.1 mm and L = 24 mm, and an intrinsic resolution of 3.8 mm. The crystal sits about 1 cm behind the collimator, so that gap is added to z. At 10 cm, R<sub>coll</sub> ≈ 6.1 mm and R<sub>sys</sub> ≈ 7.2 mm. At 30 cm, R<sub>sys</sub> ≈ 16 mm. A general-purpose collimator with 1.45 mm holes is about 1.7 times as sensitive, but its system resolution is about 9 mm at 10 cm. Typical LEHR system resolution is about 7–8 mm at 10 cm.</p>
+
+<figure class="fig" id="x-phy36-d4"><img src="/physics/img/PHY36-d4.svg" width="880" height="420" alt="Two graphs. Left: system resolution FWHM versus source distance for LEHR and LEGP collimators rising roughly linearly from about 4 mm at the face to 16 and 21 mm at 30 cm, with intrinsic resolution flat at 3.8 mm. Right: relative sensitivity versus distance, flat for a parallel-hole collimator and falling steeply for a pinhole"><figcaption><b class="cap-label">Figure 80.2.</b> <span class="cap-p"><strong>What distance does to resolution and sensitivity.</strong> Left: system resolution from R<sub>sys</sub> = √(R<sub>int</sub>² + R<sub>coll</sub>²) for illustrative LEHR (1.1 mm holes) and LEGP (1.45 mm holes) collimators 24 mm long. Right: sensitivity in air relative to its value at 5 cm. The parallel-hole curve is flat, and the pinhole curve falls as 1/z².</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> To sharpen a planar image, move the head closer to the patient. More counts reduce noise but not blur, a finer matrix cannot add detail the collimator never passed, and a smoothing filter blurs further. Parallel-hole sensitivity is independent of distance, and resolution is not.</p>
+
+<h3 id="s14-1-6-3-4">Energy classes: LEHR, ME and HE</h3>
+<p>Septa must stop photons from crossing from one hole to the next, and designs keep this <strong>septal penetration</strong> to a few percent. Higher energy needs thicker septa, which forces larger holes to keep sensitivity, which worsens resolution. Within an energy class, manufacturers offer high-resolution, general-purpose and high-sensitivity versions that trade along the same curve (<a class="xref" href="#x-phy36-t1">Table 80.1</a>).</p>
+
+<figure class="tbl" id="x-phy36-t1"><figcaption><b class="cap-label">Table 80.1.</b> <span class="cap-title">Collimator energy classes</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Class</th><th>Approximate photon energy</th><th>Typical radionuclides</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Low energy (LEHR, LEGP/LEAP, LEHS)</td><td>Up to about 160–170 keV</td><td>Tc-99m, I-123, Tl-201, Xe-133, Co-57</td><td>Thin septa; LEHR for most Tc-99m imaging; high-sensitivity versions for fast dynamics</td></tr>
+<tr><td>Medium energy (MEGP)</td><td>About 170–300 keV</td><td>In-111, Ga-67</td><td>Thicker septa; needed for the 245 and 300 keV photons</td></tr>
+<tr><td>High energy (HE)</td><td>About 364 keV</td><td>I-131</td><td>Heaviest standard collimator</td></tr>
+<tr><td>Ultra-high energy</td><td>511 keV</td><td>F-18 (single-photon imaging)</td><td>Rarely used now that PET is routine</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Cut-offs vary by manufacturer. I-123's 159 keV photon is imaged with a low-energy collimator, but its small high-energy emissions penetrate and add background, so some sites use medium energy.</p></div>
+</figure>
+
+<p>A low-energy collimator used with Ga-67, In-111 or I-131 lets photons pass through the septa, which gives haze, poor contrast and spokes around hot spots. Even with a high-energy collimator, an intense I-131 focus such as a thyroid remnant after therapy can produce a six-pointed star (<a class="xref" href="#x-phy36-p2">Figure 80.3</a>). The star is the hexagonal hole pattern printed by penetrating photons. The opposite mistake, a high-energy collimator used for Tc-99m, works but wastes counts.</p>
+
+<figure class="fig" id="x-phy36-p2"><img src="/api/img?k=phys/PHY36-p2.webp" width="879" height="614" alt="Two pairs of anterior and posterior whole-body I-131 images after therapy, with a dense focus in the lower neck surrounded by radiating spokes that are most marked on the anterior views"><figcaption><b class="cap-label">Figure 80.3.</b> <span class="cap-p"><strong>Star artifact from septal penetration.</strong> Whole-body I-131 images after therapy show a six-spoked star around residual thyroid tissue. It is produced by high-energy photons crossing the septa of a hexagonal-hole collimator. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, Star Pattern Artifact slide.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Low energy is for Tc-99m, I-123 and Tl-201, medium energy is for In-111 and Ga-67, and high energy is for I-131. Haze, low contrast or a six-pointed star around a hot focus means septal penetration.</p>
+</section>
+
+<section><h2 id="s14-1-6-4">Image acquisition</h2>
+<p>Every acquisition makes three choices: what to store (a matrix or a list of events), when to stop, and how to divide the time.</p>
+
+<h3 id="s14-1-6-4-1">Static</h3>
+<p>A static image counts until it reaches a preset number of counts or a preset time. Preset counts give consistent noise from one view to the next. Preset time keeps views comparable in intensity, for example left against right. A bone spot view typically collects several hundred thousand to a million counts.</p>
+
+<h3 id="s14-1-6-4-2">Dynamic</h3>
+<p>Dynamic imaging records consecutive frames to follow tracer moving through an organ. The frame time is matched to the physiology: seconds per frame for a first-pass perfusion phase, and tens of seconds to a minute for renal or hepatobiliary function. Short frames catch fast events, but each frame has few counts and more noise.</p>
+
+<h3 id="s14-1-6-4-3">Gated</h3>
+<p>No single heartbeat has enough counts for an image, so gating sums many beats. The R wave of the ECG starts each cycle. The R–R interval is split into frames, commonly 16 to 32 for a blood pool study and 8 or 16 for gated SPECT, and the counts from each phase of every accepted beat are added into the matching frame. Frame length is the R–R interval divided by the number of frames. At 75 beats/min the R–R interval is 800 ms, so 16 frames are 50 ms each.</p>
+<p>Frames from different beats have to line up, so arrhythmia rejection discards beats whose length falls outside a window around the average. Irregular rhythms blur the end-systolic frame and corrupt the ejection fraction (Lesson 84).</p>
+
+<h3 id="s14-1-6-4-4">List mode</h3>
+<p>Frame mode bins events into image matrices as they arrive, and binned data cannot be regated. List mode instead stores each event as x, y, energy and a time stamp, with ECG or respiratory triggers inserted into the stream. Nothing is binned until later, so the data can be reframed or regated after rejecting bad beats, without rescanning. The price is file size and processing.</p>
+
+<h3 id="s14-1-6-4-5">Matrix size and zoom</h3>
+<p>Pixel size = field of view ÷ (matrix × zoom). On a 40 cm field, a 64 × 64 matrix gives 6.3 mm pixels, 128 × 128 gives 3.1 mm and 256 × 256 gives 1.6 mm. Sampling theory says pixels should be no larger than about half the system FWHM, and a third is better. With 8 mm system resolution, 3 mm pixels are enough and 1.6 mm pixels add little detail.</p>
+<p>What smaller pixels do add is noise. A finer matrix spreads the same counts over more pixels. Going from 128 to 256 quadruples the number of pixels, so each pixel has a quarter of the counts and its relative noise (1/√N) doubles. It doubles and does not quadruple, because of the square root. Fine matrices therefore suit high-count static images, and dynamic and gated frames use 64 or 128.</p>
+<p><strong>Zoom</strong> (electronic magnification) maps only the central part of the field onto the matrix. Zoom 2 on a 40 cm field with a 128 × 128 matrix gives 1.6 mm pixels over a 20 cm field. It helps with small patients and small organs, but it cannot beat the collimator's resolution, and anything outside the zoomed field is not recorded.</p>
+<p class="callout"><strong>What they ask.</strong> With the same total counts, doubling the matrix doubles the relative noise in each pixel. Neither a finer matrix nor zoom improves on the collimator's resolution.</p>
+
+<h3 id="s14-1-6-4-6">Administered activity and count rate</h3>
+<p>Counts collected = activity × sensitivity × time, and image noise follows 1/√N. Halving the administered activity therefore means doubling the time for the same image quality, and a longer acquisition brings more patient motion. Administered activity is set by guidelines and diagnostic reference levels, and in children it is scaled by weight under the 2024 North American consensus guidelines. Within those limits, the technologist chooses the collimator and the time. A high-sensitivity collimator can shorten a study or allow less activity, at the cost of resolution.</p>
+<p>At the other extreme, very high count rates (a first-pass cardiac study, a patient just treated with I-131, a syringe in the field) exceed what the electronics can process. Counts are lost, and two events arriving together are summed and mispositioned (dead time, Lesson 81). The fix is lower activity, a more distant source or a lower-sensitivity collimator.</p>
+</section>
+
+<section><h2 id="pl80-key">If you remember nothing else</h2>
+<ul>
+<li>A parallel-hole collimator images at 1:1 at any depth, a pinhole inverts and magnifies by f/z, a converging collimator magnifies and a diverging collimator minifies.</li>
+<li>Parallel-hole sensitivity is independent of source distance in air, but resolution worsens linearly with distance, so the way to sharpen an image is to move the head closer.</li>
+<li>System resolution is R<sub>sys</sub> = √(R<sub>int</sub>² + R<sub>coll</sub>²), and doubling the hole diameter gives about four times the sensitivity and about twice the collimator FWHM.</li>
+<li>Low-energy collimators are for Tc-99m, I-123 and Tl-201, medium-energy for In-111 and Ga-67, and high-energy for I-131; septal penetration gives haze and a six-pointed star.</li>
+<li>Gating sums many beats into 8–32 frames per R–R interval, and list mode stores every event so the data can be regated afterwards.</li>
+<li>Pixel size is field of view ÷ (matrix × zoom), pixels should be no larger than about half the system FWHM, and doubling the matrix doubles the relative pixel noise.</li>
+<li>Counts collected = activity × sensitivity × time, so halving the activity means doubling the time.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl80-refs">Sources</h2>
+<ol>
+<li>Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012.</li>
+<li>National Electrical Manufacturers Association. NEMA NU 1-2023: Performance Measurements of Gamma Cameras. Rosslyn, VA: NEMA; 2023.</li>
+<li>Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39(4):1017–1018 (full online presentation). doi:10.1148/rg.2019180022</li>
+<li>Treves ST, Fahey FH, Ferrer Valencia V, et al. Summary of the 2024 update of the North American guidelines for pediatric administered radiopharmaceutical activities. J Nucl Med 2026;67(3):341–342. doi:10.2967/jnumed.125.270478</li>
+</ol></section>

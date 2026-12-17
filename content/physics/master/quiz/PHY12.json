@@ -1,0 +1,365 @@
+{
+  "slot": "PHY12",
+  "questions": [
+    {
+      "id": "PHY12-001",
+      "kind": "scenario",
+      "topic": "Badge placement",
+      "stem": "A new interventional radiology fellow is issued a single whole-body badge and wears a lead apron and thyroid shield. Where should the badge be worn?",
+      "options": [
+        "At the waist, under the apron",
+        "On the chest, under the apron but outside the scrubs",
+        "At the collar, outside the apron and thyroid shield",
+        "On the dominant wrist, outside the gown"
+      ],
+      "answer": 2,
+      "explain": "With one badge and an apron, the badge goes at the collar outside all shielding, where it records the unshielded head and neck, approximates lens dose and is most likely to reveal a problem. A single badge under the apron misses the head, neck and eyes and can underestimate effective dose many times over. A wrist badge is an extremity measurement, not a whole-body one.",
+      "ref": "s7-5-1-wear"
+    },
+    {
+      "id": "PHY12-002",
+      "kind": "calculation",
+      "topic": "Two-badge effective dose",
+      "stem": "An interventional cardiologist's monthly readings are 6 mSv on the collar badge outside the apron and 0.4 mSv on the waist badge under the apron. Using the CRCPD (Webster) formula accepted by the NRC, what is the effective dose equivalent?",
+      "options": [
+        "0.35 mSv",
+        "0.84 mSv",
+        "1.8 mSv",
+        "6.4 mSv"
+      ],
+      "answer": 1,
+      "explain": "EDE = 1.5 H(W) + 0.04 H(N) = 1.5 × 0.4 + 0.04 × 6 = 0.6 + 0.24 = 0.84 mSv. 1.8 mSv is the single-collar-badge estimate (0.3 × 6), and 0.35 mSv comes from the NCRP 122 formula (0.5 H(W) + 0.025 H(N)). Adding the two raw readings (6.4 mSv) badly overstates effective dose because the collar reading represents only the unshielded head and neck.",
+      "ref": "s7-5-1-wear"
+    },
+    {
+      "id": "PHY12-003",
+      "kind": "concept",
+      "topic": "OSL dosimeters",
+      "stem": "A physicist asks the badge vendor to re-read an OSL badge that showed an unexpectedly high dose. Why is this possible with an OSL badge but not with a TLD?",
+      "options": [
+        "OSL stores dose as charge on a floating gate that is measured electronically",
+        "OSL material fades within hours, so a second reading checks the fading rate",
+        "OSL badges carry two independent detectors, one of which is held in reserve",
+        "OSL readout uses a short light pulse that frees only a small fraction of trapped charge"
+      ],
+      "answer": 3,
+      "explain": "An OSL badge (Al2O3:C) is read by stimulating it with green light, which releases only a small fraction of the trapped electrons, so the stored signal survives for another reading. A TLD is read by heating, which empties all the traps, so it can be read only once. A floating gate describes a direct-ion storage dosimeter, and OSL shows little fading.",
+      "ref": "s7-5-1-osl"
+    },
+    {
+      "id": "PHY12-004",
+      "kind": "scenario",
+      "topic": "Ring dosimeters",
+      "stem": "A nuclear pharmacist draws up syringes all day and needs an extremity dosimeter. Which detector is most commonly used in ring badges, and why?",
+      "options": [
+        "A lithium fluoride TLD chip, because it is tiny and nearly tissue-equivalent",
+        "A Geiger–Müller tube, because it is the most sensitive detector to beta particles",
+        "A film strip, because it gives a permanent record of the dose distribution",
+        "An electronic diode dosimeter, because it gives a live reading at the fingertip"
+      ],
+      "answer": 0,
+      "explain": "LiF:Mg,Ti TLD chips are small enough to fit in a ring and have an effective atomic number (about 8.2) close to tissue, so their response varies little with photon energy. GM tubes and electronic dosimeters are not used as ring badges of record, and film has largely been retired because of fogging and energy dependence.",
+      "ref": "s7-5-1-tld"
+    },
+    {
+      "id": "PHY12-005",
+      "kind": "scenario",
+      "topic": "Finding contamination",
+      "stem": "A vial of P-32 sodium phosphate leaks onto a hot-lab bench. Which instrument is best for locating how far the contamination has spread?",
+      "options": [
+        "Ion chamber survey meter on its most sensitive scale",
+        "Geiger–Müller meter with a thin-window pancake probe",
+        "Thin-crystal NaI(Tl) scintillation probe",
+        "Dose calibrator on the P-32 setting"
+      ],
+      "answer": 1,
+      "explain": "P-32 is a pure beta emitter with energetic betas, which a thin-window pancake GM probe detects with roughly 15–40% efficiency, so it is the tool for finding contamination. A thin NaI probe is built for low-energy photons such as I-125 and sees no gammas from P-32. An ion chamber is too insensitive for low-level contamination, and a dose calibrator assays a vial or syringe, not a bench.",
+      "ref": "s7-5-2-gm"
+    },
+    {
+      "id": "PHY12-006",
+      "kind": "scenario",
+      "topic": "Measuring dose rate",
+      "stem": "Before releasing a patient treated with I-131 for thyroid cancer, the physicist must measure the exposure rate at 1 m from the patient. Which instrument is appropriate?",
+      "options": [
+        "GM meter with a pancake probe, because it is the most sensitive",
+        "NaI well counter, because it identifies the I-131 photopeak",
+        "Ionization chamber survey meter, because it reads exposure rate accurately",
+        "OSL badge placed at 1 m for one hour"
+      ],
+      "answer": 2,
+      "explain": "An ion chamber collects all primary ions without gas multiplication, so its current is proportional to the rate of energy deposition and it reads exposure or air kerma rate accurately with a flat energy response. A GM meter has no energy information, is energy dependent and can read low in high fields. A well counter is for small samples such as wipes, and a badge gives an integrated dose weeks later.",
+      "ref": "s7-5-2-ion"
+    },
+    {
+      "id": "PHY12-007",
+      "kind": "pitfall",
+      "topic": "GM dead time",
+      "stem": "A resident holds a GM survey meter next to a freshly delivered high-activity source and sees the needle drop to almost zero. What is the most likely explanation?",
+      "options": [
+        "The tube is saturated: dead time after each discharge stops it from counting",
+        "The source emits only gamma rays, which GM tubes cannot detect",
+        "The meter is on the wrong energy window for this radionuclide",
+        "The quench gas has leaked out, so the tube is in the proportional region"
+      ],
+      "answer": 0,
+      "explain": "After each avalanche a GM tube is insensitive for a dead time of tens to a few hundred microseconds. In a very high field it can paralyze and read near zero, a dangerous false reassurance. GM tubes do respond to gamma rays (with low efficiency), and they have no energy windows because every pulse is the same size.",
+      "ref": "s7-5-2-gm"
+    },
+    {
+      "id": "PHY12-008",
+      "kind": "scenario",
+      "topic": "Scintillation probes",
+      "stem": "After a breast seed localization, an I-125 seed cannot be found in the specimen or the patient. Which detector should be used to search the operating room and waste?",
+      "options": [
+        "Ion chamber survey meter on its most sensitive scale",
+        "GM pancake probe, because seeds emit energetic betas",
+        "Dose calibrator on the I-125 setting",
+        "Thin-crystal NaI(Tl) scintillation probe"
+      ],
+      "answer": 3,
+      "explain": "I-125 emits only low-energy photons. A thin NaI(Tl) crystal stops them efficiently, whereas a pancake GM probe detects photons with very low efficiency and the seed emits no useful betas. An ion chamber is too insensitive, and a dose calibrator cannot search a room.",
+      "ref": "s7-5-2-scint"
+    },
+    {
+      "id": "PHY12-009",
+      "kind": "concept",
+      "topic": "Gas-filled detectors",
+      "stem": "Why does an ion chamber, rather than a Geiger–Müller counter, give an accurate reading of exposure rate?",
+      "options": [
+        "It runs at higher voltage, so it collects more ion pairs per event",
+        "It collects only the primary ions without gas gain, so its current tracks energy deposited",
+        "Its dead time is longer, which averages out fluctuations in the beam",
+        "Every event produces an identical pulse, so the count rate equals exposure rate"
+      ],
+      "answer": 1,
+      "explain": "On the ionization-chamber plateau every primary ion pair is collected and none are added, so the current is proportional to the energy absorbed in the gas, which is what exposure measures. A GM counter runs at higher voltage, and every event produces the same large pulse regardless of its energy, so its count rate does not track exposure rate.",
+      "ref": "s7-5-2-ion"
+    },
+    {
+      "id": "PHY12-010",
+      "kind": "calculation",
+      "topic": "Inverse square law",
+      "stem": "A nurse standing 0.5 m from the irradiated region during fluoroscopy receives a scatter dose rate of 4 mGy/h. What is her dose rate if she steps back to 1.5 m?",
+      "options": [
+        "1.33 mGy/h",
+        "0.44 mGy/h",
+        "2.0 mGy/h",
+        "0.11 mGy/h"
+      ],
+      "answer": 1,
+      "explain": "Dose rate falls with the square of distance: 4 × (0.5/1.5)² = 4 × 1/9 ≈ 0.44 mGy/h. Dividing by 3 (1.33 mGy/h) treats the fall-off as linear. Tripling distance cuts dose to a ninth, not a half or a thirty-sixth.",
+      "ref": "s7-6-2"
+    },
+    {
+      "id": "PHY12-011",
+      "kind": "calculation",
+      "topic": "Scatter estimate",
+      "stem": "During a fluoroscopic procedure with a 20 × 20 cm field, the patient's entrance air kerma rate is 30 mGy/min. Using the rule that scatter at 1 m is about 0.1% of entrance kerma, estimate the unshielded scatter dose rate at 2 m from the patient.",
+      "options": [
+        "0.45 mGy/h",
+        "0.9 mGy/h",
+        "1.8 mGy/h",
+        "7.2 mGy/h"
+      ],
+      "answer": 0,
+      "explain": "At 1 m: 0.1% × 30 mGy/min = 0.03 mGy/min = 1.8 mGy/h. At 2 m the inverse square law gives 1.8/4 = 0.45 mGy/h. 1.8 mGy/h is the 1 m value, 0.9 mGy/h halves it instead of quartering it, and 7.2 mGy/h would be at 0.5 m.",
+      "ref": "s7-6-2"
+    },
+    {
+      "id": "PHY12-012",
+      "kind": "calculation",
+      "topic": "Apron transmission",
+      "stem": "The half-value layer of lead is about 0.25 mm for the 140 keV photons of Tc-99m. Approximately what fraction of these photons passes through a 0.5 mm lead-equivalent apron (narrow-beam estimate)?",
+      "options": [
+        "3%",
+        "25%",
+        "50%",
+        "91%"
+      ],
+      "answer": 1,
+      "explain": "0.5 mm is 2 HVLs, so transmission is 2^−2 = 25%. About 3% is typical of fluoroscopic scatter, which is much lower in energy; 50% would be one HVL; about 91% is the transmission at 511 keV, where lead's HVL is about 4 mm.",
+      "ref": "s7-6-3"
+    },
+    {
+      "id": "PHY12-013",
+      "kind": "scenario",
+      "topic": "PET staff protection",
+      "stem": "A PET technologist asks whether she should wear a 0.5 mm lead apron while injecting F-18 FDG. What is the best advice?",
+      "options": [
+        "Yes; at 511 keV a 0.5 mm apron stops about 97% of the photons",
+        "Yes; two 0.5 mm aprons together reach lead's 4 mm half-value layer",
+        "No; it transmits about 90% at 511 keV, so rely on syringe shields and distance",
+        "No; annihilation photons are absorbed within the patient's own body"
+      ],
+      "answer": 2,
+      "explain": "Lead's HVL at 511 keV is about 4 mm, so 0.5 mm is about 0.13 HVL and transmits roughly 2^−0.13 ≈ 91%. Aprons add weight with almost no benefit; tungsten syringe shields, L-blocks, automated dispensing, distance and time are what work. The 97% figure applies to diagnostic x-ray scatter, and 511 keV photons readily leave the patient.",
+      "ref": "s7-6-3"
+    },
+    {
+      "id": "PHY12-014",
+      "kind": "scenario",
+      "topic": "Scatter geometry",
+      "stem": "During an interventional procedure the C-arm is turned to a horizontal lateral projection. On which side of the table should the operator stand to minimize scatter dose?",
+      "options": [
+        "On the x-ray tube side, because the tube housing shields the operator",
+        "Directly behind the tube, in line with the central ray",
+        "It makes no difference, because scatter is equal in all directions",
+        "On the image-detector side, away from where the beam enters the patient"
+      ],
+      "answer": 3,
+      "explain": "Scatter is strongest on the beam-entrance (tube) side of the patient, so the operator should stand on the detector (exit) side. Scatter is not isotropic, and the tube housing does not shield the operator from radiation scattered by the patient.",
+      "ref": "s7-6-2"
+    },
+    {
+      "id": "PHY12-015",
+      "kind": "pitfall",
+      "topic": "Patient shielding",
+      "stem": "A technologist routinely places a gonadal shield on every AP pelvis radiograph. What is the current AAPM and NCRP position?",
+      "options": [
+        "Not recommended routinely; benefit is negligible and it can hide anatomy or raise dose",
+        "Required under NRC rules for every patient of reproductive age having pelvic imaging",
+        "Recommended only with automatic exposure control, which keeps image dose constant",
+        "Recommended for adults but no longer for children, whose gonads lie outside the field"
+      ],
+      "answer": 0,
+      "explain": "AAPM (2019) and NCRP Statement 13 (2021) recommend ending routine gonadal and fetal shielding in radiography: the risk avoided is negligible, a shield may obscure anatomy and cause repeats, and over an AEC sensor it can increase dose. The NRC does not regulate x-ray radiography, and the AEC interaction is a reason against shielding, not for it.",
+      "ref": "s7-6-3-patient"
+    },
+    {
+      "id": "PHY12-016",
+      "kind": "calculation",
+      "topic": "Structural shielding",
+      "stem": "Without shielding, the air kerma in a public corridor beside a radiographic room would be 0.5 mGy per week. Using the NCRP 147 uncontrolled design goal of 0.02 mGy per week and an occupancy factor of 1/5, what is the maximum allowed barrier transmission?",
+      "options": [
+        "0.04",
+        "0.2",
+        "0.08",
+        "1.0"
+      ],
+      "answer": 1,
+      "explain": "Transmission B = P / (T × K) = 0.02 / (0.2 × 0.5) = 0.2. Ignoring occupancy gives 0.04. Using the controlled-area goal of 0.1 mGy per week gives 1.0, which wrongly suggests no barrier is needed for a public corridor.",
+      "ref": "s7-6-4-1"
+    },
+    {
+      "id": "PHY12-017",
+      "kind": "numbers",
+      "topic": "Shielding design goals",
+      "stem": "Under NCRP Report 147, what is the shielding design goal for a controlled area such as an x-ray control booth?",
+      "options": [
+        "0.02 mGy air kerma per week",
+        "1 mGy air kerma per week",
+        "0.1 mGy air kerma per week",
+        "0.5 mGy air kerma per week"
+      ],
+      "answer": 2,
+      "explain": "NCRP 147 sets 0.1 mGy per week (5 mGy a year) for controlled areas and 0.02 mGy per week (1 mGy a year) for uncontrolled areas. The 0.02 value is the uncontrolled goal, which matches the 1 mSv public limit over a year.",
+      "ref": "s7-6-4-1"
+    },
+    {
+      "id": "PHY12-018",
+      "kind": "concept",
+      "topic": "Contamination control",
+      "stem": "Which of these measures protects a technologist against internal contamination rather than external exposure?",
+      "options": [
+        "Wearing a 0.5 mm lead apron while scanning the patient",
+        "Standing 2 m from the patient after injection",
+        "Opening volatile I-131 solutions in a fume hood",
+        "Shortening the time spent positioning the patient"
+      ],
+      "answer": 2,
+      "explain": "Volatile iodine-131 can be inhaled and concentrate in the thyroid; a fume hood keeps the material out of the worker's body, which is contamination control. Aprons, distance and time all reduce external exposure from a source outside the body and do nothing once material has been inhaled or swallowed.",
+      "ref": "s7-6-5"
+    },
+    {
+      "id": "PHY12-019",
+      "kind": "regulation",
+      "topic": "ALARA",
+      "stem": "In December 2026, what is the regulatory status of ALARA for an NRC medical licensee?",
+      "options": [
+        "It was removed from 10 CFR Part 20 by a final rule published in 2026",
+        "It is required for public doses only; occupational doses need only meet the limits",
+        "It has always been advisory guidance and never appeared in NRC regulations",
+        "It is still required by 10 CFR 20.1101; a July 2026 proposal is not yet final"
+      ],
+      "answer": 3,
+      "explain": "Part 20 requires licensees to use procedures and engineering controls to keep occupational and public doses ALARA and to review the program at least annually. The NRC proposed in July 2026 to remove ALARA from the regulations, but no final rule had been published by December 2026.",
+      "ref": "s7-6-6"
+    },
+    {
+      "id": "PHY12-020",
+      "kind": "scenario",
+      "topic": "Appropriateness Criteria",
+      "stem": "For a clinical scenario, the ACR Appropriateness Criteria rate both ultrasound (no radiation symbols) and CT (three symbols, 1–10 mSv) as 8. Which choice best reflects justification?",
+      "options": [
+        "CT, because a higher relative radiation level implies higher diagnostic accuracy",
+        "Ultrasound, because both are usually appropriate and it uses no ionizing radiation",
+        "Neither, because a rating of 8 means the examination may be appropriate",
+        "CT, because dose limits do not apply to patients"
+      ],
+      "answer": 1,
+      "explain": "Ratings of 7–9 mean usually appropriate. When two examinations are rated similarly, the one with the lower relative radiation level is preferred, adjusted for the patient. The radiation level says nothing about accuracy, and the absence of dose limits for patients is why justification and optimization matter, not a reason to choose the higher-dose test.",
+      "ref": "s7-6-7"
+    },
+    {
+      "id": "PHY12-021",
+      "kind": "scenario",
+      "topic": "Advisory versus regulatory",
+      "stem": "A hospital in Europe applies an occupational lens dose limit of 20 mSv a year, while a U.S. hospital applies 150 mSv a year. What best explains the difference?",
+      "options": [
+        "The ICRP sets limits for Europe, while the NCRP sets binding limits for the United States",
+        "The IAEA inspects European hospitals and enforces the newer ICRP value directly",
+        "ICRP advice binds only where adopted; the IAEA standards include it, the NRC has not",
+        "U.S. rules assess lens dose at 1 cm depth, so the same exposure yields a smaller value"
+      ],
+      "answer": 2,
+      "explain": "The ICRP lowered its lens recommendation to 20 mSv a year in 2011, but advisory bodies have no legal force: the IAEA Basic Safety Standards adopted the value, which many countries enact, while the NRC kept 150 mSv. The NCRP is also advisory, the IAEA does not inspect hospitals, and U.S. lens dose is assessed at 0.3 cm, not 1 cm.",
+      "ref": "s7-7-1"
+    },
+    {
+      "id": "PHY12-022",
+      "kind": "scenario",
+      "topic": "Machine-produced sources",
+      "stem": "A hospital installs a new CT scanner. Which agency registers the scanner and inspects how the hospital uses it?",
+      "options": [
+        "The state radiation control program",
+        "The Nuclear Regulatory Commission",
+        "The FDA Center for Devices and Radiological Health",
+        "The Joint Commission"
+      ],
+      "answer": 0,
+      "explain": "No federal agency licenses the use of x-ray machines; every state registers and inspects radiography, fluoroscopy and CT units. The NRC regulates radioactive material only, the FDA regulates the manufacturer's equipment performance, and TJC is a private accreditor, not a regulator.",
+      "ref": "s7-8-2"
+    },
+    {
+      "id": "PHY12-023",
+      "kind": "calculation",
+      "topic": "DOT labels",
+      "stem": "A radiopharmaceutical package arrives reading 0.6 mSv/h at its surface and 0.8 mrem/h at 1 m. Which DOT label should it carry?",
+      "options": [
+        "White-I",
+        "Yellow-II, because the transport index is below 1",
+        "No label, because the transport index is below 1",
+        "Yellow-III, because the surface dose rate exceeds 0.5 mSv/h"
+      ],
+      "answer": 3,
+      "explain": "The transport index is the maximum dose rate at 1 m in mrem/h, here 0.8, which alone would allow Yellow-II. But the surface rate of 0.6 mSv/h exceeds the Yellow-II limit of 0.5 mSv/h, and the higher category of the two criteria applies, so the package is Yellow-III (surface up to 2 mSv/h, TI up to 10).",
+      "ref": "s7-8-5"
+    },
+    {
+      "id": "PHY12-024",
+      "kind": "regulation",
+      "topic": "10 CFR parts",
+      "stem": "Which part of Title 10 of the Code of Federal Regulations requires licensees to post NRC Form 3 and instruct workers likely to receive more than 1 mSv a year?",
+      "options": [
+        "Part 35",
+        "Part 19",
+        "Part 20",
+        "Part 30"
+      ],
+      "answer": 1,
+      "explain": "Part 19 covers notices, instructions and reports to workers, including NRC Form 3, training and annual dose reports. Part 20 contains the dose limits and ALARA requirement, Part 35 the medical use rules, and Part 30 general licensing of byproduct material.",
+      "ref": "s7-8-1-1"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slot": "PD06",
+  "questions": [
+    {
+      "kind": "management",
+      "stem": "A previously healthy 4-year-old boy has 2 days of fever to 38.8°C, cough, and mild tachypnea. Oxygen saturation is 97% on room air, he is drinking well, and the pediatrician plans oral antibiotics at home. What is the most appropriate imaging?",
+      "options": ["No imaging; treat on clinical grounds", "Frontal chest radiograph only", "Frontal and lateral chest radiographs", "Chest ultrasound", "Low-dose chest CT"],
+      "answer": 0,
+      "explain": "Both the British Thoracic Society and the PIDS/IDSA guidelines advise against routine chest radiographs to confirm suspected community-acquired pneumonia in a child well enough to be treated as an outpatient. A radiograph has not been shown to change outcomes in this setting, largely because it cannot reliably separate viral from bacterial pneumonia and so does not alter the antibiotic decision. Frontal and lateral films are reserved for hospitalized children, hypoxemia or significant distress, and failure of initial therapy.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 6-year-old girl started on oral amoxicillin for community-acquired pneumonia returns 72 hours later with persistent fever, increasing work of breathing, and oxygen saturation of 91%. No imaging has been performed. What is the most appropriate next imaging study?",
+      "options": ["Frontal and lateral chest radiographs", "Repeat clinical review only, without imaging", "Contrast-enhanced chest CT", "Chest MRI", "Fluoroscopic airway study"],
+      "answer": 0,
+      "explain": "The PIDS/IDSA guideline recommends PA and lateral chest radiographs for children with hypoxemia, significant respiratory distress, or failed initial antibiotic therapy, to look for complications such as parapneumonic effusion, necrotizing pneumonia, and pneumothorax. CT is not the first step; it is reserved for selected complicated cases after radiographs (and often ultrasound) have been obtained.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A pediatric resident asks why chest radiographs are not routinely recommended for a child with clinically suspected uncomplicated community-acquired pneumonia. Which statement best explains the guideline position?",
+      "options": ["Radiographs cannot reliably distinguish viral from bacterial pneumonia", "The radiation dose of a chest radiograph is unacceptable in children", "Lobar consolidation is never seen in viral infection", "Radiographs are too sensitive and detect clinically irrelevant atelectasis", "Ultrasound has replaced radiography in all guidelines"],
+      "answer": 0,
+      "explain": "The core argument is that a radiograph does not change management in the uncomplicated ambulatory child: findings overlap between viral and bacterial causes, so the image does not decide whether antibiotics are given, and no outcome benefit has been shown. Radiation is a misplaced objection, since a chest radiograph delivers only about 0.01–0.02 mSv.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "An 18-month-old girl has fever of 39.5°C without an obvious source and a mild cough. She has no tachypnea, hypoxemia, or respiratory distress, and urinalysis is normal. What is the most appropriate imaging?",
+      "options": ["Chest radiograph to look for occult pneumonia", "No imaging, because she lacks tachypnea", "Chest CT", "Renal and bladder ultrasound", "Abdominal radiograph"],
+      "answer": 0,
+      "explain": "Radiographic consolidation is found in a meaningful minority of febrile children who have no tachypnea, hypoxemia, or distress, so guidelines recommend a chest radiograph in a child with fever and cough to detect occult pneumonia. This fever-without-source pathway is one legitimate reason radiographs are obtained outside the strict pneumonia guidance. Absence of tachypnea does not exclude pneumonia.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A malnourished 14-month-old boy in a high-prevalence region presents with acute cough and crackles. An AP chest radiograph is obtained; the arrows mark narrowing of the right main bronchus and the trachea. What is the most likely diagnosis?",
+      "image": { "src": "5608836/247_2017_3944_Fig1_HTML.webp", "crop": null, "alt": "Frontal (AP) chest radiograph of an infant with two arrows" },
+      "options": ["Primary pulmonary tuberculosis", "Viral bronchiolitis", "Aspirated foreign body", "Congenital lobar emphysema", "Pneumocystis pneumonia"],
+      "answer": 0,
+      "explain": "Parenchymal consolidation with a small cavity, accompanied by hilar and mediastinal lymphadenopathy that compresses the airways, is the classic picture of primary tuberculosis in a young child. Because childhood TB is paucibacillary and cultures are often negative, the radiographic detection of hilar or mediastinal adenopathy is central to the diagnosis. Viral bronchiolitis gives peribronchial thickening and hyperinflation, not bulky nodes narrowing the bronchi.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 6-year-old boy has cough, dyspnea, edema, and hepatosplenomegaly. An AP chest radiograph shows widespread consolidation. What does the arrow indicate?",
+      "image": { "src": "5608836/247_2017_3944_Fig2_HTML.webp", "crop": [0, 0, 0.578, 1], "alt": "Frontal (AP) chest radiograph of a child with an arrow at the left lung base" },
+      "options": ["Small pleural effusion", "Pneumothorax", "Lung cavity", "Rib fracture", "Diaphragmatic eventration"],
+      "answer": 0,
+      "explain": "The arrow points to blunting of the left costophrenic angle with a thin lateral fluid density, a small pleural effusion. Effusion is worth noting because it is one of the more reliably reported radiographic findings in pneumonia (better interobserver agreement than consolidation) and, in endemic settings, an effusion accompanying multifocal consolidation and adenopathy raises the possibility of tuberculosis. A pneumothorax would show a lucent space with a visceral pleural line, not added density.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "An 8-year-old girl has cough and fever that have not responded to antibiotics. What do the white and black arrows indicate on this AP chest radiograph?",
+      "image": { "src": "5608836/247_2017_3944_Fig3_HTML.webp", "crop": [0, 0, 0.562, 1], "alt": "Frontal (AP) chest radiograph of a child with a white and a black arrow at the right mediastinum" },
+      "options": ["Calcified right paratracheal and hilar lymph nodes", "Aspirated radiopaque foreign bodies", "Normal thymus", "Azygos fissure", "Round pneumonia"],
+      "answer": 0,
+      "explain": "The arrows mark calcified lymph nodes in the right paratracheal and right hilar regions, consistent with primary pulmonary tuberculosis; a lateral view confirms their mediastinal and hilar location. Hilar and mediastinal adenopathy is the key radiographic clue to childhood TB. A normal thymus is a smooth, non-calcified anterior mediastinal soft-tissue shadow, and an aspirated foreign body lies within the airway lumen rather than beside it.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A radiologist reviewing a febrile child's chest radiograph wants to report findings in the way most likely to be reproduced by another reader. Which finding has the highest interobserver agreement?",
+      "options": ["Pleural effusion", "Perihilar infiltrates", "Patchy perihilar changes", "Interstitial parenchymal changes", "Peribronchial cuffing"],
+      "answer": 0,
+      "explain": "Interobserver reliability is higher for pleural effusion than for consolidation, and alveolar consolidation in turn is agreed on better than vague descriptors. Terms such as perihilar infiltrates and patchy perihilar changes have the lowest agreement among readers and contribute to overcalling pneumonia.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A radiology report on a febrile child reads \"bilateral perihilar infiltrates, cannot exclude pneumonia.\" Which reporting practice best addresses the problem with this wording?",
+      "options": ["Describe airspace consolidation explicitly instead of using \"infiltrate\"", "Use \"infiltrate\" for both airspace and interstitial disease", "Report all perihilar opacity as pneumonia to avoid missed cases", "Avoid commenting on pleural fluid", "Recommend CT for every perihilar opacity"],
+      "answer": 0,
+      "explain": "\"Infiltrate\" is discouraged by the Fleischner Society glossary because it has been applied to both airspace and interstitial disease and means different things to different readers; it has the highest discrepancy among readers. Reporting alveolar (airspace) consolidation when present, and stating confidence clearly, improves reliability and reduces overcalling, a common problem when bronchiolitis or reactive airway disease is labeled pneumonia.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 3-year-old boy has fever and focal crackles at the left base. A single frontal chest radiograph is read as normal. Which statement is most accurate?",
+      "options": ["A normal radiograph does not exclude pneumonia", "A normal radiograph excludes bacterial pneumonia", "A normal radiograph excludes pneumonia if the film is well penetrated", "Lateral views never add information in children", "CT and radiography have similar sensitivity for small consolidations"],
+      "answer": 0,
+      "explain": "Chest radiography has lower sensitivity than CT, particularly for small consolidations, and a single frontal projection hides a large portion of the lung behind the heart and diaphragm. For these reasons a normal radiograph does not exclude community-acquired pneumonia; some groups (PIDS/IDSA and WHO) require a lateral view for diagnosis, while the British Thoracic Society regards it as unhelpful.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "Parents of a 5-year-old ask about the radiation from a single chest radiograph. Approximately what effective dose does a standard pediatric chest radiograph deliver?",
+      "options": ["0.01–0.02 mSv", "0.5–1 mSv", "2–3 mSv", "5–10 mSv"],
+      "answer": 0,
+      "fixed": true,
+      "explain": "A standard chest radiograph delivers roughly 0.01–0.02 mSv, a dose whose risk is considered almost non-existent, so radiation should not be the reason to withhold an indicated film. The 2–3 mSv range is closer to annual natural background exposure, and doses of several mSv are in the range of CT.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 7-year-old girl hospitalized with right lower lobe pneumonia has persistent fever and dullness to percussion. Radiographs show a moderate right pleural effusion. Which imaging test is best suited to characterize the collection and guide drainage?",
+      "options": ["Chest ultrasound", "Repeat chest radiograph in 24 hours", "Decubitus fluoroscopy", "Chest MRI", "Ventilation-perfusion scan"],
+      "answer": 0,
+      "explain": "Empyema complicates a small but important fraction of pediatric community-acquired pneumonia, and early detection improves outcomes. Ultrasound is the preferred modality to evaluate a parapneumonic effusion: it shows septations, debris and loculation, estimates volume, and guides drainage without radiation. A repeat radiograph cannot distinguish a simple from a complicated collection.",
+      "ref": "s3"
+    }
+  ]
+}

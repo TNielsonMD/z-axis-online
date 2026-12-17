@@ -1,0 +1,108 @@
+<!--title: Digital images: pixels, sampling, 3D views, subtraction-->
+<section><h2 id="s5-4">How an image is stored and displayed</h2>
+<p>A digital image is a grid of numbers, and most of what you do at the workstation is arithmetic on that grid. The exam asks about it as cause and effect: you change one setting and say what happens to pixel size, noise or an artifact.</p>
+
+<h3 id="s5-4-1">Pixels, bytes, FOV and the matrix</h3>
+<p>A <strong>pixel</strong> is one cell of a 2D image, and a <strong>voxel</strong> is the patient volume it represents, with slice thickness as its depth. The <strong>matrix</strong> is the number of rows and columns, and the <strong>field of view (FOV)</strong> is the width it covers. They are tied by <strong>pixel size = FOV ÷ matrix</strong>. A CT at a 36 cm FOV on a 512 matrix has 0.70 mm pixels, and reconstructing the same raw data at 18 cm halves them to 0.35 mm. Doubling the matrix at a fixed FOV also halves the pixel size, but quadruples the pixel count and file size. A smaller pixel helps only if the focal spot, detector blur and kernel allow the finer detail.</p>
+<p>Each pixel stores a number with a fixed <strong>bit depth</strong>: n bits give 2<sup>n</sup> values, and 8 bits make a <strong>byte</strong>. CT uses 12 bits (4,096 values, −1024 to +3071 HU). Images are normally stored in 2 bytes per pixel even when only 10–14 bits carry information. File size is rows × columns × bytes per pixel × number of images (<a class="xref" href="#x-phy07-t1">Table 15.1</a>).</p>
+
+<figure class="tbl" id="x-phy07-t1"><figcaption><b class="cap-label">Table 15.1.</b> <span class="cap-title">Typical matrix sizes and uncompressed storage</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Image</th><th>Matrix</th><th>Bytes/pixel</th><th>Size</th></tr></thead>
+<tbody>
+<tr><td>Nuclear medicine frame</td><td>128 × 128</td><td>2</td><td>32 kB</td></tr>
+<tr><td>MRI slice</td><td>256 × 256</td><td>2</td><td>128 kB</td></tr>
+<tr><td>CT slice</td><td>512 × 512</td><td>2</td><td>0.5 MB (600 slices ≈ 300 MB)</td></tr>
+<tr><td>Color ultrasound frame (RGB)</td><td>640 × 480</td><td>3</td><td>0.9 MB</td></tr>
+<tr><td>Digital radiograph, ≈0.14 mm pixels</td><td>≈3,000 × 3,000</td><td>2</td><td>≈18 MB</td></tr>
+<tr><td>Digital mammogram, 70 µm pixels</td><td>≈4,000 × 3,300</td><td>2</td><td>≈26 MB</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s5-4-2">Grayscale and color images</h3>
+<p>A grayscale image stores one physically meaningful number per pixel, such as HU, signal or counts. A color image stores three, usually red, green and blue at 8 bits each: 24 bits, about 16.7 million colors, and three times the storage of an 8-bit gray frame. True color appears in ultrasound Doppler screens and screen captures. Far more common is <strong>pseudocolor</strong>, a single gray value mapped through a color table, as in PET and perfusion maps. It adds no information; it changes only how differences are perceived.</p>
+
+<h3 id="s5-4-3">Spatial frequency and frequency space</h3>
+<p>Any image is a sum of sine patterns of different spatial frequencies, and the Fourier transform converts between this <strong>frequency space</strong> and pixel space without loss (Lesson 13). Low frequencies carry large structures. High frequencies carry edges, fine detail and much of the noise. The two spaces swap roles: pixel size sets the highest frequency the image holds, and the FOV sets the frequency spacing (1/FOV). In MRI, k-space extent therefore sets resolution and line spacing sets the FOV (Lesson 69).</p>
+
+<h4 id="s5-4-3-2">Nyquist limit</h4>
+<p>Recording a frequency takes at least two samples per cycle, so the highest frequency that a pixel pitch Δ can represent is the <strong>Nyquist frequency</strong>, f<sub>N</sub> = 1/(2Δ). A 100 µm pixel gives 5 lp/mm, a 70 µm mammography pixel about 7.1 lp/mm, and the 0.70 mm CT pixel above about 0.7 lp/mm. The same rule applies in time. The standard wrong answer is 1/Δ, which forgets the two samples per cycle and is reliably among the options.</p>
+
+<h4 id="s5-4-3-1">Aliasing: spatial, temporal and bit-depth</h4>
+<p>Sampling records a signal only at discrete points. If the signal changes faster than the samples can follow, they describe a slower, false signal called an <strong>alias</strong>. Frequencies above the Nyquist limit fold back below it: for f between f<sub>N</sub> and 2f<sub>N</sub>, the alias is at 2f<sub>N</sub> − f (<a class="xref" href="#x-phy07-d1">Figure 15.1</a>).</p>
+
+<figure class="fig" id="x-phy07-d1"><img src="/physics/img/PHY07-d1.svg" width="860" height="420" alt="A fine sine pattern sampled once per pixel, with the samples tracing a slower false wave, and a frequency axis showing 0.8 folding about the Nyquist frequency 0.5 to 0.2"><figcaption><b class="cap-label">Figure 15.1.</b> <span class="cap-p"><strong>Aliasing.</strong> A: a pattern of 0.8 cycles per pixel, sampled once per pixel, is recorded as a 0.2 cycle-per-pixel wave. B: the false frequency is the true one reflected about f<sub>N</sub>.</span></figcaption></figure>
+
+<p><strong>Spatial aliasing</strong> appears as moiré: coarse false stripes from a fine periodic object. The classic case is a stationary grid whose line frequency is near or above the detector's Nyquist frequency. Vendors use very high-frequency grids plus grid-line suppression software, which fails if the grid is not the one it expects (<a class="xref" href="#x-phy07-p1">Figure 15.2</a>). Detectors with little blur, such as direct-conversion selenium, are more prone to aliasing, because blur before sampling acts as an anti-aliasing filter. MRI wrap-around is the same phenomenon (Lesson 74).</p>
+
+<figure class="fig" id="x-phy07-p1"><img src="/api/img?k=phys/PHY07-p1.webp" width="1000" height="495" alt="Portable chest radiograph with a magnified inset of the left upper zone showing fine vertical grid lines across the lung"><figcaption><b class="cap-label">Figure 15.2.</b> <span class="cap-p"><strong>Grid lines not removed.</strong> The grid's line frequency did not match the suppression algorithm, so the lines persist (inset). <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 17.</span></span></figcaption></figure>
+
+<p><strong>Temporal aliasing</strong> is the film wagon wheel turning backward. Doppler shifts above half the pulse repetition frequency (Lesson 60) and phase-contrast MRI velocities above the VENC (Lesson 72) wrap to wrong values. <strong>Bit-depth aliasing</strong>, also called quantization or contouring, occurs when there are too few gray levels. Squeezing 12-bit CT into 8 bits would make each step 4,096/256 = 16 HU, so an 80 HU brain window would show five bands. Data are therefore stored and processed at full depth.</p>
+<p class="callout"><strong>What they ask.</strong> Detail above the Nyquist frequency is not just lost. It reappears as a false, coarser pattern at 2f<sub>N</sub> − f. The remedies are smaller pixels or blur before sampling.</p>
+
+<h3 id="s5-4-4">Multiplanar and curved reformats</h3>
+<p><strong>Multiplanar reformation (MPR)</strong> resamples a CT or 3D MR volume in any flat plane by interpolation. With <strong>isotropic</strong> voxels, for example 0.6 mm cubes, coronal and sagittal images are as sharp as axials. Thick slices give stair-step edges. <strong>Curved planar reformation (CPR)</strong> follows a vessel, duct or mandible and lays it flat. If its centerline strays off the lumen, the vessel looks narrowed (pseudostenosis), so CPRs are checked against cross-sections.</p>
+
+<h3 id="s5-4-5">Maximum and minimum intensity projections</h3>
+<p>A projection casts parallel rays through a volume or slab and keeps one value per ray. A <strong>maximum intensity projection (MIP)</strong> keeps the brightest voxel, a <strong>minimum intensity projection (MinIP)</strong> keeps the darkest, and an average projection keeps the mean and looks like a thick slice. MIP is standard for CT and MR angiography and for nodule search on thin chest slabs. MR cholangiopancreatography also uses it, because there fluid is bright. MinIP shows airways, emphysema and air trapping. The weaknesses of MIP follow from its rule.</p>
+<ul>
+<li>There is no depth, so you cannot tell which vessel is in front.</li>
+<li>Brighter structures win: bone hides vessels, and calcified plaque or a stent can mask the lumen and its stenosis.</li>
+<li>Faint small vessels vanish, because the maximum of background noise along a long ray is itself bright.</li>
+<li>Subtraction misregistration, or a vessel lying outside the acquired volume, can mimic stenosis or occlusion.</li>
+</ul>
+<p class="callout"><strong>What they ask.</strong> A MIP shows heavily calcified arteries that look patent. Before reporting no stenosis, review the source axial images and MPRs through the calcified segments. A thicker slab only worsens the overlap.</p>
+
+<h3 id="s5-4-6">Surface and volume rendering</h3>
+<p><strong>Surface rendering</strong> thresholds the volume and draws the boundary as a lit opaque surface. It discards everything inside and depends on the threshold: raise it and a thin vessel looks interrupted, lower it and a narrowing disappears. <strong>Volume rendering</strong> uses every voxel, with a transfer function that gives each value a color and opacity, so vessels, bone and soft tissue appear together with depth cues. Appearance depends on the preset, so neither method is used for measurement.</p>
+
+<h3 id="s5-4-7">Multimodality imaging</h3>
+<p>PET/CT, SPECT/CT, PET/MR and MR–ultrasound fusion combine function with anatomy, which requires <strong>registration</strong>. <strong>Rigid</strong> registration (translation and rotation) suffices for the head. The torso needs <strong>deformable</strong> registration, which can distort small structures. Even on hybrid scanners, breathing differs between fast CT and slow PET, which misplaces lesions near the diaphragm and corrupts attenuation correction (Lesson 83).</p>
+
+<h3 id="s5-4-8">Time-resolved imaging</h3>
+<p>Dynamic (4D) imaging repeats acquisitions to follow change, as in DSA runs, perfusion, cardiac cine and renography. The trade-off is temporal resolution against spatial resolution and noise (and dose in CT). Frames must come fast enough to sample the fastest change at least twice per cycle, and faster frames have fewer photons, views or k-space lines.</p>
+<p>Time-resolved MR angiography bends this trade-off with <strong>view sharing</strong> (vendor names include TRICKS and TWIST). The k-space center, which sets contrast, is sampled at every time point. The periphery, which sets edge detail, is sampled partly each time and shared between neighboring frames. Frames appear every few seconds, but their spatial resolution is lower than a single high-resolution acquisition, and the <strong>frame interval</strong> is shorter than the <strong>temporal footprint</strong>, the span of data that built each frame. View sharing raises the displayed frame rate, not the true temporal resolution.</p>
+
+<h3 id="s5-4-9">Quantitative imaging and physical data</h3>
+<p>In quantitative imaging the pixel value is a measurement: HU, SUV (Lesson 84), ADC (mm²/s), T1 and T2 maps (ms), fat fraction (%), stiffness (kPa), velocity (cm/s) or perfusion. Such values are only as good as calibration and cross-scanner reproducibility (Lesson 13).</p>
+
+<h4 id="s5-4-9-1">Overlays, color maps and vectors</h4>
+<p><strong>Overlays</strong> (annotations, ROIs, CAD marks, fused images) sit on top of the image and must not alter stored pixels; burned-in text is a known problem when images are shared. <strong>Color maps</strong> must be read against their color bar and limits, and rainbow scales create false boundaries where values change smoothly, because the eye sees hue changes as edges; perceptually uniform scales avoid this. By convention, color Doppler is red toward and blue away from the transducer (per the color bar), and diffusion tensor maps are red left–right, green anterior–posterior and blue superior–inferior. <strong>Vectors</strong> (4D flow arrows, DTI tracts) are model outputs whose appearance depends on seeds and thresholds.</p>
+</section>
+
+<section><h2 id="s5-5">Image processing</h2>
+<p>Some processing is invisible and mandatory, such as detector correction. Some is built into the product, such as radiography contrast and edge processing. The rest you choose: the window, the filter and the reformat.</p>
+
+<h3 id="s5-5-1">Non-uniformity and defect correction</h3>
+<p>Each flat-panel element has its own dark signal (<strong>offset</strong>) and sensitivity (<strong>gain</strong>), and some elements or lines are dead. <strong>Flat-field correction</strong> fixes this pixel by pixel: <strong>corrected = (raw − offset) ÷ (gain map − offset)</strong>, rescaled. Offset images are taken without x-rays, often between exposures. The gain map comes from uniform exposures at calibration. <strong>Defect correction</strong> replaces pixels on the bad-pixel map by interpolating from neighbors. CT air calibrations (Lesson 52) and gamma camera uniformity maps (Lesson 79) play the same role.</p>
+<p>Calibration fixes only what was true when it was made. Anything in the beam during gain calibration, such as a pillow edge or lead debris near the collimator, is built into the correction and appears afterward as an inverse, lucent copy. A skipped offset calibration can imprint residual signal from the previous exposure as an inverted ghost (<a class="xref" href="#x-phy07-p2">Figure 15.3</a>). Simple lag would add a positive image, not an inverted one. Exposures far above the calibration range leave striping in raw-beam areas.</p>
+
+<figure class="fig" id="x-phy07-p2"><img src="/api/img?k=phys/PHY07-p2.webp" width="679" height="549" alt="Portable abdominal radiograph with a faint inverted outline of a different abdomen and an inverted side marker superimposed"><figcaption><b class="cap-label">Figure 15.3.</b> <span class="cap-p"><strong>Failed offset correction.</strong> Offset calibration was bypassed after a battery change, so an abdomen outline and laterality marker from an earlier exposure appear as an inverse ghost, a potential side error. Recalibration removed it. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 12.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> An artifact fixed to the detector whatever the patient or view, especially an inverted copy of an object, points to a gain or offset calibration problem. Clean the beam path and recalibrate.</p>
+
+<h3 id="s5-5-2">Image subtraction and noise</h3>
+<p>Subtraction removes what two images share. In <strong>digital subtraction angiography (DSA)</strong> a precontrast mask is subtracted from each contrast frame. Because transmission is multiplicative (I = I<sub>0</sub>e<sup>−μx</sup>), the images are log-transformed first. Overlying tissue then adds a constant that cancels, and the remainder is proportional to iodine thickness. The logarithm does not reduce noise. Dual-energy radiography and contrast-enhanced MRI also subtract.</p>
+<p>The cost is noise. Independent noise adds in quadrature (Lesson 13), so two frames of noise σ give √2σ, which is 41% more. Subtraction still wins, because it removes structured background (anatomic noise), which hides faint vessels more than quantum noise does. Averaging four mask frames lowers the mask's noise to σ/√4 and cuts the penalty to σ√(1 + 1/4) ≈ 1.12σ, but the subtracted image can never be quieter than the single contrast frame.</p>
+<p>The other cost is <strong>misregistration</strong>. Motion leaves bright–dark edge pairs, which are fixed in DSA by pixel shifting or remasking. In MR angiography, Dixon water–fat separation can replace subtraction, at the risk of fat–water swaps.</p>
+<p class="callout"><strong>What they ask.</strong> Subtracting two frames with equal, independent noise multiplies the noise by √2. The trap answers are zero, because noise does not cancel the way anatomy does, and double, which adds standard deviations instead of variances.</p>
+</section>
+
+<section><h2 id="pl15-key">If you remember nothing else</h2>
+<ul>
+<li>Pixel size is FOV ÷ matrix, and the Nyquist frequency is 1/(2 × pixel size).</li>
+<li>Frequencies above the Nyquist limit alias to 2f<sub>N</sub> − f, and too few bits causes contouring.</li>
+<li>A MIP keeps the brightest voxel on each ray, so it has no depth and calcium or a stent can hide the lumen.</li>
+<li>Surface rendering depends on a threshold and volume rendering on a transfer function, and neither is used for measurement.</li>
+<li>View sharing shortens the frame interval, not the temporal footprint.</li>
+<li>An object in the beam during gain calibration returns as an inverse, lucent copy, and a skipped offset calibration leaves an inverted ghost.</li>
+<li>DSA log-transforms and then subtracts, which removes shared anatomy and leaves iodine but raises noise by √2.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl15-refs">Sources</h2>
+<ol>
+<li>National Electrical Manufacturers Association. DICOM PS3.3, Information Object Definitions: Image Pixel Module (C.7.6.3), Modality LUT and VOI LUT Modules (C.11.1, C.11.2). https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.html</li>
+<li>Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li>Primrose CW, Hecht EM, Roditi G, et al. MR angiography series: fundamentals of contrast-enhanced MR angiography. RadioGraphics 2021;41:E138–E139 (online presentation). doi:10.1148/rg.2021200215</li>
+<li>Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+</ol></section>

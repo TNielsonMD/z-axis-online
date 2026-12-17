@@ -1,0 +1,118 @@
+<!--title: CT settings: dose, noise and reconstruction-->
+<section><h2 id="s11-1-4">Acquisition settings</h2>
+<p>Two rules underlie everything in this section, which <a class="xref" href="#x-phy22-t2">Table 49.1</a> summarizes: CTDI<sub>vol</sub> is proportional to the number of photons, and quantum noise to 1/√photons. Halving the noise therefore costs four times the dose.</p>
+
+<h3 id="s11-1-4-1">Tube voltage (kV)</h3>
+<p>Raising the kV increases both the number of photons and their energy, and output rises roughly as kV². At fixed mAs, 120 to 100 kV cuts CTDI<sub>vol</sub> by about a third, and 120 to 80 kV by roughly 55–65%. Most scanners offer about 70 or 80 to 140 kV.</p>
+<p>Lower kV moves the spectrum toward the iodine K-edge (33.2 keV), so iodine attenuates more: about 25% more at 100 kV and 70% more at 80 kV than at 120 kV in one phantom study. Fat and soft tissue, dominated by Compton scattering, change little. The costs are noise from fewer penetrating photons (worst in large patients), beam hardening and metal artifact. Low kV therefore suits contrast-enhanced and high-contrast tasks in small and average patients, and very large patients need 120–140 kV. With a fixed noise target, lowering kV alone can paradoxically raise dose, because modulation adds mA to restore the noise.</p>
+<p>kV also changes the CT numbers of high-Z materials. A simple renal cyst read about 18 HU at 120 kV and nearly 60 HU at 80 kV (<a class="xref" href="#x-phy22-p1">Figure 49.1</a>), because brighter iodine-enhanced parenchyma at low kV makes a nonenhancing lesion look enhanced. HU thresholds learned at 120 kV do not transfer, and a higher reading at a lower kV with no other change is probably pseudoenhancement, not new enhancement.</p>
+<figure class="fig" id="x-phy22-p1"><img src="/api/img?k=phys/PHY22-p1.webp" width="1000" height="447" alt="Two axial contrast-enhanced CT images of the left kidney with a region of interest in the same cyst, reading about 18 HU at 120 kV on the left and about 57 HU at 80 kV on the right"><figcaption><b class="cap-label">Figure 49.1.</b> <span class="cap-p"><strong>kV changes CT numbers.</strong> The same simple renal cyst is shown at 120 kV (left) and later at 80 kV (right). <span class="cap-src">Source: Kaza RK et al, RadioGraphics 2014, Figure 9.</span></span></figcaption></figure>
+
+<h3 id="s11-1-4-2">Tube current (mA)</h3>
+<p>The mA sets the photons per second without changing the spectrum. CTDI<sub>vol</sub> ∝ mA and noise ∝ 1/√mA, so halving the mA halves the dose and raises noise by about 41%. Contrast and spatial resolution are unchanged.</p>
+
+<h3 id="s11-1-4-3">Rotation time</h3>
+<p>Rotation time, typically 0.23–1.0 s, is the time per 360°. At fixed mA, dose is proportional to it: 0.5 to 0.35 s cuts the mAs per rotation by 30%, which raises noise unless the mA rises. A shorter rotation improves temporal resolution and, with pitch, sets the table speed (pitch × N × T ÷ rotation time).</p>
+
+<h3 id="s11-1-4-4">mAs and effective mAs</h3>
+<p>The mAs per rotation is mA × rotation time. Siemens and Philips display <strong>effective mAs</strong> = mAs ÷ pitch, which is proportional to CTDI<sub>vol</sub> at a given kV. At 200 mA, 0.5 s and pitch 1.25 that is 100 mAs and 80 effective mAs. Drop the pitch to 0.8 at the same mA and the effective mAs becomes 125, which is 56% more dose.</p>
+
+<h3 id="s11-1-4-5">Pitch</h3>
+<p>Pitch is the table travel per rotation divided by the total nominal beam width N × T, not by one row. With a 40 mm beam and 55 mm per rotation, pitch = 1.375. Below 1 the rotations overlap, at 1 they are contiguous, and above 1 the gaps at any one tube angle are filled by interpolation (<a class="xref" href="#x-phy22-d2">Figure 49.2</a>). Single-source scanners allow up to about 1.5.</p>
+<figure class="fig" id="x-phy22-d2"><img src="/physics/img/PHY22-d2.svg" width="880" height="500" alt="Three rows comparing pitch 0.5, 1.0 and 1.5 for a 40 mm beam: sinusoidal tube paths whose period equals the table feed, overlapping, contiguous and gapped beam footprints along z, and a box of formulas for pitch, scan time, CTDIvol and effective mAs"><figcaption><b class="cap-label">Figure 49.2.</b> <span class="cap-p"><strong>Pitch.</strong> With a 40 mm beam, feeds of 20, 40 and 60 mm per rotation give pitch 0.5, 1.0 and 1.5.</span></figcaption></figure>
+<p>At fixed mA and rotation time, CTDI<sub>vol</sub> = CTDI<sub>w</sub>/pitch. Raising the pitch from 1.0 to 1.25 cuts CTDI<sub>vol</sub> by 20% (1/1.25 = 0.8), not 25%, which will be among the options. Noise rises, because there are fewer photons per slab. Scan time is scan length ÷ table speed: a 40 cm chest with a 40 mm beam, pitch 1.375 and a 0.5 s rotation takes 400/55 ≈ 7.3 rotations, about 3.6 s plus overranging.</p>
+<p class="callout"><strong>What they ask.</strong> CTDI<sub>vol</sub> ∝ mAs/pitch, the effective mAs. On a scanner that displays mA (GE, Canon), doubling the pitch at fixed mA halves dose and scan time and raises noise by √2. On an effective-mAs scanner the mA rises with the pitch, so dose and noise stay the same and only the scan time shortens.</p>
+
+<h3 id="s11-1-4-6">Detector configuration and beam width</h3>
+<p>N × T fixes two things at acquisition. T is the thinnest slice ever obtainable: 32 × 1.25 mm data cannot give 0.625 mm images, while 64 × 0.625 mm data can be reconstructed at 0.625, 1.25 or 5 mm. N × T is also the beam width. Wider beams cover faster and waste less to overbeaming, but they add scatter, cone-beam artifact and helical overranging (Lesson 48).</p>
+
+<h3 id="s11-1-4-7">Scan and display FOV</h3>
+<p>The <strong>scan field of view</strong> (SFOV) is the region with complete projection data. It is set at acquisition and selects the bow-tie filter and the detector channels. Anatomy outside it (arms, an off-center patient) is <strong>truncated</strong>, which causes bright edge streaks and wrong HU (Lesson 52).</p>
+<p>The <strong>display field of view</strong> (DFOV) is the region mapped into the matrix, usually 512 × 512. It is chosen at reconstruction, it can be centered anywhere in the SFOV, and it sets the pixel size (DFOV ÷ matrix).</p>
+
+<h3 id="s11-1-4-8">Image quality targets</h3>
+<p>With tube current modulation (Lesson 50) you prescribe an image quality target, and the scanner computes the mA from the localizer. The <strong>noise index</strong> (GE) or <strong>standard deviation</strong> (Canon) is approximately the desired HU standard deviation in the first reconstructed series, so a higher index means a lower dose. The <strong>quality reference mAs</strong> (Siemens) is the effective mAs for a reference patient; larger patients get more and smaller patients less, and noise varies with size.</p>
+<p>Because dose ∝ 1/noise², dose ∝ 1/NI². Doubling the noise index quarters the dose, and raising it from 10 to 14 leaves (10/14)² ≈ 0.51 of the dose, unless the mA hits its limits. The index refers to the first reconstructed thickness, and noise ∝ 1/√thickness, so NI 15 at 5 mm matches about 15 × √(5/0.625) ≈ 42 at 0.625 mm. Entering 15 against a 0.625 mm series would demand eight times the dose. Reference-mAs systems are independent of thickness.</p>
+
+<figure class="tbl" id="x-phy22-t2"><figcaption><b class="cap-label">Table 49.1.</b> <span class="cap-title">Effect of increasing each setting, all else fixed</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Increase</th><th>CTDI<sub>vol</sub></th><th>Noise</th><th>Other</th></tr></thead>
+<tbody>
+<tr><td>kV</td><td>Up, about kV²</td><td>Down</td><td>Iodine and bone contrast and HU fall</td></tr>
+<tr><td>mA</td><td>Up, proportional</td><td>Down, 1/√mA</td><td>Contrast and resolution unchanged</td></tr>
+<tr><td>Rotation time (fixed mA)</td><td>Up, proportional</td><td>Down</td><td>Worse temporal resolution</td></tr>
+<tr><td>Pitch (fixed mA)</td><td>Down, 1/pitch</td><td>Up</td><td>Faster scan</td></tr>
+<tr><td>Pitch (effective mAs held)</td><td>Unchanged</td><td>Unchanged</td><td>mA rises automatically</td></tr>
+<tr><td>Beam width N × T</td><td>Slightly down</td><td>Little change</td><td>More scatter, cone-beam artifact</td></tr>
+<tr><td>Slice thickness</td><td>None</td><td>Down, 1/√thickness</td><td>More partial volume</td></tr>
+<tr><td>Kernel sharpness</td><td>None</td><td>Up</td><td>Better spatial resolution</td></tr>
+<tr><td>DFOV (fixed matrix)</td><td>None</td><td>Slightly down</td><td>Larger pixels</td></tr>
+<tr><td>IR strength</td><td>None</td><td>Down</td><td>Smoother texture</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h2 id="s11-1-5">Image reconstruction</h2>
+<h3 id="s11-1-5-1">Sinogram and raw data</h3>
+<p>Each reading is compared with the unattenuated intensity I<sub>0</sub> from an air calibration and becomes a line integral p = ln(I<sub>0</sub>/I) = Σμ<sub>i</sub>Δx. Stacked by angle and detector position, the readings form the <strong>sinogram</strong> (<a class="xref" href="#x-phy22-d3">Figure 49.3</a>). A point at isocenter is a straight line, and a point at radius r traces a sine curve. A channel that misreads at every angle draws a vertical line in the sinogram and a ring in the image.</p>
+<p>These <strong>raw data</strong> stay on the scanner for a limited time, during which new reconstructions need no rescan.</p>
+<figure class="fig" id="x-phy22-d3"><img src="/physics/img/PHY22-d3.svg" width="880" height="470" alt="Left: a circular object with one point at the center and one off center, parallel rays and a detector. Middle: sinogram with a straight vertical line for the central point, a sine curve for the off-center point and a dashed vertical line for a dead channel. Right: a star of back-projected lines through a point and a ramp-filtered projection profile with a central spike and negative side lobes"><figcaption><b class="cap-label">Figure 49.3.</b> <span class="cap-p"><strong>From projections to image.</strong> (a) Each reading is a line integral of μ. (b) The sinogram shows a central point, an off-center point and a dead channel. (c) A point is back projected, and a projection is ramp filtered.</span></figcaption></figure>
+
+<h3 id="s11-1-5-2">Filtered back projection</h3>
+<p><strong>Back projection</strong> smears each projection back along its rays and sums all the angles. Alone it turns a point into a star that fades as 1/r. Filtering each projection first, with a kernel whose frequency response rises linearly (the ramp), adds negative side lobes that cancel the tails (<a class="xref" href="#x-phy22-d3">Figure 49.3</a>c).</p>
+<p>Filtered back projection (FBP) is fast, linear and predictable. But it assumes noise-free data, a point source and point detectors, and the ramp amplifies high-frequency noise, so low-dose FBP images are grainy, and streaky where few photons arrive.</p>
+
+<h3 id="s11-1-5-3">Iterative reconstruction</h3>
+<p>Iterative reconstruction (IR) starts from an initial image, forward-projects it to simulate a sinogram, compares that with the measured one, updates the image and repeats (<a class="xref" href="#x-phy22-d4">Figure 49.4</a>). <strong>Statistical</strong> modeling weights each ray by its photon count, so noisy rays count less, and a regularization term suppresses fluctuations unlikely to be anatomy.</p>
+<figure class="fig" id="x-phy22-d4"><img src="/physics/img/PHY22-d4.svg" width="880" height="450" alt="Flowchart of iterative reconstruction: an FBP start image feeds a current image estimate, which is forward projected, compared with the measured sinogram using photon-count weighting, and updated with a noise penalty, looping until a stop criterion gives the final image"><figcaption><b class="cap-label">Figure 49.4.</b> <span class="cap-p"><strong>The iterative loop.</strong> Each pass updates the image.</span></figcaption></figure>
+<p><strong>Hybrid</strong> IR models noise with simplified geometry, is fast, and typically permits 30–50% dose reduction at similar noise. <strong>Model-based</strong> IR also models the focal spot size, detector cells, spectrum and geometry, which improves resolution and reduces streaks and beam hardening. It costs more computing and permits more dose reduction, about 60–70% for some abdominal tasks.</p>
+<p>IR is nonlinear. The noise power spectrum shifts to lower frequencies, which gives a smooth, “plastic” look at high strength (<a class="xref" href="#x-phy22-p2">Figure 49.5</a>), and resolution depends on contrast and dose. A lower standard deviation does not guarantee detection of subtle low-contrast lesions such as liver metastases, so dose cuts justified by noise alone can miss them.</p>
+<figure class="fig" id="x-phy22-p2"><img src="/api/img?k=phys/PHY22-p2.webp" width="1000" height="798" alt="Four versions of the same low-dose axial image through the spleen and left kidney: grainy FBP, smoother 50% and 100% hybrid IR, and a very smooth model-based image on which two small splenic lesions are marked by arrows"><figcaption><b class="cap-label">Figure 49.5.</b> <span class="cap-p"><strong>One acquisition, four reconstructions.</strong> A 2.5 mGy scan is reconstructed with FBP (a), 50% and 100% hybrid IR (b, c) and model-based IR (d). The arrows mark two small splenic lesions, and the dose is identical. <span class="cap-src">Source: Kaza RK et al, RadioGraphics 2014, Figure 14.</span></span></figcaption></figure>
+<p><strong>Deep-learning reconstruction</strong> uses a neural network trained on high-quality images to denoise low-dose data, usually with a more FBP-like texture. It should be judged by task performance too.</p>
+
+<h3 id="s11-1-5-4">Reconstruction kernels</h3>
+<p>Vendors roll off the ramp at high frequencies, and the shape of the roll-off is the <strong>kernel</strong>. A <strong>smooth</strong> (soft-tissue) kernel suppresses high frequencies, which gives low noise and softer edges and suits low-contrast work in the liver, brain and mediastinum. A <strong>sharp</strong> (bone, lung) kernel keeps or boosts them, which gives fine detail in bone and lung but several times more noise and bright–dark overshoot at stents and calcium. Smoother but blurrier images from the same scan mean a kernel change, not an mA change.</p>
+<p class="callout"><strong>What they ask.</strong> Reconstruction choices (kernel, thickness, interval, DFOV, IR) change noise and resolution, not dose; the one catch is that a noise-index target is tied to the first series' thickness. Acquisition choices (kV, mA, rotation time, pitch, beam width, scan length) change dose.</p>
+
+<h3 id="s11-1-5-5">Helical interpolation</h3>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Helical data are interpolated along z. <strong>360° linear interpolation</strong> uses data one rotation apart, and <strong>180°</strong> interpolation uses opposing rays half a rotation apart, for a thinner slice profile with slightly more noise.</p>
+
+<h3 id="s11-1-5-6">CT number</h3>
+<p>Each voxel's μ is rescaled relative to water:</p>
+<p>HU = 1000 × (μ − μ<sub>water</sub>)/(μ<sub>water</sub> − μ<sub>air</sub>)</p>
+<p>Water is 0 HU and air is −1000 HU by definition. Since μ<sub>air</sub> ≈ 0, 1 HU is 0.1% of μ<sub>water</sub>, and a 1% change in attenuation is 10 HU. At 60 keV μ<sub>water</sub> = 0.206 cm<sup>−1</sup>, so a tissue with μ = 0.212 cm<sup>−1</sup> is 1000 × 0.006/0.206 ≈ +29 HU. Images are typically stored as 12-bit values, −1024 to +3071 HU.</p>
+<p>HU is not a fixed tissue property. It shifts with effective energy (kV and filtration), patient size through beam hardening, position in the field and scanner model. High-Z materials shift most and water-like tissue least. Scanners are calibrated with air scans and a water phantom so that water reads near 0 HU at each kV, and ACR accreditation requires water within ±7 HU.</p>
+
+<h3 id="s11-1-5-7">Thickness and interval</h3>
+<p><strong>Thickness</strong> is the width of tissue averaged into each image (the full width at half maximum of the slice sensitivity profile). Noise ∝ 1/√thickness: 1.25 to 5 mm halves the noise, and 0.625 to 5 mm cuts it by √8 ≈ 2.8 (<a class="xref" href="#x-phy22-p3">Figure 49.6</a>). The cost is <strong>partial volume averaging</strong>: small structures are diluted and z-resolution worsens.</p>
+<p><strong>Interval</strong> is the spacing between image centers. An interval smaller than the thickness gives <strong>overlap</strong> (1.25 mm images every 0.625 mm), which improves reformats and small-lesion capture at no dose cost but does not make the slices any thinner. A larger interval leaves <strong>gaps</strong>.</p>
+<figure class="fig" id="x-phy22-p3"><img src="/api/img?k=phys/PHY22-p3.webp" width="1000" height="373" alt="Two axial contrast-enhanced abdominal CT images at the level of the kidneys from the same acquisition, the left grainy at 0.625 mm thickness and the right much smoother at 5 mm"><figcaption><b class="cap-label">Figure 49.6.</b> <span class="cap-p"><strong>Thickness trades noise for partial volume.</strong> One acquisition, and so one dose, is shown at 0.625 mm (left) and at 5 mm (right). <span class="cap-src">Source: Kaza RK et al, RadioGraphics 2014, Figure 3.</span></span></figcaption></figure>
+
+<h3 id="s11-1-5-8">Reconstruction FOV</h3>
+<p>With a 512 × 512 matrix, a 50 cm FOV gives 0.98 mm pixels and a Nyquist limit of 1/(2 × 0.98) ≈ 0.5 line pairs/mm, and a 10 cm targeted view of a temporal bone gives 0.20 mm. Shrinking the FOV helps only while the pixel, not the focal spot, detector or kernel, limits resolution.</p>
+<p>A <strong>targeted reconstruction</strong> from raw data makes genuinely smaller pixels and can use a sharp kernel. <strong>Zooming</strong> a finished image only interpolates existing pixels. Neither changes dose.</p>
+</section>
+
+<section><h2 id="pl49-key">If you remember nothing else</h2>
+<ul>
+<li>CTDI<sub>vol</sub> goes as mA × rotation time ÷ pitch and about kV², and half the noise costs four times the dose.</li>
+<li>Low kV raises iodine attenuation and HU (K-edge 33.2 keV) but adds noise in large patients.</li>
+<li>Effective mAs is mAs ÷ pitch, and if the scanner holds it, pitch does not change dose.</li>
+<li>Dose goes as 1/NI², and the noise index is tied to the first series' thickness.</li>
+<li>IR lowers noise but alters texture, and low-contrast detection lags the fall in noise.</li>
+<li>One HU is 0.1% of μ<sub>water</sub>, and ACR requires water within ±7 HU.</li>
+<li>Thickness, interval, kernel and FOV do not change dose (except thickness through a noise index), and noise goes as 1/√thickness.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl49-refs">Sources</h2>
+<ol>
+<li>Litmanovich DE, Tack DM, Shahrzad M, Bankier AA. Dose reduction in cardiothoracic CT: review of currently available methods. RadioGraphics 2014;34(6):1469–1489. doi:10.1148/rg.346140084</li>
+<li>Kaza RK, Platt JF, Goodsitt MM, et al. Emerging techniques for dose optimization in abdominal CT. RadioGraphics 2014;34(1):4–17. doi:10.1148/rg.341135038</li>
+<li>Nagayama Y, Oda S, Nakaura T, et al. Radiation dose reduction at pediatric CT: use of low tube voltage and iterative reconstruction. RadioGraphics 2018;38(5):1421–1440. doi:10.1148/rg.2018180041</li>
+<li>American Association of Physicists in Medicine. The measurement, reporting, and management of radiation dose in CT. AAPM Report No. 96. College Park, MD: AAPM; 2008. https://www.aapm.org/pubs/reports/RPT_96.pdf</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 10 (Computed tomography).</li>
+<li>Canon Medical Systems USA. Canon Medical receives FDA clearance for deep learning reconstruction technology (AiCE). Press release, 18 June 2019. https://us.medical.canon/news/press-releases/2019/06/18/3187</li>
+<li>GE Healthcare. GE Healthcare announces the first U.S. FDA 510(k) cleared deep learning based CT image reconstruction technology. Press release, 18 April 2019. https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-announces-first-510k-cleared-deep-learning-based-ct-image-reconstruction-technology</li>
+<li>Dance DR, Christofides S, Maidment ADA, McLean ID, Ng KH, eds. Diagnostic Radiology Physics: A Handbook for Teachers and Students. Vienna: International Atomic Energy Agency; 2014. Chapter 11 (Geleijns J, Computed tomography). https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf</li>
+<li>Hubbell JH, Seltzer SM. Tables of X-ray mass attenuation coefficients and mass energy-absorption coefficients (NIST Standard Reference Database 126): water, liquid. https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html</li>
+<li>American College of Radiology. Phantom testing: CT (CT number accuracy, water −7 to +7 HU). ACR Accreditation Support. https://accreditationsupport.acr.org/support/solutions/articles/11000056197-phantom-testing-ct</li>
+</ol></section>

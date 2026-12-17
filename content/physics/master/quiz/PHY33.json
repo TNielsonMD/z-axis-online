@@ -1,0 +1,365 @@
+{
+  "slot": "PHY33",
+  "questions": [
+    {
+      "id": "PHY33-001",
+      "kind": "calculation",
+      "topic": "Voxel size and SNR",
+      "stem": "A 2D knee sequence uses a 240 × 240 mm FOV with a 256 × 256 matrix. The FOV is reduced to 120 × 120 mm with the same matrix, slice thickness, NEX and bandwidth. What fraction of the original SNR remains?",
+      "options": [
+        "50%",
+        "25%",
+        "71%",
+        "12.5%"
+      ],
+      "answer": 1,
+      "explain": "SNR is proportional to voxel volume. Halving the FOV in both in-plane directions at a fixed matrix halves each pixel dimension, so voxel area and SNR fall to one quarter. 50% would apply if only one direction changed; 71% confuses the volume rule with a square-root rule.",
+      "ref": "s13-3-2-1"
+    },
+    {
+      "id": "PHY33-002",
+      "kind": "calculation",
+      "topic": "Signal averages",
+      "stem": "A 2D sequence is changed from 5-mm to 3-mm slices, all else equal. How many signal averages (starting from NEX 1) are needed to restore the original SNR, and what happens to scan time?",
+      "options": [
+        "NEX 2; scan time doubles",
+        "NEX about 1.7; scan time about 1.7 times longer",
+        "NEX about 2.8; scan time about 2.8 times longer",
+        "NEX 4; scan time four times longer"
+      ],
+      "answer": 2,
+      "explain": "Thinner slices leave 3/5 = 0.6 of the SNR. SNR grows only with √NEX, so NEX must rise by (1/0.6)² ≈ 2.8 (3 in practice), and time rises in proportion to NEX. Choosing 1.7 forgets the square root; NEX 4 would double SNR, more than needed.",
+      "ref": "s13-3-2-2"
+    },
+    {
+      "id": "PHY33-003",
+      "kind": "calculation",
+      "topic": "Receiver bandwidth",
+      "stem": "To reduce chemical shift artifact, a technologist doubles the receiver bandwidth from 130 to 260 Hz/pixel without changing anything else. What is the expected result?",
+      "options": [
+        "SNR falls by about 29% and the fat shift in pixels halves",
+        "SNR falls by half and the fat shift in pixels halves",
+        "SNR is unchanged and the pixel size halves",
+        "SNR rises by about 41% and the fat shift doubles"
+      ],
+      "answer": 0,
+      "explain": "Noise grows with √bandwidth, so doubling bandwidth multiplies SNR by 1/√2 ≈ 0.71. The fat shift in pixels is the fat–water frequency difference divided by bandwidth per pixel, so it halves. Bandwidth does not change the Cartesian pixel size, which is FOV ÷ matrix.",
+      "ref": "s13-3-2-3"
+    },
+    {
+      "id": "PHY33-004",
+      "kind": "calculation",
+      "topic": "Scan time",
+      "stem": "A 2D fast spin-echo sequence has TR 3000 ms, 256 phase-encoding steps, 2 NEX and an echo train length of 8, with no parallel imaging. What is the acquisition time?",
+      "options": [
+        "1 min 36 s",
+        "3 min 12 s",
+        "6 min 24 s",
+        "25 min 36 s"
+      ],
+      "answer": 1,
+      "explain": "Scan time = TR × N(phase) × NEX ÷ echo train length = 3 s × 256 × 2 ÷ 8 = 192 s, or 3 min 12 s. 25 min 36 s ignores the echo train; 6 min 24 s and 1 min 36 s double or halve the correct value.",
+      "ref": "s13-3-3"
+    },
+    {
+      "id": "PHY33-005",
+      "kind": "calculation",
+      "topic": "Parallel imaging SNR",
+      "stem": "A sequence is accelerated with SENSE, R = 2, in a region where the geometry factor is 1.25. Relative to the unaccelerated scan, what is the SNR?",
+      "options": [
+        "0.80",
+        "0.71",
+        "0.57",
+        "0.40"
+      ],
+      "answer": 2,
+      "explain": "SNR(accelerated) = SNR(full) ÷ (g × √R) = 1 ÷ (1.25 × 1.41) ≈ 0.57. 0.71 is the √R loss alone, as if g were 1; 0.80 is 1/g alone; 0.40 wrongly divides by R instead of √R.",
+      "ref": "s13-3-2-9"
+    },
+    {
+      "id": "PHY33-006",
+      "kind": "calculation",
+      "topic": "Chemical shift misregistration",
+      "stem": "At 3 T, a T2-weighted sequence uses 110 Hz/pixel and 0.8-mm pixels in the frequency direction. Taking the fat–water difference as 440 Hz, how far is fat displaced from water?",
+      "options": [
+        "1.6 mm",
+        "2.0 mm",
+        "3.2 mm",
+        "4.0 mm"
+      ],
+      "answer": 2,
+      "explain": "Shift in pixels = 440 Hz ÷ 110 Hz/pixel = 4 pixels; 4 × 0.8 mm = 3.2 mm. 1.6 mm uses the 1.5 T frequency difference (220 Hz); 4.0 mm confuses pixels with millimetres.",
+      "ref": "s13-3-5-4"
+    },
+    {
+      "id": "PHY33-007",
+      "kind": "calculation",
+      "topic": "Motion ghosts",
+      "stem": "A free-breathing axial T1-weighted spin-echo abdomen uses TR 400 ms, 256 phase-encoding steps and 1 NEX. The patient breathes once every 4 seconds. About how far apart are the respiratory ghosts?",
+      "options": [
+        "10 pixels",
+        "26 pixels",
+        "64 pixels",
+        "100 pixels"
+      ],
+      "answer": 1,
+      "explain": "Ghost spacing (pixels) = TR × N(phase) × NEX ÷ motion period = 0.4 s × 256 × 1 ÷ 4 s ≈ 26 pixels, along the phase-encoding direction. 64 pixels divides the line count by the period but forgets the TR; 100 divides the TR in milliseconds by the period and forgets the line count.",
+      "ref": "s13-3-5-1"
+    },
+    {
+      "id": "PHY33-008",
+      "kind": "calculation",
+      "topic": "EPI distortion",
+      "stem": "A single-shot EPI diffusion sequence at 1.5 T has 128 phase-encoding lines and an echo spacing of 1.0 ms. If fat suppression fails, how far is the fat signal (220 Hz off water) displaced, and in which direction?",
+      "options": [
+        "About 2 pixels in the frequency direction",
+        "About 7 pixels in the phase direction",
+        "About 28 pixels in the phase direction",
+        "About 128 pixels in the frequency direction"
+      ],
+      "answer": 2,
+      "explain": "The effective phase-direction bandwidth is 1 ÷ (1.0 ms × 128) ≈ 7.8 Hz per pixel, so 220 Hz moves fat about 28 pixels. In EPI the low-bandwidth, distortion-prone axis is the phase direction, not the readout. About 2 pixels would be the shift in an ordinary readout at roughly 100 Hz/pixel.",
+      "ref": "s13-3-5-5"
+    },
+    {
+      "id": "PHY33-009",
+      "kind": "calculation",
+      "topic": "Matrix and SNR",
+      "stem": "At a fixed FOV, slice thickness, NEX and bandwidth, the matrix is changed from 256 × 192 to 256 × 256 (frequency × phase). How do SNR and scan time change?",
+      "options": [
+        "SNR ×0.75; time ×1.33",
+        "SNR ×0.87; time ×1.33",
+        "SNR ×1.15; time ×1.33",
+        "SNR ×0.87; time unchanged"
+      ],
+      "answer": 1,
+      "explain": "Voxels become 192/256 = 0.75 as large, but the extra phase steps add √(256/192) = 1.15 from longer total sampling, so SNR = 0.75 × 1.15 ≈ 0.87. Each phase step costs a TR, so time rises by 256/192 = 1.33. 0.75 ignores the sampling gain; 'time unchanged' is true only of the frequency matrix.",
+      "ref": "s13-3-1-4"
+    },
+    {
+      "id": "PHY33-010",
+      "kind": "scenario",
+      "topic": "Slice cross-talk",
+      "stem": "Contiguous 2D T1-weighted slices acquired with no gap, in sequential order, appear noisier and more T1-weighted than expected. Which change best addresses the cause?",
+      "options": [
+        "Increase the receiver bandwidth",
+        "Switch from 2D to EPI readout",
+        "Reduce the FOV in the phase direction",
+        "Acquire slices interleaved or add a small gap"
+      ],
+      "answer": 3,
+      "explain": "Imperfect slice profiles excite the edges of neighbouring slices, partly saturating them (cross-talk), which lowers SNR and adds T1 weighting. Interleaving (odd then even) or a gap of about 10–20% of slice thickness prevents it. Bandwidth, EPI and FOV changes do not address saturation of adjacent slices.",
+      "ref": "s13-3-2-5"
+    },
+    {
+      "id": "PHY33-011",
+      "kind": "calculation",
+      "topic": "3D versus 2D",
+      "stem": "A 3D acquisition with 64 partitions is compared with a single 2D slice of identical voxel size, TR, NEX, phase matrix and bandwidth. By roughly what factor is the 3D SNR higher?",
+      "options": [
+        "1 (no difference)",
+        "2",
+        "64",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "Every 3D excitation contributes signal to every partition, so SNR rises by √(number of partitions) = √64 = 8. The price is scan time, which grows with the number of partitions.",
+      "ref": "s13-3-2-11"
+    },
+    {
+      "id": "PHY33-012",
+      "kind": "scenario",
+      "topic": "Metal artifact",
+      "stem": "A patient with a cobalt–chromium hip arthroplasty needs MRI for suspected periprosthetic fluid. Which protocol choice minimizes metal artifact?",
+      "options": [
+        "3 T, gradient echo, narrow bandwidth, spectral fat saturation",
+        "1.5 T, fast spin echo, wide bandwidth, STIR",
+        "1.5 T, gradient echo, wide bandwidth, spectral fat saturation",
+        "3 T, fast spin echo, narrow bandwidth, STIR"
+      ],
+      "answer": 1,
+      "explain": "Metal artifact grows with field strength and with gradient echo, and shrinks with wide bandwidth. Spectral fat saturation fails near metal because fat no longer resonates at the expected frequency, while STIR nulls fat by T1. Each distractor keeps at least one of the worsening choices.",
+      "ref": "s13-3-5-1"
+    },
+    {
+      "id": "PHY33-013",
+      "kind": "scenario",
+      "topic": "In-phase and opposed-phase",
+      "stem": "On a 1.5 T dual-echo gradient-echo study, the liver is darker on the 4.4-ms image than on the 2.2-ms image. What is the most likely explanation?",
+      "options": [
+        "Diffuse hepatic steatosis",
+        "India ink artifact at the liver edge",
+        "Chemical shift misregistration",
+        "Hepatic iron deposition"
+      ],
+      "answer": 3,
+      "explain": "At 1.5 T the 4.4-ms echo is in phase and the later of the two, so extra loss on it reflects T2* decay from susceptibility, such as iron. Steatosis causes loss on the opposed-phase (2.2-ms) image. India ink outlines interfaces rather than darkening the whole organ.",
+      "ref": "s13-3-4-2"
+    },
+    {
+      "id": "PHY33-014",
+      "kind": "pitfall",
+      "topic": "Gibbs ringing",
+      "stem": "Parallel lines beside the cord–CSF interface mimic a syrinx on a sagittal T2-weighted image acquired with 128 phase steps. The phase matrix is increased to 256. What happens to the ringing?",
+      "options": [
+        "The ripples become narrower and closer to the edge while the peak overshoot stays about 9%",
+        "The ripples disappear because the overshoot falls to zero",
+        "The ripples move into the frequency direction",
+        "The ripples become wider but fainter"
+      ],
+      "answer": 0,
+      "explain": "Truncation ringing comes from the finite number of spatial frequencies sampled. More phase steps keep the first overshoot near 9% of the edge height but compress the ripples against the edge, so they stop being visible as separate lines. Swapping directions, not adding steps, moves the artifact to the other axis.",
+      "ref": "s13-3-5-4"
+    },
+    {
+      "id": "PHY33-015",
+      "kind": "scenario",
+      "topic": "RF interference",
+      "stem": "After an unapproved infusion pump is brought into the scan room, a line of alternating bright and dark dots appears at one position along the frequency axis, running the full length of the phase-encoding direction on every slice. What is the best response?",
+      "options": [
+        "Increase NEX to average out the line",
+        "Swap the phase and frequency directions",
+        "Apply a saturation band over the line",
+        "Remove the device and confirm the door is closed"
+      ],
+      "answer": 3,
+      "explain": "A zipper at a fixed frequency position spanning the phase direction is external RF interference, here from the device; leaks in the Faraday cage, such as an open door, act the same way. Averaging, swapping directions or saturation bands do not remove an external noise source.",
+      "ref": "s13-3-5-3"
+    },
+    {
+      "id": "PHY33-016",
+      "kind": "scenario",
+      "topic": "Dielectric effect",
+      "stem": "A 3 T abdominal MRI of a patient with large-volume ascites shows a broad dark region in the center of the abdomen on several sequences. Which step is most likely to help?",
+      "options": [
+        "Place a dielectric pad or rescan at 1.5 T",
+        "Increase the receiver bandwidth",
+        "Add phase oversampling",
+        "Turn on flow compensation"
+      ],
+      "answer": 0,
+      "explain": "At 3 T the RF wavelength in tissue is about 26 cm, close to the body width, so standing-wave interference leaves central shading, worse with ascites. Dielectric pads, 1.5 T or parallel transmission correct the B1 field; bandwidth, oversampling and flow compensation address other artifacts.",
+      "ref": "s13-3-5-3"
+    },
+    {
+      "id": "PHY33-017",
+      "kind": "scenario",
+      "topic": "k-space spike",
+      "stem": "Fine diagonal stripes cover an entire T1-weighted image of the thigh, crossing anatomy and background alike. The same stripes appear on the next sequence. What is the most likely cause?",
+      "options": [
+        "Patient motion during the scan",
+        "Aliasing from tissue outside the FOV",
+        "A spike of bad data in k-space, for example from a loose coil connection",
+        "Gibbs ringing at fat–muscle interfaces"
+      ],
+      "answer": 2,
+      "explain": "A single corrupted k-space point adds one spatial frequency to every pixel, producing a herringbone of parallel stripes across the whole image; static discharge or a poorly seated coil connector are typical causes. Motion and aliasing make anatomic copies, and Gibbs ringing follows edges.",
+      "ref": "s13-3-5-2"
+    },
+    {
+      "id": "PHY33-018",
+      "kind": "scenario",
+      "topic": "Aliasing",
+      "stem": "On an axial T2-weighted abdominal image with the phase direction right–left, the patient's arms appear superimposed on the opposite flanks. Which change corrects this?",
+      "options": [
+        "Increase the phase FOV or add phase oversampling",
+        "Increase NEX",
+        "Increase the receiver bandwidth",
+        "Shorten the TE"
+      ],
+      "answer": 0,
+      "explain": "The arms lie outside the phase FOV and are encoded with phases that repeat those inside it, so they wrap to the opposite side. Covering them in the phase direction (larger FOV or oversampling), saturating them or swapping directions fixes it; NEX, bandwidth and TE do not.",
+      "ref": "s13-3-5-4"
+    },
+    {
+      "id": "PHY33-019",
+      "kind": "pitfall",
+      "topic": "Parallel imaging artifacts",
+      "stem": "A SENSE-accelerated (R = 3) axial liver acquisition uses a phase FOV smaller than the patient's abdomen. Where does the resulting artifact most likely appear?",
+      "options": [
+        "Only at the edge of the image opposite the excluded tissue",
+        "As a zipper along the frequency direction",
+        "As stripes across the whole image",
+        "Superimposed near the middle of the image"
+      ],
+      "answer": 3,
+      "explain": "With parallel imaging, tissue outside a too-small FOV cannot be unfolded correctly and lands toward the center of the image ('hot lips'), unlike ordinary wrap at the edge. Enlarging the phase FOV or lowering R is the fix.",
+      "ref": "s13-3-5-6"
+    },
+    {
+      "id": "PHY33-020",
+      "kind": "scenario",
+      "topic": "Flow artifacts",
+      "stem": "A sagittal knee image shows a row of rounded densities from the popliteal artery crossing the posterior horn of the lateral meniscus. Which adjustment best clears the meniscus?",
+      "options": [
+        "Increase the receiver bandwidth",
+        "Swap the phase- and frequency-encoding directions",
+        "Increase the frequency matrix",
+        "Change to a gradient-echo sequence"
+      ],
+      "answer": 1,
+      "explain": "Pulsatile flow ghosts lie along the phase-encoding direction, so swapping directions moves them off the meniscus; a saturation band over the vessel or flow compensation also helps. Bandwidth and frequency matrix do not affect phase-direction ghosts, and gradient echo does not remove them.",
+      "ref": "s13-3-5-7"
+    },
+    {
+      "id": "PHY33-021",
+      "kind": "concept",
+      "topic": "EPI artifacts",
+      "stem": "Which description fits the N/2 (Nyquist) ghost?",
+      "options": [
+        "A faint copy of the image shifted by half the FOV in the phase-encoding direction",
+        "A bright dot at the center of the image",
+        "A black line at every fat–water interface",
+        "Bands of signal loss spaced at 1/TR in frequency"
+      ],
+      "answer": 0,
+      "explain": "EPI reads alternate k-space lines in opposite directions; mismatch between odd and even echoes (eddy currents, timing) produces a ghost displaced by half the FOV along the phase axis. A central dot is a DC offset, the black line is opposed-phase cancellation, and 1/TR bands are balanced SSFP banding.",
+      "ref": "s13-3-5-5"
+    },
+    {
+      "id": "PHY33-022",
+      "kind": "concept",
+      "topic": "Field strength",
+      "stem": "A protocol is moved unchanged from 1.5 T to 3 T. Which change is expected?",
+      "options": [
+        "The fat–water shift in pixels halves",
+        "SNR quadruples",
+        "T1 values shorten, so T1 contrast improves",
+        "SAR is about four times higher"
+      ],
+      "answer": 3,
+      "explain": "SAR scales with B0 squared, so it rises about fourfold. SNR rises at most about twofold, the fat–water frequency difference and its shift in pixels double at the same bandwidth, and T1 lengthens at 3 T.",
+      "ref": "s13-3-2-4"
+    },
+    {
+      "id": "PHY33-023",
+      "kind": "concept",
+      "topic": "Blood products",
+      "stem": "A brain hematoma is bright on T1-weighted and dark on T2-weighted images at 1.5 T. Which product and stage best fit?",
+      "options": [
+        "Intracellular methemoglobin, early subacute",
+        "Deoxyhemoglobin, acute",
+        "Extracellular methemoglobin, late subacute",
+        "Hemosiderin, chronic"
+      ],
+      "answer": 0,
+      "explain": "Methemoglobin shortens T1 (bright), and while it is still inside intact red cells the compartmentalized susceptibility shortens T2 (dark). Deoxyhemoglobin is not T1 bright, extracellular methemoglobin is bright on both, and hemosiderin is dark on both.",
+      "ref": "s13-3-4-3"
+    },
+    {
+      "id": "PHY33-024",
+      "kind": "concept",
+      "topic": "Contrast media",
+      "stem": "Why can concentrated gadolinium layering in the bladder, or the first pass of a bolus through the brain, appear dark rather than bright?",
+      "options": [
+        "Gadolinium has no effect on T1 at high concentration",
+        "Gadolinium chelates contain no protons",
+        "At high concentration T2* shortening outweighs T1 shortening",
+        "High concentration causes chemical shift misregistration"
+      ],
+      "answer": 2,
+      "explain": "Gadolinium shortens both T1 and T2/T2*. At clinical tissue concentrations the T1 effect dominates (bright on T1-weighted images); at high local concentration T2* loss dominates, the basis of dynamic susceptibility perfusion. Gadolinium itself is not imaged, and it does not produce chemical shift misregistration.",
+      "ref": "s13-3-4-4"
+    }
+  ]
+}

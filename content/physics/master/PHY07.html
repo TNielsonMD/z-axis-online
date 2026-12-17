@@ -1,0 +1,222 @@
+<section><h2 id="s5-4">5.4 Image Representations</h2>
+<p>A digital image is a grid of numbers, and most of what you do at the workstation is arithmetic on that grid: choosing which numbers become which grays, reslicing it, filtering it, subtracting one grid from another, or rebuilding it from projections. This chapter covers storage and sampling, 3D and 4D displays, and the processing between detector and eye. The exam asks cause and effect.</p>
+
+<section><h3 id="s5-4-1">5.4.1 Pixels, Bytes, FOV and the Image Matrix</h3>
+<p>A <strong>pixel</strong> is one cell of a 2D image; a <strong>voxel</strong> is the patient volume it represents, with slice thickness as its depth. The <strong>matrix</strong> is the number of rows and columns; the <strong>field of view (FOV)</strong> is the width it covers. They are tied by <strong>pixel size = FOV ÷ matrix</strong>. A CT at a 36 cm FOV on a 512 matrix has 0.70 mm pixels; reconstructing the same raw data at 18 cm halves them to 0.35 mm. A smaller pixel helps only if focal spot, detector blur and kernel allow the finer detail.</p>
+<p>Each pixel stores a number with a fixed <strong>bit depth</strong>: n bits give 2<sup>n</sup> values, and 8 bits make a <strong>byte</strong>. CT uses 12 bits (4,096 values, −1024 to +3071 HU). Images are normally stored in 2 bytes per pixel even when only 10–14 bits carry information; DICOM records both bits allocated and bits stored (<a class="xref" href="#ref-5">5</a>). File size = rows × columns × bytes per pixel × number of images (<a class="xref" href="#x-phy07-t1">Table 7.1</a>); compression is covered in Chapter 8.</p>
+<figure class="tbl" id="x-phy07-t1"><figcaption><b class="cap-label">Table 7.1.</b> <span class="cap-title">Typical matrix sizes and uncompressed storage</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Image</th><th>Matrix</th><th>Bytes/pixel</th><th>Size</th></tr></thead>
+<tbody>
+<tr><td>Nuclear medicine frame</td><td>128 × 128</td><td>2</td><td>32 kB</td></tr>
+<tr><td>MRI slice</td><td>256 × 256</td><td>2</td><td>128 kB</td></tr>
+<tr><td>CT slice</td><td>512 × 512</td><td>2</td><td>0.5 MB (600 slices ≈ 300 MB)</td></tr>
+<tr><td>Color ultrasound frame (RGB)</td><td>640 × 480</td><td>3</td><td>0.9 MB</td></tr>
+<tr><td>Digital radiograph, ≈0.14 mm pixels</td><td>≈3,000 × 3,000</td><td>2</td><td>≈18 MB</td></tr>
+<tr><td>Digital mammogram, 70 µm pixels</td><td>≈4,000 × 3,300</td><td>2</td><td>≈26 MB</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Rounded; radiography and mammography matrices vary by detector.</p></div>
+</figure>
+<p>Doubling the matrix at a fixed FOV also halves the pixel size, but quadruples the pixel count and file size.</p>
+</section>
+
+<section><h3 id="s5-4-2">5.4.2 Grayscale and Color Images</h3>
+<p>A grayscale image stores one physically meaningful number per pixel (HU, signal, counts). A color image stores three, usually red, green and blue at 8 bits each (24 bits, about 16.7 million colors, three times the storage of an 8-bit gray frame). True color appears in ultrasound Doppler screens and screen captures; far more common is <strong>pseudocolor</strong>, a single gray value mapped through a color table (PET, perfusion maps). Pseudocolor adds no information; it changes only how differences are perceived (<a class="xref" href="#s5-4-9-1">5.4.9.1</a>).</p>
+</section>
+
+<section><h3 id="s5-4-3">5.4.3 Spatial Frequency and Frequency Space</h3>
+<p>Any image is a sum of sine patterns of different spatial frequencies; the Fourier transform converts between this <strong>frequency space</strong> and pixel space without loss (Chapter 6). Low frequencies carry large structures; high frequencies carry edges, fine detail and much of the noise. The two spaces swap roles: pixel size sets the highest frequency the image holds (the Nyquist limit, below) and the FOV sets the frequency spacing (1/FOV); in MRI, k-space extent therefore sets resolution and line spacing sets the FOV (Chapter 31). Filtering is easiest to understand here (<a class="xref" href="#s5-5-5">5.5.5</a>).</p>
+
+<h4 id="s5-4-3-1">5.4.3.1 Aliasing (Temporal, Spatial, Bit-Depth)</h4>
+<p>Sampling records a signal only at discrete points. If the signal changes faster than the samples can follow, they describe a slower, false signal, an <strong>alias</strong>. Frequencies above the Nyquist limit fold back below it: for f between f<sub>N</sub> and 2f<sub>N</sub>, alias = 2f<sub>N</sub> − f (<a class="xref" href="#x-phy07-d1">Figure 7.1</a>).</p>
+<figure class="fig" id="x-phy07-d1"><img src="/physics/img/PHY07-d1.svg" width="860" height="420" alt="A fine sine pattern sampled once per pixel, with the samples tracing a slower false wave, and a frequency axis showing 0.8 folding about the Nyquist frequency 0.5 to 0.2"><figcaption><b class="cap-label">Figure 7.1.</b> <span class="cap-p"><strong>Aliasing.</strong> A: a pattern of 0.8 cycles per pixel, sampled once per pixel, gives samples that fit a 0.2 cycle-per-pixel wave, which is what is recorded. B: the false frequency is the true one reflected about f<sub>N</sub>.</span></figcaption></figure>
+<p><strong>Spatial aliasing</strong> appears as moiré, coarse false stripes from fine periodic objects. The classic case is a stationary grid whose line frequency is near or above the detector's Nyquist frequency; vendors use very high-frequency grids plus grid-line suppression software, which fails if the grid is not the one it expects (<a class="xref" href="#x-phy07-p1">Figure 7.2</a>) (<a class="xref" href="#ref-2">2</a>). Detectors with little blur, such as direct-conversion selenium, are more prone to aliasing, because blur before sampling acts as an anti-aliasing filter. MRI wrap-around is the same phenomenon (Chapter 33).</p>
+<figure class="fig" id="x-phy07-p1"><img src="/api/img?k=phys/PHY07-p1.webp" width="1000" height="495" alt="Portable chest radiograph with a magnified inset of the left upper zone showing fine vertical grid lines across the lung"><figcaption><b class="cap-label">Figure 7.2.</b> <span class="cap-p"><strong>Grid lines not removed.</strong> The grid's line frequency did not match the suppression algorithm, so lines persist (inset). <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 17.</span></span></figcaption></figure>
+<p><strong>Temporal aliasing</strong> is the film wagon wheel turning backward: Doppler shifts above half the pulse repetition frequency (Chapter 27), and phase-contrast MRI velocities above the VENC, wrap to wrong values. <strong>Bit-depth aliasing</strong> (quantization, contouring) occurs when too few gray levels exist: squeezing 12-bit CT into 8 bits would make each step 4,096/256 = 16 HU, so an 80 HU brain window would show five bands. Data are therefore stored and processed at full depth.</p>
+
+<h4 id="s5-4-3-2">5.4.3.2 Nyquist Limit</h4>
+<p>Recording a frequency takes at least two samples per cycle, so the highest representable frequency for pixel pitch Δ is f<sub>N</sub> = 1/(2Δ) (<a class="xref" href="#ref-4">4</a>). A 100 µm pixel gives 5 lp/mm; a 70 µm mammography pixel about 7.1 lp/mm; the 0.70 mm CT pixel above, about 0.7 lp/mm. The same rule applies in time.</p>
+<p class="callout"><strong>Exam point.</strong> Pixel size = FOV/matrix, and f<sub>N</sub> = 1/(2 × pixel size). Detail above it is not just lost; it reappears as a false coarser pattern. Remedies: smaller pixels or blur before sampling.</p>
+</section>
+
+<section><h3 id="s5-4-4">5.4.4 Axial, Multi-planar, and Curvilinear Reconstructions</h3>
+<p><strong>Multiplanar reformation (MPR)</strong> resamples a CT or 3D MR volume in any flat plane by interpolation. With <strong>isotropic</strong> voxels (for example 0.6 mm cubes) coronal and sagittal images are as sharp as axials; thick slices give stair-step edges. <strong>Curved planar reformation (CPR)</strong> follows a vessel, duct or mandible and lays it flat. If its centerline strays off the lumen the vessel looks narrowed (pseudostenosis), so CPRs are checked against cross-sections.</p>
+</section>
+
+<section><h3 id="s5-4-5">5.4.5 Maximum and Minimum Intensity Projections</h3>
+<p>A projection casts parallel rays through a volume or slab and keeps one value per ray: the brightest voxel for a <strong>maximum intensity projection (MIP)</strong>, the darkest for a <strong>minimum intensity projection (MinIP)</strong>, the mean for an average projection (which looks like a thick slice). MIP is standard for CT and MR angiography and for nodule search on thin chest slabs. Its weaknesses follow from the rule:</p>
+<ul>
+<li>No depth: you cannot tell which vessel is in front.</li>
+<li>Brighter structures win: bone hides vessels, and calcified plaque or a stent can mask the lumen and its stenosis.</li>
+<li>Faint small vessels vanish, because the maximum of background noise along a long ray is itself bright.</li>
+<li>Subtraction misregistration and a vessel lying outside the acquired volume can mimic stenosis or occlusion; Primrose and colleagues show both and stress review of source images (<a class="xref" href="#ref-3">3</a>).</li>
+</ul>
+<p>MinIP shows airways, emphysema and air trapping. MR cholangiopancreatography uses MIP, because there fluid is bright.</p>
+</section>
+
+<section><h3 id="s5-4-6">5.4.6 Surface and Volume Rendering</h3>
+<p><strong>Surface rendering</strong> thresholds the volume and draws the boundary as a lit opaque surface. It discards everything inside and depends on the threshold: raise it and a thin vessel looks interrupted; lower it and a narrowing disappears. <strong>Volume rendering</strong> uses every voxel: a transfer function gives each value a color and opacity, and rays accumulate light through the semitransparent volume, showing vessels, bone and soft tissue together with depth cues. Appearance depends on the preset, so neither method is used for measurement; both serve orientation and communication.</p>
+</section>
+
+<section><h3 id="s5-4-7">5.4.7 Multi-Modal Imaging</h3>
+<p>PET/CT, SPECT/CT, PET/MR and MR–ultrasound fusion combine function with anatomy. Combining requires <strong>registration</strong>: <strong>rigid</strong> (translation and rotation) suffices for the head; the torso needs <strong>deformable</strong> registration, which can distort small structures. Even on hybrid scanners, breathing differs between fast CT and slow PET, misplacing lesions near the diaphragm and corrupting attenuation correction (Chapter 37).</p>
+</section>
+
+<section><h3 id="s5-4-8">5.4.8 Time-Resolved Imaging</h3>
+<p>Dynamic (4D) imaging repeats acquisitions to follow change: DSA runs, CT and MR perfusion, dynamic contrast-enhanced MRI, cardiac cine, time-resolved angiography, renography, 4D flow. The trade-off is temporal against spatial resolution and noise (and dose in CT): each frame must be fast enough to capture the event, sampling at least twice per cycle of the fastest change, and faster frames have fewer photons, views or k-space lines.</p>
+<p>Time-resolved MR angiography bends this trade-off with <strong>view sharing</strong> (vendor names include TRICKS and TWIST). The k-space center, which sets contrast, is sampled at every time point; the periphery, which sets edge detail, is sampled partly each time and shared between neighboring frames. Frames appear every few seconds, but their spatial resolution is lower than a single high-resolution acquisition (<a class="xref" href="#ref-3">3</a>), and the <strong>frame interval</strong> is shorter than the <strong>temporal footprint</strong>, the span of data that built each frame. View sharing raises the displayed frame rate, not the true temporal resolution.</p>
+</section>
+
+<section><h3 id="s5-4-9">5.4.9 Quantitative Imaging and Physical Data</h3>
+<p>In quantitative imaging the pixel value is a measurement: HU, SUV (Chapter 38), ADC (mm²/s), T1 and T2 maps (ms), fat fraction (%), stiffness (kPa), velocity (cm/s), perfusion. Such values are only as good as calibration and cross-scanner reproducibility (Chapter 6).</p>
+
+<h4 id="s5-4-9-1">5.4.9.1 Overlays, Color Maps, and Vectors</h4>
+<p><strong>Overlays</strong> (annotations, ROIs, CAD marks, fused images) sit on top of the image and must not alter stored pixels; burned-in text is a known problem when images are shared. <strong>Color maps</strong> must be read against their color bar and limits. The eye sees hue changes as edges, so rainbow scales create false boundaries where values change smoothly; perceptually uniform scales avoid this. Conventions: color Doppler red toward and blue away from the transducer (per the color bar); diffusion tensor maps red left–right, green anterior–posterior, blue superior–inferior. <strong>Vectors</strong> (4D flow arrows and streamlines, DTI tracts) are model outputs whose appearance depends on seeds and thresholds.</p>
+</section>
+</section>
+
+<section><h2 id="s5-5">5.5 Image Processing</h2>
+<p>Some processing is invisible and mandatory (detector correction), some is built into the product (radiography contrast and edge processing, which largely determines how the image looks (<a class="xref" href="#ref-1">1</a>)), and some you choose (window, filter, reformat).</p>
+
+<section><h3 id="s5-5-1">5.5.1 Non-Uniformity and Defect Correction</h3>
+<p>Each flat-panel element has its own dark signal (offset) and sensitivity (gain), and some elements or lines are dead. <strong>Flat-field correction</strong> fixes this pixel by pixel: <strong>corrected = (raw − offset) ÷ (gain map − offset)</strong>, rescaled. Offset images are taken without x-rays, often between exposures; the gain map comes from uniform exposures at calibration. <strong>Defect correction</strong> replaces pixels on the bad-pixel map by interpolating from neighbors. CT air calibrations play the same role (a drifting channel makes a ring, Chapter 24), as do gamma camera uniformity maps (Chapter 36).</p>
+<p>Calibration fixes only what was true when it was made. Anything in the beam during gain calibration (a pillow edge, lead debris near the collimator) is built into the correction and appears afterward as an inverse, lucent copy. A skipped offset calibration can imprint residual signal from the previous exposure as an inverted ghost (<a class="xref" href="#x-phy07-p2">Figure 7.3</a>), and exposures far above the calibration range leave striping in raw-beam areas (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy07-p2"><img src="/api/img?k=phys/PHY07-p2.webp" width="679" height="549" alt="Portable abdominal radiograph with a faint inverted outline of a different abdomen and an inverted side marker superimposed"><figcaption><b class="cap-label">Figure 7.3.</b> <span class="cap-p"><strong>Failed offset correction.</strong> Offset calibration was bypassed after a battery change, so an abdomen outline and laterality marker from an earlier exposure appear as an inverse ghost, a potential side error. Recalibration removed it. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 12.</span></span></figcaption></figure>
+<p>Artifacts that move with the detector, especially inverted copies of objects, point to gain or offset calibration problems: clean the beam path and recalibrate.</p>
+</section>
+
+<section><h3 id="s5-5-2">5.5.2 Image Subtraction and Noise</h3>
+<p>Subtraction removes what two images share. In <strong>digital subtraction angiography (DSA)</strong> a precontrast mask is subtracted from each contrast frame. Because transmission is multiplicative (I = I<sub>0</sub>e<sup>−μx</sup>), images are log-transformed first; overlying tissue then adds a constant that cancels, and the remainder is proportional to iodine thickness. Dual-energy radiography and contrast-enhanced MRI also subtract.</p>
+<p>The cost is noise. Independent noise adds in quadrature, so two frames of noise σ give √2σ, 41% more (Chapter 6). Subtraction still wins because it removes structured background (anatomic noise) that hides faint vessels more than quantum noise does. Averaging four mask frames cuts the penalty to σ√(1 + 1/4) ≈ 1.12σ. The other cost is <strong>misregistration</strong>: motion leaves bright–dark edge pairs, fixed in DSA by pixel shifting or remasking. In MR angiography Dixon water–fat separation can replace subtraction, at the risk of fat–water swaps (<a class="xref" href="#ref-3">3</a>).</p>
+</section>
+
+<section><h3 id="s5-5-3">5.5.3 Segmentation and the Region-of-Interest</h3>
+<p><strong>Segmentation</strong> identifies the pixels belonging to a structure, by thresholding, region growing from a seed, edge detection, atlas fitting or, now mostly, deep learning. A <strong>region of interest (ROI)</strong> yields a mean (an adrenal nodule's HU), a standard deviation (noise plus real heterogeneity), an area and, across slices, a volume. Keep ROIs inside the structure to avoid partial-volume bias, and large enough for a precise mean (uncertainty falls with the square root of pixel number).</p>
+
+<h4 id="s5-5-3-1">5.5.3.1 Automated, Semi-automated and Manual</h4>
+<p>Manual outlining is flexible but slow and reader-dependent; semi-automated tools improve reproducibility with a human check; fully automated methods are fastest and repeatable but can fail silently on unusual anatomy or a new scanner, so their output is reviewed.</p>
+</section>
+
+<section><h3 id="s5-5-4">5.5.4 Look-up Tables (LUT)</h3>
+<p>A <strong>look-up table</strong> maps each stored value to an output value. DICOM chains three (<a class="xref" href="#ref-5">5</a>): a <strong>modality LUT</strong> (for CT, HU = stored value × rescale slope + rescale intercept, usually −1024), a <strong>value-of-interest (VOI) LUT</strong> (window and level or a curve) and a <strong>presentation LUT</strong> for a display calibrated to the grayscale standard display function (Chapter 8). LUTs change only display; stored data are untouched.</p>
+
+<h4 id="s5-5-4-1">5.5.4.1 Window and Level</h4>
+<p>The <strong>level (L)</strong> is the value shown as mid-gray; the <strong>width (W)</strong> is the range spread from black to white. Values below L − W/2 are black, above L + W/2 white, linear in between (<a class="xref" href="#x-phy07-d2">Figure 7.4</a>).</p>
+<figure class="fig" id="x-phy07-d2"><img src="/physics/img/PHY07-d2.svg" width="820" height="450" alt="Graph of displayed gray level against CT number for lung, soft tissue and brain windows, each a ramp from black to white whose slope increases as the window narrows"><figcaption><b class="cap-label">Figure 7.4.</b> <span class="cap-p"><strong>Window and level as a look-up table.</strong> The narrow brain window is a steep ramp (high display contrast); the wide lung window is shallow, showing air to soft tissue at once with compressed soft-tissue contrast.</span></figcaption></figure>
+<p>Work the numbers. A brain window (W 80, L 40) spreads 256 display levels over 0–80 HU, about 3 levels per HU, so a 6 HU infarct difference spans about 19 levels and is visible. A lung window (W 1500, L −600, −1350 to +150 HU) gives about 6 HU per level, so the same difference is one level and invisible. A soft-tissue window (W 400, L 40) shows −160 to +240 HU.</p>
+<ul>
+<li>Narrower window: more display contrast, more conspicuous noise, more values clipped to black or white.</li>
+<li>Wider window: more tissues visible, lower contrast, quieter-looking noise.</li>
+<li>Higher level: darker image; lower level: brighter.</li>
+</ul>
+<p>Windowing cannot change the contrast-to-noise ratio of the data (Chapter 6); if CNR is too low, only acquisition or reconstruction can fix it.</p>
+<p class="callout"><strong>Exam point.</strong> Width sets contrast (narrow = high), level sets brightness (higher = darker); displayed range = L ± W/2. A 2 HU window makes nearly every pixel black or white: widen it.</p>
+
+<h4 id="s5-5-4-2">5.5.4.2 Nonlinear Tables and Characteristic Curves</h4>
+<p>Film responded along an S-shaped <strong>characteristic (H&amp;D) curve</strong>: steep middle, compressed toe and shoulder. Digital radiography applies a similar sigmoid VOI LUT to give a film-like look with contrast concentrated on the anatomy.</p>
+
+<h4 id="s5-5-4-3">5.5.4.3 Histogram and Equalization</h4>
+<p>A <strong>histogram</strong> counts pixels at each value; a chest CT shows peaks near −1000 to −850 HU (air and lung), −100 HU (fat) and +40 HU (soft tissue). <strong>Histogram equalization</strong> remaps values so that each display level holds about equal numbers of pixels: crowded ranges gain contrast, sparse ones lose it. It uses the display fully but distorts value–brightness relationships and can exaggerate noise; local (adaptive) versions resemble the dynamic-range compression used to show skin line and dense tissue together.</p>
+
+<h4 id="s5-5-4-3-1">5.5.4.3.1 Value of Interest</h4>
+<p>Raw radiograph values vary with technique, patient and collimation. The system analyzes the histogram to find the <strong>values of interest</strong>: it detects collimation, excludes raw beam and metal, and maps the anatomy's range to standard brightness and contrast. The exposure index is calculated from the same region (<a class="xref" href="#ref-10">10</a>). The image looks "correct" over a wide dose range, so overexposure is not seen as a dark image, which is how dose creep happens. When the analysis fails, a well-exposed image can look wrong (<a class="xref" href="#x-phy07-p3">Figure 7.5</a>); reshuttering and reprocessing fix it without a repeat exposure (<a class="xref" href="#ref-2">2</a>).</p>
+<figure class="fig" id="x-phy07-p3"><img src="/api/img?k=phys/PHY07-p3.webp" width="934" height="629" alt="Two versions of the same sunrise patella radiograph: the upper one gray and washed out with a large raw-beam area, the lower one with a black background and good bone contrast after reprocessing"><figcaption><b class="cap-label">Figure 7.5.</b> <span class="cap-p"><strong>Values-of-interest failure.</strong> Top: raw beam was included in the analysis, so the patellae look underpenetrated despite generous exposure. Bottom: the same data reprocessed after shuttering to the dashed region. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 14.</span></span></figcaption></figure>
+
+<h4 id="s5-5-4-3-2">5.5.4.3.2 Anatomical</h4>
+<p>The body part and view chosen select the expected histogram, LUT and frequency processing; even PA and lateral chests need different settings (<a class="xref" href="#ref-1">1</a>). The wrong menu, or settings tuned for a wide field used on a tight cone, can clip detail; Walz-Flannigan and colleagues lost cement and cortical detail on knee views until the equalization settings were changed (<a class="xref" href="#ref-2">2</a>).</p>
+</section>
+
+<section><h3 id="s5-5-5">5.5.5 Frequency Processing</h3>
+<p>A filter changes the strength of spatial frequencies. In pixel space it is a small <strong>kernel</strong> of weights convolved with the image; in frequency space it multiplies each frequency by a gain. <strong>Low-pass</strong> filters smooth; <strong>high-pass</strong> filters sharpen and, in the extreme, leave only edges. Radiography uses multiscale processing (adjusting several frequency bands separately); CT kernels apply the same idea during reconstruction (Chapter 22).</p>
+
+<h4 id="s5-5-5-1">5.5.5.1 Edge Enhancement</h4>
+<p>Edge enhancement boosts the frequencies that define borders, making trabeculae, lines and tubes more conspicuous. It cannot recover detail the detector never recorded (<a class="xref" href="#ref-1">1</a>), and it always amplifies high-frequency noise.</p>
+
+<h4 id="s5-5-5-1-1">5.5.5.1.1 Un-sharp Masking</h4>
+<p>Blur a copy with a large kernel (the <strong>mask</strong>), subtract it from the original to isolate detail, and add it back with weight k: <strong>enhanced = original + k × (original − blurred)</strong>. k sets strength; kernel size sets which frequencies are boosted. Every edge overshoots on the bright side and undershoots on the dark side (<a class="xref" href="#x-phy07-d3">Figure 7.6</a>). Strong settings create a <strong>halo</strong> (rebound) artifact, a dark band beside dense objects that can mimic loosening around a prosthesis (<a class="xref" href="#x-phy07-p4">Figure 7.7</a>).</p>
+<figure class="fig" id="x-phy07-d3"><img src="/physics/img/PHY07-d3.svg" width="860" height="420" alt="Line profiles across an edge: the original and a blurred mask on the left; on the right the enhanced profile overshoots above and undershoots below the edge and a small detail is amplified"><figcaption><b class="cap-label">Figure 7.6.</b> <span class="cap-p"><strong>Unsharp masking.</strong> A: original edge and small detail (blue) with the blurred mask (amber). B: adding back the difference sharpens the edge and boosts the detail but adds overshoot and a dark undershoot.</span></figcaption></figure>
+<figure class="fig" id="x-phy07-p4"><img src="/api/img?k=phys/PHY07-p4.webp" width="1000" height="455" alt="Two frontal knee radiographs with a total knee arthroplasty; the left inset shows a thin false lucency along the metal-bone interface which is absent on the right after reprocessing"><figcaption><b class="cap-label">Figure 7.7.</b> <span class="cap-p"><strong>Edge-enhancement halo.</strong> Left: excessive edge enhancement creates a false lucency under the tibial component (arrow) and a serrated implant edge. Right: same raw data reprocessed; the lucency is gone, the serrated edge persists. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 16.</span></span></figcaption></figure>
+<p class="callout"><strong>Exam point.</strong> Unsharp masking sharpens edges and boosts noise; its undershoot forms dark halos that mimic lucency, such as prosthesis loosening. Reprocess the raw data rather than repeat the exposure.</p>
+
+<h4 id="s5-5-5-2">5.5.5.2 Smoothing</h4>
+<p>Smoothing averages neighbors. For uncorrelated noise a 3 × 3 mean filter averages 9 pixels and cuts noise by √9 = 3 (a 5 × 5 filter, by 5), at the cost of blur. A <strong>median filter</strong> removes isolated bad pixels and speckle while preserving edges better. Smoothing suits large low-contrast lesions, which are low-frequency objects: noise falls, their contrast does not, and detectability improves. It would erase a microcalcification.</p>
+</section>
+
+<section><h3 id="s5-5-6">5.5.6 Digital Magnification (Zoom)</h3>
+<p>Zoom enlarges the display by <strong>interpolating</strong> new pixels: nearest-neighbor looks blocky; bilinear and bicubic look smoother. None adds information; resolution is fixed at acquisition. Zoom helps the eye (mammograms are reviewed at full resolution and magnified) but enlarges noise grain. By contrast, a <strong>targeted CT reconstruction</strong> at a smaller FOV truly shrinks pixels and can show more detail, up to the detector and kernel limit. MRI zero-filling smooths the look without adding true resolution.</p>
+</section>
+
+<section><h3 id="s5-5-7">5.5.7 Quantitative Analysis</h3>
+<p>Measurements inherit the image's systematic and random errors (Chapter 6).</p>
+
+<h4 id="s5-5-7-1">5.5.7.1 Object Size Measurement</h4>
+<p>Length = pixel count × pixel spacing, so accuracy depends on the spacing in the header. In cross-sectional images caliper error is about a pixel at each end: with 0.7 mm pixels a 5 mm nodule carries about ±1 mm uncertainty. Radiographs are magnified by SID/SOD, and default calibration refers to the detector plane: with SID 100 cm and the object 80 cm from the source, a 40 mm object measures 50 mm unless corrected with a marker.</p>
+<p>Blurred edges move with the window. Measure with the level halfway between object and background (the logic of FWHM); a level near the background makes a bright object look larger. Volume scales with the cube of diameter: a 26% increase in diameter (1.26<sup>3</sup> ≈ 2.0) doubles a sphere's volume, so volumetry detects growth earlier and small caliper errors matter.</p>
+
+<h4 id="s5-5-7-2">5.5.7.2 Shape and Texture</h4>
+<p>Shape (sphericity, spiculation) and texture (statistics of pixel variation) features, in large sets called <strong>radiomics</strong>, quantify what radiologists describe in words. They shift with noise, slice thickness, kernel and reconstruction method, so they reproduce poorly across scanners.</p>
+
+<h4 id="s5-5-7-3">5.5.7.3 Motion and Flow</h4>
+<p>Doppler and phase-contrast MRI measure velocity and flow (aliasing above the Nyquist limit or VENC); speckle tracking and MR tagging measure myocardial strain; perfusion parameters come from time–intensity curves; registration tracks tissue motion and corrects it before subtraction or fusion.</p>
+</section>
+
+<section><h3 id="s5-5-8">5.5.8 Reconstruction</h3>
+<p>CT, SPECT, PET and tomosynthesis measure <strong>projections</strong> (line integrals along many rays and angles) and must compute the cross-section that produced them (<a class="xref" href="#x-phy07-d4">Figure 7.8</a>). CT details are in Chapter 22, emission methods in Chapter 37.</p>
+<figure class="fig" id="x-phy07-d4"><img src="/physics/img/PHY07-d4.svg" width="880" height="330" alt="Four panels: a point object with x-rays producing a spike on the detector; a sinogram with a sine-shaped trace; simple back-projection producing a star of lines through the point; and a ramp-filtered profile with negative side lobes"><figcaption><b class="cap-label">Figure 7.8.</b> <span class="cap-p"><strong>From projections to image.</strong> A: each view gives a profile. B: profiles stacked by angle form the sinogram; an off-center point traces a sine. C: simple back-projection leaves a star and 1/r blur. D: ramp filtering adds negative side lobes that cancel the blur (FBP).</span></figcaption></figure>
+
+<h4 id="s5-5-8-1">5.5.8.1 Simple Back-Projection</h4>
+<p>Each profile value is smeared back along its ray and all views are summed. Structures reinforce where smears cross, but every view deposits signal along the whole ray, so a point becomes a star that merges into blur falling off as 1/r (<a class="xref" href="#ref-4">4</a>). It is not used clinically.</p>
+
+<h4 id="s5-5-8-2">5.5.8.2 Filtered Back-Projection</h4>
+<p><strong>Filtered back-projection (FBP)</strong> first multiplies each projection's frequencies by their magnitude |f| (the <strong>ramp filter</strong>), which gives each spike negative side lobes that cancel the 1/r blur when back-projected. FBP is fast, linear and predictable. Because the ramp amplifies high-frequency noise it is rolled off by a window function, the <strong>kernel</strong>: sharp (bone, lung) kernels keep resolution and noise; soft kernels suppress both. FBP assumes complete, consistent data, so photon starvation, metal and too few views cause streaks.</p>
+
+<h4 id="s5-5-8-3">5.5.8.3 Iterative Reconstruction Methods</h4>
+<p>Iterative reconstruction fits a model. From an initial guess it computes the projections the guess would produce (<strong>forward projection</strong>), compares them with the measured data, back-projects the difference as a correction and repeats. Modeling photon statistics (noisy rays weighted less), geometry and a noise penalty gives lower noise and fewer streaks at the same dose, or similar noise at lower dose. Nuclear medicine adopted statistical methods (MLEM, OSEM) long ago (Chapter 37); CT moved to hybrid and then model-based methods in the 2010s. Because the methods are nonlinear:</p>
+<ul>
+<li>Noise texture shifts to lower frequencies, a blotchy or "plastic" look at high strength.</li>
+<li>Resolution depends on contrast and dose: high-contrast edges stay sharp while low-contrast detail can be smoothed away.</li>
+<li>Noise reduction therefore overstates the gain in low-contrast detectability.</li>
+</ul>
+<p>Since the 2018 curriculum, <strong>deep-learning reconstruction</strong>, a network trained to map low-dose data to high-quality references, has become standard: the first CT products were FDA-cleared in 2019 and most major CT vendors now offer one, with a texture closer to FBP than strong iterative reconstruction (<a class="xref" href="#ref-9">9</a>). Similar methods now accelerate MRI.</p>
+<p class="callout"><strong>Exam point.</strong> Simple back-projection gives 1/r blur; FBP removes it with a ramp filter. Iterative and deep-learning methods cut noise at a given dose but change texture, so lower noise alone does not prove equal low-contrast performance.</p>
+
+<h4 id="s5-5-8-4">5.5.8.4 Sinogram</h4>
+<p>The <strong>sinogram</strong> stores raw projections as an image: one row per angle, one column per detector position. A point at radius r and angle φ projects at s = r cos(θ − φ), a sine whose amplitude is its distance from isocenter. A dead or miscalibrated channel is a vertical line (same position at every angle) and becomes a <strong>ring</strong> in the image; motion breaks the sine traces and causes streaks; metal-artifact reduction often replaces metal traces by interpolation in the sinogram before reconstructing again.</p>
+</section>
+
+<section><h3 id="s5-5-9">5.5.9 CAD, Machine Learning and Deep Learning (AI)</h3>
+<p><strong>CADe</strong> marks possible abnormalities for review; <strong>CADx</strong> characterizes a finding, such as a malignancy likelihood; <strong>CADt</strong> triages studies with suspected urgent findings such as large-vessel occlusion. <strong>Machine learning</strong> learns the rule from labeled examples; <strong>deep learning</strong> uses many-layered (mostly convolutional) networks that learn the features themselves.</p>
+<p>Key concepts: separate <strong>training</strong>, <strong>validation</strong> (tuning) and independent <strong>test</strong> sets; <strong>overfitting</strong> (good on training data, poor on new data); <strong>domain shift</strong> (performance falls at a new site, scanner or population), which calls for local verification and monitoring; and reporting by sensitivity, specificity, false marks per image and ROC area (Chapter 8). Readers may over-trust tools (automation bias). Mammography CAD is the cautionary tale: a US registry study of more than 600,000 screening mammograms found no gain in accuracy (<a class="xref" href="#ref-8">8</a>).</p>
+<p>Regulation has changed since 2018. In 2020 the FDA moved CADe for mammography, breast ultrasound, radiograph lung nodules and dental caries from class III to class II, as medical image analyzers under 21 CFR 892.2070 (<a class="xref" href="#ref-6">6</a>). The FDA's list of AI-enabled devices passed 1,600 in 2026, about three-quarters of them radiology tools, each cleared for a specific intended use (<a class="xref" href="#ref-7">7</a>).</p>
+</section>
+</section>
+
+<section><h2 id="phy07-key">Key Points</h2>
+<ul>
+<li>Pixel size = FOV/matrix; n bits give 2<sup>n</sup> levels; a 512 × 512 CT slice at 2 bytes is 0.5 MB.</li>
+<li>f<sub>N</sub> = 1/(2Δ): 100 µm pixels give 5 lp/mm; higher frequencies alias to 2f<sub>N</sub> − f. Too few bits causes contouring.</li>
+<li>MPR needs thin, ideally isotropic voxels; MIP keeps the brightest voxel (no depth; calcium masks lumen); MinIP shows airways and air trapping.</li>
+<li>Surface rendering depends on a threshold, volume rendering on a transfer function; neither is for measurement.</li>
+<li>View sharing shortens the frame interval, not the temporal footprint.</li>
+<li>Objects in the beam during gain calibration reappear as inverse images; skipped offset calibration leaves inverted ghosts.</li>
+<li>Subtraction removes shared anatomy but raises noise by √2; averaging masks reduces the penalty.</li>
+<li>Width sets contrast, level sets brightness; range = L ± W/2; windowing cannot change CNR.</li>
+<li>Including raw beam in the values of interest washes out a radiograph; reprocess, do not repeat.</li>
+<li>Unsharp masking = original + k(original − blurred): sharper edges, more noise, dark halos.</li>
+<li>A 3 × 3 mean filter lowers white noise threefold; zoom adds no resolution.</li>
+<li>Radiographic sizes are magnified by SID/SOD; a 26% diameter increase doubles volume.</li>
+<li>FBP uses a ramp filter; iterative and deep-learning reconstruction cut noise but change texture; a dead channel is a sinogram line and an image ring.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy07-refs">References</h2><ol>
+<li id="ref-1">Körner M, Weber CH, Wirth S, Pfeifer KJ, Reiser MF, Treitl M. Advances in digital radiography: physical principles and system overview. RadioGraphics 2007;27(3):675–686. doi:10.1148/rg.273065075</li>
+<li id="ref-2">Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li id="ref-3">Primrose CW, Hecht EM, Roditi G, et al. MR angiography series: fundamentals of contrast-enhanced MR angiography. RadioGraphics 2021;41:E138–E139 (online presentation). doi:10.1148/rg.2021200215</li>
+<li id="ref-4">Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012.</li>
+<li id="ref-5">National Electrical Manufacturers Association. DICOM PS3.3, Information Object Definitions: Image Pixel Module (C.7.6.3), Modality LUT and VOI LUT Modules (C.11.1, C.11.2). https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.html</li>
+<li id="ref-6">U.S. Food and Drug Administration. Radiology devices; reclassification of medical image analyzers (final order). Federal Register 2020;85(14):3545–3548 (22 January 2020); 21 CFR 892.2070. https://www.govinfo.gov/content/pkg/FR-2020-01-22/html/2020-00494.htm</li>
+<li id="ref-7">U.S. Food and Drug Administration. Artificial Intelligence-Enabled Medical Devices (list, updated 2026). https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices</li>
+<li id="ref-8">Lehman CD, Wellman RD, Buist DSM, Kerlikowske K, Tosteson ANA, Miglioretti DL. Diagnostic accuracy of digital screening mammography with and without computer-aided detection. JAMA Intern Med 2015;175(11):1828–1837. doi:10.1001/jamainternmed.2015.5231</li>
+<li id="ref-9">Canon Medical Systems USA. Canon Medical receives FDA clearance for AiCE deep learning reconstruction (press release, 18 June 2019). https://us.medical.canon/news/press-releases/2019/06/18/3187</li>
+<li id="ref-10">Shepard SJ, Wang J, Flynn M, et al. An exposure indicator for digital radiography: AAPM Task Group 116 (executive summary). Med Phys 2009;36(7):2898–2914. https://pmc.ncbi.nlm.nih.gov/articles/PMC3908678</li>
+</ol></section>

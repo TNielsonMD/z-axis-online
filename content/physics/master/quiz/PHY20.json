@@ -1,0 +1,365 @@
+{
+  "slot": "PHY20",
+  "questions": [
+    {
+      "id": "PHY20-001",
+      "kind": "calculation",
+      "topic": "Pulsed Fluoroscopy",
+      "stem": "A fluoroscopist working at 30 pulses/s sees a displayed air kerma rate of 24 mGy/min. She switches to 7.5 pulses/s, and the system keeps the dose per pulse unchanged. What displayed rate should she now expect?",
+      "options": [
+        "6 mGy/min",
+        "12 mGy/min",
+        "18 mGy/min",
+        "24 mGy/min"
+      ],
+      "answer": 0,
+      "explain": "Dose rate = dose per pulse × pulse rate. Cutting the rate from 30 to 7.5 pulses/s (a factor of 4) with the same dose per pulse gives 24/4 = 6 mGy/min. 12 mGy/min would be a halving, and 24 mGy/min would mean the program had raised the dose per pulse fourfold.",
+      "ref": "s10-2-1-3"
+    },
+    {
+      "id": "PHY20-002",
+      "kind": "pitfall",
+      "topic": "Pulsed Fluoroscopy",
+      "stem": "After switching from 15 to 7.5 pulses/s, the displayed air kerma rate falls only from 20 to 14 mGy/min instead of to 10 mGy/min. What is the most likely explanation?",
+      "options": [
+        "The tube voltage fell, so more tube current was needed",
+        "The program raised the dose per pulse to offset the noisier-looking image",
+        "The recursive filter was switched off at the lower rate",
+        "The display averages over a minute and has not caught up"
+      ],
+      "answer": 1,
+      "explain": "Many systems increase the dose per pulse when the pulse rate is lowered, because the eye blends fewer frames and the image looks noisier. A 40% rise per pulse turns the expected 10 mGy/min into 14 mGy/min. Lowering the pulse rate gives the control no reason to drop the kV, recursive filtering does not change dose, and a steady 14 mGy/min is not display lag.",
+      "ref": "s10-2-1-3"
+    },
+    {
+      "id": "PHY20-003",
+      "kind": "scenario",
+      "topic": "Pulsed Fluoroscopy",
+      "stem": "During pediatric cardiac fluoroscopy at 15 pulses/s, the moving heart borders look blurred. Which change most directly reduces this blur?",
+      "options": [
+        "Lower the pulse rate to 7.5 pulses/s",
+        "Increase the recursive filtering",
+        "Shorten the pulse width",
+        "Select a larger field of view"
+      ],
+      "answer": 2,
+      "explain": "Motion blur depends on how long each exposure lasts, the pulse width, not on how often pulses come. Shorter pulses (under 10 ms for children) freeze motion. Lowering the pulse rate saves dose but does not sharpen each frame, and stronger recursive filtering adds lag that smears moving edges further.",
+      "ref": "s10-2-1-3"
+    },
+    {
+      "id": "PHY20-004",
+      "kind": "regulation",
+      "topic": "High-Level Control",
+      "stem": "For a fluoroscope manufactured in 2020, which set of conditions applies when high-level control (boost) is used?",
+      "options": [
+        "Up to 88 mGy/min, with an alarm after 5 minutes of use",
+        "Up to 176 mGy/min, with no special activation required",
+        "No rate limit, provided the images are recorded",
+        "Up to 176 mGy/min, with special activation and a continuous audible signal"
+      ],
+      "answer": 3,
+      "explain": "For units made since May 1995, high-level control is capped at 176 mGy/min (20 R/min) and needs a separate means of activation, continuous pressure and a continuous audible signal. 88 mGy/min is the normal-mode limit and the 5-minute alarm is the cumulative-time signal; the exemption for recorded images covers cine and DSA, not high-level fluoroscopy.",
+      "ref": "s10-2-1-2"
+    },
+    {
+      "id": "PHY20-005",
+      "kind": "scenario",
+      "topic": "High-Level Control",
+      "stem": "A physicist measures 270 mGy/min at the entrance during a 3 frames/s DSA run on a 2015 angiography unit. What is the correct conclusion?",
+      "options": [
+        "No violation: modes that record images for later review are exempt from the fluoroscopic limits",
+        "A violation of the 88 mGy/min normal-mode limit",
+        "A violation of the 176 mGy/min high-level limit; the unit must be removed from service",
+        "Acceptable only if high-level control was activated during the run"
+      ],
+      "answer": 0,
+      "explain": "The 88 and 176 mGy/min limits apply to live fluoroscopy. Recorded acquisitions such as cine and DSA are exempt, which is why a run at 1.5 mGy per frame and 3 frames/s (4.5 mGy/s) is legal. High-level control is a fluoroscopy mode and does not govern acquisitions.",
+      "ref": "s10-2-1-2"
+    },
+    {
+      "id": "PHY20-006",
+      "kind": "scenario",
+      "topic": "DSA",
+      "stem": "During a DSA run, the system is allowed to raise the tube voltage from 75 to 85 kV between the mask and the contrast frames. What is the expected effect on the subtracted images?",
+      "options": [
+        "Better iodine contrast in the vessels",
+        "Residual bone and soft-tissue structures because they no longer cancel",
+        "Lower noise in the subtracted image",
+        "No effect, because logarithmic subtraction removes any kV dependence"
+      ],
+      "answer": 1,
+      "explain": "Subtraction cancels anatomy only when both frames are made with the same beam. A different kV changes the attenuation of bone and soft tissue, so they leave residual signal. Logarithmic subtraction removes the dependence on tissue thickness, not on beam quality, and the higher kV would lower iodine contrast, not raise it.",
+      "ref": "s10-2-1-6"
+    },
+    {
+      "id": "PHY20-007",
+      "kind": "concept",
+      "topic": "DSA",
+      "stem": "Why does DSA subtract the logarithms of the mask and contrast images rather than the raw signals?",
+      "options": [
+        "It reduces quantum noise in the subtracted image",
+        "It corrects for patient motion between frames",
+        "It makes the iodine signal independent of the tissue overlying the vessel",
+        "It allows the mask to be acquired at a lower kV"
+      ],
+      "answer": 2,
+      "explain": "Attenuation is exponential, so the log of the transmitted signal is a sum of μx terms; subtracting logs leaves only the iodine's μx, whatever bone or soft tissue lies in front. Linear subtraction would make a vessel behind bone look fainter. Taking logs does not reduce noise or fix motion, and the kV must still match.",
+      "ref": "s10-2-1-6"
+    },
+    {
+      "id": "PHY20-008",
+      "kind": "scenario",
+      "topic": "DSA",
+      "stem": "On an abdominal DSA run, bright and dark fringes appear along bowel loops because gas moved between the mask and the contrast frames. Which post-processing step best corrects this?",
+      "options": [
+        "Increase edge enhancement on the subtracted images",
+        "Increase recursive filtering on the run",
+        "Raise the display window width",
+        "Pixel-shift the mask or remask with a different pre-contrast frame"
+      ],
+      "answer": 3,
+      "explain": "Misregistration from motion is corrected by realigning the mask (pixel shifting) or choosing a better-matched mask frame (remasking). Edge enhancement would exaggerate the fringes, recursive filtering applies to live fluoroscopy, and windowing changes display, not alignment.",
+      "ref": "s10-2-1-6"
+    },
+    {
+      "id": "PHY20-009",
+      "kind": "calculation",
+      "topic": "DSA",
+      "stem": "A DSA run lasts 8 s at 2 frames/s with an entrance air kerma of 2 mGy per frame (ignore the mask). How many minutes of fluoroscopy at 8 mGy/min deliver the same entrance air kerma?",
+      "options": [
+        "2 minutes",
+        "4 minutes",
+        "8 minutes",
+        "16 minutes"
+      ],
+      "answer": 1,
+      "explain": "The run has 8 × 2 = 16 frames, so 16 × 2 = 32 mGy. At 8 mGy/min, 32 mGy takes 4 minutes. 2 minutes treats the run as 16 mGy (frames counted without their 2 mGy each), and 8 or 16 minutes come from multiplying in the run duration or frame rate a second time.",
+      "ref": "s10-2-1-6"
+    },
+    {
+      "id": "PHY20-010",
+      "kind": "concept",
+      "topic": "Cone-Beam CT",
+      "stem": "Compared with a multidetector CT scanner, C-arm cone-beam CT typically has which image quality profile?",
+      "options": [
+        "Better spatial resolution but poorer low-contrast resolution, largely because the wide cone collects much scatter",
+        "Better low-contrast resolution because flat panels have no electronic noise",
+        "Poorer spatial resolution but better temporal resolution",
+        "Identical image quality, obtained at a higher dose"
+      ],
+      "answer": 0,
+      "explain": "Cone-beam CT gives excellent, nearly isotropic spatial resolution from small detector elements, but scatter from the wide cone, a slower panel and a limited field give poorer low-contrast resolution and more artifacts. Its rotation takes several seconds, so temporal resolution is worse, not better.",
+      "ref": "s10-2-1-7"
+    },
+    {
+      "id": "PHY20-011",
+      "kind": "scenario",
+      "topic": "Road Mapping",
+      "stem": "During a road-mapping procedure the patient shifts on the table. What happens, and what should the operator do?",
+      "options": [
+        "The guidewire disappears; raise the kV",
+        "The image darkens; activate high-level control",
+        "The vessel map no longer lines up with the live image; repeat the road-map injection",
+        "Nothing; the map is tied to the patient and follows the motion"
+      ],
+      "answer": 2,
+      "explain": "The road map is a subtraction mask captured at peak opacification. Any patient or table movement breaks the registration between mask and live frames, so the map must be redone. Motion does not darken the image or hide the wire, and the mask is fixed to the detector frame, not the patient.",
+      "ref": "s10-2-1-8"
+    },
+    {
+      "id": "PHY20-012",
+      "kind": "calculation",
+      "topic": "Frame Averaging",
+      "stem": "A fluoroscope displays the average of the last 9 frames of a stationary scene. Compared with a single frame, the noise standard deviation is reduced to about:",
+      "options": [
+        "one ninth",
+        "one half",
+        "one third",
+        "58%"
+      ],
+      "answer": 2,
+      "explain": "Averaging N frames of uncorrelated noise lowers the standard deviation by √N, so 9 frames give 1/3 at no extra dose. One ninth is the variance reduction, not the standard deviation, and 58% is the value for a recursive filter with α = 0.5.",
+      "ref": "s10-2-2-1"
+    },
+    {
+      "id": "PHY20-013",
+      "kind": "scenario",
+      "topic": "Recursive Filtering",
+      "stem": "During fast guidewire manipulation, a faint trailing copy of the wire tip follows the true tip across the screen. Which adjustment best fixes this?",
+      "options": [
+        "Increase the recursive filtering",
+        "Decrease the recursive (temporal) filtering",
+        "Increase edge enhancement",
+        "Select a larger field of view"
+      ],
+      "answer": 1,
+      "explain": "Recursive filtering blends previous frames into the display, so moving objects leave a fading trail (lag). Less filtering makes the display follow motion faster at the cost of more visible noise. More filtering would lengthen the trail; edge enhancement and field size do not change lag.",
+      "ref": "s10-2-2-1"
+    },
+    {
+      "id": "PHY20-014",
+      "kind": "scenario",
+      "topic": "Fluoro Frame Recording",
+      "stem": "During a voiding cystourethrogram in a 3-year-old, reflux is seen on live fluoroscopy. The resident wants a permanent record with no additional radiation. What should she do?",
+      "options": [
+        "Store the last-image-hold frame (fluoro store)",
+        "Acquire a digital spot image",
+        "Acquire a 2 frames/s serial run",
+        "Switch to high-level control and expose a spot image"
+      ],
+      "answer": 0,
+      "explain": "Saving the last-image-hold frame adds no dose because the frame has already been made. A spot image or run requires new, higher-dose exposures, and high-level control raises the dose rate. The stored frame is noisier but usually adequate to document reflux.",
+      "ref": "s10-2-2-4"
+    },
+    {
+      "id": "PHY20-015",
+      "kind": "numbers",
+      "topic": "Conventional Fluoroscopy",
+      "stem": "What is a representative effective dose for an upper GI series?",
+      "options": [
+        "About 0.06 mSv",
+        "About 0.6 mSv",
+        "About 60 mSv",
+        "About 6 mSv"
+      ],
+      "answer": 3,
+      "explain": "Representative values are about 6 mSv for an upper GI series, 5 mSv for a small-bowel series and 8 mSv for a barium enema, varying with fluoroscopy time and the number of recorded images. 0.06 mSv is near a chest radiograph, and 60 mSv is in the range of TIPS.",
+      "ref": "s10-2-3-1"
+    },
+    {
+      "id": "PHY20-016",
+      "kind": "scenario",
+      "topic": "Pediatric Fluoroscopy",
+      "stem": "An abdominal fluoroscopy study is being done on a 10 kg infant with the antiscatter grid in place. What is the most likely result of removing the grid?",
+      "options": [
+        "Dose rises because the AERC must make up for the lost scatter",
+        "A substantial dose reduction with little loss of contrast",
+        "No change in dose, because the AERC holds the detector signal constant",
+        "A large loss of contrast because infants produce more scatter than adults"
+      ],
+      "answer": 1,
+      "explain": "Thin body parts produce little scatter, so the grid mainly absorbs primary photons. Removing it lets the system lower its output by roughly the Bucky factor with little contrast penalty. Holding the detector signal constant is exactly why the patient dose falls when the grid's absorption is removed.",
+      "ref": "s10-2-3-3"
+    },
+    {
+      "id": "PHY20-017",
+      "kind": "scenario",
+      "topic": "Acquisition Parameters",
+      "stem": "A large patient is imaged under automatic exposure rate control. Program A favors 70 kV with high tube current; program B favors 90 kV with lower tube current, and both deliver the same detector signal. Compared with program A, what does program B give?",
+      "options": [
+        "Higher entrance dose rate and lower iodine contrast",
+        "Lower entrance dose rate and higher iodine contrast",
+        "The same entrance dose rate, since the detector signal is fixed",
+        "Lower entrance dose rate and lower iodine contrast"
+      ],
+      "answer": 3,
+      "explain": "Higher-energy photons penetrate better, so fewer need to enter the patient to give the target detector signal, and the entrance dose rate falls. The price is lower contrast, especially for iodine, whose absorption is strongest just above its 33.2 keV K-edge. A fixed detector signal does not fix the entrance dose, which depends on how much the beam is attenuated on the way.",
+      "ref": "s10-2-4-1"
+    },
+    {
+      "id": "PHY20-018",
+      "kind": "scenario",
+      "topic": "Contrast Media",
+      "stem": "During iodinated angiography of a large patient, the automatic control raises the tube voltage from 70 to 100 kV. What happens to vessel contrast, and why?",
+      "options": [
+        "It rises, because better penetration brings more photons through",
+        "It is unchanged, because all beam photons are above the K-edge",
+        "It falls, because more photons are far above iodine's K-edge",
+        "It rises, because the spectrum moves onto iodine's K-edge"
+      ],
+      "answer": 2,
+      "explain": "Iodine absorbs most strongly just above its 33.2 keV K-edge, which a 60–80 kV filtered beam matches well. At higher kV the photons are mostly well above the edge and iodine's photoelectric absorption drops, so contrast falls. Penetration improves signal and dose but not iodine contrast.",
+      "ref": "s10-2-4-2"
+    },
+    {
+      "id": "PHY20-019",
+      "kind": "calculation",
+      "topic": "Patient Geometry",
+      "stem": "With the source-to-image distance fixed at 100 cm, the table is raised so the patient's entrance skin moves from 50 cm to 70 cm from the focal spot. With the detector air kerma unchanged, how does the entrance skin air kerma change?",
+      "options": [
+        "About 29% lower",
+        "About 51% higher",
+        "Unchanged, because the AERC holds the detector dose constant",
+        "About 49% lower"
+      ],
+      "answer": 3,
+      "explain": "Entrance skin kerma scales as (SID/SSD)² at constant detector dose, so the ratio is (50/70)² = 0.51, a 49% reduction. 29% comes from using the distance ratio without squaring it. Holding the detector dose constant is why the skin kerma falls when the skin moves away from the source.",
+      "ref": "s10-2-4-3"
+    },
+    {
+      "id": "PHY20-020",
+      "kind": "numbers",
+      "topic": "Filtration",
+      "stem": "In a phantom study across eight fluoroscopes, adding 0.35 mm of copper filtration had what effect?",
+      "options": [
+        "About 10% lower entrance dose with no change in tube loading",
+        "About 58% lower entrance dose with about 29% more tube loading",
+        "About 90% lower entrance dose with half the tube loading",
+        "Higher entrance dose, because the filter forces higher mA"
+      ],
+      "answer": 1,
+      "explain": "Copper removes low-energy photons that add skin dose but little image signal; 0.35 mm Cu cut entrance dose by a mean 58% at the cost of 29% more tube loading. More mA is indeed needed, but the dose to the skin still falls because the removed photons would have been absorbed there.",
+      "ref": "s10-2-4-4"
+    },
+    {
+      "id": "PHY20-021",
+      "kind": "calculation",
+      "topic": "Electronic Magnification",
+      "stem": "A fluoroscopist changes the field of view from 30 cm to 15 cm. Under the usual rules, how does the entrance dose rate change on an image-intensifier system and on a typical flat-panel system?",
+      "options": [
+        "About 2× on both",
+        "About 4× on both",
+        "About 4× on the image intensifier, about 2× on the flat panel",
+        "No change on either, because the AERC holds the detector dose constant"
+      ],
+      "answer": 2,
+      "explain": "On an image intensifier the smaller field loses minification gain as FOV², so the input dose rises in principle by (30/15)² = 4. Flat-panel elements receive the same flux at any field, but vendors raise dose roughly as 1/FOV, about 2×. Measured image-intensifier increases are often 1.4–2 per step, but the exam rule is the square.",
+      "ref": "s10-2-4-8"
+    },
+    {
+      "id": "PHY20-022",
+      "kind": "calculation",
+      "topic": "Collimation",
+      "stem": "An operator collimates a 20 × 20 cm field to 14 × 14 cm at the same technique. What happens to the kerma-area product (KAP) and the entrance air kerma at the center of the field?",
+      "options": [
+        "KAP about halves; central entrance kerma is about unchanged",
+        "KAP falls about 30%; central entrance kerma halves",
+        "Both halve",
+        "KAP is unchanged; central entrance kerma rises"
+      ],
+      "answer": 0,
+      "explain": "KAP is proportional to field area: 196/400 ≈ 0.49, about half. The air kerma at the center of the field barely changes, so collimation lowers KAP, scatter and staff dose but has little effect on peak skin dose. The 30% figure comes from the side length ratio, not the area.",
+      "ref": "s10-2-4-9"
+    },
+    {
+      "id": "PHY20-023",
+      "kind": "pitfall",
+      "topic": "Image Processing",
+      "stem": "A department installs a real-time noise-reduction package on its angiography unit but leaves every detector dose target unchanged. What happens to patient dose?",
+      "options": [
+        "It falls by about 75%, as in clinical studies of the software",
+        "It rises, because processing needs a stronger signal",
+        "It is unchanged; images are less noisy, but dose falls only if the detector targets are lowered",
+        "It falls by about 60%, because processing replaces exposure"
+      ],
+      "answer": 2,
+      "explain": "Processing changes how much dose is needed, not how much is delivered. The large reductions reported (a quarter-dose DSA program, about 60% lower total dose-area product across 614 patients) came from lowering the acquisition dose together with the noise reduction. Left at the old targets, the system delivers the same dose with cleaner images.",
+      "ref": "s10-2-4-7"
+    },
+    {
+      "id": "PHY20-024",
+      "kind": "pitfall",
+      "topic": "Beam-On Time",
+      "stem": "After a TIPS procedure with 12 minutes of fluoroscopy, a colleague says the patient's skin dose must be low because fluoroscopy time was well under 60 minutes. What is the best response?",
+      "options": [
+        "Agree: 60 minutes is the threshold for skin injury",
+        "Disagree: fluoroscopy time ignores dose rate, acquisition runs and geometry, so check the reference air kerma",
+        "Agree: pulsed fluoroscopy makes time an overestimate of dose",
+        "Agree: runs are exempt from limits, so they do not add skin dose"
+      ],
+      "answer": 1,
+      "explain": "Fluoroscopy time is the weakest dose indicator: it says nothing about dose rate, the number of DSA runs (each frame tens to hundreds of fluoroscopy frames) or geometry. The displayed reference air kerma is the better guide. Being exempt from rate limits does not make runs dose-free.",
+      "ref": "s10-2-4-6"
+    }
+  ]
+}

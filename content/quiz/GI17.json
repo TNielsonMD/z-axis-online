@@ -1,0 +1,173 @@
+{
+  "slot": "GI17",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 59-year-old man presents with melena and a rising blood urea nitrogen. Upper gastrointestinal bleeding is suspected. By definition, the bleeding source must lie proximal to which landmark?",
+      "options": [
+        "Ligament of Treitz",
+        "Ampulla of Vater",
+        "Pylorus",
+        "Ileocecal valve",
+        "Gastroesophageal junction"
+      ],
+      "answer": 0,
+      "explain": "Upper GI bleeding is hemorrhage from a source proximal to the ligament of Treitz at the duodenojejunal flexure. That includes the esophagus, stomach, and the entire duodenum. Using the pylorus as the cutoff would wrongly exclude duodenal ulcers, a leading cause of nonvariceal upper GI bleeding.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 67-year-old woman taking daily NSAIDs for osteoarthritis presents with hematemesis. She has no history of liver disease. What is the most likely cause of her bleeding?",
+      "options": [
+        "Peptic ulcer disease",
+        "Mallory-Weiss tear",
+        "Gastric adenocarcinoma",
+        "Aortoduodenal fistula",
+        "Gastric antral vascular ectasia"
+      ],
+      "answer": 0,
+      "explain": "Peptic ulcer is the most common cause of nonvariceal upper GI bleeding, followed by neoplasms and Mallory-Weiss tears, and NSAID use is a major risk factor. Mallory-Weiss tears follow forceful retching and usually cause self-limited bleeding. Aortoduodenal fistula is rare but catastrophic and is a diagnosis where CT angiography rather than endoscopy is decisive.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 72-year-old man has hematemesis and a hemoglobin drop of 3 g/dL. After fluid resuscitation and transfusion he is hemodynamically stable. What is the most appropriate first diagnostic test?",
+      "options": [
+        "Esophagogastroduodenoscopy",
+        "Multiphase CT angiography",
+        "Catheter mesenteric angiography",
+        "Tc-99m labeled red blood cell scintigraphy",
+        "Upper GI barium study"
+      ],
+      "answer": 0,
+      "explain": "After hemodynamic stabilization, upper endoscopy is the recommended first-line test for nonvariceal upper GI bleeding because it can find, characterize, and treat most bleeding lesions in one session. Unlike in lower GI bleeding, routine CT angiography is not recommended as the first step for upper GI bleeding. CTA becomes important when endoscopy fails or the cause is unusual. A barium study is contraindicated in acute bleeding because it obscures later endoscopy and angiography.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man with massive hematemesis undergoes urgent endoscopy, but the stomach and duodenum are filled with blood and clot and no source is identified. He remains stable with ongoing transfusion requirement. What is the next best step?",
+      "options": [
+        "Multiphase CT angiography without oral contrast",
+        "Upper GI barium study",
+        "Repeat endoscopy in 48 hours",
+        "Capsule endoscopy",
+        "Noncontrast CT of the abdomen only"
+      ],
+      "answer": 0,
+      "explain": "Endoscopy often fails to localize the source in massive bleeding because blood and clot obscure the view. CT angiography with at least an arterial phase is then the key test. It can detect and localize active extravasation and identify the cause. It also maps the feeding vessels so the interventional radiologist or surgeon can treat directly. Waiting 48 hours or using capsule endoscopy delays care for a patient who is actively bleeding. Noncontrast CT alone cannot show extravasation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A CT angiography protocol is being set up for patients with suspected acute upper gastrointestinal bleeding. Which element should be omitted from the protocol?",
+      "options": [
+        "Positive oral contrast",
+        "Arterial phase acquisition",
+        "Thin-section reconstructions",
+        "Maximum intensity projection reformats",
+        "High-rate intravenous contrast bolus"
+      ],
+      "answer": 0,
+      "explain": "Positive oral contrast fills the bowel lumen with high-attenuation material that masks or mimics intraluminal extravasation, so it is not given. Water or no oral agent is used instead. An arterial phase is the backbone of the study, and thin sections with MIP reformats help find the bleeding vessel and pseudoaneurysms. A fast bolus maximizes arterial enhancement so extravasated contrast stands out.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "On arterial-phase CT angiography for upper GI bleeding, a focal collection of high-attenuation material is seen in the duodenal lumen. Above approximately which attenuation is it commonly accepted as extravasated contrast indicating active bleeding?",
+      "options": [
+        "30 HU",
+        "50 HU",
+        "90 HU",
+        "300 HU"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Studies of CT for upper GI bleeding define active bleeding as contrast extravasating into the bowel lumen with attenuation above about 90 HU. Hyperdense intraluminal blood above this threshold may also be used. Fresh clot is typically well below this value. Requiring 300 HU would miss many true extravasations, because contrast dilutes as soon as it enters the lumen.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old woman has intermittent melena. Which imaging test can detect the slowest rate of active gastrointestinal bleeding?",
+      "options": [
+        "Tc-99m labeled red blood cell scintigraphy",
+        "Catheter mesenteric angiography",
+        "Multidetector CT angiography",
+        "Doppler ultrasound",
+        "Upper GI barium study"
+      ],
+      "answer": 0,
+      "explain": "Labeled red blood cell scintigraphy can detect bleeding as slow as about 0.2 mL/min, because tagged cells accumulate in the lumen over a long imaging window. Catheter angiography needs about 0.5 mL/min or more. Multidetector CT angiography detects rates at or below the angiographic limit and approaching the scintigraphic one. CTA is still the faster test, with better localization and etiologic information.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 76-year-old man with a known abdominal aortic aneurysm has a brief episode of hematemesis that stops spontaneously. CT angiography shows the aneurysm in direct contact with the third portion of the duodenum with loss of the intervening fat plane. What is the most likely diagnosis?",
+      "options": [
+        "Primary aortoduodenal fistula",
+        "Bleeding duodenal ulcer",
+        "Mallory-Weiss tear",
+        "Bleeding duodenal diverticulum",
+        "Dieulafoy lesion"
+      ],
+      "answer": 0,
+      "explain": "The third portion of the duodenum crosses directly in front of the infrarenal aorta. An aneurysm abutting it with loss of the fat plane in a patient with upper GI bleeding is an aortoduodenal fistula until proven otherwise. A self-limited herald bleed often precedes catastrophic hemorrhage. Ectopic gas in the aortic wall and contrast extravasation into the duodenum support the diagnosis, but they may be absent. Endoscopy often misses this cause, which needs endovascular or surgical repair.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 58-year-old man with a duodenal ulcer rebleeds after two attempts at endoscopic hemostasis. CT angiography shows a pseudoaneurysm arising from the gastroduodenal artery with contrast extravasation into the duodenal lumen. What is the next best step?",
+      "options": [
+        "Transcatheter arterial embolization",
+        "Third attempt at endoscopic clipping",
+        "High-dose proton pump inhibitor alone",
+        "Tc-99m red blood cell scintigraphy",
+        "Repeat CT angiography in 24 hours"
+      ],
+      "answer": 0,
+      "explain": "When endoscopic hemostasis fails, CT angiography identifies the culprit vessel and pseudoaneurysm and guides direct treatment. Transcatheter embolization is the standard next step, and the interventional radiologist can be pre-alerted from the CT. Repeating endoscopy that has already failed twice, or adding a scintigraphic study, only delays treatment of a localized arterial bleed.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 45-year-old woman with mild, intermittent upper GI bleeding and stable hemoglobin has CT angiography before endoscopy. No intraluminal contrast extravasation is seen. How should this result be interpreted?",
+      "options": [
+        "It does not exclude an upper GI bleeding source",
+        "It confirms that bleeding has stopped permanently",
+        "It excludes peptic ulcer disease",
+        "It rules out the need for endoscopy",
+        "It indicates a lower GI source"
+      ],
+      "answer": 0,
+      "explain": "CT shows extravasation only if bleeding is active and fast enough during the scan. In mild or intermittent upper GI bleeding, extravasation is often absent, and CT sensitivity for the site and cause is low compared with endoscopy. A negative CTA in this setting should not replace endoscopy. Secondary signs such as focal mucosal enhancement, wall thickening, or a mass may still point to the source.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 52-year-old man without liver disease has recurrent upper GI bleeding. Endoscopy shows varicose-appearing submucosal vessels in the gastric fundus. Arterial-phase CT angiography shows an occluded splenic artery and a cluster of tortuous enhancing vessels in the fundal wall arising from splenic collaterals. What is the source of bleeding?",
+      "options": [
+        "Gastric submucosal arterial collaterals",
+        "Isolated gastric varices from splenic vein thrombosis",
+        "Gastric antral vascular ectasia",
+        "Gastric gastrointestinal stromal tumor",
+        "Esophageal varices from cirrhosis"
+      ],
+      "answer": 0,
+      "explain": "When the splenic artery thromboses, collateral arteries develop in the gastric wall. At endoscopy they can look like varices, but on CT they enhance in the arterial phase and connect to the splenic arterial collaterals. Isolated gastric varices from splenic vein thrombosis are venous: they fill in the portal venous phase and occur with a patent splenic artery. The distinction matters because arterial collaterals are not treated like varices.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 68-year-old man has severe upper GI bleeding from a duodenal lesion seen at endoscopy, but its nature is uncertain. Which information does CT angiography provide that endoscopy cannot?",
+      "options": [
+        "Extraluminal extent and feeding vessels",
+        "Mucosal stigmata of recent hemorrhage",
+        "Epinephrine injection at the bleeding site",
+        "Tissue for histologic diagnosis",
+        "Grading of mucosal inflammation"
+      ],
+      "answer": 0,
+      "explain": "Endoscopy sees only the mucosal surface. CT angiography shows the lesion's extraluminal component, its feeding and draining vessels, and its relation to neighboring structures such as the aorta and pancreas. This information guides endovascular or surgical planning and is why CTA is advised before treatment when the endoscopic diagnosis is uncertain. Mucosal stigmata, biopsy, and injection therapy remain strengths of endoscopy.",
+      "ref": "s5"
+    }
+  ]
+}

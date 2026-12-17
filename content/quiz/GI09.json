@@ -1,0 +1,110 @@
+{
+  "slot": "GI09",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 63-year-old woman has 2 days of left lower quadrant pain, fever and leukocytosis. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "7664754/DIR-26-6-546-g05.webp", "crop": [0.515, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the left abdomen" },
+      "options": ["Acute colonic diverticulitis", "Colonic adenocarcinoma", "Ischemic colitis", "Pseudomembranous colitis", "Omental infarction"],
+      "answer": 0,
+      "explain": "Focal, moderate thickening of the descending colon wall with diverticula and pericolic fat stranding out of proportion to the wall thickening is the typical CT appearance of acute diverticulitis. Carcinoma tends to show more marked, shouldered wall thickening with relatively little stranding, and ischemic or pseudomembranous colitis usually involve a longer segment with marked wall thickening and less pericolic inflammation.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 71-year-old man with sigmoid diverticulitis has persistent fever. Axial contrast-enhanced CT of the pelvis is shown; the arrowed collection measures 6 cm, and there is no distant free air or diffuse peritoneal fluid. Which WSES CT stage of complicated diverticulitis applies?",
+      "image": { "src": "7664754/DIR-26-6-546-g09.webp", "crop": [0.517, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the pelvis" },
+      "options": ["Stage 1A", "Stage 1B", "Stage 2A", "Stage 2B", "Stage 3"],
+      "answer": 2,
+      "fixed": true,
+      "explain": "A rim-enhancing pericolic or pelvic abscess larger than 4 cm is WSES stage 2A, usually treated with percutaneous drainage plus IV antibiotics. An abscess smaller than 4 cm is stage 1B and may respond to antibiotics alone. Stage 2B requires distant free air more than 5 cm from the bowel, and stage 3 requires diffuse fluid in at least two distant quadrants.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 58-year-old woman has left-sided abdominal pain and fever. Axial contrast-enhanced CT is shown. The gas bubbles (arrow) lie within 2 cm of the inflamed descending colon, and there is no abscess, distant air or diffuse fluid. What is the most appropriate management?",
+      "image": { "src": "7664754/DIR-26-6-546-g12.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the left abdomen" },
+      "options": ["Broad-spectrum antibiotics", "Emergency Hartmann procedure", "CT-guided percutaneous drainage", "Laparoscopic peritoneal lavage", "Urgent colonoscopy"],
+      "answer": 0,
+      "explain": "Small extraluminal gas bubbles confined within 5 cm of the inflamed segment, without abscess or peritoneal involvement, represent a contained microperforation (WSES stage 1A), managed with broad-spectrum antibiotics. There is no drainable collection, so percutaneous drainage has no target, and surgery is reserved for distant free air or generalized peritonitis. Colonoscopy is avoided during acute diverticulitis.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 76-year-old man with known diverticular disease presents with diffuse abdominal pain, hypotension and peritoneal signs. Axial contrast-enhanced CT is shown; fluid is also present in the pelvis and left paracolic gutter. Which management is most appropriate?",
+      "image": { "src": "7664754/DIR-26-6-546-g15.webp", "crop": [0, 0, 0.497, 1], "alt": "Axial contrast-enhanced CT of the abdomen" },
+      "options": ["Hartmann resection", "IV antibiotics and observation", "CT-guided percutaneous drainage", "Elective sigmoid resection after 6 weeks", "Endoscopic stent placement"],
+      "answer": 0,
+      "explain": "Free air distant from the colon (white arrow) together with diffuse fluid in multiple quadrants (black arrow) indicates generalized peritonitis from an open colonic perforation, WSES stage 4, for which Hartmann resection is the operative choice. Conservative management and percutaneous drainage are options only for contained disease such as small or large localized abscesses or pericolic air.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 67-year-old man with prior episodes of sigmoid diverticulitis has recurrent urinary tract infections with mixed enteric organisms. Sagittal contrast-enhanced CT of the pelvis is shown. Which complication is most likely?",
+      "image": { "src": "7664754/DIR-26-6-546-g10.webp", "crop": [0, 0, 0.507, 1], "alt": "Sagittal contrast-enhanced CT of the pelvis" },
+      "options": ["Colovesical fistula", "Urothelial carcinoma of the bladder", "Bladder diverticulum", "Emphysematous cystitis", "Urachal remnant abscess"],
+      "answer": 0,
+      "explain": "Focal thickening of the bladder dome wall where it abuts a thickened, inflamed sigmoid segment in a patient with diverticulitis suggests a colovesical fistula, the most common fistula complicating diverticulitis; gas within the bladder in an uninstrumented patient strengthens the diagnosis. A bladder carcinoma can also cause focal wall thickening, but the enteric organisms and the adjacent diseased sigmoid point to fistula.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 70-year-old man being treated for sigmoid diverticulitis develops rigors and high fever. Axial contrast-enhanced CT of the upper abdomen is shown. Which complication is most likely?",
+      "image": { "src": "7664754/DIR-26-6-546-g11.webp", "crop": [0.52, 0.515, 1, 1], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Septic thrombophlebitis of the portal venous system", "Emphysematous cholecystitis", "Gallstone ileus", "Budd-Chiari syndrome", "Hepatic laceration"],
+      "answer": 0,
+      "explain": "Gas foci within intrahepatic portal venous branches (arrowheads) in a patient with diverticulitis indicate pylephlebitis, an ascending septic thrombophlebitis that typically starts with thrombus in the inferior mesenteric vein and can lead to hepatic abscesses. Gallstone ileus produces gas in the bile ducts with small bowel obstruction, not portal venous gas from a colonic source.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "On contrast-enhanced CT for abdominal pain, a collapsed segment of sigmoid colon has a wall thickness of 7 mm, with no pericolic fat stranding or diverticular inflammation. The remainder of the colon is distended with gas and has a wall under 3 mm. What is the most appropriate interpretation?",
+      "options": ["Likely normal wall of an undistended segment", "Early acute diverticulitis", "Colonic adenocarcinoma until proven otherwise", "Ischemic colitis", "Wall edema from portal hypertension"],
+      "answer": 0,
+      "explain": "Colonic wall thickness depends strongly on distention: under 3 mm when distended, 3–5 mm when partly collapsed, and up to 6–8 mm can still be normal in a contracted segment. Without fat stranding or other signs of inflammation, apparent thickening in a collapsed loop should not be overcalled as colitis, diverticulitis or tumor.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "Sigmoid diverticula seen on CT as small gas-filled outpouchings are most often acquired pulsion diverticula. Which wall layers do they contain?",
+      "options": ["Mucosa and submucosa only", "All layers of the colonic wall", "Muscularis propria and serosa only", "Serosa only", "Mucosa only"],
+      "answer": 0,
+      "explain": "Left-sided colonic diverticula are false diverticula: mucosa and submucosa herniate through weak points in the muscularis propria. A true diverticulum contains all wall layers, as in a Meckel diverticulum. Diverticulitis is thought to begin when a diverticulum is obstructed, leading to stasis, mucosal injury and ischemia.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old woman undergoes laparotomy for complicated diverticulitis. The surgeon finds a walled-off abscess deep in the pelvis, separate from the sigmoid colon, with no generalized peritonitis. Which Hinchey stage is this?",
+      "options": ["Stage I", "Stage II", "Stage III", "Stage IV"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "In the Hinchey classification, stage I is a pericolic abscess, stage II a distant (pelvic or retroperitoneal) abscess, stage III generalized purulent peritonitis, and stage IV feculent peritonitis from a free perforation. Because Hinchey staging was based on operative findings, CT-based systems such as the WSES classification are now used to guide treatment before surgery.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "On CT of a patient with acute sigmoid diverticulitis, engorged, prominent mesenteric vessels are seen running toward the inflamed segment. What is this sign called?",
+      "options": ["Centipede sign", "Target sign", "Arrowhead sign", "Halo sign", "Whirl sign"],
+      "answer": 0,
+      "explain": "Congestion and engorgement of the mesenteric vessels supplying the inflamed sigmoid is called the centipede sign and supports an active inflammatory process. Fluid at the root of the sigmoid mesentery is the comma sign. The arrowhead sign refers to cecal contrast pointing to an obstructed appendiceal orifice, and the whirl sign indicates volvulus.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "CT in a patient with sigmoid diverticulitis shows free gas bubbles in the anterior abdomen about 10 cm from the inflamed segment. There is no abscess and no diffuse peritoneal fluid. Which WSES stage applies?",
+      "options": ["Stage 1A", "Stage 1B", "Stage 2A", "Stage 2B", "Stage 3"],
+      "answer": 3,
+      "fixed": true,
+      "explain": "Air within 5 cm of the involved bowel is pericolic (stage 1A), while air more than 5 cm away is distant air; distant air without diffuse peritoneal fluid is stage 2B. Conservative therapy is possible in selected stage 2B patients, but resection is commonly performed. Diffuse fluid in two or more distant quadrants defines stage 3 without distant air and stage 4 with it.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A radiologist reviewing CT for suspected perforated diverticulitis wants to detect small gas bubbles between bowel loops and anterior to the colon. Which display adjustment helps most?",
+      "options": ["Review the images using a lung window", "Narrow the window to a liver setting", "Use a bone window", "Increase slice thickness to 10 mm", "Review only the coronal maximum intensity projections"],
+      "answer": 0,
+      "explain": "A lung (very wide, low-level) window makes small extraluminal gas bubbles stand out clearly from fat and bowel contents, helping identify distant free air and the likely perforation site. A narrow soft-tissue or liver window can make tiny gas locules blend with fat, and thick slices or MIP images reduce conspicuity of small low-density foci.",
+      "ref": "s7"
+    }
+  ]
+}

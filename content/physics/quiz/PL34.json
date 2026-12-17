@@ -1,0 +1,140 @@
+{
+ "slot": "PL34",
+ "questions": [
+  {
+   "id": "PHY16-011",
+   "kind": "pitfall",
+   "topic": "Dose Creep",
+   "stem": "Over a year the mean deviation index for portable chest radiographs has drifted from 0 to +2.5, and radiologists say image quality has improved. What is the best interpretation?",
+   "options": [
+    "The images are underexposed and processing has boosted contrast",
+    "The drift reflects detector ageing; patient dose is unchanged",
+    "The improvement shows the original EI targets were set too high",
+    "Detector exposure and patient dose are about 1.8 times the target"
+   ],
+   "answer": 3,
+   "explain": "DI +2.5 means EI/EIT = 10^0.25 ≈ 1.8. In digital radiography more exposure gives less noise without darkening the image, so dose creep is noticed only through the index. The targets were not too high; exposures rose.",
+   "ref": "s8-3-1-6"
+  },
+  {
+   "id": "PHY16-012",
+   "kind": "concept",
+   "topic": "Anatomical Superposition",
+   "stem": "A small nodule projecting over a rib is not seen on a technically adequate PA chest radiograph. Which approach is most likely to reveal it?",
+   "options": [
+    "Add a lateral view or dual-energy subtraction",
+    "Double the mAs to reduce quantum noise",
+    "Switch to the small focal spot",
+    "Use a higher-ratio grid to reject scatter"
+   ],
+   "answer": 0,
+   "explain": "The limit here is anatomical noise from superimposed structures, which more photons, sharper geometry or better scatter rejection cannot remove. Separating depth or tissue type is what helps.",
+   "ref": "s8-3-2-1"
+  },
+  {
+   "id": "PHY16-013",
+   "kind": "scenario",
+   "topic": "Grid Cutoff",
+   "stem": "An AP abdomen taken with a focused grid shows a well-exposed vertical band down the middle while both sides are severely underexposed. What is the most likely cause?",
+   "options": [
+    "The SID is slightly longer than the grid focal distance",
+    "The grid is upside down",
+    "The tube is decentered 2 cm across the grid lines",
+    "The grid frequency aliases with the detector"
+   ],
+   "answer": 1,
+   "explain": "An inverted focused grid passes primary only near the centre and cuts it off sharply toward both edges. A small distance error gives a milder symmetric falloff, decentering gives uniform loss, and aliasing gives a moiré pattern.",
+   "ref": "s8-3-2-3"
+  },
+  {
+   "id": "PHY16-014",
+   "kind": "scenario",
+   "topic": "Grid Cutoff",
+   "stem": "A portable abdomen taken with a manual technique and a focused grid is uniformly noisier than expected, with an exposure index about 30% below target and no difference from side to side or from the centre to the edges. What is the most likely cause?",
+   "options": [
+    "The grid is upside down",
+    "The SID is much shorter than the grid focal distance",
+    "The heel effect",
+    "Lateral decentering of the tube across the grid lines"
+   ],
+   "answer": 3,
+   "explain": "Lateral decentering (or tilt across the strips) removes the same fraction of primary everywhere, so the loss is uniform and easy to miss. An inverted grid or a large distance error causes loss toward the edges, and the heel effect is a gradient along the anode–cathode axis.",
+   "ref": "s8-3-2-3"
+  },
+  {
+   "id": "PHY16-015",
+   "kind": "calculation",
+   "topic": "Grid Cutoff",
+   "stem": "A 12:1 grid focused at 100 cm is used with the tube 2.5 cm off-centre across the grid lines. About what fraction of the primary radiation is lost?",
+   "options": [
+    "3%",
+    "12%",
+    "30%",
+    "60%"
+   ],
+   "answer": 2,
+   "explain": "Loss ≈ r × c/f0 = 12 × 2.5/100 = 0.30. Under AEC the exposure would rise by about 1/0.7 ≈ 1.4 times to compensate; without AEC the image is noisier.",
+   "ref": "s8-3-2-3"
+  },
+  {
+   "id": "PHY16-016",
+   "kind": "scenario",
+   "topic": "Heel Effect",
+   "stem": "A tube is being mounted for a dedicated upright chest stand. How should the anode–cathode axis be oriented?",
+   "options": [
+    "Anode toward the patient's head, cathode toward the feet",
+    "Cathode toward the head, anode toward the feet",
+    "Horizontal, so that the heel effect cancels across the chest",
+    "Either way, because flat-panel processing removes all non-uniformity"
+   ],
+   "answer": 0,
+   "explain": "Intensity is lower on the anode side, so the anode goes over the thinner apices and the cathode over the thicker lower chest. A horizontal axis does not cancel the gradient, and flat-field correction removes only the gradient present at calibration.",
+   "ref": "s8-3-2-4"
+  },
+  {
+   "id": "PHY16-017",
+   "kind": "scenario",
+   "topic": "CR Hardware Artifacts",
+   "stem": "Every image read on one CR reader, whichever plate is used, shows a thin straight white line in the same place, running along the direction the plate travels through the reader. What is the most likely cause?",
+   "options": [
+    "A crack in the phosphor of one plate",
+    "Double exposure of the plate",
+    "Fogging of plates during storage",
+    "Dirt on the reader's light guide"
+   ],
+   "answer": 3,
+   "explain": "A fault fixed in the reader blocks light from the same position on every scan line, drawing a line along plate travel on all plates. A plate crack follows that plate, double exposure superimposes two images, and fog is a diffuse haze.",
+   "ref": "s8-3-3"
+  },
+  {
+   "id": "PHY16-018",
+   "kind": "scenario",
+   "topic": "DR Calibration",
+   "stem": "A wireless detector's battery is replaced mid-exam and the offset calibration is skipped in urgent mode. The next abdomen shows an inverted outline of the previous patient's abdomen and laterality marker. What is the cause and fix?",
+   "options": [
+    "Incomplete erasure of a CR plate; erase it again",
+    "Residual signal was built into the offset correction; run a new offset calibration",
+    "Backscatter from the battery compartment; add lead behind the panel",
+    "Lag in the scintillator; wait longer between exposures"
+   ],
+   "answer": 1,
+   "explain": "Whatever is present when the correction is captured is subtracted from later images, so it appears inverted until recalibration. Incomplete erasure and lag give positive, not inverted, ghosts, and backscatter shows the detector's electronics.",
+   "ref": "s8-3-4-3"
+  },
+  {
+   "id": "PHY16-019",
+   "kind": "scenario",
+   "topic": "Backscatter",
+   "stem": "A cross-table lateral hip on a large patient, taken with a free wireless detector and a wide field, shows faint rectangular circuit-board shadows over the anatomy. What is the best step for the repeat?",
+   "options": [
+    "Collimate tightly and place lead behind the detector",
+    "Switch to the small focal spot",
+    "Increase the mAs to burn out the shadows",
+    "Reprocess with a different look-up table"
+   ],
+   "answer": 0,
+   "explain": "The shadows are the detector's own electronics imaged by radiation scattered back through the panel, worst with large patients and wide fields. Less scatter and a lead backing prevent it; focal spot, mAs and processing do not.",
+   "ref": "s8-3-4-2"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+<section><h2 id="s2-1">2.1 Charged Particle Interactions</h2>
+<p>Every image and every dose in radiology comes from radiation losing energy in matter. This chapter follows a charged particle as it slows down, then a photon through its three diagnostic interactions, and ends with attenuation: the exponential law, half-value layer, beam hardening, and why iodine, bone, lead and detector crystals behave as they do. Much of the rest of the book, and many exam questions, rest on these ideas.</p>
+<p>A charged particle (electron, positron, proton, alpha particle) cannot cross matter quietly. Its electric field tugs on every electron it passes, so it loses energy in many small collisions and stops after a definite distance. A photon, by contrast, travels until one single interaction happens (Section 2.2).</p>
+
+<section><h3 id="s2-1-1">2.1.1 Ionization and Secondary Ionization</h3>
+<p><strong>Ionization</strong> removes an electron from an atom, leaving an ion pair. Some freed electrons have enough energy to ionize further atoms; these are <strong>delta rays</strong>, and the ion pairs they make are <strong>secondary ionization</strong>. Almost all dose from x-rays and gamma rays is delivered this way: the photon hands its energy to one electron, and that electron does the ionizing (<a class="xref" href="#x-phy02-d1">Figure 2.1</a>).</p>
+<p>On average about 34 eV is spent per ion pair in air (W<sub>air</sub> = 33.97 eV) (<a class="xref" href="#ref-1">1</a>), more than twice the energy needed to free an outer electron, because much of the energy goes into excitation (Section 2.1.2). Ionization chambers use this constant to turn collected charge into deposited energy.</p>
+
+<figure class="fig" id="x-phy02-d1"><img src="/physics/img/PHY02-d1.svg" width="860" height="620" alt="Three track sketches comparing an electron, an alpha particle and a positron, above a depth-dose curve for 150 MeV protons in water with a Bragg peak near 15.6 cm"><figcaption><b class="cap-label">Figure 2.1.</b> <span class="cap-p"><strong>How charged particles lose energy.</strong> A light electron is deflected at nearly every collision and occasionally radiates a bremsstrahlung photon. A heavy alpha particle travels straight and ionizes densely. A positron slows like an electron, then annihilates into two 511 keV photons. Below, energy deposited by 150 MeV protons, computed for this book from NIST PSTAR stopping powers with range straggling and nuclear interactions modelled, peaks just before they stop (<a class="xref" href="#ref-2">2</a>).</span></figcaption></figure>
+
+<h4 id="s2-1-1-specific">Specific ionization</h4>
+<p><strong>Specific ionization</strong> is the number of ion pairs formed per unit length of track. Because each pair costs about the same energy, it equals the energy lost per unit length divided by W. It is high for slow, heavy, highly charged particles and rises as any particle slows, since a slow particle lingers near each atom.</p>
+
+<h4 id="s2-1-1-let">Linear energy transfer (LET)</h4>
+<p><strong>Linear energy transfer</strong> is the energy deposited locally per unit path length, in <strong>keV/µm</strong>. It is a rate along a path, not a dose (gray is J/kg). X-rays, gamma rays and electrons are <strong>low-LET</strong>: about 0.3 keV/µm for cobalt-60 gamma rays, 2 keV/µm for 250 kVp x-rays, 0.25 keV/µm for 1 MeV electrons. Alpha particles and heavy ions are <strong>high-LET</strong>, about 100–200 keV/µm; the dividing line is about 10 keV/µm (<a class="xref" href="#ref-3">3</a>). LET rises with the square of the charge and falls with speed. Dense, high-LET tracks cause clustered DNA damage, which is why alpha particles carry a radiation weighting factor of 20 against 1 for photons (Chapters 3 and 9).</p>
+
+<h4 id="s2-1-1-range">Range</h4>
+<p>Because energy loss is continuous, a charged particle has a <strong>range</strong>, a depth beyond which essentially none penetrate. Photons have no range. Heavy particles travel straight, so their range is sharp, and they deposit most energy at the end of the track, the <strong>Bragg peak</strong> that proton therapy uses. Electrons zig-zag, so their path is longer than their range; in soft tissue an MeV electron travels roughly half a centimetre per MeV (<a class="xref" href="#x-phy02-t1">Table 2.1</a>).</p>
+<p>The clinical consequence is <strong>highly localized dose</strong>. A beta or alpha particle released inside the body deposits all its energy within millimetres or micrometres: the basis of iodine-131, yttrium-90 and radium-223 therapy, and the reason internal contamination with particle emitters matters far more than external exposure to them.</p>
+
+<figure class="tbl" id="x-phy02-t1"><figcaption><b class="cap-label">Table 2.1.</b> <span class="cap-title">Range and energy loss of charged particles in water</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Particle</th><th>Where it is met</th><th>Range in water</th><th>Energy loss</th></tr></thead>
+<tbody>
+<tr><td>Electron, 30 keV</td><td>Photoelectron</td><td>≈ 18 µm</td><td>≈ 1 keV/µm</td></tr>
+<tr><td>Electron, 1 MeV</td><td>Fast beta particle</td><td>≈ 4.4 mm</td><td>≈ 0.2 keV/µm</td></tr>
+<tr><td>Y-90 beta, 2.28 MeV maximum</td><td>Radioembolization</td><td>≈ 11 mm maximum</td><td>Low LET</td></tr>
+<tr><td>F-18 positron</td><td>PET</td><td>0.6 mm mean, 2.4 mm maximum</td><td>Low LET</td></tr>
+<tr><td>Rb-82 positron</td><td>Cardiac PET</td><td>7.1 mm mean, 17 mm maximum</td><td>Low LET</td></tr>
+<tr><td>Alpha, 5 MeV</td><td>Ra-223, radon</td><td>≈ 40 µm</td><td>≈ 90 keV/µm</td></tr>
+<tr><td>Proton, 150 MeV</td><td>Proton therapy</td><td>≈ 16 cm</td><td>≈ 0.5 keV/µm at entry</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>CSDA ranges and stopping powers from NIST ESTAR, PSTAR and ASTAR (<a class="xref" href="#ref-2">2</a>); positron ranges from Conti and Eriksson (<a class="xref" href="#ref-4">4</a>).</p></div>
+</figure>
+</section>
+
+<section><h3 id="s2-1-2">2.1.2 Excitation</h3>
+<p>In <strong>excitation</strong> an atomic electron receives too little energy to escape. It is lifted to a higher shell and falls back, releasing heat, light or a soft x-ray. Most of a particle’s energy loss is excitation, and it is how light-emitting detectors work: scintillators (CsI, NaI, LSO), storage phosphors and thermoluminescent dosimeters.</p>
+</section>
+
+<section><h3 id="s2-1-3">2.1.3 Bremsstrahlung</h3>
+<p>When an electron passes close to a nucleus, the positive charge bends its path and the electron radiates an x-ray photon: <strong>bremsstrahlung</strong> (“braking radiation”). The photon can carry any energy up to the electron’s kinetic energy, so the spectrum is continuous and its maximum in keV equals the tube voltage in kV. The probability rises with the target’s atomic number (about Z<sup>2</sup> per atom) and with electron energy.</p>
+<p>At diagnostic energies it is inefficient: a 100 keV electron stopping in tungsten radiates about 1% of its energy, and in water about 0.06%; the rest becomes heat (<a class="xref" href="#ref-2">2</a>). Hence tungsten targets, rotating anodes and heat ratings (Chapter 4).</p>
+<p>High-energy beta emitters such as phosphorus-32 and yttrium-90 also make bremsstrahlung in whatever stops them. Shield them with a low-Z layer first (about 1 cm of acrylic stops Y-90 betas) and put lead outside it. Bremsstrahlung SPECT after radioembolization images these x-rays.</p>
+</section>
+
+<section><h3 id="s2-1-4">2.1.4 Positron Annihilation</h3>
+<p>A positron, the electron’s antiparticle, slows by ionization and excitation like an electron. Near the end of its track it meets an electron and both vanish. Their rest mass, 2 × 511 keV = 1.022 MeV, reappears as <strong>two 511 keV photons travelling in nearly opposite directions</strong> (<a class="xref" href="#ref-5">5</a>).</p>
+<p>PET detects the pair in coincidence and places the event on the line between the two detectors (Chapter 37). Two effects blur this. Annihilation happens where the positron stops, not where the nucleus decayed: <strong>positron range</strong> is small for F-18 (mean 0.6 mm) but large for Rb-82 (mean 7.1 mm) (<a class="xref" href="#ref-4">4</a>). And the photons are not exactly collinear, deviating by a fraction of a degree. The reverse process, pair production, needs photons above 1.022 MeV and plays no part in diagnostic imaging.</p>
+<p class="callout"><strong>Exam point.</strong> Each annihilation photon is 511 keV (1.022 MeV total), whatever the positron’s energy. These photons are far more penetrating than Tc-99m’s 140 keV, so PET shielding is much thicker.</p>
+</section>
+</section>
+
+<section><h2 id="s2-2">2.2 Photon Interactions</h2>
+<p>A photon does not slow down; it travels until a single interaction removes or deflects it. At diagnostic energies three interactions matter: coherent scattering, the photoelectric effect and Compton scattering (<a class="xref" href="#x-phy02-d2">Figure 2.2</a>). Which one occurs depends on photon energy and on the material’s atomic number (Z) and electron density, and it decides contrast, scatter and dose.</p>
+
+<figure class="fig" id="x-phy02-d2"><img src="/physics/img/PHY02-d2.svg" width="860" height="440" alt="Two schematic panels: a photon ejecting a K-shell photoelectron with an L-to-K transition emitting a characteristic x-ray, and a photon scattering off an outer electron at angle theta with a recoil electron"><figcaption><b class="cap-label">Figure 2.2.</b> <span class="cap-p"><strong>The two interactions that make the image.</strong> Left, photoelectric absorption: an inner-shell electron absorbs the photon and leaves with E − E<sub>B</sub>; filling the vacancy releases a characteristic x-ray or an Auger electron. Right, Compton scattering: the photon gives part of its energy to an outer electron and continues at angle θ with less energy.</span></figcaption></figure>
+
+<section><h3 id="s2-2-1">2.2.1 Coherent Scattering</h3>
+<p>In <strong>coherent</strong> (Rayleigh) scattering the photon interacts with the whole atom and leaves at a small angle with unchanged energy. Nothing is ionized and no dose is deposited. It matters only at low energy: in water it is about 12% of the attenuation coefficient near 25–30 keV and about 3% at 100 keV (<a class="xref" href="#ref-6">6</a>), a minor loss of contrast in mammography.</p>
+</section>
+
+<section><h3 id="s2-2-2">2.2.2 Photoelectric Effect</h3>
+<p>In the <strong>photoelectric effect</strong> the photon gives all its energy to a tightly bound inner-shell electron, usually from the K shell, and disappears. The <strong>photoelectron</strong> leaves with energy E − E<sub>B</sub> and deposits it within micrometres. An outer electron fills the vacancy, releasing a <strong>characteristic x-ray</strong> or an <strong>Auger electron</strong>. In tissue the binding energies are below 1 keV, so essentially all the photon energy stays put.</p>
+
+<h4 id="s2-2-2-dependence">Dependence on Z and energy</h4>
+<p>The probability varies roughly as <strong>Z<sup>3</sup>/E<sup>3</sup></strong>. Doubling the energy cuts it about eightfold, and bone (effective Z about 13) absorbs far more than soft tissue (about 7.4). Calculated from NIST XCOM, the photoelectric and Compton coefficients are equal at about 28 keV in water but near 55 keV in cortical bone (<a class="xref" href="#ref-6">6</a>), so in an 80 kV radiograph bone absorbs mainly by photoelectric effect while the surrounding soft tissue scatters.</p>
+
+<h4 id="s2-2-2-kedge">Absorption edges</h4>
+<p>A photon can eject a K electron only if its energy exceeds the K-shell binding energy. Crossing that energy, attenuation jumps: iodine’s mass attenuation coefficient rises from 6.6 to 35.8 cm<sup>2</sup>/g at 33.2 keV, about 5.5-fold (<a class="xref" href="#ref-7">7</a>). Contrast agents, detectors and filters are chosen around these <strong>K-edges</strong>.</p>
+
+<h4 id="s2-2-2-clinical">Clinical consequences</h4>
+<p>Photoelectric absorption creates contrast between materials of different Z (bone, iodine, barium, calcium) without scatter. The cost is dose: each event deposits the photon’s whole energy. Low-energy photons absorbed near the skin add dose but never reach the detector, hence filtration (Section 2.3.3). Raising kV shifts interactions toward Compton, lowering contrast and, for the same detector signal, patient dose.</p>
+</section>
+
+<section><h3 id="s2-2-3">2.2.3 Compton Scattering</h3>
+<p>In <strong>Compton scattering</strong> the photon strikes a loosely bound outer electron, gives it part of its energy and continues in a new direction. The binding energy is negligible, so the probability per gram depends only on electrons per gram, about 3 × 10<sup>23</sup> for most light elements, roughly 20% fewer for lead, and twice as many for hydrogen. Compton attenuation is therefore almost independent of Z, proportional to density, and falls only slowly with energy.</p>
+
+<h4 id="s2-2-3-energy">Energy and angle</h4>
+<p>The scattered energy is E′ = E / [1 + (E/511 keV)(1 − cos θ)]. At diagnostic energies the photon keeps most of its energy. An 80 keV photon keeps 69 keV at 90° and 61 keV at 180°, so the recoil electron gets at most 19 keV. A 140 keV Tc-99m photon keeps 130 keV at 45°, 110 keV at 90° and 90 keV at 180°; a backscattered 511 keV photon keeps 170 keV. Because a 20% window at 140 keV accepts 126–154 keV, gamma cameras cannot reject small-angle scatter.</p>
+
+<h4 id="s2-2-3-image">Scatter, image quality and dose</h4>
+<p>Compton scatter dominates in soft tissue above about 28 keV, so it dominates in radiography, fluoroscopy, CT and nuclear medicine (<a class="xref" href="#x-phy02-t2">Table 2.2</a>). Scattered photons fog the image and reduce contrast, which is why grids, air gaps and tight collimation exist; scatter grows with field size and patient thickness. Patient scatter is also the main source of staff dose, highest on the beam-entrance side.</p>
+<p>Compton contrast comes from differences in density, which is how CT separates fat, water and muscle. Multienergy CT goes further: because the photoelectric part depends on Z and the Compton part on electron density, scanning at two energies separates the two and distinguishes materials whose CT numbers overlap at a single energy (<a class="xref" href="#ref-8">8</a>).</p>
+
+<h4 id="s2-2-3-backscatter">Backscatter and skin dose</h4>
+<p>Photons scattered backward in the patient cross the entrance skin again, so skin dose exceeds the free-in-air kerma at the same point. The ratio, the <strong>backscatter factor</strong>, measured about 1.2 for small fields and up to about 1.5 for large, copper-filtered fields on interventional systems (<a class="xref" href="#ref-9">9</a>). The reference air kerma a fluoroscope displays excludes backscatter, so peak skin dose estimates must include it (Chapter 21). Tight collimation reduces it.</p>
+
+<figure class="tbl" id="x-phy02-t2"><figcaption><b class="cap-label">Table 2.2.</b> <span class="cap-title">Which interaction dominates where</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Situation</th><th>Energy</th><th>Dominant interaction (share of μ)</th></tr></thead>
+<tbody>
+<tr><td>Mammography, breast tissue</td><td>15–25 keV</td><td>Photoelectric (water, 20 keV: 67%)</td></tr>
+<tr><td>Soft tissue in radiography, fluoroscopy, CT</td><td>30–80 keV</td><td>Compton (water, 60 keV: 86%)</td></tr>
+<tr><td>Cortical bone, 80 kV beam</td><td>30–50 keV</td><td>Photoelectric (bone, 40 keV: 67%)</td></tr>
+<tr><td>Iodine or barium contrast</td><td>Just above 33.2 or 37.4 keV</td><td>Photoelectric at the K-edge</td></tr>
+<tr><td>Tc-99m in the patient</td><td>140 keV</td><td>Compton (water: 98%)</td></tr>
+<tr><td>Tc-99m in a NaI crystal</td><td>140 keV</td><td>Photoelectric (78%)</td></tr>
+<tr><td>Annihilation photons in the patient</td><td>511 keV</td><td>Compton (≈ 100%)</td></tr>
+<tr><td>511 keV in BGO or LSO crystals</td><td>511 keV</td><td>Compton; photoelectric 41% (BGO), 32% (LSO)</td></tr>
+<tr><td>Lead apron, diagnostic scatter</td><td>30–80 keV</td><td>Photoelectric (lead, 60 keV: 88%)</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Shares of the total attenuation coefficient computed from NIST XCOM partial cross sections (<a class="xref" href="#ref-6">6</a>); the remainder is mostly coherent scatter.</p></div>
+</figure>
+<p class="callout"><strong>Exam point.</strong> Photoelectric: ∝ Z<sup>3</sup>/E<sup>3</sup>, total absorption, no scatter, gives contrast and dose. Compton: ∝ electron density, nearly independent of Z, makes scatter. Compton dominates soft tissue above 25–30 keV; photoelectric dominates in mammography, bone at radiographic energies, contrast agents and lead.</p>
+</section>
+</section>
+
+<section><h2 id="s2-3">2.3 Photon Attenuation</h2>
+<p>Attenuation is the removal of photons from a beam by absorption or scatter. Each layer removes the same fraction of the photons reaching it, so a beam falls exponentially and never reaches zero.</p>
+
+<section><h3 id="s2-3-1">2.3.1 Linear and Mass Attenuation</h3>
+<p>For a narrow monoenergetic beam, N = N<sub>0</sub>e<sup>−μx</sup>. The <strong>linear attenuation coefficient</strong> μ (cm<sup>−1</sup>) is the fraction removed per centimetre, the sum of the coherent, photoelectric and Compton parts. It depends on energy, material and density. The <strong>mass attenuation coefficient</strong> μ/ρ (cm<sup>2</sup>/g) removes the density dependence: μ = (μ/ρ) × ρ, and ice, water and steam share one μ/ρ. CT numbers come from μ: HU = 1000 × (μ − μ<sub>water</sub>)/μ<sub>water</sub>.</p>
+<p>Worked example: water at 60 keV has μ/ρ = 0.206 cm<sup>2</sup>/g, so μ = 0.206 cm<sup>−1</sup> (<a class="xref" href="#ref-7">7</a>).</p>
+<ul>
+<li>10 cm transmits e<sup>−2.06</sup> ≈ 13% of primary photons; 20 cm about 1.6%.</li>
+<li>HVL = 0.693/μ = 3.4 cm; TVL = 2.303/μ = 3.32 × HVL = 11 cm.</li>
+<li>Mean free path = 1/μ = 1.44 × HVL = 4.9 cm.</li>
+</ul>
+<p><a class="xref" href="#x-phy02-d3">Figure 2.3</a> shows how μ/ρ changes with energy. Water falls steeply where the photoelectric effect dominates, then flattens where Compton takes over; bone starts far above water and converges with it near 100 keV; iodine and lead show their K-edges.</p>
+<p>These equations assume <strong>narrow-beam</strong> geometry, where scattered photons miss the detector. In a <strong>broad beam</strong>, such as a patient in a large field, some scatter reaches the detector, so transmission and apparent HVL are larger. That is why the clinical soft-tissue HVL at 80 kV is about 3–4 cm (<a class="xref" href="#ref-10">10</a>).</p>
+
+<figure class="fig" id="x-phy02-d3"><img src="/physics/img/PHY02-d3.svg" width="860" height="520" alt="Log-log graph of mass attenuation coefficient against photon energy from 20 to 200 keV for lead, iodine, cortical bone and water, showing the iodine K-edge at 33.2 keV and the lead K-edge at 88 keV"><figcaption><b class="cap-label">Figure 2.3.</b> <span class="cap-p"><strong>Mass attenuation coefficients across the diagnostic range.</strong> Water and bone fall steeply at low energy, then flatten and converge as Compton scatter takes over, so bone contrast fades at high kV. Iodine jumps at 33.2 keV and lead at 88.0 keV; just below its edge lead attenuates less per gram than iodine. NIST XCOM data (<a class="xref" href="#ref-6">6</a>).</span></figcaption></figure>
+</section>
+
+<section><h3 id="s2-3-2">2.3.2 Monoenergetic and Polyenergetic Photon Spectra</h3>
+<p>Radionuclide gamma rays are <strong>monoenergetic</strong> (140 keV for Tc-99m, 511 keV for annihilation). For them the exponential law is exact: transmission on a semilog plot is a straight line and every HVL is equal.</p>
+<p>An x-ray tube emits a <strong>polyenergetic</strong> spectrum: continuous bremsstrahlung up to the kV, plus tungsten characteristic lines at 59 and 67 keV above 69.5 kV (<a class="xref" href="#x-phy02-d4">Figure 2.4</a>). Low-energy photons are removed first, so the beam’s mean energy rises with depth and its transmission curve bends upward. No single μ describes it; HVL and effective energy are used instead.</p>
+<p>Multienergy CT makes the distinction practical. From two spectra or from photon-counting energy bins it calculates <strong>virtual monoenergetic images</strong>, which show the patient as if scanned with one chosen photon energy, from about 40 to 200 keV; a 70 keV image resembles a 120 kV scan (<a class="xref" href="#ref-8">8</a>).</p>
+</section>
+
+<section><h3 id="s2-3-3">2.3.3 Half-value Layer (HVL)</h3>
+<p>The <strong>half-value layer</strong> is the thickness of material that halves the beam’s air kerma, measured in millimetres of aluminium under narrow-beam conditions. It is the standard measure of <strong>beam quality</strong>. HVL rises with kV and filtration; mA and time change only the number of photons, not HVL.</p>
+<p>For an x-ray beam the second HVL is larger than the first, because the first layer has removed the softest photons. The <strong>homogeneity coefficient</strong>, HVL<sub>1</sub>/HVL<sub>2</sub>, is below 1 for x-rays and exactly 1 for a monoenergetic beam. In the model 80 kV beam of <a class="xref" href="#x-phy02-d4">Figure 2.4</a>, HVL<sub>1</sub> is 3.7 mm Al, HVL<sub>2</sub> 5.3 mm Al and the coefficient 0.70.</p>
+
+<figure class="fig" id="x-phy02-d4"><img src="/physics/img/PHY02-d4.svg" width="860" height="470" alt="Left, an 80 kV x-ray spectrum before and after 10 mm of extra aluminium, the filtered spectrum smaller and shifted to higher energy; right, semilog transmission through aluminium showing a curved line for the x-ray beam and a straight line for 37 keV photons"><figcaption><b class="cap-label">Figure 2.4.</b> <span class="cap-p"><strong>Filtration, HVL and effective energy.</strong> Left, 10 mm of extra aluminium removes low-energy photons preferentially, raising the mean energy of an 80 kV beam from 41 to 51 keV. Right, the beam’s transmission curves because it hardens (HVL<sub>1</sub> 3.7 mm, HVL<sub>2</sub> 5.3 mm); 37 keV photons, its effective energy, give a straight line. Computed for this book from a model tungsten spectrum (characteristic lines schematic) with NIST coefficients (<a class="xref" href="#ref-7">7</a>).</span></figcaption></figure>
+
+<h4 id="s2-3-3-dose">HVL, filtration and patient dose</h4>
+<p>Low-energy photons are absorbed in the first few centimetres of tissue: they add skin dose and never reach the detector. A metal filter (aluminium, plus copper in fluoroscopy) removes them first. For the same detector signal, a harder beam gives a lower entrance dose, at some cost in contrast and tube loading. FDA therefore sets a minimum HVL: 2.9 mm Al at 80 kVp for systems made since June 2006 (<a class="xref" href="#ref-11">11</a>; Chapter 5).</p>
+<p>Tissue HVL also gives depth dose. With a soft-tissue HVL of 4 cm, an organ 8 cm deep (two HVLs) receives about 25% of the entrance dose; with 3 cm it receives about 16% (2.7 HVLs). This underlies quick fetal-dose estimates (Chapter 13).</p>
+<p class="callout"><strong>Exam point.</strong> HVL = 0.693/μ; TVL ≈ 3.3 HVL. After n HVLs, (½)<sup>n</sup> remains: 2 leave 25%, 3 leave 12.5%, 10 about 0.1%. Filtration and kV raise HVL; mAs does not.</p>
+
+<h4 id="s2-3-3-effective">Effective energy</h4>
+<p>The <strong>effective energy</strong> of an x-ray beam is the energy of monoenergetic photons with the same HVL. The model 80 kV beam behaves like 37 keV photons, a little below its 41 keV mean. Effective energy is usually one-third to one-half of the kV; heavily filtered CT beams sit near half, about 60 keV at 120 kV (<a class="xref" href="#ref-10">10</a>). So an 80 kV beam acts like 35–40 keV photons: Compton in soft tissue, photoelectric in bone and iodine.</p>
+
+<h4 id="s2-3-3-hardening">Beam hardening</h4>
+<p><strong>Beam hardening</strong>, the rise in mean energy as a polyenergetic beam crosses matter, is the purpose of filtration but a nuisance inside the patient. Thick body parts harden the beam and lower radiographic contrast. CT reconstruction assumes attenuation proportional to path length; long paths harden the beam, so the centre of a uniform object reads too low (<strong>cupping</strong>), and rays through two dense objects, such as petrous bones or bilateral hip prostheses, leave <strong>dark streaks</strong> between them. Software corrections reduce these (Chapter 24). A multienergy scanner can go further: a virtual monoenergetic image contains no low-energy photons to be removed, so reconstructions at high energy suppress hardening streaks, and for metal the best setting reported lies between roughly 110 and 150 keV, depending on scanner and implant (<a class="xref" href="#x-phy02-p2">Figure 2.5</a>) (<a class="xref" href="#ref-8">8</a>).</p>
+
+<figure class="fig" id="x-phy02-p2"><img src="/api/img?k=phys/PHY02-p2.webp" width="1000" height="780" alt="Three axial CT images of the abdomen with metal hardware, showing streaks around the metal decreasing from the first image to the third"><figcaption><b class="cap-label">Figure 2.5.</b> <span class="cap-p"><strong>Streaks shrink at higher virtual monoenergetic energies.</strong> The same multienergy CT section through metal hardware, shown at 65 keV (a), 100 keV (b) and 150 keV (c). Dark bands (asterisk) and streaks (arrows) are prominent at 65 keV and much reduced at 150 keV, at the cost of soft-tissue and iodine contrast. <span class="cap-src">Source: Rajiah P et al, RadioGraphics 2020, Figure 8.</span></span></figcaption></figure>
+</section>
+
+<section><h3 id="s2-3-4">2.3.4 Interactions in Materials of Clinical Interest</h3>
+<p>Each material in the imaging chain is chosen for how it attenuates. Recurring K-edges: iodine 33.2 keV, cesium 36.0, barium 37.4, gadolinium 50.2, tungsten 69.5, lead 88.0, selenium 12.7 and calcium only 4.0 keV (<a class="xref" href="#ref-12">12</a>).</p>
+
+<h4 id="s2-3-4-tissues">Tissues</h4>
+<p>Natural contrast comes from density, effective Z and electrons per gram. Soft tissue has an effective Z near 7.4 and density near 1.0–1.06 g/cm<sup>3</sup>; fat is slightly lower in both (density about 0.92–0.95 g/cm<sup>3</sup>; more hydrogen, less oxygen); cortical bone has an effective Z near 13 and density near 1.9 g/cm<sup>3</sup>; inflated lung is mostly air. Fat and water differ by under 10% in density and only a little in effective Z, so their contrast is subtle at most energies. At mammographic energies the Z<sup>3</sup> photoelectric dependence magnifies that small Z difference, which is why low kV is used to see glandular tissue against fat.</p>
+<p>Bone contrast depends strongly on energy. Per gram, cortical bone attenuates 3.5 times as much as water at 30 keV, 1.5 times at 60 keV and 1.1 times at 100 keV; including bone’s density, the ratio of μ falls from about 6.8 to about 2 (<a class="xref" href="#ref-7">7</a>). High-kV chest radiography (110–125 kV) uses this to make ribs less conspicuous.</p>
+
+<h4 id="s2-3-4-contrast">Radiographic contrast agents</h4>
+<p>A contrast agent is radio-opaque because it puts a concentrated high-Z element, iodine (Z = 53) or barium (Z = 56), where tissue would be. Their K-edges sit at the low end of the diagnostic spectrum, so photoelectric absorption is greatest for photons just above 33–37 keV. Iodine studies therefore use about 60–80 kV in radiography and fluoroscopy, and low kV or low-energy virtual monoenergetic images in CT angiography. Barium studies use about 100–120 kV: barium attenuates so strongly that penetration, not contrast, is the limit.</p>
+<p>As the virtual monoenergetic energy approaches iodine’s K-edge, opacified blood brightens several-fold (<a class="xref" href="#x-phy02-p1">Figure 2.6</a>). This can rescue a poorly opacified study or permit less contrast medium, at the cost of more noise; iodine maps and virtual noncontrast images use the same energy dependence (<a class="xref" href="#ref-8">8</a>).</p>
+
+<figure class="fig" id="x-phy02-p1"><img src="/api/img?k=phys/PHY02-p1.webp" width="1000" height="660" alt="Six axial CT images at the level of the main pulmonary artery reconstructed at 90, 80, 70, 60, 50 and 40 keV, the contrast-filled vessels growing brighter as the energy decreases"><figcaption><b class="cap-label">Figure 2.6.</b> <span class="cap-p"><strong>Iodine attenuation rises toward its K-edge.</strong> Virtual monoenergetic images from 90 to 40 keV at the main pulmonary artery. The opacified artery climbs from about 185 HU to about 840 HU, while unenhanced soft tissue changes much less, because photoelectric absorption by iodine grows steeply as energy falls toward 33 keV. <span class="cap-src">Source: Rajiah P et al, RadioGraphics 2020, Figure 6.</span></span></figcaption></figure>
+
+<h4 id="s2-3-4-detectors">Detectors</h4>
+<p>Detectors need high Z and density with K-edges just below the energies of interest. Cesium iodide and gadolinium oxysulfide absorb diagnostic x-rays mostly by photoelectric effect. Amorphous selenium (K-edge 12.7 keV) is efficient for mammography but attenuates far less at radiographic energies. A 9.5 mm sodium iodide crystal stops most 140 keV photons, largely by photoelectric absorption (78% of μ), giving a clean photopeak, but only about a quarter of 511 keV photons (<a class="xref" href="#ref-6">6</a>), so PET uses denser BGO and LSO/LYSO. Since the 2018 curriculum, photon-counting CT has arrived (FDA clearance of a cadmium telluride system in 2021 and a deep-silicon system in 2026): its detectors record each photon’s energy, and thresholds set around K-edges can separate contrast agents (<a class="xref" href="#ref-13">13</a>, <a class="xref" href="#ref-8">8</a>).</p>
+
+<h4 id="s2-3-4-shielding">Shielding materials</h4>
+<p>Lead (Z = 82, 11.35 g/cm<sup>3</sup>) dominates shielding because its photoelectric absorption is enormous at diagnostic energies. Its narrow-beam HVL, from NIST XCOM, is about 0.12 mm at 60 keV and 0.26 mm at 140 keV, but 3.9 mm at 511 keV, about 15 times thicker (<a class="xref" href="#ref-6">6</a>). Hence heavy PET syringe shields and walls.</p>
+<p>Aprons are rated in lead equivalence, usually 0.25, 0.35 or 0.5 mm; at 100 kVp, 0.25 mm aprons attenuated about 90% and 0.5 mm about 97% in one study (<a class="xref" href="#ref-14">14</a>). Lead absorbs less just below its 88 keV edge, so lighter composite aprons mix in elements whose K-edges fall in that gap, such as tin (29.2 keV), antimony (30.5 keV) and tungsten (69.5 keV), often with bismuth; their protection depends on the spectrum, so check them at the kV in use. Rooms use lead, concrete, gypsum or steel (Chapter 12); beta emitters need plastic first (Section 2.1.3).</p>
+<p class="callout"><strong>Exam point.</strong> Best iodine contrast comes from photons just above 33 keV: 60–80 kV radiography, low-kV or 40–50 keV monoenergetic CT. Barium: 100–120 kV for penetration. Lead HVL: fractions of a millimetre at diagnostic energies, about 4 mm at 511 keV.</p>
+</section>
+</section>
+
+<section><h2 id="phy02-key">Key Points</h2>
+<ul>
+<li>Charged particles lose energy continuously and have a finite range; photons are attenuated exponentially and have none.</li>
+<li>LET (keV/µm): about 0.2–2 for x-rays, gamma rays and electrons; 100–200 for alpha particles.</li>
+<li>Heavy charged particles deposit most energy in a Bragg peak; electrons follow tortuous paths.</li>
+<li>Bremsstrahlung rises with Z and electron energy and is about 1% efficient for 100 keV electrons in tungsten. Shield beta emitters with plastic first.</li>
+<li>Annihilation gives two 511 keV photons about 180° apart; positron range blurs PET (F-18 0.6 mm, Rb-82 7.1 mm mean).</li>
+<li>Photoelectric: ∝ Z<sup>3</sup>/E<sup>3</sup>, jumps at K-edges, full absorption, contrast and dose. Compton: ∝ electron density, nearly Z-independent, scatter.</li>
+<li>Compton dominates in soft tissue above about 28 keV; backscatter raises skin dose by a factor of about 1.2–1.5.</li>
+<li>E′ = E/[1 + (E/511)(1 − cos θ)]: backscattered 140 keV photons keep 90 keV; 45° scatter (130 keV) stays in a 20% window.</li>
+<li>HVL = 0.693/μ; TVL = 3.32 HVL; mean free path = 1.44 HVL; water at 60 keV has an HVL of 3.4 cm.</li>
+<li>X-ray beams harden: HVL<sub>2</sub> &gt; HVL<sub>1</sub>, effective energy one-third to one-half of kV; filtration raises HVL and lowers skin dose (FDA minimum 2.9 mm Al at 80 kVp).</li>
+<li>K-edges: iodine 33.2, barium 37.4, gadolinium 50.2, lead 88.0 keV. Iodine contrast peaks just above 33 keV; high-energy monoenergetic CT reduces beam hardening.</li>
+</ul>
+</section>
+
+<section class="refs"><h2 id="phy02-refs">References</h2><ol>
+<li id="ref-1">International Commission on Radiation Units and Measurements. ICRU Report 90: Key Data for Ionizing-Radiation Dosimetry: Measurement Standards and Applications. J ICRU 2014;14(1).</li>
+<li id="ref-2">Berger MJ, Coursey JS, Zucker MA, Chang J. ESTAR, PSTAR, and ASTAR: Computer Programs for Calculating Stopping-Power and Range Tables for Electrons, Protons, and Helium Ions (NIST Standard Reference Database 124). https://physics.nist.gov/PhysRefData/Star/Text/intro.html</li>
+<li id="ref-3">Podgorsak EB, ed. Radiation Oncology Physics: A Handbook for Teachers and Students. Chapter 14, Basic Radiobiology. Vienna: International Atomic Energy Agency; 2005.</li>
+<li id="ref-4">Conti M, Eriksson L. Physics of pure and non-pure positron emitters for PET: a review and a discussion. EJNMMI Phys 2016;3(1):8. doi:10.1186/s40658-016-0144-5</li>
+<li id="ref-5">National Institute of Standards and Technology. CODATA value: electron mass energy equivalent in MeV. https://physics.nist.gov/cgi-bin/cuu/Value?mec2mev</li>
+<li id="ref-6">Berger MJ, Hubbell JH, Seltzer SM, et al. XCOM: Photon Cross Sections Database (NIST Standard Reference Database 8). https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html</li>
+<li id="ref-7">Hubbell JH, Seltzer SM. Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients (NIST Standard Reference Database 126). https://physics.nist.gov/PhysRefData/XrayMassCoef/</li>
+<li id="ref-8">Rajiah P, Parakh A, Kay F, Baruah D, Kambadakone AR, Leng S. Update on multienergy CT: physics, principles, and applications. RadioGraphics 2020;40(5):1284–1308. doi:10.1148/rg.2020200038</li>
+<li id="ref-9">DeLorenzo MC, Goode AR. Evaluation of skin dose calculation factors in interventional fluoroscopy. J Appl Clin Med Phys 2019;20(12):159–168. doi:10.1002/acm2.12725</li>
+<li id="ref-10">American Association of Physicists in Medicine. Diagnostic Radiology Residents Physics Curriculum, Module 2: Interactions of Ionizing Radiation with Matter. AAPM; December 2018.</li>
+<li id="ref-11">U.S. Food and Drug Administration. 21 CFR 1020.30(m), Beam quality (minimum half-value layer). https://www.ecfr.gov/current/title-21/section-1020.30</li>
+<li id="ref-12">Lawrence Berkeley National Laboratory. X-Ray Data Booklet, Table 1-1: Electron binding energies. https://xdb.lbl.gov/Section1/Table_1-1b.htm</li>
+<li id="ref-13">U.S. Food and Drug Administration. FDA clears first major imaging device advancement for computed tomography in nearly a decade, 30 September 2021. https://www.fda.gov/news-events/press-announcements/fda-clears-first-major-imaging-device-advancement-computed-tomography-nearly-decade; GE HealthCare. Photonova Spectra photon-counting CT receives FDA clearance, March 2026. https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcares-photonova-spectra-photon-counting-ct-receives-fda-clearance</li>
+<li id="ref-14">Livingstone RS, Varghese A. A simple quality control tool for assessing integrity of lead equivalent aprons. Indian J Radiol Imaging 2018;28(2):258–262. doi:10.4103/ijri.ijri_374_17</li>
+</ol></section>

@@ -1,0 +1,133 @@
+{
+  "slot": "PD10",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 2-year-old boy has a palpable abdominal mass and abdominal distension. Contrast-enhanced axial CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "6755943/gs-08-S3-S168-f1.webp", "crop": [0.505, 0, 1, 0.38], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Neuroblastoma", "Wilms tumor", "Hepatoblastoma", "Adrenal hemorrhage", "Mesoblastic nephroma"],
+      "answer": 0,
+      "explain": "A large heterogeneous suprarenal mass with coarse calcifications that crosses the midline and wraps around the aorta and its branches is classic neuroblastoma; calcification is seen in the large majority of cases on CT. Wilms tumor is the main differential, but it arises within the kidney, calcifies infrequently, and tends to displace vessels and invade the IVC rather than encase arteries.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 10-day-old girl has a suprarenal mass detected on a screening abdominal ultrasound. Grayscale imaging is shown. Which additional evaluation best helps distinguish this lesion from neonatal adrenal hemorrhage?",
+      "image": { "src": "6755943/gs-08-S3-S168-f1.webp", "crop": [0, 0, 0.495, 0.38], "alt": "Grayscale abdominal ultrasound" },
+      "options": ["Color Doppler with follow-up ultrasound", "Non-contrast CT of the abdomen", "Percutaneous core biopsy", "Tc-99m MDP bone scintigraphy", "Plain abdominal radiograph"],
+      "answer": 0,
+      "explain": "Congenital neuroblastoma is a heterogeneous, vascularized solid mass, sometimes with cystic components. Adrenal hemorrhage has no internal flow on color Doppler and evolves (liquefies and shrinks) on serial ultrasound, so Doppler plus short-interval follow-up separates the two without radiation. Biopsy or CT is unnecessary as a first step in a neonate.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 3-year-old boy has an abdominal mass. Axial fat-suppressed T2-weighted MRI is shown. The tumor surrounds more than half the circumference of the aorta. MIBG scintigraphy and bilateral bone marrow biopsies show no distant disease. Which INRG stage applies?",
+      "image": { "src": "6755943/gs-08-S3-S168-f1.webp", "crop": [0, 0.4, 0.495, 0.83], "alt": "Axial fat-suppressed T2-weighted MRI of the upper abdomen" },
+      "options": ["L1", "L2", "M", "MS"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "INRGSS stage L2 is a localized tumor with at least one image-defined risk factor; encasement of the aorta is an IDRF. L1 requires a localized tumor confined to one compartment with no IDRF. M and MS need distant metastatic disease, which has been excluded here.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 4-month-old girl has rapidly enlarging hepatomegaly and an adrenal mass. Axial CT of the liver is shown. Bone marrow biopsy shows 5% tumor cells, and MIBG shows no uptake in bone. Which INRG stage applies?",
+      "image": { "src": "6755943/gs-08-S3-S168-f1.webp", "crop": [0.505, 0.415, 0.96, 0.79], "alt": "Axial CT of the upper abdomen" },
+      "options": ["L1", "L2", "M", "MS"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Stage MS is metastatic disease limited to skin, liver and/or bone marrow in a child younger than 18 months, with marrow involvement under 10% and MIBG negative in bone and marrow. This infant's diffuse liver infiltration fits MS, which carries a favorable prognosis and may regress. The same liver disease in an older child, or with cortical bone metastases, would be stage M.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 3-year-old boy has a large right suprarenal mass. Contrast-enhanced axial CT is shown. Click the vessel that is encased by tumor.",
+      "image": { "src": "6755943/gs-08-S3-S168-f4.webp", "crop": [0, 0, 0.5, 0.53], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "spot": [0.49, 0.38, 0.62, 0.57],
+      "explain": "The enhancing artery arising anteriorly from the aorta (celiac axis) runs through the midline component of the tumor with no intervening fat plane. Encasement of the origin of the celiac axis or superior mesenteric artery is an image-defined risk factor that makes the tumor at least stage L2. The calcified mass on the right is the primary tumor, not a vessel.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 3-year-old with an adrenal neuroblastoma undergoes staging contrast-enhanced CT. Which IDRF descriptor best applies to the relationship between the tumor and the artery arising anteriorly from the aorta?",
+      "image": { "src": "6755943/gs-08-S3-S168-f4.webp", "crop": [0.5, 0, 1, 0.53], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Encasement", "Contact", "Separation", "Flattening", "Infiltration"],
+      "answer": 0,
+      "explain": "For an artery, encasement means no visible normal tissue between tumor and vessel with involvement of more than 50% of the circumference. Contact is the tempting choice: it is used when less than 50% of the circumference is involved. Separation (a visible fat plane) and flattening (a compressed vein that keeps a lumen) are not IDRFs, and infiltration refers to tumor growing into an organ with ill-defined margins.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 2-year-old with a left adrenal neuroblastoma has a coronal contrast-enhanced CT. Which image-defined risk factor is shown?",
+      "image": { "src": "6755943/gs-08-S3-S168-f6.webp", "crop": [0, 0.51, 0.44, 1], "alt": "Coronal contrast-enhanced CT of the abdomen" },
+      "options": ["Invasion of the renal pedicle", "Intraspinal extension above L2", "Infiltration of the porta hepatis", "Thoracoabdominal extension", "Encasement of the iliac vessels"],
+      "answer": 0,
+      "explain": "Soft-tissue tumor surrounds the aorta at the level of the renal arteries, which course through the mass. In IDRF terms, any contact with or encasement of the renal artery or vein counts as invasion of the renal pedicle and is an IDRF. The iliac vessels and spinal canal are not involved on this image.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 2-year-old with a left adrenal neuroblastoma has staging CT. Which relationship between tumor and adjacent structure counts as an image-defined risk factor?",
+      "options": ["Encasement of the celiac axis origin", "Encasement of the inferior mesenteric artery", "Fat plane separating tumor from the aorta", "Flattened IVC with a visible lumen", "Intraspinal tumor confined below L2"],
+      "answer": 0,
+      "explain": "Encasement of the origin of the celiac axis or superior mesenteric artery is an IDRF. Encasement of the inferior mesenteric artery is specifically excluded because injuring it at surgery does not cause significant complications. Separation and a flattened vein with a visible lumen are reportable but are not IDRFs, and intraspinal extension below L2 does not qualify.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 9-month-old has a left paraspinal neuroblastoma extending through the neural foramina into the spinal canal. Which description makes the intraspinal component an image-defined risk factor?",
+      "options": ["Occupies more than one-third of the canal above L2", "Occupies less than one-third of the canal at L4", "Widens a single neural foramen at L5", "Abuts the psoas muscle at L3", "Extends into the sacral canal below S1"],
+      "answer": 0,
+      "explain": "Intraspinal extension is an IDRF when tumor occupies more than one-third of the spinal canal in the axial plane above the level of L2, or effaces the perimedullary leptomeningeal spaces or alters cord signal. Below L2 the canal contains the cauda equina rather than the cord, so extension there is not counted as an IDRF.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "On MRI of an adrenal neuroblastoma, the tumor surrounds the left renal vein. Which appearance qualifies the vein as encased rather than merely flattened?",
+      "options": ["Vein compressed with no visible lumen", "Vein compressed with a partial lumen", "Fat plane between vein and tumor", "Vein displaced but round", "Vein dilated proximal to the tumor"],
+      "answer": 0,
+      "explain": "Because veins are compressible, encasement of a vein is defined by flattening with no visible lumen and no intervening normal tissue. A vein that is compressed but keeps a partially visible lumen is described as flattened, which is reportable but not an IDRF. A preserved fat plane is separation.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 4-year-old with a left upper abdominal neuroblastoma has enlarged posterior mediastinal lymph nodes and a small amount of ascites containing malignant cells. No other disease is found. How should these findings be classified?",
+      "options": ["Locoregional disease, not metastatic", "Distant metastatic disease, stage M", "Metastatic disease, stage MS", "Multifocal primary neuroblastoma", "Unstageable without surgery"],
+      "answer": 0,
+      "explain": "Lymph nodes in the adjacent compartment (mediastinal nodes for an upper abdominal tumor, inguinal nodes for a pelvic tumor) are considered locoregional, not metastatic. Ascites or pleural effusion, even with malignant cells, is also not metastatic unless distant from the primary compartment. Stage M requires disease not contiguous with the primary, including nonregional nodes.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 3-year-old has a large right upper quadrant mass. Which imaging feature most favors Wilms tumor over neuroblastoma?",
+      "options": ["Tumor thrombus extending into the IVC", "Coarse calcifications in most of the mass", "Encasement of the aorta and celiac axis", "Extension through the neural foramina", "Crossing of the midline behind the aorta"],
+      "answer": 0,
+      "explain": "Wilms tumor is a renal mass that often invades the renal vein and IVC and metastasizes to the lungs; it calcifies in under 10% of cases, usually in a curvilinear pattern. Neuroblastoma arises outside the kidney, calcifies in most cases, and typically encases and displaces vessels, crosses the midline, and can grow into the spinal canal.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 2-year-old with abdominal neuroblastoma completes chemotherapy and is being planned for resection. Which modality best assesses residual solid tumor and calcification before surgery?",
+      "options": ["Contrast-enhanced CT", "Non-contrast MRI", "Whole-body MRI", "I-123 MIBG scintigraphy", "Grayscale ultrasound"],
+      "answer": 0,
+      "explain": "After chemotherapy, calcification typically increases as the tumor necroses, and CT depicts calcification and residual solid tissue better than MRI, which assesses calcification poorly. MRI is preferred for marrow, intraspinal extension, and follow-up to limit radiation, while MIBG is used for metastatic disease rather than surgical planning.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 3-year-old with an MIBG-negative neuroblastoma undergoes Tc-99m MDP bone scintigraphy for staging. Which finding is most likely to be misread as skeletal metastasis?",
+      "options": ["Physiologic uptake at growing metaphyses", "Uptake at a healing rib fracture", "Renal excretion of tracer", "Soft-tissue uptake in the primary tumor", "Injection-site extravasation"],
+      "answer": 0,
+      "explain": "Children have intense physiologic tracer uptake at the growth plates and metaphyses, the same sites where neuroblastoma commonly metastasizes, so symmetric metaphyseal activity can be mistaken for disease. This limits bone scintigraphy, which is reserved for tumors that are not MIBG avid. Uptake within the primary tumor is common but is not mistaken for skeletal metastasis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 20-month-old girl has rapid, multidirectional eye movements, ataxia, and irregular jerking of the limbs. Imaging is ordered to look for an underlying tumor. Which tumor is most likely?",
+      "options": ["Neuroblastoma", "Wilms tumor", "Hepatoblastoma", "Medulloblastoma", "Rhabdomyosarcoma"],
+      "answer": 0,
+      "explain": "Opsoclonus-myoclonus (rapid chaotic eye movements, ataxia, and myoclonus) is the most common paraneoplastic syndrome of neuroblastoma and may occur with localized disease, so the search should include the chest, abdomen, and pelvis along the sympathetic chain. Medulloblastoma can cause ataxia but not this paraneoplastic picture.",
+      "ref": "s2"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slot": "MK10",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old man with long-standing type 2 diabetes and dense peripheral neuropathy has a progressively swollen, deformed left foot. The skin is intact with no ulcer, and he has palpable pedal pulses. Bilateral foot radiographs are shown. What is the most likely diagnosis?",
+      "image": { "src": "3819473/DFA-4-21855-g001.webp", "crop": [0.02, 0.03, 0.46, 1], "alt": "Bilateral dorsoplantar radiograph of the feet" },
+      "options": ["Charcot neuro-osteoarthropathy", "Diabetic foot osteomyelitis", "Tophaceous gout", "Rheumatoid arthritis", "Metatarsal stress fracture"],
+      "answer": 0,
+      "explain": "The left midfoot shows bone destruction, joint fragmentation and malalignment at the tarsometatarsal and intertarsal joints, the classic pattern of Charcot neuro-osteoarthropathy in a neuropathic foot with preserved pulses. Osteomyelitis is the main differential, but it almost always arises beneath an ulcer and typically involves the toes and forefoot rather than the midfoot.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 61-year-old woman with diabetes has an infected foot ulcer. By what route does osteomyelitis of the foot most often develop in a patient like this?",
+      "options": ["Contiguous spread from an overlying soft-tissue ulcer", "Hematogenous seeding from bacteremia", "Direct inoculation during prior surgery", "Spread from an adjacent septic tendon sheath", "Lymphatic spread from cellulitis of the leg"],
+      "answer": 0,
+      "explain": "Almost all diabetic foot osteomyelitis results from contiguous spread of infection from a soft-tissue ulcer to the underlying bone, so bone infection is sought directly beneath an ulcer or sinus tract. Hematogenous osteomyelitis is a pattern of children and of the spine, and is rare in the diabetic foot.",
+      "ref": "abstract"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 63-year-old man with diabetic neuropathy has a warm, swollen foot. MRI shows marrow edema and joint subluxation. Involvement of which location most favors Charcot neuro-osteoarthropathy over osteomyelitis?",
+      "options": ["Tarsometatarsal and midtarsal joints", "Distal phalanx of the great toe", "First metatarsal head beneath an ulcer", "Fifth metatarsal head beneath an ulcer", "Posterior calcaneus beneath a heel ulcer"],
+      "answer": 0,
+      "explain": "Charcot neuro-osteoarthropathy characteristically affects the midfoot (Lisfranc and Chopart joints), with periarticular subchondral marrow change, deformity and debris. Osteomyelitis follows the ulcers, which occur at pressure points over the toes, metatarsal heads and occasionally the heel, so marrow change under a forefoot ulcer favors infection.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 64-year-old man with diabetes has a 3 cm2 ulcer beneath the first metatarsal head. A sterile blunt metal probe inserted into the wound meets a hard, gritty surface. What does this finding most strongly suggest?",
+      "options": ["Underlying osteomyelitis", "Charcot neuro-osteoarthropathy", "Superficial cellulitis only", "Plantar fascia rupture", "Retained foreign body"],
+      "answer": 0,
+      "explain": "A positive probe-to-bone test, especially in a large ulcer (over 2 cm2) where osteomyelitis is common, markedly increases the likelihood of underlying osteomyelitis: if the probe can reach bone, so can bacteria. Charcot neuro-osteoarthropathy is a non-infectious process that usually presents with intact skin, so bone exposed through an ulcer points to infection.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 55-year-old woman with diabetes has had an infected ulcer over the second metatarsal head for 5 days. Foot radiographs are normal. Clinical suspicion of osteomyelitis remains high. What is the next best imaging study?",
+      "options": ["MRI of the foot", "Three-phase bone scintigraphy", "Non-contrast CT of the foot", "Ultrasound of the forefoot", "Repeat radiographs in 48 hours"],
+      "answer": 0,
+      "explain": "Radiographic signs of osteomyelitis (demineralization, periosteal reaction, cortical destruction) need 40-50% bone loss and appear only after 2-3 weeks, so normal early films do not exclude infection. MRI is the best advanced test, showing both bone involvement and soft-tissue extent. A three-phase bone scan is sensitive but poorly specific, and radiographs repeated in 48 hours will not yet have changed.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 60-year-old man with diabetes had a midfoot arthrodesis with plates and screws. He now has a new ulcer and a red, swollen midfoot, and the question is osteomyelitis versus active Charcot arthropathy. Which study best distinguishes these and is unaffected by the metal?",
+      "options": ["Labeled leukocyte scintigraphy", "MRI with STIR imaging", "Three-phase bone scintigraphy", "Weight-bearing radiographs", "Non-contrast CT"],
+      "answer": 0,
+      "explain": "Labeled leukocyte scintigraphy (preferably 99mTc-labeled, which gives better resolution than 111In) is as sensitive as a bone scan but more specific, is better at separating osteomyelitis from Charcot arthropathy, and unlike MRI is not degraded by metal implants. A three-phase bone scan is positive in both conditions, and MRI would be limited by susceptibility artifact from the hardware.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 59-year-old man with known chronic Charcot arthropathy of the midfoot is evaluated for possible infection. A three-phase bone scan shows increased activity in all three phases at the midfoot. What is the best interpretation?",
+      "options": ["Nonspecific, because Charcot arthropathy alone can cause this", "Diagnostic of midfoot osteomyelitis", "Indicates soft-tissue cellulitis without bone involvement", "Indicates avascular necrosis of the navicular", "Effectively excludes osteomyelitis"],
+      "answer": 0,
+      "explain": "Three-phase bone scintigraphy is highly sensitive but poorly specific: trauma, arthritis, remodeling bone, recent surgery and Charcot arthropathy all give false-positive results. A positive scan in a Charcot foot therefore does not establish infection, whereas a negative scan essentially excludes it; labeled leukocyte imaging or MRI is needed to go further.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 57-year-old man with diabetes has a plantar ulcer and a swollen foot. Which MRI finding most favors osteomyelitis rather than Charcot neuro-osteoarthropathy?",
+      "options": ["Focal low T1 and high T2 marrow signal in bone beneath the ulcer", "Low subchondral signal on both T1 and T2 at several midfoot joints", "Periarticular subchondral marrow edema with intact overlying skin", "Midfoot joint subluxation with bony debris", "Subchondral cystlike lesions at the tarsometatarsal joints"],
+      "answer": 0,
+      "explain": "Osteomyelitis shows focal marrow replacement (low T1, high T2/STIR) in bone directly contiguous with a cutaneous ulcer or sinus tract, often with cortical disruption and adjacent soft-tissue inflammation. Periarticular, subchondral, multi-joint midfoot signal change with deformity, debris and intact skin is the Charcot pattern, and low signal on both T1 and T2 reflects subchondral sclerosis rather than infection.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "Radiographs of a 66-year-old diabetic man with long-standing forefoot infection show a dense fragment of devitalized bone separated from the surrounding viable bone. What is this fragment called?",
+      "options": ["Sequestrum", "Involucrum", "Cloaca", "Brodie abscess", "Bone island"],
+      "answer": 0,
+      "explain": "A sequestrum is necrotic bone that has separated from living bone and looks relatively dense; it is a hallmark of chronic osteomyelitis and a nidus for persistent infection. An involucrum is the shell of new periosteal bone that forms around the infected bone, and a cloaca is the opening through which sequestra or pus drain.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 62-year-old woman with diabetes and a chronic foot ulcer has nonspecific marrow changes on imaging. With no other explanation, which laboratory finding most supports osteomyelitis over Charcot neuro-osteoarthropathy?",
+      "options": ["ESR above 70 mm/hour", "Elevated bone-specific alkaline phosphatase", "Elevated urinary deoxypyridinoline", "Elevated serum uric acid", "Low serum 25-hydroxyvitamin D"],
+      "answer": 0,
+      "explain": "A markedly elevated ESR (over 70 mm/hour) without another cause supports diabetic foot osteomyelitis, while systemic inflammatory markers are usually normal in Charcot arthropathy despite local inflammation. Bone turnover markers such as bone-specific alkaline phosphatase and deoxypyridinoline rise in acute Charcot arthropathy but do not reliably separate it from osteomyelitis.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 58-year-old man with diabetes has suspected osteomyelitis of the calcaneus beneath a draining heel ulcer. The clinicians want to identify the organism to target antibiotics. How should the specimen be obtained?",
+      "options": ["Percutaneous bone biopsy through intact, uninfected skin", "Bone biopsy through the ulcer bed", "Swab culture of the sinus tract", "Superficial swab of the ulcer base", "Blood cultures alone"],
+      "answer": 0,
+      "explain": "Bone culture with histopathology is the criterion standard and the only way to define the pathogen; the biopsy should pass through clinically uninfected skin after antisepsis, with imaging guidance as needed. Sinus tract and soft-tissue cultures do not reliably predict bone pathogens, and sampling through the ulcer risks contamination by colonizing flora.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 65-year-old woman with diabetes has a forefoot ulcer. Under the international consensus criteria for diabetic foot osteomyelitis, which single imaging finding by itself places the diagnosis in the definite category?",
+      "options": ["Intraosseous abscess on MRI", "Bone marrow edema on MRI", "Cortical destruction on radiographs", "Cloaca on MRI", "Increased uptake on a three-phase bone scan"],
+      "answer": 0,
+      "explain": "An intraosseous abscess on MRI is one of the findings that alone make osteomyelitis definite (over 90% post-test probability). Marrow edema, a cloaca, or radiographic cortical destruction are each only possible criteria, and marrow edema reaches probable only when accompanied by other signs of osteomyelitis.",
+      "ref": "s6"
+    }
+  ]
+}

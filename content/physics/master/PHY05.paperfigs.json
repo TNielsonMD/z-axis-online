@@ -1,0 +1,4 @@
+[
+  { "file": "PHY05-p1", "pdf": "kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.pdf", "page": 8, "figure": "Figure 4", "panels": "b and c", "crop": [0.112, 0.294, 0.853, 0.524], "note": "CT pulmonary angiograms at 100 kV and 80 kV chosen by automatic voltage selection" },
+  { "file": "PHY05-p2", "pdf": "kalra-et-al-2015-ct-radiation-key-concepts-for-gentle-and-wise-use.pdf", "page": 7, "figure": "Figure 3", "panels": "all", "crop": [0.508, 0.306, 0.886, 0.556], "note": "low-dose stone CT with a high AEC noise index" }
+]

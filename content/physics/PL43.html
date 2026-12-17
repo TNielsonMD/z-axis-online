@@ -1,0 +1,89 @@
+<!--title: Cone-beam CT, road maps, processing and applications-->
+<section><h2 id="s10-2-1-7">Cone-beam CT on the C-arm</h2>
+<p>Two modes are left over from Lesson 42, cone-beam CT and road mapping. After them, this lesson covers what the system does with its frames once it has them and where fluoroscopy is used.</p>
+<p>A flat-panel C-arm can spin around the patient and reconstruct a CT-like volume. It uses a short-scan arc of a little over 180° (180° plus the fan angle, typically about 200° or more), which takes roughly 5–20 s and yields a few hundred projections. With intra-arterial contrast the result is <strong>3D rotational angiography</strong>. Without contrast it is a soft-tissue cone-beam CT, used to check a needle, an embolic agent or a stent.</p>
+<p>Compared with multidetector CT, cone-beam CT has excellent, nearly isotropic <strong>spatial resolution</strong> but poorer <strong>low-contrast resolution</strong>, because the wide cone collects a lot of scatter and the field is limited. Truncation, streak and motion artifacts are common. The rotation takes several seconds, so temporal resolution is worse than CT as well.</p>
+<p>In a series of 752 patients, the median kerma-area product (KAP) per acquisition was 47 Gy·cm² for the abdomen and 54 Gy·cm² for the head. That is about one sixth of the 300 Gy·cm² level at which NCRP Report 168 suggests notifying the operator. Because the entrance dose is spread around the body, a spin adds less to peak skin dose than its KAP suggests. Staff should stand behind a shield or leave the room during the spin.</p>
+<p class="callout"><strong>What they ask.</strong> Against multidetector CT, cone-beam CT has better spatial resolution and poorer low-contrast resolution, and the main reason is scatter from the wide cone. It does not have better temporal resolution.</p>
+</section>
+
+<section><h2 id="s10-2-1-8">Road mapping</h2>
+<p><strong>Road mapping</strong> is subtraction applied to live fluoroscopy. A small injection is captured at peak opacification and kept as the mask. Later fluoroscopy frames are subtracted from it, so the vessels stay on the screen as a fixed “road” while the wire and catheter move along it. Road mapping saves contrast and saves runs.</p>
+<p>Its weakness is that the mask is fixed and does not follow the patient. Any patient or table movement breaks the registration, the map no longer lines up with the live image, and it has to be redone with a new injection. Overlaying a 3D rotational data set on live fluoroscopy extends the same idea to three dimensions.</p>
+</section>
+
+<section><h2 id="s10-2-2">Image processing and storage</h2>
+<p>Fluoroscopy frames are made at very low dose, so each one is noisy. Processing trades some temporal or spatial sharpness for less visible noise, and the storage choices decide what a permanent record costs the patient. The storage questions are some of the easiest marks in fluoroscopy, provided you remember which records are free.</p>
+
+<h3 id="s10-2-2-1">Frame averaging and recursive filtering</h3>
+<p><strong>Frame averaging</strong> displays the mean of the last N frames. Noise falls by a factor of √N while stationary anatomy is unchanged, so averaging four frames halves the noise and averaging nine cuts it to one third, at no extra dose. The tempting wrong answer is 1/N, which is the reduction in variance and not in standard deviation.</p>
+<p>A <strong>recursive filter</strong> does the same job more cheaply: output = α × new frame + (1 − α) × previous output, so older frames fade geometrically. For a static scene the noise standard deviation falls to √[α/(2 − α)] of one frame. At α = 0.25 that is 0.38, which is like averaging 7 frames.</p>
+<p>The price is <strong>lag</strong>. After a sudden change the display reaches 90% of the new scene only after about 9 frames at α = 0.25, which is 0.6 s at 15 pulses/s, so a moving wire leaves a fading trail behind it (<a class="xref" href="#x-phy20-d3">Figure 43.1</a>). Heavy filtering suits static anatomy, and light filtering suits the heart and fast catheter work. Some systems filter only the pixels that are not changing.</p>
+
+<figure class="fig" id="x-phy20-d3"><img src="/physics/img/PHY20-d3.svg" width="860" height="470" alt="Graph of displayed response to a sudden change against frame number for recursive filter weights of 0.5, 0.25 and 0.125, with a table of noise reduction and lag"><figcaption><b class="cap-label">Figure 43.1.</b> <span class="cap-p"><strong>What a recursive filter trades.</strong> A smaller weight α on the newest frame lowers noise (like averaging 3, 7 or 15 frames), but the display responds more slowly, so moving objects lag and leave trails.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Temporal filtering lowers noise without extra dose but causes lag on moving objects. Increase it for static anatomy, and decrease it for cardiac and fast interventional work. A faint copy of the wire tip trailing behind the real one means the filtering should be turned down.</p>
+
+<h3 id="s10-2-2-2">Last-image hold and last-series hold</h3>
+<p><strong>Last-image hold (LIH)</strong> keeps the final frame on the monitor when you release the pedal, so you can study it, plan the next step or teach from it without radiation. The held frame is usually the filtered one, so it is less noisy than a single raw frame. LIH has been required on fluoroscopes made since 10 June 2006, and the display must show whether an image is live or held. <strong>Last-series hold</strong> keeps the last few seconds for replay. Many systems also let you position the collimator blades and wedge filters on the held image before the next exposure, which is called virtual collimation.</p>
+
+<h3 id="s10-2-2-3">Edge enhancement and smoothing</h3>
+<p><strong>Edge enhancement</strong> is unsharp masking: the system subtracts a blurred copy of the image and amplifies the difference. Guidewires, stent struts and vessel margins stand out, but noise is amplified too and halos can appear. <strong>Smoothing</strong> is low-pass filtering, which gives quieter images with softer edges. Neither one changes the dose or the information captured. Both change only what the eye sees. <strong>Dynamic range compression</strong> lifts dark areas and brings down bright ones, such as lung beside mediastinum.</p>
+
+<h3 id="s10-2-2-4">Fluoro frame recording</h3>
+<p><strong>Fluoro store</strong>, also called fluoro save, writes the current LIH frame to the study. It adds <em>no</em> radiation, because the frame already exists. The stored frame is noisier than a spot image but adequate for many records, such as a catheter position, a filled bladder or mucosal coating in a child. Using stored frames instead of spot images wherever quality allows is among the simplest dose reductions in conventional fluoroscopy, and pulsed equipment with last-image hold is part of Image Gently's advice.</p>
+
+<h3 id="s10-2-2-5">Fluoro loop recording</h3>
+<p>Loop recording saves a sequence of fluoroscopy frames, either from the last-series buffer or as a deliberate clip, at fluoroscopic dose. It documents dynamic events (a swallow, reflux, flow across an anastomosis) at a fraction of the dose of a cine run. The cost is that loops recorded at low pulse rates look choppy on replay.</p>
+<p class="callout"><strong>What they ask.</strong> Storing an LIH frame or a fluoroscopy loop adds no dose, whereas a spot image or a run does. LIH is required on all fluoroscopes made since June 2006. When a question wants a permanent record with no additional radiation, the answer is fluoro store.</p>
+</section>
+
+<section><h2 id="s10-2-3">Applications</h2>
+<p>The exam asks for representative doses here, and for what is different about children. The numbers are worth learning as written, because the wrong options are usually the right number with the decimal point moved.</p>
+
+<h3 id="s10-2-3-1">Conventional fluoroscopy</h3>
+<p>Diagnostic fluoroscopy covers swallows, upper GI and small-bowel studies, enemas, voiding cystourethrography, hysterosalpingography, arthrography, myelography and guided injections. The rooms have under-table tubes or remote-controlled over-table tubes (Lesson 41). Barium studies run at high kV for penetration, and iodine studies run lower (Lesson 44).</p>
+<p>Representative effective doses are about <strong>6 mSv</strong> for an upper GI series, <strong>5 mSv</strong> for a small-bowel series and <strong>8 mSv</strong> for a barium enema. They vary widely with fluoroscopy time, the number of spot images and the equipment. Most of the dose you can control lies in beam-on time and in the number of recorded images.</p>
+
+<h3 id="s10-2-3-2">Interventional fluoroscopy</h3>
+<p>Interventions such as embolization, TIPS, and coronary and neurovascular work combine long fluoroscopy, many runs, steep projections through thick anatomy and a beam that often stays on one patch of skin. Effective doses are about <strong>7 mSv</strong> for diagnostic coronary angiography, <strong>15 mSv</strong> for coronary intervention and <strong>70 mSv</strong> for TIPS.</p>
+<p>The specific hazard is skin injury. Transient erythema can follow about <strong>2 Gy</strong> to one site, and higher doses cause epilation, desquamation and, rarely, necrosis. NCRP Report 168 and the AAPM fluoroscopy guideline treat a reference air kerma above <strong>5 Gy</strong> as a substantial dose that calls for follow-up. During a case you should watch the displayed reference air kerma, rotate the gantry between views so that the entrance field moves, and use every dose-saving technique in Lesson 44. The dose metrics, thresholds and Joint Commission rules come later (Lessons 46 and 47).</p>
+
+<h3 id="s10-2-3-3">Pediatric procedures</h3>
+<p>Children are more radiosensitive than adults (Lesson 21), and they are small, so equipment tuned for adults can over-irradiate them. Image Gently's <strong>Pause and Pulse</strong> campaign, launched in 2011, sets out the core practice. Pause to plan, size the technique to the child, and consider ultrasound or MRI instead. Use the lowest pulse rate that answers the question, and limit beam-on time and magnification. Collimate tightly to the area of interest. Use pulsed equipment with last-image hold and capture, and store frames instead of exposing new ones.</p>
+<p>Physics adds two more. The first is to <strong>remove the grid</strong> for small children. Thin body parts scatter little, so the grid mostly absorbs primary photons, and without it the system can lower its output by roughly the grid's Bucky factor (Lesson 32) with little loss of contrast. The second is to use the extra copper filtration, short pulses (under 10 ms, and about 5 ms or less in small children) and, where output allows, the small focal spot.</p>
+<p class="callout"><strong>What they ask.</strong> Removing the grid for a small child gives a substantial dose reduction with little loss of contrast. The automatic exposure rate control holds the detector signal constant, and that is exactly why the patient dose falls once the grid stops absorbing primary photons.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Pediatric interventional and cardiac suites are often biplane. The total iodine a child can safely receive limits the number of injections, and a biplane system gets two views out of each one.</p>
+</section>
+
+<section><h2 id="s10-2-4">What optimization means</h2>
+<p>Optimization means the lowest dose that gives an image good enough for the task. That is neither the lowest possible dose nor the best possible image. Lesson 44 goes through the controls one at a time and says which way each one moves the dose and the image.</p>
+</section>
+
+<section><h2 id="pl43-key">If you remember nothing else</h2>
+<ul>
+<li>Cone-beam CT has better spatial resolution but poorer low-contrast resolution than multidetector CT, mainly because the wide cone collects scatter.</li>
+<li>A road map is a fixed subtraction mask, so any patient or table movement breaks it and it has to be redone.</li>
+<li>Averaging N frames lowers noise by a factor of √N at no extra dose, and recursive filtering also lowers noise without dose but causes lag on moving objects.</li>
+<li>LIH has been required on fluoroscopes made since June 2006, and storing an LIH frame or a fluoroscopy loop adds no dose.</li>
+<li>Edge enhancement and smoothing change what the eye sees, not the dose or the information captured.</li>
+<li>Representative effective doses are about 6 mSv for an upper GI series, 8 mSv for a barium enema, 15 mSv for coronary intervention and 70 mSv for TIPS.</li>
+<li>Transient erythema can follow about 2 Gy to one site, and a reference air kerma above 5 Gy is a substantial dose that calls for follow-up.</li>
+<li>For small children, remove the grid, use the lowest pulse rate and short pulses, collimate tightly and store frames instead of exposing new ones.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl43-refs">Sources</h2>
+<ol>
+<li>Orth RC, Wallace MJ, Kuo MD; Technology Assessment Committee of the Society of Interventional Radiology. C-arm cone-beam CT: general principles and technical considerations for use in interventional radiology. J Vasc Interv Radiol 2008;19(6):814–820. doi:10.1016/j.jvir.2008.02.002</li>
+<li>Li M, Qu W, Zhang D, et al. Evaluation of radiation exposure and influential factors in cone-beam computed tomography (CBCT) of the head and abdomen during interventional procedures. Tomography 2024;10(3):320–330. doi:10.3390/tomography10030025</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Report No. 168: Radiation dose management for fluoroscopically-guided interventional medical procedures. Bethesda, MD: NCRP; 2010.</li>
+<li>Nickoloff EL. AAPM/RSNA physics tutorial for residents: physics of flat-panel fluoroscopy systems. Survey of modern fluoroscopy imaging: flat-panel detectors versus image intensifiers and more. RadioGraphics 2011;31(2):591–602. doi:10.1148/rg.312105185</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.32, Fluoroscopic equipment. https://www.ecfr.gov/current/title-21/section-1020.32</li>
+<li>Hernanz-Schulman M, Goske MJ, Bercha IH, Strauss KJ. Pause and pulse: ten steps that help manage radiation dose during pediatric fluoroscopy. AJR Am J Roentgenol 2011;197(2):475–481. doi:10.2214/AJR.10.6122</li>
+<li>Image Gently Alliance. Pause and Pulse: Image Gently in fluoroscopy. https://www.imagegently.org/Procedures/Fluoroscopy</li>
+<li>Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li>Balter S, Hopewell JW, Miller DL, Wagner LK, Zelefsky MJ. Fluoroscopically guided interventional procedures: a review of radiation effects on patients' skin and hair. Radiology 2010;254(2):326–341. doi:10.1148/radiol.2542082312</li>
+<li>Fisher RF, Applegate KE, Berkowitz LK, et al. AAPM Medical Physics Practice Guideline 12.a: Fluoroscopy dose management. J Appl Clin Med Phys 2022;23(3):e13526. doi:10.1002/acm2.13526</li>
+<li>Strauss KJ. Pediatric interventional radiography equipment: safety considerations. Pediatr Radiol 2006;36(Suppl 2):126–135. doi:10.1007/s00247-006-0220-4</li>
+<li>Nicholson R, Tuffee F, Uthappa MC. Skin sparing in interventional radiology: the effect of copper filtration. Br J Radiol 2000;73(865):36–42. doi:10.1259/bjr.73.865.10721318</li>
+</ol></section>

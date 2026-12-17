@@ -1,0 +1,90 @@
+{
+  "slot": "CA06",
+  "questions": [
+    {
+      "kind": "hotspot",
+      "stem": "A 60-year-old woman has progressive shortness of breath. A four-chamber steady-state free precession (SSFP) cine MRI frame is shown. Click the abnormality.",
+      "image": { "src": "3779397/JCIS-3-34-g002.webp", "crop": [0, 0, 0.335, 0.485], "alt": "Four-chamber SSFP cine cardiac MRI" },
+      "spot": [0.15, 0.5, 0.42, 0.76],
+      "explain": "An intermediate-signal mass sits in the atrium against the interatrial septum, outlined by bright blood on SSFP; it is isointense to myocardium. A left atrial mass attached to the interatrial septum by a narrow stalk, which may prolapse across the mitral valve on cine imaging, is the classic appearance of a myxoma. On bright-blood cine images, look for any filling defect that is darker than blood and compare its signal with myocardium.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 34-year-old woman has a mobile left atrial mass attached to the interatrial septum by a narrow stalk (axial MRI shown). She also has spotty facial skin pigmentation and Cushing syndrome. Which condition is most likely?",
+      "image": { "src": "3779397/JCIS-3-34-g002.webp", "crop": [0.672, 0, 1, 0.485], "alt": "Axial T2-weighted cardiac MRI" },
+      "options": ["Carney complex", "Tuberous sclerosis complex", "Gorlin syndrome", "Neurofibromatosis type 1", "Von Hippel-Lindau disease"],
+      "answer": 0,
+      "explain": "A septal left atrial mass with a stalk is a myxoma, and myxomas of the heart, skin or breast with spotty pigmentation, schwannomas and endocrine overactivity such as Cushing syndrome make up Carney complex, an autosomal dominant condition most often due to PRKAR1A mutation. Syndromic myxomas occur in younger patients and may be multiple or recur, so a careful history and examination is advised. Tuberous sclerosis is associated with cardiac rhabdomyomas, not myxomas, and Gorlin syndrome with cardiac fibromas.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 79-year-old woman has shortness of breath. Cine MRI shows a non-mobile, circumscribed mass with a broad base on the interatrial septum. An axial T1-weighted image is shown; the mass is also bright on T2-weighted images, loses signal with fat saturation, and does not enhance. What is the most likely diagnosis?",
+      "image": { "src": "3779397/JCIS-3-34-g004.webp", "crop": [0.328, 0, 0.655, 0.5], "alt": "Axial T1-weighted black-blood cardiac MRI" },
+      "options": ["Cardiac lipoma", "Atrial myxoma", "Paraganglioma", "Organized atrial thrombus", "Cardiac hemangioma"],
+      "answer": 0,
+      "explain": "A discrete mass that follows fat on every sequence (bright on T1 and T2, suppressed with fat saturation, no enhancement) is a lipoma, a tumor of mature adipose tissue. A broad base and lack of mobility on cine help separate an endocardial lipoma from a myxoma, which is typically mobile on a narrow stalk and enhances heterogeneously. Lipomatous hypertrophy of the septum is also fat, but it is non-encapsulated thickening of the septum rather than a circumscribed mass.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 16-year-old girl without symptoms has a large mass found on imaging. On cine MRI it is non-mobile and non-contractile and narrows the ventricular cavity. An axial SSFP image is shown; the mass is also dark on T2-weighted images. What is the most likely diagnosis?",
+      "image": { "src": "3779397/JCIS-3-34-g005.webp", "crop": [0.545, 0, 1, 0.468], "alt": "Axial SSFP cardiac MRI" },
+      "options": ["Cardiac fibroma", "Cardiac hemangioma", "Cardiac lipoma", "Atrial myxoma", "Paraganglioma"],
+      "answer": 0,
+      "explain": "A large, non-contractile intramural ventricular mass in a child or adolescent that is dark on SSFP and T2-weighted images is a fibroma; its dense fibrous tissue gives low T2 signal. Fibromas usually arise in the interventricular septum or ventricular free wall, and their enhancement is variable (often little, sometimes peripheral or heterogeneous). A hemangioma is the main intramural mimic but is bright on T2 and enhances strongly.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 69-year-old man with a prior anterior myocardial infarction presents with chest pain. Cine imaging shows hypokinesis of the left ventricular apex. A late gadolinium enhancement (inversion recovery) image is shown. What is the most likely cause of the finding at the arrow?",
+      "image": { "src": "3779397/JCIS-3-34-g007.webp", "crop": [0, 0, 0.555, 0.523], "alt": "Two-chamber late gadolinium enhancement cardiac MRI" },
+      "options": ["Left ventricular thrombus", "Papillary fibroelastoma", "Cardiac hemangioma", "Cardiac fibroma", "Metastatic deposit"],
+      "answer": 0,
+      "explain": "A small, dark, non-enhancing mass at an apex with abnormal wall motion after infarction is a thrombus. Thrombus is avascular, so it stays black after gadolinium, whereas tumors enhance to some degree. Late gadolinium enhancement imaging is more sensitive for thrombus than cine SSFP. Location matters too: thrombi favor dyskinetic or hypokinetic segments and the left atrial appendage. Mobile or protruding thrombi carry a higher embolic risk than flat mural thrombi.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 55-year-old man with obesity has dyspnea on exertion. Cine MRI shows non-contractile thickening of the interatrial septum. An axial T1-weighted image is shown; the area is also bright on T2-weighted images and does not enhance. What is the most likely diagnosis?",
+      "image": { "src": "3779397/JCIS-3-34-g008.webp", "crop": [0.478, 0, 1, 0.495], "alt": "Axial T1-weighted black-blood cardiac MRI" },
+      "options": ["Lipomatous hypertrophy of the interatrial septum", "Atrial myxoma", "Cardiac fibroma", "Paraganglioma", "Cardiac hemangioma"],
+      "answer": 0,
+      "explain": "Lipomatous hypertrophy is non-encapsulated fatty infiltration of the interatrial septum, seen almost exclusively in obesity; it follows fat signal on all sequences, does not enhance and characteristically spares the fossa ovalis, giving a dumbbell shape. It is a pseudomass and should not be mistaken for a tumor. A lipoma has the same signal but is a discrete encapsulated mass, while a myxoma is not fat signal and usually enhances.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old woman has a transient ischemic attack. Echocardiography shows a small mobile mass attached to the aortic valve by a short stalk, with a shimmering edge at its interface with blood. What is the most likely diagnosis?",
+      "options": ["Papillary fibroelastoma", "Atrial myxoma", "Cardiac lipoma", "Cardiac fibroma", "Cardiac hemangioma"],
+      "answer": 0,
+      "explain": "Papillary fibroelastoma is the most common primary tumor arising from a cardiac valve, usually the aortic or mitral valve, and left-sided tumors present with systemic emboli such as stroke or TIA. It is small, mobile, attached by a short stalk, and has a characteristic shimmer on echo. On MRI it may be too small to see, appearing as a dark mass outlined by bright blood with turbulent flow on cine. Myxoma is a more common tumor overall but arises from the atrial septum, not a valve leaflet.",
+      "ref": "s4"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 72-year-old man in atrial fibrillation has a possible mass in the left atrial appendage. Cardiac MRI is performed to decide between thrombus and tumor. Which technique best separates the two?",
+      "options": ["Inversion recovery imaging after gadolinium with a long inversion time", "T1-weighted imaging without contrast", "Fat-saturated T2-weighted imaging", "Cine SSFP imaging alone", "Phase-contrast velocity mapping"],
+      "answer": 0,
+      "explain": "After gadolinium, inversion recovery imaging (delayed enhancement) is more sensitive for thrombus than cine SSFP. Lengthening the inversion time to about 400 to 600 ms keeps avascular thrombus black while enhancing myocardium and tumors become gray to bright, increasing contrast between them. Thrombus signal on T1- and T2-weighted images is variable and heterogeneous with age, so unenhanced sequences are unreliable for this distinction.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 49-year-old woman has an incidental non-mobile, non-contractile mass in the left ventricular wall. It is isointense to myocardium on T1-weighted images, markedly hyperintense on T2-weighted images, and enhances strongly after gadolinium. What is the most likely diagnosis?",
+      "options": ["Cardiac hemangioma", "Cardiac fibroma", "Cardiac lipoma", "Left ventricular thrombus", "Papillary fibroelastoma"],
+      "answer": 0,
+      "explain": "Hemangiomas are vascular tumors that can arise in any chamber and any layer of the heart. Slow flow makes them isointense on T1, they are bright on T2, and they enhance strongly. A fibroma is the main intramural differential, but its fibrous tissue is dark on T2 and enhances little or variably. A thrombus does not enhance, and a lipoma is bright on T1 and suppresses with fat saturation.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 42-year-old man has episodic headaches, palpitations, and poorly controlled hypertension. Cardiac MRI shows a mass at the roof of the left atrium that is bright on T2-weighted images and enhances avidly. What is the most likely diagnosis?",
+      "options": ["Cardiac paraganglioma", "Atrial myxoma", "Cardiac lipoma", "Papillary fibroelastoma", "Lipomatous hypertrophy of the septum"],
+      "answer": 0,
+      "explain": "Paragangliomas are chromaffin-cell tumors that release catecholamines, causing hypertension and paroxysmal symptoms. In the heart they favor the roof of the left atrium and the interatrial septum, and on MRI they are hypointense to isointense on T1, classically bright on T2, and enhance avidly. A myxoma also arises in the left atrium but is usually attached to the septum by a stalk, is mobile, and does not cause catecholamine symptoms.",
+      "ref": "s8"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!--title: Sound waves: frequency, wavelength and speed-->
+<section><h2 id="s12-1">What an ultrasound image is made of</h2>
+<p>An ultrasound image is a map of echoes. The probe sends a short pressure pulse into the patient, and the scanner records when each echo comes back and how strong it is. Three lessons cover the wave and what tissue does to it. This one handles the wave itself and its speed, Lesson 55 covers intensity, impedance and reflection, and Lesson 56 covers scattering and attenuation. Almost every ultrasound question on the exam traces back to these ideas, and a good share of the arithmetic uses one number, 1540 m/s.</p>
+
+<h3 id="s12-1-1">Sound basics</h3>
+<p>Sound is a <strong>mechanical wave</strong>, which means a disturbance handed from one molecule to the next. Each parcel of tissue is pushed, pushes its neighbor and springs back, so only energy travels from the transducer to the reflector. Sound therefore needs a medium and cannot cross a vacuum. Two properties of the medium control everything in this lesson: its stiffness, meaning its resistance to compression, and its density.</p>
+<p>Humans hear from about 20 Hz to 20 kHz. Sound above 20 kHz is <strong>ultrasound</strong> and sound below 20 Hz is infrasound, and the physics is the same for all of it. Diagnostic imaging uses about 1–20 MHz: around 2–5 MHz for abdominal and obstetric curvilinear probes, 10–18 MHz or more for small-parts and musculoskeletal linear probes, and higher still for ophthalmic and intravascular probes. Megahertz frequencies are needed because they make the wavelength a fraction of a millimeter.</p>
+<p class="callout"><strong>What they ask.</strong> Ultrasound is defined as sound above 20 kHz. The megahertz range is what imaging uses and is not the definition, which makes it a convenient wrong answer.</p>
+
+<h4 id="s12-1-1-3">Longitudinal and shear waves</h4>
+<p>In a <strong>longitudinal wave</strong> the particles oscillate along the direction of travel. That creates zones of crowding (compressions) and zones of spreading (rarefactions) that move forward with the wave (<a class="xref" href="#x-phy25-d1">Figure 54.1</a>). Imaging ultrasound in tissue is longitudinal, also called compressional, and liquids and gases carry only this kind.</p>
+<p>In a <strong>transverse wave</strong>, also called a <strong>shear wave</strong>, the particles move perpendicular to the direction of travel, as in a flicked rope. A shear wave needs a material that resists shearing, so fluids carry none. Soft tissue resists shear only weakly, so its shear waves travel at about 1–10 m/s, against 1540 m/s for the compressional wave, and they die out within centimeters. Shear wave elastography times them, because their speed rises with stiffness (Lesson 61).</p>
+
+<figure class="fig" id="x-phy25-d1"><img src="/physics/img/PHY25-d1.svg" width="880" height="560" alt="Top: rows of dots crowded together at compressions and spread apart at rarefactions, aligned with a sinusoidal pressure curve and a wavelength marked between two compressions. Bottom: a transverse wave with particles moving up and down while the wave travels to the right"><figcaption><b class="cap-label">Figure 54.1.</b> <span class="cap-p"><strong>Longitudinal and transverse waves.</strong> (a) In the compressional wave used for imaging, the particles move along the axis of travel. Compressions are zones of raised pressure and density, and one wavelength separates two of them. (b) In a shear wave, the particles move perpendicular to the direction of travel.</span></figcaption></figure>
+
+<p class="lowyield"><strong>Low-yield, read once.</strong> In liver, a shear wave speed up to about 1.3 m/s (≈ 5 kPa) is probably normal, and a speed above about 2.1 m/s (≈ 13 kPa) is highly suggestive of compensated advanced chronic liver disease.</p>
+</section>
+
+<section><h2 id="s12-1-2">The quantities that describe the wave</h2>
+<h3 id="s12-1-2-1">Frequency, period, speed and wavelength</h3>
+<p>Four quantities describe the wave, and the exam's favorite question is which of them changes when the pulse enters a different tissue.</p>
+<ul>
+<li><strong>Frequency</strong> (f), in hertz, is set by the transducer and does not change as the wave crosses tissues.</li>
+<li><strong>Period</strong> (T = 1/f) is the time for one cycle, which is 0.2 µs at 5 MHz.</li>
+<li><strong>Speed</strong> (c) is set by the medium alone. Scanners assume 1540 m/s, which is 1.54 mm/µs.</li>
+<li><strong>Wavelength</strong> (λ) is the distance between repeating points, such as two compressions.</li>
+</ul>
+<p>They are linked by <strong>c = fλ</strong>. In soft tissue that becomes λ (mm) = 1.54/f (MHz), which gives 0.77 mm at 2 MHz, 0.51 mm at 3 MHz, 0.31 mm at 5 MHz and 0.15 mm at 10 MHz. Because the frequency is fixed and the speed varies, the wavelength changes from tissue to tissue. A 5 MHz wave that enters fat (1450 m/s) keeps its frequency, and its wavelength shortens to 0.29 mm.</p>
+<p><strong>Speed</strong> is a magnitude, and <strong>velocity</strong> adds a direction. Three different numbers go by these names in ultrasound, and you should keep them apart: the wave speed (1540 m/s), the oscillation velocity of the tissue particles (under 1 m/s), and the blood velocity that Doppler measures (Lesson 60).</p>
+
+<p>The <strong>range equation</strong> converts echo time into depth: depth = c × t/2. The division by two is there because the time covers the trip down and the trip back. Each centimeter of depth takes 13 µs, so an echo that arrives at 65 µs is drawn at 5 cm.</p>
+<p>The range equation is only as good as the speed it assumes. Sound is slower in fat (1450 m/s), so echoes from beneath fat return late and are drawn too deep, by a factor of about 1540/1450 ≈ 1.06. A reflector at the bottom of a 3 cm fat layer appears about 3.2 cm deep. Speed errors of this kind displace boundaries and bend the image of a needle (Lesson 62).</p>
+<p class="callout"><strong>What they ask.</strong> λ = c/f, and in soft tissue λ (mm) ≈ 1.54/f (MHz). Frequency is fixed by the transducer and speed by the medium, so a slower tissue shortens the wavelength. Depth = ct/2, at 13 µs per centimeter, and structures deep to fat are drawn slightly too deep. The answer that forgets the round trip is twice the correct depth, and it will be among the options.</p>
+
+<h3 id="s12-1-2-2">Pressure and density</h3>
+<p>As the wave passes, each point cycles between <strong>compression</strong>, where pressure and density are above ambient, and <strong>rarefaction</strong>, where they are below it. Pressure is what the transducer senses. Peak pressures in diagnostic pulses are of the order of 1 MPa, which is about ten atmospheres, and they reach a few megapascals at the focus. The density change is tiny, because tissue is nearly incompressible.</p>
+<p>The rarefaction phase is the one with a safety consequence. Local pressure can drop far enough to draw gas into bubbles, so the <strong>peak rarefactional pressure</strong> is what feeds the mechanical index (Lesson 63).</p>
+
+<h3 id="s12-1-2-3">Particle motion</h3>
+<p>The particles oscillate about fixed rest positions and do not travel with the wave. Their oscillation speed is the <strong>particle velocity</strong>, and for a plane wave it is u = p/Z, where p is the pressure and Z is the acoustic impedance of the tissue (Lesson 55). A 1 MPa wave in tissue with Z ≈ 1.6 MRayl gives u ≈ 0.6 m/s, which is over a thousand times slower than the wave. The units are convenient, because a pressure in MPa divided by an impedance in MRayl comes out directly in m/s. The displacement is about 20 nm at 5 MHz, far smaller than a cell. If a question gives you a pressure and an impedance and one of the options is 1540 m/s, that option is the wave speed and not the particle velocity.</p>
+
+<h3 id="s12-1-2-4">What sets the speed: stiffness and density</h3>
+<p><strong>Compressibility</strong> (κ) is the fractional change in volume per unit pressure. Its reciprocal is the <strong>bulk modulus</strong> (B), which measures stiffness. A stiff material springs back fast and passes a push along quickly, while a heavy one is slow to set moving. Hence:</p>
+<p><strong>c = √(B/ρ) = 1/√(κρ)</strong></p>
+<p>Stiffness raises the speed and density lowers it. For water, B ≈ 2.2 GPa and ρ = 1000 kg/m<sup>3</sup> give about 1480 m/s, and soft tissue at 1540 m/s implies B ≈ 2.5 GPa. Air is about 800 times less dense than water but roughly 16,000 times more compressible, so sound in air is slow: about 340 m/s at room temperature. Tables often list 330 m/s, which is the value near 0 °C. Bone is nearly twice as dense as soft tissue but far stiffer, so it is the fastest (3500–4100 m/s).</p>
+<p class="callout"><strong>What they ask.</strong> Stiffness, not density, drives the ranking. Denser tissues are fast only because they are also much stiffer, and by the formula density alone slows sound down. “Bone is fast because it is dense” is the intuitive answer and the wrong one.</p>
+
+<h3 id="s12-1-2-5">Speed in different tissues</h3>
+<p>Speed depends on the medium and not on frequency or intensity. Soft tissues lie within a few percent of 1540 m/s, which is why one assumed speed works. Air and lung are much slower and bone is much faster (<a class="xref" href="#x-phy25-t1">Table 54.1</a>). The order worth knowing, from slowest to fastest, is air, aerated lung, fat, liver and the other soft tissues, and bone. Fat, at about 1450 m/s, is the important soft-tissue outlier, although it is still far faster than lung. Speed in water rises with temperature, from about 1480 m/s at room temperature to about 1520–1530 m/s at 37 °C.</p>
+<p>Because lipid is slow, hepatic fat lowers the liver's speed of sound. A liver with 20% lipid averages about 1522 m/s (0.8 × 1540 + 0.2 × 1450), and the mismatch with the assumed 1540 m/s defocuses the beam.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Some scanners now estimate tissue speed as a biomarker of liver fat. Fibrosis raises speed and can mask the fat. The technique is newer than the 2018 exam curriculum.</p>
+
+<figure class="tbl" id="x-phy25-t1"><figcaption><b class="cap-label">Table 54.1.</b> <span class="cap-title">Acoustic properties of tissues (approximate textbook values)</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Material</th><th>Density (kg/m<sup>3</sup>)</th><th>Speed (m/s)</th><th>Impedance (MRayl)</th><th>Attenuation (dB/cm/MHz)</th></tr></thead>
+<tbody>
+<tr><td>Air</td><td>1.2</td><td>330–343</td><td>0.0004</td><td>Very high</td></tr>
+<tr><td>Lung (aerated)</td><td>300</td><td>600</td><td>0.18</td><td>≈ 40</td></tr>
+<tr><td>Fat</td><td>925</td><td>1450</td><td>1.34</td><td>≈ 0.5–1.8</td></tr>
+<tr><td>Water</td><td>1000</td><td>1480</td><td>1.48</td><td>≈ 0.002 (rises as f<sup>2</sup>)</td></tr>
+<tr><td>Soft tissue (average)</td><td>1050</td><td>1540</td><td>1.63</td><td>0.5 (0.3–0.8)</td></tr>
+<tr><td>Liver</td><td>1060</td><td>1550</td><td>1.65</td><td>≈ 0.4–0.7</td></tr>
+<tr><td>Blood</td><td>1060</td><td>1570</td><td>1.65</td><td>≈ 0.15–0.2</td></tr>
+<tr><td>Muscle</td><td>1070</td><td>1580</td><td>1.71</td><td>≈ 1</td></tr>
+<tr><td>Bone (cortical, skull)</td><td>1900</td><td>3500–4080</td><td>≈ 6–7.8</td><td>≈ 13–26</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Values differ by a few percent between texts, and attenuation values vary widely. Use 1540 m/s and 0.5 dB/cm/MHz unless a question tells you otherwise. The impedance and attenuation columns are used in Lessons 55 and 56.</p></div>
+</figure>
+</section>
+
+<section><h2 id="pl54-key">If you remember nothing else</h2>
+<ul>
+<li>Ultrasound is sound above 20 kHz, imaging uses about 1–20 MHz, and the imaging wave is longitudinal.</li>
+<li>Shear waves in soft tissue are slow (about 1–10 m/s), do not pass through fluid, and are what elastography times.</li>
+<li>Frequency is set by the transducer and speed by the medium, so when the speed changes it is the wavelength that changes: λ (mm) ≈ 1.54/f (MHz) in soft tissue.</li>
+<li>Scanners assume 1540 m/s and place echoes by depth = ct/2, which works out to 13 µs per centimeter of depth.</li>
+<li>Sound is slower in fat (1450 m/s), so structures deep to fat are drawn slightly too deep.</li>
+<li>Speed is c = √(B/ρ): stiffness raises it and density lowers it, which is why bone is fastest and air and lung are slowest.</li>
+<li>Tissue particles oscillate in place at under 1 m/s (u = p/Z), while diagnostic pressure swings are of the order of 1 MPa.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl54-refs">Sources</h2>
+<ol>
+<li>Barr RG, Wilson SR, Rubens D, Garcia-Tsao G, Ferraioli G. Update to the Society of Radiologists in Ultrasound liver elastography consensus statement. Radiology 2020;296(2):263–274. doi:10.1148/radiol.2020192437</li>
+<li>Baad M, Lu ZF, Reiser I, Paushter D. Clinical significance of US artifacts. RadioGraphics 2017;37(5):1408–1423. doi:10.1148/rg.2017160175</li>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 14 (Ultrasound).</li>
+<li>Fetzer DT, Pierce TT, Robbin ML, et al. US quantification of liver fat: past, present, and future. RadioGraphics 2023;43(7):e220178. doi:10.1148/rg.220178</li>
+<li>Kremkau FW. Sonography: Principles and Instruments. 9th ed. St Louis: Elsevier; 2015.</li>
+</ol></section>

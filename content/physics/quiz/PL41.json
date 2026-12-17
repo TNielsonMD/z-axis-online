@@ -1,0 +1,185 @@
+{
+ "slot": "PL41",
+ "questions": [
+  {
+   "id": "PHY19-003",
+   "kind": "calculation",
+   "topic": "Flat-Panel Resolution and Binning",
+   "stem": "A flat-panel fluoroscope has 150 µm detector elements. At its largest field it bins 2 × 2. What is the limiting (Nyquist) resolution in that mode?",
+   "options": [
+    "3.3 lp/mm",
+    "0.83 lp/mm",
+    "6.7 lp/mm",
+    "1.7 lp/mm"
+   ],
+   "answer": 3,
+   "explain": "Binning 2 × 2 makes 300 µm pixels, and 1/(2 × 0.3 mm) ≈ 1.7 lp/mm. 3.3 lp/mm is the unbinned value for 150 µm dels; 0.83 lp/mm would need 600 µm pixels, and 6.7 lp/mm forgets the factor of 2 in the Nyquist formula.",
+   "ref": "s10-1-1-6-7-2"
+  },
+  {
+   "id": "PHY19-004",
+   "kind": "calculation",
+   "topic": "Source-to-Skin Distance",
+   "stem": "A C-arm runs under AERC with the receptor at 100 cm SID. The patient's skin is 70 cm from the focal spot. The table is lowered so the skin is 40 cm from the focal spot, receptor unchanged. By about how much does the entrance air kerma rate change?",
+   "options": [
+    "Rises about 1.75×",
+    "Rises about 3×",
+    "Falls to about 0.33×",
+    "Unchanged, because the AERC holds the receptor signal constant"
+   ],
+   "answer": 1,
+   "explain": "Because the AERC fixes the receptor air kerma, the entrance rate scales as (SID/SSD)²: (70/40)² ≈ 3.1. Using the linear ratio gives 1.75×. The AERC holding the receptor signal constant is exactly why the skin, now closer to the source, receives more.",
+   "ref": "s10-1-2-1"
+  },
+  {
+   "id": "PHY19-005",
+   "kind": "calculation",
+   "topic": "Source-to-Image Distance",
+   "stem": "With the patient and table fixed, an operator raises the image receptor of a C-arm from 90 cm to 110 cm SID. With AERC active, how does the patient's entrance air kerma rate change?",
+   "options": [
+    "Rises about 1.2×",
+    "Rises about 1.5×",
+    "Falls to about 0.67×",
+    "Unchanged, because the source-to-skin distance did not change"
+   ],
+   "answer": 1,
+   "explain": "The AERC must restore the receptor air kerma at the farther receptor, so output rises by (110/90)² ≈ 1.49, and the skin at the same distance from the source gets that increase. 1.2× is the linear ratio. Keeping the receptor close to the patient lowers skin dose.",
+   "ref": "s10-1-2-1"
+  },
+  {
+   "id": "PHY19-006",
+   "kind": "calculation",
+   "topic": "Kerma-Area Product",
+   "stem": "At the end of a procedure the reference air kerma is 200 mGy, and the field at the interventional reference point measured 8 × 10 cm throughout. What is the approximate kerma-area product?",
+   "options": [
+    "1.6 Gy·cm²",
+    "160 Gy·cm²",
+    "0.16 Gy·cm²",
+    "16 Gy·cm²"
+   ],
+   "answer": 3,
+   "explain": "KAP = air kerma × field area = 0.2 Gy × 80 cm² = 16 Gy·cm². The other options are decimal-place errors in converting mGy to Gy. Because air kerma falls as 1/d² while area grows as d², the same KAP would be found at any distance from the source.",
+   "ref": "s10-1-1-7"
+  },
+  {
+   "id": "PHY19-007",
+   "kind": "calculation",
+   "topic": "Focal Spot Blur",
+   "stem": "A 0.6 mm focal spot is used with an SID of 90 cm and the structure of interest 60 cm from the focal spot. What is the focal-spot blur at the receptor?",
+   "options": [
+    "0.3 mm",
+    "0.9 mm",
+    "0.4 mm",
+    "0.2 mm"
+   ],
+   "answer": 0,
+   "explain": "M = SID/SOD = 90/60 = 1.5, and edge blur = f(M − 1) = 0.6 × 0.5 = 0.3 mm. Multiplying f by M gives 0.9 mm; 0.4 mm and 0.2 mm come from using SOD/SID or OID/SID instead of OID/SOD.",
+   "ref": "s10-1-2-2"
+  },
+  {
+   "id": "PHY19-017",
+   "kind": "scenario",
+   "topic": "Image Intensifier Artifacts",
+   "stem": "An old image-intensifier C-arm is used in a room next to an MRI scanner. A wire-mesh test image shows lines bent into an S shape, worse near the edges. What is the cause?",
+   "options": [
+    "Dead detector elements filled in by software interpolation",
+    "Veiling glare from saturation of the camera and video chain",
+    "Lag from afterglow in the input and output phosphors",
+    "Magnetic fields deflecting electron paths inside the intensifier"
+   ],
+   "answer": 3,
+   "explain": "S distortion comes from external magnetic fields (the Earth's field or an MRI fringe field) acting on the photoelectrons in the II's electron optics. Flat panels have no electron optics and show no geometric distortion. Dead dels belong to flat panels; glare lowers contrast and lag smears motion, neither bends straight lines.",
+   "ref": "s10-1-1-6-8"
+  },
+  {
+   "id": "PHY19-019",
+   "kind": "scenario",
+   "topic": "Flat-Panel Electronic Magnification",
+   "stem": "A flat panel with 200 µm detector elements does not bin at either its 30 cm or its 20 cm field. The operator switches from 30 cm to 20 cm. With a typical vendor dose program, what happens?",
+   "options": [
+    "Resolution rises to 3.75 lp/mm; dose rate rises 2.25×",
+    "Resolution stays 2.5 lp/mm; dose rate rises 2.25×",
+    "Resolution stays 2.5 lp/mm; dose rate rises about 1.5×",
+    "Resolution rises to 3.75 lp/mm; dose rate is unchanged"
+   ],
+   "answer": 2,
+   "explain": "Flat-panel zoom only collimates to the central dels and spreads them across the monitor, so with no binning at either field the limiting resolution stays at 1/(2 × 0.2 mm) = 2.5 lp/mm. No minification gain is lost, but vendors usually raise receptor air kerma roughly as 1/FOV, here 30/20 = 1.5×. The 2.25× square law is image-intensifier behavior.",
+   "ref": "s10-1-1-6-7-2"
+  },
+  {
+   "id": "PHY19-020",
+   "kind": "concept",
+   "topic": "Flat-Panel Detector Technology",
+   "stem": "Under which condition does an amorphous-silicon flat panel perform worst compared with an image intensifier?",
+   "options": [
+    "High-dose acquisition runs, where the panel's limited dynamic range saturates",
+    "Very low dose-rate fluoroscopy, where electronic read noise dominates each frame",
+    "Large fields of view, where pincushion distortion grows toward the edges",
+    "Imaging next to aerated lung, where veiling glare lowers vessel contrast"
+   ],
+   "answer": 1,
+   "explain": "Read noise is added to every frame; it is negligible at acquisition doses but significant at fluoroscopic ones, so a-Si panels need more receptor air kerma per frame (2–4 times, per TG-125), and CMOS panels reduce the penalty. Panels have a much wider dynamic range than an II, and pincushion distortion and veiling glare are image-intensifier problems.",
+   "ref": "s10-1-1-6-7-1"
+  },
+  {
+   "id": "PHY19-021",
+   "kind": "pitfall",
+   "topic": "Reference Air Kerma",
+   "stem": "At the end of an embolization the displayed reference air kerma is 3 Gy. Which statement is correct?",
+   "options": [
+    "Peak skin dose equals 3 Gy, because the reference point is defined on the skin",
+    "Peak skin dose may differ, because Ka,r ignores backscatter, table, position and beam motion",
+    "Peak skin dose must be 3.9–4.2 Gy, because backscatter always adds 30–40% to Ka,r",
+    "Ka,r predicts stochastic risk better than KAP, because it accounts for field size"
+   ],
+   "answer": 1,
+   "explain": "Ka,r is free-in-air at a fixed point 15 cm from the isocenter toward the tube. Backscatter (roughly 30–40%) pushes skin dose up, but table attenuation, the patient's real position and spreading the beam over several skin areas can push it down, so Ka,r is not peak skin dose and no fixed correction converts one into the other. KAP, not Ka,r, includes field size and tracks stochastic risk.",
+   "ref": "s10-1-1-7"
+  },
+  {
+   "id": "PHY19-022",
+   "kind": "regulation",
+   "topic": "Dose Display",
+   "stem": "A fluoroscope manufactured in 2015 is installed in the United States. Which dose display does FDA regulation require at the fluoroscopist's working position?",
+   "options": [
+    "Kerma-area product and a real-time peak skin dose map",
+    "Peak skin dose and total fluoroscopy time, without air kerma",
+    "Air kerma rate and cumulative air kerma at the reference location",
+    "An effective dose estimate and the kerma-area product"
+   ],
+   "answer": 2,
+   "explain": "Fluoroscopes made since June 2006 must display air kerma rate and cumulative air kerma at the reference location, accurate to ±35%, plus fluoroscopy time with an audible signal every 5 minutes. The FDA does not require KAP, although the IEC interventional standard does and most interventional units show it; skin dose maps and effective dose are not required.",
+   "ref": "s10-1-1-7"
+  },
+  {
+   "id": "PHY19-023",
+   "kind": "scenario",
+   "topic": "C-Arm Geometry and Staff Dose",
+   "stem": "During a lateral projection on a C-arm, where should the operator stand to reduce personal dose?",
+   "options": [
+    "On the image receptor side, because scatter is strongest where the beam enters the patient",
+    "On the x-ray tube side, because the patient's body shields the operator",
+    "On the x-ray tube side, because scatter travels mainly forward toward the receptor",
+    "On either side, because scatter is spread evenly around the patient"
+   ],
+   "answer": 0,
+   "explain": "Scatter is strongest at the beam's entrance surface and travels mostly back toward the tube side, so the receptor side is the lower-dose position. For the same reason the tube belongs under the table in frontal projections. Scatter is neither isotropic nor mainly forward-directed.",
+   "ref": "s10-1-2-4"
+  },
+  {
+   "id": "PHY19-024",
+   "kind": "scenario",
+   "topic": "Biplane Systems",
+   "stem": "A pediatric neurointerventional suite uses a biplane system. What is its main advantage?",
+   "options": [
+    "The two planes share one AERC, halving the dose rate",
+    "Both tubes irradiate the same skin area, which simplifies dose tracking",
+    "The lateral plane needs no grid, halving total dose",
+    "One contrast injection gives two projections, saving contrast and time"
+   ],
+   "answer": 3,
+   "explain": "A frontal and a lateral C-arm image together, so a single injection yields two views, which matters when contrast volume is limited, as in children. Each plane has its own AERC and dose display, the planes irradiate different skin areas, and the lateral plane's scatter is aimed at the operator's side.",
+   "ref": "s10-1-2-4-3"
+  }
+ ]
+}

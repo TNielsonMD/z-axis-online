@@ -1,0 +1,129 @@
+<!--title: MRI image quality: resolution, SNR, time and contrast-->
+<section><h2 id="s13-3">Resolution, SNR and scan time</h2>
+<p>Every MR protocol is a compromise among spatial resolution, signal-to-noise ratio (SNR) and scan time. The exam asks what one parameter change does to SNR and to time, and one proportionality and one scan-time formula answer nearly all of it.</p>
+
+<h3 id="s13-3-1">What sets spatial resolution</h3>
+<p>In plane, a pixel measures FOV ÷ matrix in each direction. Through plane, the voxel depth is the slice (2D) or partition (3D) thickness. Blurred or displaced signal makes the effective resolution worse than this nominal voxel.</p>
+
+<h4 id="s13-3-1-1">Field of view</h4>
+<p>At a fixed matrix, pixel size scales with the field of view (FOV): 240 mm ÷ 256 = 0.94 mm, and 120 mm ÷ 256 = 0.47 mm. A small FOV is the cheapest way to get small pixels, paid for in SNR and in wraparound when anatomy extends beyond the phase FOV. A rectangular FOV reduces the phase FOV (for example to 75%) across a narrow part, which keeps the pixel size with fewer phase steps and saves time.</p>
+
+<h4 id="s13-3-1-2">Receiver bandwidth</h4>
+<p>Receiver bandwidth is the range of frequencies digitized across the frequency-encoding FOV. Vendors quote it as a total (±kHz), per pixel (Hz/pixel) or as the water–fat shift in pixels, because agreeing on one convention would have been too easy. At 125 Hz/pixel, 256 samples span 32 kHz total (±16 kHz) and the readout lasts 1 ÷ 125 Hz = 8 ms.</p>
+<p>Bandwidth does not set the Cartesian pixel size, which is still FOV ÷ matrix. It sets how many hertz each pixel spans, and therefore how far off-resonant signal is misplaced: shift in pixels = frequency error ÷ bandwidth per pixel. Fat, tissue near metal and air–tissue interfaces are off resonance, so a narrow bandwidth means more chemical shift and susceptibility distortion. It also lengthens the readout, which raises the minimum TE and lets T2* decay blur the image. A wide bandwidth fixes these and costs SNR.</p>
+
+<h4 id="s13-3-1-3">Slice thickness</h4>
+<p>A 2D slice is selected by a shaped RF pulse during a slice-select gradient: thickness = RF bandwidth ÷ (γ × gradient strength). A thinner slice needs a stronger gradient or a narrower RF bandwidth. Slice thickness is usually the coarsest dimension, so small structures suffer partial volume averaging and reformats look blocky.</p>
+
+<h4 id="s13-3-1-4">Matrix</h4>
+<p>The frequency matrix is nearly free in time, because it only means more samples per readout. Each phase-encoding step needs its own TR (or echo), so time scales with the phase matrix, and protocols often use fewer phase steps (256 × 192). Displaying at 512 × 512 adds interpolated pixels, not information: true resolution is set by the acquired matrix, FOV and slice thickness.</p>
+
+<h3 id="s13-3-2">What sets SNR</h3>
+<p>MR noise comes mainly from thermal currents in the patient's tissue, picked up by the coil. Signal grows with the number of protons in the voxel, and noise averages down with total sampling time. One relation answers most exam questions:</p>
+<p><strong>SNR ∝ voxel volume × √(N<sub>phase</sub> × NEX ÷ BW<sub>pixel</sub>) × field, coil and sequence factors</strong></p>
+<p>N<sub>phase</sub> is the number of phase-encoding steps, NEX the number of averages and BW<sub>pixel</sub> the bandwidth per pixel.</p>
+
+<h4 id="s13-3-2-1">Voxel size</h4>
+<p>SNR is proportional to voxel volume, so halving the FOV in both directions at a fixed matrix quarters the voxel area and the SNR. Going from 5 mm to 3 mm slices leaves 60%. A matrix change alters two terms at once: at a fixed FOV, going from 192 to 256 phase steps makes the voxels 0.75 as large, but the extra sampling adds √(256/192) = 1.15, so SNR falls to 0.87 while time rises by a third.</p>
+
+<h4 id="s13-3-2-2">Signal averages</h4>
+<p>Averaging adds signal coherently and noise randomly, so SNR grows with √NEX while time grows with NEX. Two averages give 1.41 times the SNR for twice the time, and doubling the SNR takes four times as long. Restoring the SNR lost in going from 5 mm to 3 mm slices takes (1/0.6)<sup>2</sup> ≈ 2.8 averages and 2.8 times the scan time.</p>
+
+<h4 id="s13-3-2-3">Receiver bandwidth</h4>
+<p>Noise is spread evenly over frequency, so the noise admitted grows with √bandwidth. Doubling the bandwidth from 125 to 250 Hz/pixel lowers SNR to 0.71, about 29% less, and halving it raises SNR by 41%. Narrow bandwidth suits low-signal sequences with little off-resonance, and wide bandwidth is chosen near metal, at 3 T and for a short TE or echo spacing.</p>
+
+<h4 id="s13-3-2-4">Field strength</h4>
+<p>SNR is roughly proportional to field, so 3 T gives up to about twice the SNR of 1.5 T. The practical gain is smaller. T1 lengthens, which leaves less recovery at a given TR. SAR rises about fourfold, which forces a longer TR or lower flip angles. The fat–water frequency difference doubles, so the chemical shift in pixels doubles unless the bandwidth is widened, which costs SNR. Susceptibility and dielectric artifacts also grow.</p>
+
+<h4 id="s13-3-2-5">Slice cross-talk</h4>
+<p>RF pulses lack perfectly rectangular profiles, so their tails excite the edges of neighboring slices. Those edges are partly saturated, and SNR falls while T1 weighting rises. The remedies are a gap (often 10–20% of slice thickness), interleaving (odd slices, then even) and better pulses. Intersecting oblique stacks, as in lumbar disc imaging, leave a dark saturated band where they cross.</p>
+
+<h4 id="s13-3-2-7">Coils and sequences</h4>
+<p>A coil picks up noise from all the tissue it is sensitive to. A small surface coil sees little tissue, so SNR near it is high, but sensitivity falls off beyond roughly one coil radius in depth. Phased arrays combine small elements for small-coil SNR over large coverage, and they enable parallel imaging. The built-in body coil transmits uniformly but is rarely used to receive, because its SNR is low.</p>
+<p>A longer TR allows more T1 recovery and more signal, and a longer TE loses signal to T2 decay. Small-flip gradient echoes start with less transverse magnetization and decay with T2*. Late echoes of a long fast spin-echo train are weak and blur. Inversion recovery and fat suppression discard signal, balanced SSFP has high SNR per unit time, and single-shot EPI trades SNR for speed.</p>
+
+<h4 id="s13-3-2-9">Parallel imaging</h4>
+<p>Parallel imaging (SENSE, GRAPPA) skips phase-encoding lines and uses coil sensitivities to restore them (Lesson 72). Time falls by the acceleration factor R, and SNR falls by more than the lost sampling alone predicts:</p>
+<p><strong>SNR<sub>accelerated</sub> = SNR<sub>full</sub> ÷ (g × √R)</strong></p>
+<p>The √R is the cost of fewer data. The geometry factor g (≥ 1) is extra noise from imperfect separation of the coil signals. With R = 2 and g = 1.2, SNR is 1 ÷ (1.2 × 1.41) = 0.59 of the unaccelerated value. The g-factor worsens at high R, with few elements along the accelerated direction, and in the body center.</p>
+
+<h4 id="s13-3-2-10">Saturation and flow</h4>
+<p>Short-TR imaging partially saturates stationary tissue. Blood entering the slice between pulses is unsaturated and bright on gradient echo, most in the first slice it enters. Time-of-flight angiography uses this flow-related enhancement (Lesson 71). On spin echo, blood leaving the slice between the 90° and 180° pulses gives a flow void. Saturation bands deliberately null inflowing blood or tissue outside the FOV.</p>
+
+<h4 id="s13-3-2-11">3D versus 2D</h4>
+<p>A 3D acquisition excites a slab and phase-encodes a second direction. Every excitation contributes to every partition, so SNR is √(partitions) higher than for a 2D slice of the same voxel: with 64 partitions, a factor of 8. That pays for thin, gap-free partitions, isotropic reformats and no cross-talk. The cost is time, TR × N<sub>phase</sub> × N<sub>partitions</sub> × NEX. A TR of 5 ms, 256 phase steps and 128 partitions take about 2.7 minutes, so 3D uses short-TR gradient echo or variable-flip fast spin echo. Motion corrupts the whole volume, and anatomy beyond the slab wraps in the slab direction without slice oversampling.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Apodization filters suppress noise and ringing but blur. Partial-Fourier acquisition saves time at lower SNR. Intensity correction evens out the bright tissue next to array elements and adds no SNR. Deep-learning reconstruction removes noise, but aggressive settings erase fine detail, and the ACR does not accept it for accreditation phantom series. Low-field systems (about 0.55 T) trade SNR for less susceptibility artifact and SAR.</p>
+
+<h3 id="s13-3-3">Trading resolution, SNR and time</h3>
+<p>For 2D, scan time = TR × N<sub>phase</sub> × NEX ÷ (echo train length × R). A fast spin-echo T2 with a TR of 4000 ms, 320 phase steps, 2 NEX and an echo train of 16 takes 4 s × 320 × 2 ÷ 16 = 160 s. Adding R = 2 halves that to 80 s and divides SNR by g√2. A gain in one corner of the resolution–SNR–time triangle costs one or both of the others (<a class="xref" href="#x-phy33-t1">Table 73.1</a>).</p>
+
+<figure class="tbl" id="x-phy33-t1"><figcaption><b class="cap-label">Table 73.1.</b> <span class="cap-title">What one parameter change does, with everything else fixed</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Change</th><th>SNR</th><th>Resolution</th><th>Scan time</th><th>Other effects</th></tr></thead>
+<tbody>
+<tr><td>Double FOV (same matrix)</td><td>×4</td><td>Worse</td><td>Same</td><td>Less wrap</td></tr>
+<tr><td>Phase matrix 192 → 256</td><td>×0.87</td><td>Better</td><td>×1.33</td><td>Less Gibbs ringing</td></tr>
+<tr><td>Slice 5 → 2.5 mm</td><td>×0.5</td><td>Better through-plane</td><td>Same per slice</td><td>Less partial volume</td></tr>
+<tr><td>NEX 1 → 2</td><td>×1.41</td><td>Same</td><td>×2</td><td>Fewer motion ghosts</td></tr>
+<tr><td>Bandwidth ×2</td><td>×0.71</td><td>Same nominal</td><td>Same or shorter</td><td>Half the chemical shift</td></tr>
+<tr><td>1.5 T → 3 T</td><td>Up to ×2</td><td>Can be traded</td><td>Can be traded</td><td>SAR ×4; more susceptibility</td></tr>
+<tr><td>Parallel imaging, R = 2</td><td>÷ (g√2)</td><td>Same</td><td>×0.5</td><td>Unfolding artifacts</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> Voxel volume changes SNR in full, while NEX and bandwidth change it only through a square root. Adding phase steps at a fixed FOV shrinks the voxel in full and returns only a square root, so SNR falls. In a fast spin-echo time calculation, the answer that is far too long forgot the echo train length.</p>
+
+<h3 id="s13-3-4">What sets contrast</h3>
+<p>Contrast is the signal difference between tissues, and detecting it depends on the contrast-to-noise ratio (CNR), so the SNR factors above still matter.</p>
+
+<h4 id="s13-3-4-1">Proton density, T1 and T2</h4>
+<p>The weighting rules are unchanged from Lessons 67 and 68: short TR and TE for T1, long TR and TE for T2, long TR with short TE for proton density. From 1.5 T to 3 T, T1 lengthens by about 21% on average in liver, spleen and renal cortex (more in some tissues), while T2 stays similar or shortens slightly. T1 contrast therefore shrinks at a fixed TR, and protocols are retuned.</p>
+<p>Fat stays bright on fast spin-echo T2 images because the rapid refocusing train suppresses J-coupling. Tendons at 54.7° to B<sub>0</sub> brighten on short-TE images and mimic tendinopathy. This is the <strong>magic angle effect</strong>, and the signal fades at long TE.</p>
+
+<h4 id="s13-3-4-2">Susceptibility</h4>
+<p>Paramagnetic blood products and iron, ferromagnetic metal and air distort the local field, so spins within a voxel dephase and T2* shortens. Gradient echoes cannot undo this, and these regions darken and “bloom” as TE and field strength rise. Spin echoes largely refocus it, so spin echo, a short TE and a lower field all reduce susceptibility loss.</p>
+<p>Dual-echo gradient-echo imaging acquires the opposed-phase echo first (about 2.2 ms at 1.5 T, 1.1 ms at 3 T) and the in-phase echo later (about 4.4 ms at 1.5 T, 2.2–2.3 ms at 3 T).</p>
+<p class="callout"><strong>What they ask.</strong> A drop on the opposed-phase image means fat and water share the voxel. A drop on the in-phase image, which has the longer TE, means susceptibility: hepatic iron, hemosiderin, air or metal. At 1.5 T, a liver that is darker at 4.4 ms than at 2.2 ms has iron, not steatosis.</p>
+
+<h4 id="s13-3-4-3">Blood flow and blood products</h4>
+<p>Flowing blood can be dark (spin-echo flow void, turbulent dephasing) or bright (gradient-echo inflow, slow flow). Slow flow on spin echo can mimic thrombus, so confirm it on another sequence or after contrast.</p>
+<p>Hemorrhage changes as hemoglobin oxidizes and the cells lyse (<a class="xref" href="#x-phy33-t2">Table 73.2</a>). Deoxyhemoglobin and methemoglobin inside intact cells create local susceptibility differences, which darken T2. Methemoglobin also shortens T1 by direct interaction with water, so it is bright on T1. After lysis the compartment difference disappears and T2 brightens. Hemosiderin is dark on all sequences and blooms on gradient echo.</p>
+
+<figure class="tbl" id="x-phy33-t2"><figcaption><b class="cap-label">Table 73.2.</b> <span class="cap-title">Typical signal of intracranial hemorrhage at 1.5 T</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Stage (approximate age)</th><th>Main product</th><th>T1</th><th>T2</th></tr></thead>
+<tbody>
+<tr><td>Hyperacute (&lt; 1 day)</td><td>Oxyhemoglobin, intracellular</td><td>Iso to dark</td><td>Bright</td></tr>
+<tr><td>Acute (1–3 days)</td><td>Deoxyhemoglobin, intracellular</td><td>Iso to dark</td><td>Dark</td></tr>
+<tr><td>Early subacute (3–7 days)</td><td>Methemoglobin, intracellular</td><td>Bright</td><td>Dark</td></tr>
+<tr><td>Late subacute (about 1–4 weeks)</td><td>Methemoglobin, extracellular</td><td>Bright</td><td>Bright</td></tr>
+<tr><td>Chronic (months to years)</td><td>Hemosiderin, ferritin</td><td>Dark</td><td>Dark rim; blooms on GRE</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Timing varies with size, site and oxygenation.</p></div>
+</figure>
+
+<h4 id="s13-3-4-4">Contrast media</h4>
+<p>Gadolinium agents shorten the relaxation times of nearby water. At clinical doses the T1 effect dominates, so enhancement is bright on T1-weighted images, best seen with fat suppression or subtraction. At high concentration T2* shortening dominates, which is why the first pass of a bolus darkens the brain in susceptibility perfusion imaging and concentrated contrast layering in the bladder can look dark.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Higher-relaxivity gadopiclenol is dosed at half the usual 0.1 mmol/kg. Gadoxetate adds a hepatobiliary phase. Iron oxide particles (ferumoxytol, used off label) strongly shorten T2* and darken tissue that takes them up, yet at blood-pool concentrations they also give T1 enhancement for angiography.</p>
+
+<h3 id="s13-3-5">Artifacts: the first clue</h3>
+<p>Each artifact breaks one assumption of image formation, and its direction is the first clue. Errors that build up over the slow, line-by-line phase encoding spread along the phase axis, and frequency errors misplace signal along the readout axis.</p>
+</section>
+
+<section><h2 id="pl73-key">If you remember nothing else</h2>
+<ul>
+<li>Pixel size is FOV ÷ matrix, and bandwidth does not change it.</li>
+<li>SNR is proportional to voxel volume × √(N<sub>phase</sub> × NEX ÷ bandwidth per pixel), and roughly to B<sub>0</sub>.</li>
+<li>Halving the slice thickness halves SNR, but doubling NEX or halving the bandwidth gains only √2.</li>
+<li>2D scan time is TR × N<sub>phase</sub> × NEX ÷ (echo train length × R); the frequency matrix costs no time, and parallel imaging also divides SNR by g√R.</li>
+<li>A signal drop on the opposed-phase image is fat, and a drop on the in-phase image (the longer TE) is susceptibility.</li>
+<li>Methemoglobin is bright on T1, dark on T2 while intracellular and bright on T2 once extracellular.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl73-refs">Sources</h2>
+<ol>
+<li>Huang SY, Seethamraju RT, Patel P, Hahn PF, Kirsch JE, Guimaraes AR. Body MR imaging: artifacts, k-space, and solutions. RadioGraphics 2015;35(5):1439–1460. doi:10.1148/rg.2015140289</li>
+<li>Noda C, Ambale Venkatesh B, Wagner JD, Kato Y, Ortman JM, Lima JAC. Primer on commonly occurring MRI artifacts and how to overcome them. RadioGraphics 2022;42(3):E102–E103 (full online presentation). doi:10.1148/rg.210021</li>
+<li>American College of Radiology. MRI large phantom testing instructions, MRI Accreditation Program (revised February 6, 2026). https://accreditationsupport.acr.org/support/solutions/articles/11000061035-mri-large-phantom-testing-instructions</li>
+<li>Pruessmann KP, Weiger M, Scheidegger MB, Boesiger P. SENSE: sensitivity encoding for fast MRI. Magn Reson Med 1999;42(5):952–962.</li>
+<li>de Bazelaire CMJ, Duhamel GD, Rofsky NM, Alsop DC. MR imaging relaxation times of abdominal and pelvic tissues measured in vivo at 3.0 T: preliminary results. Radiology 2004;230(3):652–659. doi:10.1148/radiol.2303021331</li>
+<li>Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39(4):1017–1018. doi:10.1148/rg.2019180022</li>
+<li>Shetty AS, Sipe AL, Zulfiqar M, et al. In-phase and opposed-phase imaging: applications of chemical shift and magnetic susceptibility in the chest and abdomen. RadioGraphics 2019;39(1):115–135. doi:10.1148/rg.2019180043</li>
+</ol></section>

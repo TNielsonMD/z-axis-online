@@ -1,0 +1,365 @@
+{
+ "slot": "PHY25",
+ "questions": [
+  {
+   "id": "PHY25-001",
+   "kind": "calculation",
+   "topic": "Wavelength",
+   "stem": "A linear probe operates at 7.5 MHz in soft tissue. What is the wavelength?",
+   "options": [
+    "0.1 mm",
+    "0.2 mm",
+    "0.5 mm",
+    "2 mm"
+   ],
+   "answer": 1,
+   "explain": "λ = c/f = 1.54 mm/µs ÷ 7.5 MHz ≈ 0.21 mm. 0.5 mm is the wavelength at about 3 MHz and 0.1 mm at about 15 MHz; 2 mm comes from a misplaced power of ten.",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-002",
+   "kind": "calculation",
+   "topic": "Range Equation",
+   "stem": "An echo is received 78 µs after the pulse is transmitted. Assuming 1540 m/s, at what depth does the scanner display the reflector?",
+   "options": [
+    "3 cm",
+    "12 cm",
+    "6 cm",
+    "7.8 cm"
+   ],
+   "answer": 2,
+   "explain": "Depth = ct/2 = 1.54 mm/µs × 78 µs ÷ 2 ≈ 60 mm, or 78 ÷ 13 µs per cm = 6 cm. Answering 12 cm forgets that the time covers the trip down and back; 3 cm halves twice.",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-003",
+   "kind": "scenario",
+   "topic": "Speed Errors",
+   "stem": "A 4 cm layer of subcutaneous fat (about 1450 m/s) lies over the liver. How are structures deep to the fat displayed?",
+   "options": [
+    "Slightly deeper than their true depth",
+    "Slightly shallower than their true depth",
+    "At the correct depth, because frequency is unchanged",
+    "At the correct depth, because attenuation is compensated"
+   ],
+   "answer": 0,
+   "explain": "Sound is slower in fat, so echoes from beyond it return later than the scanner expects at 1540 m/s, and the range equation places them too deep. Frequency and attenuation compensation do not affect the timing that sets depth.",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-004",
+   "kind": "concept",
+   "topic": "Wavelength and Medium",
+   "stem": "A 5 MHz pulse passes from liver (about 1550 m/s) into a fatty lesion (about 1450 m/s). What happens to the wave inside the lesion?",
+   "options": [
+    "Its frequency falls and its wavelength is unchanged",
+    "Its wavelength lengthens and its frequency rises",
+    "Both its frequency and its wavelength are unchanged",
+    "Its wavelength shortens and its frequency is unchanged"
+   ],
+   "answer": 3,
+   "explain": "Frequency is fixed by the transducer and does not change between tissues; speed is set by the medium. Since λ = c/f, the slower speed in fat shortens the wavelength (about 0.29 mm at 5 MHz).",
+   "ref": "s12-1-2-1"
+  },
+  {
+   "id": "PHY25-005",
+   "kind": "concept",
+   "topic": "Compressibility and Elasticity",
+   "stem": "Cortical bone is nearly twice as dense as soft tissue, yet sound travels in it more than twice as fast. What explains this?",
+   "options": [
+    "Speed rises in direct proportion to density",
+    "Bone's high attenuation removes the slower part of the pulse",
+    "Bone's high impedance accelerates the transmitted wave",
+    "Bone's stiffness (bulk modulus) is far higher, outweighing its density"
+   ],
+   "answer": 3,
+   "explain": "c = √(B/ρ): stiffness raises speed and density lowers it. Bone's bulk modulus is so much larger that it more than offsets the higher density. Attenuation and impedance do not set propagation speed.",
+   "ref": "s12-1-2-4"
+  },
+  {
+   "id": "PHY25-006",
+   "kind": "numbers",
+   "topic": "Speed of Sound",
+   "stem": "Which list orders the tissues from slowest to fastest speed of sound?",
+   "options": [
+    "Fat, lung, liver, bone",
+    "Lung, fat, liver, bone",
+    "Lung, liver, fat, bone",
+    "Fat, liver, lung, bone"
+   ],
+   "answer": 1,
+   "explain": "Aerated lung is about 600 m/s, fat about 1450 m/s, liver about 1550 m/s and bone 3500–4080 m/s. Fat is the slow soft-tissue outlier but is still far faster than lung.",
+   "ref": "s12-1-2-5"
+  },
+  {
+   "id": "PHY25-007",
+   "kind": "concept",
+   "topic": "Longitudinal and Transverse Waves",
+   "stem": "Which statement about transverse (shear) waves in soft tissue is correct?",
+   "options": [
+    "They travel a few meters per second and are timed in elastography",
+    "They form the B-mode image and travel at about 1540 m/s",
+    "They pass easily through the fluid of cysts and the bladder",
+    "Their particle motion is parallel to the direction of travel"
+   ],
+   "answer": 0,
+   "explain": "Soft tissue resists shear only weakly, so shear waves are slow (about 1–10 m/s) and are what shear wave elastography measures. The B-mode image uses longitudinal waves at about 1540 m/s; fluids carry no shear waves; particle motion in a shear wave is perpendicular to travel.",
+   "ref": "s12-1-1-3"
+  },
+  {
+   "id": "PHY25-008",
+   "kind": "numbers",
+   "topic": "Definition of Ultrasound",
+   "stem": "By definition, ultrasound is sound with a frequency above",
+   "options": [
+    "20 kHz",
+    "20 Hz",
+    "1 MHz",
+    "2 MHz"
+   ],
+   "answer": 0,
+   "explain": "Human hearing extends to about 20 kHz, and ultrasound is anything above that. 20 Hz is the lower limit of hearing (below it is infrasound); 1–2 MHz is the low end of diagnostic imaging, not the definition.",
+   "ref": "s12-1-1-2"
+  },
+  {
+   "id": "PHY25-009",
+   "kind": "scenario",
+   "topic": "Frequency and Scatterer Size",
+   "stem": "A sonographer changes from 3 MHz to 9 MHz while scanning the liver. Near-field parenchyma looks brighter, but the deep liver becomes dark. Which explanation accounts for both findings?",
+   "options": [
+    "Backscatter and attenuation both increase with frequency",
+    "Speed of sound in liver rises with frequency",
+    "Impedance of liver tissue rises with frequency",
+    "The longer wavelength reduces specular reflection"
+   ],
+   "answer": 0,
+   "explain": "Tissue backscatter grows with frequency, brightening the near field, but attenuation also rises in proportion to frequency, so the deep echoes fade. Speed and impedance do not depend on frequency, and higher frequency gives a shorter, not longer, wavelength.",
+   "ref": "s12-1-6-2"
+  },
+  {
+   "id": "PHY25-010",
+   "kind": "calculation",
+   "topic": "Particle Velocity",
+   "stem": "A plane wave with peak pressure 0.8 MPa travels in tissue of impedance 1.6 MRayl. What is the peak particle velocity?",
+   "options": [
+    "0.05 m/s",
+    "2 m/s",
+    "1540 m/s",
+    "0.5 m/s"
+   ],
+   "answer": 3,
+   "explain": "For a plane wave u = p/Z = 0.8 × 10⁶ Pa ÷ 1.6 × 10⁶ rayl = 0.5 m/s. 1540 m/s is the propagation speed of the wave, which is a different quantity; particles oscillate far more slowly than the wave travels.",
+   "ref": "s12-1-2-3"
+  },
+  {
+   "id": "PHY25-011",
+   "kind": "calculation",
+   "topic": "Interference",
+   "stem": "Two echoes of equal amplitude reach the transducer exactly in phase. Compared with either echo alone, the combined intensity is",
+   "options": [
+    "Unchanged",
+    "2 times higher (+3 dB)",
+    "4 times higher (+6 dB)",
+    "Zero (complete cancellation)"
+   ],
+   "answer": 2,
+   "explain": "In phase, the pressures add, doubling the amplitude. Intensity is proportional to amplitude squared, so it rises fourfold, which is +6 dB. Cancellation happens only when the echoes are half a cycle out of phase.",
+   "ref": "s12-1-6-4"
+  },
+  {
+   "id": "PHY25-012",
+   "kind": "calculation",
+   "topic": "Decibel Scale",
+   "stem": "Echo A is 20 dB weaker than echo B. What is the ratio of their pressure amplitudes (A/B)?",
+   "options": [
+    "1/400",
+    "1/100",
+    "1/20",
+    "1/10"
+   ],
+   "answer": 3,
+   "explain": "For amplitude, dB = 20 log(p₂/p₁), so −20 dB is a ratio of 1/10. The intensity ratio would be 1/100, the tempting answer if the factor of 10 for intensity is used.",
+   "ref": "s12-1-3-1"
+  },
+  {
+   "id": "PHY25-013",
+   "kind": "concept",
+   "topic": "Impedance",
+   "stem": "Materials A and B have the same speed of sound, but A is twice as dense. How does the impedance of A compare, and does their boundary produce an echo?",
+   "options": [
+    "Equal; no echo, because the speeds match",
+    "Twice as high; an echo forms at the boundary",
+    "Half as high; an echo forms at the boundary",
+    "Four times as high; nearly total reflection"
+   ],
+   "answer": 1,
+   "explain": "Z = ρc, so with equal speeds doubling density doubles impedance. Echoes depend on the impedance difference, not the speed difference, so the boundary reflects (about 11% for a 2:1 impedance ratio). Matching speeds only means no refraction.",
+   "ref": "s12-1-4-2"
+  },
+  {
+   "id": "PHY25-014",
+   "kind": "calculation",
+   "topic": "Reflection Coefficient",
+   "stem": "Two tissues have impedances of 1.5 and 2.0 MRayl. At normal incidence, what fraction of the incident intensity is reflected?",
+   "options": [
+    "0.2%",
+    "2%",
+    "14%",
+    "25%"
+   ],
+   "answer": 1,
+   "explain": "R = [(2.0 − 1.5)/(2.0 + 1.5)]² = (0.143)² ≈ 0.02, or 2%. 14% is the pressure coefficient before squaring; 25% divides the difference by the larger impedance instead of the sum.",
+   "ref": "s12-1-5-2"
+  },
+  {
+   "id": "PHY25-015",
+   "kind": "calculation",
+   "topic": "Power and Intensity",
+   "stem": "At the focal zone, the beam's cross-sectional area is one-quarter of its area at the transducer face, and total acoustic power is unchanged. Compared with the face, the intensity at the focus is",
+   "options": [
+    "One-quarter as high",
+    "Unchanged",
+    "Twice as high",
+    "Four times as high"
+   ],
+   "answer": 3,
+   "explain": "Intensity is power per unit area. The same power through one-quarter of the area gives four times the intensity. Focusing raises intensity without raising transducer power.",
+   "ref": "s12-1-3"
+  },
+  {
+   "id": "PHY25-016",
+   "kind": "scenario",
+   "topic": "Coupling and Transmission",
+   "stem": "A new sonographer leaves a thin layer of air under part of the probe, and that part of the image is blank. Why?",
+   "options": [
+    "Air's impedance is far below skin's, so about 99.9% of the sound reflects",
+    "Air absorbs the ultrasound as heat at the probe face",
+    "Air raises the speed of sound so the beam defocuses",
+    "Air causes Rayleigh scattering that rises with f⁴"
+   ],
+   "answer": 0,
+   "explain": "The impedance mismatch between tissue and air is so large that nearly all the sound reflects and only about 0.1% is transmitted, and any echo must cross the gap again. Gel removes the air layer. Air is slower, not faster, than tissue.",
+   "ref": "s12-1-5-5"
+  },
+  {
+   "id": "PHY25-017",
+   "kind": "scenario",
+   "topic": "Oblique Incidence",
+   "stem": "On a longitudinal view the Achilles tendon is hypoechoic in one segment. When the probe is tilted so the beam is perpendicular to the fibers, the segment becomes normally echogenic. What is the best explanation?",
+   "options": [
+    "Speed of sound in tendon changes with the probe angle",
+    "Attenuation by the tendon rose when the probe was tilted",
+    "Rayleigh scattering by fibers depends on the beam angle",
+    "Specular echoes from the fibers were reflected away from the probe"
+   ],
+   "answer": 3,
+   "explain": "Tendon fibers act as specular reflectors: the echo leaves at an angle equal to the angle of incidence, so an oblique beam sends it away from the transducer. This anisotropy can mimic a tear until the beam is made perpendicular.",
+   "ref": "s12-1-5-3"
+  },
+  {
+   "id": "PHY25-018",
+   "kind": "calculation",
+   "topic": "Refraction",
+   "stem": "A beam passes from muscle (1580 m/s) into fat (1450 m/s), striking the interface at 30° to the perpendicular. The transmitted angle is closest to",
+   "options": [
+    "23°",
+    "27°",
+    "30°",
+    "33°"
+   ],
+   "answer": 1,
+   "explain": "Snell's law: sin θt = sin 30° × 1450/1580 = 0.5 × 0.918 ≈ 0.46, so θt ≈ 27°. Entering a slower medium the beam bends toward the perpendicular; 33° would be the answer for fat into muscle.",
+   "ref": "s12-1-5-3"
+  },
+  {
+   "id": "PHY25-019",
+   "kind": "concept",
+   "topic": "Specular and Diffuse Reflection",
+   "stem": "At 5 MHz (wavelength about 0.3 mm), which of these acts as a specular reflector?",
+   "options": [
+    "Red blood cells in the portal vein",
+    "Fat droplets within hepatocytes",
+    "The smooth surface of the diaphragm",
+    "The microstructure of liver parenchyma"
+   ],
+   "answer": 2,
+   "explain": "Specular reflection needs a smooth interface much larger than the wavelength, such as the diaphragm. Red cells, lipid droplets and parenchymal microstructure are comparable to or smaller than λ and scatter sound rather than mirror it.",
+   "ref": "s12-1-5-4"
+  },
+  {
+   "id": "PHY25-020",
+   "kind": "scenario",
+   "topic": "Echogenicity",
+   "stem": "In diffuse hepatic steatosis the liver is brighter than the right renal cortex at the same depth, and the deep liver and diaphragm are poorly seen. Which pair of changes explains this?",
+   "options": [
+    "Lower backscatter and lower attenuation",
+    "Higher backscatter and higher attenuation",
+    "Higher speed of sound and lower attenuation",
+    "Lower impedance and higher speed of sound"
+   ],
+   "answer": 1,
+   "explain": "Lipid droplets add scatterers, so backscatter rises and the liver becomes hyperechoic to the kidney; they also raise attenuation, darkening the far field. Fat lowers, not raises, the liver's speed of sound.",
+   "ref": "s12-1-6-1"
+  },
+  {
+   "id": "PHY25-021",
+   "kind": "calculation",
+   "topic": "Rayleigh Scattering",
+   "stem": "For Doppler of flowing blood, the transmit frequency is raised from 3 to 6 MHz. Ignoring attenuation, by what factor does the intensity scattered by red cells change?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "Red cells are much smaller than the wavelength, so they scatter in the Rayleigh regime, with intensity proportional to f⁴. Doubling frequency gives 2⁴ = 16 times (+12 dB). In practice attenuation also rises, limiting the gain at depth.",
+   "ref": "s12-1-6-3"
+  },
+  {
+   "id": "PHY25-022",
+   "kind": "pitfall",
+   "topic": "Speckle",
+   "stem": "A resident says the fine granular texture of the thyroid shows individual follicles. What is the better explanation of this texture?",
+   "options": [
+    "Specular reflections from each follicle wall",
+    "Electronic noise from the receive amplifiers",
+    "An interference pattern from unresolved scatterers, sized by the resolution cell",
+    "Refraction at the edges of each follicle"
+   ],
+   "answer": 2,
+   "explain": "Speckle arises when echoes from many unresolvable scatterers in each resolution cell interfere with random phases. Its grain size reflects frequency, pulse length and beam width, not the anatomy, and it moves with the tissue rather than being random noise.",
+   "ref": "s12-1-6-5"
+  },
+  {
+   "id": "PHY25-023",
+   "kind": "scenario",
+   "topic": "Attenuation",
+   "stem": "A round anechoic breast lesion has a bright band of tissue deep to it. Which property of the lesion explains the bright band?",
+   "options": [
+    "It attenuates less than the surrounding tissue",
+    "Its impedance is higher than the surrounding tissue",
+    "Sound travels faster in it, so echoes arrive early",
+    "It scatters more strongly than the surrounding tissue"
+   ],
+   "answer": 0,
+   "explain": "Time-gain compensation assumes average soft-tissue attenuation. A low-attenuation structure lets more energy through, so deeper tissue looks too bright: posterior enhancement. A speed difference would shift the apparent depth of the back wall instead.",
+   "ref": "s12-1-6-6"
+  },
+  {
+   "id": "PHY25-024",
+   "kind": "calculation",
+   "topic": "Attenuation Coefficients",
+   "stem": "Using 0.5 dB/cm/MHz, what is the attenuation of the echo from a reflector 8 cm deep imaged at 3 MHz?",
+   "options": [
+    "6 dB",
+    "12 dB",
+    "24 dB",
+    "48 dB"
+   ],
+   "answer": 2,
+   "explain": "The echo travels 16 cm round trip: 0.5 × 3 × 16 = 24 dB, about 1/250 of the intensity. 12 dB counts only the one-way path; 48 dB doubles the coefficient and the path.",
+   "ref": "s12-1-6-7"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "slot": "PL81",
+ "questions": [
+  {
+   "id": "PHY36-018",
+   "kind": "calculation",
+   "topic": "Normalization and Decay Correction",
+   "stem": "In a 4-hour Tc-99m gastric emptying study, stomach counts at 4 hours without decay correction are 50% of the initial counts. Physical decay over 4 hours leaves 0.63 of the activity. What percentage of the meal is actually retained?",
+   "options": [
+    "50%",
+    "79%",
+    "63%",
+    "31%"
+   ],
+   "answer": 1,
+   "explain": "Dividing by the decay factor gives 0.50 ÷ 0.63 ≈ 0.79, so about 79% is retained and only about 21% has emptied. The uncorrected 50% overstates emptying because part of the count loss is decay. Multiplying instead of dividing (31%) corrects in the wrong direction.",
+   "ref": "s14-1-6-5-1"
+  },
+  {
+   "id": "PHY36-019",
+   "kind": "calculation",
+   "topic": "Region of Interest",
+   "stem": "A kidney ROI contains 300 pixels and 24,000 counts. A background ROI of 50 pixels contains 1,500 counts. What are the background-corrected kidney counts?",
+   "options": [
+    "22,500",
+    "23,970",
+    "9,000",
+    "15,000"
+   ],
+   "answer": 3,
+   "explain": "Background per pixel is 1,500 ÷ 50 = 30 counts. Scaled to the kidney ROI it is 300 × 30 = 9,000, so net counts = 24,000 − 9,000 = 15,000. Subtracting the raw background ROI total (22,500) ignores the difference in ROI size.",
+   "ref": "s14-1-6-5-2"
+  },
+  {
+   "id": "PHY36-020",
+   "kind": "calculation",
+   "topic": "Energy Resolution",
+   "stem": "During the annual survey, the Tc-99m photopeak measures 16.8 keV FWHM at 140 keV. What is the energy resolution and how should it be judged?",
+   "options": [
+    "12%, worse than the ACR expectation of less than 11%",
+    "6%, better than a typical camera",
+    "12%, within the typical range for an Anger camera",
+    "24%, too wide to measure reliably"
+   ],
+   "answer": 0,
+   "explain": "Energy resolution = FWHM ÷ photopeak energy = 16.8 ÷ 140 = 12%. Typical cameras measure about 9–10%, and the ACR manual expects less than 11%, so this needs investigation (crystal, PMTs or coupling). Worse energy resolution lets more scatter into the window.",
+   "ref": "s14-1-6-6-3"
+  },
+  {
+   "id": "PHY36-021",
+   "kind": "calculation",
+   "topic": "Uniformity",
+   "stem": "In the useful field of view of a daily flood, the maximum pixel holds 10,500 counts and the minimum 9,500 counts. What is the integral uniformity?",
+   "options": [
+    "10%",
+    "1%",
+    "5%",
+    "2.5%"
+   ],
+   "answer": 2,
+   "explain": "IU = (max − min) ÷ (max + min) × 100% = 1,000 ÷ 20,000 × 100% = 5%. Dividing by the minimum or the mean instead gives about 10%. About 5% may be tolerable for planar imaging but SPECT needs better uniformity, because flaws become rings.",
+   "ref": "s14-1-6-6-1"
+  },
+  {
+   "id": "PHY36-022",
+   "kind": "scenario",
+   "topic": "Intrinsic and Extrinsic QC",
+   "stem": "A camera head was bumped during a patient transfer. The next morning's intrinsic flood is normal, but a fixed cold spot appears in the same place on every patient image. Which test best shows the problem?",
+   "options": [
+    "Repeating the intrinsic flood with more counts",
+    "An extrinsic flood with the collimator in place",
+    "An energy resolution measurement",
+    "A count-rate performance test"
+   ],
+   "answer": 1,
+   "explain": "An intrinsic flood is acquired without the collimator, so it cannot show a dented or damaged collimator. An extrinsic flood with a Co-57 sheet or Tc-99m flood phantom images through the collimator and reveals the defect. Energy resolution and count-rate tests assess the detector, not the collimator.",
+   "ref": "s14-1-6-6"
+  },
+  {
+   "id": "PHY36-023",
+   "kind": "scenario",
+   "topic": "Spatial Linearity",
+   "stem": "On the routine four-quadrant bar phantom image, the bars in one quadrant are still resolved but are gently bowed instead of straight. What is the most likely cause?",
+   "options": [
+    "Too few counts in the bar phantom image",
+    "An energy window set for the wrong radionuclide",
+    "A cracked crystal",
+    "Spatial nonlinearity from PMT imbalance or an outdated linearity map"
+   ],
+   "answer": 3,
+   "explain": "Bowed or wavy bars are the sign of spatial nonlinearity, usually a tube out of balance with its neighbors or an outdated linearity correction; retuning and a new linearity map fix it. Low counts make the image grainy, an off-peak window lowers contrast, and a crack gives a sharp cold line.",
+   "ref": "s14-1-6-6-4"
+  },
+  {
+   "id": "PHY36-024",
+   "kind": "calculation",
+   "topic": "Dead Time",
+   "stem": "A gamma camera behaves as a paralyzable system with a dead time of 4 µs. What is the maximum count rate it can record, and at what true event rate?",
+   "options": [
+    "250 kcps, reached when the true rate is 250 kcps",
+    "125 kcps, reached when the true rate is 500 kcps",
+    "92 kcps, reached when the true rate is 250 kcps",
+    "No maximum; the recorded rate rises steadily toward 1/τ"
+   ],
+   "answer": 2,
+   "explain": "For a paralyzable system the recorded rate R e^(−Rτ) peaks at R = 1/τ = 250 kcps, where it equals 1/(eτ) = 250 ÷ 2.718 ≈ 92 kcps. Above that the recorded rate falls. Leveling off toward 1/τ describes a nonparalyzable system.",
+   "ref": "s14-1-6-6-7"
+  }
+ ]
+}

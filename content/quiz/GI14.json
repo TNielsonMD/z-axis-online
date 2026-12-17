@@ -1,0 +1,110 @@
+{
+  "slot": "GI14",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 34-year-old woman has intermittent right upper quadrant pain. A thick-slab MRCP image is shown; the intrahepatic ducts were normal in caliber on source images. Which Todani type best describes this abnormality?",
+      "image": { "src": "2647175/kjr-10-71-g014.webp", "crop": [0.49, 0, 1, 1], "alt": "Coronal thick-slab MR cholangiopancreatography image" },
+      "options": ["Type I", "Type II", "Type III", "Type IVA", "Type V"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "Fusiform dilatation confined to the extrahepatic bile duct, with intrahepatic ducts of normal caliber, is a Todani type I choledochal cyst, the most common type. Type IVA adds intrahepatic ductal cysts, type II is a diverticulum arising from the side of the duct, and type III (choledochocele) is confined to the intraduodenal segment. Type I cysts are frequently associated with an anomalous pancreaticobiliary junction, as in this case.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 61-year-old woman has recurrent cholangitis. An image from endoscopic retrograde cholangiopancreatography is shown. Which Todani type best describes this abnormality?",
+      "image": { "src": "2647175/kjr-10-71-g006.webp", "crop": [0, 0, 0.5, 0.485], "alt": "Endoscopic retrograde cholangiopancreatography image" },
+      "options": ["Type I", "Type II", "Type III", "Type IVA", "Type IVB"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Irregular cystic dilatation of the common bile duct and common hepatic duct that continues into the intrahepatic ducts is a Todani type IVA cyst (extrahepatic plus intrahepatic involvement). Type IVB is multiple cysts of the extrahepatic duct only, and type I spares the intrahepatic ducts. Types I and IV carry the highest risk of malignant transformation, so the intrahepatic component matters for surgical planning.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 27-year-old man has recurrent episodes of fever and right upper quadrant pain. A thick-slab MRCP image is shown; the common bile duct is normal in caliber. What is the most likely diagnosis?",
+      "image": { "src": "2647175/kjr-10-71-g013.webp", "crop": [0, 0, 0.532, 0.53], "alt": "Coronal thick-slab MR cholangiopancreatography image" },
+      "options": ["Caroli disease", "Primary sclerosing cholangitis", "Recurrent pyogenic cholangitis", "Polycystic liver disease", "Biliary hamartomas"],
+      "answer": 0,
+      "explain": "Multifocal saccular dilatation of the intrahepatic ducts that communicates with the biliary tree, with a normal extrahepatic duct, is Caroli disease (Todani type V). On CT the dilated ducts may surround enhancing portal radicles (the central dot sign). Polycystic liver cysts and biliary hamartomas do not communicate with the ducts, and primary sclerosing cholangitis produces short strictures alternating with mild dilatation (beading) rather than large saccules.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 52-year-old woman with a dilated common bile duct undergoes endoscopic retrograde cholangiopancreatography. The image is shown. What do the two arrows delineate?",
+      "image": { "src": "2647175/kjr-10-71-g005.webp", "crop": [0, 0, 0.502, 0.57], "alt": "Endoscopic retrograde cholangiopancreatography image" },
+      "options": ["A long common pancreaticobiliary channel", "A distal common bile duct stricture", "A choledochocele", "A dilated dorsal pancreatic duct", "A periampullary duodenal diverticulum"],
+      "answer": 0,
+      "explain": "The bile duct and pancreatic duct join well above the papilla, forming a long common channel between the arrows: an anomalous pancreaticobiliary junction, where the union lies outside the duodenal wall and beyond the control of the sphincter of Oddi. A normal common channel is short (well under 1 cm) and enclosed by the sphincter. A choledochocele is a saccular dilatation of the intraduodenal distal duct that bulges into the duodenum.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old woman with a known anomalous pancreaticobiliary junction has weight loss and right upper quadrant pain. She has no history of gallstones. Axial contrast-enhanced CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "2647175/kjr-10-71-g005.webp", "crop": [0, 0.585, 0.66, 0.97], "alt": "Axial contrast-enhanced CT of the upper abdomen" },
+      "options": ["Gallbladder carcinoma", "Gallbladder adenomyomatosis", "Xanthogranulomatous cholecystitis", "Porcelain gallbladder", "Hepatic abscess"],
+      "answer": 0,
+      "explain": "Irregular, enhancing, asymmetric wall thickening of an acalculous gallbladder in a patient with an anomalous pancreaticobiliary junction should be treated as gallbladder carcinoma until proven otherwise. Reflux of pancreatic juice into the biliary tree predisposes to both cholangiocarcinoma and gallbladder cancer, and gallbladder cancer is particularly common in patients with the anomalous union but without bile duct dilatation. Even a subtle wall abnormality in an acalculous gallbladder should prompt evaluation for this anomaly.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old woman with a choledochal cyst that was never treated has new weight loss. Axial T2-weighted MR image is shown. What does the arrow most likely indicate?",
+      "image": { "src": "2647175/kjr-10-71-g003.webp", "crop": [0.445, 0, 1, 0.46], "alt": "Axial T2-weighted MR image of the upper abdomen" },
+      "options": ["Cholangiocarcinoma arising in the cyst", "Layering sludge in the cyst", "Impacted common duct stone", "Flow artifact within the cyst", "Herniated duodenal mucosa"],
+      "answer": 0,
+      "explain": "An intermediate-signal polypoid mass arising from the wall of a choledochal cyst in an adult is cholangiocarcinoma until proven otherwise. The risk of biliary malignancy rises with age, is highest in Todani types I and IV, and grows with delayed diagnosis, which is common in adults whose symptoms are nonspecific. A stone would be a dark signal void, usually dependent and mobile, rather than a fixed wall-based soft-tissue nodule.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 30-year-old woman is found to have a choledochal cyst with an anomalous pancreaticobiliary junction. What is the leading proposed mechanism by which the anomalous junction leads to cyst formation?",
+      "options": ["Reflux of pancreatic enzymes weakening the bile duct wall", "Obstruction of the duct by a congenital web", "Extrinsic compression by an aberrant hepatic artery", "Failure of recanalization of the ventral pancreatic bud", "Recurrent bacterial cholangitis in infancy"],
+      "answer": 0,
+      "explain": "When the pancreatic and bile ducts unite outside the duodenal wall, proximal to the sphincter of Oddi, there is a long common channel and no sphincter to prevent reflux. Pancreatic juice refluxes into the bile duct, activated enzymes damage and weaken the duct wall, and the duct dilates; the same reflux underlies the higher cancer risk. The theory does not explain every case, because some cysts occur without an anomalous junction.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old man has recurrent pancreatitis. Endoscopy shows a smooth bulge of the major papilla, and cholangiography shows saccular dilatation of the intraduodenal segment of the distal common bile duct protruding into the duodenum. What is this abnormality?",
+      "options": ["Choledochocele (Todani type III)", "Choledochal diverticulum (Todani type II)", "Todani type IVB cyst", "Periampullary duodenal diverticulum", "Ampullary adenoma"],
+      "answer": 0,
+      "explain": "A choledochocele (Todani type III) is a cystic dilatation of the intramural, intraduodenal segment of the common bile duct that bulges into the duodenal lumen, analogous to a ureterocele. It can cause pancreatitis or biliary obstruction and is easily overlooked. A periampullary duodenal diverticulum is an outpouching of the duodenal wall that fills with duodenal contents and gas rather than being lined by dilated bile duct.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "MRCP in a 40-year-old woman shows a saccular outpouching arising from the lateral wall of the supraduodenal common bile duct; the rest of the extrahepatic duct is normal in caliber, and the gallbladder is in its normal position. Which Todani type is this?",
+      "options": ["Type I", "Type II", "Type III", "Type IVA", "Type V"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "A Todani type II cyst is a true diverticulum of the extrahepatic bile duct attached to an otherwise normal-caliber duct. Some type II cysts closely resemble a duplicated gallbladder, so tracing the gallbladder, cystic duct, and the outpouching separately on MRCP helps. Type I is dilatation of the duct itself, whereas type III is confined to the intraduodenal segment.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 28-year-old woman with right upper quadrant pain has a cystic lesion near the porta hepatis on ultrasound, suspected to be a choledochal cyst. Which test best shows the cyst type and the pancreaticobiliary junction noninvasively?",
+      "options": ["MR cholangiopancreatography", "Endoscopic retrograde cholangiopancreatography", "Hepatobiliary scintigraphy", "Non-contrast CT", "Percutaneous transhepatic cholangiography"],
+      "answer": 0,
+      "explain": "MRCP is noninvasive and accurate for detecting and classifying choledochal cysts, and it shows the biliary and pancreatic ducts together. ERCP has traditionally been the reference standard but carries procedural risk, and contrast may fail to fill the pancreatic duct or the cyst when the distal segment is tightly narrowed. CT with multiplanar reformations is a useful adjunct, but both MRCP and CT can miss very small ductal anomalies.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 35-year-old woman is diagnosed with a Todani type I choledochal cyst with an anomalous pancreaticobiliary junction. Which treatment is preferred?",
+      "options": ["Cyst excision, cholecystectomy, and Roux-en-Y hepaticojejunostomy", "Cystoduodenostomy", "Endoscopic sphincterotomy alone", "Percutaneous biliary drainage", "Surveillance MRCP every 2 years"],
+      "answer": 0,
+      "explain": "Complete excision of the extrahepatic duct cyst with cholecystectomy and Roux-en-Y hepaticojejunostomy removes the abnormal epithelium and separates the biliary and pancreatic streams. Older internal drainage procedures such as cystoduodenostomy or cystojejunostomy leave the cyst in place and carry an unacceptable rate of cholangitis, stricture, and malignant transformation. Long-term follow-up is still advised after excision.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 24-year-old man is diagnosed with Caroli disease (Todani type V). Which complication is characteristically associated with this condition?",
+      "options": ["Intrahepatic stone formation", "Gallbladder agenesis", "Annular pancreas", "Portal vein aneurysm", "Hepatic hemangiomatosis"],
+      "answer": 0,
+      "explain": "Bile stasis in the saccular intrahepatic ducts of Caroli disease leads to intrahepatic stones and recurrent cholangitis, sometimes with liver abscesses. Caroli disease is thought to be inherited and is associated with renal disease, and the combination with congenital hepatic fibrosis is called Caroli syndrome. The other options are unrelated developmental or vascular entities.",
+      "ref": "s3"
+    }
+  ]
+}

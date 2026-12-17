@@ -1,0 +1,4 @@
+[
+  { "file": "PHY20-p1", "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf", "page": 10, "figure": "Figure 13", "panels": "all", "crop": [0.512, 0.062, 0.882, 0.346], "note": "nested FPD fields of view (40, 32, 20, 16 cm) drawn on an abdominal DSA image" },
+  { "file": "PHY20-p2", "pdf": "aapm-rsna-physics-tutorial-for-residents-physics-of-flat-panel-fluoroscopy-systems.pdf", "page": 7, "figure": "Figure 9", "panels": "all", "crop": [0.115, 0.607, 0.468, 0.807], "note": "phantom entrance dose rate versus FOV for image intensifier and flat-panel systems" }
+]

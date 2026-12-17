@@ -1,0 +1,140 @@
+{
+  "slot": "GU09",
+  "questions": [
+    {
+      "kind": "image-pattern",
+      "stem": "A 72-year-old woman presents with gross hematuria. Cystoscopy shows a large papillary tumor on the anterior bladder wall, and no prior resection has been performed. Axial T2-weighted MRI is shown; diffusion-weighted and DCE images show the same relationship of the tumor to the wall. Which VI-RADS category is most appropriate?",
+      "image": { "src": "9306377/1677-6119-ibju-48-04-0609-gf02.webp", "crop": [0, 0, 0.5, 0.49], "alt": "Axial T2-weighted MRI of the bladder" },
+      "options": ["VI-RADS 1", "VI-RADS 2", "VI-RADS 3", "VI-RADS 4", "VI-RADS 5"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "This is a large (well over 1 cm) exophytic tumor attached by a stalk, with the low-signal muscularis propria line remaining uninterrupted: VI-RADS 2, meaning muscle invasion is unlikely. VI-RADS 1 requires the same intact muscle line but a lesion smaller than 1 cm. VI-RADS 3 is a sessile or stalkless tumor without a high-signal thickened inner layer, where invasion cannot be excluded.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "Same patient: high b-value diffusion-weighted image of the bladder tumor. The tumor fronds are markedly hyperintense around a central low-signal band that connects to the wall. Which sign is shown?",
+      "image": { "src": "9306377/1677-6119-ibju-48-04-0609-gf02.webp", "crop": [0.5, 0, 1, 0.49], "alt": "Axial diffusion-weighted MRI of the bladder, high b value" },
+      "options": ["Inchworm sign", "Focal disruption of the muscularis propria", "Extravesical tumor extension", "T2 shine-through", "Chemical shift artifact"],
+      "answer": 0,
+      "explain": "On DWI, the tumor is bright while its low-signal stalk or thickened submucosa (inner layer) separates it from the muscle, giving the inchworm appearance. This sign indicates a non-muscle-invasive tumor and supports a low VI-RADS score (1 or 2). Focal disruption would instead show the high-signal tumor extending into the intermediate-signal muscularis propria, as in VI-RADS 4.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 46-year-old woman with urinary urgency and left hydronephrosis has a 4.4 cm bladder mass. Coronal T2-weighted MRI is shown. What does the arrow indicate?",
+      "image": { "src": "9306377/1677-6119-ibju-48-04-0609-gf03.webp", "crop": [0.503, 0, 1, 0.495], "alt": "Coronal T2-weighted MRI of the pelvis" },
+      "options": ["Interruption of the low-signal muscularis propria by tumor", "Preserved low-signal muscularis propria beneath the tumor", "High-signal thickened inner layer", "Tumor stalk", "Invasion of the perivesical fat"],
+      "answer": 0,
+      "explain": "On T2-weighted images, tumor is intermediate in signal, the muscularis propria is a low-signal line, and urine is bright. At the arrow, the dark muscle line is lost and intermediate-signal tumor extends into it, the hallmark of muscle invasion (VI-RADS 4). An intact dark line beneath the tumor would instead indicate a non-invasive lesion, and spread into perivesical fat would make it VI-RADS 5.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "Same patient: axial ADC map. The tumor is low on ADC and high on high b-value DWI. T2-weighted and DCE images agree with DWI, and no sequence shows tumor beyond the outer bladder wall. Which VI-RADS category is most appropriate?",
+      "image": { "src": "9306377/1677-6119-ibju-48-04-0609-gf03.webp", "crop": [0, 0.505, 0.497, 1], "alt": "Axial ADC map of the bladder" },
+      "options": ["VI-RADS 1", "VI-RADS 2", "VI-RADS 3", "VI-RADS 4", "VI-RADS 5"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "A broad-based tumor whose restricted-diffusion tissue extends focally into the muscularis propria, without reaching the perivesical fat, is VI-RADS 4: muscle invasion is likely. VI-RADS 5 requires tumor extending through the entire wall into extravesical fat or adjacent organs. VI-RADS 3 is reserved for lesions with no clear disruption of the muscle layer.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "The schematic shows a bladder tumor (gray) arising from the wall; the black curve represents the muscularis propria. Which VI-RADS structural category does this configuration represent?",
+      "image": { "src": "9306377/1677-6119-ibju-48-04-0609-gf01.webp", "crop": [0, 0, 0.25, 0.38], "alt": "Schematic drawing of a bladder tumor and bladder wall" },
+      "options": ["VI-RADS 1", "VI-RADS 2", "VI-RADS 3", "VI-RADS 4", "VI-RADS 5"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "A tumor smaller than 1 cm on a stalk, with an uninterrupted low-signal muscularis propria line, is VI-RADS 1 (muscle invasion highly unlikely). The same appearance in a lesion larger than 1 cm is VI-RADS 2. Size is therefore the only feature separating categories 1 and 2.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "The schematic shows a bladder tumor (gray) and the muscularis propria (black curve). The tumor is broad-based, has no stalk and no thickened inner layer, and the muscle line is not clearly disrupted. Which VI-RADS category fits best?",
+      "image": { "src": "9306377/1677-6119-ibju-48-04-0609-gf01.webp", "crop": [0, 0.55, 0.25, 0.89], "alt": "Schematic drawing of a bladder tumor and bladder wall" },
+      "options": ["VI-RADS 1", "VI-RADS 2", "VI-RADS 3", "VI-RADS 4", "VI-RADS 5"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "VI-RADS 3 is assigned when the category 2 features (a stalk or a high-signal thickened inner layer separating tumor from muscle) are absent, yet there is no clear disruption of the low-signal muscularis propria. It is the equivocal category. Calling it VI-RADS 4 requires visible extension of tumor into the muscle line.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "The schematic shows a bladder tumor (gray) and the muscularis propria (black curve). Which VI-RADS category does it represent?",
+      "image": { "src": "9306377/1677-6119-ibju-48-04-0609-gf01.webp", "crop": [0.75, 0.55, 1, 0.89], "alt": "Schematic drawing of a bladder tumor and bladder wall" },
+      "options": ["VI-RADS 1", "VI-RADS 2", "VI-RADS 3", "VI-RADS 4", "VI-RADS 5"],
+      "fixed": true,
+      "answer": 4,
+      "explain": "The tumor has passed through the full thickness of the muscle line and extends beyond the bladder wall, which is VI-RADS 5: invasion of the entire wall and extravesical tissues. VI-RADS 4 describes tumor extending focally into the muscularis propria while still contained within the wall. Category 5 carries the highest likelihood of extravesical (T3 or higher) disease.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "On T2-weighted bladder MRI, a tumor is intermediate in signal and urine is bright. Which layer of the bladder wall forms the continuous low-signal line whose integrity is the key to VI-RADS scoring?",
+      "options": ["Muscularis propria", "Urothelium", "Lamina propria", "Perivesical fat", "Serosa"],
+      "answer": 0,
+      "explain": "The detrusor (muscularis propria) is low in signal on T2-weighted images and is the layer whose invasion separates muscle-invasive from non-muscle-invasive bladder cancer. The urothelium and lamina propria form the thin inner layer, which can appear as a high-signal thickened band beneath a tumor in VI-RADS 2. Perivesical fat lies outside the wall and is bright on T2.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "On bladder MRI, the T2-weighted images suggest focal disruption of the muscle line by a 2.5 cm tumor (T2 category 4). DWI and DCE both show a low-signal stalk and an intact muscularis propria (category 2). What is the final VI-RADS score?",
+      "options": ["VI-RADS 2", "VI-RADS 3", "VI-RADS 4", "VI-RADS 5"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "DWI and DCE are the dominant sequences in VI-RADS; when they disagree with the T2-weighted structural category, they prevail and can upgrade or downgrade the score. Here both functional sequences show category 2, so the final score is VI-RADS 2. Averaging the categories or defaulting to the equivocal VI-RADS 3 is a common error.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "On early-phase dynamic contrast-enhanced MRI of a bladder tumor, which finding supports a non-muscle-invasive lesion?",
+      "options": ["Early enhancement of the inner layer without early enhancement of the muscularis propria", "Early tumor enhancement extending focally into the muscularis propria", "Early tumor enhancement extending through the full wall thickness", "Early enhancement of the perivesical fat adjacent to the tumor", "Absent enhancement of the tumor on all phases"],
+      "answer": 0,
+      "explain": "DCE relies on timing: the inner layer (mucosa and lamina propria) and the tumor enhance early, while the muscularis propria enhances later. Preservation of a non-enhancing muscle layer beneath early-enhancing tumor and inner layer indicates VI-RADS 1 or 2. Early tumor enhancement extending into the muscle is category 4, and through the whole wall into fat is category 5.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "A radiologist is building a multiparametric bladder MRI protocol for VI-RADS. Which b value is typically required on DWI to visualize bladder cancer?",
+      "options": ["800–1000 s/mm²", "0–50 s/mm²", "100–200 s/mm²", "300–400 s/mm²"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "A high b value of about 800–1000 s/mm² suppresses signal from urine and normal wall so that tumor, which restricts diffusion, stands out as bright with low ADC. Low b values leave urine and T2-bright tissue bright and do not isolate restricted diffusion. Axial DWI is the minimum, and an additional plane helps for small lesions.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 68-year-old man with a small tumor at the bladder dome undergoes MRI after voiding immediately before the scan. The bladder wall appears diffusely thick. What is the main risk of interpreting this examination?",
+      "options": ["Overstaging from apparent wall thickening", "Understaging from overdistension thinning the wall", "Susceptibility artifact from bowel gas", "Missed lymph node metastases", "Contrast-induced bladder wall edema"],
+      "answer": 0,
+      "explain": "Adequate distension (about 250–300 mL, with a convex dome on sagittal images) is the most important preparation step. An underdistended bladder makes the wall look falsely thick, which can be mistaken for tumor or for wall invasion and lead to overstaging. Patients should void 1–2 hours before the scan and drink water, and an antispasmodic reduces motion artifact.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 70-year-old man has a recurrent, multifocal, high-grade bladder tumor larger than 3 cm. When using VI-RADS to decide whether to treat him as having muscle-invasive disease, which cutoff maximizes sensitivity for muscle invasion?",
+      "options": ["VI-RADS 3 or higher", "VI-RADS 4 or higher", "VI-RADS 5 only", "VI-RADS 2 or higher"],
+      "fixed": true,
+      "answer": 0,
+      "explain": "In patients with a high pretest probability of invasion (high-grade, recurrent, multiple or large tumors), treating VI-RADS 3 and above as positive maximizes sensitivity so that invasive disease is not missed. A cutoff of 4 or higher is preferred when specificity matters most, for example before committing to aggressive treatment. A cutoff of 2 would label many clearly non-invasive tumors as positive.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 63-year-old man undergoes bladder MRI 10 days after transurethral resection of a bladder tumor. There is wall thickening with intermediate T2 signal at the resection site. Which statement is most accurate?",
+      "options": ["Post-resection inflammation can mimic residual tumor, especially on T2", "Post-resection changes resolve within 48 hours", "T2-weighted images reliably separate edema from tumor", "DWI is not useful after resection", "The VI-RADS score is unaffected by prior resection"],
+      "answer": 0,
+      "explain": "Inflammatory changes after TURBT can persist for months and are most likely to be mistaken for residual or recurrent tumor within the first weeks, particularly on T2-weighted images. DWI and DCE are the most helpful sequences for separating inflammation from tumor. VI-RADS was originally intended for patients imaged before resection for exactly this reason.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A patient with muscle-invasive bladder cancer undergoes MRI before and after neoadjuvant chemotherapy. Which change at the tumor site best suggests a complete response?",
+      "options": ["Marked increase in ADC", "Marked decrease in ADC", "Increased early enhancement on DCE", "New high signal on high b-value DWI", "Increased wall thickness on T2"],
+      "answer": 0,
+      "explain": "Viable tumor is highly cellular and restricts diffusion, giving low ADC. After effective chemotherapy, cell death and fibrosis remove this restriction, so ADC rises markedly. Persistent or new high signal on high b-value DWI with low ADC suggests residual tumor.",
+      "ref": "s7"
+    }
+  ]
+}

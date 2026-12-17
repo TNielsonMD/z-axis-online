@@ -1,0 +1,103 @@
+{
+  "slot": "RS07",
+  "questions": [
+    {
+      "kind": "physics",
+      "stem": "A staff member unknowingly carries a ferromagnetic oxygen cylinder from the doorway of a 3-T scanner room toward the magnet. At which location is the translational (attractive) force on the cylinder greatest?",
+      "options": ["Near the entrance of the magnet bore", "At the magnet isocenter", "At the doorway of the scanner room", "Equal everywhere within the scanner room", "Directly above the magnet housing"],
+      "answer": 0,
+      "explain": "The translational pull depends on the spatial field gradient, which in an actively shielded magnet is steepest near the front and rear bore openings, so the pull peaks there. At the isocenter the field is homogeneous, the spatial gradient is essentially zero, and the pull falls to zero (although torque is still present). The force is not uniform: the stray field drops off rapidly with distance, which is why the hazard can appear suddenly as an object is carried closer.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "Below magnetic saturation, the translational force on a ferromagnetic object near an MRI scanner is proportional to which quantity?",
+      "options": ["Static field strength multiplied by the spatial field gradient", "Square of the static field strength alone", "Rate of change of the imaging gradients (dB/dt)", "Whole-body specific absorption rate", "RF transmit frequency"],
+      "answer": 0,
+      "explain": "Attractive force scales with B0 times the spatial field gradient (dB/dz), so knowing the scanner's spatial field gradient plot at the object's position is essential. The square of B0 governs torque, not translational pull. dB/dt is the time-varying imaging gradient that causes noise and nerve stimulation; it is often confused with the static spatial gradient but is a different field.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A patient with a retained elongated ferromagnetic fragment could be scanned on a 1.5-T or a 3-T system of similar design. Approximately how much greater is the torque on the fragment at 3 T than at 1.5 T?",
+      "options": ["No change", "About 1.4 times", "About 2 times", "About 4 times", "About 8 times"],
+      "fixed": true,
+      "answer": 3,
+      "explain": "Torque (the aligning force toward z) is proportional to the square of the static field strength, so doubling B0 quadruples it. This is why moving a patient with a ferromagnetic object to a lower-field scanner is a recognized way to reduce risk. Choosing 2 times confuses torque with a quantity that scales linearly with B0.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "Several retained ferromagnetic foreign bodies of equal mass are being assessed before MRI. Which one would experience the least torque in the static magnetic field?",
+      "options": ["A small spherical pellet", "A needle oriented at 45 degrees to B0", "A sewing pin oriented at 30 degrees to B0", "An elongated shard oriented at 60 degrees to B0"],
+      "answer": 0,
+      "explain": "Torque is zero for a spherical object and increases as an object becomes more elongated, because an elongated object tries to rotate into alignment with the field lines. For an elongated object, torque is maximal at about 45 degrees to B0 and zero when it is already parallel. The needle at 45 degrees is therefore the worst case, not the best.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A technologist is building a long, RF-intensive turbo spin-echo protocol and wants to stay in the scanner's default operating mode. What is the whole-body SAR limit of the Normal Operating Mode?",
+      "options": ["1 W/kg", "2 W/kg", "4 W/kg", "8 W/kg"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "The Normal Operating Mode, the default, limits whole-body SAR to 2 W/kg. The First Level Controlled Operating Mode allows 4 W/kg and should be used only when a specific acquisition requires it. SAR (W/kg) reflects RF energy deposited in the patient and therefore the potential for tissue heating.",
+      "ref": "s8"
+    },
+    {
+      "kind": "management",
+      "stem": "A 130-kg man is positioned supine for lumbar spine MRI with his hands resting against the sides of his thighs and his calves touching. What is the best step to reduce the risk of a burn?",
+      "options": ["Place at least 1 cm of insulating foam between the touching skin surfaces", "Switch to the First Level Controlled Operating Mode", "Place damp cloths at the contact points to cool the skin", "Provide earplugs and earmuffs", "Reduce the gradient slew rate"],
+      "answer": 0,
+      "explain": "Skin-to-skin contact (hand to thigh, calf to calf) closes a conductive loop in which the RF field induces current, and the burn appears where resistance is highest. At least 1 cm of insulating padding breaks the loop. Damp cloths make things worse because sweat and wet material are themselves conductive, and higher-SAR modes increase RF exposure; slew rate affects nerve stimulation, not RF burns.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "After a body MRI, a large patient whose upper arm rested against the bore wall has a burn on the lateral arm. What is the most likely mechanism?",
+      "options": ["Near-field RF energy from the built-in body transmit coil", "Peripheral nerve stimulation from the imaging gradients", "Translational force from the spatial field gradient", "Lorentz force acting on the vestibular system", "Gradient-induced vibration of soft tissue"],
+      "answer": 0,
+      "explain": "This is a proximity burn: the reactive near field of the body (quadrature) coil is strongest right at the coil surface, most often near the end of the coil, so tissue touching the bore wall can be heated. Manufacturers specify a minimum spacing (typically about 1 cm of padding) in the scanner instructions for use. Gradient nerve stimulation causes tingling or twitching, not burns.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "The MR Conditional labeling of a modern active implant includes a limit on RF exposure. Which parameter is considered a more accurate measure of implant heating risk than SAR?",
+      "options": ["B1+rms", "Whole-body SAR", "Maximum dB/dt", "Spatial field gradient", "Peak static field strength"],
+      "answer": 0,
+      "explain": "B1+rms is the time-averaged RF transmit field the patient actually receives and is a better predictor of implant heating than SAR, which is a model-based estimate of energy absorbed per kilogram. Many active implants now state their MR conditions in B1+rms. dB/dt and the spatial field gradient relate to the gradient and static fields, not RF heating.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old man with an abandoned, cut pacemaker lead needs MRI. Which characteristic of the retained lead most increases the risk of RF heating at its tip?",
+      "options": ["Conductive length over 10 cm running along the bore (z) axis", "Non-ferromagnetic alloy construction", "Total length under 1 cm", "Orientation across the bore, perpendicular to z", "Position far from the RF transmit coil"],
+      "answer": 0,
+      "explain": "A long, narrow conductor, especially one projected along the z-axis, can resonate with the RF field like an antenna and concentrate heat at its tip. Extra caution applies above about 10 cm (up to 3 T), and abandoned, cut, or capped leads are particularly unpredictable. A non-ferromagnetic lead is not automatically safe: any electrically conductive object can heat, even without magnetic attraction.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A research group plans to scan a patient with a retained conductive wire at 7 T instead of 1.5 T. How does the wire's resonant (\"antenna\") length change at the higher field?",
+      "options": ["It becomes shorter", "It becomes longer", "It is unchanged", "It depends only on the wire's magnetic susceptibility"],
+      "answer": 0,
+      "explain": "The resonance length depends on the RF (Larmor) frequency, which rises with B0, and on the dielectric properties of the surrounding tissue. At ultra-high field the higher frequency shortens the wavelength, so shorter conductors can resonate; at low field the antenna length becomes longer. A wire judged safe at one field strength therefore cannot be assumed safe at another.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "During a diffusion-weighted echo-planar sequence, a patient reports tingling and twitching in the back and buttocks that stops as soon as the sequence ends. What is the cause?",
+      "options": ["Peripheral nerve stimulation from the time-varying gradients", "RF tissue heating", "Static field effect on the vestibular system", "Current induced in a skin-to-skin loop", "Attraction of a retained ferromagnetic fragment"],
+      "answer": 0,
+      "explain": "Rapidly switched gradients (high dB/dt, as in echo-planar imaging) can induce peripheral nerve stimulation, felt as tingling or muscle twitching. It is unpleasant but not dangerous on clinical scanners, and the operating mode limits for dB/dt are set to control it. RF heating produces warmth or burns, not twitching that switches on and off with a sequence.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A sedated patient is undergoing 3-T MRI while an anesthesiologist remains in the scanner room beside the magnet. Which hearing protection plan is appropriate?",
+      "options": ["Earplugs plus earmuffs for the patient and hearing protection for the anesthesiologist", "Earplugs for the patient only, since staff stand outside the bore", "No protection for the sedated patient and earmuffs for the anesthesiologist", "Earmuffs for the patient only during diffusion sequences"],
+      "answer": 0,
+      "explain": "The switching gradients make the magnet behave like a loudspeaker, so everyone in the scanner room during acquisition needs hearing protection, not only the patient. Most manufacturers recommend dual protection (earplugs plus earmuffs) for the patient. Sedation does not protect the cochlea, and noise is not confined to the bore.",
+      "ref": "s9"
+    }
+  ]
+}

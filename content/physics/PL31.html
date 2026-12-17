@@ -1,0 +1,106 @@
+<!--title: Radiographic setups by body part, portables and AEC-->
+<section><h2 id="s8-2-1">Setups by body part</h2>
+<p>Lessons 29 and 30 assembled the radiographic system, and this lesson and the next are about running it. Every projection trades contrast, noise, sharpness and dose, and each body region has its own recipe (<a class="xref" href="#x-phy15-t1">Table 31.1</a>). The exam asks for a magnification calculation, the chest recipe, the rules for children and portables, and what automatic exposure control (AEC) does to patient dose.</p>
+
+<figure class="tbl" id="x-phy15-t1"><figcaption><b class="cap-label">Table 31.1.</b> <span class="cap-title">Typical adult setup and effective dose by region</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Region</th><th>kV</th><th>Grid</th><th>SID and receptor</th><th>Effective dose (mSv)</th></tr></thead>
+<tbody>
+<tr><td>Skull, facial bones</td><td>≈70–85</td><td>Yes</td><td>100 cm, Bucky, AEC</td><td>Skull 0.1</td></tr>
+<tr><td>Chest, PA and lateral</td><td>120–150</td><td>≥10:1 (12:1 preferred) or air gap</td><td>≥180 cm, wall stand, AEC</td><td>PA 0.02; PA + lateral 0.1</td></tr>
+<tr><td>Abdomen, pelvis</td><td>≈70–85</td><td>Yes, 10:1–12:1</td><td>100 cm, table Bucky, AEC</td><td>Abdomen 0.7; pelvis 0.6</td></tr>
+<tr><td>Spine</td><td>≈70–85</td><td>Yes (lateral cervical often air gap)</td><td>100 cm; lateral cervical 150–180 cm</td><td>Cervical 0.2; thoracic 1.0; lumbar 1.5</td></tr>
+<tr><td>Hand, wrist, foot, ankle</td><td>≈50–65</td><td>No</td><td>100 cm, tabletop, manual</td><td>0.001</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>Chest values follow the ACR–SPR–STR practice parameter, and local charts differ.</p></div>
+</figure>
+
+<h3 id="s8-2-1-1">Head and neck</h3>
+<p>CT has replaced most skull radiography for trauma, but the skull is still part of every pediatric skeletal survey. It is thick and bony, so it is imaged with a grid at moderate kV. A PA skull puts the orbits against the detector, so the lenses receive exit dose rather than entrance dose and the orbits are magnified less.</p>
+<p>In the lateral cervical spine the shoulders hold the neck 10 cm or more from the detector. A longer SID (150–180 cm) cuts the magnification, and the gap acts as an <strong>air gap</strong> that lets much of the scatter miss the detector, so this view is often taken without a grid.</p>
+
+<h3 id="s8-2-1-2">Chest</h3>
+<p>The chest has the widest attenuation range of any routine view: air-filled lung beside a dense mediastinum. The ACR–SPR–STR practice parameter recommends <strong>120–150 kVp</strong>, scatter rejection at least equal to a 10:1 grid (12:1 preferred), a PA exposure time of no more than 40 ms, an SID of at least 72 in (about 180 cm) for upright views, and a 0.6–1.2 mm focal spot.</p>
+<p>High kV compresses subject contrast, so lung and mediastinum both fit the useful signal range and the ribs obscure less lung. The large, high-kV field makes plenty of scatter and needs a high-ratio grid. The short time freezes cardiac motion, and the long SID with a PA projection keeps the anterior heart close to the detector. Dual-energy subtraction, bone suppression and tomosynthesis deal with the overlying ribs that remain.</p>
+<p>Magnification is <strong>M = SID/SOD</strong>. In a PA view at 180 cm the heart sits about 8 cm from the detector, so M = 180/172 = 1.05. In a supine AP portable at 100 cm it sits about 16 cm away, so M = 100/84 = 1.19. A 13 cm heart projects at 13.6 cm on the PA view and 15.5 cm on the portable, which is 14% wider (<a class="xref" href="#x-phy15-d4">Figure 31.1</a>a). The left lateral view puts the heart nearer the detector for the same reason.</p>
+
+<figure class="fig" id="x-phy15-d4"><img src="/physics/img/PHY15-d4.svg" width="880" height="470" alt="Left: ray diagrams of the heart projected at 180 cm PA and 100 cm AP portable with magnifications 1.05 and 1.19. Right: bar chart of relative mAs, entrance air kerma and detector air kerma at 100 and 180 cm SID under AEC"><figcaption><b class="cap-label">Figure 31.1.</b> <span class="cap-p"><strong>Geometry sets magnification and entrance dose.</strong> (a) The anterior heart is magnified least on a PA view at long SID and 14% more on a supine AP portable. (b) Under AEC, going from 100 to 180 cm needs 3.24 times the mAs but lowers entrance air kerma by about a quarter.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> The heart looks larger on an AP portable than on a PA chest because it is farther from the detector, not because of scatter or focal spot size. High kV is used in the chest to compress subject contrast; it lowers photoelectric contrast and still needs a grid or an air gap.</p>
+
+<h3 id="s8-2-1-3">Abdomen and pelvis</h3>
+<p>The adult abdomen is 20–30 cm of soft tissue with little intrinsic contrast. It is imaged at about 70–85 kV at 100 cm in the table Bucky under AEC, always with a grid in adults. Iodinated studies favor 70–80 kV, near the 33 keV iodine K-edge, and barium studies use 100–120 kV to see through the dense column. Each extra 3–4 cm of tissue is roughly one half-value layer, so the mAs about doubles. The ACR reference level for an AP abdomen (22 cm phantom) is 3.4 mGy incident air kerma, with an achievable dose of 2.4 mGy.</p>
+<p>Collimation is the protective tool. Routine gonadal and fetal shielding is no longer recommended (AAPM 2019, NCRP 2021), because shields hide anatomy, do not stop internal scatter, and drive the AEC up when they cover a chamber.</p>
+
+<h3 id="s8-2-1-4">Spine</h3>
+<p>A lateral lumbar view must penetrate the thick lumbosacral junction without burning out the upper levels, and the thoracic spine runs from thin upper chest to thick thoracolumbar region. Wedge filters, equalization processing and putting the thicker end under the cathode side of the beam (the heel effect, Lesson 9) all help. A lumbar spine series is about 1.5 mSv, and the reference level for an AP lumbosacral view is 4.2 mGy.</p>
+<p><strong>Scoliosis</strong> films are repeated through adolescence, often in girls with developing breasts, so projection matters most. In a pediatric phantom, breast surface dose in the PA view was 0.15–0.34 times that in the AP view, because the PA view puts the breasts on the exit side. Long-length images are stitched from several exposures or made with slot-scanning systems, which lower scatter and dose.</p>
+
+<h3 id="s8-2-1-5">Extremities</h3>
+<p>Hands, wrists and feet are thin, produce little scatter and need no grid. The part lies on the detector on the tabletop, so the object-to-image distance (OID) is near zero. Low kV (about 50–65) maximizes bone and soft-tissue contrast, and the low mAs allows the small focal spot for trabecular detail and hairline fractures. The part cannot cover an AEC chamber, so technique is manual. Effective dose is about 0.001 mSv. Thick parts (shoulder, femur, a large knee) behave like the trunk and go in the Bucky with a grid.</p>
+
+<h3 id="s8-2-1-6">Children and neonates</h3>
+<p>Four things change when the patient is small. Thin bodies and small fields make <strong>less scatter</strong>, so a grid often costs more dose than it repays. The ACR says to avoid grids in children less than 10–12 cm thick. Phantom work puts the threshold at 5–12 cm depending on field of view and detector, and advises deciding by thickness and field size, not age. The ACR reference levels for a pediatric PA chest are 0.12 mGy with a grid and 0.06 mGy without.</p>
+<p>There is <strong>more motion</strong>, so portable units should achieve exposure times of about 30 ms for newborns and infants, which means high mA, and immobilization when needed. <strong>AEC is unreliable</strong>, because small anatomy may only partly cover a chamber and end the exposure early, so size-based manual technique is the norm. <strong>Added filtration</strong> of 0.1 mm Cu or more lowers entrance skin air kerma.</p>
+<p>Neonates are imaged with portables in the incubator. Poor NICU collimation can double the exposure, so a chest film should not include the abdomen below the costophrenic sulci unless both are ordered. A magnification view of the neonatal airway needs the smallest focal spot.</p>
+<p class="callout"><strong>What they ask.</strong> For a child under about 10–12 cm thick, the answer is no grid, size-based manual technique, tight collimation and added copper. The distractors are AEC, a scaled-down adult chart and a gonadal shield.</p>
+</section>
+
+<section><h2 id="s8-2-2">Acquisition modes</h2>
+<h3 id="s8-2-2-1">Stationary rooms and portables</h3>
+<p>A <strong>stationary room</strong> has a high-power generator, a tube that locks into detents centered on the Bucky or wall stand, matched grids, AEC, fixed SIDs and shielded walls. A <strong>portable unit</strong> trades that reproducibility for access to the patient.</p>
+<p>Its battery-powered generator has less power, so exposures are longer, and the ACR expects them kept to about 100 ms for adults. SID and angle are set by eye, often near 100 cm, and the ACR asks for 40–72 in, as close to 72 in as possible for upright patients. Air–fluid levels show only with a horizontal beam.</p>
+<p>Grid alignment is uncertain, and any tilt or decentering cuts off primary radiation. High-ratio grids reject more scatter but tolerate less misalignment: for the same error a 12:1 grid loses twice the primary of a 6:1 grid (Lesson 32). That is why portables use 6:1–8:1 grids, no grid, or software scatter correction. Without a grid the ACR suggests 70–100 kV for adults, and above 100 kV you use a grid. There is no AEC behind a free detector, so technique is manual and the chart needs the measured thickness and the actual SID. The FDA requires mobile units to keep a minimum source-to-skin distance of 30 cm.</p>
+<p>Scatter falls with the inverse square of distance. For typical portable chest techniques, measured scatter was about 0.2–0.3 μGy at 1 m and below 0.1 μGy at 2 m, so neighboring patients need not be moved. Clearing the whole bay for a portable chest is a tradition, not a requirement. Staff stand about 2 m (6 ft) away and out of the beam, and the Medicare rule for portable x-ray suppliers requires an exposure switch that allows it.</p>
+
+<h3 id="s8-2-2-2">Bucky, wall stand, free detector and tabletop</h3>
+<p>The <strong>Bucky</strong> is the tray under the tabletop or in the wall stand that holds the grid, the AEC chambers and the detector in line with the tube. The curriculum's “free cassette” is now usually a wireless flat panel used outside any holder. <a class="xref" href="#x-phy15-t2">Table 31.2</a> compares the four setups.</p>
+
+<figure class="tbl" id="x-phy15-t2"><figcaption><b class="cap-label">Table 31.2.</b> <span class="cap-title">The four receptor setups</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Setup</th><th>Grid</th><th>AEC</th><th>Typical SID</th><th>Used for</th><th>Main pitfalls</th></tr></thead>
+<tbody>
+<tr><td>Table Bucky</td><td>Moving or fixed, focused ≈100 cm</td><td>Yes</td><td>100 cm</td><td>Abdomen, pelvis, spine, skull, large joints</td><td>Table adds OID; wrong AEC cell</td></tr>
+<tr><td>Wall stand</td><td>Focused 180 cm (or interchangeable)</td><td>Yes</td><td>180 cm chest</td><td>Upright chest, abdomen, spine</td><td>SID not matched to grid focus</td></tr>
+<tr><td>Free detector</td><td>Clip-on stationary, or none</td><td>Usually no</td><td>Set by eye</td><td>Portables, cross-table, stretcher, weight-bearing</td><td>Cutoff, backscatter, drops, technique errors</td></tr>
+<tr><td>Tabletop</td><td>None</td><td>No</td><td>100 cm</td><td>Hands, wrists, feet, small children</td><td>Scatter if the part is thick</td></tr>
+</tbody></table></div>
+</figure>
+
+<p>The free detector is the most error-prone mode. The tube-to-detector angle is unknown, a clip-on grid must be centered and perpendicular, and the beam often spills past the panel. Radiation scattered behind the panel can then image the panel's own electronics onto the radiograph as a faint pattern of circuit boards (<a class="xref" href="#x-phy15-p1">Figure 31.2</a>). The cure is a field kept within the detector, tight collimation and, if needed, lead behind the panel. Raising the kV makes it worse, and a grid in front of the panel does not block radiation arriving from behind.</p>
+
+<figure class="fig" id="x-phy15-p1"><img src="/api/img?k=phys/PHY15-p1.webp" width="1000" height="399" alt="Three panels: a portable hip radiograph with faint circuit-board shadows, a radiograph of the detector electronics, and the hip image with matching features outlined in yellow"><figcaption><b class="cap-label">Figure 31.2.</b> <span class="cap-p"><strong>Backscatter with a free detector.</strong> A portable hip radiograph (left) carries a faint pattern that matches the detector's own circuit boards, shown by exposing the detector upside down (middle) and outlined in yellow (right). Large patients, open collimation and a beam not fully intercepted by the panel make it likelier. <span class="cap-src">Source: Walz-Flannigan AI et al, RadioGraphics 2018, Figure 5.</span></span></figcaption></figure>
+
+<p>Tabletop work gives the shortest OID and the sharpest image. The table Bucky adds a few centimeters of tabletop and grid, which is acceptable where the grid is essential.</p>
+
+<h3 id="s8-2-2-3">Manual technique and AEC</h3>
+<p>An AEC ends the exposure when the chambers behind the grid reach a preset air kerma, and the operator still sets the kV (Lesson 11). It works when the anatomy fully covers the selected chamber and nothing much denser or lighter than tissue lies over it. Use it for trunk exams in the Bucky or wall stand. Use <strong>manual, size-based technique</strong> for extremities, portables, free-detector and cross-table views, small children, fields smaller than the chamber, and hardware or prostheses over a chamber.</p>
+<p>AEC holds the <em>detector</em> dose constant, so the patient dose is what moves. Adding a grid raises patient dose by about the Bucky factor, automatically: the chambers sit behind the grid and still demand the same air kerma, so the exposure runs longer to make up for what the grid absorbs. For a 12:1 grid the Bucky factor is about 4–5. Raising the kV lowers the mAs more than the tube output rises, so entrance dose falls.</p>
+<p>Increasing the SID keeps the detector dose and the noise the same. For a 24 cm chest with the detector 4 cm behind it, going from 100 to 180 cm needs (180/100)² = 3.24 times the mAs. The skin, however, moves from 72 to 152 cm from the source, so entrance air kerma changes by (180/152)² ÷ (100/72)² ≈ 0.73 (<a class="xref" href="#x-phy15-d4">Figure 31.1</a>b).</p>
+<p class="callout"><strong>What they ask.</strong> Under AEC, a longer SID gives the same detector dose and noise, less magnification and blur, a lower entrance skin dose and a longer exposure time. Adding a grid raises patient dose by about the Bucky factor. “The AEC keeps the dose constant” is true of the detector and nothing else.</p>
+</section>
+
+<section><h2 id="pl31-key">If you remember nothing else</h2>
+<ul>
+<li>M = SID/SOD: the heart is magnified about 5% on a 180 cm PA chest and 19% on a 100 cm AP portable.</li>
+<li>The ACR chest recipe is 120–150 kVp, a grid of at least 10:1 or an air gap, a PA exposure of no more than 40 ms and an SID of at least 72 in (180 cm).</li>
+<li>In children, avoid a grid below about 10–12 cm of thickness, use size-based manual technique with 0.1 mm Cu or more, and collimate tightly.</li>
+<li>Put sensitive organs on the exit side (PA for scoliosis and skull), and collimate instead of placing gonadal or fetal shields.</li>
+<li>Portables use manual technique and a 6:1–8:1 grid or none, with a source-to-skin distance of at least 30 cm and the operator about 2 m (6 ft) away.</li>
+<li>AEC fixes the detector dose: adding a grid raises patient dose by the Bucky factor, and a longer SID lowers entrance dose and blur but lengthens the exposure.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl31-refs">Sources</h2>
+<ol>
+<li>American College of Radiology, Society for Pediatric Radiology, Society of Thoracic Radiology. ACR–SPR–STR Practice Parameter for the Performance of Chest Radiography. Revised 2022 (Resolution 11). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=129</li>
+<li>Bushong SC. Radiologic Science for Technologists: Physics, Biology, and Protection. 9th ed. St. Louis: Mosby Elsevier; 2008.</li>
+<li>Mettler FA Jr, Huda W, Yoshizumi TT, Mahesh M. Effective doses in radiology and diagnostic nuclear medicine: a catalog. Radiology 2008;248(1):254–263. doi:10.1148/radiol.2481071451</li>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Pediatric Radiology. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-ray Imaging. Revised 2023 (Resolution 22), Table 1. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li>American Association of Physicists in Medicine. Position statement on the use of patient gonadal and fetal shielding (approved April 2019). https://www.aapm.org/org/policies/details.asp?id=2552; National Council on Radiation Protection and Measurements. Statement No. 13: NCRP recommendations for ending routine gonadal shielding during abdominal and pelvic radiography (2021). https://ncrponline.org/wp-content/themes/ncrp/PDFs/Statement13.pdf</li>
+<li>Nemoto M, Chida K. Reducing the breast cancer risk and radiation dose of radiography for scoliosis in children: a phantom study. Diagnostics 2020;10(10):753. doi:10.3390/diagnostics10100753</li>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Imaging Informatics in Medicine, Society for Pediatric Radiology. ACR–AAPM–SIIM–SPR Practice Parameter for Digital Radiography. Revised 2022 (Resolution 47), amended 2023. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=135</li>
+<li>American College of Radiology, Society for Pediatric Radiology, Society of Thoracic Radiology. ACR–SPR–STR Practice Parameter for the Performance of Portable (Mobile Unit) Chest Radiography. Revised 2022 (Resolution 12), amended 2023. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=149</li>
+<li>Fritz S, Jones AK. Guidelines for anti-scatter grid use in pediatric digital radiography. Pediatr Radiol 2014;44(3):313–321. doi:10.1007/s00247-013-2824-9</li>
+<li>Walz-Flannigan AI, Brossoit KJ, Magnuson DJ, Schueler BA. Pictorial review of digital radiography artifacts. RadioGraphics 2018;38(3):833–846. doi:10.1148/rg.2018170038</li>
+<li>U.S. Food and Drug Administration. 21 CFR 1020.31, Radiographic equipment (light field alignment, positive beam limitation, minimum source-skin distance for mobile systems). https://www.ecfr.gov/current/title-21/section-1020.31</li>
+<li>Brady Z, Scoullar H, Grinsted B, et al. Technique, radiation safety and image quality for chest X-ray imaging through glass and in mobile settings during the COVID-19 pandemic. Phys Eng Sci Med 2020;43(3):765–779. doi:10.1007/s13246-020-00899-8</li>
+<li>Centers for Medicare &amp; Medicaid Services. 42 CFR 486.108, Condition for coverage: safety standards (portable x-ray services). https://www.ecfr.gov/current/title-42/section-486.108</li>
+</ol></section>

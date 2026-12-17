@@ -1,0 +1,140 @@
+{
+ "slot": "PL14",
+ "questions": [
+  {
+   "id": "PHY06-015",
+   "kind": "calculation",
+   "topic": "MTF cascade",
+   "stem": "At 2 lp/mm the focal spot of a radiographic system has an MTF of 0.7 and the detector an MTF of 0.4. What is the system MTF at 2 lp/mm (ignoring other sources of blur)?",
+   "options": [
+    "0.55",
+    "0.40",
+    "0.28",
+    "1.10"
+   ],
+   "answer": 2,
+   "explain": "System MTF is the product of the component MTFs at each frequency: 0.7 × 0.4 = 0.28. It is lower than the worst component, not equal to it, and MTFs are neither averaged nor added.",
+   "ref": "s5-3-3-3"
+  },
+  {
+   "id": "PHY06-016",
+   "kind": "concept",
+   "topic": "LSF and MTF",
+   "stem": "Detector A has a narrower line spread function (smaller FWHM) than detector B. Compared with B, A's MTF curve will:",
+   "options": [
+    "Fall to 10% at a lower spatial frequency",
+    "Remain higher out to higher spatial frequencies",
+    "Start at a value above 1 at zero frequency",
+    "Be identical, because MTF depends only on dose"
+   ],
+   "answer": 1,
+   "explain": "The MTF is the Fourier transform of the LSF; narrow in space means wide in frequency, so A transfers contrast to higher frequencies and has better limiting resolution. Every MTF is normalized to 1 at zero frequency, and dose does not change it.",
+   "ref": "s5-3-3-3"
+  },
+  {
+   "id": "PHY06-017",
+   "kind": "calculation",
+   "topic": "FWHM in quadrature",
+   "stem": "A gamma camera has an intrinsic resolution of 3 mm FWHM. At the depth of interest the collimator resolution is 4 mm FWHM. What is the approximate system resolution?",
+   "options": [
+    "5 mm",
+    "4 mm",
+    "3.5 mm",
+    "7 mm"
+   ],
+   "answer": 0,
+   "explain": "Independent blurs combine in quadrature: √(3² + 4²) = √25 = 5 mm. Adding linearly (7 mm) overestimates, and the system can never be sharper than its worst component (4 mm).",
+   "ref": "s5-3-3-2"
+  },
+  {
+   "id": "PHY06-019",
+   "kind": "calculation",
+   "topic": "Quantum mottle",
+   "stem": "An abdominal CT protocol at 200 mAs gives image noise of 12 HU. Keeping everything else constant, what tube current–time product gives 6 HU?",
+   "options": [
+    "282 mAs",
+    "400 mAs",
+    "800 mAs",
+    "600 mAs"
+   ],
+   "answer": 2,
+   "explain": "Quantum noise is proportional to 1/√mAs, so halving noise requires four times the photons: 4 × 200 = 800 mAs, and four times the dose. Doubling mAs (400) only lowers noise by √2, to about 8.5 HU.",
+   "ref": "s5-3-4-mottle"
+  },
+  {
+   "id": "PHY06-020",
+   "kind": "scenario",
+   "topic": "Dynamic range and dose creep",
+   "stem": "Over two years, chest radiographs on a flat-panel system have become steadily less noisy, and no images have been rejected for exposure. The most likely explanation is:",
+   "options": [
+    "The detector's DQE has improved with age",
+    "Techniques have drifted upward, hidden by the detector's wide dynamic range",
+    "The narrow latitude of the detector has forced correct exposures",
+    "Electronic noise has fallen as the panel warmed"
+   ],
+   "answer": 1,
+   "explain": "Digital detectors respond linearly over a wide range, so an overexposed image looks better (less noise) instead of too dark: dose creep. Exposure indicators are needed to catch it. Detectors do not improve with age, and wide, not narrow, latitude hides the problem.",
+   "ref": "s5-3-5"
+  },
+  {
+   "id": "PHY06-021",
+   "kind": "calculation",
+   "topic": "CNR",
+   "stem": "A liver lesion enhances 20 HU less than surrounding liver. Image noise is 16 HU at 100 mAs. If the mAs is raised to 400 with nothing else changed, what is the new CNR?",
+   "options": [
+    "1.25",
+    "1.8",
+    "5.0",
+    "2.5"
+   ],
+   "answer": 3,
+   "explain": "Four times the mAs halves the noise to 8 HU while the 20 HU contrast is unchanged, so CNR rises from 20/16 = 1.25 to 20/8 = 2.5. CNR scales with √dose, not with dose (5.0); 1.8 applies only the √2 gain of a single doubling.",
+   "ref": "s5-3-6-snr"
+  },
+  {
+   "id": "PHY06-022",
+   "kind": "calculation",
+   "topic": "DQE",
+   "stem": "At the spatial frequencies of interest, detector A has a DQE of 0.6 and detector B a DQE of 0.2. To match the SNR of detector A, detector B needs approximately:",
+   "options": [
+    "3 times the dose",
+    "1.7 times the dose",
+    "The same dose",
+    "9 times the dose"
+   ],
+   "answer": 0,
+   "explain": "For a fixed output SNR the required dose is inversely proportional to DQE (DQE = SNR²out/SNR²in), so B needs 0.6/0.2 = 3 times the dose. 1.7 is √3 and 9 is 3², both misapplying the square.",
+   "ref": "s5-3-6-dqe"
+  },
+  {
+   "id": "PHY06-023",
+   "kind": "calculation",
+   "topic": "Ultrasound frame rate",
+   "stem": "An ultrasound image is made to a depth of 15 cm with 128 scan lines and two transmit focal zones. Taking the speed of sound as 1540 m/s, what is the maximum frame rate?",
+   "options": [
+    "About 10 frames/s",
+    "About 20 frames/s",
+    "About 40 frames/s",
+    "About 80 frames/s"
+   ],
+   "answer": 1,
+   "explain": "Each pulse needs 2 × 0.15 m ÷ 1540 m/s ≈ 195 µs, so about 5,130 pulses per second. One frame needs 128 lines × 2 focal zones = 256 pulses, giving about 20 frames/s. With one focal zone it would be about 40 frames/s.",
+   "ref": "s5-3-7"
+  },
+  {
+   "id": "PHY06-024",
+   "kind": "scenario",
+   "topic": "Temporal resolution",
+   "stem": "During pulsed fluoroscopy of a beating heart, the moving catheter tip looks blurred in each frame. Which change most directly reduces this motion blur?",
+   "options": [
+    "Increasing the pulse rate from 7.5 to 15 pulses/s",
+    "Increasing recursive frame averaging",
+    "Shortening the duration of each x-ray pulse",
+    "Switching to a larger field of view"
+   ],
+   "answer": 2,
+   "explain": "Blur within a frame is set by how long each frame integrates signal, here the pulse width. A higher pulse rate samples motion more often but does not shorten each frame; frame averaging adds lag, a temporal blur.",
+   "ref": "s5-3-7"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+<!--title: PET in practice: SUV, image quality and artifacts-->
+<section><h2 id="s14-2-3">PET and PET/CT in practice</h2>
+<p>The exam's favorites here are what biases an SUV and how to name and fix an artifact.</p>
+
+<h3 id="s14-2-3-1">What PET is used for</h3>
+<p>F-18 FDG enters cells through glucose transporters and is phosphorylated to FDG-6-phosphate, which most tumors cannot metabolize further, so it accumulates with glucose use. Lymphoma response uses the Deauville scale, which compares uptake with mediastinal blood pool and liver.</p>
+<p>In the brain, FDG shows patterns of hypometabolism: temporoparietal and posterior cingulate in Alzheimer disease, frontal and anterior temporal in frontotemporal dementia, and an interictal seizure focus. The F-18 amyloid agents (florbetapir, florbetaben, flutemetamol) bind fibrillar plaque. A negative scan shows white-matter uptake with a sharp gray–white border, and a positive scan shows cortical uptake that blurs it.</p>
+<p>For cardiac perfusion, Rb-82 comes from a Sr-82 generator and has a 75 s half-life, so stress must be pharmacologic. Its energetic positrons travel farthest of the clinical tracers (mean about 7 mm in water against 0.6 mm for F-18), which blurs the image. N-13 ammonia (10 min) needs an on-site cyclotron. F-18 flurpiridaz, approved in 2024, comes as a unit dose and permits exercise. Dynamic PET measures myocardial blood flow in mL/min/g, and the stress-to-rest ratio (flow reserve) reveals balanced three-vessel disease that relative images miss.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Receptor-targeted agents include PSMA ligands for prostate cancer, Ga-68 or Cu-64 dotatate for neuroendocrine tumors (both also select patients for Lu-177 therapy) and F-18 fluoroestradiol for oestrogen-receptor-positive breast cancer. F-18 flortaucipir images tau, and anti-amyloid antibodies require amyloid confirmed by PET or spinal fluid testing. FDG also assesses viability and, after a high-fat, very-low-carbohydrate diet, cardiac sarcoidosis.</p>
+
+<h3 id="s14-2-3-2">Attenuation correction</h3>
+<p>Both annihilation photons must escape, and their joint survival depends on the total thickness along the line of response, not on where the annihilation happened (Lesson 83). Uncorrected images show hot skin, hot lungs and a falsely cold liver center. CT numbers are scaled to 511 keV coefficients with a bilinear transform, and SUV is valid only on corrected images.</p>
+<p>CT correction is fast and low-noise but wrong wherever the CT does not match the PET: at metal and dense contrast, with breathing (the CT is a snapshot, the PET an average) and for anatomy outside the CT field. Next to metal, contrast or the diaphragm, read the non-attenuation-corrected (NAC) images. PET/MR attenuation maps that ignore bone underestimate uptake near bone.</p>
+
+<h3 id="s14-2-3-3">SUV and what biases it</h3>
+<p>The standardized uptake value (SUV) normalizes tissue activity to injected activity per unit weight:</p>
+<p><strong>SUV = tissue concentration (kBq/mL) ÷ [injected activity (kBq) ÷ body weight (g)]</strong></p>
+<p>Both are decay-corrected to the same time and tissue is taken as 1 g/mL, so evenly spread tracer would give an SUV of 1 everywhere. For example, 370 MBq in an 80 kg patient is 4.63 kBq/g, so a lesion at 15 kBq/mL has an SUV of 3.2. If 180 kg is entered instead, the denominator falls to 2.06 kBq/g and the SUV rises to 7.3. SUV is proportional to the weight entered, and the scanner believes whatever was typed. Mean liver SUV, normally about 2.0–3.5, is a quick check for data-entry errors (<a class="xref" href="#x-phy38-p1">Figure 85.1</a>).</p>
+
+<figure class="fig" id="x-phy38-p1"><img src="/api/img?k=phys/PHY38-p1.webp" width="843" height="594" alt="Two coronal FDG PET images of the same patient with a circular region in the liver: the left labelled with a liver SUVmean of about 1.1, the right with about 2.4"><figcaption><b class="cap-label">Figure 85.1.</b> <span class="cap-p"><strong>Data-entry error.</strong> With 740 MBq (20 mCi) entered instead of the 333 MBq (9 mCi) given, liver SUVmean reads 1.08 (a) instead of 2.4 (b), a ratio of exactly 9/20. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 48.</span></span></figcaption></figure>
+
+<p>SUVmax is the hottest voxel, easy to read but noise-sensitive. SUVpeak averages a 1 mL sphere, and SUL normalizes to lean body mass, which avoids the overestimate in obese patients. The EANM guideline standardizes preparation (a fast of at least 4 h, glucose below about 11 mmol/L or 200 mg/dL, uptake for 60 min, repeat studies within ±10 min of the same uptake time) and asks for scanner–dose calibrator cross-calibration at least quarterly. <a class="xref" href="#x-phy38-t2">Table 85.1</a> lists what moves SUV.</p>
+
+<figure class="tbl" id="x-phy38-t2"><figcaption><b class="cap-label">Table 85.1.</b> <span class="cap-title">What pushes SUV up or down</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Factor</th><th>Reported SUV</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Weight entered too high</td><td>Higher</td><td>Activity per gram understated</td></tr>
+<tr><td>Residual syringe activity not subtracted</td><td>Lower</td><td>Injected activity overstated</td></tr>
+<tr><td>Extravasation</td><td>Lower</td><td>Less tracer reaches the circulation</td></tr>
+<tr><td>Longer uptake time</td><td>Tumor higher</td><td>FDG keeps accumulating</td></tr>
+<tr><td>High glucose or recent insulin</td><td>Tumor lower; muscle higher</td><td>Competition; insulin drives FDG into muscle</td></tr>
+<tr><td>Scanner and dose calibrator clocks 10 min apart</td><td>About 6% error</td><td>Wrong decay correction: 2<sup>10/110</sup> = 1.065</td></tr>
+<tr><td>Small lesion or respiratory blur</td><td>Lower</td><td>Counts spread over a larger volume</td></tr>
+<tr><td>More iterations, smaller voxels, PSF modeling</td><td>SUVmax higher</td><td>Less smoothing, more noise and edge overshoot</td></tr>
+<tr><td>Metal or dense contrast on CT</td><td>Locally higher</td><td>Attenuation overestimated</td></tr>
+</tbody></table></div>
+</figure>
+<p class="callout"><strong>What they ask.</strong> Anything that overstates the dose per gram (residual activity, extravasation, a weight too low) lowers SUV, and a weight too high raises it. Compare SUVs only with the same scanner, reconstruction, uptake time and preparation.</p>
+</section>
+
+<section><h2 id="s14-3">Image quality</h2>
+<h3 id="s14-3-1">Spatial resolution</h3>
+<p>Gamma camera system resolution adds intrinsic and collimator blur in quadrature, R<sub>sys</sub> = √(R<sub>int</sub><sup>2</sup> + R<sub>coll</sub><sup>2</sup>), and R<sub>coll</sub> grows roughly in proportion to distance. With R<sub>int</sub> 3.8 mm and a collimator giving 7 mm at 10 cm, R<sub>sys</sub> ≈ 8 mm; at 20 cm the collimator term is about 13 mm and R<sub>sys</sub> ≈ 13.5 mm. Distance dominates, so the fix for a blurry planar image is to move the camera closer. SPECT resolution, about 1 cm or worse, trails close planar imaging because the orbit must clear the body.</p>
+<p>PET resolution is limited by detector element width, positron range (largest for Rb-82 and Ga-68), photon non-collinearity and depth-of-interaction blur off-center (Lesson 83). Modern scanners reach about 3.6 mm under NEMA conditions.</p>
+<p>The clinical consequence is the <strong>partial-volume effect</strong>: a lesion smaller than about two to three times the FWHM has its counts spread out, so its SUVmax is underestimated (<a class="xref" href="#x-phy38-d3">Figure 85.2</a>) and a small lesion can look falsely benign. Hot neighbors also spill counts into cold ones.</p>
+
+<figure class="fig" id="x-phy38-d3"><img src="/physics/img/PHY38-d3.svg" width="760" height="420" alt="Curve of measured over true peak activity rising from zero to 100 percent as lesion diameter increases from zero to four times the system FWHM, reaching about 30 percent at one FWHM, 86 percent at two and 99 percent at three"><figcaption><b class="cap-label">Figure 85.2.</b> <span class="cap-p"><strong>Partial-volume loss.</strong> An 8 mm lesion imaged at 6 mm FWHM shows about half its true SUVmax.</span></figcaption></figure>
+
+<h3 id="s14-3-2">Sensitivity</h3>
+<p>A parallel-hole collimator passes only photons traveling along its holes, so a gamma camera records roughly 1 in 10,000 emitted photons. Collimator sensitivity varies roughly as the square of collimator resolution: doubling the hole diameter gives about four times the counts and twice the blur. In air, parallel-hole sensitivity does not change with distance; the image of a point just spreads out.</p>
+<p>PET replaces the collimator with coincidence detection. A modern whole-body scanner records about 16,000 counts/s per MBq for a line source along its axis, about 1.6% of decays and some two orders of magnitude above a gamma camera.</p>
+
+<h3 id="s14-3-3">Noise</h3>
+<p>Counts obey Poisson statistics: N counts have standard deviation √N and relative noise 1/√N, so 100 counts give 10% and 10,000 give 1%. Noise depends on counts per pixel: halving the pixel size in 2D quarters the counts per pixel and doubles the noise, and four times the counts halves it. With OSEM, more iterations sharpen the image and add noise, and smoothing filters trade noise for resolution.</p>
+<p>In PET, scatter (S) and randoms (R) add noise without information, which the noise-equivalent count rate summarizes: NECR = T<sup>2</sup> ÷ (T + S + R), where T is trues. Time-of-flight (Lesson 82) improves signal-to-noise, most in large patients, but it does not improve resolution.</p>
+
+<h3 id="s14-3-4">Count rate and administered activity</h3>
+<p>Counts rise with activity × time, so halving the activity needs twice the scan time for the same noise. Two effects cap the benefit of more activity. Anger cameras are paralyzable, with maximum count rates of a few hundred thousand per second; beyond that, dead time loses counts and misplaces events.</p>
+<p class="callout"><strong>What they ask.</strong> In PET, trues rise linearly with activity but randoms rise with its square, so NECR peaks. Past the peak, more activity worsens the image and adds dose. Subtracting randoms removes their mean but not their noise.</p>
+<p>Large Rb-82 boluses can reach these count-rate limits during the first pass. Adults receive fixed or weight-based activities (about 370 MBq of FDG, less on digital TOF scanners). Children receive weight-based activities from the North American consensus guidelines (2024 update): for body FDG, 2.96–5.2 MBq/kg, at least 26 MBq and at most 370 MBq. For them, extra scanner sensitivity is best spent on lower dose.</p>
+</section>
+
+<section><h2 id="s14-3-5">Artifacts</h2>
+<p>Ask whether an unexpected finding follows the camera (same place in every patient, visible on QC) or the patient, and whether it persists on raw projections or NAC images.</p>
+
+<h3 id="s14-3-5-1">Gamma camera faults</h3>
+<p><strong>Nonuniformity.</strong> A failed or drifting photomultiplier tube gives a round cold or hot spot the size of a tube, a cracked crystal gives a sharp, irregular cold line, and a crystal that has absorbed moisture gives mottled spots. All show on the daily flood. Nonlinearity bends the bars of a bar phantom. Uniformity adequate for planar imaging is not enough for SPECT, where the error is back-projected from every angle into concentric rings (<a class="xref" href="#x-phy38-p2">Figure 85.3</a>).</p>
+
+<figure class="fig" id="x-phy38-p2"><img src="/api/img?k=phys/PHY38-p2.webp" width="824" height="600" alt="Grid of sixteen transaxial SPECT slices through the liver with faint concentric rings over the liver marked by an arrow"><figcaption><b class="cap-label">Figure 85.3.</b> <span class="cap-p"><strong>Ring artifact.</strong> The concentric rings (arrow) are centered on the axis of rotation. <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 42.</span></span></figcaption></figure>
+
+<p><strong>Center-of-rotation (COR) error.</strong> A mismatch between the electronic image center and the mechanical axis makes a point source reconstruct as a ring (360°) or a tuning fork (180°) and blurs the heart wall.</p>
+<p><strong>Improper energy peaking.</strong> A window off the photopeak accepts more scatter and fewer primary photons, so images are noisy, blurred and low in contrast. The classic trap is peaking on the Co-57 flood source (122 keV) and then imaging Tc-99m (140 keV) with the same setting. Peak daily for the radionuclide in use.</p>
+<p><strong>Collimator.</strong> A damaged collimator shows on the extrinsic flood but not the intrinsic one. A collimator too thin for the energy lets photons cross the septa, so a hot spot shows spokes in the pattern of the holes, six for hexagonal holes. Intense I-131 uptake (364 keV, plus 637 keV photons) can do this even with a high-energy collimator. In-111 or Ga-67 on a low-energy collimator gives a hazy, low-contrast image.</p>
+
+<h3 id="s14-3-5-2">Gamma camera: patient causes</h3>
+<p><strong>Attenuation.</strong> On perfusion SPECT, breast tissue causes an anterior wall defect in women and the diaphragm an inferior wall defect in men. An attenuation defect is fixed between rest and stress, yet the wall moves and thickens normally on gated images, which scar would not. Prone imaging shifts the defect and CT correction usually removes it, unless the patient moves between CT and SPECT.</p>
+<p><strong>Motion.</strong> Movement during SPECT shows as a jump on the projection cine or a break in the sinogram, and a shift of one or two pixels creates false defects. Correct for it or repeat the scan.</p>
+<p><strong>Objects and nearby activity.</strong> Buckles, coins, pacemakers and breast implants cast cold defects, and urine on skin or clothing makes hot spots that move with a change of clothes. Intense activity beside the target (bowel or liver near the inferior wall, a full bladder in pelvic SPECT) causes streaks or apparent defects.</p>
+
+<h3 id="s14-3-5-3">PET scanner faults</h3>
+<p>A failed detector block leaves a diagonal gap in the sinogram and streaks or reduced counts in the image, and the daily detector check catches it. Normalization or timing calibration errors degrade uniformity, quantitation and time-of-flight, and calibration errors pass straight into every SUV. Gantry misalignment or table sag misregisters PET and CT, which shifts the attenuation map, and it is checked at the annual survey. Truncation occurs when the CT reconstruction field (commonly 50 cm) is narrower than the patient: the missing attenuation at the edges undercorrects activity there, and extended-field CT reconstruction fixes it.</p>
+
+<h3 id="s14-3-5-4">PET: patient causes</h3>
+<p><strong>Glucose and insulin.</strong> Serum glucose competes with FDG and lowers tumor and brain uptake. Food or insulin before injection mobilizes glucose transporters in skeletal and cardiac muscle and diverts FDG there (<a class="xref" href="#x-phy38-p3">Figure 85.4</a>). Brown fat in cold or anxious patients takes up FDG in the neck, supraclavicular and paravertebral regions, and a warm room helps. Talking and chewing add laryngeal and masticatory muscle uptake, and metformin raises bowel uptake.</p>
+
+<figure class="fig" id="x-phy38-p3"><img src="/api/img?k=phys/PHY38-p3.webp" width="672" height="564" alt="Two whole-body FDG maximum intensity projections: the first with diffuse skeletal muscle and cardiac uptake after a sugared drink, the second after proper fasting with normal distribution in brain, heart, bowel and bladder"><figcaption><b class="cap-label">Figure 85.4.</b> <span class="cap-p"><strong>Poor preparation.</strong> After coffee with sugar, FDG goes to skeletal and cardiac muscle (a); after fasting, the distribution is normal (b). <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 50.</span></span></figcaption></figure>
+
+<p><strong>Respiratory motion.</strong> At the lung bases, the mismatch between a snapshot CT and an averaged PET creates a curved cold band above the diaphragm and can place a liver lesion in the lung. Shallow breathing during CT, respiratory gating or data-driven motion correction reduces it.</p>
+<p class="callout"><strong>What they ask.</strong> Dense material raises CT numbers, so the attenuation map is too high and the PET is overcorrected beside prostheses, ports and dense contrast. Real uptake persists on the NAC images and the artifact does not.</p>
+<p><strong>Injection and contamination.</strong> Extravasation leaves a hot arm, lowers every SUV and can light up axillary nodes through lymphatics. Skin or clothing contamination gives superficial foci that change after cleaning (<a class="xref" href="#x-phy38-p4">Figure 85.5</a>).</p>
+
+<figure class="fig" id="x-phy38-p4"><img src="/api/img?k=phys/PHY38-p4.webp" width="1000" height="571" alt="Two whole-body FDG maximum intensity projections: the first with scattered small superficial hot foci over the right arm and chest, the second after cleaning with those foci gone"><figcaption><b class="cap-label">Figure 85.5.</b> <span class="cap-p"><strong>Contamination.</strong> Superficial foci over the arm and chest (ovals, a) do not follow anatomy, and most have gone after cleaning (b). <span class="cap-src">Source: Triche BL et al, RadioGraphics 2019, online presentation slide 49.</span></span></figcaption></figure>
+</section>
+
+<section><h2 id="pl85-key">If you remember nothing else</h2>
+<ul>
+<li>A weight entered too high raises SUV, and unsubtracted residual activity or extravasation lowers it.</li>
+<li>PET attenuation depends on the total thickness along the line of response.</li>
+<li>A lesion smaller than about two to three times the FWHM has an underestimated SUVmax.</li>
+<li>Relative noise is 1/√N, and randoms rise with the square of activity, so NECR peaks and then falls.</li>
+<li>Rb-82 has a 75 s half-life, needs pharmacologic stress and has the longest positron range.</li>
+<li>Beside metal or dense contrast, check the NAC images, where real uptake persists.</li>
+<li>A curved cold band above the diaphragm is respiratory mismatch, and six spokes around a hot focus are septal penetration.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl85-refs">Sources</h2>
+<ol>
+<li>Conti M, Eriksson L. Physics of pure and non-pure positron emitters for PET: a review and a discussion. EJNMMI Phys 2016;3:8. doi:10.1186/s40658-016-0144-5</li>
+<li>Kinahan PE, Hasegawa BH, Beyer T. X-ray-based attenuation correction for positron emission tomography/computed tomography scanners. Semin Nucl Med 2003;33(3):166–179.</li>
+<li>American Association of Physicists in Medicine. Diagnostic Radiology Residents Physics Curriculum, Module 14 example questions. AAPM; December 2018.</li>
+<li>Triche BL, Nelson JT Jr, McGill NS, et al. Recognizing and minimizing artifacts at CT, MRI, US, and molecular imaging. RadioGraphics 2019;39(4):1017–1018 (online presentation). doi:10.1148/rg.2019180022</li>
+<li>Boellaard R, Delgado-Bolton R, Oyen WJG, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. Eur J Nucl Med Mol Imaging 2015;42(2):328–354. doi:10.1007/s00259-014-2961-x</li>
+<li>Cherry SR, Sorenson JA, Phelps ME. Physics in Nuclear Medicine. 4th ed. Philadelphia: Elsevier Saunders; 2012.</li>
+<li>Moses WW. Fundamental limits of spatial resolution in PET. Nucl Instrum Methods Phys Res A 2011;648(Suppl 1):S236–S240.</li>
+<li>van Sluis J, de Jong J, Schaar J, et al. Performance characteristics of the digital Biograph Vision PET/CT system. J Nucl Med 2019;60(7):1031–1036.</li>
+<li>American College of Radiology. Nuclear Medicine Quality Control Manual. Reston, VA: ACR; 2024.</li>
+<li>Society of Nuclear Medicine and Molecular Imaging. 2024 update of the North American consensus guidelines for pediatric administered radiopharmaceutical activities. Reston, VA: SNMMI; 2024 (replaces Treves ST et al, J Nucl Med 2016;57(12):15N–18N). https://sites.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2024/2024%20UPDATE%20OF%20N%20AMERICAN%20CONSENSUS%20GUIDELINES%20FOR%20PEDIATRIC%20ADMINISTERED%20RADIOPHARMACEUTICAL.pdf</li>
+</ol></section>

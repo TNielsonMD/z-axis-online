@@ -1,0 +1,89 @@
+{
+  "slot": "GU12",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 24-year-old man has a small, firm, painless nodule at the inferior aspect of the left hemiscrotum. Ultrasound could not establish whether it arises from the testis. Coronal T2-weighted fat-suppressed MRI is shown; the nodule enhanced avidly after contrast. What is the most likely diagnosis?",
+      "image": { "src": "11737096/rb-57-e20240073-g05.webp", "crop": [0, 0, 1, 0.71], "alt": "Coronal T2-weighted fat-suppressed MRI of the scrotum" },
+      "options": ["Adenomatoid tumor", "Seminoma", "Epidermoid cyst", "Testicular lymphoma", "Spermatocele"],
+      "answer": 0,
+      "explain": "A well-circumscribed, homogeneously T2-hypointense, markedly enhancing extratesticular nodule in a young man is the classic adenomatoid tumor, the most common benign tumor of the epididymis. Because it can arise from the tunica albuginea and grow toward the parenchyma, it can mimic a germ cell tumor on ultrasound; MRI helps by showing that the lesion lies outside the testis. A seminoma is intratesticular and enhances less avidly, with septal enhancement.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 58-year-old man has a slowly enlarging, painless right scrotal mass that was initially thought to be an inguinal hernia. Sagittal T2-weighted MRI without fat suppression is shown. Portions of the mass were bright on T1 and lost signal on fat-suppressed images, and thick nodular components enhanced early after contrast. What is the most likely diagnosis?",
+      "image": { "src": "11737096/rb-57-e20240073-g06.webp", "crop": [0, 0, 0.525, 1], "alt": "Sagittal T2-weighted MRI of the pelvis and scrotum" },
+      "options": ["Paratesticular liposarcoma", "Spermatic cord lipoma", "Adenomatoid tumor", "Mixed germ cell tumor", "Scrotal pyocele"],
+      "answer": 0,
+      "explain": "A large paratesticular mass in an older man containing macroscopic fat (T1 bright, suppressing on fat-saturated images) together with enhancing solid soft-tissue nodules is a liposarcoma. A lipoma is the most common extratesticular tumor and also contains fat, but it is homogeneous fat without thick enhancing nodular components. Paratesticular liposarcoma is frequently misdiagnosed clinically as a hernia or hydrocele.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 68-year-old man has painless enlargement of the right testis. Coronal T2-weighted fat-suppressed MRI is shown. The lesion replaces nearly the entire testis, shows pronounced homogeneous restricted diffusion, and enhances relatively poorly. What is the most likely diagnosis?",
+      "image": { "src": "11737096/rb-57-e20240073-g08.webp", "crop": [0, 0, 0.335, 1], "alt": "Coronal T2-weighted fat-suppressed MRI of the scrotum" },
+      "options": ["Testicular lymphoma", "Seminoma", "Mixed nonseminomatous germ cell tumor", "Leydig cell tumor", "Epidermoid cyst"],
+      "answer": 0,
+      "explain": "Lymphoma is the most common testicular neoplasm in men over 60, is often bilateral, and typically appears as an infiltrative intermediate-to-low T2 signal mass with marked, homogeneous diffusion restriction and hypovascular enhancement. Seminoma also restricts diffusion and is T2 hypointense, but it is a tumor of younger men and usually shows lobulation with enhancing fibrovascular septa.",
+      "ref": "s10"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 27-year-old man has a small nonpalpable lesion in the left testis found on ultrasound for infertility. Coronal fat-suppressed T2-weighted MRI is shown. Click the abnormality.",
+      "image": { "src": "11737096/rb-57-e20240073-g07.webp", "crop": [0, 0, 0.435, 1], "alt": "Coronal T2-weighted fat-suppressed MRI of the scrotum" },
+      "spot": [0.42, 0.76, 0.64, 0.93],
+      "explain": "The small, well-defined T2-hypointense nodule in the lower pole of the left testis is the lesion. In this case it was a Leydig cell tumor, the most common sex cord-stromal tumor, which classically is a small, homogeneously T2-hypointense nodule with avid early enhancement and washout on dynamic imaging. That hypervascular pattern helps separate it from seminoma, which is usually hypovascular with enhancing septa.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 23-year-old man has a painless, hard right testicular mass. High-resolution coronal T2-weighted MRI is shown. Precontrast T1 images showed foci of hemorrhage, and enhancement was heterogeneous. What is the most likely diagnosis?",
+      "image": { "src": "11737096/rb-57-e20240073-g10.webp", "crop": [0.485, 0, 1, 0.495], "alt": "Coronal T2-weighted MRI of the scrotum" },
+      "options": ["Mixed nonseminomatous germ cell tumor", "Classic seminoma", "Testicular lymphoma", "Epidermoid cyst", "Segmental testicular infarction"],
+      "answer": 0,
+      "explain": "A markedly heterogeneous intratesticular mass with hemorrhage, necrosis and variable enhancement in a young man is typical of a nonseminomatous germ cell tumor, often mixed (here several histologic components). Classic seminoma is the main distractor, but it is usually a homogeneous, lobulated, T2-hypointense mass with hypointense septa that enhance; only large seminomas become heterogeneous.",
+      "ref": "s11"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 19-year-old man with sickle cell disease has acute severe left testicular pain. Ultrasound shows a hypoechoic intratesticular area that is reported as a possible mass. On MRI, which finding most strongly favors segmental infarction over a neoplasm?",
+      "options": ["Wedge-shaped nonenhancing area pointing to the rete testis with an enhancing rim", "Round T2-hypointense nodule with avid early enhancement and washout", "Lobulated mass with enhancing hypointense fibrous septa", "Heterogeneous mass with internal hemorrhage and restricted diffusion", "Concentric alternating rings of high and low T2 signal"],
+      "answer": 0,
+      "explain": "Segmental infarction is a classic testicular pseudotumor. A triangular or band-like region that does not enhance, with its apex toward the rete testis, low T2 signal and a rim of enhancement, strongly suggests infarction; subtraction images help confirm absent enhancement. Any internally enhancing lesion should instead be considered a neoplasm until proven otherwise.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 35-year-old man has a palpable right testicular mass. MRI shows a homogeneous, lobulated intratesticular mass that is hypointense to normal testis on T2-weighted images, restricts diffusion, and contains hypointense bands that enhance prominently after contrast. What is the most likely diagnosis?",
+      "options": ["Seminoma", "Embryonal carcinoma", "Epidermoid cyst", "Leydig cell tumor", "Adenomatoid tumor"],
+      "answer": 0,
+      "explain": "Classic seminoma is a homogeneous, lobulated, T2-hypointense solid mass; the hypointense bands are fibrovascular septa infiltrated by lymphocytes, and they stand out on contrast-enhanced images. Nonseminomatous tumors such as embryonal carcinoma are typically heterogeneous with hemorrhage and necrosis, and a Leydig cell tumor is a small, markedly hypervascular nodule with washout.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 25-year-old man has an incidental, well-circumscribed intratesticular lesion. On T2-weighted MRI it shows concentric alternating rings of high and low signal intensity, and it does not enhance after contrast. What is the most likely diagnosis?",
+      "options": ["Epidermoid cyst", "Seminoma", "Leydig cell tumor", "Testicular abscess", "Testicular lymphoma"],
+      "answer": 0,
+      "explain": "The layered \"onion skin\" appearance from concentric keratin lamellae, a target appearance on T1, and the complete absence of enhancement are characteristic of an epidermoid cyst, a benign lesion without malignant potential. Recognizing it can permit testis-sparing surgery. An abscess would show a peripherally enhancing wall with restricted diffusion of its contents and surrounding inflammatory change.",
+      "ref": "s10"
+    },
+    {
+      "kind": "physics",
+      "stem": "A paratesticular mass is being characterized on MRI. Which combination of findings confirms that it contains macroscopic fat?",
+      "options": ["High signal on T1 and T2 with signal loss on fat-suppressed images", "Low signal on T1 and T2 with blooming on gradient-echo images", "High signal on T1 that persists on fat-suppressed images", "Low signal on T1 with marked restricted diffusion", "High signal on T2 with no enhancement after contrast"],
+      "answer": 0,
+      "explain": "Macroscopic fat follows subcutaneous fat: bright on T1 and on non-fat-suppressed T2, and dark once fat suppression is applied; chemical shift artifact at fat-soft tissue interfaces is a supporting clue. T1 hyperintensity that persists on fat-suppressed images indicates blood products or proteinaceous fluid rather than fat. Blooming on gradient-echo indicates hemosiderin or calcification.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "A 30-year-old man has a palpable scrotal nodule. Scrotal ultrasound shows a solid lesion at the periphery of the testis, but the radiologist cannot determine whether it is intratesticular or arises from the tunica or epididymis. What is the next best step?",
+      "options": ["Scrotal MRI", "Contrast-enhanced CT of the abdomen and pelvis", "Radical inguinal orchiectomy", "Repeat ultrasound in 6 months", "FDG PET-CT"],
+      "answer": 0,
+      "explain": "Ultrasound is first line for the scrotum, and MRI is the problem-solving tool when ultrasound is inconclusive, particularly for deciding whether a lesion is intratesticular or paratesticular. That distinction drives management, because most extratesticular masses are benign while most intratesticular solid masses are malignant. Going straight to orchiectomy risks removing a testis for a benign lesion such as an adenomatoid tumor.",
+      "ref": "s1"
+    }
+  ]
+}

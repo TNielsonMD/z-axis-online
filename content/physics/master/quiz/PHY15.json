@@ -1,0 +1,365 @@
+{
+  "slot": "PHY15",
+  "questions": [
+    {
+      "id": "PHY15-001",
+      "kind": "calculation",
+      "topic": "Magnification",
+      "stem": "A supine AP portable chest radiograph is taken at 100 cm SID. The center of the heart is 16 cm from the detector. A heart 12 cm wide will measure about how wide on the image?",
+      "options": [
+        "12.0 cm",
+        "12.6 cm",
+        "14.3 cm",
+        "16.0 cm"
+      ],
+      "answer": 2,
+      "explain": "M = SID/SOD = 100/(100 − 16) = 100/84 ≈ 1.19, so 12 cm × 1.19 ≈ 14.3 cm. 12.6 cm is the magnification of a PA view at 180 cm with the heart 8 cm from the detector, and 12.0 cm ignores magnification altogether.",
+      "ref": "s8-2-1-2"
+    },
+    {
+      "id": "PHY15-002",
+      "kind": "concept",
+      "topic": "Chest technique",
+      "stem": "What is the main reason the ACR recommends 120–150 kVp for routine PA chest radiography?",
+      "options": [
+        "It raises photoelectric contrast between small nodules and the surrounding lung",
+        "It lets the small focal spot be used for every patient at short times",
+        "It lowers scatter enough that no grid or air gap is needed",
+        "It compresses subject contrast so lung and mediastinum both fall in the useful range"
+      ],
+      "answer": 3,
+      "explain": "The chest spans air-filled lung and a dense mediastinum; high kV compresses that range and lowers rib contrast. High kV lowers, not raises, photoelectric contrast, and the large high-kV chest field produces abundant scatter, which is why the ACR still asks for a 10:1 or 12:1 grid or an air gap.",
+      "ref": "s8-2-1-2"
+    },
+    {
+      "id": "PHY15-003",
+      "kind": "regulation",
+      "topic": "Chest technique",
+      "stem": "Which setup meets the ACR–SPR–STR practice parameter for a routine upright adult PA chest radiograph?",
+      "options": [
+        "80 kVp, no grid, 180 cm SID, 20 ms",
+        "125 kVp, 6:1 grid, 100 cm SID, 20 ms",
+        "125 kVp, 12:1 grid, 180 cm SID, 100 ms",
+        "125 kVp, 12:1 grid, 180 cm SID, 20 ms"
+      ],
+      "answer": 3,
+      "explain": "The parameter calls for 120–150 kVp, scatter rejection at least equal to a 10:1 grid (12:1 preferred), an SID of at least 72 in (180 cm) and a PA exposure time no longer than 40 ms. The other choices fail on kV and grid, on grid ratio and SID, or on exposure time.",
+      "ref": "s8-2-1-2"
+    },
+    {
+      "id": "PHY15-004",
+      "kind": "scenario",
+      "topic": "AEC and SID",
+      "stem": "A technologist changes an upright abdominal view from 100 cm to 180 cm SID, keeping the same kV and AEC chamber and using a grid focused for each distance. Compared with the 100 cm image, the 180 cm image has:",
+      "options": [
+        "The same detector dose, a lower entrance skin dose and a longer exposure time",
+        "The same detector dose, a higher entrance skin dose and a shorter exposure time",
+        "A lower detector dose and more noise, with the same exposure time",
+        "A higher detector dose and greater magnification"
+      ],
+      "answer": 0,
+      "explain": "AEC ends the exposure at the same detector air kerma, so noise is unchanged; the tube must run longer to make up the inverse-square loss. The skin is now relatively farther from the source, so entrance air kerma falls, and magnification and focal spot blur also fall.",
+      "ref": "s8-2-2-3"
+    },
+    {
+      "id": "PHY15-005",
+      "kind": "calculation",
+      "topic": "AEC and SID",
+      "stem": "Under AEC, an upright view is moved from 100 cm to 180 cm SID at the same kV. By about what factor must the mAs rise to deliver the same detector air kerma?",
+      "options": [
+        "0.31",
+        "1.0",
+        "1.8",
+        "3.24"
+      ],
+      "answer": 3,
+      "explain": "Detector air kerma falls with the inverse square of SID, so the mAs must rise by (180/100)² = 3.24. 1.8 is the linear distance ratio, and 0.31 is the inverse of the correct factor.",
+      "ref": "s8-2-2-3"
+    },
+    {
+      "id": "PHY15-006",
+      "kind": "scenario",
+      "topic": "Grids and AEC",
+      "stem": "A 15 cm thick knee, previously imaged on the tabletop without a grid using a manual technique that reached the target exposure index, is now imaged in the table Bucky with a 12:1 grid (Bucky factor about 5) under AEC set to the same detector target. How does the patient dose change?",
+      "options": [
+        "It rises about fivefold, because the AEC adds mAs to make up for the grid's absorption",
+        "It is unchanged, because the AEC holds the detector dose constant",
+        "It falls, because the grid removes scatter before it reaches the patient",
+        "It rises about 20% because of the extra table thickness only"
+      ],
+      "answer": 0,
+      "explain": "The AEC chambers sit behind the grid, so they demand the same detector air kerma and the exposure rises by about the Bucky factor. Holding detector dose constant is exactly why patient dose rises. A grid removes scatter leaving the patient; it never reduces the dose the patient receives.",
+      "ref": "s8-2-2-3"
+    },
+    {
+      "id": "PHY15-007",
+      "kind": "calculation",
+      "topic": "Scatter-to-primary ratio",
+      "stem": "Without a grid, the scatter-to-primary ratio behind a thick abdomen is 3. What fraction of the scatter-free subject contrast remains?",
+      "options": [
+        "75%",
+        "67%",
+        "33%",
+        "25%"
+      ],
+      "answer": 3,
+      "explain": "Scatter adds a uniform background, so contrast is multiplied by 1/(1 + SPR) = 1/4 = 25%. 75% is the scatter fraction, and 33% and 67% come from using 1/SPR or its complement.",
+      "ref": "s8-2-3-1"
+    },
+    {
+      "id": "PHY15-008",
+      "kind": "concept",
+      "topic": "Scatter production",
+      "stem": "Which change reduces the amount of scatter produced in the patient?",
+      "options": [
+        "Collimating to a smaller field",
+        "Changing from an 8:1 to a 12:1 grid",
+        "Lowering the tube current",
+        "Increasing the air gap between patient and detector"
+      ],
+      "answer": 0,
+      "explain": "Scatter comes from the irradiated volume, so a smaller field produces less. A higher-ratio grid and an air gap reduce the scatter that reaches the detector, not the amount produced, and lowering mA scales primary and scatter equally.",
+      "ref": "s8-2-3-1"
+    },
+    {
+      "id": "PHY15-009",
+      "kind": "pitfall",
+      "topic": "Software scatter correction",
+      "stem": "A department replaces the 8:1 grid on portable abdomens with software scatter correction and lowers the mAs so the detector receives the same exposure as before. Compared with gridded images, the new images will most likely show:",
+      "options": [
+        "Similar displayed contrast but a lower contrast-to-noise ratio",
+        "A higher contrast-to-noise ratio at lower dose with no trade-off",
+        "Grid lines left behind by the suppression software",
+        "Lower displayed contrast that processing cannot raise"
+      ],
+      "answer": 0,
+      "explain": "The software subtracts an estimate of the scatter, restoring displayed contrast, but the scattered photons' quantum noise remains and fewer of the detected photons are primary. That is why vendor charts for these modes cut mAs much less than the full grid allowance.",
+      "ref": "s8-2-3-2"
+    },
+    {
+      "id": "PHY15-010",
+      "kind": "calculation",
+      "topic": "Bucky factor",
+      "stem": "Primary and scatter reach a grid in the ratio 1 : 3. The grid transmits 60% of primary (Tp = 0.60) and 10% of scatter (Ts = 0.10). What is the Bucky factor?",
+      "options": [
+        "1.7",
+        "2.7",
+        "4.4",
+        "6.0"
+      ],
+      "answer": 2,
+      "explain": "Transmitted = 0.60 + 0.30 = 0.90 of 4 incident, so Tt = 0.225 and B = 1/Tt ≈ 4.4. 6.0 is the selectivity Tp/Ts, 2.7 is the contrast improvement factor Tp/Tt, and 1.7 is 1/Tp.",
+      "ref": "s8-2-3-2"
+    },
+    {
+      "id": "PHY15-011",
+      "kind": "calculation",
+      "topic": "Contrast improvement factor",
+      "stem": "Primary and scatter reach a grid in equal amounts (SPR = 1). The grid has Tp = 0.70 and Ts = 0.10. What is its contrast improvement factor?",
+      "options": [
+        "0.70",
+        "1.75",
+        "2.50",
+        "7.0"
+      ],
+      "answer": 1,
+      "explain": "Tt = (0.70 + 0.10)/2 = 0.40, and K = Tp/Tt = 0.70/0.40 = 1.75. 2.50 is the Bucky factor 1/Tt, and 7.0 is the selectivity Tp/Ts.",
+      "ref": "s8-2-3-2"
+    },
+    {
+      "id": "PHY15-012",
+      "kind": "scenario",
+      "topic": "Free detector",
+      "stem": "A cross-table lateral hip taken with a wireless detector outside any holder shows a faint pattern of rectangles and lines resembling circuit boards. What is the best change for the repeat?",
+      "options": [
+        "Raise the kV to penetrate the detector housing",
+        "Recalibrate the detector gain before repeating",
+        "Collimate tighter, keep the beam within the panel and place lead behind it",
+        "Add a clip-on grid to absorb the pattern"
+      ],
+      "answer": 2,
+      "explain": "The pattern is the detector's own electronics imaged by radiation scattered behind the panel. Less scatter (tighter collimation), a beam fully intercepted by the detector and lead behind it prevent it; higher kV makes it worse, and recalibration or a front grid does not block backscatter.",
+      "ref": "s8-2-2-2"
+    },
+    {
+      "id": "PHY15-013",
+      "kind": "concept",
+      "topic": "Portable grids",
+      "stem": "Why do portable radiographs use 6:1–8:1 grids, or none, rather than 12:1 grids?",
+      "options": [
+        "Low-ratio grids reject more scatter than high-ratio grids do",
+        "High-ratio grids cannot be made as stationary clip-on grids",
+        "Portable generators cannot produce more than about 80 kV",
+        "Alignment is set by eye, and high-ratio grids tolerate less misalignment"
+      ],
+      "answer": 3,
+      "explain": "Cutoff is roughly the grid ratio times the misalignment angle, so a 12:1 grid loses twice the primary of a 6:1 grid for the same error. Low-ratio grids reject less scatter, not more, and portable units are not limited to 80 kV.",
+      "ref": "s8-2-2-1"
+    },
+    {
+      "id": "PHY15-014",
+      "kind": "calculation",
+      "topic": "Grid cutoff",
+      "stem": "A 10:1 focused grid with a 100 cm focal distance is used at 100 cm, but the tube is 3 cm off center across the grid strips. About what fraction of primary is lost?",
+      "options": [
+        "3%",
+        "0%",
+        "30%",
+        "60%"
+      ],
+      "answer": 2,
+      "explain": "For lateral decentering the loss ≈ r × b/f0 = 10 × 3/100 = 0.30, the same everywhere in the field. 3% forgets the grid ratio, 0% wrongly assumes that working at the focal distance protects against decentering, and 60% doubles the angle.",
+      "ref": "s8-2-4-3-2"
+    },
+    {
+      "id": "PHY15-015",
+      "kind": "scenario",
+      "topic": "Grid cutoff",
+      "stem": "A 12:1 grid focused at 100 cm is left in a wall stand used for PA chests at 180 cm SID. The images will most likely show:",
+      "options": [
+        "Uniformly reduced exposure across the whole image",
+        "Reduced exposure on one lateral side only",
+        "Normal exposure centrally, falling toward both lateral edges",
+        "Exposure confined to a narrow central band"
+      ],
+      "answer": 2,
+      "explain": "Off-distance use misaligns the beam and strips by an angle that grows with distance from the center, so cutoff is symmetric and worst at both edges; at 17 cm from center this grid loses about 90% of primary. Uniform loss suggests decentering or tilt, one-sided loss is unusual for off-distance use, and a narrow central band suggests an upside-down grid.",
+      "ref": "s8-2-4-3-2"
+    },
+    {
+      "id": "PHY15-016",
+      "kind": "pitfall",
+      "topic": "Grid cutoff",
+      "stem": "A focused 12:1 grid is placed upside down in a table Bucky at its focal distance. The image shows:",
+      "options": [
+        "A narrow exposed band in the center with severe loss toward both edges",
+        "Uniform underexposure of about 24%",
+        "Visible grid lines but no change in exposure",
+        "Loss on the anode side of the image only"
+      ],
+      "answer": 0,
+      "explain": "Inverted strips tilt away from the focal spot, so the mismatch angle doubles with distance from the center; for a 12:1 grid only about 4 cm on each side of center survives. Uniform 24% loss is what 2 cm of lateral decentering would cause.",
+      "ref": "s8-2-4-3-2"
+    },
+    {
+      "id": "PHY15-017",
+      "kind": "scenario",
+      "topic": "Tube angulation",
+      "stem": "An AP axial view is taken in the table Bucky with a 30° caudal tube angle. The linear grid's strips run along the long axis of the table. What happens at the grid?",
+      "options": [
+        "Severe cutoff, because any angle misaligns a focused grid",
+        "No grid cutoff, because the angle is along the strips",
+        "Uniform cutoff equal to the grid ratio times the angle",
+        "Cutoff only on the side toward which the tube is angled"
+      ],
+      "answer": 1,
+      "explain": "Tilting along the strips does not change the angle at which rays cross the interspaces, so there is no cutoff. Angling across the strips would cause a uniform loss of about r × tan α. Bucky grids are oriented so routine cranial and caudal angles run along the strips.",
+      "ref": "s8-2-4-2"
+    },
+    {
+      "id": "PHY15-018",
+      "kind": "calculation",
+      "topic": "Grid conversion factors",
+      "stem": "A portable abdomen is acceptable at 12 mAs with a 6:1 grid (conversion factor 3). The technologist switches to a 12:1 grid (conversion factor 5). What mAs keeps the detector exposure about the same?",
+      "options": [
+        "7.2 mAs",
+        "24 mAs",
+        "60 mAs",
+        "20 mAs"
+      ],
+      "answer": 3,
+      "explain": "New mAs = 12 × 5/3 = 20 mAs. 7.2 mAs inverts the ratio, and 60 mAs multiplies by 5 without removing the factor already applied for the 6:1 grid.",
+      "ref": "s8-2-4-3-4"
+    },
+    {
+      "id": "PHY15-019",
+      "kind": "scenario",
+      "topic": "Pediatric radiography",
+      "stem": "A 4-year-old whose abdomen measures 9 cm thick needs an AP abdominal radiograph. Which approach is best?",
+      "options": [
+        "12:1 grid in the table Bucky with AEC on the center cell",
+        "No grid, size-based manual technique, tight collimation and added copper filtration",
+        "An 8:1 grid with a gonadal shield over the pelvis",
+        "The adult technique chart with the mAs halved"
+      ],
+      "answer": 1,
+      "explain": "Below about 10–12 cm a grid costs more dose than it repays, small anatomy may only partly cover an AEC chamber, and ≥0.1 mm Cu lowers skin dose. Gonadal shields are no longer recommended and can hide anatomy or drive the exposure up, and charts should be size-based, not scaled adult charts.",
+      "ref": "s8-2-1-6"
+    },
+    {
+      "id": "PHY15-020",
+      "kind": "scenario",
+      "topic": "Scoliosis",
+      "stem": "An adolescent girl needs the first of many standing full-spine scoliosis radiographs. Which choice most reduces breast dose?",
+      "options": [
+        "PA projection",
+        "AP projection with a gonadal shield",
+        "A shorter SID to reduce exposure time",
+        "Lateral projection only"
+      ],
+      "answer": 0,
+      "explain": "With the breasts on the exit side, a PA view gave 0.15–0.34 times the breast surface dose of an AP view in a phantom study. A gonadal shield does nothing for the breasts, a shorter SID raises skin dose, and the frontal view cannot be omitted.",
+      "ref": "s8-2-1-4"
+    },
+    {
+      "id": "PHY15-021",
+      "kind": "scenario",
+      "topic": "Portable radiography safety",
+      "stem": "During a portable chest radiograph in a ward, a nurse asks whether the patient in the next bed, 2 m away, must be moved. What is the correct answer?",
+      "options": [
+        "Yes; scatter at 2 m is about 1 mGy per image",
+        "Yes, unless a lead apron is draped over the neighbor",
+        "No; scatter at 2 m is well under 1 μGy per image",
+        "No; scatter travels only forward, away from the neighbor"
+      ],
+      "answer": 2,
+      "explain": "Measured scatter from typical portable chest techniques was about 0.2–0.3 μGy at 1 m and below 0.1 μGy at 2 m, a negligible dose, so the neighbor need not move or be draped. Scatter goes in all directions, not only forward, and staff still stand about 2 m (6 ft) away and out of the beam.",
+      "ref": "s8-2-2-1"
+    },
+    {
+      "id": "PHY15-022",
+      "kind": "regulation",
+      "topic": "Mobile radiography",
+      "stem": "Under FDA performance standards, mobile and portable radiographic units (other than dental) must prevent a source-to-skin distance below:",
+      "options": [
+        "20 cm",
+        "30 cm",
+        "38 cm",
+        "45 cm"
+      ],
+      "answer": 1,
+      "explain": "21 CFR 1020.31 requires mobile and portable radiographic systems to limit the source-skin distance to at least 30 cm. Short distances raise skin dose by the inverse square law, which is why a minimum is set; the other values are not the radiographic limit.",
+      "ref": "s8-2-2-1"
+    },
+    {
+      "id": "PHY15-023",
+      "kind": "scenario",
+      "topic": "Collimation",
+      "stem": "A technologist exposes a hand with the collimator open to 35 × 43 cm, then electronically crops the image to the hand before sending it to PACS. Which statement is correct?",
+      "options": [
+        "Patient dose falls to that of a hand-sized field once the image is cropped",
+        "Only the scatter is reduced; the kerma-area product is unchanged",
+        "Dose, scatter and kerma-area product are those of the wide field; masking removes none of them",
+        "Dose is unchanged, but masking removes the scatter and raises contrast"
+      ],
+      "answer": 2,
+      "explain": "Electronic collimation acts after the exposure, so the patient received the wide field's kerma-area product and the image already contains its scatter; masking hides pixels but does not remove scatter from the hand. It must never be used to hide poor collimation.",
+      "ref": "s8-2-4-1"
+    },
+    {
+      "id": "PHY15-024",
+      "kind": "calculation",
+      "topic": "Technique selection",
+      "stem": "An exposure at 70 kV and 20 mAs gives the target exposure index. Using the 15% rule, the technologist raises the kV to 80. About what mAs keeps the detector exposure the same?",
+      "options": [
+        "5 mAs",
+        "10 mAs",
+        "20 mAs",
+        "40 mAs"
+      ],
+      "answer": 1,
+      "explain": "80 kV is about 15% above 70 kV, which roughly doubles detector exposure, so the mAs is halved to 10. Keeping 20 mAs would double the exposure index, and 40 mAs moves in the wrong direction.",
+      "ref": "s8-2-5"
+    }
+  ]
+}

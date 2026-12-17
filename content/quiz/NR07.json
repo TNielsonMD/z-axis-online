@@ -1,0 +1,90 @@
+{
+  "slot": "NR07",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 40-year-old man has 3 days of fever, headache and confusion, followed by a seizure. Coronal FLAIR MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "6126294/JNRP-9-556-g002.webp", "crop": [0, 0, 0.327, 1], "alt": "Coronal FLAIR MRI of the brain" },
+      "options": ["Herpes simplex encephalitis", "Japanese encephalitis", "Creutzfeldt-Jakob disease", "HIV encephalitis", "Progressive multifocal leukoencephalopathy"],
+      "answer": 0,
+      "explain": "Cortical and subcortical FLAIR hyperintensity with swelling in the medial temporal lobe and insula (perisylvian region) in a febrile, confused adult is the classic pattern of herpes simplex encephalitis, almost always HSV-1 in adults. Involvement is often bilateral but asymmetric and may extend to the frontal lobes and cingulate gyrus. Japanese encephalitis instead targets the thalami, and HIV encephalitis causes symmetric periventricular white matter change with atrophy.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 40-year-old man presents with fever, altered mental status and a seizure. FLAIR showed right temporal and insular hyperintensity, and axial DWI is shown. CSF results are pending. What is the next best step?",
+      "image": { "src": "6126294/JNRP-9-556-g002.webp", "crop": [0.352, 0, 0.658, 1], "alt": "Axial diffusion-weighted MRI of the brain" },
+      "options": ["Start intravenous acyclovir immediately", "Wait for CSF HSV PCR before treating", "Start intravenous thrombolysis", "Perform stereotactic brain biopsy", "Repeat MRI in 2 weeks"],
+      "answer": 0,
+      "explain": "Restricted diffusion in the temporal cortex with temporal and insular signal change in a febrile patient is herpes simplex encephalitis until proven otherwise. Untreated, it has high mortality and morbidity, so acyclovir is started empirically as soon as the diagnosis is suspected; CSF PCR confirms it but should not delay treatment. Restricted diffusion can tempt a diagnosis of infarct, but the fever, the limbic distribution that does not match an arterial territory, and the clinical picture favor encephalitis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 15-year-old girl from a rural rice-farming region of South Asia has fever, rigors, headache and visual disturbance during the monsoon season. Axial T2-weighted MRI is shown; there was no enhancement after contrast. What is the most likely diagnosis?",
+      "image": { "src": "6126294/JNRP-9-556-g004.webp", "crop": [0, 0, 0.327, 1], "alt": "Axial T2-weighted MRI of the brain" },
+      "options": ["Japanese encephalitis", "Herpes simplex encephalitis", "HIV encephalitis", "Rasmussen encephalitis", "Progressive multifocal leukoencephalopathy"],
+      "answer": 0,
+      "explain": "Bilateral thalamic T2 hyperintensity without enhancement is the hallmark of Japanese encephalitis, a mosquito-borne flavivirus infection endemic to South and East Asia. Other sites include the basal ganglia, substantia nigra, pons, hippocampus and cerebellum, and thalamic hemorrhage can occur. HSV encephalitis is the main differential but favors the temporal lobes and insula rather than the thalami.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 65-year-old man has rapidly progressive dementia over 2 months, with myoclonic jerks and limb weakness. Axial diffusion-weighted MRI is shown. What is the most likely diagnosis?",
+      "image": { "src": "6126294/JNRP-9-556-g007.webp", "crop": [0, 0, 0.327, 1], "alt": "Axial diffusion-weighted MRI of the brain" },
+      "options": ["Creutzfeldt-Jakob disease", "Herpes simplex encephalitis", "Hypoxic-ischemic injury", "HIV encephalitis", "Japanese encephalitis"],
+      "answer": 0,
+      "explain": "Gyriform cortical restricted diffusion (cortical ribboning) together with restricted diffusion in the basal ganglia, in a patient with rapidly progressive dementia and myoclonus, is characteristic of Creutzfeldt-Jakob disease, a prion disease that predominantly affects gray matter. Thalamic involvement can produce the pulvinar and hockey stick signs. Hypoxic-ischemic injury can look similar but follows an acute event, not a subacute 2-month decline.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 7-day-old term neonate, born after an uncomplicated delivery with normal blood glucose, presents with seizures and poor feeding. Axial DWI is shown; T2-weighted images showed matching white matter hyperintensity. What is the most likely diagnosis?",
+      "image": { "src": "6126294/JNRP-9-556-g010.webp", "crop": [0.335, 0, 0.65, 1], "alt": "Axial diffusion-weighted MRI of the neonatal brain" },
+      "options": ["Human parechovirus encephalitis", "Japanese encephalitis", "Creutzfeldt-Jakob disease", "Rasmussen encephalitis", "Herpes simplex type 1 encephalitis"],
+      "answer": 0,
+      "explain": "Human parechovirus is an important cause of neonatal seizures and typically produces symmetric restricted diffusion in the periventricular cerebral white matter and corpus callosum; DWI is more sensitive than T2/FLAIR for these lesions. Neonatal herpes encephalitis is usually type 2 and causes more diffuse cortical and white matter edema with hemorrhage, while HSV-1 temporal lobe disease is the adult pattern.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 10-day-old infant born by vaginal delivery to a mother with active genital lesions develops fever and seizures. MRI shows diffuse cerebral edema with restricted diffusion and scattered hemorrhage. Which virus is the most likely cause?",
+      "options": ["Herpes simplex virus type 2", "Herpes simplex virus type 1", "John Cunningham virus", "Japanese encephalitis virus", "Human immunodeficiency virus"],
+      "answer": 0,
+      "explain": "Neonatal herpes encephalitis is usually caused by HSV-2 acquired from the birth canal and produces diffuse brain involvement rather than the limbic pattern. In adults and older children, more than 95% of herpes encephalitis is due to HSV-1, which reaches the brain along trigeminal nerve branches and favors the temporal and frontal lobes and insula.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 45-year-old woman with known epilepsy is admitted after prolonged seizures. MRI shows T2/FLAIR hyperintensity and restricted diffusion. Which feature most favors peri-ictal change from status epilepticus over herpes simplex encephalitis?",
+      "options": ["Unilateral, predominantly cortical involvement across the hemisphere", "Bilateral asymmetric medial temporal and insular involvement", "Petechial hemorrhage in the temporal lobe", "Extension to the cingulate gyrus", "Subcortical white matter edema in the temporal lobe"],
+      "answer": 0,
+      "explain": "Seizure-related signal change is typically unilateral, mainly cortical, and may spread widely across the hemispheric cortex, then resolves on follow-up. Herpes encephalitis involves the cortex and subcortical white matter of the medial temporal lobes, insula and frontal lobes, is often bilateral, can extend to the cingulate gyrus, and may show petechial hemorrhage after about 48 hours. Both can restrict diffusion, so diffusion alone does not separate them.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 34-year-old man with HIV infection and a low CD4 count has progressive cognitive decline. MRI shows diffuse atrophy and patchy, bilateral, symmetric periventricular white matter T2/FLAIR hyperintensity without enhancement or restricted diffusion. Which feature would instead favor progressive multifocal leukoencephalopathy?",
+      "options": ["Asymmetric lesions involving the subcortical U-fibers", "Diffuse cerebral volume loss", "Lack of contrast enhancement", "Near-normal white matter signal on T1-weighted images", "Symmetric periventricular distribution"],
+      "answer": 0,
+      "explain": "HIV encephalitis causes atrophy with symmetric, ill-defined periventricular T2 hyperintensity that is near-normal on T1 and does not enhance or restrict. PML, caused by JC virus, produces asymmetric multifocal lesions that involve the subcortical U-fibers and often the posterior fossa, especially the middle cerebellar peduncle. Lack of enhancement is common to both, so it does not discriminate.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 6-year-old boy has increasingly frequent, drug-resistant focal seizures and a progressive left hemiparesis over 2 years. Serial MRIs show progressive T2/FLAIR hyperintensity and cortical atrophy confined to the right cerebral hemisphere, with minimal enhancement. What is the most likely diagnosis?",
+      "options": ["Rasmussen encephalitis", "Herpes simplex encephalitis", "Creutzfeldt-Jakob disease", "Japanese encephalitis", "Congenital cytomegalovirus infection"],
+      "answer": 0,
+      "explain": "Rasmussen encephalitis is a chronic, focal inflammatory encephalitis of childhood (peak around age 6) causing intractable epilepsy and hemiparesis. MRI may be normal at first, then shows cortical and subcortical T2/FLAIR hyperintensity in one hemisphere, sometimes the basal ganglia, and eventually progressive unilateral atrophy with little or no enhancement. HSV encephalitis is acute and febrile, and its sequela of atrophy does not progress over years.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 5-year-old boy develops acute right hemiparesis several weeks after a chickenpox infection. MRI shows T2 hyperintensity with restricted diffusion in the left basal ganglia and deep white matter. What is the most likely underlying mechanism?",
+      "options": ["Varicella zoster vasculopathy", "Herpes simplex encephalitis", "Japanese encephalitis", "Rasmussen encephalitis", "Prion disease"],
+      "answer": 0,
+      "explain": "Varicella zoster virus can infect cerebral arteries and cause a vasculopathy with ischemic stroke, producing T2 hyperintensity in the basal ganglia, deep white matter and cortex, sometimes with hemorrhage or necrosis. VZV encephalitis itself more often causes cerebellitis or myelitis, with mild patchy enhancement. HSV encephalitis is not linked to a recent chickenpox rash and favors the temporal lobes.",
+      "ref": "s7"
+    }
+  ]
+}

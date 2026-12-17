@@ -1,0 +1,140 @@
+{
+ "slot": "PL38",
+ "questions": [
+  {
+   "id": "PHY18-001",
+   "kind": "calculation",
+   "topic": "Magnification and Focal Spot Blur",
+   "stem": "A magnification view is taken at 65 cm SID with the breast raised so that its mid-plane is 36 cm from the focal spot. The 0.1 mm focal spot is selected. What is the approximate focal spot blur at the detector?",
+   "options": [
+    "0.04 mm",
+    "0.08 mm",
+    "0.18 mm",
+    "0.24 mm"
+   ],
+   "answer": 1,
+   "explain": "M = SID/SOD = 65/36 ≈ 1.8, and blur at the detector is f × (M − 1) = 0.1 × 0.8 ≈ 0.08 mm. Multiplying f by M instead of (M − 1) gives 0.18 mm, and 0.24 mm is what the 0.3 mm contact spot would produce at this magnification.",
+   "ref": "s9-2-2-2"
+  },
+  {
+   "id": "PHY18-002",
+   "kind": "scenario",
+   "topic": "Magnification Technique",
+   "stem": "After a screening recall for faint calcifications, the technologist converts the unit from contact imaging to a 1.8× magnification view. Which change in setup is correct?",
+   "options": [
+    "Keep the grid in place and select the 0.3 mm focal spot",
+    "Keep the grid in place and lengthen the SID",
+    "Remove the grid and select the 0.1 mm focal spot",
+    "Remove the grid and select the 0.3 mm focal spot"
+   ],
+   "answer": 2,
+   "explain": "Magnification uses the small 0.1 mm spot, because focal blur grows with (M − 1), and replaces the grid with the air gap. Keeping the grid adds dose for little benefit, and the 0.3 mm spot would blur calcifications at 1.8×.",
+   "ref": "s9-2-2-7"
+  },
+  {
+   "id": "PHY18-003",
+   "kind": "scenario",
+   "topic": "Heel Effect",
+   "stem": "After a tube replacement, a mammography unit is reassembled with the anode toward the chest wall and the cathode toward the nipple. Compared with the correct orientation, what change in the images is expected?",
+   "options": [
+    "Weaker beam over the thick chest-wall tissue and stronger beam toward the nipple, so exposure is less uniform",
+    "Stronger beam over the thick chest-wall tissue, so the posterior breast is overexposed",
+    "More scatter from the chest-wall region reaching the detector",
+    "Shorter exposures, because the heat load on the anode falls"
+   ],
+   "answer": 0,
+   "explain": "The heel effect weakens the beam on the anode side. The correct set-up puts the cathode, and the strongest part of the beam, over the thick posterior breast so the detector signal is even; reversing the tube puts the weakest beam over the thickest tissue. Tube orientation does not change scatter or anode heat loading.",
+   "ref": "s9-2-2-5"
+  },
+  {
+   "id": "PHY18-004",
+   "kind": "scenario",
+   "topic": "Chest Wall Coverage",
+   "stem": "During acceptance testing of a new digital unit, the physicist finds that the inactive strip between the chest-wall edge of the breast support and the first active detector row is 9 mm wide. What is the main clinical concern?",
+   "options": [
+    "Grid lines will appear along the chest-wall edge",
+    "Posterior breast tissue will never be imaged",
+    "The heel effect will overexpose the chest-wall region",
+    "The AEC will terminate the exposure too early"
+   ],
+   "answer": 1,
+   "explain": "Any inactive region at the chest-wall edge is tissue that is never recorded. The ACR–AAPM–SIIM practice parameter says the gap should not exceed 7 mm (typical units have 4–7 mm), so 9 mm means missed posterior tissue. It has nothing to do with grid lines, the heel effect or AEC termination.",
+   "ref": "s9-2-2-4"
+  },
+  {
+   "id": "PHY18-010",
+   "kind": "scenario",
+   "topic": "Image Compression",
+   "stem": "A teleradiology group proposes sending screening mammograms to its readers with lossy compression at 15:1 to save bandwidth. Which response is correct?",
+   "options": [
+    "Acceptable if the compression ratio is shown on the display",
+    "Acceptable for screening but not for diagnostic mammograms",
+    "Not acceptable: lossy compression may not be used to transmit or interpret mammograms; lossless compression may",
+    "Not acceptable: no compression of any kind is allowed for mammograms"
+   ],
+   "answer": 2,
+   "explain": "Under FDA policy lossy compression may not be used for final interpretation, transmission or retention of digital mammograms; lossy priors may be used only for comparison. Lossless compression is always allowed, so a blanket ban is wrong, and labeling the ratio does not make lossy reading acceptable.",
+   "ref": "s9-2-3-3"
+  },
+  {
+   "id": "PHY18-011",
+   "kind": "numbers",
+   "topic": "Benefits and Risks",
+   "stem": "A modeling study estimated outcomes for 100,000 women screened annually from age 40 to 74 with digital mammography. Which pair of estimates matches its findings?",
+   "options": [
+    "About 968 breast cancer deaths averted and 16 radiation-induced breast cancer deaths",
+    "About 125 deaths averted and 968 radiation-induced cancers",
+    "About 16 deaths averted and 125 radiation-induced deaths",
+    "About 968 deaths averted and 968 radiation-induced cancers"
+   ],
+   "answer": 0,
+   "explain": "The study projected about 125 radiation-induced cancers and 16 radiation-induced deaths against 968 deaths averted, roughly 60 deaths averted per death caused. The other pairs mix up the induced-cancer and averted-death figures.",
+   "ref": "s9-2-1-1"
+  },
+  {
+   "id": "PHY18-012",
+   "kind": "scenario",
+   "topic": "Detector Artifacts",
+   "stem": "Every clinical image and the weekly phantom image from one unit show a thin bright line running the full width of the image at exactly the same position. What is the most likely cause?",
+   "options": [
+    "A failed detector readout line",
+    "A stationary grid",
+    "Patient motion",
+    "Antiperspirant on the skin"
+   ],
+   "answer": 0,
+   "explain": "A full row at the same place on every image, phantoms included, points to a detector readout failure (an unread line). A stationary grid gives many fine parallel lines, not one, and motion and antiperspirant are patient-specific and would not appear on a phantom.",
+   "ref": "s9-3-1"
+  },
+  {
+   "id": "PHY18-022",
+   "kind": "concept",
+   "topic": "Target/Filter Selection",
+   "stem": "Compared with screen-film units, digital mammography systems image thick breasts with higher kV and harder target/filter combinations such as W/Rh or W/Ag. Why is this acceptable?",
+   "options": [
+    "Higher energy increases subject contrast in dense tissue",
+    "Digital detectors cannot record low-energy photons",
+    "Processing sets display contrast, so adequate signal-difference-to-noise is reached at lower dose with a harder beam",
+    "Higher kV improves spatial resolution for calcifications"
+   ],
+   "answer": 2,
+   "explain": "With film, contrast was fixed at exposure, so low kV was needed. Digital display contrast is set by processing, so the goal becomes adequate signal-difference-to-noise at minimum dose, which is reached at higher energy. Higher kV actually lowers subject contrast and does not improve resolution.",
+   "ref": "s9-2-2-10"
+  },
+  {
+   "id": "PHY18-024",
+   "kind": "regulation",
+   "topic": "Dedicated Equipment",
+   "stem": "A rural clinic proposes performing screening mammography on its general radiographic room by adding a commercially available compression and breast-support attachment. Under MQSA, what is the status of this plan?",
+   "options": [
+    "Allowed if the medical physicist confirms the 3.0 mGy phantom dose limit is met",
+    "Allowed for screening but not for diagnostic mammography",
+    "Prohibited, because mammography must be done on equipment designed specifically for mammography",
+    "Allowed if the attachment provides a magnification of 1.4 to 2.0"
+   ],
+   "answer": 2,
+   "explain": "MQSA prohibits general-purpose radiographic units for mammography, including units modified or fitted with mammography attachments. Meeting the dose limit or offering magnification does not change this, and there is no screening exception.",
+   "ref": "s9-2-1-3"
+  }
+ ]
+}

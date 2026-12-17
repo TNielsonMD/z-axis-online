@@ -1,0 +1,106 @@
+{
+  "slot": "MK07",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old obese man with hypertension and type 2 diabetes has had recurrent attacks of painful swelling of both feet for many years. An AP radiograph of the right foot is shown. What is the most likely diagnosis?",
+      "image": { "src": "11546896/j_jou.2024.0022_fig_001.webp", "crop": [0.07, 0.15, 0.48, 0.65], "alt": "AP radiograph of the right forefoot" },
+      "options": ["Gout", "Rheumatoid arthritis", "Psoriatic arthritis", "Calcium pyrophosphate deposition arthropathy", "Primary osteoarthritis"],
+      "answer": 0,
+      "explain": "Well-defined lucent juxta-articular lesions and erosions of the first and fifth metatarsal heads, with preserved bone mineralization, in a middle-aged man with metabolic syndrome and recurrent flares point to chronic gout. Gout erosions sit away from the joint space, have sclerotic margins and overhanging edges, and the joint space is preserved until late. Rheumatoid arthritis also targets the fifth MTP joint, but with periarticular osteopenia, marginal erosions within the joint and early uniform joint-space loss.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 56-year-old man with long-standing gout has a swollen thumb. A longitudinal ultrasound image of the first metacarpophalangeal joint is shown. What do the arrows indicate?",
+      "image": { "src": "11546896/j_jou.2024.0022_fig_010.webp", "crop": null, "alt": "Longitudinal grayscale ultrasound of the first metacarpophalangeal joint" },
+      "options": ["Synovial thickening with tiny echogenic crystal foci", "Double contour sign on the cartilage surface", "Cortical erosion", "Thinning of the hyaline cartilage", "Ganglion cyst"],
+      "answer": 0,
+      "explain": "The arrows mark distended, thickened synovium containing tiny bright foci: urate microaggregates in the synovium (the starry sky pattern), a feature of gout on ultrasound. The double contour sign is a different finding: an echogenic line coating the surface of the anechoic hyaline cartilage, parallel to the bone. An erosion would be a defect in the bright cortical line, which here is intact.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old man with metabolic syndrome and decades of recurrent joint flares has a firm, painless nodule over the dorsal ulnar wrist. A grayscale ultrasound image of the nodule is shown. What is the most likely diagnosis?",
+      "image": { "src": "11546896/j_jou.2024.0022_fig_006.webp", "crop": null, "alt": "Grayscale ultrasound of a dorsal wrist nodule" },
+      "options": ["Tophus", "Ganglion cyst", "Giant cell tumor of tendon sheath", "Lipoma", "Rheumatoid nodule"],
+      "answer": 0,
+      "explain": "A rounded, heterogeneous, mainly echogenic nodule speckled with tiny bright foci (starry sky) along a tendon compartment is a tophus, the most characteristic sign of chronic gout. Tophi may also shadow and can have a thin anechoic rim of inflammation. A ganglion cyst is anechoic with posterior acoustic enhancement, and giant cell tumor of tendon sheath is a hypoechoic solid mass, usually with internal flow, without crystal foci.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 56-year-old man has polyarticular hand pain and swelling. A volume-rendered dual-energy CT image of the hand is shown. What does the green-coded material represent?",
+      "image": { "src": "11546896/j_jou.2024.0022_fig_009.webp", "crop": [0.56, 0.06, 1, 0.495], "alt": "Volume-rendered dual-energy CT of the hand" },
+      "options": ["Monosodium urate crystals", "Calcium pyrophosphate crystals", "Hydroxyapatite deposits", "Vascular calcification", "Iodinated contrast"],
+      "answer": 0,
+      "explain": "Dual-energy CT uses the different attenuation of materials at two tube energies to separate urate from calcium-containing tissue, and urate deposits are conventionally color-coded green, here around the MCP joints, tendons and wrist. Calcium pyrophosphate and hydroxyapatite contain calcium and are classified with bone, which is how DECT distinguishes gout from CPPD. Extensive green deposits along tendon sheaths explain finger contractures in tophaceous gout.",
+      "ref": "s3"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 56-year-old man with 30 years of poorly controlled gout has a progressively worsening deformity of one finger of his left hand. A PA radiograph of the left hand is shown. Click the abnormality.",
+      "image": { "src": "11546896/j_jou.2024.0022_fig_008.webp", "crop": [0.5, 0.12, 0.95, 0.75], "alt": "PA radiograph of the left hand" },
+      "spot": [0.04, 0.02, 0.34, 0.26],
+      "explain": "The index finger is held in a fixed flexion contracture with a lobulated, relatively dense soft-tissue mass at the proximal interphalangeal joint. In this patient DECT showed new urate deposits in the tendon sheaths of the index fingers, which caused the contracture. Tophi are often slightly denser than surrounding soft tissue and are a late radiographic finding of chronic gout.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 54-year-old man with chronic gout has wrist swelling without warmth. A longitudinal dorsal ultrasound of the radiocarpal joint with a power Doppler box is shown. Which finding is shown?",
+      "image": { "src": "11546896/j_jou.2024.0022_fig_004.webp", "crop": null, "alt": "Longitudinal ultrasound of the dorsal wrist with power Doppler" },
+      "options": ["Synovial thickening with echogenic foci and no hyperemia", "Hyperemic synovitis", "Anechoic joint effusion only", "Full-thickness extensor tendon tear", "Ganglion cyst"],
+      "answer": 0,
+      "explain": "Echogenic, thickened synovium containing tiny bright foci lies over the dorsal radiocarpal joint, and the Doppler box shows no flow: synovial hypertrophy with crystal aggregates and no active inflammation. Hyperemia would mean active synovitis, but it is non-specific and seen in any inflammatory arthritis; the crystal foci are what point to gout. A simple effusion or ganglion would be anechoic and compressible.",
+      "ref": "s2"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 48-year-old man has acute pain, redness and swelling of the first metatarsophalangeal joint. Which test is the reference standard for confirming gout?",
+      "options": ["Polarized light microscopy of aspirated joint fluid", "Serum uric acid level", "Dual-energy CT", "Ultrasound double contour sign", "Foot radiographs"],
+      "answer": 0,
+      "explain": "Finding needle-shaped, negatively birefringent monosodium urate crystals in synovial fluid under polarized light is the gold standard. Aspiration is invasive and can be falsely negative, especially early. DECT has the best sensitivity and specificity among imaging tests and is now part of the ACR/EULAR criteria, but it supports rather than replaces crystal identification, and serum urate can be normal during a flare.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 45-year-old man has had two attacks of podagra over the past year and is now between attacks. Foot radiographs are obtained. Which finding is most expected?",
+      "options": ["Asymmetric soft-tissue swelling with normal joint space and mineralization", "Punched-out erosions with overhanging edges", "Periarticular osteopenia with marginal erosions", "Chondrocalcinosis of the joint cartilage", "Joint-space narrowing with subchondral cysts"],
+      "answer": 0,
+      "explain": "In early gout, radiographs are normal or show only asymmetric soft-tissue swelling, with preserved joint space and normal periarticular bone density. Characteristic erosions with sclerotic margins and overhanging edges, and dense tophi, usually take 6–15 years to appear. Periarticular osteopenia with marginal erosions is the pattern of rheumatoid arthritis.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 72-year-old woman has knee pain. Ultrasound shows thin hyperechoic linear deposits within the middle layer of the femoral hyaline cartilage and echogenic deposits in the menisci. What is the most likely diagnosis?",
+      "options": ["Calcium pyrophosphate deposition disease", "Gout", "Hydroxyapatite deposition disease", "Primary osteoarthritis", "Rheumatoid arthritis"],
+      "answer": 0,
+      "explain": "CPPD crystals deposit inside cartilage: as linear bands in the middle layer of hyaline cartilage and within fibrocartilage, most often the menisci and the triangular fibrocartilage of the wrist. Urate in gout coats the surface of the hyaline cartilage (double contour sign) and favors the feet, ankle and knee. Ultrasound cannot identify crystal type directly, so the distribution and layer of deposits are the key to telling them apart.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "Dual-energy CT is requested to look for urate deposits in a patient with suspected gout. On what principle does DECT separate monosodium urate from calcium?",
+      "options": ["Materials attenuate differently at two tube energies", "Urate is denser than calcium at a single energy", "Urate enhances after iodinated contrast", "Urate shows magnetic susceptibility blooming", "Urate causes more beam hardening than calcium"],
+      "answer": 0,
+      "explain": "DECT acquires data at two energies, typically about 80 and 140 kV, and materials with different atomic composition change their attenuation differently between them. Post-processing uses this to label urate separately from calcium and soft tissue. On a single-energy scan urate is less dense than calcium and cannot be reliably told apart from other soft-tissue densities, and beam hardening is a source of false positives, not the basis of the method.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "Dual-energy CT of the feet in a man being evaluated for gout shows small green-coded urate foci in the nail beds and along thickened skin of the toes, with no deposits around joints or tendons. What is the best interpretation?",
+      "options": ["Artifact to be excluded from analysis", "Subungual tophi", "Cutaneous gout", "Calcium pyrophosphate deposits", "Contrast extravasation"],
+      "answer": 0,
+      "explain": "The nail beds and thickened skin are the most common sites of false-positive urate coding on DECT, and an experienced reader should exclude them before reporting or measuring deposit volume. Other false positives come from beam hardening, image noise, advanced osteoarthritis and vascular calcification. Isolated nail-bed and skin signal without joint or tendon deposits should not be called tophi.",
+      "ref": "s3"
+    },
+    {
+      "kind": "management",
+      "stem": "A 55-year-old man with tophaceous gout in both hands starts a new urate-lowering drug. His rheumatologist wants an objective measure of whether his total urate crystal burden is falling. Which imaging test is best suited?",
+      "options": ["Dual-energy CT with volume quantification", "Grayscale and Doppler ultrasound", "Hand radiographs", "Contrast-enhanced MRI", "Bone scintigraphy"],
+      "answer": 0,
+      "explain": "DECT is the only imaging method that reliably and objectively measures the volume of urate deposits, including those in places ultrasound cannot reach, so it is used to follow disease and judge treatment response. Ultrasound is widely available and good for tophi, synovitis and the double contour sign but cannot measure total burden. Remember that very small deposits under about 2 mm, very early disease and effective urate-lowering therapy can all produce false-negative DECT.",
+      "ref": "s3"
+    }
+  ]
+}

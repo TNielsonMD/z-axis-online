@@ -1,0 +1,140 @@
+{
+ "slot": "PL04",
+ "questions": [
+  {
+   "id": "PHY02-002",
+   "kind": "concept",
+   "topic": "Detectors",
+   "stem": "A gamma camera with a 9.5 mm sodium iodide crystal works well for Tc-99m but would be a poor detector for 511 keV annihilation photons. Why?",
+   "options": [
+    "The crystal stops most 140 keV photons, largely by photoelectric absorption, but only about a quarter of 511 keV photons",
+    "At 511 keV, pair production dominates in sodium iodide, so most of the energy escapes",
+    "511 keV photons interact in sodium iodide mainly by coherent scattering",
+    "511 keV photons are absorbed in the collimator before reaching the crystal"
+   ],
+   "answer": 0,
+   "explain": "At 140 keV most interactions in NaI are photoelectric (about 78% of μ), so a 9.5 mm crystal captures most photons in a clean photopeak. At 511 keV attenuation is much lower and mostly Compton, so only about a quarter of the photons are stopped; PET uses denser BGO or LSO. Pair production needs photons above 1.022 MeV, so it plays no part at 511 keV, and coherent scatter is negligible at these energies.",
+   "ref": "s2-3-4-detectors"
+  },
+  {
+   "id": "PHY02-017",
+   "kind": "calculation",
+   "topic": "Attenuation",
+   "stem": "A narrow monoenergetic beam passes through a material with a linear attenuation coefficient of 0.35 cm⁻¹. What thickness reduces the beam to one-eighth of its initial intensity?",
+   "options": [
+    "5.9 cm",
+    "2.0 cm",
+    "6.6 cm",
+    "1.0 cm"
+   ],
+   "answer": 0,
+   "explain": "HVL = 0.693/μ = 0.693/0.35 ≈ 1.98 cm. One-eighth is three HVLs, about 5.9 cm. 2.0 cm is one HVL and 6.6 cm is the tenth-value layer (2.303/μ).",
+   "ref": "s2-3-1"
+  },
+  {
+   "id": "PHY02-018",
+   "kind": "pitfall",
+   "topic": "Mass attenuation",
+   "stem": "For 60 keV photons, how do ice and liquid water compare?",
+   "options": [
+    "Same linear attenuation coefficient, different mass attenuation coefficient",
+    "Both coefficients are identical because the material is the same",
+    "Ice has a higher mass attenuation coefficient because it is solid",
+    "Same mass attenuation coefficient, different linear attenuation coefficient"
+   ],
+   "answer": 3,
+   "explain": "μ/ρ depends only on composition and photon energy, so ice and water share it. μ = (μ/ρ) × ρ, and ice is less dense than liquid water, so its linear coefficient per centimetre is lower. The state of matter does not change the mass coefficient.",
+   "ref": "s2-3-1"
+  },
+  {
+   "id": "PHY02-019",
+   "kind": "calculation",
+   "topic": "Half-value layer",
+   "stem": "A physicist measures a first HVL of 3.0 mm Al and a second HVL of 4.2 mm Al for a radiographic beam. What is the homogeneity coefficient, and what does it show?",
+   "options": [
+    "1.40; the beam is monoenergetic",
+    "0.71; the beam hardens as it is filtered",
+    "0.71; the beam is monoenergetic",
+    "1.40; the beam softens as it is filtered"
+   ],
+   "answer": 1,
+   "explain": "Homogeneity coefficient = HVL₁/HVL₂ = 3.0/4.2 ≈ 0.71. A value below 1 means the second HVL is thicker because the first layer removed the softest photons: a polyenergetic beam that hardens. A monoenergetic beam has a coefficient of exactly 1.",
+   "ref": "s2-3-3"
+  },
+  {
+   "id": "PHY02-020",
+   "kind": "calculation",
+   "topic": "Half-value layer",
+   "stem": "During an 80 kV fluoroscopic study of a pregnant patient, the soft-tissue HVL is taken as 3 cm. The embryo lies 9 cm below the entrance skin surface. Roughly what fraction of the entrance dose does it receive from the primary beam?",
+   "options": [
+    "33%",
+    "50%",
+    "12.5%",
+    "25%"
+   ],
+   "answer": 2,
+   "explain": "9 cm is three HVLs of 3 cm, so the fraction is (1/2)³ = 12.5%. 33% wrongly divides the HVL by the depth, and 25% would apply to two HVLs (for example 8 cm with a 4 cm HVL).",
+   "ref": "s2-3-3-dose"
+  },
+  {
+   "id": "PHY02-021",
+   "kind": "concept",
+   "topic": "Effective energy",
+   "stem": "An 80 kV x-ray beam has the same first HVL in aluminium as a beam of 37 keV photons. The value 37 keV is the beam's:",
+   "options": [
+    "Characteristic x-ray energy",
+    "Maximum photon energy",
+    "Effective energy",
+    "Mean photon energy"
+   ],
+   "answer": 2,
+   "explain": "Effective energy is defined as the energy of monoenergetic photons with the same HVL. The maximum energy is 80 keV (set by the kV), tungsten characteristic lines are at 59 and 67 keV, and the mean energy of this beam is a little higher, about 41 keV.",
+   "ref": "s2-3-3-effective"
+  },
+  {
+   "id": "PHY02-022",
+   "kind": "scenario",
+   "topic": "Beam hardening",
+   "stem": "A head CT shows dark bands between the petrous bones. On a multienergy scanner, which reconstruction would most reduce this artifact?",
+   "options": [
+    "A high-energy virtual monoenergetic image of about 100 keV or more",
+    "A 40 keV virtual monoenergetic image",
+    "An iodine map",
+    "A narrower window width on the standard image"
+   ],
+   "answer": 0,
+   "explain": "The bands are beam-hardening artifacts: rays through two dense bones are hardened, so reconstruction underestimates attenuation between them. High-energy virtual monoenergetic images reduce beam hardening and metal streaks. Low-energy images increase contrast but also noise and artifacts, and windowing does not remove the error.",
+   "ref": "s2-3-3-hardening"
+  },
+  {
+   "id": "PHY02-023",
+   "kind": "scenario",
+   "topic": "Contrast agents",
+   "stem": "A dual-energy CT pulmonary angiogram has poor arterial opacification because of a mistimed bolus. Which reconstruction is most likely to rescue it, and why?",
+   "options": [
+    "A 150 keV virtual monoenergetic image, because iodine attenuates more at high energy",
+    "A virtual noncontrast image, because it removes iodine",
+    "A 70 keV image, because it matches a 120 kV scan",
+    "A 40–50 keV virtual monoenergetic image, because energies near iodine's K-edge increase its attenuation"
+   ],
+   "answer": 3,
+   "explain": "As the virtual energy approaches iodine's 33.2 keV K-edge, photoelectric absorption by iodine rises steeply, so opacified vessels brighten several-fold, at the cost of more noise. High-energy images reduce iodine contrast, a virtual noncontrast image removes it, and a 70 keV image only resembles the standard scan.",
+   "ref": "s2-3-4-contrast"
+  },
+  {
+   "id": "PHY02-024",
+   "kind": "calculation",
+   "topic": "Shielding",
+   "stem": "The narrow-beam HVL of lead is about 0.26 mm at 140 keV and about 3.9 mm at 511 keV. Approximately what fraction of 511 keV photons passes through 1 cm of lead (narrow beam)?",
+   "options": [
+    "Less than 0.1%",
+    "About 17%",
+    "About 50%",
+    "About 2%"
+   ],
+   "answer": 1,
+   "explain": "1 cm is 10/3.9 ≈ 2.6 HVLs, so the transmission is (1/2)^2.6 ≈ 0.17, about 17%. The same centimetre is about 38 HVLs at 140 keV, so it stops essentially all Tc-99m photons. This is why PET shielding must be so much thicker.",
+   "ref": "s2-3-4-shielding"
+  }
+ ]
+}

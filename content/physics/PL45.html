@@ -1,0 +1,93 @@
+<!--title: Fluoroscopy image quality and artifacts-->
+<section><h2 id="s10-3">What limits the live image</h2>
+<p>Lessons 40 and 41 built the fluoroscopy chain and Lessons 42–44 ran it. This lesson covers what limits the live image and what its artifacts look like. The exam's favorites are resolution on an image intensifier against a flat panel, pulse width against pulse rate, and which artifact belongs to which detector.</p>
+
+<h3 id="s10-3-1">Image quality</h3>
+<p>Fluoroscopy trades image quality for dose harder than any other x-ray modality. One frame uses only tens of nanogray at the receptor, roughly a hundredth of a radiograph, so each frame is noisy and your eye blends several frames over time. The automatic exposure rate control (AERC, Lesson 40) sets most of the quality by holding the receptor air kerma per frame near a target.</p>
+
+<h4 id="s10-3-1-1">Low-contrast resolution</h4>
+<p>Low-contrast resolution is the ability to see a faint object, such as a thin barium coating or a dilute vessel, against its background. It depends on <strong>subject contrast</strong> and <strong>noise</strong>. Iodine absorbs most strongly just above its K-edge at 33.2 keV, so a lower kV and less copper filtration raise iodine contrast, at the cost of more patient dose. Scatter lowers contrast, which is why adults get a grid and tight collimation.</p>
+<p>The contrast-to-noise ratio (CNR) rises with the square root of the receptor dose, so quadrupling the dose per frame only doubles the CNR. In an image-intensifier (II) system, veiling glare and the narrow dynamic range of the II and television chain also hide faint detail next to bright lung or air. Flat-panel detectors (FPDs) have a far wider dynamic range and no glare.</p>
+
+<h4 id="s10-3-1-2">Spatial resolution</h4>
+<p>The two detectors behave differently here, and that difference is the question. In an II, the output phosphor resolves 5 lp/mm or more, but the television chain limits what the viewer sees. When you select a smaller field, the same raster lines cover less anatomy, so <strong>electronic magnification improves resolution in an II</strong>.</p>
+<p>A flat panel samples on a fixed grid, so its limit is the Nyquist frequency, 1/(2 × pitch). That is 2.5 lp/mm for 200 µm elements and about 3.2 lp/mm for 154 µm elements, and typical panels measure 2.5–3.2 lp/mm with the bar pattern at 45°. Large fields are usually read with 2 × 2 <strong>binning</strong>, which combines four elements into one pixel to cut the data rate. Each pixel of a 200 µm panel is then 400 µm wide, so binning halves the limiting resolution to 1.25 lp/mm, although it also lowers the noise per pixel.</p>
+<p>Among the fields that are not binned, magnifying only shows the same pixels larger on the monitor, so the resolution does not change. Focal spot blur and geometric magnification add to the detector limit on either system, exactly as they do in radiography (Lesson 33).</p>
+<p class="callout"><strong>What they ask.</strong> A smaller field improves resolution on an II. On a flat panel, resolution is set by the element pitch, with a Nyquist limit of 1/(2 × pitch). Binning 2 × 2 halves it, and among non-binned fields it does not change with field size.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> With a 40 cm II field, a 525-line television system shows about 0.5–0.8 lp/mm and a 1023-line system about 1.0–1.5 lp/mm. At a 12 cm field these rise to roughly 1.8–2.5 and 3.5–4.5 lp/mm.</p>
+
+<h4 id="s10-3-1-3">Temporal resolution</h4>
+<p>Temporal resolution has two parts, and they are set by different controls. The <strong>frame rate</strong> sets how often motion is sampled: every 33 ms at 30 frames/s, but only every 133 ms at 7.5 pulses/s, where fast motion looks jerky. The <strong>exposure time per frame</strong> sets how far an object smears within one image. In continuous fluoroscopy the beam never stops, and each frame integrates the whole frame period. In pulsed fluoroscopy each frame is a pulse of a few milliseconds (<a class="xref" href="#x-phy21-d1">Figure 45.1</a>).</p>
+<p>Blur equals speed × exposure time. A guidewire tip moving at 20 cm/s smears about 6.7 mm in a 33 ms continuous frame but only 1.6 mm in an 8 ms pulse. Anything that mixes old frames into the current one also lowers temporal resolution and leaves a trailing ghost behind a moving catheter. The usual causes are phosphor lag in old camera tubes and recursive filtering (Lesson 43).</p>
+
+<figure class="fig" id="x-phy21-d1"><img src="/physics/img/PHY21-d1.svg" width="820" height="440" alt="Timing diagram comparing continuous fluoroscopy at 30 frames per second with pulsed fluoroscopy at 15 and 7.5 pulses per second, each pulse 8 milliseconds long"><figcaption><b class="cap-label">Figure 45.1.</b> <span class="cap-p"><strong>Pulse rate and pulse width are separate controls.</strong> The width of each pulse sets the motion blur within a frame. The pulse rate sets how smoothly motion is sampled and, if the dose per pulse stays the same, the dose rate.</span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Pulse width sets motion blur, and pulse rate sets temporal sampling and dose rate. In a blur calculation, multiply the speed by the exposure time of one pulse, not by the interval between pulses.</p>
+
+<h4 id="s10-3-1-4">Noise</h4>
+<p>Fluoroscopy is quantum-noise limited. A pixel that receives N photons has relative noise 1/√N, so the AERC's target dose per frame sets the mottle. The low, normal and high dose settings change that target, and the return is poor: doubling the dose per frame lowers noise by only about 30% (1/√2), and it takes four times the dose to halve it. Averaging n frames lowers random noise by about √n.</p>
+<p>A small field looks noisier at the same detector dose because each noise grain is enlarged on the monitor, which is why systems raise the dose in magnification modes. Electronic noise comes on top. Analog II and video chains add it before digitization. Flat panels add their own, which is small at radiographic doses but significant at the tiny dose per fluoroscopic frame behind thick anatomy.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Whatever records or displays the image can degrade it. Analog videotape recorders stored fluoroscopy below live resolution and are obsolete, although the 2018 curriculum still names them, so you have now studied the VCR for a board exam. The weak links today are monitors, video converters on older mobile C-arms, lossy compression of stored loops, and saved fluoroscopy frames, which are noisier than true acquisitions.</p>
+
+<h3 id="s10-3-2">Artifacts</h3>
+<p>Every artifact here belongs to the II chain, to the flat panel, or to both. Sorting them that way answers most of the questions (<a class="xref" href="#x-phy21-t1">Table 45.1</a>).</p>
+
+<h4 id="s10-3-2-1">Image-intensifier artifacts</h4>
+<p>An II projects a flat x-ray pattern onto a <strong>curved input phosphor</strong> and then focuses electrons onto a flat output phosphor. <strong>Pincushion distortion</strong> is the result of that curve. It stretches the periphery so that straight lines bow outward, and it is worst in the largest field (<a class="xref" href="#x-phy21-p1">Figure 45.2</a>). <strong>S distortion</strong> bends lines into an S because external magnetic fields, such as the Earth's or a nearby MR scanner's, deflect the electrons. It changes as the C-arm rotates, is largest at the edge and in the largest field, and is reduced by mu-metal shielding. <strong>Vignetting</strong> makes the center brighter than the edge.</p>
+
+<figure class="fig" id="x-phy21-p1"><img src="/api/img?k=phys/PHY21-p1.webp" width="1000" height="452" alt="Two images of the same uniform wire mesh: on the left the image intensifier view shows curved grid lines and a bright center; on the right the flat-panel view shows straight lines and uniform brightness"><figcaption><b class="cap-label">Figure 45.2.</b> <span class="cap-p"><strong>Distortion and vignetting belong to the II.</strong> A uniform wire mesh on an image intensifier (left) shows lines curving toward the edge and a bright center. The flat panel (right) keeps the lines straight and the background even. Quality-control distortion tests use this kind of mesh. <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 7.</span></span></figcaption></figure>
+
+<p><strong>Veiling glare</strong> is light, electrons and x-rays scattered inside the II and its optics, and it washes bright areas into dark ones. Unattenuated beam through lung or past the edge of the body saturates the narrow-range II and camera and hides nearby structures (<a class="xref" href="#x-phy21-p2">Figure 45.3</a>). Collimation and wedge filters help. Drifting focus voltages cause <strong>defocusing</strong>.</p>
+
+<figure class="fig" id="x-phy21-p2"><img src="/api/img?k=phys/PHY21-p2.webp" width="1000" height="701" alt="Two left coronary angiograms: the image intensifier image has washed-out bright lung and reduced vessel contrast; the flat-panel image shows crisper vessels and more even brightness"><figcaption><b class="cap-label">Figure 45.3.</b> <span class="cap-p"><strong>Veiling glare and saturation.</strong> On the II and television system (left), the bright lung saturates and glare lowers the contrast of nearby vessels. The flat panel with a display look-up table (right) handles the same range of intensities with much less glare. <span class="cap-src">Source: Nickoloff EL, RadioGraphics 2011, Figure 10.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Pincushion and S distortion both bend straight lines, and both are worst at the edge of the largest field. S distortion is magnetic, so it changes when the C-arm rotates. Pincushion distortion comes from the curved input phosphor and does not.</p>
+
+<h4 id="s10-3-2-2">Flat-panel artifacts</h4>
+<p>A flat panel has straight rows of elements on a flat plate, so it has no distortion, vignetting or glare. Its artifacts come from the array and its calibration. Every panel has <strong>dead pixels</strong>, rows or columns, which are filled in by interpolating from their neighbors. Clusters or new defects show up as dots or lines, especially on subtracted images.</p>
+<p>Out-of-date <strong>gain and offset (flat-field) calibration</strong> leaves bands, tile seams or blotches that stay fixed on the screen while the patient moves. A fixed pattern like that comes from the detector, and the fix is to recalibrate it. Panels also drift with <strong>temperature</strong>, are damaged by mechanical shock, and may show <strong>image retention (ghosting)</strong> after a bright exposure.</p>
+
+<h4 id="s10-3-2-3">Artifacts on both systems</h4>
+<p><strong>Lag</strong> is the persistence of earlier images, from phosphor afterglow or recursive filtering, and it appears as a comet tail behind a moving catheter or bolus. When the filter is the cause, a lighter filter setting shortens the tail, and you accept more noise in exchange. <strong>Motion blur</strong> follows long pulses or continuous mode.</p>
+<p><strong>AERC errors</strong> are common. If the sensing area sits over lung or the edge of the field, the output drops and the anatomy of interest is dark and noisy. A metal implant in the sensing area drives the output up. In DSA, motion between the mask and the contrast frames causes <strong>misregistration</strong> (Lesson 42).</p>
+
+<figure class="tbl" id="x-phy21-t1"><figcaption><b class="cap-label">Table 45.1.</b> <span class="cap-title">Fluoroscopy artifacts by detector type</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Artifact</th><th>Detector</th><th>Cause</th><th>Appearance</th></tr></thead>
+<tbody>
+<tr><td>Pincushion distortion</td><td>II</td><td>Curved input phosphor</td><td>Lines bow outward at the edge</td></tr>
+<tr><td>S distortion</td><td>II</td><td>Magnetic fields deflect electrons</td><td>S-shaped lines; vary with gantry angle</td></tr>
+<tr><td>Vignetting</td><td>II</td><td>Fewer electrons reach the output edge</td><td>Bright center, dark periphery</td></tr>
+<tr><td>Veiling glare</td><td>II</td><td>Internal scatter, narrow dynamic range</td><td>Bright regions wash out</td></tr>
+<tr><td>Dead pixels</td><td>FPD</td><td>Defective elements</td><td>Dots or lines after interpolation</td></tr>
+<tr><td>Flat-field errors</td><td>FPD</td><td>Stale gain or offset calibration</td><td>Fixed bands or blotches</td></tr>
+<tr><td>Lag</td><td>Both</td><td>Afterglow, recursive filtering</td><td>Comet tail behind moving objects</td></tr>
+</tbody></table></div>
+</figure>
+</section>
+
+<section><h2 id="s10-4">Safety, and who may operate</h2>
+<p>Fluoroscopically guided procedures can injure skin, and they keep the operator standing beside the patient, who is the main source of scatter. Lessons 46 and 47 cover how dose is reported, limited and kept down. The first question is who is allowed to step on the pedal.</p>
+
+<h3 id="s10-4-1">Operator credentialing and training</h3>
+<p>Many fluoroscopy users are not radiologists, and there is no single national credential. NCRP Report 168 recommends radiation-safety training for everyone who operates a fluoroscope. The ACR–AAPM technical standard says each facility should have a policy for granting fluoroscopy privileges to every physician who performs or supervises fluoroscopy, and AAPM Report 124 gives a model credentialing program. Some states go further: California requires non-radiologist physicians to hold a state fluoroscopy permit obtained by examination. Training should cover how each mode affects dose, the displayed dose metrics, the thresholds for skin injury and staff protection.</p>
+</section>
+
+<section><h2 id="pl45-key">If you remember nothing else</h2>
+<ul>
+<li>Fluoroscopy is quantum-noise limited: doubling the dose per frame lowers noise by only about 30%, and it takes four times the dose to halve it.</li>
+<li>A smaller field improves resolution on an image intensifier, whereas flat-panel resolution is set by the element pitch (Nyquist 1/(2 × pitch)) and is halved by 2 × 2 binning.</li>
+<li>Pulse width sets motion blur (blur = speed × exposure time), and pulse rate sets temporal sampling and dose rate.</li>
+<li>Pincushion distortion, S distortion, vignetting and veiling glare are image-intensifier artifacts, and only S distortion changes as the C-arm rotates.</li>
+<li>Dead pixels and flat-field errors are flat-panel artifacts, and a pattern that stays fixed on the screen while the patient moves calls for gain and offset recalibration.</li>
+<li>Lag from phosphor afterglow or recursive filtering leaves a comet tail on either system, and a lighter filter shortens it at the cost of more noise.</li>
+<li>There is no single national fluoroscopy credential, so each facility should have its own policy for granting privileges.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl45-refs">Sources</h2>
+<ol>
+<li>Nickoloff EL. AAPM/RSNA physics tutorial for residents: physics of flat-panel fluoroscopy systems. Survey of modern fluoroscopy imaging: flat-panel detectors versus image intensifiers and more. RadioGraphics 2011;31(2):591–602. doi:10.1148/rg.312105185</li>
+<li>National Council on Radiation Protection and Measurements. NCRP Report No. 168, Radiation dose management for fluoroscopically-guided interventional medical procedures. Bethesda, MD: NCRP, 2010.</li>
+<li>American College of Radiology, American Association of Physicists in Medicine. ACR–AAPM Technical Standard for Management of the Use of Radiation in Fluoroscopic Procedures (revised 2023). https://www.acr.org/-/media/ACR/Files/Practice-Parameters/MgmtFluoroProc.pdf</li>
+<li>American Association of Physicists in Medicine. AAPM Report No. 124: A guide for establishing a credentialing and privileging program for users of fluoroscopic equipment in healthcare organizations. 2012. https://www.aapm.org/pubs/reports/detail.asp?docid=115</li>
+<li>California Department of Public Health, Radiologic Health Branch. Licentiate fluoroscopy supervisor and operator permits. https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/RHB-Certification/licentiates.aspx</li>
+</ol></section>

@@ -1,0 +1,221 @@
+{
+  "slot": "RS05",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "The parents of a 2-year-old ask why the radiologist is so careful about CT dose in their child compared with an adult. Which explanation is most accurate?",
+      "options": [
+        "Higher cell turnover plus a longer remaining life span",
+        "Lower water content of pediatric tissues",
+        "A thicker body that absorbs more of the beam",
+        "A shorter latency of radiation-induced cancer in adults",
+        "A smaller proportion of radiosensitive bone marrow"
+      ],
+      "answer": 0,
+      "explain": "Rapidly dividing tissues are more vulnerable to radiation damage, and young children have high mitotic activity throughout the body. Radiation-induced cancers appear only after a latency of years to decades, and children have many decades left to live for that to happen. Pediatric tissues actually have higher water content, and infants have hematopoietic marrow spread throughout the skeleton, including the extremities.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "An outside hospital scanned a 1-year-old using its adult abdominal CT protocol with unchanged mAs. Compared with an adult scanned with the same settings, how do the child's organ doses compare?",
+      "options": [
+        "Higher, because the thinner body gives less self-shielding",
+        "Lower, because the scan length is shorter",
+        "Equal, because mAs alone determines organ dose",
+        "Lower, because pediatric tissues attenuate less",
+        "Equal, because CTDIvol is the same for both"
+      ],
+      "answer": 0,
+      "explain": "At the same mAs, a child's organs get a higher dose than an adult's because the thinner body lets more of the beam reach them (less self-shielding). That is why mAs must be reduced for children; dose and risk fall in proportion to mAs. CTDIvol is measured in a standard phantom and does not account for the patient's smaller size, so it underestimates the dose to a small child.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A pediatric radiologist notes that a typical head CT gives the brain a higher organ dose than any organ receives from an abdominal CT, yet the estimated lifetime cancer mortality risk in a child is higher after the abdominal CT. What is the best explanation?",
+      "options": [
+        "Abdominal organs are more susceptible to radiation-induced cancer than the brain",
+        "Abdominal CT is performed at a higher tube voltage",
+        "Radiation-induced brain tumors have no latency period",
+        "Head CT is collimated more tightly than abdominal CT",
+        "The skull absorbs most of the dose before it reaches the brain"
+      ],
+      "answer": 0,
+      "explain": "Risk depends on both organ dose and the organ's sensitivity to radiation-induced cancer. The digestive organs (stomach, colon, liver) are much more radiosensitive than the brain, so abdominal CT carries the higher lifetime risk even though the head CT dose is higher. For both examinations the risk is highest in infants and falls steeply with age.",
+      "ref": "s10"
+    },
+    {
+      "kind": "management",
+      "stem": "A 7-year-old boy has 18 hours of periumbilical pain migrating to the right lower quadrant, with low-grade fever. What is the most appropriate first imaging examination?",
+      "options": [
+        "Graded-compression ultrasound",
+        "Contrast-enhanced CT of the abdomen and pelvis",
+        "Abdominal radiograph series",
+        "Non-contrast CT of the abdomen",
+        "Fluoroscopic contrast enema"
+      ],
+      "answer": 0,
+      "explain": "Justification is the first step in pediatric radiation protection: whenever possible, use a modality without ionizing radiation, and ultrasound answers most pediatric abdominal questions, including appendicitis. CT should be reserved for cases where ultrasound (or MRI) cannot answer the question. A skilled sonographer who resolves the question rather than raising new ones is one of the best forms of dose reduction.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "An AP pelvis radiograph is obtained in a young girl with hip pain. The uniformly dense, sharply marginated object over the pelvis was placed on purpose before the exposure. Which organs is it intended to protect?",
+      "image": { "src": "3132617/Dtsch_Arztebl_Int-108-0407_002.webp", "crop": [0, 0, 1, 0.447], "alt": "AP radiograph of the pelvis and hips in a child" },
+      "options": [
+        "Ovaries",
+        "Urinary bladder",
+        "Sacral bone marrow",
+        "Uterus",
+        "Rectum"
+      ],
+      "answer": 0,
+      "explain": "This is a lead ovarian (gonadal) shield. Because the ovaries lie within the true pelvis, a female shield has to sit over the pelvic inlet, where it can easily miss the ovaries or hide anatomy, unlike a testicular shield, which lies outside the field. Here the hips and acetabula remain clear. Current US guidance (AAPM 2019, endorsed by the ACR) no longer recommends routine gonadal shielding, because misplaced shields obscure anatomy and can make automatic exposure control increase the dose. Tight collimation is the dependable tool.",
+      "ref": "s19"
+    },
+    {
+      "kind": "image-next",
+      "stem": "This AP pelvis radiograph of a child was obtained on a modern storage-phosphor (computed radiography) system. Which change in technique can roughly halve the entrance surface dose without degrading diagnostic quality?",
+      "image": { "src": "3132617/Dtsch_Arztebl_Int-108-0407_002.webp", "crop": [0, 0.465, 1, 1], "alt": "AP radiograph of the pelvis and proximal femurs in a child" },
+      "options": [
+        "Add 1 mm aluminum plus 0.2 mm copper filtration",
+        "Use the adult 12:1 antiscatter grid",
+        "Switch to an older-generation storage plate",
+        "Lower the kVp and raise the mAs",
+        "Use a single-phase, low-frequency generator"
+      ],
+      "answer": 0,
+      "explain": "Extra filtration, particularly copper, removes the low-energy photons that are absorbed in the skin and add dose without reaching the detector. With modern digital detectors, 1 mm Al plus 0.2 mm Cu can halve the surface dose with no loss of diagnostic quality. The other choices all increase dose: older plates need more exposure, grids multiply dose, and low-frequency generators produce more useless soft radiation.",
+      "ref": "s18"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 3-year-old needs an abdominal radiograph. His trunk is well under 15 cm thick, and the table in the room has a fixed adult 12:1 antiscatter grid. Which technique is most appropriate?",
+      "options": [
+        "Remove the grid and image directly on the detector",
+        "Keep the grid and increase the mAs",
+        "Keep the grid and raise the kVp to 125",
+        "Replace it with a higher-ratio grid",
+        "Keep the grid and lengthen the exposure time"
+      ],
+      "answer": 0,
+      "explain": "Small children produce little scatter, so a grid barely improves the image while greatly increasing the dose: an adult grid needs about four to five times the exposure, and even a pediatric grid roughly doubles it. Thin body parts in young children should be imaged without a grid, with the patient directly on the detector. With very short exposures, a moving grid may also show up on the image.",
+      "ref": "s21"
+    },
+    {
+      "kind": "concept",
+      "stem": "A technologist trained in adult imaging prepares to take a PA chest radiograph of a 6-month-old. The pediatric radiologist asks for an AP projection instead. What is the dose-related reason?",
+      "options": [
+        "More hematopoietic marrow lies dorsally, in the spine, ribs and scapulae",
+        "An AP projection reduces magnification of the heart",
+        "An AP projection reduces dose to the breast buds",
+        "An AP projection is needed to use an antiscatter grid",
+        "An AP projection reduces dose to the thyroid"
+      ],
+      "answer": 0,
+      "explain": "In infants a large share of the radiosensitive hematopoietic marrow is in the dorsal skeleton (vertebrae, ribs, scapulae), so placing it on the exit side in an AP projection lowers marrow dose. PA reduces cardiac magnification and is preferred in adults partly to spare the breasts, but those considerations are outweighed in infants. Infants are also easier to immobilize supine.",
+      "ref": "s20"
+    },
+    {
+      "kind": "management",
+      "stem": "A 2-year-old cannot stay still for a radiograph, and the immobilization device does not work for this view. Who should preferably hold the child during the exposure?",
+      "options": [
+        "A parent or caregiver who is not pregnant",
+        "The radiologic technologist performing the study",
+        "The pediatric nurse assigned to the department",
+        "The radiology resident on call",
+        "Any staff member who wears a dosimeter"
+      ],
+      "answer": 0,
+      "explain": "Immobilization devices come first, and no one should routinely hold children. When holding is unavoidable, a parent or caregiver (not pregnant, wearing protective apparel and kept out of the primary beam) should do it, rather than radiology staff who would otherwise be exposed again and again. Staff hold the child only when no suitable caregiver is available.",
+      "ref": "s20"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A spot fluoroscopic image from a contrast study in a premature infant is shown. Which change would most reduce both the infant's dose and the scattered radiation?",
+      "image": { "src": "3132617/Dtsch_Arztebl_Int-108-0407_003.webp", "crop": [0, 0, 0.488, 0.705], "alt": "Fluoroscopic image of a neonate" },
+      "options": [
+        "Collimate tightly to the region of interest",
+        "Insert an antiscatter grid",
+        "Switch from pulsed to continuous fluoroscopy",
+        "Increase the patient-to-detector distance",
+        "Use electronic magnification mode"
+      ],
+      "answer": 0,
+      "explain": "The exposed field includes the whole infant, the limbs and a large area of the table around the body. Tight collimation reduces both the irradiated volume and the scatter that degrades the image and reaches staff. Wide fields raise dose even when no extra organ is in the beam, because of the extra scatter. The other options all increase dose: a grid, continuous fluoroscopy, a larger gap between patient and detector (which raises the required output), and magnification.",
+      "ref": "s19"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A pediatric fluoroscopy room with an over-table x-ray tube is being set up, using a toy as a stand-in patient. What does the crosshair projected onto the toy represent?",
+      "image": { "src": "3132617/Dtsch_Arztebl_Int-108-0407_003.webp", "crop": [0.497, 0, 1, 1], "alt": "Photograph of a fluoroscopy room with a toy on the examination table" },
+      "options": [
+        "Light-field localizer showing the center of the x-ray field",
+        "Laser marking the automatic exposure control chamber",
+        "Alignment line for the antiscatter grid",
+        "Infrared beam for patient motion detection",
+        "Display of the dose-area product"
+      ],
+      "answer": 0,
+      "explain": "Over-table units allow the field to be centered and collimated with the light localizer before any radiation is used, so little or no fluoroscopy is needed for positioning. This is a key requirement for pediatric fluoroscopy equipment, along with pulsed fluoroscopy, a removable grid and last image hold. With under-table tubes the field cannot be set this way, and positioning costs extra fluoroscopy time.",
+      "ref": "s23"
+    },
+    {
+      "kind": "physics",
+      "stem": "During a voiding cystourethrogram in an infant, the radiologist wants to review the most recent frame and adjust collimation without further exposure. Which equipment feature allows this?",
+      "options": [
+        "Last image hold",
+        "Continuous fluoroscopy mode",
+        "Electronic magnification",
+        "High-dose-rate fluoroscopy",
+        "Fixed antiscatter grid"
+      ],
+      "answer": 0,
+      "explain": "Last image hold keeps the final fluoroscopic frame on the monitor after the pedal is released, so anatomy can be reviewed and collimation planned without more beam-on time. Together with grid-controlled pulsed fluoroscopy and a removable grid, it is an essential dose-saving feature for pediatric fluoroscopy. Magnification and high-dose-rate modes increase patient dose.",
+      "ref": "s23"
+    },
+    {
+      "kind": "physics",
+      "stem": "A department is writing pediatric body CT protocols at 120 kV. How should the tube current-time product (mAs) be chosen?",
+      "options": [
+        "Scaled to body weight and body region",
+        "Same as the adult protocol for that region",
+        "Increased, because pediatric tissues contain more water",
+        "Based on age alone, regardless of size",
+        "Left at the manufacturer's default setting"
+      ],
+      "answer": 0,
+      "explain": "Because children are smaller, much lower mAs gives adequate image quality, and mAs should be scaled to weight and region (for example, mAs = (weight in kg + 5) x f, with a factor of about 1 for chest, 1.5 for abdomen and higher for head). Size matters more than age, because children of the same age vary widely in size. Using adult settings is the classic cause of excessive pediatric CT dose.",
+      "ref": "s24"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 4-year-old with indwelling lines needs a chest CT. The localizer radiograph is shown. Which step most directly lowers the dose-length product (DLP) without changing the CTDIvol?",
+      "image": { "src": "3132617/Dtsch_Arztebl_Int-108-0407_004.webp", "crop": [0, 0, 0.49, 0.93], "alt": "CT localizer radiograph of a child" },
+      "options": [
+        "Limit the scan range to the anatomy needed",
+        "Increase the tube voltage to 140 kV",
+        "Use the adult chest protocol",
+        "Scan the full length of the localizer",
+        "Add a delayed contrast phase"
+      ],
+      "answer": 0,
+      "explain": "DLP is CTDIvol multiplied by scan length, so restricting the range to the anatomy needed lowers DLP while CTDIvol, the dose per unit length, stays the same. In short pediatric scans, overranging at each end of a helical acquisition is a relatively large share of the exposure, so scan length matters even more. Raising kV or using adult settings increases CTDIvol, and an extra phase multiplies the total dose.",
+      "ref": "s24"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "For a pediatric head CT, the scan planes are angled on the lateral localizer as shown. Which radiosensitive structure is this angulation mainly meant to keep out of the primary beam?",
+      "image": { "src": "3132617/Dtsch_Arztebl_Int-108-0407_004.webp", "crop": [0.515, 0, 1, 0.93], "alt": "Lateral CT localizer of a child's head with planned scan lines" },
+      "options": [
+        "Lens of the eye",
+        "Thyroid gland",
+        "Pituitary gland",
+        "Parotid glands",
+        "Calvarial bone marrow"
+      ],
+      "answer": 0,
+      "explain": "Angling the scan parallel to the skull base keeps the orbits, and therefore the radiosensitive lenses, out of the primary beam while still covering the brain. Organ-based dose modulation, which lowers tube output over the front of the head, is another way to spare the lens. The thyroid lies below the scan range in either case, and the pituitary and calvarium are inside it.",
+      "ref": "s24"
+    }
+  ]
+}

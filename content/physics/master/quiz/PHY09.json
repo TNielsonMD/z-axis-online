@@ -1,0 +1,365 @@
+{
+  "slot": "PHY09",
+  "questions": [
+    {
+      "id": "PHY09-001",
+      "kind": "calculation",
+      "topic": "Radiation weighting factors",
+      "stem": "After an inhalation accident, a worker's lung receives an absorbed dose of 4 mGy from alpha particles and 1 mGy from gamma rays. What is the equivalent dose to the lung?",
+      "options": [
+        "5 mSv",
+        "24 mSv",
+        "81 mSv",
+        "100 mSv"
+      ],
+      "answer": 2,
+      "explain": "Equivalent dose sums wR × D for each radiation: 20 × 4 mGy + 1 × 1 mGy = 81 mSv. 5 mSv ignores weighting, 24 mSv applies the factor of 20 to the gamma dose instead of the alpha dose, and 100 mSv applies it to both.",
+      "ref": "s6-1-2-1"
+    },
+    {
+      "id": "PHY09-002",
+      "kind": "calculation",
+      "topic": "Effective dose",
+      "stem": "In a hypothetical exposure, the breasts receive 20 mGy and the thyroid 10 mGy; all other organ doses are negligible. Using ICRP 103 tissue weighting factors, what is the effective dose?",
+      "options": [
+        "2.8 mSv",
+        "30 mSv",
+        "1.4 mSv",
+        "3.6 mSv"
+      ],
+      "answer": 0,
+      "explain": "E = 0.12 × 20 + 0.04 × 10 = 2.4 + 0.4 = 2.8 mSv. 30 mSv adds organ doses without weighting. 1.4 mSv uses the old ICRP 60 breast factor (0.05), and 3.6 mSv wrongly gives the thyroid a factor of 0.12.",
+      "ref": "s6-1-3"
+    },
+    {
+      "id": "PHY09-003",
+      "kind": "concept",
+      "topic": "RBE and LET",
+      "stem": "Why does relative biological effectiveness fall for radiations with LET well above about 100 keV/μm?",
+      "options": [
+        "Their oxygen enhancement ratio rises steeply",
+        "Each track deposits more energy than is needed to kill the cell it crosses",
+        "Indirect action through free radicals becomes dominant",
+        "Cells repair dense clustered damage more efficiently"
+      ],
+      "answer": 1,
+      "explain": "Beyond about 100 keV/μm the ionizations are closer together than needed to break both DNA strands, so energy is wasted on cells already killed (overkill) and less is available to kill others. OER falls, not rises, with LET; high-LET damage is mostly direct, and clustered damage is harder, not easier, to repair.",
+      "ref": "s6-1-2"
+    },
+    {
+      "id": "PHY09-004",
+      "kind": "pitfall",
+      "topic": "Tissue reactions use absorbed dose",
+      "stem": "After a long embolization, the peak skin dose is estimated at 4 Gy. A resident multiplies by the skin tissue weighting factor (0.01), gets 40 mSv, and concludes that no skin reaction can occur. What is wrong with this reasoning?",
+      "options": [
+        "The skin weighting factor in ICRP 103 is 0.12, not 0.01",
+        "Effective dose must be computed with the NRC quality factor",
+        "Peak skin dose overestimates true skin dose by a factor of ten",
+        "Tissue reactions are judged on the absorbed dose to that tissue, and 4 Gy exceeds the erythema and epilation thresholds"
+      ],
+      "answer": 3,
+      "explain": "Weighting factors are built for stochastic risk across the body; a tissue reaction depends on the absorbed dose to the tissue itself. A 4 Gy skin dose is above the thresholds for transient erythema (≈2 Gy) and temporary epilation (≈3 Gy). The skin wT really is 0.01, and quality factors do not change the conclusion.",
+      "ref": "s6-1-2-1"
+    },
+    {
+      "id": "PHY09-005",
+      "kind": "concept",
+      "topic": "Direct and indirect action",
+      "stem": "Which statement best describes how diagnostic x-rays damage DNA?",
+      "options": [
+        "Most damage is direct ionization of the DNA molecule",
+        "Direct and indirect action contribute equally, and oxygen has no influence",
+        "About two-thirds of the damage is indirect, through hydroxyl radicals formed from water",
+        "Damage occurs only when the photon itself is absorbed in DNA"
+      ],
+      "answer": 2,
+      "explain": "Low-LET radiation mostly ionizes water; the hydroxyl radical diffuses to DNA and accounts for about two-thirds of the damage, and oxygen fixes the resulting DNA radicals. Direct action dominates only for high-LET radiation. Photons act through the secondary electrons they produce, not by being absorbed in DNA.",
+      "ref": "s6-2-1"
+    },
+    {
+      "id": "PHY09-006",
+      "kind": "scenario",
+      "topic": "Oxygen effect",
+      "stem": "A tumor contains hypoxic regions that responded poorly to x-ray therapy. What would be expected if it were treated instead with very densely ionizing particles (about 150 keV/μm)?",
+      "options": [
+        "Hypoxic cells would become even more resistant",
+        "The oxygen effect would largely disappear, with OER close to 1",
+        "Radical scavengers would protect the tumor more effectively",
+        "The survival curve would gain a broader shoulder"
+      ],
+      "answer": 1,
+      "explain": "OER is about 3 for x-rays but falls to about 1 near 150 keV/μm, because densely ionizing radiation damages DNA mainly by direct action that oxygen does not need to fix. High-LET survival curves lose their shoulder, and scavengers protect little against direct damage.",
+      "ref": "s6-1-2"
+    },
+    {
+      "id": "PHY09-007",
+      "kind": "concept",
+      "topic": "DNA repair",
+      "stem": "Which DNA double-strand break repair pathway is accurate because it uses the sister chromatid as a template, and is therefore available only in late S and G2?",
+      "options": [
+        "Homologous recombination",
+        "Non-homologous end joining",
+        "Base excision repair",
+        "Single-strand break repair"
+      ],
+      "answer": 0,
+      "explain": "Homologous recombination copies the undamaged sister chromatid, so it is accurate but needs replicated DNA (late S, G2). Non-homologous end joining works throughout the cycle but can lose sequence. Base excision and single-strand break repair handle lesions on one strand.",
+      "ref": "s6-2-2"
+    },
+    {
+      "id": "PHY09-008",
+      "kind": "scenario",
+      "topic": "Biodosimetry",
+      "stem": "A worker is found near an unshielded industrial source and may have received a large whole-body dose. Which laboratory method is the reference standard for reconstructing the dose?",
+      "options": [
+        "Serum amylase",
+        "Electron spin resonance of hair",
+        "Hemoglobin concentration at 24 hours",
+        "Counting dicentric chromosomes in cultured blood lymphocytes"
+      ],
+      "answer": 3,
+      "explain": "Misrepaired double-strand breaks produce dicentric chromosomes, and their frequency in cultured lymphocytes is the reference biodosimeter, though it takes days in a specialized laboratory. Hemoglobin changes slowly because red cells live long, and the other tests are not standard dose estimators.",
+      "ref": "s6-2-2"
+    },
+    {
+      "id": "PHY09-009",
+      "kind": "concept",
+      "topic": "Law of Bergonié and Tribondeau",
+      "stem": "Which cell type is highly radiosensitive even though it does not divide, an exception to the law of Bergonié and Tribondeau?",
+      "options": [
+        "Intestinal crypt cell",
+        "Spermatogonium",
+        "Epidermal basal cell",
+        "Small lymphocyte"
+      ],
+      "answer": 3,
+      "explain": "Small lymphocytes are non-dividing and differentiated yet are the most radiosensitive cells, dying by apoptosis within hours. Crypt cells, spermatogonia and basal cells are sensitive because they divide actively, so they obey the law.",
+      "ref": "s6-3-1"
+    },
+    {
+      "id": "PHY09-010",
+      "kind": "concept",
+      "topic": "Cell cycle",
+      "stem": "In which phase of the cell cycle are mammalian cells most resistant to x-rays?",
+      "options": [
+        "Mitosis",
+        "Early G2",
+        "Late S",
+        "The G1/S boundary in a short-G1 cell"
+      ],
+      "answer": 2,
+      "explain": "Cells are most resistant in late S, when homologous recombination is available. They are most sensitive in mitosis and G2. Early G1 can be resistant only when G1 is long.",
+      "ref": "s6-3-3"
+    },
+    {
+      "id": "PHY09-011",
+      "kind": "calculation",
+      "topic": "Cell survival",
+      "stem": "On the straight portion of a low-LET survival curve with D₀ = 1.3 Gy, an additional 2.6 Gy is given. By about what factor does the surviving fraction change?",
+      "options": [
+        "It falls to about 14% of its previous value",
+        "It falls to about 37% of its previous value",
+        "It falls to about 50% of its previous value",
+        "It falls to about 74% of its previous value"
+      ],
+      "answer": 0,
+      "explain": "Each D₀ on the exponential part reduces survival to 37% (e⁻¹). 2.6 Gy is two D₀, so survival falls to 0.37² ≈ 0.14. 37% is one D₀; 50% and 74% treat the curve as linear or misuse D₀.",
+      "ref": "s6-3-4"
+    },
+    {
+      "id": "PHY09-012",
+      "kind": "concept",
+      "topic": "Fractionation",
+      "stem": "Ten gray given as five 2 Gy fractions a day apart kills far fewer cells than 10 Gy given at once. What is the main reason?",
+      "options": [
+        "Fractionation raises the LET of the radiation",
+        "Oxygen is removed from tissue between fractions",
+        "Sublethal damage is repaired between fractions, so the survival-curve shoulder is repeated",
+        "Cells accumulate in mitosis between fractions"
+      ],
+      "answer": 2,
+      "explain": "Sublethal damage repair between fractions restores the shoulder each time, so the total kill is much smaller. Fractionation does not change LET, and reoxygenation would, if anything, make cells more sensitive. Survivors tend to move out of resistant phases, not pile up in mitosis.",
+      "ref": "s6-3-4"
+    },
+    {
+      "id": "PHY09-013",
+      "kind": "scenario",
+      "topic": "Timing of tissue reactions",
+      "stem": "Two patients receive peak skin doses of 4 Gy and 8 Gy to the scalp. In both, hair loss begins about 3 weeks later. Why is the onset similar despite the twofold dose difference?",
+      "options": [
+        "Hair follicles repair all damage within 3 weeks",
+        "The time to onset is set mainly by the turnover of the hierarchical tissue, not by the dose",
+        "Both doses are below the threshold for epilation",
+        "The scalp is a parallel organ with a volume effect"
+      ],
+      "answer": 1,
+      "explain": "In hierarchical tissues radiation sterilizes stem cells while mature cells live out their normal lifespan, so damage shows when they are not replaced, at a time set by turnover. Dose changes the severity and permanence (8 Gy exceeds the ≈7 Gy permanent epilation threshold), not the timing. Both doses exceed the ≈3 Gy temporary epilation threshold.",
+      "ref": "s6-4-1"
+    },
+    {
+      "id": "PHY09-014",
+      "kind": "scenario",
+      "topic": "Whole-body versus partial-body exposure",
+      "stem": "An interventional patient recovers fully from a 5 Gy peak skin dose to one field on the back, while a worker with a 5 Gy acute whole-body dose is at serious risk of death. What best explains the difference?",
+      "options": [
+        "The fluoroscopic x-rays have a lower RBE than the worker's gamma rays",
+        "Peak skin dose is always overestimated",
+        "The worker's dose was high LET",
+        "Partial exposure spares most of the marrow and gut, which repopulate the damaged regions"
+      ],
+      "answer": 3,
+      "explain": "A whole-body dose of 5 Gy exceeds the untreated LD50/60 because it hits all marrow and gut at once; with a localized field, unirradiated marrow and gut remain to restore function. X-rays and gamma rays are both low LET with an RBE of about 1, and nothing suggests the worker's dose was high LET or that the skin dose was overestimated.",
+      "ref": "s6-4-2"
+    },
+    {
+      "id": "PHY09-015",
+      "kind": "calculation",
+      "topic": "Age dependence of breast risk",
+      "stem": "Using an EPA estimate of 454 excess breast cancers per 10,000 women per gray of breast dose for exposure at age 20, what is the estimated excess risk for a 20-year-old whose breasts receive 20 mGy?",
+      "options": [
+        "About 1 in 110",
+        "About 1 in 1,100",
+        "About 1 in 11,000",
+        "About 1 in 22,000"
+      ],
+      "answer": 1,
+      "explain": "Risk = 454 × 0.02 Gy ÷ 10,000 ≈ 9 per 10,000, about 1 in 1,100. The other options come from misplacing a decimal in the dose (20 mGy = 0.02 Gy) or in the denominator.",
+      "ref": "s6-4-3"
+    },
+    {
+      "id": "PHY09-016",
+      "kind": "scenario",
+      "topic": "Age and sex",
+      "stem": "The same chest CT protocol, giving similar organ doses, is performed on four patients. Who has the highest estimated lifetime cancer risk from it?",
+      "options": [
+        "A 45-year-old woman",
+        "A 15-year-old boy",
+        "A 15-year-old girl",
+        "A 70-year-old man"
+      ],
+      "answer": 2,
+      "explain": "Risk per unit dose is highest in the young and is higher in females at every age, largely from breast, lung and thyroid. The 15-year-old girl therefore ranks highest; the 70-year-old man has the lowest risk.",
+      "ref": "s6-4-3"
+    },
+    {
+      "id": "PHY09-017",
+      "kind": "scenario",
+      "topic": "Neurovascular syndrome",
+      "stem": "After a criticality accident, a worker vomits within minutes and within hours becomes confused and hypotensive. What is the most likely whole-body dose and outcome?",
+      "options": [
+        "Above about 50 Gy; death within about 3 days despite treatment",
+        "About 3 Gy; recovery likely with supportive care",
+        "About 8 Gy; death from marrow failure after 1–2 months",
+        "About 1 Gy; mild lymphopenia only"
+      ],
+      "answer": 0,
+      "explain": "Vomiting within minutes followed by neurologic signs and hypotension is the cardiovascular/CNS syndrome, above about 50 Gy, with a latent stage of hours and death within about 3 days. Lower doses produce a later prodrome and a latent period of days to weeks.",
+      "ref": "s6-5-1-4"
+    },
+    {
+      "id": "PHY09-018",
+      "kind": "scenario",
+      "topic": "Hematopoietic syndrome",
+      "stem": "A worker receives an estimated 3 Gy acute whole-body dose. Which course is most likely?",
+      "options": [
+        "Death from gut failure within 2 weeks",
+        "No symptoms and normal blood counts",
+        "Immediate collapse and death within days",
+        "Nausea in the first day, a symptom-free interval of weeks, then infection and bleeding as counts fall; survival improved by supportive care"
+      ],
+      "answer": 3,
+      "explain": "3 Gy causes the hematopoietic syndrome: prodrome within hours to 2 days, latent stage of 1–6 weeks, then infection and hemorrhage. Supportive care raises the LD50/60 from about 3–4 Gy to about 6–7 Gy. Gut and neurovascular syndromes need about 10 and 50 Gy.",
+      "ref": "s6-5-1-2"
+    },
+    {
+      "id": "PHY09-019",
+      "kind": "numbers",
+      "topic": "LD50/60",
+      "stem": "With antibiotics, transfusions and other supportive care, approximately what acute whole-body dose kills half of exposed adults within 60 days?",
+      "options": [
+        "About 1 Gy",
+        "About 6–7 Gy",
+        "About 15 Gy",
+        "About 50 Gy"
+      ],
+      "answer": 1,
+      "explain": "LD50/60 is about 3–4 Gy without treatment and rises to about 6–7 Gy with supportive care (ICRP 118). About 10 Gy kills nearly everyone, and 50 Gy is the neurovascular range.",
+      "ref": "s6-5-1-5"
+    },
+    {
+      "id": "PHY09-020",
+      "kind": "scenario",
+      "topic": "Monitoring after exposure",
+      "stem": "A patient arrives 2 hours after a possible high-dose exposure. Which test, repeated every few hours over the first day, gives the most useful early dose estimate?",
+      "options": [
+        "Serum creatinine",
+        "Platelet count",
+        "Absolute lymphocyte count",
+        "Hemoglobin"
+      ],
+      "answer": 2,
+      "explain": "Lymphocytes are the most sensitive cells and fall within hours at a rate that rises with dose; CDC advises counts every 2–3 hours for the first 8–12 hours. Platelets and hemoglobin fall over days to weeks, and creatinine is not a dose indicator.",
+      "ref": "s6-5-1-6"
+    },
+    {
+      "id": "PHY09-021",
+      "kind": "calculation",
+      "topic": "Fluoroscopic skin dose",
+      "stem": "During a long hepatic embolization, the skin entrance dose rate is 0.05 Gy/min and the beam stays on the same skin site for 70 minutes. What is the most appropriate expectation and action?",
+      "options": [
+        "About 3.5 Gy: transient erythema and temporary hair loss at about 3 weeks are possible; document and arrange follow-up",
+        "About 0.35 Gy: no effect expected and no follow-up needed",
+        "About 3.5 Gy: moist desquamation is likely within days",
+        "About 35 Gy: necrosis is certain and surgery should be planned now"
+      ],
+      "answer": 0,
+      "explain": "0.05 Gy/min × 70 min = 3.5 Gy. That lies in the 2–5 Gy band (transient erythema, temporary epilation with recovery) and exceeds the 3 Gy peak-skin-dose level that triggers follow-up. Moist desquamation needs about 15–18 Gy.",
+      "ref": "s6-5-2"
+    },
+    {
+      "id": "PHY09-022",
+      "kind": "scenario",
+      "topic": "CT perfusion overexposure",
+      "stem": "Three weeks after a CT brain perfusion study, a patient notices a band of hair loss around the head. What is the minimum scalp dose this implies?",
+      "options": [
+        "About 0.1 Gy",
+        "About 0.5 Gy",
+        "About 1 Gy",
+        "About 3 Gy"
+      ],
+      "answer": 3,
+      "explain": "Temporary epilation has a threshold of about 3 Gy and appears at about 3 weeks. A properly performed perfusion study gives far less, which is how the 2009 perfusion overdoses were discovered. 0.5 Gy is the lens threshold, not the epilation threshold.",
+      "ref": "s6-5-2"
+    },
+    {
+      "id": "PHY09-023",
+      "kind": "regulation",
+      "topic": "Lens dose limits",
+      "stem": "An interventional cardiologist's badge data indicate a lens dose of about 40 mSv per year, every year. How does this compare with current limits and recommendations?",
+      "options": [
+        "It exceeds the NRC limit",
+        "It is within the NRC and NCRP values but above the ICRP recommendation of 20 mSv a year averaged over 5 years",
+        "It is within all three sets of values",
+        "It exceeds the NCRP recommendation but not the ICRP one"
+      ],
+      "answer": 1,
+      "explain": "The NRC limit is 150 mSv a year and NCRP recommends 50 mGy a year, so 40 mSv complies with both. ICRP recommends 20 mSv a year averaged over 5 years, so a sustained 40 mSv a year exceeds it.",
+      "ref": "s6-5-3"
+    },
+    {
+      "id": "PHY09-024",
+      "kind": "scenario",
+      "topic": "Testicular effects",
+      "stem": "A 30-year-old man receives an estimated acute testicular dose of 0.5 Gy in an accident. What is the expected effect?",
+      "options": [
+        "A temporary fall in sperm count after some weeks, with recovery over months",
+        "Immediate permanent sterility",
+        "Loss of testosterone production and libido",
+        "No effect, because the threshold is 6 Gy"
+      ],
+      "answer": 0,
+      "explain": "About 0.1–0.15 Gy causes a temporary fall in sperm count; mature sperm are resistant, so the drop follows after weeks, and counts recover over months. Permanent sterility needs about 6 Gy, and Leydig cells are resistant, so hormones are preserved.",
+      "ref": "s6-5-4"
+    }
+  ]
+}

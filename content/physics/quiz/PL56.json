@@ -1,0 +1,110 @@
+{
+ "slot": "PL56",
+ "questions": [
+  {
+   "id": "PHY25-009",
+   "kind": "scenario",
+   "topic": "Frequency and Scatterer Size",
+   "stem": "A sonographer changes from 3 MHz to 9 MHz while scanning the liver. Near-field parenchyma looks brighter, but the deep liver becomes dark. Which explanation accounts for both findings?",
+   "options": [
+    "Backscatter and attenuation both increase with frequency",
+    "Speed of sound in liver rises with frequency",
+    "Impedance of liver tissue rises with frequency",
+    "The longer wavelength reduces specular reflection"
+   ],
+   "answer": 0,
+   "explain": "Tissue backscatter grows with frequency, brightening the near field, but attenuation also rises in proportion to frequency, so the deep echoes fade. Speed and impedance do not depend on frequency, and higher frequency gives a shorter, not longer, wavelength.",
+   "ref": "s12-1-6-2"
+  },
+  {
+   "id": "PHY25-011",
+   "kind": "calculation",
+   "topic": "Interference",
+   "stem": "Two echoes of equal amplitude reach the transducer exactly in phase. Compared with either echo alone, the combined intensity is",
+   "options": [
+    "Unchanged",
+    "2 times higher (+3 dB)",
+    "4 times higher (+6 dB)",
+    "Zero (complete cancellation)"
+   ],
+   "answer": 2,
+   "explain": "In phase, the pressures add, doubling the amplitude. Intensity is proportional to amplitude squared, so it rises fourfold, which is +6 dB. Cancellation happens only when the echoes are half a cycle out of phase.",
+   "ref": "s12-1-6-4"
+  },
+  {
+   "id": "PHY25-020",
+   "kind": "scenario",
+   "topic": "Echogenicity",
+   "stem": "In diffuse hepatic steatosis the liver is brighter than the right renal cortex at the same depth, and the deep liver and diaphragm are poorly seen. Which pair of changes explains this?",
+   "options": [
+    "Lower backscatter and lower attenuation",
+    "Higher backscatter and higher attenuation",
+    "Higher speed of sound and lower attenuation",
+    "Lower impedance and higher speed of sound"
+   ],
+   "answer": 1,
+   "explain": "Lipid droplets add scatterers, so backscatter rises and the liver becomes hyperechoic to the kidney; they also raise attenuation, darkening the far field. Fat lowers, not raises, the liver's speed of sound.",
+   "ref": "s12-1-6-1"
+  },
+  {
+   "id": "PHY25-021",
+   "kind": "calculation",
+   "topic": "Rayleigh Scattering",
+   "stem": "For Doppler of flowing blood, the transmit frequency is raised from 3 to 6 MHz. Ignoring attenuation, by what factor does the intensity scattered by red cells change?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "Red cells are much smaller than the wavelength, so they scatter in the Rayleigh regime, with intensity proportional to f⁴. Doubling frequency gives 2⁴ = 16 times (+12 dB). In practice attenuation also rises, limiting the gain at depth.",
+   "ref": "s12-1-6-3"
+  },
+  {
+   "id": "PHY25-022",
+   "kind": "pitfall",
+   "topic": "Speckle",
+   "stem": "A resident says the fine granular texture of the thyroid shows individual follicles. What is the better explanation of this texture?",
+   "options": [
+    "Specular reflections from each follicle wall",
+    "Electronic noise from the receive amplifiers",
+    "An interference pattern from unresolved scatterers, sized by the resolution cell",
+    "Refraction at the edges of each follicle"
+   ],
+   "answer": 2,
+   "explain": "Speckle arises when echoes from many unresolvable scatterers in each resolution cell interfere with random phases. Its grain size reflects frequency, pulse length and beam width, not the anatomy, and it moves with the tissue rather than being random noise.",
+   "ref": "s12-1-6-5"
+  },
+  {
+   "id": "PHY25-023",
+   "kind": "scenario",
+   "topic": "Attenuation",
+   "stem": "A round anechoic breast lesion has a bright band of tissue deep to it. Which property of the lesion explains the bright band?",
+   "options": [
+    "It attenuates less than the surrounding tissue",
+    "Its impedance is higher than the surrounding tissue",
+    "Sound travels faster in it, so echoes arrive early",
+    "It scatters more strongly than the surrounding tissue"
+   ],
+   "answer": 0,
+   "explain": "Time-gain compensation assumes average soft-tissue attenuation. A low-attenuation structure lets more energy through, so deeper tissue looks too bright: posterior enhancement. A speed difference would shift the apparent depth of the back wall instead.",
+   "ref": "s12-1-6-6"
+  },
+  {
+   "id": "PHY25-024",
+   "kind": "calculation",
+   "topic": "Attenuation Coefficients",
+   "stem": "Using 0.5 dB/cm/MHz, what is the attenuation of the echo from a reflector 8 cm deep imaged at 3 MHz?",
+   "options": [
+    "6 dB",
+    "12 dB",
+    "24 dB",
+    "48 dB"
+   ],
+   "answer": 2,
+   "explain": "The echo travels 16 cm round trip: 0.5 × 3 × 16 = 24 dB, about 1/250 of the intensity. 12 dB counts only the one-way path; 48 dB doubles the coefficient and the path.",
+   "ref": "s12-1-6-7"
+  }
+ ]
+}

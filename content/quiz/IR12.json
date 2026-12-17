@@ -1,0 +1,90 @@
+{
+  "slot": "IR12",
+  "questions": [
+    {
+      "kind": "management",
+      "stem": "A 62-year-old man with an obstructing hypopharyngeal squamous cell carcinoma needs long-term enteral nutrition. The gastroenterologist cannot pass an endoscope beyond the tumor. What is the most appropriate way to provide durable gastric access?",
+      "options": ["Image-guided percutaneous gastrostomy", "Open surgical gastrostomy under general anesthesia", "Long-term nasogastric tube feeding", "Total parenteral nutrition indefinitely", "Repeat endoscopic attempt with a larger endoscope"],
+      "answer": 0,
+      "explain": "Image-guided (fluoroscopic, CT or ultrasound) gastrostomy is indicated when endoscopy fails or cannot be performed, for example with a rigid upper aerodigestive stenosis, a large hiatal hernia or marked obesity, and it has very high success rates. A retrograde transabdominal approach avoids passing anything through the tumor. Open gastrostomy needs general anesthesia and carries higher morbidity, which is why percutaneous methods replaced it.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man with alcohol-related cirrhosis and dysphagia after a stroke is referred for percutaneous gastrostomy. Which finding is an absolute contraindication to the procedure?",
+      "options": ["Gastric varices from portal hypertension", "Small-volume perihepatic ascites", "Prior partial gastrectomy", "Long-term corticosteroid therapy", "Moderate hiatal hernia"],
+      "answer": 0,
+      "explain": "Portal hypertension with gastric varices is an absolute contraindication because puncture through the gastric wall can cause profuse bleeding; the other absolute contraindications are uncorrectable coagulopathy, active peritonitis, mesenteric ischemia and gastrointestinal obstruction (unless the goal is decompression). Ascites, prior partial gastrectomy, hiatal hernia, steroid use and immunosuppression are relative contraindications that call for planning rather than refusal.",
+      "ref": "s3"
+    },
+    {
+      "kind": "physics",
+      "stem": "Before fluoroscopic transabdominal gastrostomy, the stomach is insufflated with air through a nasogastric tube and both frontal and lateral views are obtained. What is the main purpose of these views before the needle is introduced?",
+      "options": ["Exclude interposed transverse colon", "Measure gastric wall thickness", "Confirm nasogastric tube position", "Locate the gastroepiploic artery", "Exclude a pneumothorax"],
+      "answer": 0,
+      "explain": "Insufflation distends the stomach against the anterior abdominal wall, and frontal plus lateral views confirm that no transverse colon (or liver) lies in the needle path, avoiding colon perforation, one of the major complications. Colon interposition is easily missed on a single frontal view, which is why the lateral projection matters.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 74-year-old woman with motor neuron disease undergoes fluoroscopic retrograde gastrostomy after gastric insufflation. What do the arrows indicate?",
+      "image": { "src": "9254706/rb-55-03-0199-g10.webp", "crop": [0, 0, 0.495, 0.49], "alt": "Frontal fluoroscopic image of the upper abdomen during a procedure" },
+      "options": ["Gastropexy T-fasteners", "Surgical clips from prior cholecystectomy", "Retained barium in colonic diverticula", "Embolization coils in the gastroduodenal artery", "Fragments of a nasogastric tube"],
+      "answer": 0,
+      "explain": "Two or more T-fasteners are deployed into the gastric body to anchor the anterior gastric wall to the abdominal wall (gastropexy), and the tract is then punctured between them. Gastropexy keeps the stomach apposed during dilation and tube placement, lowering the risk of leak and intraperitoneal tube placement.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old man has a CT-guided retrograde gastrostomy. Axial unenhanced CT of the upper abdomen at the end of the procedure is shown. What do the arrows indicate?",
+      "image": { "src": "9254706/rb-55-03-0199-g09.webp", "crop": [0.665, 0, 1, 1], "alt": "Axial unenhanced CT of the upper abdomen" },
+      "options": ["Inflated retention balloon within the gastric lumen", "Retention balloon in the peritoneal cavity", "Mushroom tip lodged in the abdominal wall", "T-fasteners in the left lobe of the liver", "Free intraperitoneal fluid at the puncture site"],
+      "answer": 0,
+      "explain": "The balloon gastrostomy tube is inflated with a small volume of dilute contrast and pulled back against the anterior gastric wall; here the balloon sits within the air-filled gastric lumen, confirming correct placement. CT is the problem-solving test whenever intragastric position is in doubt. A balloon outside the gastric air column would indicate malposition into the peritoneum or abdominal wall.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 66-year-old woman with dysphagia after a stroke is having an ultrasound-guided gastrostomy. Before the puncture, saline is infused through a nasogastric tube. What do the arrows outline?",
+      "image": { "src": "9254706/rb-55-03-0199-g12.webp", "crop": [0, 0, 0.495, 1], "alt": "Ultrasound image of the upper abdomen" },
+      "options": ["Fluid-distended gastric lumen", "Transverse colon", "Gallbladder", "Loculated ascites", "Left hepatic lobe cyst"],
+      "answer": 0,
+      "explain": "Saline infused through the nasogastric tube distends the stomach so it appears as a fluid-filled lumen with echogenic debris just beneath the abdominal wall, providing a safe ultrasound target for the needle. Distention of the lumen is essential for every image-guided gastrostomy technique. The colon would contain gas with posterior shadowing, and ascites would not be bounded by a layered gut wall.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "During a fluoroscopic gastrostomy in a 79-year-old man, a catheter and guidewire are introduced percutaneously into the stomach and then advanced as shown. Which technique is being performed?",
+      "image": { "src": "9254706/rb-55-03-0199-g13.webp", "crop": [0.505, 0, 1, 0.49], "alt": "Frontal fluoroscopic image of the lower chest and upper abdomen" },
+      "options": ["Antegrade transoral (pull-type) gastrostomy", "Retrograde transabdominal balloon gastrostomy", "Percutaneous gastrojejunostomy", "Percutaneous cecostomy", "Nasojejunal tube placement"],
+      "answer": 0,
+      "explain": "The guidewire and catheter (arrows, arrowhead) pass from the stomach up the esophagus toward the mouth, the hallmark of the antegrade transoral technique: the wire is brought out of the mouth, tied to a mushroom-tipped tube, and the tube is pulled down through the esophagus until the mushroom sits against the anterior gastric wall. Retrograde transabdominal gastrostomy, in contrast, places a balloon tube directly through the abdominal wall over a wire, usually after T-fastener gastropexy.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 68-year-old woman has just had an uncomplicated fluoroscopic gastrostomy. Contrast injected through the new tube is shown, and she is comfortable with stable vital signs. What is the most appropriate next step?",
+      "image": { "src": "9254706/rb-55-03-0199-g14.webp", "crop": [0.665, 0, 1, 1], "alt": "Frontal fluoroscopic image of the upper abdomen after a procedure" },
+      "options": ["Test the tube with water after a 4–6 hour wait", "Upright chest radiograph to exclude perforation", "Routine contrast-enhanced CT before use", "Withhold all tube use for 7 days", "Upsize to a larger-caliber tube"],
+      "answer": 0,
+      "explain": "Contrast outlining the gastric lumen confirms intragastric position, so routine further imaging is unnecessary; most centers wait 4–6 hours, test the tube with water, and start feeds after review by the nutrition support team. A chest radiograph is unhelpful because free air is expected after puncturing a distended stomach, and CT is reserved for cases where intragastric position is uncertain.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 73-year-old man had a fluoroscopic gastrostomy yesterday. He is afebrile with a soft, mildly tender abdomen at the tube site and normal vital signs, and the tube flushes freely. A chest radiograph obtained for line placement shows a small amount of free subdiaphragmatic air. What is the most appropriate interpretation?",
+      "options": ["Expected finding after gastric puncture", "Gastric perforation requiring surgery", "Colon perforation requiring CT and surgery", "Tube dislodgement into the peritoneum", "Tension pneumoperitoneum needing decompression"],
+      "answer": 0,
+      "explain": "Pneumoperitoneum is a natural consequence of puncturing an insufflated stomach, so free air after gastrostomy is not a reliable sign of perforation and chest radiographs are of no value for excluding it. Management should follow the clinical picture; if there is doubt about the tube's position, unenhanced CT or a contrast injection through the tube is the appropriate test.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A referring physician asks why the radiology team usually places a smaller-caliber tube than the endoscopists do. Which complication is the main drawback of these smaller percutaneous gastrostomy tubes?",
+      "options": ["Tube occlusion", "Colon perforation", "Major hemorrhage", "Peritonitis", "Gastric volvulus"],
+      "answer": 0,
+      "explain": "The chief limitation of purely image-guided gastrostomy is the smaller tube diameter, which makes occlusion more frequent and may require fluoroscopically guided replacement. Occlusion is one of the common minor complications (with peristomal infection, leak and displacement); major complications such as hemorrhage, peritonitis and colon perforation are uncommon (under 2%) and are not related to tube size.",
+      "ref": "s10"
+    }
+  ]
+}

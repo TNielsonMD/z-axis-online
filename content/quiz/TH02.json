@@ -1,0 +1,106 @@
+{
+  "slot": "TH02",
+  "questions": [
+    {
+      "kind": "hotspot",
+      "stem": "A 66-year-old man with no respiratory symptoms is referred after an abnormal preoperative chest radiograph. Click the abnormality.",
+      "image": { "src": "4102604/poljradiol-79-203-g001.webp", "crop": null, "alt": "PA chest radiograph" },
+      "spot": [0.25, 0.55, 0.44, 0.81],
+      "explain": "A rounded opacity projects over the right lower medial chest, corresponding to a posterior lower-lobe lesion; CT confirmed rounded atelectasis in both lower lobes. Most rounded atelectasis is found incidentally on radiographs taken for other reasons in asymptomatic patients. It typically lies in the posterior lower lobes, where it is easily overlooked behind the heart and diaphragm.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 70-year-old former shipyard worker has bilateral posterior subpleural lower-lobe masses. Axial CT in lung window is shown. What does the arrowhead indicate?",
+      "image": { "src": "4102604/poljradiol-79-203-g002.webp", "crop": [0.5, 0, 1, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Comet-tail sign of curving vessels and bronchi", "Spiculated corona radiata", "Feeding vessel sign", "Air crescent sign", "Pleural tail of a peripheral carcinoma"],
+      "answer": 0,
+      "explain": "Vessels and bronchi are pulled and curved as they sweep into the mass, the comet-tail (crab claw) sign, which is characteristic of rounded atelectasis and seen in most cases. A pleural tail of carcinoma is a straight linear band running from a spiculated tumor to the pleura, without the swirling of bronchovascular structures. The feeding vessel sign is a single vessel leading to a metastasis or septic embolus.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 62-year-old man with a prior left pleural effusion has a subpleural left lower-lobe mass. Axial CT in lung window is shown. What does the arrow indicate?",
+      "image": { "src": "4102604/poljradiol-79-203-g003.webp", "crop": [0.5, 0, 1, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Displaced major fissure reflecting lobar volume loss", "Calcified pleural plaque", "Spiculated tumor margin", "Bulging fissure from lobar expansion", "Interlobular septal thickening"],
+      "answer": 0,
+      "explain": "The arrow marks the left major fissure displaced toward the mass, evidence of volume loss in the affected lobe, an expected feature of rounded atelectasis because it is collapsed lung. Peripheral cancer usually leaves lobar volume unchanged, and a bulging fissure indicates an expanded lobe, as with voluminous inflammatory exudate. Volume loss is one of the best clues that a pleural-based mass is atelectasis rather than tumor.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 68-year-old man has an incidental posterior right lower-lobe mass abutting a pleural effusion. Contrast-enhanced axial CT is shown. Which exposure history is most commonly associated with this lesion?",
+      "image": { "src": "4102604/poljradiol-79-203-g004.webp", "crop": [0, 0, 0.5, 1], "alt": "Axial contrast-enhanced chest CT, mediastinal window" },
+      "options": ["Asbestos", "Cigarette smoking", "Avian antigens", "Prior chest radiation", "Organic grain dust"],
+      "answer": 0,
+      "explain": "The subpleural mass with air bronchograms abutting pleural fluid is rounded atelectasis, whose most common cause is occupational mineral dust exposure, especially asbestos. Asbestos causes pleuritis, pleural thickening and fibrosis that fold the adjacent lung; exudative effusions from other causes (tuberculosis, hemothorax, cardiac surgery, dialysis) can do the same. Smoking is a risk factor for the main mimic, lung cancer, not for rounded atelectasis.",
+      "ref": "s2"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 72-year-old asymptomatic man with a remote tuberculous pleural effusion has a posterior lower-lobe opacity that is unchanged over 1 year. Sagittal CT in lung window is shown. What is the most likely diagnosis?",
+      "image": { "src": "4102604/poljradiol-79-203-g005.webp", "crop": [0.537, 0, 1, 1], "alt": "Sagittal chest CT, lung window" },
+      "options": ["Rounded atelectasis", "Peripheral lung carcinoma", "Solitary pulmonary metastasis", "Organizing pneumonia", "Pulmonary hamartoma"],
+      "answer": 0,
+      "explain": "A subpleural posterior lower-lobe mass with bronchovascular structures curving into it and reduced lobar volume, in a patient with prior exudative pleural disease, is typical of rounded atelectasis. Peripheral carcinoma tends to have spiculated or lobulated margins, normal lobar volume and often hilar or mediastinal nodes. Organizing pneumonia usually comes with symptoms and other bilateral consolidation or ground glass.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 64-year-old smoker has a lung nodule found on CT. Axial CT in lung window is shown. What is the most likely diagnosis?",
+      "image": { "src": "4102604/poljradiol-79-203-g007.webp", "crop": [0, 0, 0.49, 1], "alt": "Axial chest CT, lung window" },
+      "options": ["Peripheral lung carcinoma", "Rounded atelectasis", "Calcified granuloma", "Pulmonary hamartoma", "Organizing pneumonia"],
+      "answer": 0,
+      "explain": "The nodule has irregular margins with radiating spicules (corona radiata), the typical appearance of peripheral lung cancer. Rounded atelectasis is pleural-based with adjacent pleural thickening, a comet tail of curving vessels and lobar volume loss, and it is rare in the upper lobes. A granuloma would show benign central, ring-like or diffuse calcification.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A 71-year-old asymptomatic man with past asbestos exposure has a 4-cm subpleural posterior left lower-lobe mass with a comet-tail sign, adjacent pleural thickening and lobar volume loss. There is no lymphadenopathy. What is the next best step?",
+      "options": ["Report rounded atelectasis with no biopsy", "CT-guided transthoracic needle biopsy", "Video-assisted thoracoscopic resection", "Empiric antibiotics and repeat CT", "Bronchoscopy with transbronchial biopsy"],
+      "answer": 0,
+      "explain": "When the typical CT features are present, rounded atelectasis can be diagnosed on imaging alone and cytologic confirmation is not required. Suggesting the diagnosis in the report spares the patient needle biopsy, whose negative result would not exclude cancer anyway, as well as surgery and unnecessary antibiotics. Biopsy or VATS is reserved for lesions that do not meet the criteria.",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 66-year-old heavy smoker has a subpleural lower-lobe mass with some features of rounded atelectasis but irregular margins and an enlarged ipsilateral hilar node. CT-guided needle biopsy shows only fibrosis and collapsed lung. What is the most appropriate next step?",
+      "options": ["Video-assisted thoracoscopic surgical biopsy", "Discharge with no further follow-up", "Chest radiograph in 2 years", "Empiric antibiotic therapy", "MRI of the chest"],
+      "answer": 0,
+      "explain": "A negative needle biopsy is of little value because it may simply have missed tumor cells, so it does not exclude malignancy. For an atypical lesion in a patient at high risk of cancer, VATS is the method of choice, giving a definitive diagnosis with fewer complications than open biopsy. Discharging the patient on the basis of the benign needle result is the classic error.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A subpleural lower-lobe mass is being evaluated on CT. Which additional finding should most strongly raise concern for lung cancer rather than rounded atelectasis?",
+      "options": ["Enlarged hilar or mediastinal lymph nodes", "Vessels curving into the mass", "Thickening of the adjacent pleura", "Reduced volume of the affected lobe", "Broad contact with the pleura"],
+      "answer": 0,
+      "explain": "Lung cancers are commonly accompanied by enlarged hilar or mediastinal nodes, and nodal enlargement should always raise suspicion of malignancy in a presumed rounded atelectasis. The other options are typical features of rounded atelectasis itself: curving vessels (comet tail), adjacent pleural thickening, volume loss and pleural contact. Remember that pleural thickening alone is common in asbestos-exposed patients and is not specific.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "In which location is rounded atelectasis least likely to occur?",
+      "options": ["Left upper lobe", "Posterior right lower lobe", "Posterior left lower lobe", "Right middle lobe", "Lingula"],
+      "answer": 0,
+      "explain": "Rounded atelectasis favors the posterior lower lobes and can also occur in the middle lobe and lingula. It is rare in the right upper lobe and almost never seen in the left upper lobe. An upper-lobe pleural-based mass should therefore not be attributed to rounded atelectasis without strong supporting features.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 5-year-old girl has 3 days of fever and cough. Chest radiography shows a well-defined round opacity in the right lower lobe. What is the most likely diagnosis?",
+      "options": ["Round pneumonia", "Rounded atelectasis", "Pulmonary hamartoma", "Bronchogenic carcinoma", "Granulomatosis with polyangiitis"],
+      "answer": 0,
+      "explain": "Round pneumonia occurs mainly in children, presents with symptoms of infection and resolves after treatment, which separates it from rounded atelectasis. Rounded atelectasis is a disease of adults with prior pleural disease or asbestos exposure and is usually asymptomatic. Both can be round, pleura-related and contain air bronchograms, so the clinical context decides.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "An incidental 2-cm peripheral lung nodule contains areas of fat attenuation and coarse nodular calcifications. What is the most likely diagnosis?",
+      "options": ["Pulmonary hamartoma", "Rounded atelectasis", "Calcified granuloma", "Carcinoid tumor", "Pulmonary metastasis"],
+      "answer": 0,
+      "explain": "Nodular calcification together with fat is characteristic of a hamartoma. A granuloma shows central, ring-like (laminated) or evenly distributed calcification but no fat. A carcinoid enhances intensely and may produce hormone-related symptoms, and rounded atelectasis contains neither fat nor this pattern of calcification.",
+      "ref": "s4"
+    }
+  ]
+}

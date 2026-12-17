@@ -1,0 +1,96 @@
+<!--title: Ultrasound beams: fields, lobes, focusing and steering-->
+<section><h2 id="s12-1-8">The shape of the beam</h2>
+<p>Wavelets from every point on the transducer face interfere, and the result is a beam with a characteristic shape (<a class="xref" href="#x-phy26-d3">Figure 58.1</a>). That shape sets lateral resolution at every depth.</p>
+
+<h3 id="s12-1-8-1">Near and far fields</h3>
+<p>For an unfocused disk of diameter D (radius r), the <strong>near field</strong>, or <strong>Fresnel zone</strong>, runs from the face to a distance N = D<sup>2</sup>/4λ = r<sup>2</sup>/λ. Within it the intensity along the axis varies with sharp peaks and nulls, and the beam slowly narrows to about half the aperture width at N. Beyond N is the <strong>far field</strong>, or <strong>Fraunhofer zone</strong>, where the intensity is smooth and falls steadily and the beam diverges with a half-angle θ given by sin θ = 1.22 λ/D. The exam uses the two surnames because nobody remembers which is which.</p>
+<p>For a 10-mm aperture at 5 MHz (λ = 0.31 mm), N = 100/(4 × 0.31) ≈ 81 mm and sin θ = 1.22 × 0.31/10 ≈ 0.038, a divergence of about 2°. Halve the frequency to 2.5 MHz and N halves to about 41 mm while the divergence doubles. Double the aperture to 20 mm at 5 MHz and N quadruples to about 325 mm.</p>
+<p class="callout"><strong>What they ask.</strong> Near-field length grows with the square of the aperture and in direct proportion to frequency, and far-field divergence falls as either one rises.</p>
+
+<figure class="fig" id="x-phy26-d3"><img src="/physics/img/PHY26-d3.svg" width="880" height="470" alt="Two beam profiles. Top: an unfocused disk of diameter D produces a beam that narrows to about half its width at the near-field length N equals D squared over four lambda, then diverges in the far field at angle theta where sine theta equals 1.22 lambda over D. Bottom: a focused transducer converges to a narrow waist at focal length F within the near field; the focal zone spans the waist, and beyond it the beam diverges faster"><figcaption><b class="cap-label">Figure 58.1.</b> <span class="cap-p"><strong>Beam shape.</strong> (a) An unfocused source narrows to about D/2 at the end of the near field and then spreads. (b) Focusing brings the narrowest point closer and makes it narrower.</span></figcaption></figure>
+
+<h3 id="s12-1-8-2">Focused transducers</h3>
+<p><strong>Focusing</strong> makes the beam converge to a narrow waist, the focus, at focal length F. It can be done with a curved element, an acoustic lens (fixed) or electronic delays across an array (adjustable). The focus must lie inside the natural near field: a source cannot be focused beyond N.</p>
+<p>Two approximate relationships describe the trade-off, and both use the <strong>F-number</strong>, F/D. The beam width at the focus is about λ × F/D, and the focal zone (the depth of focus) is about 7λ(F/D)<sup>2</sup> long. At 5 MHz with a 20-mm aperture focused at 40 mm (F/D = 2), the waist is about 0.6 mm wide and the focal zone about 9 mm long. Focus the same aperture at 80 mm (F/D = 4) and the waist doubles to about 1.2 mm, but the focal zone stretches to about 35 mm. Strong focusing gives the sharpest lateral resolution over the shortest depth range, with faster divergence beyond it. A higher frequency narrows the beam at any F-number.</p>
+<p>Set the transmit focus at the level of the target or slightly below it (<a class="xref" href="#x-phy26-p2">Figure 58.2</a>). This matters for small stones: if the beam is wider than the stone, sound passes around it and the shadow fills in. Several transmit focal zones can be stacked, at a cost in frame rate (Lesson 60).</p>
+
+<figure class="fig" id="x-phy26-p2"><img src="/api/img?k=phys/PHY26-p2.webp" width="1000" height="365" alt="Two longitudinal sonograms of the right kidney with a curved array; in the first the focal-zone marker is at the top of the image and the renal sinus is blurred, in the second the marker spans the kidney and the renal architecture is sharper"><figcaption><b class="cap-label">Figure 58.2.</b> <span class="cap-p"><strong>Where the focus sits matters.</strong> With the focal zone (red bar, right edge) at 0–3 cm (a), the beam is wide at the kidney and the image is blurred. Moving the focal zone to 4–9 cm (b) sharpens it. <span class="cap-src">Source: Yu TT et al, RadioGraphics 2019, online presentation, optimizing focus slide.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> You cannot focus beyond the near field. With the same aperture, a deeper focus has a wider waist and a longer focal zone.</p>
+
+<h3 id="s12-1-8-3">Side and grating lobes</h3>
+<p>Weaker beams also leave the probe at other angles. The scanner assumes that every echo came down the current scan line, so it misplaces theirs (<a class="xref" href="#x-phy26-d4">Figure 58.3</a>).</p>
+<p><strong>Side lobes</strong> surround the main lobe of every transducer, single-element or array. They come from the finite size of the aperture (diffraction at its edges) and from unwanted vibration of the elements, and they typically carry about 1% of the beam energy. A strong reflector just beside the beam, such as bowel gas next to the gallbladder, can return enough side-lobe energy to put faint echoes inside an anechoic structure. The result is pseudosludge, which has a curved margin rather than a layering one (<a class="xref" href="#x-phy26-p3">Figure 58.4</a>).</p>
+<p><strong>Grating lobes</strong> occur only with arrays. Because the elements are evenly spaced, at certain angles the waves from neighboring elements differ in path by exactly one wavelength and add up into an extra beam. For element pitch d, the first grating lobe of an unsteered beam is at sin θ<sub>g</sub> = λ/d. Steering to angle θ<sub>s</sub> moves the lobe in toward the main beam: sin θ<sub>g</sub> = sin θ<sub>s</sub> − λ/d. If d is no more than λ/2, no grating lobe can appear at any steering angle. Grating lobes are usually stronger than side lobes and lie far off axis, so they appear as ghost copies of bright structures (bone, the diaphragm, a needle) in cysts, vessels or the bladder (Lesson 62).</p>
+<p>Consider a cardiac phased array with 0.25-mm pitch. At 3 MHz, λ = 0.51 mm, so d ≈ λ/2 and λ/d ≈ 2. For a lobe to exist, sin θ<sub>g</sub> would have to be below −1, so no grating lobe forms even at 45° of steering. Drive the same probe at 6 MHz (λ = 0.26 mm, λ/d ≈ 1.03) and steer 30°, and sin θ<sub>g</sub> = 0.50 − 1.03 = −0.53, a grating lobe about 32° to the other side. A pitch is only fine enough for a given frequency and steering range.</p>
+
+<figure class="fig" id="x-phy26-d4"><img src="/physics/img/PHY26-d4.svg" width="880" height="460" alt="Plot of relative amplitude in decibels versus angle for an eight-element array with pitch 1.5 wavelengths: a main lobe at 0 degrees, side lobes falling from about minus 13 decibels, and grating lobes at about plus and minus 42 degrees near minus 12 decibels; an apodized curve has lower side lobes and a wider main lobe but unchanged grating lobes"><figcaption><b class="cap-label">Figure 58.3.</b> <span class="cap-p"><strong>Main, side and grating lobes.</strong> The calculated beam pattern of a small array whose pitch (1.5λ) is too coarse. Apodization (green) lowers the side lobes and leaves the grating lobes untouched.</span></figcaption></figure>
+
+<p><strong>Apodization</strong> drives and weights the outer elements less than the central ones, which lowers side lobes at the cost of a slightly wider main lobe. It does nothing to grating lobes, which depend only on pitch and wavelength. A <strong>fine pitch</strong> and subdicing (cutting each element into narrower sub-elements) push grating lobes out of the field. <strong>Tissue harmonic imaging</strong> reduces both, because it builds the image from the second harmonic, which grows with the square of the local pressure, and weak off-axis lobes generate almost none. At the scanner, lower the gain or change the angle and see whether the echoes move. True sludge layers with gravity.</p>
+
+<figure class="fig" id="x-phy26-p3"><img src="/api/img?k=phys/PHY26-p3.webp" width="859" height="476" alt="Left: diagram of a transducer with a central beam and red side lobes, a black reflector in a side lobe displayed as a dotted ghost in the main beam. Right: longitudinal sonogram of a gallbladder with faint artifactual echoes in the lumen near the wall, marked by an arrow"><figcaption><b class="cap-label">Figure 58.4.</b> <span class="cap-p"><strong>Side-lobe mislocation.</strong> Left, a strong reflector (black) in a side lobe is plotted along the main beam (dotted outline). Right, faint echoes in the gallbladder lumen (arrow) arise this way from the bright adjacent wall. <span class="cap-src">Source: Baad M et al, RadioGraphics 2017, Figure 6.</span></span></figcaption></figure>
+
+<p class="callout"><strong>What they ask.</strong> Side lobes occur in every transducer and are reduced by apodization. Grating lobes occur only in arrays, are avoided by a pitch ≤ λ/2 and get worse with coarser pitch, higher frequency and more steering. Harmonic imaging suppresses both.</p>
+</section>
+
+<section><h2 id="s12-1-9">How an array forms the beam</h2>
+<p>The <strong>beamformer</strong> is the electronics, now largely software, that decides when each element fires and how the echoes from all the elements are delayed, weighted and summed. Delays of nanoseconds to microseconds focus, steer and shape the beam (<a class="xref" href="#x-phy26-d5">Figure 58.5</a>).</p>
+
+<figure class="fig" id="x-phy26-d5"><img src="/physics/img/PHY26-d5.svg" width="880" height="470" alt="Four panels of an 11-element array with bars showing each element's firing delay: no delays producing a straight plane wave; a curved delay profile with edges firing first producing converging wavefronts toward a focus; a linear delay ramp producing a tilted plane wave steered to one side; and a ramp plus curve producing a beam steered and focused off axis"><figcaption><b class="cap-label">Figure 58.5.</b> <span class="cap-p"><strong>Delays do the work.</strong> Equal timing sends a plane wave straight ahead (a), a curved profile focuses (b), a linear ramp steers (c), and the sum of the two does both (d). The same delays work on receive.</span></figcaption></figure>
+
+<h3 id="s12-1-9-1">Linear and sector scanning</h3>
+<p><strong>Linear scanning</strong> steps the active group of elements along the array, one line per transmit, so the lines are translated rather than rotated and the delays only focus. <strong>Sector scanning</strong> rotates the lines from a common apex, electronically in a phased array and by geometry in a curvilinear array. Either way the image is built line by line, so line count and depth fix the frame rate (Lesson 60).</p>
+
+<h3 id="s12-1-9-2">Transmit and receive focusing</h3>
+<p><strong>Transmit focusing.</strong> To focus at depth F, the outer elements of the active aperture, which are farther from the focal point, fire first and the central elements last, so that all the wavelets arrive at the focus together. For an element 10 mm off center and a 40-mm focus, the extra path is √(40<sup>2</sup> + 10<sup>2</sup>) − 40 ≈ 1.2 mm, so that element fires about 0.8 µs (1.2 mm ÷ 1.54 mm/µs) before the center. Each transmitted pulse can have only one focal depth, so more transmit zones mean more pulses per line.</p>
+<p><strong>Receive focusing.</strong> Echoes from a point reach the central elements before the outer ones. The beamformer delays each channel to line them up and then sums them (delay-and-sum), so echoes from the focal point add in phase and echoes from elsewhere partly cancel. Echo depth is known from arrival time, so the delays are updated continuously as deeper echoes return. This <strong>dynamic receive focusing</strong> keeps the receive beam focused at every depth with no frame-rate penalty. It is usually paired with a <strong>dynamic receive aperture</strong> that widens with depth to keep the F-number constant, so lateral resolution stays nearly uniform. Parallel receive beamforming forms several receive lines around each transmit to raise the frame rate, which is essential for 3D imaging.</p>
+<p class="callout"><strong>What they ask.</strong> Extra transmit focal zones lower the frame rate, and dynamic receive focusing does not. Both improve lateral resolution, not axial resolution.</p>
+<p><strong>Phase aberration.</strong> All of these delays are computed assuming that sound travels at 1540 m/s. Fat carries sound at about 1450 m/s, so in a patient with a thick fatty wall the wavelets arrive out of step, the focus smears and lateral resolution falls. Many scanners let the user or an automatic algorithm choose a lower assumed speed of sound, which re-sharpens the focus (<a class="xref" href="#x-phy26-p4">Figure 58.6</a>).</p>
+
+<figure class="fig" id="x-phy26-p4"><img src="/api/img?k=phys/PHY26-p4.webp" width="899" height="578" alt="Two phantom images of a diagonal row of point targets; on the left the deepest targets are smeared sideways, on the right with matched speed of sound they appear as small compact dots"><figcaption><b class="cap-label">Figure 58.6.</b> <span class="cap-p"><strong>Focusing depends on the assumed speed of sound.</strong> A phantom with a sound speed of 1450 m/s, imaged at the default 1540 m/s (left), blurs the point targets sideways (arrows). Matching the assumed speed (right) restores the focus. <span class="cap-src">Source: Baad M et al, RadioGraphics 2017, Figure 2.</span></span></figcaption></figure>
+
+<h3 id="s12-1-9-3">Beam steering</h3>
+<p><strong>Steering</strong> uses a linear delay ramp across the aperture. Each element fires a fixed time Δt after its neighbor, which tilts the wavefront so that the beam leaves at angle θ toward the later-firing side: Δt = d sin θ / c. For 0.25-mm pitch and 30° of steering, Δt = (0.25 mm × 0.5)/1.54 mm/µs ≈ 81 ns per element. Adding a focusing curve to the ramp steers and focuses at once.</p>
+<p>Phased arrays steer every line, and linear arrays steer too. The color Doppler box is tilted so that the beam meets flow in a vessel parallel to the skin at a usable angle, spatial compounding combines frames steered to several angles (Lesson 61), and steering toward a biopsy needle makes it brighter. Steering a linear array whose pitch is close to λ invites grating lobes.</p>
+
+<h3 id="s12-1-9-4">Beam shaping</h3>
+<p><strong>Beam shaping</strong> is everything done to make the beam narrow, uniform and clean over the depths that matter, and every tool has a price (<a class="xref" href="#x-phy26-t2">Table 58.1</a>). In the scan plane the system combines transmit focal zones, dynamic receive focusing, a dynamic aperture and apodization. In the elevational plane a 1D probe has only its lens, so slice thickness is fixed and is narrowest only at the lens focus. A standoff pad can bring a superficial lesion into that zone, and a 1.5D or 2D array shapes elevation electronically. Harmonic imaging narrows the beam further, because the harmonic is generated mostly in the high-pressure core of the fundamental beam.</p>
+
+<figure class="tbl" id="x-phy26-t2"><figcaption><b class="cap-label">Table 58.1.</b> <span class="cap-title">What shapes the beam, and what it costs</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Design feature or control</th><th>Effect on the beam</th><th>Cost or limit</th></tr></thead>
+<tbody>
+<tr><td>Higher frequency</td><td>Narrower focus, longer near field, less divergence, shorter pulse</td><td>Less penetration (attenuation rises with frequency)</td></tr>
+<tr><td>Larger aperture</td><td>Longer near field; narrower focus at the same depth</td><td>Bigger footprint; shorter focal zone</td></tr>
+<tr><td>Transmit focus depth</td><td>Narrowest beam where the target is</td><td>Wider beam elsewhere</td></tr>
+<tr><td>Multiple transmit focal zones</td><td>Narrow beam over a longer depth range</td><td>Lower frame rate</td></tr>
+<tr><td>Dynamic receive focus and aperture</td><td>Focused, uniform receive beam at every depth</td><td>None in frame rate; needs many channels</td></tr>
+<tr><td>Apodization</td><td>Lower side lobes</td><td>Slightly wider main lobe</td></tr>
+<tr><td>Element pitch ≤ λ/2</td><td>No grating lobes when steered</td><td>More, smaller elements</td></tr>
+<tr><td>Lens or 1.5D/2D elevation focusing</td><td>Thinner slice; fewer volume-averaged echoes</td><td>Lens focus fixed; multirow arrays cost more</td></tr>
+<tr><td>Tissue harmonic imaging</td><td>Narrower beam, suppressed lobes and near-field clutter</td><td>Less penetration at depth</td></tr>
+</tbody></table></div>
+</figure>
+
+<p class="lowyield"><strong>Low-yield, read once.</strong> Newer scanners store every channel's raw signal and beamform in software. <strong>Ultrafast imaging</strong> sends unfocused plane or diverging waves across the whole field at once, focuses every pixel on receive, reaches thousands of frames per second and underlies 2D shear-wave elastography and sensitive microvascular Doppler.</p>
+</section>
+
+<section><h2 id="pl58-key">If you remember nothing else</h2>
+<ul>
+<li>With N = D<sup>2</sup>/4λ and sin θ = 1.22λ/D, a larger aperture or a higher frequency gives a longer near field and less divergence.</li>
+<li>Focusing only works within the near field; the beam width at the focus is about λ F/D, the focal zone is about 7λ(F/D)<sup>2</sup> long, and the focus belongs at or just below the target.</li>
+<li>Side lobes occur in all transducers and are reduced by apodization; grating lobes occur only in arrays, at sin θ = λ/d for an unsteered beam, and cannot form if the pitch is ≤ λ/2.</li>
+<li>Transmit focusing has one depth per pulse with the outer elements firing first, while receive focusing is dynamic and costs no frame rate.</li>
+<li>The steering delay per element is Δt = d sin θ/c, and the beam tilts toward the later-firing side.</li>
+<li>Beamforming assumes 1540 m/s, so fat (about 1450 m/s) causes phase aberration.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl58-refs">Sources</h2>
+<ol>
+<li>Bushberg JT, Seibert JA, Leidholdt EM Jr, Boone JM. The Essential Physics of Medical Imaging. 3rd ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Chapter 14 (Ultrasound).</li>
+<li>Kremkau FW. Sonography: Principles and Instruments. 9th ed. St Louis: Elsevier; 2015.</li>
+<li>Yu TT, Wnorowski AM, Lane BF, Wong-You-Cheong JJ. Performing a basic US examination: road map for radiology residents. RadioGraphics 2019;39(4):1075–1076 (online presentation). doi:10.1148/rg.2019190008</li>
+<li>Baad M, Lu ZF, Reiser I, Paushter D. Clinical significance of US artifacts. RadioGraphics 2017;37(5):1408–1423. doi:10.1148/rg.2017160175</li>
+<li>Anvari A, Forsberg F, Samir AE. A primer on the physical principles of tissue harmonic imaging. RadioGraphics 2015;35(7):1955–1964. doi:10.1148/rg.2015140338</li>
+<li>Szabo TL. Diagnostic Ultrasound Imaging: Inside Out. 2nd ed. Oxford: Academic Press; 2014.</li>
+<li>Tanter M, Fink M. Ultrafast imaging in biomedical ultrasound. IEEE Trans Ultrason Ferroelectr Freq Control 2014;61(1):102–119. doi:10.1109/TUFFC.2014.2882</li>
+</ol></section>

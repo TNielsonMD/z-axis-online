@@ -1,0 +1,114 @@
+<!--title: Patient dose benchmarks, reportable events and dose limits-->
+<section><h2 id="s7-3">Monitoring patient dose</h2>
+<p>Patients have no dose limits. The dose an image needs depends on the patient's size and the clinical question, and the benefit goes to the person who bears the risk. Patient protection rests on <strong>justification</strong> and <strong>optimization</strong>, and dose monitoring puts numbers on optimization (<a class="xref" href="#x-phy11-t2">Table 24.1</a>).</p>
+<figure class="tbl" id="x-phy11-t2"><figcaption><b class="cap-label">Table 24.1.</b> <span class="cap-title">Benchmarks, triggers and reportable events for patient dose</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Tool</th><th>Threshold</th><th>Consequence</th></tr></thead>
+<tbody>
+<tr><td>Diagnostic reference level (DRL); achievable dose</td><td>75th; 50th percentile of facility median doses</td><td>Facility median above DRL: review protocol</td></tr>
+<tr><td>CT Dose Check notification</td><td>CTDI<sub>vol</sub> per series: adult head 80 mGy, adult torso 50 mGy</td><td>Technologist confirms settings</td></tr>
+<tr><td>CT Dose Check alert</td><td>Accumulated CTDI<sub>vol</sub> 1000 mGy at one location</td><td>Operator justifies; logged</td></tr>
+<tr><td>Fluoroscopy notifications (NCRP 168)</td><td>K<sub>a,r</sub> 3 Gy, then every 1 Gy</td><td>Operator informed</td></tr>
+<tr><td>Substantial radiation dose level (SRDL)</td><td>K<sub>a,r</sub> 5 Gy; peak skin dose 3 Gy; KAP 500 Gy·cm²; 60 min</td><td>Document, inform patient, skin follow-up</td></tr>
+<tr><td>Joint Commission sentinel event</td><td>Permanent tissue injury from fluoroscopy without optimization (legacy: &gt; 15 Gy)</td><td>Root cause analysis and action plan</td></tr>
+<tr><td>NRC medical event</td><td>Administration error plus dose error &gt; 50 mSv effective or &gt; 0.5 Sv organ or skin</td><td>Report to NRC, referring physician, patient</td></tr>
+</tbody></table></div>
+<div class="tbl-foot"><p>K<sub>a,r</sub> = reference air kerma; KAP = kerma-area product.</p></div>
+</figure>
+
+<h3 id="s7-3-1">Diagnostic reference levels and trigger levels</h3>
+<p>A <strong>diagnostic reference level (DRL)</strong> is a benchmark for a standard examination on a standard-sized patient. Each facility in a survey reports its median dose for the examination. The DRL is the 75th percentile of those medians, and the <strong>achievable dose</strong> is the 50th (<a class="xref" href="#x-phy11-d3">Figure 24.1</a>).</p>
+<figure class="fig" id="x-phy11-d3"><img src="/physics/img/PHY11-d3.svg" width="860" height="410" alt="Histogram of facility median CTDIvol values for adult head CT with the achievable dose at the 50th percentile, 57 mGy, the diagnostic reference level at the 75th percentile, 75 mGy, and one facility at 84 mGy marked above the DRL"><figcaption><b class="cap-label">Figure 24.1.</b> <span class="cap-p"><strong>How a DRL is built.</strong> Facilities are counted by their median CTDI<sub>vol</sub> for a standard adult head CT (illustrative distribution, current US values).</span></figcaption></figure>
+<p>Current US DRLs include an adult head CTDI<sub>vol</sub> of 75 mGy (16 cm phantom), an adult abdomen-pelvis of 25 mGy and chest of 21 mGy (32 cm phantom), and 0.15 mGy incident air kerma for an adult PA chest radiograph.</p>
+<p class="callout"><strong>What they ask.</strong> The DRL is the 75th percentile of facility medians and the achievable dose is the 50th. Both are investigation levels for a practice, never limits for a patient: one large patient above the DRL is no error, and a facility median above it prompts a protocol review, not a report.</p>
+<p><strong>Trigger levels</strong> act on single examinations. CT Dose Check has the technologist confirm the settings at its notification values, a CTDI<sub>vol</sub> per series of 80 mGy for an adult head and 50 mGy for an adult torso. Its alert makes the operator justify an accumulated CTDI<sub>vol</sub> of 1000 mGy at one location. That alert sits about halfway to the roughly 2 Gy at which skin erythema can begin. Misused brain perfusion protocols went past that level unnoticed and caused erythema and hair loss.</p>
+<p>In fluoroscopy, NCRP 168 has the operator informed at a reference air kerma (K<sub>a,r</sub>) of 3 Gy and then every 1 Gy. The <strong>substantial radiation dose level (SRDL)</strong> is a K<sub>a,r</sub> of 5 Gy, a peak skin dose of 3 Gy, a kerma-area product of 500 Gy·cm² or 60 minutes. Above the SRDL you document the dose, tell the patient what skin changes to watch for, and arrange follow-up over the following weeks. Exceeding the SRDL is not by itself an NRC medical event or a sentinel event.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> NCRP Report 172 (2012) set the US framework. Registry DLP values are 962 mGy·cm for a non-contrast head and 755 mGy·cm for a contrast abdomen-pelvis. Updated 2025 registry data put adult CT DRLs about 22% lower on average, with head CT almost unchanged.</p>
+
+<h3 id="s7-3-2">Joint Commission sentinel events</h3>
+<p>To The Joint Commission (TJC), a <strong>sentinel event</strong> is a patient safety event causing death, permanent harm or severe temporary harm, and the hospital must complete a root cause analysis and action plan, expected within 45 business days.</p>
+<p>For fluoroscopy the definition changed, and not every question bank has noticed. It used to be a cumulative skin dose above <strong>15 Gy</strong> (1500 rad) to a single field, commonly read as over 6–12 months, injury or not. Since January 2022 it is <strong>harm-based</strong>: permanent tissue injury from fluoroscopy when optimization was not done or practice parameters were not followed. Give the current rule unless you are asked for history. In radiation therapy, treating the wrong patient or site, or giving more than 25% above the planned dose, is a sentinel event.</p>
+
+<h3 id="s7-3-3">NRC medical events</h3>
+<p>The NRC regulates radioactive material, not x-ray machines, so a <strong>medical event</strong> (10 CFR 35.3045) involves only byproduct material. A CT on the wrong patient is a problem, but it is not the NRC's problem. Two conditions must both hold.</p>
+<p>The first is an <strong>administration error</strong>: a dosage off by 20% or more (or outside the prescribed range), or the wrong radiopharmaceutical, route, patient or mode of treatment. The second is a <strong>dose consequence</strong>: a difference from the intended dose above 0.05 Sv (5 rem) effective dose equivalent, 0.5 Sv (50 rem) to an organ or tissue, or 0.5 Sv to the skin.</p>
+<p>Most diagnostic mistakes therefore are not medical events. Giving 1110 MBq of Tc-99m MDP instead of 925 MBq is a 20% error but adds only about 1 mSv, and a bone-scan dosage given to the wrong patient delivers about 5 mSv. The classic exception is radioiodine: 11 MBq (0.3 mCi) of I-131 given in place of I-123 delivers several gray to the thyroid. Therapy errors readily cross the thresholds.</p>
+<p class="callout"><strong>What they ask.</strong> Reporting has three deadlines. Telephone the NRC Operations Center by the next calendar day, send a written report within 15 days, and notify the referring physician and the patient within 24 hours.</p>
+
+<h3 id="s7-3-4">Patient dose tracking</h3>
+<p>Modern x-ray units write a <strong>DICOM Radiation Dose Structured Report (RDSR)</strong>, a machine-readable record of the dose indices of each irradiation, which dose-monitoring software collects, maps to protocols and screens for outliers. Older scanners show only a dose page, which the exam likes to hand you: add the DLPs of the series, never the CTDI<sub>vol</sub> values, and multiply by the coefficient for the body region (<a class="xref" href="#x-phy11-p1">Figure 24.2</a>; Lesson 53).</p>
+<figure class="fig" id="x-phy11-p1"><img src="/api/img?k=phys/PHY11-p1.webp" width="679" height="441" alt="CT console dose report listing scan type, scan range, CTDIvol, DLP and phantom size for an axial monitoring scan and a helical CT pulmonary angiogram, with a total examination DLP of 144.61 mGy·cm"><figcaption><b class="cap-label">Figure 24.2.</b> <span class="cap-p"><strong>The CT dose page.</strong> The bolus-monitoring and helical series of this CT pulmonary angiogram each list CTDI<sub>vol</sub>, DLP and the 32 cm body phantom. The DLPs add (6.57 + 138.04 = 144.61 mGy·cm). With a chest coefficient of 0.014 mSv/(mGy·cm), the effective dose is about 2 mSv. <span class="cap-src">Source: Litmanovich DE et al, RadioGraphics 2014, Figure 1.</span></span></figcaption></figure>
+<p>Tracking serves three purposes. The first is <strong>protocol quality control</strong>: comparing protocol medians with DRLs and catching outliers. The <strong>ACR Dose Index Registry</strong> gives size-adjusted comparisons with other sites and the data behind US DRLs. The second is <strong>deterministic risk</strong>, because skin dose from repeated fluoroscopic procedures to one area does add up and should be tracked. The third is compliance: TJC imaging standards require a retrievable dose index for every CT, a recorded dose metric for fluoroscopy, review of examinations above the protocol's expected range and an annual physicist evaluation of equipment.</p>
+<p>Tracking should <em>not</em> decide whether a patient gets a scan. CTDI<sub>vol</sub> and DLP describe scanner output in a phantom, SSDE corrects for size but is not organ dose, and effective dose is uncertain by about ±40% even for a standard patient, more for a real individual.</p>
+<p class="callout"><strong>What they ask.</strong> The AAPM, ACR and HPS recommend against using a patient's prior or cumulative dose, effective dose included, to decide on the next examination, because past scans do not change the benefit or risk of the next one.</p>
+</section>
+
+<section><h2 id="s7-4">Dose limits</h2>
+<p>Dose limits cap what a regulated practice may give <strong>workers</strong> and <strong>the public</strong>. They exclude background and a person's own medical care, and they never apply to patients. The US legal limits are in NRC 10 CFR Part 20, which Agreement States match or tighten, and states apply the same numbers to x-ray equipment. ICRP and NCRP only recommend (<a class="xref" href="#x-phy11-d4">Figure 24.3</a>, <a class="xref" href="#x-phy11-t3">Table 24.2</a>). The NRC column is the one the exam tests.</p>
+<figure class="fig" id="x-phy11-d4"><img src="/physics/img/PHY11-d4.svg" width="860" height="540" alt="Horizontal bars on a logarithmic dose axis comparing NRC dose limits for adult workers, minors, the embryo or fetus of a declared pregnant worker, people exposed to released patients and the public, with ICRP and NCRP lens values and US background marked"><figcaption><b class="cap-label">Figure 24.3.</b> <span class="cap-p"><strong>US dose limits on one scale.</strong> The worker limit (50 mSv) is 50 times the public limit (1 mSv). The NRC lens limit (150 mSv) is far above the ICRP (20 mSv) and NCRP (50 mGy) recommendations.</span></figcaption></figure>
+<figure class="tbl" id="x-phy11-t3"><figcaption><b class="cap-label">Table 24.2.</b> <span class="cap-title">NRC limits compared with ICRP and NCRP recommendations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Quantity</th><th>NRC (law, 2026)</th><th>ICRP</th><th>NCRP</th></tr></thead>
+<tbody>
+<tr><td>Worker effective dose</td><td>50 mSv (5 rem)/y</td><td>20 mSv/y averaged over 5 y; ≤ 50 in any year</td><td>50 mSv/y; lifetime ≤ 10 mSv × age</td></tr>
+<tr><td>Worker lens</td><td>150 mSv (15 rem)/y</td><td>20 mSv/y averaged over 5 y</td><td>50 mGy/y</td></tr>
+<tr><td>Worker skin and extremities (NRC: also any organ)</td><td>500 mSv (50 rem)/y</td><td>500 mSv/y</td><td>500 mSv/y</td></tr>
+<tr><td>Embryo/fetus of pregnant worker</td><td>5 mSv per pregnancy, once declared</td><td>≈ 1 mSv for rest of pregnancy</td><td>0.5 mSv per month</td></tr>
+<tr><td>Public</td><td>1 mSv/y; 0.02 mSv in any hour</td><td>1 mSv/y</td><td>1 mSv/y</td></tr>
+<tr><td>Carers of radionuclide patients</td><td>5 mSv per release</td><td>5 mSv per episode</td><td>—</td></tr>
+</tbody></table></div>
+</figure>
+
+<h3 id="s7-4-1">Occupational dose limits</h3>
+<p>An adult likely to exceed 10% of a limit (for example 5 mSv effective dose a year) must be monitored, and anyone likely to exceed 1 mSv must be trained.</p>
+<h4 id="s7-4-1-1">Effective dose</h4>
+<p>The NRC limit is a <strong>total effective dose equivalent (TEDE) of 50 mSv (5 rem) a year</strong>. TEDE is the external deep-dose equivalent (at 1 cm depth) plus the committed effective dose equivalent from intakes. NCRP adds a lifetime cap of 10 mSv × age, so a 45-year-old should have no more than 450 mSv in total; the NRC has no lifetime limit. ICRP recommends 20 mSv a year averaged over 5 years, which the NRC has declined to adopt.</p>
+<h4 id="s7-4-1-2">Specific organs</h4>
+<p>Separate limits protect tissues that an effective-dose number would miss. The <strong>lens of the eye</strong> is limited to 150 mSv (15 rem) a year, at 0.3 cm depth. In 2011 ICRP cut its recommendation to 20 mSv a year (averaged over 5 years, at most 50 mSv in one year) because the lens opacity threshold proved to be about 0.5 Gy, not several gray. NCRP recommends 50 mGy. The EU and IAEA adopted 20 mSv, and the NRC has not.</p>
+<p><strong>Skin and extremities</strong> are limited to 500 mSv (50 rem), at 0.007 cm depth, averaged over the most exposed 10 cm², and <strong>any other organ</strong> to 500 mSv. Each limit must be met independently. A collar badge implying 30 mSv to the eyes is legal in the US but above ICRP's recommendation.</p>
+<h4 id="s7-4-1-3">Pregnant workers</h4>
+<p>The fetal limit applies only to a <strong>declared pregnant woman</strong>: one who has told her employer in writing, with the estimated conception date. Declaring is voluntary, can be withdrawn in writing and cannot be required. After declaration, the dose to the embryo/fetus must stay below <strong>5 mSv (0.5 rem) for the whole pregnancy</strong>, without substantial variation above a uniform monthly rate. If the fetal dose is already 4.5 mSv or more at declaration, 0.5 mSv more is allowed. Monitoring is required if more than 1 mSv is likely. NCRP's 0.5 mSv a month and ICRP's about 1 mSv for the rest of the pregnancy are recommendations, not law.</p>
+<p>Fetal dose is estimated from a waist badge under the apron, which overestimates it because the mother's tissue shields the fetus. If a fluoroscopy technologist declares at 8 weeks and her waist badge reads 0.1 mSv a month, 7 more months gives about 0.7 mSv, far below 5 mSv. She can keep doing fluoroscopy with a well-fitting apron and a monthly fetal badge. Rooms shielded to NCRP Report 147 are designed to keep controlled areas below 5 mGy a year, so she needs no special room (Lesson 26).</p>
+<h4 id="s7-4-1-4">Minors</h4>
+<p>Workers under 18 are limited to 10% of the adult limits: 5 mSv effective dose, 15 mSv to the lens and 50 mSv to the skin or an extremity a year.</p>
+
+<h3 id="s7-4-2">Members of the public</h3>
+<h4 id="s7-4-2-1">General public</h4>
+<p>A member of the public is anyone not receiving an occupational dose. The NRC limit is <strong>1 mSv (100 mrem) TEDE a year</strong> from the licensed operation, plus no more than <strong>0.02 mSv (2 mrem) in any one hour</strong> in an unrestricted area. Both must be met, so an area can pass the annual limit and still fail the hourly one. With NRC authorization a licensee may allow up to 5 mSv a year.</p>
+<h4 id="s7-4-2-2">Caregivers</h4>
+<p>Caregivers of radionuclide therapy patients are members of the public but are allowed more, because their help benefits the patient. A patient may be released if no other person is expected to receive more than <strong>5 mSv (0.5 rem)</strong> from them. Written instructions are required when someone could exceed 1 mSv, with breastfeeding guidance if a nursing infant could exceed 1 mSv. Visitors to a hospitalized therapy patient may receive up to 5 mSv if the authorized user approves. Release calculations are in Lesson 28.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Two July 2026 NRC proposals were not final in December 2026, and the exam reflects the current rule. One would remove ALARA from the regulations, allow a planned extension of up to 100 mSv in one year within a 5-year budget (keeping the 50 mSv annual limit), delete the hourly public limit (keeping 1 mSv a year), write into the rule the exemptions that already let hospital caregivers receive up to 20 mSv, and allow up to 50 mSv per treatment course for a consenting, trained caregiver after release. The other would exclude medical events caused by emergent patient conditions or real-time clinical decisions.</p>
+</section>
+
+<section><h2 id="pl24-key">If you remember nothing else</h2>
+<ul>
+<li>Patients have no dose limits, and cumulative effective dose never decides whether an indicated study is done.</li>
+<li>The DRL (75th percentile of facility medians) and the achievable dose (50th) are investigation levels for a practice, not patient limits.</li>
+<li>The SRDL is a K<sub>a,r</sub> of 5 Gy, a peak skin dose of 3 Gy, a KAP of 500 Gy·cm² or 60 min, and the CT Dose Check alert is 1000 mGy.</li>
+<li>The TJC fluoroscopy sentinel event is now harm-based, and 15 Gy is historical.</li>
+<li>An NRC medical event involves byproduct material only and needs an administration error plus a dose error above 50 mSv effective or 0.5 Sv to an organ or the skin.</li>
+<li>The NRC worker limits are 50 mSv effective dose, 150 mSv to the lens and 500 mSv to skin, an extremity or any organ.</li>
+<li>The NRC limits a declared pregnancy to 5 mSv, the public to 1 mSv a year and 0.02 mSv in any hour, and contacts of a released patient to 5 mSv.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl24-refs">Sources</h2>
+<ol>
+<li>American College of Radiology, American Association of Physicists in Medicine, Society for Pediatric Radiology. ACR–AAPM–SPR Practice Parameter for Diagnostic Reference Levels and Achievable Doses in Medical X-ray Imaging (revised 2023). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=16</li>
+<li>American Association of Physicists in Medicine. AAPM recommendations regarding notification and alert values for CT scanners. https://www.aapm.org/pubs/CTprotocols/documents/NotificationsAlertsSlides.pdf</li>
+<li>National Council on Radiation Protection and Measurements. Radiation Dose Management for Fluoroscopically-Guided Interventional Medical Procedures. NCRP Report No. 168. Bethesda, MD: NCRP; 2010. Summarized in AAPM Medical Physics Practice Guideline 12.a, J Appl Clin Med Phys 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC8906204; follow-up: Image Wisely, https://www.imagewisely.org/Imaging-Modalities/Fluoroscopy/High-Dose-Interventional-Procedures</li>
+<li>The Joint Commission. Sentinel Event Policy (SE) chapter, accreditation manuals, Update 1, July 2026. https://digitalassets.jointcommission.org/api/public/content/419ec16a9c9f4198ae703ca97d6893ce</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR Part 35, Medical use of byproduct material: 35.67 (sealed sources), 35.75 (release of individuals), 35.3045 (report of medical events). https://www.ecfr.gov/current/title-10/chapter-I/part-35</li>
+<li>National Council on Radiation Protection and Measurements. Reference Levels and Achievable Doses in Medical and Dental Imaging: Recommendations for the United States. NCRP Report No. 172. Bethesda, MD: NCRP; 2012. See also ICRP Publication 135, Diagnostic Reference Levels in Medical Imaging, 2017.</li>
+<li>Kanal KM, Frush DP, Gingold E, et al. A decade of change in adult CT radiation doses: 2025 U.S. diagnostic reference levels. Radiology 2026;320(1). doi:10.1148/radiol.260322</li>
+<li>Kalra MK, Sodickson AD, Mayo-Smith WW. CT radiation: key concepts for gentle and wise use. RadioGraphics 2015;35(6):1706–1721. doi:10.1148/rg.2015150118</li>
+<li>The Joint Commission. Diagnostic imaging requirements (R3 report, 2015; fluoroscopy elements effective 2019). https://mriquestions.com/uploads/3/4/5/7/34572113/safety_tjc_ahc_diagimagingrpt_mk_20150806__2_.pdf</li>
+<li>U.S. Nuclear Regulatory Commission. Reducing barriers to medical use licensing (proposed rule, 10 CFR Part 35). Federal Register 2026;91:47042. https://www.govinfo.gov/content/pkg/FR-2026-07-27/html/2026-15080.htm</li>
+<li>American College of Radiology. Dose Index Registry. https://www.acr.org/Data-Science-and-Informatics/National-Radiology-Data-Registry/Dose-Index-Registry</li>
+<li>California Department of Public Health. CT dose recording and reporting: questions and answers (Health and Safety Code 115111–115113), 2025. https://www.cdph.ca.gov/Programs/CEH/DRSEM/CDPH%20Document%20Library/RHB/X-ray/IN-CTandTXdoseAndReporting.pdf</li>
+<li>Verdun FR, Bochud F, Gudinchet F, et al. Radiation risk: what you should know to tell your patient. RadioGraphics 2008;28(7):1807–1816. doi:10.1148/rg.287085042</li>
+<li>Litmanovich DE, Tack DM, Shahrzad M, Bankier AA. Dose reduction in cardiothoracic CT: review of currently available methods. RadioGraphics 2014;34(6):1469–1489. doi:10.1148/rg.346140084</li>
+<li>American Association of Physicists in Medicine, American College of Radiology, Health Physics Society. Joint statement on proper use of radiation dose metric tracking for patients undergoing medical imaging exams (2021; current version PS 1-A). https://aapm.org/org/policies/details.asp?id=1533</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR Part 20, Standards for protection against radiation: 20.1201, 20.1207, 20.1208, 20.1301, 20.1502. https://www.ecfr.gov/current/title-10/chapter-I/part-20</li>
+<li>International Commission on Radiological Protection. The 2007 Recommendations of the ICRP. ICRP Publication 103. Ann ICRP 2007;37(2–4); and Statement on Tissue Reactions (Seoul, 2011), https://www.icrp.org/docs/2011%20Seoul.pdf</li>
+<li>National Council on Radiation Protection and Measurements. Limitation of Exposure to Ionizing Radiation. NCRP Report No. 116 (1993); Guidance on Radiation Dose Limits for the Lens of the Eye, NCRP Commentary No. 26 (2016); Management of Exposure to Ionizing Radiation, NCRP Report No. 180 (2018). Bethesda, MD: NCRP.</li>
+<li>U.S. Nuclear Regulatory Commission. Discontinuation of rulemaking activity: options to revise radiation protection regulations and guidance. Federal Register 2016;81:95410. https://www.govinfo.gov/content/pkg/FR-2016-12-28/html/2016-31372.htm</li>
+<li>U.S. Nuclear Regulatory Commission. Reforming and modernizing the NRC's radiation protection framework (proposed rule). Federal Register 2026;91:43456. https://www.federalregister.gov/documents/2026/07/15/2026-14208/reforming-and-modernizing-the-nrcs-radiation-protection-framework</li>
+</ol></section>

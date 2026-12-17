@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" font-weight="bold" fill="#1f2937">The MIRD schema: biology × physics</text>
+
+<!-- torso -->
+<rect x="60" y="60" width="250" height="330" rx="60" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<!-- liver: source -->
+<ellipse cx="150" cy="170" rx="70" ry="42" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="150" y="166" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="bold">Source</text>
+<text x="150" y="182" font-size="13" text-anchor="middle" fill="#1f2937">(liver)</text>
+<!-- beta squiggles inside liver -->
+<g stroke="#2563eb" stroke-width="2" fill="none">
+<polyline points="104,160 110,154 116,162 122,156"/>
+<polyline points="182,190 188,184 194,192 200,186"/>
+<polyline points="108,190 114,196 120,188 126,194"/>
+</g>
+<!-- kidney: target -->
+<ellipse cx="236" cy="290" rx="28" ry="42" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="236" y="286" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="bold">Target</text>
+<text x="236" y="302" font-size="12" text-anchor="middle" fill="#1f2937">(kidney)</text>
+<!-- gamma rays -->
+<g stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4">
+<line x1="186" y1="200" x2="222" y2="246"/>
+<line x1="118" y1="206" x2="90" y2="330"/>
+</g>
+<polygon points="226,252 216,246 225,240" fill="#7c3aed"/>
+<polygon points="88,338 85,326 95,328" fill="#7c3aed"/>
+<!-- annotations -->
+<text x="76" y="94" font-size="13" fill="#2563eb">Electrons: absorbed in source,</text>
+<text x="76" y="110" font-size="13" fill="#2563eb">φ ≈ 1 (self-dose)</text>
+<text x="102" y="368" font-size="13" fill="#7c3aed">γ: φ &lt; 1, some reach</text>
+<text x="102" y="384" font-size="13" fill="#7c3aed">other organs (cross-dose)</text>
+
+<!-- flow chain -->
+<g font-size="13" fill="#1f2937">
+<rect x="380" y="56" width="456" height="50" rx="6" fill="#f9fafb" stroke="#374151" stroke-width="1.5"/>
+<text x="396" y="78" font-weight="bold">Administered activity A<tspan baseline-shift="sub" font-size="12">0</tspan> (MBq)</text>
+<text x="396" y="96">plus uptake fraction f and effective half-life T<tspan baseline-shift="sub" font-size="12">e</tspan></text>
+
+<rect x="380" y="132" width="456" height="62" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="396" y="154" font-weight="bold">Biology: time-integrated activity Ã</text>
+<text x="396" y="172">Ã = f × A<tspan baseline-shift="sub" font-size="12">0</tspan> × 1.44 × T<tspan baseline-shift="sub" font-size="12">e</tspan> (MBq·h)</text>
+<text x="396" y="188">= total number of decays in the source organ</text>
+
+<rect x="380" y="220" width="456" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="396" y="242" font-weight="bold">Physics: S(target ← source), mGy per MBq·h</text>
+<text x="396" y="260">S = Σ Δ<tspan baseline-shift="sub" font-size="12">i</tspan> φ<tspan baseline-shift="sub" font-size="12">i</tspan> ÷ m<tspan baseline-shift="sub" font-size="12">target</tspan>   (energy per decay × absorbed</text>
+<text x="396" y="276">fraction ÷ target mass; from reference phantoms)</text>
+
+<rect x="380" y="308" width="456" height="62" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<text x="396" y="330" font-weight="bold">Absorbed dose to the target (mGy)</text>
+<text x="396" y="348">D = Σ over all source organs of Ã × S</text>
+<text x="396" y="364">(self-dose plus cross-dose)</text>
+</g>
+<g stroke="#374151" stroke-width="2">
+<line x1="608" y1="106" x2="608" y2="124"/>
+<line x1="608" y1="194" x2="608" y2="212"/>
+<line x1="608" y1="282" x2="608" y2="300"/>
+</g>
+<g fill="#374151">
+<polygon points="608,131 602,121 614,121"/>
+<polygon points="608,219 602,209 614,209"/>
+<polygon points="608,307 602,297 614,297"/>
+</g>
+<text x="380" y="408" font-size="13" fill="#1f2937">Example: 0.85 × 370 MBq × 1.44 × 6 h ≈ 2,700 MBq·h; × 0.012 ≈ 33 mGy</text>
+</svg>

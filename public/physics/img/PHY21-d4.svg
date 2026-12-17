@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" width="860" height="640" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="430" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">Scatter around an under-table tube (end-on view, PA beam)</text>
+<path d="M400 199 C597 199 752 259 752 335 C752 469 597 575 400 575 C203 575 48 469 48 335 C48 259 203 199 400 199 Z" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="8 5"/>
+<path d="M400 242 C536 242 642 283 642 335 C642 427 536 500 400 500 C264 500 158 427 158 335 C158 283 264 242 400 242 Z" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 5"/>
+<path d="M400 280 C480 280 543 304 543 335 C543 390 480 432 400 432 C320 432 257 390 257 335 C257 304 320 280 400 280 Z" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="400,505 345,160 455,160" fill="#fef3c7" fill-opacity="0.8" stroke="#d97706" stroke-width="1.5"/>
+<rect x="330" y="146" width="140" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="400" cy="294" rx="150" ry="36" fill="#fee2e2" fill-opacity="0.85" stroke="#dc2626" stroke-width="2"/>
+<rect x="170" y="330" width="460" height="8" fill="#9ca3af" stroke="#374151" stroke-width="1"/>
+<rect x="370" y="505" width="60" height="26" rx="4" fill="#e5e7eb" stroke="#374151" stroke-width="2"/><circle cx="400" cy="505" r="4" fill="#dc2626"/>
+<circle cx="400" cy="331" r="6" fill="#dc2626"/>
+<rect x="622" y="338" width="8" height="150" fill="#374151"/>
+<rect x="628" y="120" width="10" height="150" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="20" y1="600" x2="840" y2="600" stroke="#374151" stroke-width="2"/>
+<circle cx="735" cy="112" r="17" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="716" y="104" width="22" height="7" rx="2" fill="#374151"/>
+<rect x="725" y="130" width="20" height="10" fill="#9ca3af"/>
+<rect x="710" y="140" width="50" height="230" rx="8" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+<line x1="722" y1="370" x2="722" y2="600" stroke="#1f2937" stroke-width="5"/><line x1="748" y1="370" x2="748" y2="600" stroke="#1f2937" stroke-width="5"/>
+<line x1="710" y1="170" x2="640" y2="300" stroke="#1f2937" stroke-width="5"/>
+<g font-size="13" fill="#1f2937">
+<text x="478" y="158">Image receptor</text>
+<line x1="394" y1="334" x2="200" y2="200" stroke="#374151" stroke-width="1"/>
+<rect x="34" y="160" width="250" height="42" fill="#ffffff"/>
+<text x="40" y="176">Beam entrance on the patient's back:</text>
+<text x="40" y="194">the main source of scatter</text>
+<text x="40" y="70" font-weight="bold" font-size="14">Dashed lines: equal scatter air kerma</text>
+<text x="40" y="88">violet (inner) highest, amber (outer) lowest;</text>
+<text x="40" y="106">the lines bulge toward the tube side</text>
+<text x="440" y="528">X-ray tube</text>
+<rect x="500" y="64" width="122" height="58" fill="#ffffff"/><text x="506" y="80">Ceiling-mounted</text><text x="506" y="97">lead-acrylic</text><text x="506" y="114">shield</text><line x1="560" y1="118" x2="628" y2="140" stroke="#374151" stroke-width="1"/>
+<rect x="636" y="452" width="74" height="22" fill="#ffffff"/><text x="640" y="468">Table skirt</text>
+<text x="770" y="100">Lead glasses,</text><text x="770" y="116">thyroid collar,</text><text x="770" y="132">apron</text>
+</g>
+<text x="430" y="624" text-anchor="middle" font-size="14" fill="#1f2937">Rule of thumb: at 1 m from the patient, scatter ≈ 0.1% of the entrance air kerma; at 0.5 m, about 4 times more.</text>
+</svg>

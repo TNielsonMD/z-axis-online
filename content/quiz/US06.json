@@ -1,0 +1,133 @@
+{
+  "slot": "US06",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 15-year-old boy has sudden severe right scrotal pain that began 5 hours ago. On examination the testis lies high and horizontal. Grayscale longitudinal ultrasound at the upper pole of the testis is shown. What does the arrow indicate?",
+      "image": { "src": "3846954/40477_2013_33_Fig1_HTML.webp", "crop": null, "alt": "Longitudinal grayscale ultrasound of the scrotum" },
+      "options": ["Twisted, edematous spermatic cord", "Enlarged epididymal head", "Torsed appendix testis", "Inguinoscrotal hernia containing omentum", "Spermatocele"],
+      "answer": 0,
+      "explain": "The ill-defined round mass above an enlarged, heterogeneous testis is the twisted spermatic cord, the whirlpool appearance or abrupt change in cord direction that supports torsion. An enlarged epididymal head is the main mimic, but in epididymitis the epididymis is hyperemic and the testis usually keeps its flow. Scrotal wall thickening and a reactive hydrocele can accompany both and do not discriminate.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 14-year-old boy has 10 hours of sudden left scrotal pain and an absent left cremasteric reflex. Transverse contrast-enhanced ultrasound including both testes is shown; the long arrow marks the left testis. What is the most likely diagnosis?",
+      "image": { "src": "3846954/40477_2013_33_Fig2_HTML.webp", "crop": null, "alt": "Transverse contrast-enhanced ultrasound of both testes" },
+      "options": ["Spermatic cord torsion", "Epididymo-orchitis", "Torsion of the appendix testis", "Testicular fracture", "Acute idiopathic scrotal edema"],
+      "answer": 0,
+      "explain": "The right testis enhances normally while the left testicular parenchyma shows no enhancement at all, indicating global infarction from spermatic cord torsion. Epididymo-orchitis produces hyperemia, and global infarction from it is rare. Side-by-side comparison with the normal testis is the key to reading scrotal Doppler or contrast studies, and an avascular testis usually means salvage is already unlikely.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 10-year-old boy has 1 day of pain localized to the upper pole of the right testis, where a small tender nodule is palpable. Color Doppler showed symmetric testicular flow. Grayscale ultrasound of the upper scrotum is shown. What is the most likely diagnosis?",
+      "image": { "src": "3846954/40477_2013_33_Fig3_HTML.webp", "crop": null, "alt": "Grayscale ultrasound of the upper scrotum" },
+      "options": ["Torsion of the appendix testis", "Spermatic cord torsion", "Acute epididymitis", "Spermatocele", "Testicular rupture"],
+      "answer": 0,
+      "explain": "A heterogeneous pedunculated structure at the upper pole with a small reactive hydrocele, next to a testis with normal flow, is a torsed appendix testis; an enlarged appendage (over about 5.6 mm) without color flow is characteristic. Clinically it can mimic cord torsion, and the blue dot sign is seen in only a minority. The testis must still be assessed, but finding a torsed appendage with preserved testicular flow is reassuring, and management is conservative.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 24-year-old man has 4 days of increasing right scrotal pain, fever and dysuria. Longitudinal power Doppler ultrasound is shown. What does the arrow indicate?",
+      "image": { "src": "3846954/40477_2013_33_Fig4_HTML.webp", "crop": null, "alt": "Longitudinal power Doppler ultrasound of the scrotum" },
+      "options": ["Epididymal abscess", "Spermatocele", "Torsed appendix epididymis", "Varicocele", "Adenomatoid tumor"],
+      "answer": 0,
+      "explain": "The epididymis is thickened and markedly hyperemic, consistent with acute epididymitis, and the focal avascular hypoechoic area within it is an abscess. A spermatocele would be a well-defined anechoic cyst without surrounding hyperemia in a patient without sepsis. Ultrasound is valuable for detecting such complications, including abscess and testicular infarction.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 64-year-old man with poorly controlled diabetes has rapidly spreading painful scrotal erythema and swelling with fever. Grayscale ultrasound of the scrotal wall is shown. What is the next best step?",
+      "image": { "src": "3846954/40477_2013_33_Fig5_HTML.webp", "crop": null, "alt": "Grayscale ultrasound of the scrotal wall" },
+      "options": ["Emergent surgical debridement", "Oral antibiotics and outpatient review", "Scrotal elevation and analgesia", "Repeat ultrasound in 48 hours", "Contrast-enhanced ultrasound of the testes"],
+      "answer": 0,
+      "explain": "Echogenic foci with posterior shadowing within a thickened scrotal wall represent soft-tissue gas, which in this setting means Fournier gangrene, a polymicrobial necrotizing fasciitis. Mortality is high and rises sharply with any delay, so gas in the scrotal wall warrants urgent surgical debridement. The testes are usually spared because they are supplied by the testicular and deferential arteries rather than the pudendal supply of the scrotal skin, so further testicular imaging does not change management.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 19-year-old man was kicked in the scrotum during a football game. The testicular contour is preserved. Longitudinal grayscale ultrasound of the testis is shown. What is the most likely diagnosis?",
+      "image": { "src": "3846954/40477_2013_33_Fig6_HTML.webp", "crop": null, "alt": "Longitudinal grayscale ultrasound of the testis" },
+      "options": ["Testicular fracture", "Testicular rupture", "Normal mediastinum testis", "Segmental testicular infarction", "Seminoma"],
+      "answer": 0,
+      "explain": "A linear hypoechoic band crossing the parenchyma after blunt trauma, with surrounding heterogeneity, is a testicular fracture. Rupture is defined by a breach of the tunica albuginea with extrusion of parenchyma and a distorted contour, and requires urgent surgery. The mediastinum testis is an echogenic, not hypoechoic, linear band, and segmental infarction is typically wedge shaped. Color Doppler then guides management, since well-perfused parenchyma allows conservative treatment.",
+      "ref": "s14"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 22-year-old man has scrotal pain after a bicycle accident. Grayscale ultrasound showed a well-defined anechoic intratesticular lesion. The contrast-enhanced ultrasound image is shown. What is the most likely diagnosis?",
+      "image": { "src": "3846954/40477_2013_33_Fig7_HTML.webp", "crop": [0, 0.1, 0.49, 1], "alt": "Contrast-enhanced ultrasound of the testis" },
+      "options": ["Intratesticular hematoma", "Seminoma", "Focal orchitis", "Testicular lymphoma", "Leydig cell tumor"],
+      "answer": 0,
+      "explain": "After trauma, a well-defined intratesticular lesion with no enhancement at all on contrast-enhanced ultrasound is a hematoma. Tumors and focal orchitis contain perfused tissue and enhance. Hematomas evolve from echogenic to anechoic as they liquefy. Contrast-enhanced ultrasound is especially useful in trauma to map nonperfused tissue and decide how much testis can be preserved.",
+      "ref": "s15"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 28-year-old man has a swollen, painful scrotum 3 days after a fall astride a beam. Longitudinal grayscale ultrasound is shown. What is the most likely diagnosis of the extratesticular collection indicated by the long arrow?",
+      "image": { "src": "3846954/40477_2013_33_Fig8_HTML.webp", "crop": null, "alt": "Longitudinal grayscale ultrasound of the scrotum" },
+      "options": ["Hematocele", "Simple hydrocele", "Inguinoscrotal hernia with fluid-filled bowel", "Spermatocele", "Varicocele"],
+      "answer": 0,
+      "explain": "A septated collection between the layers of the tunica vaginalis after blunt trauma is a hematocele; blood evolves from echogenic to anechoic with septations as it liquefies. A simple hydrocele is anechoic without septations. Fluid-filled bowel in a hernia can mimic a septated hydrocele, but it shows peristalsis and connects to the inguinal canal. A large hematocele can obscure the tunica albuginea, so testicular integrity and perfusion must still be checked.",
+      "ref": "s15"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 16-year-old boy has had several brief episodes of sudden scrotal pain that resolved spontaneously. Which anatomic variant most predisposes him to intravaginal spermatic cord torsion?",
+      "options": ["Bell clapper deformity", "Patent processus vaginalis", "Undescended testis", "Absent vas deferens", "Persistent appendix testis"],
+      "answer": 0,
+      "explain": "Most torsions are intravaginal and occur when the tunica vaginalis lacks its normal posterior attachment and envelops the testis and cord, the bell clapper deformity, leaving the testis free to rotate. Extravaginal torsion is the neonatal form, in which the cord and an unfused tunica twist together, often discovered only after infarction. A patent processus vaginalis predisposes to hernia and hydrocele, not torsion.",
+      "ref": "s7"
+    },
+    {
+      "kind": "management",
+      "stem": "A 13-year-old boy has 2 hours of sudden severe left testicular pain with vomiting. The left testis is high riding with a horizontal lie and the cremasteric reflex is absent. What is the next best step?",
+      "options": ["Immediate surgical exploration", "Scrotal color Doppler ultrasound", "Contrast-enhanced ultrasound", "Urinalysis and antibiotics", "Manual detorsion and discharge"],
+      "answer": 0,
+      "explain": "Spermatic cord torsion is a clinical diagnosis, and infarction becomes irreversible within about 6 hours of onset, so a clinically clear-cut case should go straight to surgical exploration. Ultrasound is reserved for equivocal presentations, mainly to find another cause such as epididymitis, and should never delay surgery. Ordering Doppler first is the tempting wrong answer here because it wastes salvage time.",
+      "ref": "s20"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 14-year-old boy had sudden severe left testicular pain that eased spontaneously 1 hour later. Color Doppler shows increased intratesticular flow in the left testis compared with the right; the epididymis is normal in size. What is the most likely explanation?",
+      "options": ["Spontaneous detorsion with reactive hyperemia", "Acute epididymo-orchitis", "Acute idiopathic scrotal edema", "Seminoma", "Normal asymmetric testicular flow"],
+      "answer": 0,
+      "explain": "Torsion does not always produce absent flow: early venous congestion and rebound reperfusion after detorsion can both cause hyperemia, and partial torsion may preserve some flow. With an abrupt onset that resolved suddenly and a normal-sized epididymis, intermittent torsion with detorsion is most likely. Epididymo-orchitis has a more gradual onset with an enlarged hyperemic epididymis. Prepubertal testes can show little flow even when normal, another reason to always compare with the other side.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 20-year-old man has an acutely painful, hyperemic right hemiscrotum, and the clinical question is epididymitis versus early torsion. Which spectral Doppler finding in the affected testis and epididymis favors epididymitis?",
+      "options": ["High diastolic flow with a low resistive index", "Absent diastolic flow with a high resistive index", "Reversed diastolic flow", "Monophasic venous flow only", "Tardus parvus arterial waveform"],
+      "answer": 0,
+      "explain": "Inflammation lowers vascular resistance, so epididymitis shows increased flow with a low resistive index. Torsion obstructs venous outflow first, which raises downstream resistance and produces a high resistive index with diminished or absent diastolic flow. This difference helps when grayscale findings and color Doppler overlap.",
+      "ref": "s10"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 30-year-old man treated for right epididymo-orchitis had a 1-cm hypoechoic intratesticular area on his initial scan. His pain has resolved after antibiotics. What is the most appropriate next step?",
+      "options": ["Repeat ultrasound to confirm resolution", "No further imaging", "Immediate radical orchiectomy", "Scrotal MRI within 24 hours", "Percutaneous biopsy of the lesion"],
+      "answer": 0,
+      "explain": "Focal orchitis and testicular tumors can overlap on ultrasound, and about 10% of tumors, most often seminoma, present acutely with pain. Focal orchitis is usually peripheral and crescentic with secondary inflammatory signs, whereas tumors are rounded masses that displace vessels. Any focal lesion attributed to inflammation should be followed until it resolves; percutaneous biopsy of a possible testicular tumor is avoided.",
+      "ref": "s19"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 6-year-old boy has 1 day of unilateral scrotal swelling, redness and mild pain without fever. Ultrasound shows marked scrotal wall thickening and edema with increased wall vascularity on color Doppler; both testes and epididymides are normal. What is the most likely diagnosis?",
+      "options": ["Acute idiopathic scrotal edema", "Fournier gangrene", "Epididymo-orchitis", "Spermatic cord torsion", "Incarcerated inguinal hernia"],
+      "answer": 0,
+      "explain": "Acute idiopathic scrotal edema affects young boys and causes isolated scrotal wall thickening and hyperemia (the fountain sign on transverse imaging) with normal testes and epididymides; it resolves within a few days. Epididymo-orchitis and torsion change the epididymis or testis, and Fournier gangrene shows wall gas in a sick, usually immunocompromised adult.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 25-year-old man has a large painful scrotal swelling after a high-speed motorcycle collision. Which ultrasound finding is the hallmark of testicular rupture and calls for urgent surgery?",
+      "options": ["Discontinuity of the tunica albuginea with extruded parenchyma", "Linear hypoechoic band through intact parenchyma", "Septated extratesticular fluid collection", "Scrotal wall thickening with hydrocele", "Increased flow in the epididymis"],
+      "answer": 0,
+      "explain": "Rupture is a breach of the tunica albuginea, the echogenic capsule of the testis, with parenchyma herniating through the defect and a distorted contour. It needs urgent repair to preserve the testis. A linear hypoechoic band through intact parenchyma describes a fracture, and a septated collection describes a hematocele, which can obscure the tunica and must not be mistaken for an intact capsule.",
+      "ref": "s13"
+    }
+  ]
+}

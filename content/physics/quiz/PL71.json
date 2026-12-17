@@ -1,0 +1,185 @@
+{
+ "slot": "PL71",
+ "questions": [
+  {
+   "id": "PHY32-001",
+   "kind": "calculation",
+   "topic": "STIR inversion time",
+   "stem": "At 1.5 T, subcutaneous fat has a T1 of about 260 ms. With a long TR, which inversion time nulls fat on a STIR sequence?",
+   "options": [
+    "90 ms",
+    "180 ms",
+    "260 ms",
+    "375 ms"
+   ],
+   "answer": 1,
+   "explain": "A tissue crosses zero after inversion at TI = T1 × ln 2 ≈ 0.69 × 260 ≈ 180 ms. 260 ms is the T1 itself, at which fat has already recovered to about +0.26 of M0; 375 ms is 1.44 × T1, the T1 that a 260-ms TI would null; 90 ms is half the correct value.",
+   "ref": "s13-2-2-3"
+  },
+  {
+   "id": "PHY32-002",
+   "kind": "pitfall",
+   "topic": "STIR after gadolinium",
+   "stem": "A technologist adds an axial STIR series after gadolinium to look for an enhancing soft-tissue mass in the thigh. The mass, clearly enhancing on fat-saturated T1-weighted images, is barely visible on STIR. Why?",
+   "options": [
+    "STIR has too little T2 weighting to show the mass",
+    "Gadolinium raises the T1 of the mass above that of fluid",
+    "The mass's shortened T1 now approaches fat's, so it is nulled",
+    "The STIR inversion pulse is frequency-selective and misses water"
+   ],
+   "answer": 2,
+   "explain": "STIR selects by T1, not frequency: any tissue whose T1 is near fat's is nulled at the fat TI. Gadolinium shortens the lesion's T1 toward fat's, so enhancement is suppressed. Gadolinium shortens rather than lengthens T1, and the STIR inversion is not frequency-selective.",
+   "ref": "s13-2-2-3"
+  },
+  {
+   "id": "PHY32-003",
+   "kind": "scenario",
+   "topic": "Fat suppression near metal",
+   "stem": "A patient with bilateral total hip prostheses has pelvic MRI. The fat-saturated T2-weighted images show bright perivesical fat while the bladder is unexpectedly dark. Which change most reliably fixes the fat suppression?",
+   "options": [
+    "Replace spectral fat saturation with STIR",
+    "Replace spectral fat saturation with SPAIR",
+    "Repeat the same sequence at 3 T",
+    "Double the number of signal averages"
+   ],
+   "answer": 0,
+   "explain": "The prostheses shift the local resonance by about the fat–water difference, so the frequency-selective pulse misses fat and hits water. STIR nulls fat by T1 and is insensitive to B0 inhomogeneity. SPAIR is still frequency-selective, 3 T makes susceptibility worse, and averaging does not change which frequencies are saturated.",
+   "ref": "s13-2-2-2"
+  },
+  {
+   "id": "PHY32-004",
+   "kind": "concept",
+   "topic": "SPAIR",
+   "stem": "Compared with conventional spectral fat saturation (CHESS), what is the main advantage of SPAIR?",
+   "options": [
+    "It no longer depends on the fat resonance frequency",
+    "It nulls fat by T1 alone, like STIR",
+    "It suppresses water as well as fat",
+    "Its adiabatic inversion stays accurate where B1 is nonuniform"
+   ],
+   "answer": 3,
+   "explain": "SPAIR uses an adiabatic fat-selective inversion that achieves a true 180° despite transmit-field nonuniformity, giving more even suppression over a large abdomen or at 3 T. It still selects fat by frequency, so it remains sensitive to B0; unlike STIR it can be used after contrast.",
+   "ref": "s13-2-2-2-1"
+  },
+  {
+   "id": "PHY32-005",
+   "kind": "numbers",
+   "topic": "Opposed-phase TE at 3 T",
+   "stem": "At 3 T, the fat–water frequency difference is about 440 Hz. At about what echo time are fat and water first opposed in phase?",
+   "options": [
+    "0.6 ms",
+    "1.15 ms",
+    "2.3 ms",
+    "4.6 ms"
+   ],
+   "answer": 1,
+   "explain": "Opposed phase occurs after half a cycle of the difference frequency: 1/(2 × 440 Hz) ≈ 1.15 ms. 2.3 ms is the first in-phase echo at 3 T (and the opposed-phase echo at 1.5 T); 4.6 ms is the in-phase echo at 1.5 T.",
+   "ref": "s13-2-2-4"
+  },
+  {
+   "id": "PHY32-006",
+   "kind": "calculation",
+   "topic": "Fat signal fraction",
+   "stem": "On dual-echo gradient-echo images of the liver, the ROI signal is 250 in phase and 200 opposed phase. Ignoring relaxation effects, what is the fat signal fraction?",
+   "options": [
+    "10%",
+    "20%",
+    "25%",
+    "5%"
+   ],
+   "answer": 0,
+   "explain": "Fat signal fraction = (IP − OP)/(2 × IP) = 50/500 = 10%. Dividing by IP alone gives 20%, and dividing by OP gives 25%; the factor of 2 is there because the in-phase signal is water plus fat while the difference is twice the fat signal.",
+   "ref": "s13-2-2-4"
+  },
+  {
+   "id": "PHY32-007",
+   "kind": "pitfall",
+   "topic": "In-phase signal loss",
+   "stem": "On a 1.5 T dual-echo gradient-echo sequence (opposed phase 2.3 ms, in phase 4.6 ms), the liver is darker on the in-phase image than on the opposed-phase image. What is the most likely explanation?",
+   "options": [
+    "Hepatic steatosis",
+    "Fat–water swap",
+    "Chemical shift misregistration",
+    "Iron deposition shortening T2*"
+   ],
+   "answer": 3,
+   "explain": "With opposed phase acquired first, signal loss on the later in-phase echo cannot be from fat cancellation; it reflects T2* decay, as from hepatic iron. Steatosis causes loss on the opposed-phase image. Swap is a Dixon reconstruction error, and misregistration displaces signal at edges.",
+   "ref": "s13-2-2-4"
+  },
+  {
+   "id": "PHY32-008",
+   "kind": "scenario",
+   "topic": "Fat–water swap",
+   "stem": "On a Dixon water-only image of the abdomen, half of the liver and part of the spleen look dark like fat, with a straight sharp border, and the same regions are bright on the fat-only image. The in-phase image looks normal. What is this?",
+   "options": [
+    "Failed spectral fat saturation from B1 inhomogeneity",
+    "Diffuse fatty infiltration of liver and spleen",
+    "Fat–water swap from a field-map estimation error",
+    "Opposed-phase India ink artifact"
+   ],
+   "answer": 2,
+   "explain": "When Dixon reconstruction misjudges the local field, it labels water as fat and fat as water in a sharply bordered region; the in-phase and opposed-phase source images are unaffected. Real steatosis would not have a straight border, Dixon uses no fat-saturation pulse, and India ink is a thin line at fat–water interfaces.",
+   "ref": "s13-2-2-4"
+  },
+  {
+   "id": "PHY32-009",
+   "kind": "calculation",
+   "topic": "High-velocity signal loss",
+   "stem": "A spin-echo sequence uses a 6-mm slice and TE 30 ms. Above about what through-plane blood velocity will the vessel show a complete flow void?",
+   "options": [
+    "20 cm/s",
+    "40 cm/s",
+    "80 cm/s",
+    "200 cm/s"
+   ],
+   "answer": 1,
+   "explain": "Blood must stay in the slice from the 90° pulse to the 180° pulse at TE/2. It leaves completely if it travels 6 mm in 15 ms: 0.6 cm/0.015 s = 40 cm/s. Using the full TE gives 20 cm/s; 80 and 200 cm/s use the wrong time interval.",
+   "ref": "s13-2-3-1-1"
+  },
+  {
+   "id": "PHY32-010",
+   "kind": "scenario",
+   "topic": "Saturation band in TOF",
+   "stem": "An axial 2D time-of-flight study of the neck should show only the carotid and vertebral arteries. Where should the saturation band be placed?",
+   "options": [
+    "Superior to each slice, to saturate blood descending from the head",
+    "Inferior to each slice, to saturate blood ascending from the chest",
+    "Directly over the imaging slice",
+    "Over the face, to suppress fat and motion"
+   ],
+   "answer": 0,
+   "explain": "Arterial blood flows up into the slices from below; jugular venous blood flows down from above. A band above each slice saturates the venous inflow and leaves the arteries bright. A band below would remove the arteries; a band over the slice would saturate everything.",
+   "ref": "s13-2-3-1-2"
+  },
+  {
+   "id": "PHY32-011",
+   "kind": "pitfall",
+   "topic": "TOF shine-through",
+   "stem": "A 3D time-of-flight MRA of the brain shows a bright rounded focus near the middle cerebral artery in a patient with a subacute hematoma. Which technique best determines whether it is flow?",
+   "options": [
+    "Repeating the TOF with a thicker slab",
+    "2D TOF with a saturation band",
+    "Increasing the flip angle of the TOF",
+    "Phase-contrast angiography"
+   ],
+   "answer": 3,
+   "explain": "Methemoglobin has a short T1 and shines through on TOF, which relies on T1-weighted spoiled gradient echo. Phase contrast builds its image from velocity-encoded phase, so stationary short-T1 material gives no signal. Thicker slabs, sat bands or higher flip angles do not remove T1 shine-through.",
+   "ref": "s13-2-3-1-2"
+  },
+  {
+   "id": "PHY32-012",
+   "kind": "regulation",
+   "topic": "GBCA groups",
+   "stem": "According to the 2026 ACR Manual on Contrast Media, which agent is in Group I, the group associated with the greatest number of NSF cases?",
+   "options": [
+    "Gadobutrol",
+    "Gadoterate",
+    "Gadodiamide",
+    "Gadoxetate"
+   ],
+   "answer": 2,
+   "explain": "Group I contains gadodiamide, gadopentetate and gadoversetamide. Gadobutrol and gadoterate are macrocyclic Group II agents, and gadoxetate, though linear, is also in Group II; Group III is currently empty.",
+   "ref": "s13-2-1"
+  }
+ ]
+}

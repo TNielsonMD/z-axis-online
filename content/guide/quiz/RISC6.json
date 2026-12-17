@@ -1,0 +1,905 @@
+{
+  "slot": "RISC6",
+  "questions": [
+    {
+      "id": "RISC6-001",
+      "kind": "scenario",
+      "topic": "Regulatory Agencies",
+      "stem": "A community hospital in a state that has signed an agreement with the NRC plans to begin outpatient I-131 therapy. Which body holds regulatory authority over the hospital's possession and use of byproduct material?",
+      "options": [
+        "The NRC regional office, because therapy uses are excluded from state agreements",
+        "The FDA, because the I-131 capsules are a manufactured drug product",
+        "The state's radiation control program, under its agreement with the NRC",
+        "The hospital's radiation safety committee, acting under delegated federal authority"
+      ],
+      "answer": 2,
+      "explain": "The guide states that the NRC or the responsible Agreement State has regulatory authority over the possession and use of byproduct material in medicine, and the Atomic Energy Act lets the NRC relinquish that licensing authority to an Agreement State. The FDA oversees good manufacturing practices for radiopharmaceuticals, not the hospital's use of byproduct material.",
+      "ref": "s6-1-role-of-nrc"
+    },
+    {
+      "id": "RISC6-002",
+      "kind": "regulation",
+      "topic": "Regulatory Agencies",
+      "stem": "Under the Atomic Energy Act of 1954, how is part of the NRC's authority to license and regulate byproduct material transferred to a state?",
+      "options": [
+        "By an act of Congress naming the individual state",
+        "By an agreement signed by the governor and the Commission chair",
+        "By FDA certification of the state's radiopharmacy inspection program",
+        "By a vote of the state legislature that takes effect automatically"
+      ],
+      "answer": 1,
+      "explain": "The mechanism for transferring NRC authority to a state is an agreement signed by the governor and the chair of the Commission. No separate act of Congress or legislative vote alone accomplishes the transfer; the NRC also continues to coordinate event reporting and allegations with the Agreement State.",
+      "ref": "s6-1-agreement-state-program"
+    },
+    {
+      "id": "RISC6-003",
+      "kind": "concept",
+      "topic": "Regulatory Agencies",
+      "stem": "What is the purpose of the NRC's Integrated Materials Performance Evaluation Program (IMPEP)?",
+      "options": [
+        "To accredit nuclear medicine residency programs that train authorized users",
+        "To inspect each medical licensee's hot lab and dose calibrator at least every two years",
+        "To track lost or stolen sources reported by licensees nationwide",
+        "To periodically review Agreement State programs for adequacy and compatibility"
+      ],
+      "answer": 3,
+      "explain": "IMPEP requires the NRC to periodically review Agreement States to ensure their radiation control programs are adequate to protect public health and safety and compatible with the NRC's regulatory program. It evaluates state programs, not individual hospital hot labs (the every-two-years inspection in the guide applies to Master Materials Licenses).",
+      "ref": "s6-1-agreement-state-program"
+    },
+    {
+      "id": "RISC6-004",
+      "kind": "scenario",
+      "topic": "Personnel",
+      "stem": "The RSO of a large hospital wants an associate RSO (ARSO) to oversee day-to-day radiation safety in the new PET center. Which arrangement is consistent with the regulations?",
+      "options": [
+        "The ARSO is appointed in writing; the RSO assigns specific duties with management's written agreement",
+        "The RSO transfers full responsibility and authority for the PET center's radiation protection program to the ARSO",
+        "The ARSO is appointed verbally by the RSO and documented at the next annual program review",
+        "The NRC assigns the ARSO's duties after reviewing a request from the RSO"
+      ],
+      "answer": 0,
+      "explain": "An ARSO may be appointed, in writing, to support the RSO, and the RSO assigns specific duties to each ARSO with the written agreement of licensee management. The RSO shall not delegate the authority or responsibilities for implementing the radiation protection program, so a full transfer of responsibility is not allowed.",
+      "ref": "s6-2-1"
+    },
+    {
+      "id": "RISC6-005",
+      "kind": "management",
+      "topic": "Personnel",
+      "stem": "A hospital's RSO resigns unexpectedly and stops performing the role. What must the licensee do?",
+      "options": [
+        "Let the ARSO assume all RSO authority without notifying the regulator",
+        "Report the change at the next license renewal",
+        "Have the departing RSO delegate the program to the chief technologist",
+        "Notify the NRC or the Agreement State"
+      ],
+      "answer": 3,
+      "explain": "The guide states that if an RSO or ARSO leaves or ceases to perform their duties, the licensee needs to notify the NRC or Agreement State. Quietly shifting authority to the ARSO is not acceptable, both because notification is required and because an ARSO only supports the RSO with assigned duties.",
+      "ref": "s6-2-1"
+    },
+    {
+      "id": "RISC6-006",
+      "kind": "concept",
+      "topic": "Personnel",
+      "stem": "A licensee must give its RSO sufficient authority, organizational freedom, time, resources, and management prerogative to do each of the following EXCEPT:",
+      "options": [
+        "Stop unsafe operations",
+        "Initiate, recommend, or provide corrective actions",
+        "Sign written directives for therapy patients",
+        "Verify implementation of corrective actions"
+      ],
+      "answer": 2,
+      "explain": "The guide lists four things the RSO must be empowered to do: identify radiation safety problems; initiate, recommend, or provide corrective actions; stop unsafe operations; and verify implementation of corrective actions. A written directive is an authorized user's written order for a specific patient, not an RSO function.",
+      "ref": "s6-2-1"
+    },
+    {
+      "id": "RISC6-007",
+      "kind": "regulation",
+      "topic": "Personnel",
+      "stem": "A nuclear radiologist who is already listed as an authorized user (AU) on the license is proposed as the new RSO. Which written attestation is required?",
+      "options": [
+        "One from the residency program director representing the consensus of the program faculty",
+        "One signed by a preceptor RSO that the AU can function independently as an RSO",
+        "One from the hospital's chief executive officer approving the appointment",
+        "One signed by an authorized medical physicist confirming instrument QC experience"
+      ],
+      "answer": 1,
+      "explain": "An AU can be appointed RSO if identified as an AU on the license, has relevant radiation safety experience and training, and has written attestation signed by a preceptor RSO that the AU can function independently as an RSO. The AU must also agree in writing to be responsible for the program. A residency director's consensus attestation is the pathway for AU status, not RSO status.",
+      "ref": "s6-2-1"
+    },
+    {
+      "id": "RISC6-008",
+      "kind": "concept",
+      "topic": "Personnel",
+      "stem": "Which professionals may be specified on a license as an authorized user (AU)?",
+      "options": [
+        "Physicians, dentists, or podiatrists who meet the criteria",
+        "Physicians only",
+        "Physicians, medical physicists, and nuclear pharmacists",
+        "Any licensed practitioner who passes a radiation safety examination"
+      ],
+      "answer": 0,
+      "explain": "The guide defines an AU as a physician, dentist, or podiatrist who meets criteria and is specified on the license to authorize the medical use of byproduct material. Medical physicists and nuclear pharmacists have their own categories (AMP and ANP), and they are not AUs.",
+      "ref": "s6-2-2"
+    },
+    {
+      "id": "RISC6-009",
+      "kind": "scenario",
+      "topic": "Personnel",
+      "stem": "A physician listed as an AU on an Agreement State license joins a hospital licensed by the NRC that does not hold a Type A broad scope license. What is required for the physician to begin work as an AU there?",
+      "options": [
+        "A license amendment must be approved by the NRC before the physician performs any AU duties at the hospital",
+        "No amendment is needed, but a copy of the Agreement State license goes to the NRC within 30 days",
+        "No amendment is needed, and nothing has to be submitted to the NRC",
+        "A new preceptor attestation must be obtained and submitted to the NRC within 60 days of starting"
+      ],
+      "answer": 1,
+      "explain": "A license amendment is not needed to permit the physician to begin work as an AU under the NRC license, but licensees other than Type A broad scope medical licensees must submit a copy of the Agreement State license to the NRC within 30 days. Assuming nothing needs to be sent misses this 30-day submission.",
+      "ref": "s6-2-2"
+    },
+    {
+      "id": "RISC6-010",
+      "kind": "scenario",
+      "topic": "Personnel",
+      "stem": "An AU asks a nuclear medicine technologist to prepare and administer a diagnostic dosage while the AU reads studies in an adjacent room. Which statement best reflects the rules on delegation?",
+      "options": [
+        "Only the AU may administer byproduct material, so this task can never be delegated to a technologist",
+        "The RSO must specify in writing the degree of supervision required for each delegated task",
+        "Tasks may be delegated only to individuals who are themselves named as users on the license",
+        "The AU may delegate tasks to supervised, instructed staff and sets the degree of supervision"
+      ],
+      "answer": 3,
+      "explain": "Only AUs and ANPs may use or prepare byproduct material, but they may delegate specific tasks to other individuals who are properly supervised and instructed. The guide says AUs and ANPs are best suited to determine which tasks supervised individuals can perform and how much supervision each needs, so this is not the RSO's call.",
+      "ref": "s6-2-2-delegation"
+    },
+    {
+      "id": "RISC6-011",
+      "kind": "regulation",
+      "topic": "Personnel",
+      "stem": "A pharmacist joins a hospital and wishes to begin duties as an authorized nuclear pharmacist (ANP). Which of the following, by itself, allows the pharmacist to begin these duties?",
+      "options": [
+        "Being identified as an ANP by a commercial nuclear pharmacy authorized to identify ANPs",
+        "Holding a state pharmacy license and working under an authorized user's supervision",
+        "Completing 60 hours of training and experience in uptake, dilution, and excretion studies",
+        "Receiving a written attestation of competence from the hospital's RSO"
+      ],
+      "answer": 0,
+      "explain": "An individual can begin ANP duties if any one of three conditions applies: meeting board certification and recentness-of-training requirements, being identified as an ANP on an NRC or Agreement State medical use or nuclear pharmacy license, or being identified as an ANP by a commercial nuclear pharmacy authorized to identify ANPs. Working under an AU's supervision is delegation, not ANP status.",
+      "ref": "s6-2-3"
+    },
+    {
+      "id": "RISC6-012",
+      "kind": "regulation",
+      "topic": "Personnel",
+      "stem": "A licensee wants to name its ANP as the RSO. Besides the ANP's written agreement to be responsible for the radiation protection program, what is required?",
+      "options": [
+        "Approval of the appointment by the state board of pharmacy",
+        "A written attestation from a residency program director",
+        "Certification of the ANP by a medical specialty board recognized by the NRC or AS",
+        "A license amendment application to the NRC with the ANP's training and experience"
+      ],
+      "answer": 3,
+      "explain": "For an ANP to serve as RSO, the ANP must have experience with the radiation safety aspects of similar byproduct material, agree in writing to be responsible for the program, and the licensee must apply to the NRC for an amendment submitting the ANP's training and experience to serve as RSO. A pharmacy board approval plays no role in this.",
+      "ref": "s6-2-3"
+    },
+    {
+      "id": "RISC6-013",
+      "kind": "scenario",
+      "topic": "Personnel",
+      "stem": "An ophthalmology group applies for a license to use Sr-90 ophthalmic applicators. Which individual must be named on this license?",
+      "options": [
+        "An authorized nuclear pharmacist",
+        "An authorized medical physicist",
+        "A nursing service representative",
+        "An associate RSO with applied health physics experience"
+      ],
+      "answer": 1,
+      "explain": "An authorized medical physicist must be named on licenses authorizing Sr-90 ophthalmic applicators, teletherapy units, photon-emitting remote afterloader units, and gamma stereotactic radiosurgery units. An ANP prepares radiopharmaceuticals and is not required for sealed-source applicators.",
+      "ref": "s6-2-4"
+    },
+    {
+      "id": "RISC6-014",
+      "kind": "regulation",
+      "topic": "Personnel",
+      "stem": "Which licensee is required to have a radiation safety committee (RSC)?",
+      "options": [
+        "A clinic authorized only for diagnostic imaging with Tc-99m agents",
+        "Any licensee that employs more than one authorized user, regardless of uses",
+        "A hospital authorized for both diagnostic imaging and oral I-131 therapy",
+        "Any licensee that has had a reportable medical event"
+      ],
+      "answer": 2,
+      "explain": "Licensees authorized for two or more different types of uses of byproduct material must have an RSC to oversee all uses permitted by the license. The trigger is the number of types of use, not the number of AUs, so an imaging-only clinic with several AUs does not need one on that basis.",
+      "ref": "s6-2-5"
+    },
+    {
+      "id": "RISC6-015",
+      "kind": "regulation",
+      "topic": "Personnel",
+      "stem": "A hospital forms its radiation safety committee. Which member is specifically required?",
+      "options": [
+        "An authorized nuclear pharmacist who prepares the hospital's dosages",
+        "An authorized medical physicist named on the license",
+        "A patient advocate from the community served by the hospital",
+        "A representative of management who is neither an AU nor the RSO"
+      ],
+      "answer": 3,
+      "explain": "The RSC must include an AU of each type of use permitted by the license, the RSO, a representative of the nursing service, and a representative of management who is neither an AU nor an RSO. ANPs and AMPs may be added at the licensee's discretion but are not required members.",
+      "ref": "s6-2-5"
+    },
+    {
+      "id": "RISC6-016",
+      "kind": "concept",
+      "topic": "Personnel",
+      "stem": "A hospital's RSO drafts a request to amend the license to add a new therapeutic use. Before it is submitted to the NRC, which body is responsible for evaluating it?",
+      "options": [
+        "The radiation safety committee",
+        "The FDA",
+        "The hospital's pharmacy and therapeutics committee",
+        "The NRC's IMPEP review team"
+      ],
+      "answer": 0,
+      "explain": "The RSC's authority and responsibilities include evaluating requests for a license application, renewal, or amendment before submission to the NRC, and allowing an individual to work as an AU, ANP, or AMP. IMPEP reviews Agreement State programs, not individual license amendments.",
+      "ref": "s6-2-5"
+    },
+    {
+      "id": "RISC6-017",
+      "kind": "concept",
+      "topic": "Licensing",
+      "stem": "A large academic medical center uses a broad range of radioactive materials and relies on its own RSC, RSO, and licensee-developed criteria to approve uses. Which type of license is this most typical of?",
+      "options": [
+        "Type A broad scope",
+        "Type B broad scope",
+        "Type C broad scope",
+        "Master Materials License"
+      ],
+      "answer": 0,
+      "explain": "Type A broad scope licenses are typically the largest programs, encompass a broad range of uses, use an RSC, RSO, and licensee-developed criteria, and typically exist at large academic centers. Type B programs are smaller and use an RSO and licensee criteria without the RSC described for Type A.",
+      "ref": "s6-3-1"
+    },
+    {
+      "id": "RISC6-018",
+      "kind": "scenario",
+      "topic": "Licensing",
+      "stem": "A small nuclear cardiology clinic needs only small quantities of radioactive material but wants flexibility to possess a variety of radionuclides. Users are approved by the licensee based on training and experience criteria. Which license type fits best?",
+      "options": [
+        "Type A broad scope",
+        "Master Materials License",
+        "Type B broad scope",
+        "Type C broad scope"
+      ],
+      "answer": 3,
+      "explain": "Type C broad scope licenses go to institutions that do not need significant quantities but want flexibility to possess a variety of materials, with users approved by the licensee on training and experience criteria; they usually exist for nuclear cardiology clinics or small research labs. Type A licenses fit large, diverse academic programs.",
+      "ref": "s6-3-1"
+    },
+    {
+      "id": "RISC6-019",
+      "kind": "numbers",
+      "topic": "Licensing",
+      "stem": "A federal agency holds an NRC Master Materials License (MML) covering medical facilities at multiple sites. At a minimum, how often does the NRC inspect the MML?",
+      "options": [
+        "At least every two years",
+        "Annually",
+        "Every five years, at license renewal",
+        "Only after a reported incident"
+      ],
+      "answer": 0,
+      "explain": "The NRC provides oversight of MML licensees and inspects MMLs at least every two years to evaluate how well the licensee is implementing its program. Under the MML, the federal agency itself acts partly as a regulator, issuing permits and conducting inspections at its sites.",
+      "ref": "s6-3-2"
+    },
+    {
+      "id": "RISC6-020",
+      "kind": "concept",
+      "topic": "Written Directive",
+      "stem": "Which statement best defines a written directive?",
+      "options": [
+        "A licensee's written procedures manual describing how all therapeutic dosages are prepared and assayed",
+        "The referring physician's signed request for a nuclear medicine study on a patient",
+        "An AU's written order to administer byproduct material, or its radiation, to a specific patient",
+        "The RSO's written approval of a new radiopharmaceutical protocol before first use"
+      ],
+      "answer": 2,
+      "explain": "The guide defines a written directive as an AU's written order for the administration of byproduct material, or radiation from byproduct material, to a specific patient or human research subject. A general procedure manual or a referral request is not patient-specific and is not signed by the AU as an order.",
+      "ref": "s6-4"
+    },
+    {
+      "id": "RISC6-021",
+      "kind": "regulation",
+      "topic": "Written Directive",
+      "stem": "Which of the following administrations requires a written directive?",
+      "options": [
+        "I-123 sodium iodide for a thyroid uptake measurement",
+        "A radiolabeled agent used for a blood volume (dilution) study",
+        "Tc-99m MDP for a routine bone scan",
+        "5.55 GBq (150 mCi) of oral I-131 for thyroid cancer ablation"
+      ],
+      "answer": 3,
+      "explain": "Uptake, dilution, and excretion studies do not require a written directive, and imaging and localization studies do not either except for quantities that require one. Oral I-131 above 1.11 MBq (30 µCi) requires a written directive dated and signed by an AU, so a 150 mCi ablation dose clearly does.",
+      "ref": "s6-4-1"
+    },
+    {
+      "id": "RISC6-022",
+      "kind": "numbers",
+      "topic": "Training",
+      "stem": "A physician seeks AU status limited to uptake, dilution, and excretion studies. What minimum training and experience is required?",
+      "options": [
+        "60 hours, including at least 8 hours of classroom and laboratory training",
+        "80 hours of classroom and laboratory training",
+        "700 hours, including at least 80 hours of classroom and laboratory training",
+        "200 hours, including at least 60 hours of supervised work experience"
+      ],
+      "answer": 0,
+      "explain": "An AU for uptake, dilution, and excretion studies must be a physician with 60 hours of training and experience, including a minimum of 8 hours of classroom and laboratory training, and must pass a specialty board exam. The 700-hour requirement with 80 classroom hours applies to imaging and localization studies.",
+      "ref": "s6-4-1"
+    },
+    {
+      "id": "RISC6-023",
+      "kind": "numbers",
+      "topic": "Training",
+      "stem": "A board-certified physician seeking AU status for imaging and localization studies must have completed how much training and experience?",
+      "options": [
+        "200 hours, including a minimum of 80 hours of classroom and laboratory training",
+        "700 hours, including a minimum of 80 hours of classroom and laboratory training",
+        "700 hours, including a minimum of 8 hours of classroom and laboratory training",
+        "1,000 hours, including a minimum of 200 hours of classroom and laboratory training"
+      ],
+      "answer": 1,
+      "explain": "The imaging and localization AU must have completed 700 hours of training and experience in basic radionuclide handling, including a minimum of 80 hours of classroom and laboratory training, and pass a specialty board exam. The 8-hour classroom minimum belongs to the 60-hour uptake, dilution, and excretion pathway.",
+      "ref": "s6-4-2-training"
+    },
+    {
+      "id": "RISC6-024",
+      "kind": "numbers",
+      "topic": "Training",
+      "stem": "Residency programs that prepare physicians to be AUs for unsealed byproduct material requiring a written directive must include 700 hours of training and experience. How many of those hours must be classroom hours?",
+      "options": [
+        "60",
+        "80",
+        "200",
+        "500"
+      ],
+      "answer": 2,
+      "explain": "These residency programs must include 700 hours of training and experience, including 200 classroom hours, and graduates must pass a specialty board exam covering radiation safety, radionuclide handling, quality assurance, and clinical use. The 80-hour classroom minimum applies to imaging and localization studies.",
+      "ref": "s6-4-3"
+    },
+    {
+      "id": "RISC6-025",
+      "kind": "scenario",
+      "topic": "Training",
+      "stem": "A nuclear medicine resident seeks AU status for oral I-131 ≤1.22 GBq (33 mCi), oral I-131 >1.22 GBq (33 mCi), and parenteral therapy. Her log shows 5 low-activity I-131 cases, 2 high-activity I-131 cases, and 4 parenteral cases. What does she still need for the work-experience requirement?",
+      "options": [
+        "Nothing, because 11 total cases exceeds the overall minimum",
+        "At least 1 more oral I-131 administration greater than 1.22 GBq (33 mCi)",
+        "At least 3 more parenteral administrations to reach the per-category minimum",
+        "At least 5 more cases in each category to meet the residency standard"
+      ],
+      "answer": 1,
+      "explain": "Work experience must include a minimum of three cases in each category for which AU status is requested. She meets the minimum for low-activity I-131 (5) and parenteral therapy (4) but has only 2 high-activity I-131 cases; the total number of cases does not substitute for the per-category minimum.",
+      "ref": "s6-4-3"
+    },
+    {
+      "id": "RISC6-026",
+      "kind": "regulation",
+      "topic": "Training",
+      "stem": "An AU candidate finishing residency needs a written attestation of competence. If the residency program director signs it, what must the attestation represent?",
+      "options": [
+        "The program director's personal opinion, provided the director is board certified",
+        "The approval of the hospital radiation safety committee chair",
+        "The result of an NRC-administered competency examination",
+        "The faculty's consensus, with at least one faculty member being a qualifying AU"
+      ],
+      "answer": 3,
+      "explain": "The attestation may come from a preceptor AU or from a residency program director who affirms in writing that it represents the consensus of the residency program faculty, where at least one faculty member is an AU who meets the requirements. The director's individual opinion alone is not enough.",
+      "ref": "s6-4-3"
+    },
+    {
+      "id": "RISC6-027",
+      "kind": "scenario",
+      "topic": "I-131 Therapy",
+      "stem": "A 44-year-old woman with an intact uterus is scheduled for I-131 therapy for thyroid cancer. What pregnancy documentation is required?",
+      "options": [
+        "A negative urine pregnancy test within 30 days of therapy",
+        "A signed statement that her last menstrual period began within the past 10 days",
+        "A negative serum beta-hCG within one week of therapy, documented in the chart",
+        "None, because pregnancy testing is required only for patients under 40"
+      ],
+      "answer": 2,
+      "explain": "A negative serum beta-hCG must be documented in the chart for all potentially childbearing individuals under 50 years old receiving therapeutic radiopharmaceuticals, and it must be within one week of the I-131 therapy. A 44-year-old is within the age range, and the guide specifies a serum test.",
+      "ref": "s6-5"
+    },
+    {
+      "id": "RISC6-028",
+      "kind": "pitfall",
+      "topic": "I-131 Therapy",
+      "stem": "A 36-year-old woman scheduled for I-131 therapy had a hysterectomy 8 years ago. Which statement about pregnancy testing is correct?",
+      "options": [
+        "A pregnancy test is not necessary because of her remote hysterectomy",
+        "A serum beta-hCG is still required because she is under 50 years old",
+        "A urine test may replace the serum test because pregnancy is unlikely",
+        "Testing is required only if the planned activity exceeds 1.22 GBq (33 mCi)"
+      ],
+      "answer": 0,
+      "explain": "Although testing is required for potentially childbearing individuals under 50, the guide states a pregnancy test is not necessary if the patient has had a remote bilateral tubal ligation or hysterectomy. Applying the age rule alone, without this exception, is the trap.",
+      "ref": "s6-5"
+    },
+    {
+      "id": "RISC6-029",
+      "kind": "numbers",
+      "topic": "Written Directive",
+      "stem": "Above what activity does oral administration of I-131 require a written directive dated and signed by an AU?",
+      "options": [
+        "1.22 GBq (33 mCi)",
+        "185 MBq (5 mCi)",
+        "37 MBq (1 mCi)",
+        "1.11 MBq (30 µCi)"
+      ],
+      "answer": 3,
+      "explain": "The licensee shall require a written directive dated and signed by an AU for oral administration of all I-131 quantities greater than 1.11 MBq (30 µCi). The 1.22 GBq (33 mCi) figure is the boundary between the two training categories for oral I-131, not the written directive threshold.",
+      "ref": "s6-5-1-training-le-33"
+    },
+    {
+      "id": "RISC6-030",
+      "kind": "numbers",
+      "topic": "Training",
+      "stem": "A physician who is not board certified wants to sign written directives for oral I-131 in quantities ≤1.22 GBq (33 mCi). According to the guide, how much classroom and laboratory training must the physician have completed?",
+      "options": [
+        "8 hours",
+        "60 hours",
+        "80 hours",
+        "200 hours"
+      ],
+      "answer": 2,
+      "explain": "For I-131 quantities ≤1.22 GBq (33 mCi), the written directive must be by a physician certified by a recognized specialty board or one who has successfully completed 80 hours of classroom and laboratory training applicable to oral I-131 use requiring a written directive. The 8-hour and 60-hour figures belong to the uptake, dilution, and excretion pathway.",
+      "ref": "s6-5-1-training-le-33"
+    },
+    {
+      "id": "RISC6-031",
+      "kind": "management",
+      "topic": "I-131 Therapy",
+      "stem": "No shielded therapy room is available for an inpatient receiving high-activity I-131. Which room arrangement is optimal?",
+      "options": [
+        "A semi-private room near the nursing station so staff can observe the patient closely",
+        "A corner private room away from stairwells and open areas, head of bed against the outside wall",
+        "A private room next to the stairwell, with the bed against the wall shared with the adjacent patient room",
+        "Any private room, with the bed placed in the center to maximize distance from all walls"
+      ],
+      "answer": 1,
+      "explain": "Where shielding is not available, a corner private room not next to a stairwell or open area is optimal, with the head of the bed against the outside wall. A shield between the door and the patient adds protection. Placing the patient near the nursing station increases staff exposure.",
+      "ref": "s6-5-1-1"
+    },
+    {
+      "id": "RISC6-032",
+      "kind": "management",
+      "topic": "I-131 Therapy",
+      "stem": "Which step belongs in preparing a hospital room before a patient receives I-131 therapy?",
+      "options": [
+        "Place linen and trash hampers outside the door for daily removal",
+        "Schedule daily housekeeping with gloves and shoe covers",
+        "Wrap the phone, faucet handles, and bedrails in plastic",
+        "Plan to remove patient-care materials from the room each day for decay-in-storage"
+      ],
+      "answer": 2,
+      "explain": "Room preparation includes radiation hazard and “no housekeeping services” signs on the door, linen and trash hampers placed inside the room, and plastic wrapping of frequently touched surfaces. Materials used in the patient's care stay in the room for the entire hospital stay, so hampers outside the door and daily housekeeping are wrong.",
+      "ref": "s6-5-1-1"
+    },
+    {
+      "id": "RISC6-033",
+      "kind": "management",
+      "topic": "I-131 Therapy",
+      "stem": "Which instruction is appropriate for a male inpatient after I-131 therapy?",
+      "options": [
+        "Limit fluid intake to reduce the volume of radioactive urine",
+        "Avoid showering for the first two weeks to limit spread of contamination",
+        "Use a urinal and have nursing staff measure and empty it",
+        "Sit while voiding and flush the toilet twice with the lid closed"
+      ],
+      "answer": 3,
+      "explain": "Male patients should sit while voiding and all patients should flush twice with the lid closed to reduce aerosolization. Vigorous hydration is encouraged because it hastens biologic elimination, frequent showers are encouraged because sweat is a contamination source, and patients may handle their own urine collection so staff avoid close contact.",
+      "ref": "s6-5-1-1"
+    },
+    {
+      "id": "RISC6-034",
+      "kind": "scenario",
+      "topic": "I-131 Therapy",
+      "stem": "The 16-year-old son and the 34-year-old husband (not pregnant visitors) of a woman hospitalized after I-131 therapy want to visit. Which plan is typical?",
+      "options": [
+        "Only the husband, typically for up to 30 minutes and at least 6 feet away",
+        "Both may visit, each for up to 30 minutes and at a distance of at least 6 feet",
+        "Only the husband, for up to 2 hours at a distance of at least 3 feet",
+        "Neither may visit until the patient has been released from the hospital"
+      ],
+      "answer": 0,
+      "explain": "Visitor safety is promoted by prohibiting pregnant visitors and visitors younger than 18 years, so the son may not visit. Policies vary, but visits are typically limited to 30 minutes with visitors at least 6 feet from the patient.",
+      "ref": "s6-5-1-1"
+    },
+    {
+      "id": "RISC6-035",
+      "kind": "numbers",
+      "topic": "I-131 Therapy",
+      "stem": "On day 2 after I-131 therapy, the survey reading at 1 meter from the patient's chest is 6 mrem/hr. How should this be interpreted under the guide's general discharge criterion?",
+      "options": [
+        "Must remain, because discharge requires 5 mrem/hr or less",
+        "Generally safe for discharge, since it is 7 mrem/hr or less",
+        "Must remain, because discharge requires 2 mrem/hr or less",
+        "Dose rate is irrelevant; discharge depends only on the administered activity"
+      ],
+      "answer": 1,
+      "explain": "When survey readings at 1 meter from the patient's chest are 7 mrem per hour or less, the patient is considered generally safe for discharge, though criteria vary by state and facility. A reading of 6 mrem/hr meets this criterion.",
+      "ref": "s6-5-1-1"
+    },
+    {
+      "id": "RISC6-036",
+      "kind": "management",
+      "topic": "I-131 Therapy",
+      "stem": "A patient who received a therapeutic dose of I-131 yesterday goes into cardiac arrest in the shielded room. What is the most appropriate response?",
+      "options": [
+        "Follow the facility's protocol and begin CPR with appropriate barriers",
+        "Delay resuscitation until the RSO has surveyed the room and the patient",
+        "Limit the code team to staff below half of their annual dose limit",
+        "Notify the NRC before anyone enters the room"
+      ],
+      "answer": 0,
+      "explain": "In cardiac arrest or other emergencies, staff should follow the facility's protocols; when the patient is at immediate risk of death or severe harm, many facilities relax radiation restrictions and allow the patient to be moved from the shielded room. Staff giving CPR should be cautious and use appropriate barriers rather than delay care for a survey.",
+      "ref": "s6-5-1-1"
+    },
+    {
+      "id": "RISC6-037",
+      "kind": "numbers",
+      "topic": "I-131 Therapy",
+      "stem": "NRC regulations allow a patient treated with I-131 to be released when the radiation dose to third parties is not likely to exceed which value?",
+      "options": [
+        "100 mrem (1 mSv)",
+        "300 mrem (3 mSv)",
+        "500 mrem (5 mSv)",
+        "5,000 mrem (50 mSv)"
+      ],
+      "answer": 2,
+      "explain": "Release is permitted when the dose to third parties is not likely to exceed 500 mrem (5 mSv). The 300 mrem (3 mSv) figure is the guide's estimate of average annual natural and background exposure, and 1 mSv is the threshold above which written instructions are required.",
+      "ref": "s6-5-1-2"
+    },
+    {
+      "id": "RISC6-038",
+      "kind": "scenario",
+      "topic": "I-131 Therapy",
+      "stem": "After outpatient I-131 therapy, a patient insists on staying in a hotel rather than going home or being hospitalized. What should the treating physician do?",
+      "options": [
+        "Refuse to release the patient until a private residence is arranged",
+        "Recommend the hotel, since it keeps the patient away from family members",
+        "Report the patient's intended destination to the NRC before release",
+        "Give adequate instructions on keeping doses to others as low as possible"
+      ],
+      "answer": 3,
+      "explain": "The NRC strongly discourages licensees from recommending hotels after treatment, but if a patient is adamant about going to an alternative location such as a hotel, the physician must still provide adequate instructions to keep doses to others as low as possible. Physicians should ask about the intended destination so they can tailor these instructions.",
+      "ref": "s6-5-1-2"
+    },
+    {
+      "id": "RISC6-039",
+      "kind": "concept",
+      "topic": "I-131 Therapy",
+      "stem": "When releasing a patient after I-131 therapy, on whom do the regulations assume the dose will principally fall, which is why physicians must consider the patient's living conditions?",
+      "options": [
+        "Hospital staff who prepare and discharge the patient after therapy",
+        "Family or other caregivers during the first few days at home",
+        "Members of the public encountered while the patient travels home",
+        "Coworkers once the patient returns to work after the first week"
+      ],
+      "answer": 1,
+      "explain": "The regulations assume the dose would apply principally to the patient's family or other caregivers during the first few days at home after treatment. Accordingly, treating physicians must consider living conditions and give instructions for avoiding unnecessary exposure to others.",
+      "ref": "s6-5-1-2"
+    },
+    {
+      "id": "RISC6-040",
+      "kind": "numbers",
+      "topic": "Patient Release",
+      "stem": "A patient has permanent I-125 seed implants. According to Table 7 (adapted from NRC Regulatory Guide 8.39), at or below what activity may the patient be released?",
+      "options": [
+        "0.33 GBq (9 mCi)",
+        "1.2 GBq (33 mCi)",
+        "2.4 GBq (64 mCi)",
+        "28 GBq (760 mCi)"
+      ],
+      "answer": 0,
+      "explain": "Table 7 lists 0.33 GBq (9 mCi) for an I-125 implant, with a corresponding dose rate of 0.01 mSv/hr (1 mrem/hr) at 1 meter. The 1.2 GBq (33 mCi) value is for I-131, 2.4 GBq (64 mCi) for In-111, and 28 GBq (760 mCi) for Tc-99m.",
+      "ref": "s6-5-1-3"
+    },
+    {
+      "id": "RISC6-041",
+      "kind": "scenario",
+      "topic": "Patient Release",
+      "stem": "A licensee plans to release a patient whose calculated total effective dose equivalent to any other individual is likely to be 2 mSv (0.2 rem). What applies?",
+      "options": [
+        "Not permitted, because the likely dose to others exceeds 1 mSv (0.1 rem)",
+        "Permitted, with instructions (including written ones) to keep doses to others ALARA",
+        "Permitted with verbal instructions only, because the dose is below 5 mSv (0.5 rem)",
+        "Permitted with no instructions needed, because the dose is below 5 mSv (0.5 rem)"
+      ],
+      "answer": 1,
+      "explain": "Release is allowed when the dose to any other individual is not likely to exceed 5 mSv (0.5 rem). Because the dose is likely to exceed 1 mSv (0.1 rem), the licensee must provide instructions, including written instructions, on keeping doses to others as low as reasonably achievable; verbal instructions alone do not satisfy this.",
+      "ref": "s6-5-1-3"
+    },
+    {
+      "id": "RISC6-042",
+      "kind": "regulation",
+      "topic": "Patient Release",
+      "stem": "A breastfeeding mother is released after a radiopharmaceutical administration. If breastfeeding continued uninterrupted, her infant's dose could exceed 1 mSv (0.1 rem). What must the release instructions also include?",
+      "options": [
+        "A requirement that another adult care for the infant for 30 days after release",
+        "Only a recommendation to pump and store milk until it can be surveyed by the RSO",
+        "Nothing further, unless the infant's dose could exceed 5 mSv (0.5 rem) without interruption",
+        "Guidance on interrupting or stopping breastfeeding, and consequences of ignoring it"
+      ],
+      "answer": 3,
+      "explain": "If the dose to a breastfeeding infant or child could exceed 1 mSv (0.1 rem) assuming no interruption, the instructions must include guidance on interrupting or discontinuing breastfeeding and information on the consequences of failing to follow it. The 5 mSv (0.5 rem) figure is the threshold for keeping a 3-year record that these instructions were given, not for providing them.",
+      "ref": "s6-5-1-3"
+    },
+    {
+      "id": "RISC6-043",
+      "kind": "regulation",
+      "topic": "Patient Release",
+      "stem": "For which release basis must the licensee keep a record of the basis for authorizing release for 3 years?",
+      "options": [
+        "An administered activity below the Table 7 column 1 value",
+        "A dose calculation using the administered activity and the physical half-life",
+        "A dose calculation that uses an occupancy factor less than 0.25 at 1 meter",
+        "Release of any patient who received a diagnostic radiopharmaceutical"
+      ],
+      "answer": 2,
+      "explain": "A 3-year record of the release basis is required when the dose is calculated using retained rather than administered activity, an occupancy factor less than 0.25 at 1 meter, the biological or effective half-life, or self-shielding by tissue. Release based simply on administered activity below Table 7 column 1 does not trigger this record.",
+      "ref": "s6-5-1-3"
+    },
+    {
+      "id": "RISC6-044",
+      "kind": "pitfall",
+      "topic": "Patient Release",
+      "stem": "Table 7 lists N/A for Y-90 in both the activity and dose rate columns. What does this mean?",
+      "options": [
+        "Y-90 patients cannot be released at any activity and must remain hospitalized until decay",
+        "Limits do not apply, because public exposure from usual administered activities is minimal",
+        "Y-90 releases are governed by the FDA rather than by the NRC",
+        "The licensee must calculate a patient-specific dose before every Y-90 release"
+      ],
+      "answer": 1,
+      "explain": "Footnote c of Table 7 states that activity and dose rate limits are not applicable for Y-90 because of the minimal exposures to members of the public from activities normally administered for diagnostic or therapeutic purposes. N/A does not mean release is prohibited.",
+      "ref": "s6-5-1-3"
+    },
+    {
+      "id": "RISC6-045",
+      "kind": "scenario",
+      "topic": "Training",
+      "stem": "A board-certified physician wants AU status for parenteral administration of an alpha-emitting therapeutic radiopharmaceutical that requires a written directive. Besides the required training, what work experience must be documented?",
+      "options": [
+        "At least ten parenteral cases, supervised by any AU named on the license regardless of use",
+        "Observation of one parenteral case under the supervision of the RSO",
+        "At least three parenteral cases, supervised by an AU who meets the parenteral requirements",
+        "No documented case experience, provided the physician passed the specialty board examination"
+      ],
+      "answer": 2,
+      "explain": "The parenteral pathway requires training plus work experience under the supervision of an AU who meets the parenteral requirements, including administering dosages in at least three cases of parenteral administration, along with a written attestation. Board certification does not replace the case requirement.",
+      "ref": "s6-5-2-training"
+    },
+    {
+      "id": "RISC6-046",
+      "kind": "scenario",
+      "topic": "Hot Lab",
+      "stem": "A technologist draws up a patient dosage in an imaging room, then leaves for 15 minutes with the room unlocked and unattended. Which requirement has been violated?",
+      "options": [
+        "All patient dosages must be assayed again by an ANP before they leave the hot lab",
+        "Dosages may be prepared only inside a fume hood in the hot lab",
+        "Patient dosages must be administered within 5 minutes of their assay",
+        "Licensed material must be in a locked room or under constant surveillance"
+      ],
+      "answer": 3,
+      "explain": "Licensed materials must be secured, either by storage in a locked room such as the hot lab or by constant surveillance, as in imaging rooms where patient dosages may be located. An unlocked, unattended room meets neither condition.",
+      "ref": "s6-6"
+    },
+    {
+      "id": "RISC6-047",
+      "kind": "numbers",
+      "topic": "Hot Lab",
+      "stem": "How often must a licensee provide radiation safety instruction to nursing staff caring for patients who cannot be released?",
+      "options": [
+        "Initially and at least annually",
+        "Only at the time of hire",
+        "Initially and every 3 years",
+        "Before each therapy patient is admitted"
+      ],
+      "answer": 0,
+      "explain": "A licensee shall provide radiation safety instruction, initially and at least annually, to personnel caring for patients who cannot be released, covering patient and visitor control, contamination and waste control, and notification of the RSO and AU in emergencies or death. A record of individuals receiving instruction must be kept.",
+      "ref": "s6-6-1-safety-instruction"
+    },
+    {
+      "id": "RISC6-048",
+      "kind": "scenario",
+      "topic": "Hot Lab",
+      "stem": "Two inpatients have received therapy with unsealed byproduct material and neither can be released. Only one private room with a private bathroom is free. Which arrangement is permitted?",
+      "options": [
+        "One patient may share a room with a nonradioactive patient if a portable shield is placed between them",
+        "The two patients may share the room, since both received unsealed therapy and cannot be released",
+        "The second patient must be transferred to another licensee's facility",
+        "The second patient may go to a semi-private room with a shared bathroom"
+      ],
+      "answer": 1,
+      "explain": "A patient who cannot be released must be quartered either in a private room with a private sanitary facility or with another individual who also received unsealed byproduct therapy and also cannot be released. Sharing with a nonradioactive patient is not allowed, even with a shield.",
+      "ref": "s6-6-1-safety-precautions"
+    },
+    {
+      "id": "RISC6-049",
+      "kind": "management",
+      "topic": "Hot Lab",
+      "stem": "A hospitalized patient receiving unsealed byproduct therapy who cannot yet be released dies unexpectedly overnight. Whom must the licensee notify as soon as possible?",
+      "options": [
+        "The NRC Operations Center",
+        "The state health department and the medical examiner",
+        "The RSO (or designee) and the authorized user",
+        "The radiation safety committee chair and the nursing representative"
+      ],
+      "answer": 2,
+      "explain": "The licensee shall notify the RSO, or their designee, and the AU as soon as possible if the patient has a medical emergency or dies. Staff instruction must also cover this notification.",
+      "ref": "s6-6-1-safety-precautions"
+    },
+    {
+      "id": "RISC6-050",
+      "kind": "concept",
+      "topic": "Generators",
+      "stem": "In a chromatographic Mo-99/Tc-99m generator, which component ensures the sterility of the [Tc-99m] NaTcO4 eluate?",
+      "options": [
+        "The lead shielding around the column",
+        "The Al2O3 column on which Mo-99 is fixed",
+        "An additional bacteriological filter",
+        "Isotonic saline added after elution"
+      ],
+      "answer": 2,
+      "explain": "The guide states that the Mo-99/Tc-99m generator has an additional bacteriological filter to ensure the sterility of the eluate. The Al2O3 column binds Mo-99 and the lead shielding surrounds the column for radiation protection; neither provides sterility.",
+      "ref": "s6-6-2-1-eluting"
+    },
+    {
+      "id": "RISC6-051",
+      "kind": "scenario",
+      "topic": "Generators",
+      "stem": "A Mo-99/Tc-99m generator eluate contains 800 mCi of Tc-99m and 160 µCi of Mo-99. What is the correct conclusion?",
+      "options": [
+        "0.2 µCi/mCi; exceeds the 0.15 µCi/mCi limit, so it may not be given",
+        "0.2 µCi/mCi; below the 0.5 µCi/mCi limit, so it is acceptable",
+        "0.02 µCi/mCi; below the 0.15 µCi/mCi limit, so it is acceptable",
+        "0.2 µCi/mCi; acceptable if the dosage is given within 6 hours of elution"
+      ],
+      "answer": 0,
+      "explain": "160 µCi divided by 800 mCi is 0.2 µCi of Mo-99 per mCi of Tc-99m. A licensee may not administer a radiopharmaceutical containing more than 0.15 kBq of Mo-99 per MBq of Tc-99m (0.15 µCi per mCi), so this eluate fails.",
+      "ref": "s6-6-2-2-permissible"
+    },
+    {
+      "id": "RISC6-052",
+      "kind": "regulation",
+      "topic": "Generators",
+      "stem": "For an Sr-82/Rb-82 generator, when should the concentrations of Sr-82 and Sr-85 in the eluate be measured?",
+      "options": [
+        "Before the first patient of the day",
+        "Once a week",
+        "Only when the generator is first received",
+        "After the last patient of the day"
+      ],
+      "answer": 0,
+      "explain": "The guide states that for Sr-82/Rb-82 generators, the concentrations of Sr-82 and Sr-85 should be measured before the first patient of the day. Limits are 0.02 µCi Sr-82 and 0.2 µCi Sr-85 per mCi of Rb-82; measuring after the last patient would be too late to prevent an excessive administration.",
+      "ref": "s6-6-2-2-permissible"
+    },
+    {
+      "id": "RISC6-053",
+      "kind": "regulation",
+      "topic": "Generators",
+      "stem": "A licensee discovers that a generator eluate exceeded the permissible breakthrough concentration. What are the reporting deadlines?",
+      "options": [
+        "Telephone within 24 hours; written report within 15 calendar days",
+        "Telephone within 7 calendar days; written report within 30 calendar days",
+        "Written report within 60 days; no telephone report is required",
+        "Telephone within 30 calendar days; written report only if a patient was dosed"
+      ],
+      "answer": 1,
+      "explain": "The licensee shall report by telephone within 7 calendar days after discovering that an eluate exceeded the permissible concentration and submit a written report to the NRC within 30 calendar days. The written report covers action taken, patient dose assessment and methodology if administered, and the probable cause.",
+      "ref": "s6-6-2-2-permissible"
+    },
+    {
+      "id": "RISC6-054",
+      "kind": "pitfall",
+      "topic": "Generators",
+      "stem": "Which statement about Ge-68 breakthrough from Ge-68/Ga-68 generators is correct according to the guide?",
+      "options": [
+        "The limit is 0.15 kBq Ge-68 per MBq Ga-68, the same as the Mo-99 limit",
+        "Breakthrough cannot occur, because Ga-68 for clinical use is produced only in cyclotrons",
+        "No limit is specified; applicants commit individually to safety protocols with the NRC",
+        "The limit is 0.02 kBq Ge-68 per MBq Ga-68, matching the limit for Sr-82 breakthrough"
+      ],
+      "answer": 2,
+      "explain": "Ge-68/Ga-68 generators can have parent breakthrough like Mo-99/Tc-99m and Sr-82/Rb-82 generators, but no similar breakthrough limit is specified; applicants must commit individually to safety protocols with the NRC. Ga-68 can come from a cyclotron or a generator, so breakthrough is possible.",
+      "ref": "s6-6-2-2-permissible"
+    },
+    {
+      "id": "RISC6-055",
+      "kind": "regulation",
+      "topic": "Recordkeeping",
+      "stem": "A vial of I-131 is found to be missing from the hot lab, and it appears an exposure could result to persons in unrestricted areas. What reporting is required?",
+      "options": [
+        "A telephone report to the NRC, then a written report within 30 days",
+        "A written report within 30 days, with no telephone report",
+        "Internal documentation only, unless the material is not recovered within 1 year",
+        "A telephone report within 7 days and a written report at license renewal"
+      ],
+      "answer": 0,
+      "explain": "Each licensee shall report by telephone to the NRC any lost, stolen, or missing licensed material if it appears an exposure could result to persons in unrestricted areas, then make a written report within 30 days after the telephone report. The written report describes the material, circumstances, disposition, exposures, recovery actions, and measures to prevent recurrence.",
+      "ref": "s6-6-3"
+    },
+    {
+      "id": "RISC6-056",
+      "kind": "numbers",
+      "topic": "Recordkeeping",
+      "stem": "How long must a licensee retain records of actions related to the RSO and radiation protection program changes?",
+      "options": [
+        "1 year",
+        "5 years",
+        "3 years",
+        "Until license termination"
+      ],
+      "answer": 1,
+      "explain": "A licensee shall retain a record of actions for 5 years for the RSO and radiation program changes, including a summary of actions and a signature of licensee management. Most other records in this section, such as written directives, dosages, and surveys, are kept for 3 years.",
+      "ref": "s6-6-3-rso-records"
+    },
+    {
+      "id": "RISC6-057",
+      "kind": "numbers",
+      "topic": "Recordkeeping",
+      "stem": "A nuclear medicine department is purging old files. For how long must it have retained a copy of each written directive?",
+      "options": [
+        "1 year",
+        "5 years",
+        "10 years",
+        "3 years"
+      ],
+      "answer": 3,
+      "explain": "A licensee shall retain a copy of each written directive for 3 years. The 5-year period applies to records of RSO and radiation protection program changes.",
+      "ref": "s6-6-3-wd-records"
+    },
+    {
+      "id": "RISC6-058",
+      "kind": "regulation",
+      "topic": "Recordkeeping",
+      "stem": "Which element must be included in the record of each dosage determination of unsealed byproduct material for medical use?",
+      "options": [
+        "The lot number of the kit used to prepare the dosage",
+        "The name of the physician who referred the patient",
+        "The name of the person who determined the dosage",
+        "The patient's body weight and height on the day of the study"
+      ],
+      "answer": 2,
+      "explain": "The dosage record must contain the radiopharmaceutical, the patient's name or identification number, the prescribed dosage, the determined dosage with date and time (or a notation that total activity is less than 1.1 MBq [30 µCi]), and the name of the person who determined the dosage. Kit lot numbers are not among the listed elements.",
+      "ref": "s6-6-3-dosage-records"
+    },
+    {
+      "id": "RISC6-059",
+      "kind": "scenario",
+      "topic": "Recordkeeping",
+      "stem": "A technologist's dosimetry report shows a dose in excess of the occupational dose limit for adults. Which report does the licensee owe?",
+      "options": [
+        "A telephone report within 24 hours, with no written follow-up required",
+        "A written report within 30 days, with identifiers labeled as Privacy Act information",
+        "A written summary included with the next annual review of the radiation protection program",
+        "A report only if the dose exceeds 10 times the occupational limit for adults"
+      ],
+      "answer": 1,
+      "explain": "Each licensee shall submit a written report within 30 days after learning of doses in excess of the occupational limits for adults or minors, the embryo/fetus limits, or the public limits. For occupationally overexposed individuals, the report includes name, Social Security account number, and date of birth, labeled “Privacy Act Information: Not for Public Disclosure.” The 10-times figure in the guide refers to unrestricted area limits, not occupational dose.",
+      "ref": "s6-6-3"
+    },
+    {
+      "id": "RISC6-060",
+      "kind": "numbers",
+      "topic": "Recordkeeping",
+      "stem": "How often is the physical inventory of sealed sources and brachytherapy sources performed, and how long are its records retained?",
+      "options": [
+        "Quarterly; 1 year",
+        "Annually; 5 years",
+        "Semi-annually; 5 years",
+        "Semi-annually; 3 years"
+      ],
+      "answer": 3,
+      "explain": "The guide refers to a semi-annual physical inventory of sealed sources and brachytherapy sources, with records retained for 3 years, the same retention as leak test records. The 5-year retention applies only to RSO and radiation protection program change records.",
+      "ref": "s6-6-3-leak-test-records"
+    }
+  ]
+}

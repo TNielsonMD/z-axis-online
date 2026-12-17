@@ -1,0 +1,4 @@
+[
+  { "file": "PHY14-p1", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 6, "figure": "Figure 6", "panels": "a and b", "crop": [0.225, 0.058, 0.885, 0.275], "note": "flat-panel saturation (clipping) from excessive manual technique: lost femurs and clipped diaphragm" },
+  { "file": "PHY14-p2", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 9, "figure": "Figure 10", "panels": "all (image and magnified inset)", "crop": [0.115, 0.06, 0.633, 0.292], "note": "pillow edge recorded in the gain calibration appears as an inverse lucent line" }
+]

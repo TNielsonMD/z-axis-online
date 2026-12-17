@@ -1,0 +1,175 @@
+{
+  "slot": "RS03",
+  "questions": [
+    {
+      "kind": "concept",
+      "stem": "A 58-year-old man develops a sharply marginated, rectangular area of erythema on his upper back 3 weeks after a prolonged TIPS revision that required extensive fluoroscopy. Which statement best describes this type of radiation effect?",
+      "options": [
+        "It occurs above a threshold dose, and its severity increases with dose",
+        "It has no threshold, and its probability increases with dose",
+        "Its severity is independent of the dose received",
+        "It appears only in the offspring of the exposed patient",
+        "It is expected only decades after the exposure"
+      ],
+      "answer": 0,
+      "explain": "Skin injury after fluoroscopy is a deterministic (tissue) reaction: it does not occur below a threshold, and above it the severity rises with dose. The skin at the beam entrance site receives the highest dose of any tissue, which is why it is the main concern in long interventional cases. A no-threshold effect whose probability, not severity, rises with dose is a stochastic effect such as radiation-induced cancer.",
+      "ref": "s2"
+    },
+    {
+      "kind": "physics",
+      "stem": "During a fluoroscopic embolization, a circulating nurse standing 1 m from the patient moves back to 2 m from the patient. Assuming the patient is a point source of scatter, how does her exposure rate change?",
+      "options": [
+        "Reduced to one-sixteenth",
+        "Reduced to one-quarter",
+        "Reduced to one-half",
+        "Unchanged"
+      ],
+      "fixed": true,
+      "answer": 1,
+      "explain": "Exposure falls with the inverse square of the distance from the source, so doubling the distance reduces it to (1/2)^2 = one-quarter. Answering one-half is the common error of assuming a linear relationship. Distance is one of the three basic protective measures, together with time and shielding.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A department's quality program ranks interventional radiologists by patient radiation dose using only the total fluoroscopy time recorded for each case. What is the main problem with this approach?",
+      "options": [
+        "Fluoroscopy time correlates poorly with actual patient dose",
+        "Fluoroscopy time overestimates dose from digital subtraction runs",
+        "Fluoroscopy time measures operator dose rather than patient dose",
+        "Fluoroscopy time cannot be compared between operators",
+        "Fluoroscopy time is not recorded by modern units"
+      ],
+      "answer": 0,
+      "explain": "Fluoroscopy time is often used as a stand-in for procedural dose, but it correlates poorly with the dose actually delivered, because it ignores acquisition runs, frame rate, beam geometry, collimation and patient size. It should therefore not be used on its own as a dose indicator; dose metrics such as reference air kerma and kerma-area product are better. Time still matters for protection, but it is not a reliable measure of dose.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A new interventional radiology fellow is issued two personal dosimeters, as recommended for interventional staff. Where should they be worn?",
+      "options": [
+        "One under the apron at the waist or chest and one at the collar outside the apron",
+        "Both at the collar outside the apron and thyroid shield",
+        "Both under the apron at the waist",
+        "One outside the apron at the waist and one under the thyroid shield",
+        "One on the dominant ring finger and one on the apron's back panel"
+      ],
+      "answer": 0,
+      "explain": "The two-dosimeter method uses one badge under the apron, which measures dose to the shielded trunk, and one at the collar outside the apron, which reflects dose to the unshielded head, neck and eye lens. The two readings are combined to estimate effective dose. A badge worn only outside the apron greatly overestimates effective dose, and one worn only under it misses the lens dose.",
+      "ref": "s5"
+    },
+    {
+      "kind": "physics",
+      "stem": "An interventional radiologist's monthly report shows 4.0 mSv on the collar dosimeter outside the apron and 0.2 mSv on the waist dosimeter under the apron. Using the US two-dosimeter formula E = 0.5 HW + 0.025 HN, what is the estimated effective dose for the month?",
+      "options": [
+        "0.1 mSv",
+        "0.2 mSv",
+        "2.1 mSv",
+        "4.2 mSv"
+      ],
+      "fixed": true,
+      "answer": 1,
+      "explain": "E = 0.5 x 0.2 + 0.025 x 4.0 = 0.1 + 0.1 = 0.2 mSv. The collar reading gets a very small weighting because the apron shields most radiosensitive organs, so simply adding the badges (4.2 mSv) greatly overestimates effective dose. The collar reading on its own is still useful as an estimate of eye lens dose.",
+      "ref": "s5"
+    },
+    {
+      "kind": "concept",
+      "stem": "A radiation safety officer reviews the dosimetry of an interventional radiology technologist. What is the annual occupational effective dose limit for a radiation worker in the United States?",
+      "options": [
+        "1 mSv",
+        "5 mSv",
+        "20 mSv",
+        "50 mSv",
+        "150 mSv"
+      ],
+      "fixed": true,
+      "answer": 3,
+      "explain": "The annual occupational limit on whole-body effective dose is 50 mSv (5 rem). 1 mSv is the annual limit for members of the public, and 5 mSv is the limit for the embryo or fetus of a declared pregnant worker over the whole pregnancy. Dose limits are ceilings that should not be approached; ALARA applies well below them.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "An interventional radiologist who performs many fluoroscopically guided biliary drainages wears a ring dosimeter. What is the annual occupational equivalent dose limit for the hands and other extremities?",
+      "options": [
+        "50 mSv",
+        "150 mSv",
+        "500 mSv",
+        "1000 mSv"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "The annual equivalent dose limit for the extremities and skin is 500 mSv, ten times the whole-body effective dose limit of 50 mSv. The hands are often the body part closest to the patient and the primary beam, which is why ring dosimetry is used for operators who work near the field. Collimation, oblique views and keeping the hands out of the beam are the main ways to reduce hand dose.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 29-year-old interventional radiology technologist formally declares her pregnancy to the radiation safety officer. What is the US Nuclear Regulatory Commission dose limit to the embryo or fetus for the entire pregnancy?",
+      "options": [
+        "0.5 mSv",
+        "1 mSv",
+        "5 mSv",
+        "50 mSv",
+        "100 mSv"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "The NRC limits dose to the embryo or fetus of a declared pregnant worker to 5 mSv over the whole gestation. The tempting 0.5 mSv is the NCRP recommendation for the monthly equivalent dose once pregnancy is known, not the limit for the whole pregnancy. 100 mGy is roughly the level below which fetal risk is considered negligible; it is not an occupational limit.",
+      "ref": "s21"
+    },
+    {
+      "kind": "management",
+      "stem": "The same pregnant technologist will continue to work in the angiography suite while wearing a lead apron. Where should the dosimeter used to estimate fetal dose be worn?",
+      "options": [
+        "At the waist or abdomen under the apron",
+        "At the waist outside the apron",
+        "At the collar outside the thyroid shield",
+        "On the ring finger of the dominant hand",
+        "On the back of the apron"
+      ],
+      "answer": 0,
+      "explain": "Fetal dose is estimated with a dosimeter worn at the waist or abdomen under the protective apron, read monthly. That reflects the radiation that actually reaches the conceptus through the apron. A badge outside the apron or at the collar records unshielded dose and would greatly overestimate fetal exposure.",
+      "ref": "s21"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "During a TIPS procedure, a sterile disposable bismuth-barium shielding drape is placed on the patient to reduce operator scatter exposure. Which placement error can sharply increase the patient's radiation dose?",
+      "options": [
+        "Placing the drape within the primary beam",
+        "Placing the drape between the image receptor and the operator",
+        "Placing the drape on the operator's side of the patient",
+        "Placing the drape near the vascular access site",
+        "Placing the drape just outside the collimated field"
+      ],
+      "answer": 0,
+      "explain": "Patient-mounted shields reduce scatter only when they sit outside the primary beam, between the scatter source and the operator. If the drape is in the field of view, the automatic exposure control raises beam output to penetrate it, and the patient's dose rises sharply. Positions near the access site, on the operator's side and just outside the field are correct and intended.",
+      "ref": "s13"
+    },
+    {
+      "kind": "management",
+      "stem": "An interventional radiologist works mostly with her head turned toward the monitor, so scattered radiation reaches her eyes from the side. Which feature matters most when she chooses leaded eyewear?",
+      "options": [
+        "Large lenses with effective side shields",
+        "Lead equivalence of at least 1.0 mm",
+        "A low-profile sports-wrap frame",
+        "A lightweight frame without side panels",
+        "Tinted lenses that reduce monitor glare"
+      ],
+      "answer": 0,
+      "explain": "Because the operator's head is usually turned relative to the scatter source, much of the lens dose arrives laterally, so large lenses and good side shielding (and a good fit) matter most. Glasses of about 0.35 mm and 0.5 mm lead equivalence protect similarly, so a thicker 1.0 mm lens adds weight but little benefit. Sports-wrap and low-profile designs give the least side protection.",
+      "ref": "s17"
+    },
+    {
+      "kind": "concept",
+      "stem": "A radiation safety committee wants to reduce the dose to interventional staff during long embolization procedures. What is the main source of radiation exposure to the operator and staff?",
+      "options": [
+        "Scatter from the patient",
+        "Leakage from the x-ray tube housing",
+        "Primary beam transmitted through the patient",
+        "Backscatter from the image receptor",
+        "Scatter from the ceiling-mounted shield"
+      ],
+      "answer": 0,
+      "explain": "The patient is the main source of occupational exposure: radiation scattered from the irradiated volume reaches the staff. Anything that lowers patient dose (collimation, low pulse rates, less fluoroscopy, good image-chain geometry) therefore also lowers staff dose. Shields such as table skirts and ceiling-mounted screens work by blocking this patient scatter. Tube leakage is small because the housing is shielded.",
+      "ref": "s9"
+    }
+  ]
+}

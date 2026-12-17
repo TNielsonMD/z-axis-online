@@ -1,0 +1,455 @@
+{
+  "slot": "RISC5",
+  "questions": [
+    {
+      "id": "RISC5-001",
+      "kind": "regulation",
+      "topic": "Drug Approval",
+      "stem": "A university team wants to give a new, not yet approved PET tracer to human research subjects. Through which FDA pathway must the investigational drug be approved?",
+      "options": [
+        "An Abbreviated New Drug Application (ANDA)",
+        "An amendment to the hospital's NRC medical use license",
+        "A New Drug Application (NDA) filed after the study ends",
+        "An Investigational New Drug (IND) application"
+      ],
+      "answer": 3,
+      "explain": "Investigational drugs must be approved by the FDA for research purposes with an Investigational New Drug (IND) application. NDA and ANDA are the pathways for approved clinical radiopharmaceuticals, and an NRC license amendment does not provide FDA drug approval.",
+      "ref": "s5-intro"
+    },
+    {
+      "id": "RISC5-002",
+      "kind": "scenario",
+      "topic": "Dosage Labels",
+      "stem": "A technologist draws a dose into a labeled syringe and places it in a tungsten syringe shield that completely hides the syringe label. What labeling is required?",
+      "options": [
+        "No further labeling is needed, because the syringe inside is already labeled",
+        "The patient's name must be written on the syringe barrel",
+        "The shield must also be labeled to identify the radiopharmaceutical",
+        "The shield must carry a White I transportation label"
+      ],
+      "answer": 2,
+      "explain": "Each syringe or vial of unsealed byproduct material must be labeled to identify the radiopharmaceutical, and syringe/vial shields must also be labeled unless the syringe/vial label is visible when shielded. Here the label is hidden, so the shield needs its own label.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "RISC5-003",
+      "kind": "regulation",
+      "topic": "Dosage Labels",
+      "stem": "A radiopharmaceutical dosage label must include each of the following EXCEPT:",
+      "options": [
+        "The radiopharmaceutical expiration date and time",
+        "The name of the referring physician",
+        "The prescription or lot number",
+        "The chemical form of the radiopharmaceutical"
+      ],
+      "answer": 1,
+      "explain": "Dosage labels require the radionuclide, chemical form, amount with date/time of measurement, expiration date and time, quantity, dispensing pharmacy name/address/telephone, prescription or lot number, and the radiopharmaceutical name. The referring physician's name is not on that list.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "RISC5-004",
+      "kind": "scenario",
+      "topic": "Dosage Labels",
+      "stem": "A nuclear pharmacy is dispensing autologous In-111–labeled white blood cells for reinjection. Which requirements apply when it is dispensed?",
+      "options": [
+        "The label must contain the patient's date of birth and medical record number, but not the name",
+        "The label must state the referring physician and indication, and no seal is needed",
+        "The patient's name on the label and a tamper-evident seal on the delivery container",
+        "Only a tamper-evident seal is required, because patient names are never placed on labels"
+      ],
+      "answer": 2,
+      "explain": "When dispensing, labels for radiolabeled blood components and radiotherapies must contain the patient's name, and a tamper-evident seal must be affixed to the delivery container. Identifiers other than the name do not satisfy the labeling requirement for blood components.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "RISC5-005",
+      "kind": "scenario",
+      "topic": "Dosage Labels",
+      "stem": "A nuclear pharmacy dispenses a diagnostic Tc-99m dosage early in the morning before the patient's name is available. What does the guide require?",
+      "options": [
+        "Associate the name with the prescription within 24 hours and retain it for 3 years",
+        "Link the name to the prescription within 72 hours of dispensing; retain it 3 years",
+        "Associate the name within 72 hours and retain it for 1 year",
+        "Obtain the name before the dosage is dispensed; no exemption exists"
+      ],
+      "answer": 1,
+      "explain": "A 72-hour exemption allows the name to be obtained later for diagnostic dosing; no later than 72 hours after dispensing, the name must be associated with the prescription in a readily retrievable manner and retained for 3 years. A 24-hour window or 1-year retention does not match the guide.",
+      "ref": "s5-1-1"
+    },
+    {
+      "id": "RISC5-006",
+      "kind": "scenario",
+      "topic": "Dosage Range",
+      "stem": "An authorized user prescribes 15 mCi for a bone scan. Which measured dosage may be administered without the authorized user modifying the prescription?",
+      "options": [
+        "18.5 mCi",
+        "11.5 mCi",
+        "19.0 mCi",
+        "17.5 mCi"
+      ],
+      "answer": 3,
+      "explain": "The administered dosage may vary from the prescribed dosage by ±20%, which for 15 mCi is 12 to 18 mCi. Only 17.5 mCi falls in that range; 11.5 mCi is more than 20% below and 18.5 and 19.0 mCi are more than 20% above.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "RISC5-007",
+      "kind": "pitfall",
+      "topic": "Dosage Range",
+      "stem": "For medical reasons, an authorized user wants a patient to receive a dosage more than 20% above the prescribed dosage range. Which statement is correct?",
+      "options": [
+        "It is allowed once the AU revises the prescription to encompass that dosage",
+        "It is never allowed; the 20% limit cannot be exceeded even by the authorized user",
+        "It is allowed for therapeutic but not for diagnostic dosages",
+        "It is allowed if the reason is documented in the patient record"
+      ],
+      "answer": 0,
+      "explain": "The authorized user can direct an administered dosage more than 20% outside the prescribed range for medical purposes, but must first modify the prescription to a revised dosage/dosage range that encompasses the dosage to be given. What gets a licensee cited is knowingly administering a dosage that differs by more than 20% without such a revision.",
+      "ref": "s5-1-2"
+    },
+    {
+      "id": "RISC5-008",
+      "kind": "concept",
+      "topic": "Patient Identity",
+      "stem": "Before a radiopharmaceutical is administered, which pair would serve as two acceptable patient identifiers?",
+      "options": [
+        "Name and room number",
+        "Date of birth and the scheduled examination",
+        "Date of birth and telephone number",
+        "Name and the ordering physician"
+      ],
+      "answer": 2,
+      "explain": "Identity must be confirmed with two patient identifiers, and the guide's examples include the name, an assigned identification number, telephone number, date of birth, a person-specific identifier, or electronic coding with two or more person-specific identifiers. A room number, scheduled exam, or ordering physician is not person-specific.",
+      "ref": "s5-2"
+    },
+    {
+      "id": "RISC5-009",
+      "kind": "management",
+      "topic": "Patient Identity",
+      "stem": "An unconscious, unidentified trauma patient needs an urgent nuclear medicine study. How should identification be handled?",
+      "options": [
+        "Delay the study until two formal identifiers are verified",
+        "Proceed without identifiers, since emergencies are exempt",
+        "Keep using the temporary identifier for the rest of the admission for consistency",
+        "Use a temporary identification, then switch to formal identifiers once obtained"
+      ],
+      "answer": 3,
+      "explain": "When a patient's identity cannot be verified, a temporary means of identification must be used, formal identification should occur as soon as possible, and the new identifying information should then be used. Keeping the temporary identifier after formal identity is known goes against that guidance.",
+      "ref": "s5-2"
+    },
+    {
+      "id": "RISC5-010",
+      "kind": "pitfall",
+      "topic": "Patient Identity",
+      "stem": "A well-known public figure is registered under an alias for a thyroid uptake study. Which statement reflects the guide?",
+      "options": [
+        "National standards define how aliases replace the patient's real identifiers",
+        "A single identifier is sufficient when an approved alias is on file",
+        "The alias may not be used; the real name must appear on every record",
+        "Two identifiers should still be used, since no standards exist for aliases"
+      ],
+      "answer": 3,
+      "explain": "No standards exist for the use of an alias to protect anonymity, so organizations should evaluate the risks and use two identifiers regardless of the alias. The alias does not reduce the two-identifier requirement.",
+      "ref": "s5-2"
+    },
+    {
+      "id": "RISC5-011",
+      "kind": "numbers",
+      "topic": "Fetal Dose",
+      "stem": "Above what dose equivalent to an embryo/fetus, resulting from byproduct material given to a pregnant patient, must a licensee report the event (unless specifically approved in advance by the authorized user)?",
+      "options": [
+        "5 rem (50 mSv)",
+        "0.5 rem (5 mSv)",
+        "10 rem (100 mSv)",
+        "50 rem (500 mSv)"
+      ],
+      "answer": 0,
+      "explain": "Licensees must report any dose to an embryo/fetus greater than 5 rem (50 mSv) dose equivalent resulting from byproduct administration to a pregnant individual, unless it was specifically approved in advance by the authorized user. 0.5 rem is ten times lower than this reporting threshold.",
+      "ref": "s5-3"
+    },
+    {
+      "id": "RISC5-012",
+      "kind": "scenario",
+      "topic": "Fetal Dose",
+      "stem": "After a patient receives a therapeutic radiopharmaceutical, the licensee learns she was pregnant at the time; the estimated fetal dose is 6 rem. What is the first required notification to the NRC?",
+      "options": [
+        "Mail a written report to the NRC Regional Office within 30 days",
+        "Telephone the NRC Operations Center by the next calendar day",
+        "No NRC notification, because the dose is below 10 rem",
+        "Telephone the NRC only if fetal harm is later confirmed"
+      ],
+      "answer": 1,
+      "explain": "A fetal dose greater than 5 rem (50 mSv) not approved in advance requires a telephone notification to the NRC Operations Center no later than the next calendar day after discovery. A written report to the NRC Regional Office follows within 15 days, not 30, and no confirmed harm is needed.",
+      "ref": "s5-3"
+    },
+    {
+      "id": "RISC5-013",
+      "kind": "numbers",
+      "topic": "Fetal Dose",
+      "stem": "After the telephone notification of a reportable dose to an embryo/fetus or nursing child, within what time must the licensee submit a written report to the NRC Regional Office?",
+      "options": [
+        "15 days of discovery",
+        "5 days of discovery",
+        "30 days of discovery",
+        "60 days of discovery"
+      ],
+      "answer": 0,
+      "explain": "Licensees must submit a written report to the NRC Regional Office within 15 days of discovery. Five days is the deadline for reporting a leaking sealed source, not a fetal or nursing child dose.",
+      "ref": "s5-3"
+    },
+    {
+      "id": "RISC5-014",
+      "kind": "regulation",
+      "topic": "Fetal Dose",
+      "stem": "A licensee is drafting the written NRC report for a reportable dose to a nursing child. Which item must NOT be included?",
+      "options": [
+        "The mother's or child's name",
+        "The prescribing physician's name",
+        "Why the event occurred",
+        "Actions taken or planned to prevent recurrence"
+      ],
+      "answer": 0,
+      "explain": "The report must not include the individual's or child's name or any other identifying information. The licensee's name, prescribing physician's name, a description of the event, why it occurred, its effect, corrective actions, and certification of notification are all required.",
+      "ref": "s5-3"
+    },
+    {
+      "id": "RISC5-015",
+      "kind": "scenario",
+      "topic": "Fetal Dose",
+      "stem": "A reportable fetal dose is discovered. The referring physician tells the licensee that, based on medical judgment, telling the patient would be harmful. What should the licensee do?",
+      "options": [
+        "Notify the patient directly anyway, since patient notification is mandatory",
+        "Not notify the patient, but still complete the required NRC reports",
+        "Skip the NRC reports, since the patient will not be informed",
+        "Notify the patient by letter rather than in person, within 24 hours"
+      ],
+      "answer": 1,
+      "explain": "The licensee must notify the pregnant individual unless the referring provider personally informs the licensee that they will inform her or that telling her would be harmful; the licensee is not required to notify her without first consulting the referring provider. The NRC telephone and written reports are separate obligations and still apply.",
+      "ref": "s5-3"
+    },
+    {
+      "id": "RISC5-016",
+      "kind": "management",
+      "topic": "Fetal Dose",
+      "stem": "A nursing infant may need remedial care after a reportable dose, but neither the referring provider nor the mother has been reached yet. What is the correct approach?",
+      "options": [
+        "Provide appropriate care for the child without waiting for notification",
+        "Withhold remedial care until the mother has been notified and has given consent",
+        "Withhold care until the NRC Operations Center has been notified",
+        "Wait 24 hours for the referring provider before acting"
+      ],
+      "answer": 0,
+      "explain": "The licensee may not delay any appropriate medical care for the embryo/fetus or nursing child, including remedial care, because of any delay in notification. If the provider or mother cannot be reached within 24 hours, notifications are made as soon as possible afterward.",
+      "ref": "s5-3"
+    },
+    {
+      "id": "RISC5-017",
+      "kind": "scenario",
+      "topic": "Breastfeeding",
+      "stem": "A breastfeeding patient receives a diagnostic radiopharmaceutical. If she keeps breastfeeding, the projected dose to her infant is 300 mrem (3 mSv). Which statement is correct?",
+      "options": [
+        "She may be released, and no breastfeeding instructions are required",
+        "She may be released, with written breastfeeding instructions",
+        "She may not be released until the projected dose is below 100 mrem",
+        "She may be released with oral instructions only"
+      ],
+      "answer": 1,
+      "explain": "A nursing mother may be released if the projected TEDE to any other individual, including the child, does not exceed 500 mrem (5 mSv). Because the child's exposure could exceed 100 mrem (1 mSv), written instructions on the consequences of not interrupting breastfeeding and on discontinuation must be given.",
+      "ref": "s5-4-guidelines"
+    },
+    {
+      "id": "RISC5-018",
+      "kind": "numbers",
+      "topic": "Breastfeeding",
+      "stem": "A lactating patient is being scheduled for I-131 therapy. At the latest, when should oral and written radiation precaution instructions be given to her?",
+      "options": [
+        "At least one week before the procedure",
+        "At least 72 hours before the procedure",
+        "At least six weeks before the procedure",
+        "On the day of the procedure, before dosing"
+      ],
+      "answer": 2,
+      "explain": "Before radioiodine therapy, oral and written instructions must be given at least six weeks prior to the procedure to allow time for lactation cessation. Shorter lead times do not allow the necessary time to stop lactation.",
+      "ref": "s5-4-guidelines"
+    },
+    {
+      "id": "RISC5-019",
+      "kind": "scenario",
+      "topic": "Breastfeeding",
+      "stem": "A breastfeeding patient is scheduled for an F-18 FDG PET/CT. What does the guide recommend for breastfeeding?",
+      "options": [
+        "A 24-hour interruption",
+        "A 3-day interruption",
+        "A 4-hour interruption",
+        "No interruption"
+      ],
+      "answer": 2,
+      "explain": "The guide lists a 4-hour breastfeeding interruption for F-18. The 24-hour interruption applies to Tc-99m–labeled radiopharmaceuticals.",
+      "ref": "s5-4-specific"
+    },
+    {
+      "id": "RISC5-020",
+      "kind": "numbers",
+      "topic": "Breastfeeding",
+      "stem": "A lactating patient is having a Tc-99m MAA lung perfusion scan. How long should breastfeeding be interrupted?",
+      "options": [
+        "4 hours",
+        "6 days",
+        "24 hours",
+        "No interruption"
+      ],
+      "answer": 2,
+      "explain": "All Tc-99m–labeled radiopharmaceuticals carry a 24-hour breastfeeding interruption. A 4-hour interruption applies to F-18, and 6 days applies to In-111–labeled white blood cells.",
+      "ref": "s5-4-specific"
+    },
+    {
+      "id": "RISC5-021",
+      "kind": "numbers",
+      "topic": "Breastfeeding",
+      "stem": "Among these agents, which requires the longest breastfeeding interruption short of permanent cessation?",
+      "options": [
+        "Ga-67",
+        "In-111–labeled white blood cells",
+        "Tl-201 chloride",
+        "I-123 NaI"
+      ],
+      "answer": 0,
+      "explain": "Ga-67 requires a 28-day interruption, compared with 6 days for In-111–labeled white blood cells, 4 days for Tl-201 chloride, and 3 days for I-123 NaI. Note that Ga-68, by contrast, requires no interruption.",
+      "ref": "s5-4-specific"
+    },
+    {
+      "id": "RISC5-022",
+      "kind": "scenario",
+      "topic": "Breastfeeding",
+      "stem": "A breastfeeding patient with a metastatic neuroendocrine tumor is scheduled for Lu-177 dotatate therapy. What is the breastfeeding recommendation?",
+      "options": [
+        "A 6-day interruption",
+        "Permanent cessation for the current child",
+        "A 28-day interruption",
+        "No interruption, because Lu-177 stays in the tumor"
+      ],
+      "answer": 1,
+      "explain": "The guide recommends permanent cessation of breastfeeding for the current child after Lu-177 dotatate, the same as for I-131 NaI and I-124 NaI. A finite interruption such as 28 days applies to Ga-67, not to this therapy.",
+      "ref": "s5-4-specific"
+    },
+    {
+      "id": "RISC5-023",
+      "kind": "management",
+      "topic": "Breastfeeding",
+      "stem": "A lactating patient has a radioactive seed placed to localize a breast lesion before surgical excision. What breastfeeding advice is appropriate?",
+      "options": [
+        "Suspend breastfeeding while the seed is in place, then resume after removal",
+        "Stop breastfeeding permanently for the current child, as with I-131 therapy",
+        "No interruption is needed, because the seed is a sealed source",
+        "Interrupt breastfeeding for 28 days after the seed has been removed"
+      ],
+      "answer": 0,
+      "explain": "Brachytherapy and radioactive seed localization generally require suspension of breastfeeding while the radioactive seeds are in place, but breastfeeding can resume after their removal. Permanent cessation is reserved for agents such as I-131 NaI and Lu-177 dotatate.",
+      "ref": "s5-4-brachytherapy"
+    },
+    {
+      "id": "RISC5-024",
+      "kind": "pitfall",
+      "topic": "Breastfeeding",
+      "stem": "A nursing mother is scheduled for hepatic radioembolization with Y-90 microspheres. A trainee advises her to stop breastfeeding permanently. What does the guide say?",
+      "options": [
+        "Breastfeeding must stop permanently, as with other radionuclide therapies",
+        "No interruption, because Y-90 does not enter systemic circulation or breast milk",
+        "Breastfeeding should be interrupted for 28 days after treatment",
+        "Breastfeeding should be interrupted until the microspheres are removed"
+      ],
+      "answer": 1,
+      "explain": "Radioembolic therapy with Y-90 microspheres does not require breastfeeding interruption because Y-90 does not enter the systemic circulation, breast tissue, or breast milk. Permanent cessation applies to agents such as I-131 NaI and Lu-177 dotatate, not to microspheres.",
+      "ref": "s5-4-brachytherapy"
+    },
+    {
+      "id": "RISC5-025",
+      "kind": "numbers",
+      "topic": "Safe Handling",
+      "stem": "Staff who administer volatile I-131 radiopharmaceuticals may be sampled for bioassay when the administered activity exceeds what amount?",
+      "options": [
+        "1 mCi",
+        "10 mCi",
+        "30 mCi",
+        "100 mCi"
+      ],
+      "answer": 1,
+      "explain": "Individuals involved in administering volatile I-131 radiopharmaceuticals may be sampled for bioassay if the activity is greater than 10 mCi. A 1 mCi trigger would be ten times lower than the threshold the guide gives.",
+      "ref": "s5-5-1"
+    },
+    {
+      "id": "RISC5-026",
+      "kind": "concept",
+      "topic": "Safe Handling",
+      "stem": "For syringe shields used with positron emitters, why is tungsten preferred over lead?",
+      "options": [
+        "It is less expensive than lead and easier to manufacture",
+        "It avoids the bremsstrahlung that lead produces when it absorbs positrons",
+        "Better attenuation at a smaller thickness, so a lighter shield; also less toxic",
+        "It is the only syringe shield material permitted by regulation for PET doses"
+      ],
+      "answer": 2,
+      "explain": "Tungsten provides better attenuation at a smaller thickness, allowing a lighter and more manageable shield, and it is less toxic than lead. Lead remains in use partly because it can be more cost-effective, so tungsten is not the cheaper option, and either material may be used.",
+      "ref": "s5-5-1"
+    },
+    {
+      "id": "RISC5-027",
+      "kind": "scenario",
+      "topic": "Safe Handling",
+      "stem": "A new technologist is issued a ring dosimeter before her first day of injecting radiopharmaceuticals. How should she wear it?",
+      "options": [
+        "Under the glove, on the hand most likely exposed, with the detector facing the palm",
+        "Over the glove, on the hand least likely to be exposed, with the detector facing outward",
+        "Under the glove, on the hand least likely to be exposed, with the detector facing the back of the hand",
+        "Over the glove, on the hand most likely exposed, with the detector facing the palm"
+      ],
+      "answer": 0,
+      "explain": "Finger (ring) dosimeters should be worn under a glove on the hand most likely to be exposed, on an exposed finger, with the detector facing the palm. Wearing it over the glove or on the hand least likely to be exposed does not follow the guide.",
+      "ref": "s5-5-1"
+    },
+    {
+      "id": "RISC5-028",
+      "kind": "concept",
+      "topic": "Shielding",
+      "stem": "Which shielding material is the more effective choice for a pure beta-emitting radiopharmaceutical, and why?",
+      "options": [
+        "Lead, because its high atomic number stops beta particles most efficiently",
+        "Tungsten, because it is thinner than lead for the same attenuation",
+        "Lead-lined acrylic, with the lead layer facing the source",
+        "Acrylic, because low atomic number material limits bremsstrahlung"
+      ],
+      "answer": 3,
+      "explain": "Lead stops beta particles, but the resulting bremsstrahlung makes it an ineffective shield, so lower atomic number materials such as acrylic or aluminum are more effective for beta emitters. Placing lead next to the source would maximize bremsstrahlung.",
+      "ref": "s5-5-1"
+    },
+    {
+      "id": "RISC5-029",
+      "kind": "management",
+      "topic": "Safe Handling",
+      "stem": "After a radiopharmaceutical therapy, the patient's bedding, towels, and food trays are ready to leave the room. What should happen first?",
+      "options": [
+        "Send them directly to the hospital laundry and kitchen",
+        "Place them all in decay-in-storage without surveying",
+        "Wipe test only the food trays, since linens and towels are considered low risk",
+        "Survey them for contamination before removal or decay-in-storage"
+      ],
+      "answer": 3,
+      "explain": "After treatment, all articles such as bedding, clothing, towels, food, and food trays should be surveyed for contamination before they are removed or held in storage for decay-in-storage. The patient should also be surveyed before release.",
+      "ref": "s5-5-1"
+    },
+    {
+      "id": "RISC5-030",
+      "kind": "regulation",
+      "topic": "Shielding",
+      "stem": "A department performs Xe-133 ventilation scans. Which requirement applies to the rooms where these studies are done?",
+      "options": [
+        "A lead-lined fume hood over the imaging table",
+        "Daily wipe tests of all room surfaces before each study",
+        "Patient release surveys at 1 meter before leaving the room",
+        "Individualized Xe-133 room evacuation time calculations"
+      ],
+      "answer": 3,
+      "explain": "Individualized Xe-133 room evacuation time calculations are required in rooms where ventilation scans are performed, along with added lead shielding around the charcoal absorber canister, oxygen bag, and waste receptacle. The other choices are not the stated requirement.",
+      "ref": "s5-5-2"
+    }
+  ]
+}

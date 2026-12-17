@@ -1,0 +1,108 @@
+{
+  "slot": "TH08",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 55-year-old intubated man in the ICU becomes acutely hypoxic. A portable chest radiograph is shown; the arrow marks the tip of the endotracheal tube. What is the most likely cause of the opacified left hemithorax?",
+      "image": { "src": "7655993/JCIS-10-66-g001.webp", "crop": [0, 0, 0.497, 1], "alt": "Portable AP chest radiograph" },
+      "options": ["Right main stem bronchus intubation", "Esophageal intubation", "Massive left pleural effusion", "Left tension pneumothorax", "Left lower lobe pneumonia"],
+      "answer": 0,
+      "explain": "The tube tip lies beyond the carina in the right main stem bronchus, so only the right lung is ventilated and the left lung collapses completely. The key is to find the tube tip first: a whited-out hemithorax in an intubated patient should prompt a check for main stem intubation before calling effusion or pneumonia, because a massive effusion would push the mediastinum away rather than collapse the lung behind a misplaced tube. Pulling the tube back to 3–5 cm above the carina re-expands the lung.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old woman is intubated for respiratory failure. On the follow-up portable radiograph with her head in neutral position, where should the endotracheal tube tip ideally project?",
+      "options": ["At the carina", "1 cm above the carina", "3–5 cm above the carina", "8–10 cm above the carina", "At the level of the vocal cords"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "The ideal tip position is in the mid-thoracic trachea, 3–5 cm above the carina (which usually projects at T4–T5). This leaves room for the roughly 2 cm of tip movement that occurs with neck flexion and extension without entering a main bronchus or retracting toward the cords. A tip at or just above the carina risks main stem intubation with flexion.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A morning portable radiograph shows an endotracheal tube tip 4 cm above the carina with the patient's neck extended. A later radiograph is taken with the chin flexed down onto the chest and the tube unchanged at the teeth. What change in the apparent tip position is expected?",
+      "options": ["It moves about 2 cm toward the carina", "It moves about 2 cm away from the carina", "It does not change", "It moves into the left main bronchus", "It moves into the esophagus"],
+      "answer": 0,
+      "explain": "The tip follows the chin: neck flexion pushes the tube deeper toward the carina and extension pulls it up, typically by about 2 cm. Always check head position before calling a tube too high or too low, because an apparently acceptable tip with the neck extended can become a main stem intubation when the head is flexed.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "Shortly after emergent intubation, a 70-year-old man remains hypoxic. The portable radiograph shows the endotracheal tube projecting just lateral to the left wall of the tracheal air column, with marked gaseous distension of the stomach. What is the most likely diagnosis?",
+      "options": ["Esophageal intubation", "Right main stem intubation", "Tracheal rupture", "Correct tracheal position with patient rotation", "Tube tip in the pharynx"],
+      "answer": 0,
+      "explain": "An endotracheal tube in the esophagus typically projects to the left of the tracheal air column, often with a distended esophagus and stomach. Patient rotation can make a tube appear off the airway, but rotation would not explain progressive gastric distension and hypoxia. If the frontal view is equivocal, a lateral or oblique radiograph shows the tube behind the trachea.",
+      "ref": "s3"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 43-year-old man in the ICU after thymectomy has a weighted feeding tube placed blindly at the bedside. A portable chest radiograph is obtained before feeds are started; the arrow marks the weighted tip. Where is the tip most likely located?",
+      "image": { "src": "7655993/JCIS-10-66-g004.webp", "crop": null, "alt": "Portable AP chest radiograph" },
+      "options": ["Left lower lobe bronchus", "Stomach", "Distal thoracic esophagus", "Left pleural space", "Hiatal hernia"],
+      "answer": 0,
+      "explain": "The tube leaves the midline and follows the course of the left main stem bronchus into the left lower lung, which is the path of the airway, not the esophagus. An esophageal tube stays near the midline and crosses the diaphragm toward the left upper quadrant. Any enteric tube that terminates above the diaphragm must be scrutinized; a tube in the airway must be removed before anything is infused.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 28-year-old man in the ICU after appendectomy has a weighted enteric tube placed for feeding. The arrow marks the tip on the portable radiograph. What is the next best step?",
+      "image": { "src": "7655993/JCIS-10-66-g005.webp", "crop": null, "alt": "Portable AP chest radiograph" },
+      "options": ["Advance the tube so the side port lies below the gastroesophageal junction", "Begin tube feeds at a low rate", "Remove the tube because it is in the airway", "Withdraw the tube by 5 cm", "Leave the tube in place and repeat the radiograph tomorrow"],
+      "answer": 0,
+      "explain": "The tube runs down the midline and ends in the thoracic esophagus, above the diaphragm, so the tube is in the esophagus but too short. The side port should lie below the gastroesophageal junction; feeding through a tube that ends in the esophagus risks reflux and aspiration. The course is midline and does not follow a bronchus, so this is not an airway placement requiring removal.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 66-year-old man has a right internal jugular central venous catheter whose tip projects deep within the right atrium, well below the expected cavoatrial junction. Which complication is this tip position most associated with?",
+      "options": ["Arrhythmia", "Catheter thrombosis from low flow", "Superior vena cava erosion", "Pulmonary infarction", "Renal ischemia"],
+      "answer": 0,
+      "explain": "The target for a central venous catheter tip is the cavoatrial junction. A tip that is too low, in the right atrium, irritates the conduction system and is associated with arrhythmia. A tip that is too high (for example in the brachiocephalic vein) is the one prone to low flow, malfunction, thrombosis and vessel wall erosion, especially with left-sided access.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 56-year-old man in the ICU had a left internal jugular central venous catheter placed. The portable chest radiograph is shown. What does the arrow indicate?",
+      "image": { "src": "7655993/JCIS-10-66-g010.webp", "crop": null, "alt": "Portable AP chest radiograph" },
+      "options": ["Catheter directed into the left subclavian vein", "Catheter tip at the cavoatrial junction", "Catheter in a persistent left superior vena cava", "Catheter in the left internal mammary vein", "Catheter in the descending aorta"],
+      "answer": 0,
+      "explain": "Instead of crossing to the right in the left brachiocephalic vein, the catheter turns laterally and runs out toward the left axilla, the course of the left subclavian vein. A persistent left superior vena cava, internal mammary vein or arterial placement would produce a vertical course along the left side of the mediastinum instead. A catheter tip in a peripheral vein is malpositioned and should be repositioned to the cavoatrial junction.",
+      "ref": "s17"
+    },
+    {
+      "kind": "image-association",
+      "stem": "A 59-year-old woman in the cardiac ICU after cardiac arrest has a pulmonary artery (Swan-Ganz) catheter placed from a femoral approach. The arrow marks the catheter tip. If this position is not corrected, which complication is most likely?",
+      "image": { "src": "7655993/JCIS-10-66-g015.webp", "crop": null, "alt": "Portable AP chest radiograph" },
+      "options": ["Pulmonary infarction", "Stroke", "Renal ischemia", "Superior vena cava erosion", "Esophageal perforation"],
+      "answer": 0,
+      "explain": "The tip is far out in a right lower lobe segmental pulmonary artery, beyond the hilum. A pulmonary artery catheter should sit in the right or left main pulmonary artery, proximal to the interlobar artery; a tip this distal can occlude the vessel and cause pulmonary infarction or hemorrhage, seen as a peripheral wedge-shaped opacity distal to the tip. The rule of thumb is that the catheter tip should not cross the hilum.",
+      "ref": "s21"
+    },
+    {
+      "kind": "management",
+      "stem": "A 62-year-old man in the cardiac ICU after myocardial infarction has an intra-aortic balloon pump placed through the femoral artery. On the portable radiograph, the radiopaque tip marker projects about 9 cm below the top of the aortic arch. Which complication does this position place him at risk for?",
+      "options": ["Renal ischemia", "Stroke", "Left arm ischemia", "Pulmonary infarction", "Pneumothorax"],
+      "answer": 0,
+      "explain": "The balloon tip should sit in the proximal descending thoracic aorta, about 2 cm below the top of the arch, just distal to the left subclavian artery origin. A tip that is too low inflates across the visceral and renal artery origins (renal ischemia) and gives less coronary augmentation, so the radiologist should recommend advancement. A tip that is too high is the one that risks obstructing the arch vessels and causing stroke.",
+      "ref": "s25"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 59-year-old woman has a chest radiograph after a new dual-chamber device was implanted from the left chest wall. The arrow points to the leads. What explains their course?",
+      "image": { "src": "7655993/JCIS-10-66-g020.webp", "crop": null, "alt": "PA chest radiograph" },
+      "options": ["Persistent left superior vena cava", "Lead perforation into the pericardium", "Leads in the descending aorta", "Twiddler syndrome", "Leads in the left internal mammary vein"],
+      "answer": 0,
+      "explain": "The leads descend vertically along the left side of the mediastinum and then loop into the right atrium and ventricle, the classic route through a persistent left superior vena cava draining to the coronary sinus. This normal variant makes right ventricular lead placement difficult because the coronary sinus ostium does not line up with the tricuspid valve, so a loop is needed. An arterial or internal mammary course would not end in the right heart chambers.",
+      "ref": "s28"
+    },
+    {
+      "kind": "concept",
+      "stem": "An 80-year-old woman with a pacemaker presents with dizziness and loss of capture. The chest radiograph shows the generator rotated in its pocket, with the leads coiled around it and retracted out of the right ventricle. What is the most likely diagnosis?",
+      "options": ["Twiddler syndrome", "Lead fracture", "Subclavian crush (pinch-off)", "Lead perforation of the ventricle", "Abandoned lead"],
+      "answer": 0,
+      "explain": "Twiddler syndrome results from the patient manipulating the generator in its subcutaneous pocket, which twists the leads around the device and pulls them back from their intracardiac positions. A lead fracture shows a focal break or discontinuity with the lead otherwise in place. Abandoned leads are intentionally left and rarely cause problems.",
+      "ref": "s28"
+    }
+  ]
+}

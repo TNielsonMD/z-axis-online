@@ -1,0 +1,229 @@
+{
+  "slot": "BR01",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 52-year-old woman presents for screening mammography. Bilateral craniocaudal views are displayed back to back. What do the arrows indicate?",
+      "image": {
+        "src": "4125373/bcbcr-8-2014-119f1.webp",
+        "crop": null,
+        "alt": "Bilateral craniocaudal digital mammograms displayed as mirror images"
+      },
+      "options": [
+        "Pectoralis major muscle at the posterior image edge",
+        "Skin fold along the chest wall",
+        "Cooper ligament",
+        "Detector edge artifact",
+        "Retroglandular fat"
+      ],
+      "answer": 0,
+      "explain": "The thin band of muscle density along the posterior edge of each CC view is the pectoralis major. Seeing it on the CC view means the posterior breast tissue along the chest wall has been included, which is the best sign of an adequate CC view (it is seen in only a minority of well-positioned CC views, so its absence alone is not a failure). A skin fold appears as a curvilinear line with trapped air or fat, not as a smooth band of muscle at the chest wall.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 60-year-old woman has screening mammography. A line has been drawn on her mediolateral oblique view during quality review, and the arrow marks the inferior edge of the pectoralis muscle. Which MLO adequacy criterion is not met?",
+      "image": {
+        "src": "4125373/bcbcr-8-2014-119f6.webp",
+        "crop": [
+          0,
+          0.508,
+          0.325,
+          1
+        ],
+        "alt": "Mediolateral oblique digital mammogram with a drawn line and arrow"
+      },
+      "options": [
+        "Pectoralis muscle reaches the posterior nipple line",
+        "Nipple is in profile",
+        "Inframammary fold is included",
+        "Axillary tail is included",
+        "Breast is free of skin folds"
+      ],
+      "answer": 0,
+      "explain": "On an adequate MLO view the pectoralis muscle should be wide superiorly, have a straight or convex anterior margin, and its inferior edge should extend to or below the posterior nipple line. Here the muscle ends above the line, so posterior tissue is likely excluded. The other criteria (nipple in profile, inframammary fold visible) are separate checks and are not what the drawn line and arrow evaluate.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 48-year-old woman has a screening mammogram. The technologist is reviewing her mediolateral oblique view before she leaves. Which positioning deficiency does the arrow indicate?",
+      "image": {
+        "src": "4125373/bcbcr-8-2014-119f6.webp",
+        "crop": [
+          0.77,
+          0.508,
+          1,
+          1
+        ],
+        "alt": "Mediolateral oblique digital mammogram with arrow at the lower breast"
+      },
+      "options": [
+        "Inframammary fold not included",
+        "Pectoralis muscle not visualized",
+        "Nipple not in profile",
+        "Skin fold over the axilla",
+        "Motion blur"
+      ],
+      "answer": 0,
+      "explain": "The arrow is at the inferior posterior breast where it meets the upper abdominal wall; the inframammary fold is not shown, so the lowest breast tissue may be cut off. An ideal MLO view shows the inframammary fold open and free of overlapping skin. The pectoralis muscle is clearly present in this image, so that option does not fit.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 57-year-old obese woman has a screening mammogram. A round, dense, circumscribed opacity at the anterior breast is seen on the right mediolateral oblique view only (arrow). Targeted ultrasound of the area is normal. What is the most likely explanation?",
+      "image": {
+        "src": "4125373/bcbcr-8-2014-119f10.webp",
+        "crop": null,
+        "alt": "Right mediolateral oblique digital mammogram with arrow"
+      },
+      "options": [
+        "Nipple not in profile",
+        "Fibroadenoma",
+        "Intramammary lymph node",
+        "Oil cyst",
+        "Sebaceous cyst of the skin"
+      ],
+      "answer": 0,
+      "explain": "When the nipple is not in profile it can roll under the breast and project over the parenchyma as a round density that mimics a mass, especially in obese patients with inadequate compression or when the patient moves. A one-view finding at the expected nipple location with a normal ultrasound points to this pitfall. A fibroadenoma or lymph node would be expected to have a sonographic correlate; the fix is better positioning, and a clinical breast check beforehand helps avoid the error.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 50-year-old woman is recalled from screening for a questionable density on the mediolateral oblique view (arrow), seen on that view only. What is the next best step?",
+      "image": {
+        "src": "4125373/bcbcr-8-2014-119f9.webp",
+        "crop": [
+          0,
+          0,
+          0.42,
+          1
+        ],
+        "alt": "Mediolateral oblique digital mammogram with arrow"
+      },
+      "options": [
+        "Spot compression magnification view",
+        "Stereotactic core biopsy",
+        "Breast MRI",
+        "Six-month follow-up mammogram",
+        "Return to routine screening"
+      ],
+      "answer": 0,
+      "explain": "A possible lesion seen on one view is first evaluated with additional diagnostic views, and spot compression (with or without magnification) spreads apart overlapping normal tissue to show whether a true lesion persists. In this case spot compression showed normal parenchyma, confirming summation. Biopsy or MRI is premature before a real finding is established, and short-interval follow-up is reserved for probably benign findings already characterized.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 46-year-old woman has bilateral screening mediolateral oblique views, displayed as mirror images. The nipples are not in profile, the pectoralis margins are poorly defined, and the inframammary folds are not seen. What is the most appropriate action?",
+      "image": {
+        "src": "4125373/bcbcr-8-2014-119f7.webp",
+        "crop": null,
+        "alt": "Bilateral mediolateral oblique digital mammograms displayed as mirror images"
+      },
+      "options": [
+        "Repeat the MLO views with corrected positioning",
+        "Report as negative and return to annual screening",
+        "Add a bilateral exaggerated CC lateral view",
+        "Proceed directly to breast MRI",
+        "Obtain six-month follow-up mammograms"
+      ],
+      "answer": 0,
+      "explain": "Multiple positioning errors make the MLO views inadequate: the pectoral muscles do not form the expected V, and inferior and posterior tissue is excluded. Accepting even borderline positioning lowers sensitivity and risks a missed cancer, so the views should be repeated with proper positioning. An exaggerated CC view addresses lateral tissue on the CC projection and does not correct a deficient MLO.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 55-year-old woman's mediolateral oblique view is shown during a positioning audit. What does the white line represent?",
+      "image": {
+        "src": "4125373/bcbcr-8-2014-119f3.webp",
+        "crop": [
+          0.5,
+          0,
+          1,
+          1
+        ],
+        "alt": "Mediolateral oblique digital mammogram with a drawn line"
+      },
+      "options": [
+        "Posterior nipple line",
+        "Inframammary fold",
+        "Edge of the compression paddle",
+        "Cooper ligament",
+        "Skin fold"
+      ],
+      "answer": 0,
+      "explain": "The line is drawn from the nipple posteriorly toward the pectoralis muscle (the posterior or pectoralis–nipple line); on the MLO it is drawn perpendicular to the anterior edge of the pectoralis muscle, or to the image edge if the muscle does not reach it. Its length on the MLO is compared with the nipple-to-posterior-edge distance on the CC to confirm that enough posterior tissue is included. It is a measurement aid, not an anatomic structure such as a ligament or skin fold.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A technologist measures the posterior nipple line as 11.5 cm on the left MLO view and 9.5 cm on the left CC view. What is the correct interpretation?",
+      "options": [
+        "The CC view excludes posterior tissue and should be repeated",
+        "Both views are adequate because the MLO is longer",
+        "The MLO view is inadequate and should be repeated",
+        "The difference is expected and needs no action",
+        "An exaggerated CC lateral view is required instead"
+      ],
+      "answer": 0,
+      "explain": "On an adequately positioned CC view, the distance from the nipple to the posterior image edge should be within about 1 cm of the posterior nipple line measured on the MLO. A 2 cm shortfall on the CC means posterior tissue was left out of the CC view, so it should be repeated. The MLO is not at fault here; it is the reference measurement.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A new mammography technologist is taught to move the breast from its mobile margins toward its fixed margins to include the most tissue. Which margins of the breast are the relatively mobile ones?",
+      "options": [
+        "Lateral and inferior",
+        "Medial and superior",
+        "Medial and inferior",
+        "Superior and lateral",
+        "Superior and inferior"
+      ],
+      "answer": 0,
+      "explain": "The breast is relatively fixed medially and superiorly and relatively mobile laterally and inferiorly. Positioning lifts and pulls the mobile lateral and inferior tissue toward the fixed margins, which is why the bottom of the breast is lifted for the CC and the lateral tissue is brought forward for the MLO. Pulling against the fixed medial or superior margins gains little tissue and adds discomfort.",
+      "ref": "s8"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "During a craniocaudal view, the image receptor is set too high relative to the patient's inframammary fold. Which result is expected?",
+      "options": [
+        "Posterior inferior breast tissue is excluded",
+        "The nipple rolls inferiorly with skin folds",
+        "Lateral tissue is excluded only",
+        "The pectoralis muscle appears too large",
+        "The axillary tail is overrepresented"
+      ],
+      "answer": 0,
+      "explain": "For the CC view the receptor should be raised only to the height of the lifted inframammary fold; if it is set too high, a considerable part of the posterior inferior breast is missed. If the receptor is too low, the breast hangs, the nipple rolls inferiorly and skin folds form, which is the tempting but opposite error. Lateral tissue is lost mainly when the shoulder is not relaxed downward.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "A technologist applies only light compression to a patient who reports tenderness. Which benefit of adequate compression is most directly lost?",
+      "options": [
+        "Separation of overlapping fibroglandular tissue",
+        "Elimination of the need for an MLO view",
+        "Reduced need for careful positioning",
+        "Improved intrinsic detector resolution",
+        "Inclusion of the axillary tail"
+      ],
+      "answer": 0,
+      "explain": "Adequate compression spreads overlapping islands of dense tissue so that a true lesion can be separated from summation, and it reduces thickness, motion and dose. Under-compression can create pseudomasses or hide real lesions, and it also lets the nipple roll in obese patients. Compression does not replace correct positioning or the standard two views.",
+      "ref": "s8"
+    },
+    {
+      "kind": "physics",
+      "stem": "For a standard mediolateral oblique view, the C-arm is angled so the receptor lies parallel to the pectoralis muscle. In an average patient, approximately what angle is used?",
+      "options": [
+        "0 degrees",
+        "20 degrees",
+        "45 degrees",
+        "70 degrees",
+        "90 degrees"
+      ],
+      "fixed": true,
+      "answer": 2,
+      "explain": "The C-arm is typically rotated about 45 degrees, adjusted by roughly 10 degrees either way to match body habitus, so the receptor is parallel to the pectoralis and the axilla, axillary tail and inframammary fold are all included. Taller, thinner patients need a steeper angle and shorter, wider patients a shallower one. A 90-degree projection is a true lateral (ML or LM) view, not the MLO.",
+      "ref": "s8"
+    }
+  ]
+}

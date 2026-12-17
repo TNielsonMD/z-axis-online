@@ -1,0 +1,107 @@
+{
+  "slot": "MK11",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 45-year-old man with diabetes presents with fever, hypotension and right thigh pain far out of proportion to the mild skin erythema. There is no history of trauma or surgery. A radiograph of the right femur is shown. What is the most likely diagnosis?",
+      "image": { "src": "6209465/bjr.20180093.g001.webp", "crop": null, "alt": "Frontal radiograph of the right femur and thigh" },
+      "options": ["Necrotizing fasciitis", "Cellulitis", "Pyomyositis", "Myositis ossificans", "Deep venous thrombosis"],
+      "answer": 0,
+      "explain": "Streaky gas dissecting along the fascial planes of the thigh, without trauma or instrumentation, is a specific sign of necrotizing fasciitis, and pain out of proportion with shock are the clinical red flags. Cellulitis can look identical on radiographs early on (soft-tissue thickening and opacity) but does not produce dissecting gas.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 64-year-old man with diabetes has severe perineal pain, scrotal swelling and fever. Contrast-enhanced CT at the level of the scrotum is shown. What is the most likely diagnosis?",
+      "image": { "src": "6209465/bjr.20180093.g005.webp", "crop": [0.447, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the scrotum and proximal thighs" },
+      "options": ["Fournier gangrene", "Testicular torsion", "Epididymo-orchitis", "Inguinal hernia with incarcerated bowel", "Scrotal hematocele"],
+      "answer": 0,
+      "explain": "Gas dissecting through the scrotal wall and around the testis, with soft-tissue edema, in a diabetic man with perineal pain is Fournier gangrene, necrotizing fasciitis of the perineum and scrotum. An incarcerated hernia would show bowel loops with a wall and lumen traced to the inguinal canal, not gas infiltrating the scrotal wall; CT should also look for a source such as a perirectal process.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 39-year-old man had open reduction and internal fixation of a right ankle fracture 3 weeks ago and now has rapidly worsening pain and swelling. Ultrasound of the lateral ankle is shown. What do the arrows indicate?",
+      "image": { "src": "6209465/bjr.20180093.g004.webp", "crop": [0.318, 0, 1, 0.86], "alt": "Longitudinal grayscale ultrasound of the lateral ankle soft tissues" },
+      "options": ["Soft-tissue gas", "Dystrophic calcifications", "Retained surgical foreign bodies", "Abscess with internal debris", "Cobblestone subcutaneous edema"],
+      "answer": 0,
+      "explain": "Multiple bright echogenic foci with dirty posterior acoustic shadowing deep to the fascia are soft-tissue gas, which can be easier to see on ultrasound than on radiographs. Recent surgery at the site is a strong predictor of necrotizing fasciitis. Calcifications and foreign bodies are also echogenic but produce clean shadowing, while cobblestoning is a nonspecific sign of subcutaneous edema that is also seen in cellulitis.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 39-year-old man has 12 hours of severe right thigh pain, tachycardia and a rising white cell count. Contrast-enhanced CT of the thigh is shown. What does the arrow indicate?",
+      "image": { "src": "6209465/bjr.20180093.g007.webp", "crop": [0, 0, 0.495, 1], "alt": "Axial contrast-enhanced CT of the right thigh" },
+      "options": ["Fluid along the deep (subfascial) fascia", "Subcutaneous fat stranding", "Intramuscular abscess", "Intramuscular hematoma", "Normal fascial plane"],
+      "answer": 0,
+      "explain": "The arrow marks a thin crescent of fluid deep to the fascia (with more fluid superficial to it, arrowhead), an early CT finding of necrotizing fasciitis that can be present before any gas forms. An abscess would be a rim-enhancing focal collection within muscle, and subcutaneous stranding alone does not separate necrotizing fasciitis from cellulitis.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 35-year-old man has a rapidly progressive painful, swollen right calf and early hypotension. Axial fat-suppressed T2-weighted MRI of the calf is shown. Where is the abnormal high signal marked by the arrows located?",
+      "image": { "src": "6209465/bjr.20180093.g009.webp", "crop": null, "alt": "Axial fat-suppressed T2-weighted MRI of the calf" },
+      "options": ["Along the deep intermuscular fascia", "Within the subcutaneous fat", "Within the muscle bellies", "Along the tibial periosteum", "Within the popliteal vessels"],
+      "answer": 0,
+      "explain": "The arrows show thick bands of fluid signal along the intermuscular septa around the gastrocnemius and soleus, that is, deep fascial involvement. The deep intermuscular fascia is usually spared in cellulitis and involved in necrotizing fasciitis, so this is a key distinguishing finding; subcutaneous edema alone is nonspecific.",
+      "ref": "s10"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 47-year-old man has severe left thigh pain, fever and hypotension. Axial fat-suppressed T2-weighted MRI of the left thigh is shown. What is the next best step in management?",
+      "image": { "src": "6209465/bjr.20180093.g008.webp", "crop": null, "alt": "Axial fat-suppressed T2-weighted MRI of the left thigh" },
+      "options": ["Emergent surgical exploration and debridement", "Intravenous antibiotics and repeat MRI in 48 hours", "Percutaneous drainage of the fluid collection", "Contrast-enhanced CT of the thigh", "Elevation and compression of the limb"],
+      "answer": 0,
+      "explain": "Crescentic fluid tracking along the fascia, deep fascial edema and abnormal muscle signal in a septic patient indicate necrotizing fasciitis, a surgical emergency in which delay to diagnosis is the strongest predictor of death. Definitive diagnosis and treatment are surgical exploration with aggressive debridement and fasciotomy; antibiotics alone or percutaneous drainage do not remove necrotic fascia, and further imaging only adds delay.",
+      "ref": "s6"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 55-year-old man has fever, confusion and severe left thigh pain with minimal skin change. A scout radiograph from his CT is shown. Click the abnormality.",
+      "image": { "src": "6209465/bjr.20180093.g006.webp", "crop": [0, 0, 0.475, 1], "alt": "Frontal scout radiograph of the left thigh" },
+      "spot": [0.66, 0.0, 0.86, 0.86],
+      "explain": "Mottled and streaky lucencies run along the lateral thigh soft tissues, lateral to the femur: soft-tissue gas tracking along the fascial and muscle planes, consistent with necrotizing fasciitis. Gas on radiographs is specific but appears in only about a quarter to a half of patients and often late, so its absence does not exclude the disease.",
+      "ref": "s7"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 62-year-old woman with diabetes has rapidly spreading leg erythema, hemorrhagic bullae and hypotension. Leg radiographs show soft-tissue swelling but no soft-tissue gas. What is the best interpretation?",
+      "options": ["Necrotizing fasciitis is not excluded", "Necrotizing fasciitis is excluded", "The findings indicate uncomplicated cellulitis", "Gas would be expected only with a foreign body", "Radiographs should be repeated before surgical consultation"],
+      "answer": 0,
+      "explain": "Soft-tissue gas is specific but insensitive: it may be absent early in the disease, with non-gas-forming (aerobic) organisms, and in diabetic patients. With red flags such as hemorrhagic bullae and hypotension, necrotizing fasciitis remains a clinical diagnosis and must be pursued promptly; waiting for repeat imaging only adds dangerous delay.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 50-year-old man with a swollen, painful leg has MRI to evaluate for necrotizing fasciitis. Which finding most reliably excludes the diagnosis?",
+      "options": ["No T2 hyperintensity in the deep fascia", "No soft-tissue gas", "No subcutaneous edema", "No fascial enhancement after gadolinium", "No reactive inguinal lymphadenopathy"],
+      "answer": 0,
+      "explain": "MRI is highly sensitive, and absence of T2 or STIR hyperintensity in the deep fascia essentially excludes necrotizing fasciitis. Absence of gas does not exclude it, because gas is a specific but insensitive sign, and fascial enhancement varies with the stage: necrotic fascia may not enhance at all.",
+      "ref": "s10"
+    },
+    {
+      "kind": "physics",
+      "stem": "A 58-year-old man has MRI of the thigh for suspected necrotizing fasciitis. How does soft-tissue gas appear on MRI?",
+      "options": ["Punctate low T1 and T2 signal with blooming on gradient echo", "Punctate high T1 and T2 signal without blooming", "Linear high T2 signal that enhances after gadolinium", "Low T1, high T2 signal with restricted diffusion", "High T1 signal that suppresses on fat-saturated images"],
+      "answer": 0,
+      "explain": "Gas is signal void: punctate or curvilinear low signal on both T1 and T2, with susceptibility blooming on gradient-echo sequences. It is usually easier to see on CT. High T1 signal that suppresses with fat saturation is fat, and low T1, high T2 signal with restricted diffusion suggests an abscess.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 54-year-old man has a painful, swollen thigh. Which fat-suppressed T2-weighted or STIR MRI finding is a sensitive indicator of necrotizing fasciitis rather than cellulitis?",
+      "options": ["Deep fascial hyperintensity at least 3 mm thick involving three or more compartments", "Subcutaneous edema thicker than 1 cm without fascial signal", "Superficial fascial hyperintensity confined to one compartment", "Diffuse skin thickening with reticular subcutaneous signal", "Muscle edema confined to a single muscle belly"],
+      "answer": 0,
+      "explain": "Deep fascial T2 hyperintensity and thickening of 3 mm or more, extending along the intermuscular fascia and involving three or more compartments, is a sensitive sign of necrotizing fasciitis. When subcutaneous edema is the predominant finding and the deep fascia is spared, cellulitis is more likely.",
+      "ref": "s10"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old woman with a painful leg has contrast-enhanced CT showing fascial thickening and fat stranding. Which additional finding best distinguishes necrotizing fasciitis from non-necrotizing fasciitis?",
+      "options": ["Nonenhancement of the thickened fascia", "Avid enhancement of the fascia", "Subcutaneous fat stranding", "Reactive inguinal lymphadenopathy", "Increased soft-tissue attenuation"],
+      "answer": 0,
+      "explain": "Fascial thickening and fat stranding are sensitive but nonspecific, since they also occur in non-necrotizing fasciitis and cellulitis. Thickened fascia that fails to enhance indicates necrosis and favors necrotizing fasciitis; fascial enhancement reflects capillary leak and can occur in either condition, especially early.",
+      "ref": "s9"
+    }
+  ]
+}

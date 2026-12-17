@@ -1,0 +1,5 @@
+[
+  { "file": "PHY18-p1", "pdf": "tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.pdf", "page": 6, "figure": "Figure 4", "panels": "a, b and c", "crop": [0.108, 0.245, 0.882, 0.423], "note": "biopsy clip: streak on synthesized 2D, blur on a near DBT section, ripple train on a distant section" },
+  { "file": "PHY18-p2", "pdf": "tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.pdf", "page": 8, "figure": "Figure 8", "panels": "a and b", "crop": [0.188, 0.064, 0.663, 0.391], "note": "truncation stair-step artifact from the shoulder on DBT and bright line on synthesized 2D" },
+  { "file": "PHY18-p3", "pdf": "tirada-et-al-2019-digital-breast-tomosynthesis-physics-artifacts-and-quality-control-considerations.pdf", "page": 9, "figure": "Figure 11", "panels": "a and b", "crop": [0.119, 0.408, 0.591, 0.756], "note": "motion blur on the FFDM image of a combo exam, not apparent on the synthesized 2D" }
+]

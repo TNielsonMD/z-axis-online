@@ -1,0 +1,112 @@
+<!--title: Radiobiology: LET, DNA damage and cell survival-->
+<section><h2 id="s6-1">Why the type of radiation matters</h2>
+<p>This lesson follows radiation damage from the first ionization to the tissue. The dose thresholds follow in Lesson 20 and cancer risk in Lessons 21 and 22.</p>
+
+<h3 id="s6-1-1">Linear energy transfer</h3>
+<p><strong>Linear energy transfer (LET)</strong> is the energy a charged particle deposits locally per unit length of track, in keV/μm. It grows with the square of the particle's charge and falls as its speed rises, so slow, heavy, highly charged particles ionize densely. Photons have no LET of their own, because x-rays and γ-rays act through the electrons they set moving.</p>
+<p>Cobalt-60 γ-rays are about 0.3 keV/μm, 250 kVp x-rays about 2, 14 MeV neutrons (through recoil protons) about 12, and α particles and other heavy charged particles 100–200 keV/μm. About 10 keV/μm divides low LET from high, and everything in diagnostic imaging is low LET, including β particles, positrons and annihilation photons.</p>
+<p>What differs is the spacing of the ionizations (<a class="xref" href="#x-phy09-d1">Figure 19.1</a>). A low-LET electron leaves isolated events, far apart compared with the 2 nm width of DNA, so most lesions are single and repairable. An α track is so dense that one particle breaks both strands at several nearby points.</p>
+
+<figure class="fig" id="x-phy09-d1"><img src="/physics/img/PHY09-d1.svg" width="860" height="440" alt="Two panels comparing a sparse low-LET electron track and a dense alpha track crossing a DNA double helix, with direct and indirect action labelled"><figcaption><b class="cap-label">Figure 19.1.</b> <span class="cap-p"><strong>Track structure decides the kind of damage.</strong> The electron track on the left is sparse, and the α track on the right leaves clustered double-strand breaks.</span></figcaption></figure>
+
+<h3 id="s6-1-2">Relative biological effectiveness</h3>
+<p><strong>Relative biological effectiveness (RBE)</strong> is the dose of a reference radiation (classically 250 kVp x-rays) divided by the dose of the test radiation that gives the same biological effect. If 1 Gy of neutrons kills as many cells as 3 Gy of x-rays, the neutron RBE for that end point is 3.</p>
+<p>RBE rises with LET to a maximum near 100 keV/μm (<a class="xref" href="#x-phy09-d2">Figure 19.2</a>). There the ionizations are about 2 nm apart, the diameter of the DNA helix, so one track is most likely to cut both strands. Beyond that, a track deposits more energy than is needed to kill the cell it crosses. This <strong>overkill</strong> wastes dose, and RBE falls. RBE is not a fixed property of a radiation: it changes with end point, dose, dose rate, fractionation and tissue.</p>
+<p>The <strong>oxygen enhancement ratio (OER)</strong> moves the opposite way. It is about 2.5–3 for x-rays, meaning hypoxic cells need about three times the dose, and it falls to about 1 near 150 keV/μm.</p>
+
+<figure class="fig" id="x-phy09-d2"><img src="/physics/img/PHY09-d2.svg" width="780" height="440" alt="Graph of RBE and oxygen enhancement ratio against LET on a log scale, RBE peaking near 100 keV per micrometre while OER falls from 3 to 1"><figcaption><b class="cap-label">Figure 19.2.</b> <span class="cap-p"><strong>RBE and OER against LET (schematic).</strong></span></figcaption></figure>
+<p class="callout"><strong>What they ask.</strong> α particles have the highest LET of the common radiations. RBE peaks near 100 keV/μm and then falls with overkill, and OER falls toward 1 as LET rises.</p>
+
+<h4 id="s6-1-2-1">Radiation weighting factors</h4>
+<p>Measured RBEs vary too much for protection work, so the ICRP condenses them into a <strong>radiation weighting factor</strong> (w<sub>R</sub>), chosen from RBEs for stochastic effects at low dose. Equivalent dose is H<sub>T</sub> = Σ w<sub>R</sub> × D<sub>T,R</sub>, in sieverts (Lesson 7). The NRC still uses the older <em>quality factor</em>, Q (<a class="xref" href="#x-phy09-t1">Table 19.1</a>).</p>
+
+<figure class="tbl" id="x-phy09-t1"><figcaption><b class="cap-label">Table 19.1.</b> <span class="cap-title">LET and weighting of common radiations</span></figcaption>
+<div class="tbl-scroll"><table><thead><tr><th>Radiation</th><th>LET</th><th>ICRP 103 w<sub>R</sub></th><th>NRC Q</th></tr></thead>
+<tbody><tr><td>X-rays, γ-rays, electrons, β, positrons</td><td>Low</td><td>1</td><td>1</td></tr>
+<tr><td>Protons</td><td>Low to moderate</td><td>2</td><td>10 (high energy)</td></tr>
+<tr><td>Neutrons</td><td>Intermediate</td><td>Function of energy, ≈2.5 (thermal) to ≈20 (near 1 MeV)</td><td>2–11 by energy; 10 if unknown</td></tr>
+<tr><td>α particles, fission fragments, heavy ions</td><td>High (100–200 keV/μm and above)</td><td>20</td><td>20</td></tr>
+</tbody></table></div>
+</figure>
+<p>The arithmetic is a favorite. An absorbed dose of 10 mGy of α particles to the lung is 10 × 20 = 200 mSv. An organ receiving 2 mGy from photons and 0.5 mGy from 1 MeV neutrons (w<sub>R</sub> ≈ 20) gets 2 + 10 = 12 mSv. In imaging w<sub>R</sub> is 1, so 10 mGy is 10 mSv.</p>
+<p>Weighting factors exist for stochastic risk. Tissue reactions are judged on absorbed dose: the skin erythema threshold is 2 Gy, not 2 Sv.</p>
+
+<h3 id="s6-1-3">Tissue weighting factors</h3>
+<p>A <strong>tissue weighting factor</strong> (w<sub>T</sub>) is an organ's share of the total stochastic detriment (cancer plus heritable effects) from uniform whole-body exposure. The factors sum to 1, and <strong>effective dose</strong> is E = Σ w<sub>T</sub> × H<sub>T</sub>. The ICRP 103 (2007) values come in four groups:</p>
+<ul>
+<li>Red marrow, colon, lung, stomach, breast and the remainder tissues together are <strong>0.12 each</strong>.</li>
+<li>The gonads are <strong>0.08</strong>.</li>
+<li>Bladder, esophagus, liver and thyroid are <strong>0.04 each</strong>.</li>
+<li>Bone surface, brain, salivary glands and skin are <strong>0.01 each</strong>.</li>
+</ul>
+<p>Breast rose from 0.05 (ICRP 60) to 0.12, and gonads fell from 0.20 to 0.08 because heritable risk was revised down. The NRC still uses the ICRP 26 (1977) factors, with gonads at 0.25. For example, 10 mGy to the thyroid alone gives E = 0.04 × 10 = 0.4 mSv. Add 5 mGy to the lungs and E = 0.4 + 0.12 × 5 = 1.0 mSv.</p>
+<p>Because w<sub>T</sub> is averaged over both sexes and all ages, effective dose describes a reference person, not the patient on the table. It is good for comparing examinations but uncertain by about ±40% even for a standard adult, and individual risk needs organ doses with age- and sex-specific coefficients (Lesson 20).</p>
+<p class="callout"><strong>What they ask.</strong> Expect to compute E = Σ w<sub>T</sub> × w<sub>R</sub> × D<sub>T</sub>. The trap is using it to predict a tissue reaction. A 4 Gy peak skin dose multiplied by the skin's w<sub>T</sub> of 0.01 is 40 mSv, which says nothing about the skin: it absorbed 4 Gy, above the thresholds for erythema (2 Gy) and temporary epilation (about 3 Gy, Lesson 20).</p>
+</section>
+
+<section><h2 id="s6-2">What radiation does to DNA</h2>
+<p>The critical target for cell killing, mutation and cancer is DNA.</p>
+
+<h3 id="s6-2-1">Direct and indirect action</h3>
+<p>In <strong>direct action</strong> the particle ionizes DNA itself. In <strong>indirect action</strong> it ionizes water, and the products diffuse a few nanometers to DNA. Cells are mostly water, so about two-thirds of x-ray damage is indirect. The ionized water molecule (H<sub>2</sub>O<sup>+</sup>) splits into H<sup>+</sup> and the <strong>hydroxyl radical</strong> (·OH), which has an unpaired electron, takes a hydrogen atom from DNA and leaves a DNA radical.</p>
+<p>Oxygen decides the outcome. O<sub>2</sub> combines with the DNA radical to make a peroxy radical, which fixes the damage. The word is unfortunate: “fixes” here means makes permanent, not repairs. Under hypoxia, sulfhydryl compounds can donate hydrogen back and restore the site. This <strong>oxygen fixation hypothesis</strong> explains the OER of about 3 and the resistance of hypoxic tumor cells.</p>
+<p>High-LET radiation acts mostly directly, so oxygen and radical scavengers matter little, and a radical-scavenging radioprotector such as amifostine protects mainly against low-LET damage. The damage shows in hours (lymphocyte death), weeks (skin, marrow, gut), years (cataract) or decades (cancer).</p>
+
+<h3 id="s6-2-2">DNA damage and repair</h3>
+<p>One gray of low-LET radiation produces, per cell nucleus, roughly 1,000 single-strand breaks, 20–40 double-strand breaks and 1,000 or more damaged bases.</p>
+<p><strong>Base damage and single-strand breaks</strong> are repaired quickly and accurately, using the intact opposite strand as the template. <strong>Double-strand breaks</strong> are the lethal lesion. <em>Non-homologous end joining</em> works in all phases and dominates in G1, but it can lose sequence. <em>Homologous recombination</em> copies the sister chromatid accurately, so it works only in late S and G2. <strong>Clustered damage</strong>, several lesions within a few nanometers, is typical of high-LET tracks and hard to repair, which is the molecular basis of high RBE.</p>
+<p>Misrepaired breaks become <strong>chromosome aberrations</strong>. Dicentrics and rings are unstable and usually kill the cell at a later mitosis, whereas translocations and small deletions are stable, pass to daughter cells and can lead toward cancer. Counting dicentrics in cultured blood lymphocytes is the reference method for estimating accident dose. Repair capacity is inherited: patients with ataxia-telangiectasia (loss of the ATM signaling protein) are severely radiosensitive.</p>
+</section>
+
+<section><h2 id="s6-3">Which cells are sensitive</h2>
+<h3 id="s6-3-1">Law of Bergonié and Tribondeau</h3>
+<p>The law of Bergonié and Tribondeau says that cells are more radiosensitive the more actively they divide, the longer their future of divisions and the less differentiated they are. It dates from 1906 and from experiments on rat testes, and it is still on your exam. It explains why marrow, gut lining, epidermis, testis and the embryo are sensitive and neurons resistant.</p>
+<p>The exam prefers the exceptions. <strong>Small lymphocytes</strong> neither divide nor are undifferentiated, yet they are the most radiosensitive cells, dying by apoptosis within hours (interphase death). <strong>Oocytes</strong> also do not divide but are sensitive.</p>
+
+<h3 id="s6-3-2">Radiosensitivity of cell types</h3>
+<p>The most sensitive cells are lymphocytes, spermatogonia, erythroblasts and other marrow precursors, and intestinal crypt stem cells. Next come epidermal basal cells, hair follicle matrix cells, lens epithelium and oocytes. Endothelial cells, fibroblasts and glandular epithelium are intermediate. The least sensitive are mature neurons, muscle, mature bone and cartilage cells, and mature blood cells.</p>
+<p>“Resistant” means resistant to being killed. Such organs still develop late injury at high doses through damage to small vessels.</p>
+
+<h3 id="s6-3-3">Cell cycle</h3>
+<p>Cells are most sensitive in mitosis (M) and G2 and most resistant in late S, when homologous recombination is available. In cells with a long G1, early G1 is also resistant. A single dose leaves its survivors bunched in resistant phases, and between fractions they move into sensitive ones (reassortment).</p>
+
+<h3 id="s6-3-4">Cell death, survival curves and repair</h3>
+<p>For a dividing cell, death means <strong>reproductive (clonogenic) death</strong>: loss of the ability to divide indefinitely. Most cells die attempting mitosis with unrepaired chromosome damage (mitotic catastrophe), so the loss shows only when the tissue next needs new cells.</p>
+<p>A <strong>cell survival curve</strong> plots surviving fraction on a log scale against dose (<a class="xref" href="#x-phy09-d3">Figure 19.3</a>). For low-LET radiation it has a <em>shoulder</em>, where sublethal damage is repaired before it can combine into lethal damage, and then becomes nearly straight with slope 1/D<sub>0</sub>. On the straight part each D<sub>0</sub> cuts survival to 37% of its previous value, and D<sub>0</sub> is about 1.3 Gy for many mammalian cells. Two more D<sub>0</sub> (2.6 Gy) multiply survival by 0.37<sup>2</sup> ≈ 0.14, and three more (about 4 Gy) by 0.37<sup>3</sup> ≈ 0.05. High-LET curves are steeper and straight from zero.</p>
+
+<figure class="fig" id="x-phy09-d3"><img src="/physics/img/PHY09-d3.svg" width="780" height="460" alt="Cell survival curves on a log scale for low-LET single dose with a shoulder, high-LET straight steep line, and low-LET given as five fractions with repeated shoulders"><figcaption><b class="cap-label">Figure 19.3.</b> <span class="cap-p"><strong>Cell survival curves.</strong> Low-LET radiation (blue) has a shoulder and high-LET radiation (red) does not. Giving 10 Gy as five 2 Gy fractions (green) repeats the shoulder, and about fifty times more cells survive.</span></figcaption></figure>
+
+<p>The <strong>linear-quadratic model</strong> writes survival as S = e<sup>−(αD + βD²)</sup>, with α for single-track kills and β for two-track kills. The ratio α/β, the dose at which the two contribute equally, is about 10 Gy for early-reacting tissues and most tumors and 2–3 Gy for late-reacting tissues, which are therefore the most sensitive to dose per fraction.</p>
+<p>Sublethal damage repair is why <strong>fractionation and low dose rate spare</strong> normal tissue: repair between fractions repeats the shoulder. Radiotherapy exploits the four Rs (repair, reassortment, repopulation, reoxygenation). In imaging, skin doses from separate procedures are somewhat less harmful than one acute dose, but doses to the same field weeks apart should still be added when judging risk.</p>
+</section>
+
+<section><h2 id="s6-4">From cells to tissues</h2>
+<h3 id="s6-4-1">Tissues and organs</h3>
+<p>A tissue reaction appears only when enough cells die to exhaust the tissue's reserve, which is why there is a threshold. Tissue organization sets the timing.</p>
+<p><strong>Hierarchical tissues</strong> (marrow, gut lining, epidermis, testis) have stem cells that feed maturing and then functional cells. Radiation sterilizes the stem cells while the functional cells live out their lifespan, so injury appears when they are not replaced: hair loss comes at about 3 weeks and moist desquamation at about 4. <strong>Flexible tissues</strong> (liver, kidney, thyroid, vessels, connective tissue) turn over slowly, and their injury appears months to years later as fibrosis, atrophy and vascular damage.</p>
+<p>The ICRP defines a tissue-reaction <strong>threshold</strong> as the dose causing the effect in about 1% of people. Above it, incidence rises along a sigmoid and severity grows with dose. Fractionation raises thresholds (lens and testis excepted), and repair defects and prior irradiation lower them.</p>
+<p class="callout"><strong>What they ask.</strong> In a hierarchical tissue the time to onset is set mainly by cell turnover, not by dose: hair loss begins at about 3 weeks whether the scalp received 4 Gy or 8 Gy. Dose changes how severe and how permanent the injury is.</p>
+<p class="lowyield"><strong>Low-yield, read once.</strong> Organs made of parallel units (lung, kidney, liver) tolerate high doses to small volumes, whereas serial organs (spinal cord, bowel) can fail from one damaged segment. The ICRP also set about 0.5 Gy as the threshold for circulatory disease.</p>
+</section>
+
+<section><h2 id="pl19-key">If you remember nothing else</h2>
+<ul>
+<li>α particles are high LET (100–200 keV/μm), and everything in diagnostic imaging is low LET.</li>
+<li>RBE peaks near 100 keV/μm and then falls with overkill, while OER falls from about 3 for x-rays toward 1.</li>
+<li>The radiation weighting factor is 1 for photons and electrons, 2 for protons and 20 for α particles, and tissue weighting factors run from 0.12 (marrow, colon, lung, stomach, breast, remainder) down to 0.01.</li>
+<li>Weighting factors are for stochastic risk only; tissue reactions are judged in gray.</li>
+<li>About two-thirds of low-LET damage is indirect through the hydroxyl radical, oxygen makes it permanent, and the double-strand break is the lethal lesion.</li>
+<li>Lymphocytes are the most sensitive cells despite not dividing, mitosis and G2 are the most sensitive phases, and late S is the most resistant.</li>
+<li>Low-LET survival curves have a repair shoulder and a D<sub>0</sub> of about 1.3 Gy, and fractionation spares tissue because the shoulder repeats.</li>
+</ul>
+</section>
+<section class="refs"><h2 id="pl19-refs">Sources</h2>
+<ol>
+<li>International Atomic Energy Agency. Radiation Oncology Physics: A Handbook for Teachers and Students (Podgorsak EB, ed.). Chapter 14, Basic radiobiology. Vienna: IAEA, 2005. https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf</li>
+<li>Hall EJ, Giaccia AJ. Radiobiology for the Radiologist, 8th ed. Philadelphia: Wolters Kluwer, 2019.</li>
+<li>International Commission on Radiological Protection. The 2007 Recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann ICRP 2007;37(2–4).</li>
+<li>U.S. Nuclear Regulatory Commission. 10 CFR 20.1003 (definitions, tissue weighting factors), 20.1004 (units and quality factors) and 20.1201 (occupational dose limits for adults). eCFR, checked December 2026. https://www.ecfr.gov/current/title-10/chapter-I/part-20</li>
+<li>Verdun FR, Bochud F, Gudinchet F, Aroua A, Schnyder P, Meuli R. Radiation risk: what you should know to tell your patient. RadioGraphics 2008;28(7):1807–1816. doi:10.1148/rg.287085042</li>
+<li>Goodhead DT. Initial events in the cellular effects of ionizing radiations: clustered damage in DNA. Int J Radiat Biol 1994;65(1):7–17. doi:10.1080/09553009414550021</li>
+<li>International Commission on Radiological Protection. ICRP Statement on Tissue Reactions and Early and Late Effects of Radiation in Normal Tissues and Organs: Threshold Doses for Tissue Reactions in a Radiation Protection Context. ICRP Publication 118. Ann ICRP 2012;41(1/2). doi:10.1016/j.icrp.2012.02.001</li>
+</ol></section>

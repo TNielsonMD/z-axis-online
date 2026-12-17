@@ -1,0 +1,455 @@
+{
+  "slot": "RISC3",
+  "questions": [
+    {
+      "id": "RISC3-001",
+      "kind": "concept",
+      "topic": "Transport",
+      "stem": "Safety of radioactive shipments in the U.S. is shared between the NRC and the Department of Transportation (DOT). Which responsibility belongs to the DOT?",
+      "options": [
+        "Establishing requirements for the design and manufacture of packages",
+        "Regulating shipments while in transit and setting labeling standards",
+        "Issuing Certificates of Compliance for Type A and B package designs",
+        "Licensing the physicians who use the radioactive material once delivered"
+      ],
+      "answer": 1,
+      "explain": "The DOT regulates shipments while they are in transit and sets standards for labeling and smaller quantity packages. The NRC, not the DOT, establishes package design and manufacturing requirements and issues the Certificate of Compliance after approving a package.",
+      "ref": "s3-materials-transportation"
+    },
+    {
+      "id": "RISC3-002",
+      "kind": "scenario",
+      "topic": "Transport",
+      "stem": "A commercial nuclear pharmacy ships routine diagnostic unit doses to a community hospital. Which package type will most likely be used, and what is it designed to survive?",
+      "options": [
+        "Type B; normal transportation handling and minor accidents",
+        "Type A; severe accidents",
+        "Type B; routine handling only, with no accident resistance",
+        "Type A; normal transportation handling and minor accidents"
+      ],
+      "answer": 3,
+      "explain": "Most radioactive materials in clinical use are transported in Type A packages, which are designed to survive normal transportation handling and minor accidents. Type B packaging is the one designed to survive severe accidents.",
+      "ref": "s3-certificate-of-compliance"
+    },
+    {
+      "id": "RISC3-003",
+      "kind": "regulation",
+      "topic": "Transport",
+      "stem": "For the NRC to certify a new transportation package design, how must the package be shown to withstand a series of accident conditions?",
+      "options": [
+        "By computer analysis alone, with each accident condition modeled independently of the others",
+        "By physical testing of every manufactured package before each shipment",
+        "By actual test or computer analysis, run in sequence to assess cumulative effects",
+        "By a shipper's written attestation reviewed annually by DOT inspectors"
+      ],
+      "answer": 2,
+      "explain": "The package must be shown by actual test or computer analysis to withstand a series of accident conditions, and the tests are performed in sequence to determine their cumulative effects. Modeling each condition independently would miss the cumulative effect that the sequential testing is meant to capture.",
+      "ref": "s3-certificate-of-compliance"
+    },
+    {
+      "id": "RISC3-004",
+      "kind": "pitfall",
+      "topic": "Package Labels",
+      "stem": "A shipping clerk assumes that a package holding a large activity must always carry a Yellow III label. What actually determines which radioactive label a package receives?",
+      "options": [
+        "The total activity contained inside the package",
+        "The physical half-life of the radionuclide shipped",
+        "The radiation levels measured outside the package",
+        "Whether the package is a Type A or Type B design"
+      ],
+      "answer": 2,
+      "explain": "The package type required for transport is based on the activity inside the package, but the label is based on the radiation hazard outside it (the surface level and the level at 1 meter). A well-shielded high-activity package can therefore carry a lower-category label.",
+      "ref": "s3-1"
+    },
+    {
+      "id": "RISC3-005",
+      "kind": "concept",
+      "topic": "Package Labels",
+      "stem": "The shipper writes a transport index (TI) on Yellow II and Yellow III labels. What does the TI represent?",
+      "options": [
+        "The highest radiation level at the package surface, in mrem/hr",
+        "The highest radiation level at 1 meter from the surface, in mrem/hr",
+        "The total activity contained in the package, in mCi",
+        "The average radiation level at 2 meters from the package surface, in mrem/hr"
+      ],
+      "answer": 1,
+      "explain": "The TI is the highest radiation level at 1 meter from the surface of the package, expressed in mrem/hr. The surface level is used, along with the 1-meter level, to choose the label category, but it is not the number written as the TI.",
+      "ref": "s3-1"
+    },
+    {
+      "id": "RISC3-006",
+      "kind": "scenario",
+      "topic": "Package Labels",
+      "stem": "A hot lab technologist surveys an outgoing package: 30 mrem/hr at the surface and 0.8 mrem/hr at 1 meter. Which label and transport index (TI) apply?",
+      "options": [
+        "Yellow II, with a TI of 0.8",
+        "White I, with no TI",
+        "Yellow III, with a TI of 30",
+        "Yellow II, with a TI of 30"
+      ],
+      "answer": 0,
+      "explain": "Yellow II requires a surface level above 0.5 but no more than 50 mrem/hr AND a 1-meter level of no more than 1 mrem/hr, both of which are met. The TI is the 1-meter reading (0.8), not the surface reading of 30.",
+      "ref": "s3-1"
+    },
+    {
+      "id": "RISC3-007",
+      "kind": "scenario",
+      "topic": "Package Labels",
+      "stem": "A package measures 20 mrem/hr at its surface and 3 mrem/hr at 1 meter. Which label is required?",
+      "options": [
+        "Yellow II with a TI of 3",
+        "Yellow II with a TI of 20",
+        "Yellow III with a TI of 3",
+        "Yellow III with a TI of 20"
+      ],
+      "answer": 2,
+      "explain": "Yellow III applies if the surface level is above 50 mrem/hr OR the 1-meter level is above 1 mrem/hr (up to 10 mrem/hr). Although the surface level fits Yellow II, the 3 mrem/hr reading at 1 meter exceeds the Yellow II limit of 1 mrem/hr, and the TI equals that 1-meter value.",
+      "ref": "s3-1"
+    },
+    {
+      "id": "RISC3-008",
+      "kind": "numbers",
+      "topic": "Package Labels",
+      "stem": "What is the maximum transport index (TI) for a package bearing a Yellow III label?",
+      "options": [
+        "1",
+        "5",
+        "50",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Because the TI is the radiation level at 1 meter, a Yellow III may have a TI greater than 1 but not more than 10. A TI no greater than 1 is the Yellow II range.",
+      "ref": "s3-1"
+    },
+    {
+      "id": "RISC3-009",
+      "kind": "scenario",
+      "topic": "Transport",
+      "stem": "A package of radioactive material measures 12 mrem/hr at 1 meter from its surface. How may it be transported?",
+      "options": [
+        "In a common carrier vehicle if it bears a Yellow III label",
+        "In an exclusive use (contract carrier) open vehicle",
+        "Only in an exclusive use (contract carrier) closed vehicle",
+        "It cannot be shipped until it decays to a lower radiation level"
+      ],
+      "answer": 2,
+      "explain": "The maximum TI for common carriers and for exclusive use open vehicles is 10. The radiation level at 1 meter can exceed 10 mrem/hr only if the package is transported in an exclusive use (contract carrier) closed vehicle, so transport is not banned outright.",
+      "ref": "s3-1"
+    },
+    {
+      "id": "RISC3-010",
+      "kind": "numbers",
+      "topic": "Package Labels",
+      "stem": "According to the transportation label table, what is the upper limit of surface radiation level for a package with a Yellow III label?",
+      "options": [
+        "50 mrem/hr",
+        "10 mrem/hr",
+        "500 mrem/hr",
+        "200 mrem/hr"
+      ],
+      "answer": 3,
+      "explain": "Yellow III covers a surface level above 50 and up to 200 mrem/hr (or a 1-meter level above 1 and up to 10 mrem/hr). Fifty mrem/hr is the upper surface limit for Yellow II, and 10 mrem/hr is the 1-meter limit for Yellow III.",
+      "ref": "s3-1"
+    },
+    {
+      "id": "RISC3-011",
+      "kind": "regulation",
+      "topic": "Package Labels",
+      "stem": "Besides the radiation symbol and the words “CAUTION, RADIOACTIVE MATERIAL” or “DANGER, RADIOACTIVE MATERIAL,” a label on a container of licensed material must include each of the following EXCEPT:",
+      "options": [
+        "Name of the authorized user",
+        "Radiation levels and kinds of materials",
+        "Radioactivity date",
+        "Mass enrichment"
+      ],
+      "answer": 0,
+      "explain": "The container label must list the radionuclide(s), quantity of radioactivity, radioactivity date, radiation levels, kinds of materials, and mass enrichment. The authorized user's name is not among the required container label items.",
+      "ref": "s3-1-1"
+    },
+    {
+      "id": "RISC3-012",
+      "kind": "management",
+      "topic": "Package Labels",
+      "stem": "A technologist wants to discard an empty, uncontaminated shipping container into the regular trash, an unrestricted area. What must be done first?",
+      "options": [
+        "Hold it in decay-in-storage for 10 half-lives, then survey it before disposal",
+        "Wipe test it and file the result with the NRC Regional Office",
+        "Return it to the nuclear pharmacy with the label left intact",
+        "Remove or deface the label, or otherwise show it holds no radioactive material"
+      ],
+      "answer": 3,
+      "explain": "Before removing or disposing of empty uncontaminated containers to unrestricted areas, the licensee must remove or deface the radioactive material label or otherwise clearly indicate that the container no longer contains radioactive material. Decay-in-storage applies to radioactive waste, not to an uncontaminated empty container.",
+      "ref": "s3-1-1"
+    },
+    {
+      "id": "RISC3-013",
+      "kind": "scenario",
+      "topic": "Package Receipt",
+      "stem": "A labeled package of radiopharmaceuticals is delivered to the nuclear medicine department at 10:00 AM on a regular workday. By what time must it be monitored for contamination and radiation levels?",
+      "options": [
+        "1:00 PM the same day",
+        "5:00 PM, the end of that working day",
+        "10:00 AM the next day",
+        "Before the first dose is drawn, whenever that occurs"
+      ],
+      "answer": 0,
+      "explain": "Monitoring must be done as soon as practical, but no later than 3 hours after receipt if the package arrives during normal working hours. The end of the working day or a 24-hour window exceeds that 3-hour limit.",
+      "ref": "s3-1-2"
+    },
+    {
+      "id": "RISC3-014",
+      "kind": "scenario",
+      "topic": "Package Receipt",
+      "stem": "A package containing radioactive material arrives at 7:00 PM on Friday, after working hours. The department's next working day starts Monday at 8:00 AM. What is the deadline for monitoring the package?",
+      "options": [
+        "11:00 AM Monday",
+        "10:00 PM Friday",
+        "8:00 AM Monday",
+        "7:00 PM Saturday"
+      ],
+      "answer": 0,
+      "explain": "For packages received after working hours, monitoring must be done no later than 3 hours from the beginning of the next working day, here 8:00 AM plus 3 hours. The 3-hour clock does not start at the after-hours delivery time.",
+      "ref": "s3-1-2"
+    },
+    {
+      "id": "RISC3-015",
+      "kind": "management",
+      "topic": "Package Receipt",
+      "stem": "On receipt survey, a package shows removable surface contamination above the regulatory limits. What must the licensee do?",
+      "options": [
+        "Immediately telephone the final delivery carrier and the NRC Headquarters Operations Center",
+        "Submit a written report to the NRC Regional Office within 5 days",
+        "Return the package unopened to the shipper and document the return",
+        "Record the finding in the receipt log and review it at the next radiation safety committee meeting"
+      ],
+      "answer": 0,
+      "explain": "If removable surface contamination or external radiation levels exceed the limits, the licensee must immediately notify the final delivery carrier and the NRC Headquarters Operations Center by telephone. The 5-day written report applies to a leaking sealed source, not to a contaminated package.",
+      "ref": "s3-1-2"
+    },
+    {
+      "id": "RISC3-016",
+      "kind": "regulation",
+      "topic": "Package Receipt",
+      "stem": "A licensee must monitor the external surfaces of a labeled package for radioactive contamination unless the package:",
+      "options": [
+        "Bears a White I label",
+        "Was delivered by an exclusive use vehicle",
+        "Contains its radioactive material only as a gas",
+        "Contains a diagnostic rather than therapeutic dosage"
+      ],
+      "answer": 2,
+      "explain": "External contamination monitoring of a labeled package is required unless the package contains only radioactive material in the form of a gas or is designated as an excepted package. A White I label reflects low external radiation levels but does not exempt the package from contamination monitoring.",
+      "ref": "s3-1-2"
+    },
+    {
+      "id": "RISC3-017",
+      "kind": "scenario",
+      "topic": "Package Receipt",
+      "stem": "A licensee moves a special form sealed source in its own vehicle to and from a work site. Which monitoring is still required?",
+      "options": [
+        "A wipe test of the package exterior for removable contamination",
+        "No monitoring, because licensee-operated vehicles are fully exempt",
+        "A radiation level survey to confirm the source is still properly lodged in its shield",
+        "Both a wipe test and a radiation survey, with notification of the NRC after every trip"
+      ],
+      "answer": 2,
+      "explain": "Licensees transferring special form sources in their own vehicles are exempt from contamination monitoring but not from the survey measuring radiation levels, which ensures the source is still properly lodged in its shield. The exemption covers wipe testing, not the radiation survey.",
+      "ref": "s3-1-2"
+    },
+    {
+      "id": "RISC3-018",
+      "kind": "numbers",
+      "topic": "Sealed Sources",
+      "stem": "At what maximum interval must each sealed source undergo a leak (wipe) test?",
+      "options": [
+        "3 months",
+        "6 months",
+        "12 months",
+        "3 years"
+      ],
+      "answer": 1,
+      "explain": "Each sealed source must be leak tested at intervals not to exceed 6 months. Three years is the retention period for leak check records, not the testing interval.",
+      "ref": "s3-2"
+    },
+    {
+      "id": "RISC3-019",
+      "kind": "scenario",
+      "topic": "Sealed Sources",
+      "stem": "A routine wipe test of a sealed calibration source shows 0.007 μCi (259 Bq) of removable contamination. What is required?",
+      "options": [
+        "A telephone report to the NRC Operations Center by the next calendar day",
+        "No report, because the result is below the 0.05 μCi threshold",
+        "No report now, only a repeat wipe test at the next routine interval",
+        "A written report to the NRC Regional Office within 5 days"
+      ],
+      "answer": 3,
+      "explain": "A report must be filed within 5 days if a required leak test reveals 185 Bq (0.005 μCi) or more of removable contamination; 0.007 μCi exceeds that. The report goes to the appropriate NRC Regional Office with a copy to the Director, Office of Nuclear Material Safety and Safeguards, and the threshold is 0.005 μCi, not 0.05 μCi.",
+      "ref": "s3-2"
+    },
+    {
+      "id": "RISC3-020",
+      "kind": "management",
+      "topic": "Sealed Sources",
+      "stem": "A department receives a used sealed source from another facility, but the transferor provides no certificate documenting a recent leak test. What should the department do?",
+      "options": [
+        "Not use the source until it has been leak tested",
+        "Use it and perform a leak test within the next 6 months",
+        "Use it, since leak testing is the transferor's responsibility",
+        "Return it, since sources without a certificate cannot be accepted"
+      ],
+      "answer": 0,
+      "explain": "In the absence of a certificate from the transferor that a test was made within the 6 months before transfer, the sealed source may not be used until tested. Receipt itself is not prohibited; use is deferred until the leak test is done.",
+      "ref": "s3-2"
+    },
+    {
+      "id": "RISC3-021",
+      "kind": "numbers",
+      "topic": "Sealed Sources",
+      "stem": "A physician who is not board certified wants to become the authorized user for a diagnostic sealed source device. How many hours of classroom and laboratory training in basic radionuclide handling for that device are required as the alternative pathway?",
+      "options": [
+        "40 hours",
+        "80 hours",
+        "200 hours",
+        "8 hours"
+      ],
+      "answer": 3,
+      "explain": "Alternatively to recognized board certification, the authorized user must have completed 8 hours of classroom and laboratory training in basic radionuclide handling specific to the device, covering radiation physics and instrumentation, radiation protection, mathematics of radioactivity measurement, and radiation biology, plus training in use of the device.",
+      "ref": "s3-2"
+    },
+    {
+      "id": "RISC3-022",
+      "kind": "concept",
+      "topic": "Exempt Quantities",
+      "stem": "Which of the following is given in the guide as an example of an exempt quantity?",
+      "options": [
+        "A capsule of I-131 sodium iodide prescribed for hyperthyroid therapy",
+        "A 1 μCi carbon-14 urea capsule for in vivo diagnostic use",
+        "A sealed brachytherapy source used for interstitial prostate implants",
+        "A Mo-99/Tc-99m generator held in the hot lab"
+      ],
+      "answer": 1,
+      "explain": "Capsules containing 1 μCi of carbon-14 urea each, for in vivo diagnostic use in humans, are listed as an exempt quantity. Therapeutic iodine, brachytherapy sources, and generators are regulated medical uses of byproduct material, not exempt products.",
+      "ref": "s3-3"
+    },
+    {
+      "id": "RISC3-023",
+      "kind": "concept",
+      "topic": "Exempt Quantities",
+      "stem": "Self-luminous exit signs and gunsights are exempt products that contain tiny glass vials filled with which radioactive gas?",
+      "options": [
+        "Xenon-133",
+        "Tritium (hydrogen-3)",
+        "Krypton-85",
+        "Radon-222 (a radium daughter)"
+      ],
+      "answer": 1,
+      "explain": "Self-luminous products such as gunsights and exit signs contain tiny glass vials filled with a radioactive gas such as tritium (hydrogen-3). Xenon-133 is a ventilation imaging agent, not an exempt self-luminous product.",
+      "ref": "s3-3"
+    },
+    {
+      "id": "RISC3-024",
+      "kind": "numbers",
+      "topic": "Records",
+      "stem": "How long must a licensee retain records of surveys, instrument calibrations, and sealed source leak checks?",
+      "options": [
+        "3 years after the record is made",
+        "1 year after the record is made",
+        "5 years after the record is made",
+        "For the duration of the license"
+      ],
+      "answer": 0,
+      "explain": "Records showing the results of surveys, calibrations, and sealed source leak checks are retained for 3 years after the record is made. Retention for the duration of the license applies to a separate set of dose-assessment and effluent records.",
+      "ref": "s3-4"
+    },
+    {
+      "id": "RISC3-025",
+      "kind": "regulation",
+      "topic": "Records",
+      "stem": "Which of the following records must a licensee keep for the duration of the license?",
+      "options": [
+        "Results of the end-of-day area surveys in the hot lab",
+        "Calculations of individual intakes used to assess internal dose",
+        "Results of the annual survey meter and dose calibrator calibrations",
+        "Results of semiannual sealed source leak tests"
+      ],
+      "answer": 1,
+      "explain": "Results of measurements and calculations used to determine individual intakes of radioactive material for assessment of internal dose are kept for the duration of the license. Routine surveys, calibrations, and leak check results are kept for 3 years.",
+      "ref": "s3-4"
+    },
+    {
+      "id": "RISC3-026",
+      "kind": "scenario",
+      "topic": "Area Surveys",
+      "stem": "A licensee administers I-131 under a written directive in a dedicated room. When must that area be surveyed?",
+      "options": [
+        "Once a week, with an ionization chamber, regardless of use",
+        "At the end of each day of use, with a Geiger-Mueller survey meter",
+        "Only if a spill or contamination is suspected",
+        "Monthly by the radiation safety officer, with results kept for the license duration"
+      ],
+      "answer": 1,
+      "explain": "The licensee must survey with a Geiger-Mueller meter at the end of each day of use, and must survey all areas where unsealed byproduct material requiring a written directive was prepared or administered. Survey records are kept for 3 years, not for the duration of the license.",
+      "ref": "s3-5"
+    },
+    {
+      "id": "RISC3-027",
+      "kind": "numbers",
+      "topic": "Waste Disposal",
+      "stem": "A licensee discharges readily soluble radioactive material into the sanitary sewer. Apart from hydrogen-3 and carbon-14, what is the annual limit for all other radioactive materials combined?",
+      "options": [
+        "5 curies (185 GBq)",
+        "0.1 curie (3.7 GBq)",
+        "1 curie (37 GBq)",
+        "10 curies (370 GBq)"
+      ],
+      "answer": 2,
+      "explain": "Annual sewer release must not exceed 5 curies (185 GBq) of hydrogen-3, 1 curie (37 GBq) of carbon-14, and 1 curie (37 GBq) of all other radioactive materials combined. Five curies is the hydrogen-3 limit only.",
+      "ref": "s3-6"
+    },
+    {
+      "id": "RISC3-028",
+      "kind": "pitfall",
+      "topic": "Waste Disposal",
+      "stem": "A hospital admits several I-131 therapy patients each month, whose urine goes into the sanitary sewer. A physicist worries this will exhaust the licensee's annual sewer release limit. Which statement is correct?",
+      "options": [
+        "The excreta count toward the licensee's annual sewer limit for all other radionuclides",
+        "The excreta count only if the urine is not readily soluble in water",
+        "The excreta must be collected and held for decay-in-storage",
+        "Excreta from patients undergoing diagnosis or therapy are exempt from the limits"
+      ],
+      "answer": 3,
+      "explain": "Patient excreta from individuals undergoing medical diagnosis or therapy with radioactive material are not subject to the sanitary sewer limitations. The 1 curie annual limit applies to licensed material the licensee itself discharges.",
+      "ref": "s3-6"
+    },
+    {
+      "id": "RISC3-029",
+      "kind": "scenario",
+      "topic": "Waste Disposal",
+      "stem": "A technologist is releasing a bin of Tc-99m waste from decay-in-storage. Which survey satisfies the requirement before disposal?",
+      "options": [
+        "GM meter at the surface, most sensitive scale, no shielding, indistinguishable from background",
+        "Ion chamber reading at 1 meter from the bin, with the result less than twice the background level",
+        "Surface reading with the shielded lid in place, below 0.5 mrem/hr",
+        "Any calibrated meter at 30 cm, with a reading below 1 mrem/hr"
+      ],
+      "answer": 0,
+      "explain": "Before decay-in-storage disposal, the material must be monitored at the surface with a Geiger-Mueller meter on its most sensitive scale with no interposed shielding, and its radioactivity must be indistinguishable from background. Surveying through a shielded lid or at a distance does not meet this standard.",
+      "ref": "s3-6"
+    },
+    {
+      "id": "RISC3-030",
+      "kind": "numbers",
+      "topic": "Waste Disposal",
+      "stem": "Byproduct material may be held for decay-in-storage and then disposed of without regard to its radioactivity only if its physical half-life is no longer than:",
+      "options": [
+        "65 days",
+        "120 days",
+        "90 days",
+        "1 year"
+      ],
+      "answer": 1,
+      "explain": "A licensee may hold byproduct material with a physical half-life of less than or equal to 120 days for decay-in-storage, provided the surface survey is indistinguishable from background and the radiation labels are removed or obliterated. Longer-lived waste needs another disposal route, such as transfer to an authorized recipient.",
+      "ref": "s3-6"
+    }
+  ]
+}

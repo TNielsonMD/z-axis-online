@@ -1,0 +1,107 @@
+{
+  "slot": "NR10",
+  "questions": [
+    {
+      "kind": "image-finding",
+      "stem": "A 27-year-old man presents after a seizure and fall. A coronal reformat from contrast-enhanced CT venography is shown. Which sign does the arrow demonstrate?",
+      "image": { "src": "8804428/SMJ-62-630-g002.webp", "crop": [0.19, 0.51, 0.51, 1], "alt": "Coronal maximum-intensity projection from CT venography of the head" },
+      "options": ["Empty delta sign", "Dense vein sign", "Arachnoid granulation", "Hypoplastic sinus", "String of beads sign"],
+      "answer": 0,
+      "explain": "On contrast-enhanced CT or MR venography, a triangular filling defect in the superior sagittal sinus outlined by enhancing dura is the empty delta sign, a direct sign of sinus thrombosis. The dense (delta or cord) sign is the opposite appearance: hyperdense clot on unenhanced CT. An arachnoid granulation is a small, rounded, CSF-density defect, not a sinus-shaped triangle.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 41-year-old woman on long-term oral contraceptives presents with progressive drowsiness, vomiting and generalized weakness. Unenhanced axial head CT is shown. What is the most likely diagnosis?",
+      "image": { "src": "8804428/SMJ-62-630-g004.webp", "crop": [0.345, 0, 0.628, 0.49], "alt": "Axial unenhanced head CT at the level of the basal ganglia" },
+      "options": ["Deep cerebral venous thrombosis", "Artery of Percheron infarct", "Wernicke encephalopathy", "Japanese encephalitis", "Bilateral thalamic glioma"],
+      "answer": 0,
+      "explain": "Bilateral edema of the basal ganglia and thalami in a young woman with a prothrombotic risk factor and declining consciousness should prompt a look at the internal cerebral veins, vein of Galen and straight sinus for thrombosis of the deep venous system. An artery of Percheron infarct is the main arterial mimic but typically spares the basal ganglia and is not tied to estrogen exposure. Deep venous thrombosis carries a worse prognosis, so it must not be missed.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 66-year-old woman had superior sagittal sinus thrombosis diagnosed 8 months ago. Follow-up axial CT venography shows persistent sinus occlusion. What do the arrowheads most likely represent?",
+      "image": { "src": "8804428/SMJ-62-630-g008.webp", "crop": [0.745, 0, 1, 1], "alt": "Axial maximum-intensity projection from CT venography of the head" },
+      "options": ["Dural arteriovenous fistula", "Developmental venous anomaly", "Cavernous malformation", "Moyamoya collaterals", "Normal cortical veins"],
+      "answer": 0,
+      "explain": "Abnormal dilated vessels clustered next to a chronically thrombosed sinus are typical of an acquired dural arteriovenous fistula, a recognized long-term sequela of venous sinus thrombosis. A developmental venous anomaly is a congenital caput medusae of medullary veins draining into one collector, and it is unrelated to prior sinus occlusion.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 60-year-old woman fell and hit the back of her head. Head CT shows small subarachnoid and subdural hemorrhages. The bone-window image is shown. What is the next best imaging step?",
+      "image": { "src": "8804428/SMJ-62-630-g007.webp", "crop": [0.352, 0, 0.66, 1], "alt": "Axial head CT in bone window at the skull base" },
+      "options": ["CT or MR venography", "Catheter cerebral angiography", "Repeat unenhanced CT in 24 hours", "CT angiography of the neck arteries", "Dedicated temporal bone MRI"],
+      "answer": 0,
+      "explain": "The fracture (arrowhead) runs through the occipital and temporal bones into the jugular foramen, next to the sigmoid sinus and jugular bulb. Fractures that reach a dural venous sinus can cause traumatic sinus thrombosis, so the sinus should be assessed with CT or MR venography. Catheter angiography is invasive and unnecessary as a first test, and simply repeating the CT does not evaluate the sinus.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 51-year-old woman taking oral contraceptives presents with a first seizure. Axial T2-weighted MRI is shown. What does the arrow indicate?",
+      "image": { "src": "8804428/SMJ-62-630-g003.webp", "crop": [0.51, 0.51, 0.85, 1], "alt": "Axial T2-weighted MRI of the brain at the vertex" },
+      "options": ["Loss of the normal sinus flow void", "Normal superior sagittal sinus", "Prominent arachnoid granulation", "Subdural hematoma along the falx", "Thickened enhancing dura"],
+      "answer": 0,
+      "explain": "The posterior superior sagittal sinus is filled with intermediate-to-high T2 signal instead of the expected black flow void, an indirect clue to thrombosis on routine sequences that should be confirmed with venography. A normal sinus is dark on T2 because of flowing blood. The right frontal edema seen on the same slice is the venous infarct the thrombus caused.",
+      "ref": "s4"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 27-year-old man presents after a seizure and fall. An unenhanced axial head CT is shown. Click the abnormality.",
+      "image": { "src": "8804428/SMJ-62-630-g002.webp", "crop": [0, 0, 0.285, 0.485], "alt": "Axial unenhanced head CT at the level of the lateral ventricles" },
+      "spot": [0.52, 0.08, 0.78, 0.30],
+      "explain": "There is an acute intraparenchymal hematoma in the left frontal lobe. In this case it was first treated as a traumatic contusion, but review of the sinuses showed hyperdense cortical veins and superior sagittal sinus: the hemorrhage was a complication of venous thrombosis. Always check the dural sinuses when a 'contusion' is unusual in location or history.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 35-year-old man presents with headache and syncope. The arrow marks hemorrhage along the right frontal convexity; the arrowhead marks the superior sagittal sinus. What is the most likely underlying cause?",
+      "image": { "src": "8804428/SMJ-62-630-g006.webp", "crop": [0, 0, 0.31, 1], "alt": "Axial unenhanced head CT near the vertex" },
+      "options": ["Cerebral venous thrombosis", "Ruptured berry aneurysm", "Cerebral amyloid angiopathy", "Hemorrhagic metastasis", "Hypertensive hemorrhage"],
+      "answer": 0,
+      "explain": "Subarachnoid blood confined to the convexity, together with a hyperdense superior sagittal sinus and cortical veins, points to venous thrombosis; CT venography confirmed the filling defect. A ruptured berry aneurysm bleeds mainly into the basal cisterns. Amyloid angiopathy can cause convexity hemorrhage but occurs in older patients and would not make the sinus dense.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "Which dural venous sinus is most commonly involved in cerebral venous thrombosis?",
+      "options": ["Superior sagittal sinus", "Straight sinus", "Inferior sagittal sinus", "Cavernous sinus", "Superior petrosal sinus"],
+      "answer": 0,
+      "explain": "The superior sagittal sinus is the most frequently thrombosed site, followed by the transverse and sigmoid sinuses. The straight sinus and the deep venous system are less often involved, but their involvement carries a worse prognosis because the thalami and basal ganglia drain there.",
+      "ref": "s3"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A dehydrated 80-year-old woman with a hematocrit of 55% has an unenhanced head CT showing uniformly dense dural venous sinuses. What is the most useful way to avoid a false-positive diagnosis of sinus thrombosis?",
+      "options": ["Compare the sinus density with the arterial blood pool", "Measure the width of the sinus", "Look for an empty delta sign on the same scan", "Repeat the unenhanced CT after hydration", "Check for sinus calcification on bone windows"],
+      "answer": 0,
+      "explain": "Dehydration and a high hematocrit raise the attenuation of all circulating blood, so the sinuses look dense. If the sinuses are no denser than the arteries and other venous structures, the appearance is physiological rather than clot. The empty delta sign needs contrast, so it cannot be judged on an unenhanced scan.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "Non-contrast time-of-flight MR venography in a 30-year-old woman with headache shows no flow signal in the left transverse sinus. Parenchyma is normal. What is the best way to distinguish thrombosis from a common normal variant?",
+      "options": ["Contrast-enhanced CT or MR venography", "Repeat time-of-flight with a thinner slice", "Diffusion-weighted imaging of the brain", "Susceptibility-weighted imaging", "Lumbar puncture opening pressure"],
+      "answer": 0,
+      "explain": "Unilateral hypoplasia or aplasia of a transverse sinus is common and mimics absent flow on non-contrast MR venography. Contrast-enhanced CT or MR venography shows a small but patent, enhancing sinus in hypoplasia and a filling defect in thrombosis. Contrast techniques are also more reliable than time-of-flight or phase-contrast for chronic clot, which can show variable signal.",
+      "ref": "s4"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "Contrast-enhanced MR venography shows a small filling defect in the transverse sinus. Which feature favors an arachnoid granulation over thrombus?",
+      "options": ["Round shape with CSF signal", "Extension into a cortical vein", "Elongated defect spanning the sinus", "Adjacent venous infarct", "Hyperdense on unenhanced CT"],
+      "answer": 0,
+      "explain": "Arachnoid granulations project into the sinuses as small, rounded, well-defined defects that follow CSF density or signal and sit in typical locations, such as the transverse sinus and the superior sagittal sinus. Thrombus tends to be elongated, follows the sinus, may extend into veins, and can be dense on unenhanced CT.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A young woman with superior sagittal sinus thrombosis has headache and papilledema but no parenchymal lesion. What is the main mechanism of her raised intracranial pressure?",
+      "options": ["Impaired CSF absorption by arachnoid granulations", "Obstruction of the cerebral aqueduct", "Overproduction of CSF by the choroid plexus", "Cytotoxic edema from arterial infarction", "Mass effect from subdural hemorrhage"],
+      "answer": 0,
+      "explain": "CSF is absorbed mainly through arachnoid granulations into the superior sagittal sinus; thrombosis raises sinus pressure and impairs absorption, causing intracranial hypertension even without parenchymal changes. The other mechanism, raised venous and capillary pressure, causes edema, venous infarction and hemorrhage rather than isolated papilledema.",
+      "ref": "s2"
+    }
+  ]
+}

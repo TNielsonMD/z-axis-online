@@ -1,0 +1,4 @@
+[
+  { "file": "PHY06-p1", "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf", "page": 8, "figure": "Figure 8", "panels": "all", "crop": [0.515, 0.058, 0.888, 0.334], "note": "dynamic range: screen-film S-curve vs linear digital detector response" },
+  { "file": "PHY06-p2", "pdf": "körner-et-al-2007-advances-in-digital-radiography-physical-principles-and-system-overview.pdf", "page": 9, "figure": "Figure 9", "panels": "all", "crop": [0.113, 0.055, 0.49, 0.199], "note": "measured DQE vs spatial frequency for two CR and two flat-panel detectors" }
+]

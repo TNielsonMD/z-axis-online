@@ -1,0 +1,5 @@
+[
+  { "file": "PHY16-p1", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 3, "figure": "Figure 2", "panels": "all", "crop": [0.117, 0.3575, 0.467, 0.557], "note": "dropped wireless flat panel: rounded dropout and straight lines along readout rows" },
+  { "file": "PHY16-p2", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 5, "figure": "Figure 5", "panels": "a and b", "crop": [0.118, 0.062, 0.645, 0.292], "note": "backscatter shadow of detector electronics on a portable hip image, with the electronics imaged directly" },
+  { "file": "PHY16-p3", "pdf": "walz-flannigan-et-al-2018-pictorial-review-of-digital-radiography-artifacts.pdf", "page": 6, "figure": "Figure 6", "panels": "a and b", "crop": [0.229, 0.062, 0.882, 0.274], "note": "detector saturation (clipping) after overexposure with simulated-grid technique" }
+]

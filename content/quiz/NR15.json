@@ -1,0 +1,108 @@
+{
+  "slot": "NR15",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 56-year-old man who smokes heavily has 3 months of progressive hoarseness. Axial contrast-enhanced CT of the neck is shown. What is the most likely diagnosis?",
+      "image": { "src": "5480796/10.1177_1971400916689373-fig2.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the neck at the level of the larynx" },
+      "options": ["Glottic squamous cell carcinoma", "Laryngeal chondrosarcoma", "Mixed laryngocele", "Subglottic stenosis", "Laryngeal non-Hodgkin lymphoma"],
+      "answer": 0,
+      "explain": "The normal laryngeal wall is thin and symmetric, so asymmetric soft tissue thickening of one true vocal cord in an older smoker with hoarseness should be considered squamous cell carcinoma until proven otherwise. SCC arises from the mucosa and is readily seen and biopsied at laryngoscopy; the radiologist's job is to define deep extent. Chondrosarcoma and lymphoma are submucosal masses, and chondrosarcoma typically arises from the cricoid cartilage with chondroid calcification.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 55-year-old man has a supraglottic squamous cell carcinoma without cartilage involvement. Axial contrast-enhanced CT is shown; the arrow marks tumor extending into the fat-containing space between the epiglottis and the hyoid bone. What is the minimum T category established by this finding?",
+      "image": { "src": "5480796/10.1177_1971400916689373-fig4.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the neck at the level of the supraglottic larynx" },
+      "options": ["T1", "T2", "T3", "T4a"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Enhancing tumor replacing the fat of the pre-epiglottic space indicates submucosal spread, which upstages a laryngeal SCC to at least T3. The pre-epiglottic and paraglottic spaces cannot be seen at laryngoscopy, so imaging is essential to detect this deep spread, which changes eligibility for conservative surgery and radiation. T4a requires extension through the cartilage framework or into extralaryngeal tissues.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 76-year-old man has squamous cell carcinoma of the right true vocal cord. Axial contrast-enhanced CT in bone window is shown. What does the arrow indicate?",
+      "image": { "src": "5480796/10.1177_1971400916689373-fig5.webp", "crop": [0.52, 0, 1, 1], "alt": "Axial contrast-enhanced CT of the larynx, bone window" },
+      "options": ["Asymmetric arytenoid sclerosis from tumor invasion", "Normal symmetric cartilage ossification", "Calcified paratracheal lymph node", "Displaced thyroid cartilage fracture", "Ingested foreign body in the piriform sinus"],
+      "answer": 0,
+      "explain": "Sclerosis of the arytenoid cartilage adjacent to the tumor, not matched on the opposite side, is the CT sign that raises concern for cartilage invasion. Because ossification of laryngeal cartilage is normally variable and patchy, invasion should be suggested only when the sclerosis is asymmetric and directly abuts the tumor. Reviewing images in a bone window is what makes these subtle cartilage changes visible.",
+      "ref": "s11"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 65-year-old man has hoarseness and a mass on the right side of the larynx. Coronal contrast-enhanced CT is shown; the tumor involves both the true and false vocal cords and crosses the laryngeal ventricle. How is this tumor best categorized?",
+      "image": { "src": "5480796/10.1177_1971400916689373-fig3.webp", "crop": [0, 0.52, 1, 1], "alt": "Coronal contrast-enhanced CT of the neck" },
+      "options": ["Transglottic", "Supraglottic", "Glottic", "Subglottic", "Hypopharyngeal"],
+      "answer": 0,
+      "explain": "A tumor that involves more than one laryngeal region, here both the false cord (supraglottis) and the true cord (glottis) across the ventricle, is called transglottic. Coronal reformats oriented parallel to the airway and perpendicular to the true cords show vertical spread across the ventricle best. Calling it simply glottic would understate its extent, since crossing the ventricle implies paraglottic spread.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 66-year-old man with laryngeal squamous cell carcinoma has enlarged right neck nodes. Axial T2-weighted MRI is shown at the level of the mandible. In which nodal level do the arrowed nodes lie?",
+      "image": { "src": "5480796/10.1177_1971400916689373-fig6.webp", "crop": [0.34, 0, 0.665, 1], "alt": "Axial T2-weighted MRI of the neck" },
+      "options": ["Level I", "Level II", "Level III", "Level IV", "Level V"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "These rounded, heterogeneous nodes lie along the upper internal jugular chain deep to the sternocleidomastoid at the level of the mandible, which is level II (upper jugular). The supraglottis drains mainly to the upper jugular nodes, so level II is the most common site of laryngeal nodal metastasis. Level III is the mid-jugular group between the hyoid and cricoid, and level I lies in the submental and submandibular triangles.",
+      "ref": "s12"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 68-year-old man with newly diagnosed glottic squamous cell carcinoma and bulky nodal disease undergoes staging CT of the chest. Click the abnormality.",
+      "image": { "src": "5480796/10.1177_1971400916689373-fig7.webp", "crop": null, "alt": "Axial contrast-enhanced CT of the chest, lung window" },
+      "spot": [0.13, 0.35, 0.41, 0.63],
+      "explain": "There is a large mass in the right upper lobe. The lung is the most common site of distant spread from laryngeal SCC, but a solitary lung mass in a smoker may also be a synchronous primary lung SCC, and the two cannot be reliably separated on imaging, so biopsy is needed. Chest CT screening is reserved for high-risk patients, such as those with palpable or pathologic nodes or extracapsular spread.",
+      "ref": "s13"
+    },
+    {
+      "kind": "physics",
+      "stem": "A neck CT is performed for a newly diagnosed laryngeal cancer. How should the axial reformations be oriented to avoid misjudging the tumor's level?",
+      "options": ["Parallel to the true vocal cords", "Parallel to the hard palate", "Perpendicular to the trachea", "Parallel to the cervical disc spaces", "Perpendicular to the skull base"],
+      "answer": 0,
+      "explain": "Axial images must be parallel to the plane of the true vocal cords (or the hyoid), and coronal images parallel to the airway and perpendicular to the cords. With an oblique plane, a single slice can include both the false and true cords, so a supraglottic tumor may look glottic or vice versa. The vocal process of the arytenoid cartilage marks the level of the true cords and helps set the plane.",
+      "ref": "s5"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 64-year-old man with a glottic carcinoma undergoes MRI. The thyroid cartilage next to the tumor shows abnormal T2 signal and enhancement that are both clearly brighter than the tumor itself. What is the most likely explanation?",
+      "options": ["Reactive peritumoral inflammation", "Neoplastic cartilage invasion", "Normal nonossified hyaline cartilage", "Radiation necrosis of cartilage", "Fatty marrow in ossified cartilage"],
+      "answer": 0,
+      "explain": "Both invaded and inflamed cartilage show abnormal T2 signal and enhancement, which lowers the specificity of MRI. The key is to compare with the primary tumor: signal and enhancement similar to the tumor suggest invasion, whereas signal and enhancement higher than the tumor favor reactive inflammation. Normal cartilage does not enhance.",
+      "ref": "s11"
+    },
+    {
+      "kind": "concept",
+      "stem": "Four patients each have a laryngeal squamous cell carcinoma of similar size, at different subsites. Which primary site is most likely to have cervical nodal metastases at presentation?",
+      "options": ["Supraglottis", "Glottis", "Subglottis", "Anterior commissure"],
+      "answer": 0,
+      "explain": "The supraglottis has a rich lymphatic network draining mainly to the upper jugular (level II) nodes, so supraglottic cancers frequently present with nodal metastases. The glottis and subglottis have sparse lymphatics, reflecting their different embryologic origin, so early glottic cancers rarely spread to nodes. This is why small glottic tumors often present early with hoarseness but without neck disease.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "In a patient with head and neck squamous cell carcinoma, a 14 mm cervical node has ill-defined, irregular margins with stranding of the surrounding fat. What does this margin appearance most strongly indicate?",
+      "options": ["Extracapsular tumor spread", "Reactive hyperplasia", "Fatty hilar metaplasia", "Granulomatous calcification", "Normal nodal variant"],
+      "answer": 0,
+      "explain": "Benign nodes are oval with well-defined margins and a fatty hilum; ill-defined or irregular margins in a patient with SCC are a hallmark of extracapsular (extranodal) spread. Extracapsular spread worsens prognosis, raises the risk of distant metastasis, and may require more aggressive treatment. Other features of malignancy include a round shape and heterogeneous enhancement from necrosis.",
+      "ref": "s12"
+    },
+    {
+      "kind": "concept",
+      "stem": "A patient with a glottic carcinoma has a normal-appearing mucosal surface beyond the tumor at laryngoscopy. Which fat- and muscle-containing space, lateral to the true and false vocal cords, must the radiologist evaluate because its invasion upstages the tumor to T3?",
+      "options": ["Paraglottic space", "Pre-epiglottic space", "Retropharyngeal space", "Parapharyngeal space", "Perivertebral space"],
+      "answer": 0,
+      "explain": "The paraglottic spaces lie lateral to the true and false cords, contain fat and muscle, and allow submucosal vertical spread across the ventricle; invasion upstages laryngeal SCC to T3. Like the pre-epiglottic space, they are invisible at laryngoscopy, so only imaging detects this spread. The pre-epiglottic space is a different, midline anterior space between the epiglottis and hyoid bone.",
+      "ref": "s11"
+    },
+    {
+      "kind": "physics",
+      "stem": "On MRI for laryngeal cancer staging, which sequence finding best shows that tumor has invaded the pre-epiglottic space?",
+      "options": ["Loss of normal high fat signal on unenhanced T1", "Increased fat signal on unenhanced T1", "Low tumor signal on fat-suppressed T2", "High tumor signal on the ADC map", "Blooming within the space on gradient echo"],
+      "answer": 0,
+      "explain": "On unenhanced T1-weighted images, fat is bright and SCC is hypointense, so replacement of the normally bright pre-epiglottic fat by intermediate-to-low signal tumor indicates invasion. On T2, SCC is hyperintense relative to muscle, and on DWI it is bright at high b values with low ADC, reflecting high cellularity. After contrast, fat suppression is essential so enhancing tumor is not mistaken for bright fat.",
+      "ref": "s6"
+    }
+  ]
+}

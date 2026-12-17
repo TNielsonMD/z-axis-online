@@ -1,0 +1,230 @@
+{
+ "slot": "PL03",
+ "questions": [
+  {
+   "id": "PHY02-001",
+   "kind": "scenario",
+   "topic": "Linear energy transfer",
+   "stem": "A patient with bone metastases is treated with radium-223, an alpha emitter. Compared with the beta particles of yttrium-90, the alpha particles deposit their energy:",
+   "options": [
+    "Over a shorter range at a lower LET because alpha particles are heavy",
+    "Over a longer range at a similar LET",
+    "Over a much shorter range at a much higher LET",
+    "Over a similar range but with a higher radiation weighting factor only"
+   ],
+   "answer": 2,
+   "explain": "A 5 MeV alpha particle stops in about 40 µm of water and deposits about 90 keV/µm, while Y-90 betas travel up to about 11 mm at low LET. Heavy, doubly charged particles ionize densely, so their LET is high, not low. The weighting factor of 20 is a consequence of the high LET, not a separate property.",
+   "ref": "s2-1-1-let"
+  },
+  {
+   "id": "PHY02-003",
+   "kind": "scenario",
+   "topic": "Range",
+   "stem": "Which radiation, emitted inside a patient, deposits essentially all of its energy within 0.1 mm of where it was emitted?",
+   "options": [
+    "A 1 MeV beta particle",
+    "A 140 keV gamma ray",
+    "A 511 keV annihilation photon",
+    "A 5 MeV alpha particle"
+   ],
+   "answer": 3,
+   "explain": "A 5 MeV alpha particle has a range of about 40 µm in water. A 1 MeV electron travels about 4.4 mm. Photons have no range at all; they are attenuated exponentially and many leave the body without interacting.",
+   "ref": "s2-1-1-range"
+  },
+  {
+   "id": "PHY02-004",
+   "kind": "calculation",
+   "topic": "Ionization",
+   "stem": "An air-filled ionization chamber collects the charge of 1.0 × 10⁶ ion pairs. Using W for air of 33.97 eV per ion pair, about how much energy was deposited in the chamber air?",
+   "options": [
+    "34 keV",
+    "34 MeV",
+    "3.4 MeV",
+    "340 keV"
+   ],
+   "answer": 1,
+   "explain": "Energy = number of ion pairs × W = 1.0 × 10⁶ × 33.97 eV ≈ 3.4 × 10⁷ eV = 34 MeV. The other options are off by powers of ten. This constant is what lets ionization chambers convert collected charge into energy deposited.",
+   "ref": "s2-1-1"
+  },
+  {
+   "id": "PHY02-005",
+   "kind": "concept",
+   "topic": "Excitation",
+   "stem": "A cesium iodide flat-panel detector converts absorbed x-ray energy into visible light. Which charged-particle process produces that light?",
+   "options": [
+    "Bremsstrahlung from electrons decelerated near iodine nuclei",
+    "Excitation of atomic electrons that then return to lower energy states",
+    "Annihilation of positrons created in the crystal",
+    "Coherent scattering of x-rays inside the crystal"
+   ],
+   "answer": 1,
+   "explain": "Electrons set moving by the x-ray excite atoms of the scintillator; as the excited electrons fall back they emit light. Bremsstrahlung produces x-rays, not visible light, and is inefficient at these energies. Positrons are not created below 1.022 MeV, and coherent scatter deposits no energy.",
+   "ref": "s2-1-2"
+  },
+  {
+   "id": "PHY02-006",
+   "kind": "scenario",
+   "topic": "Bremsstrahlung",
+   "stem": "A technologist is preparing a container for a vial of yttrium-90, a high-energy pure beta emitter. Which shielding arrangement is best?",
+   "options": [
+    "Lead only, as thick as practical",
+    "No shielding, because beta particles cannot penetrate the vial wall",
+    "Lead next to the vial with acrylic outside it",
+    "About 1 cm of acrylic around the vial, with lead outside it if needed"
+   ],
+   "answer": 3,
+   "explain": "Beta particles stopping in a high-Z material such as lead produce more bremsstrahlung x-rays. A low-Z layer first (about 1 cm of acrylic stops Y-90 betas) minimizes bremsstrahlung, and lead outside it absorbs the x-rays that are still made. Y-90 betas reach about 11 mm in water, so a vial wall alone is not enough.",
+   "ref": "s2-1-3"
+  },
+  {
+   "id": "PHY02-007",
+   "kind": "numbers",
+   "topic": "Positron annihilation",
+   "stem": "An F-18 positron is emitted with 400 keV of kinetic energy, slows down in tissue and annihilates with an electron. What radiation results?",
+   "options": [
+    "Two photons of 511 keV each, nearly 180° apart",
+    "Two photons of 200 keV each",
+    "One photon of 1.022 MeV",
+    "Two photons of 711 keV each, nearly 180° apart"
+   ],
+   "answer": 0,
+   "explain": "The positron loses its kinetic energy by ionization and excitation before annihilating, so the photons carry the rest-mass energy of the electron and positron: two photons of 511 keV each, emitted almost back to back. The photon energies do not depend on the positron's starting kinetic energy, and the two photons always total 1.022 MeV.",
+   "ref": "s2-1-4"
+  },
+  {
+   "id": "PHY02-008",
+   "kind": "scenario",
+   "topic": "Positron range",
+   "stem": "A cardiac PET study with rubidium-82 looks noticeably blurrier than an F-18 study on the same scanner. Which physical effect contributes most to this difference?",
+   "options": [
+    "Rb-82 annihilation photons have a higher energy than 511 keV",
+    "Rb-82 photons are absorbed by photoelectric effect in the myocardium",
+    "Rb-82 positrons travel much farther before annihilating",
+    "The lower photon energy of Rb-82 increases Compton scatter"
+   ],
+   "answer": 2,
+   "explain": "Annihilation occurs where the positron stops, not where the nucleus decayed. The mean positron range is about 7.1 mm for Rb-82 compared with 0.6 mm for F-18, so Rb-82 images are blurred more. Annihilation photons are always 511 keV whatever the tracer, and photoelectric absorption in tissue is negligible at 511 keV.",
+   "ref": "s2-1-4"
+  },
+  {
+   "id": "PHY02-009",
+   "kind": "concept",
+   "topic": "Coherent scattering",
+   "stem": "Which photon interaction neither ionizes nor deposits energy in the patient?",
+   "options": [
+    "Interaction followed by Auger electron emission",
+    "Compton scattering",
+    "Photoelectric absorption",
+    "Coherent (Rayleigh) scattering"
+   ],
+   "answer": 3,
+   "explain": "In coherent scattering the photon interacts with the whole atom and leaves with unchanged energy, usually at a small angle, so nothing is ionized. Compton scattering gives energy to a recoil electron and photoelectric absorption deposits all of the photon's energy. Auger electrons follow photoelectric events and deposit energy locally.",
+   "ref": "s2-2-1"
+  },
+  {
+   "id": "PHY02-010",
+   "kind": "calculation",
+   "topic": "Photoelectric effect",
+   "stem": "Assuming photoelectric probability varies as Z³/E³, by what factor does it change in a given tissue when photon energy rises from 30 keV to 60 keV (both well above any K-edge in the tissue)?",
+   "options": [
+    "It falls to one-half",
+    "It falls to one-eighth",
+    "It falls to one-quarter",
+    "It falls to one twenty-seventh"
+   ],
+   "answer": 1,
+   "explain": "Doubling E with Z unchanged multiplies the probability by (1/2)³ = 1/8. One-half and one-quarter would apply to 1/E and 1/E² dependence. One twenty-seventh would be a tripling of energy.",
+   "ref": "s2-2-2-dependence"
+  },
+  {
+   "id": "PHY02-011",
+   "kind": "pitfall",
+   "topic": "K-edge",
+   "stem": "How does the mass attenuation coefficient of iodine change as photon energy increases from 32 keV to 34 keV?",
+   "options": [
+    "It falls slightly, because attenuation always decreases with energy",
+    "It is unchanged, because iodine is outside the photoelectric range",
+    "It rises about fivefold, because K-shell electrons become available for photoelectric absorption",
+    "It falls by half, because Compton scattering takes over"
+   ],
+   "answer": 2,
+   "explain": "Iodine's K-edge is 33.2 keV. Just above it, photons can eject K-shell electrons, and μ/ρ jumps from about 6.6 to 35.8 cm²/g. The general rule that attenuation falls with energy is broken exactly at absorption edges, which is what makes iodine such an effective contrast agent.",
+   "ref": "s2-2-2-kedge"
+  },
+  {
+   "id": "PHY02-012",
+   "kind": "scenario",
+   "topic": "Photoelectric effect",
+   "stem": "A hand radiograph is taken at 55 kV. Which interaction is mainly responsible for the contrast between cortical bone and the surrounding soft tissue?",
+   "options": [
+    "Photoelectric absorption in bone",
+    "Coherent scattering in bone",
+    "Pair production in bone",
+    "Compton scattering in soft tissue"
+   ],
+   "answer": 0,
+   "explain": "Photoelectric probability rises steeply with Z, and in cortical bone (effective Z about 13) photoelectric and Compton coefficients are equal only near 55 keV, so at radiographic energies bone absorbs mainly by photoelectric effect. Compton scattering depends on density and adds fog rather than Z contrast. Pair production needs more than 1.022 MeV.",
+   "ref": "s2-2-2-dependence"
+  },
+  {
+   "id": "PHY02-013",
+   "kind": "calculation",
+   "topic": "Compton scattering",
+   "stem": "A 140 keV photon from Tc-99m is Compton scattered through 180° in the patient. What is the energy of the scattered photon? (E′ = E / [1 + (E/511 keV)(1 − cos θ)])",
+   "options": [
+    "About 70 keV",
+    "About 90 keV",
+    "About 110 keV",
+    "About 130 keV"
+   ],
+   "answer": 1,
+   "explain": "At 180°, 1 − cos θ = 2, so E′ = 140 / (1 + 280/511) = 140 / 1.548 ≈ 90 keV. 110 keV is the energy after 90° and 130 keV after 45°. Even at backscatter, a 140 keV photon keeps most of its energy.",
+   "ref": "s2-2-3-energy"
+  },
+  {
+   "id": "PHY02-014",
+   "kind": "scenario",
+   "topic": "Compton scattering",
+   "stem": "A gamma camera uses a 20% energy window centred on 140 keV (126–154 keV). Tc-99m photons scattered once in the patient through 45° have about 130 keV; those scattered through 90° have about 110 keV. Which statement is correct?",
+   "options": [
+    "Both groups are rejected by the window",
+    "The 90° photons are accepted and the 45° photons are rejected",
+    "The 45° photons are accepted and the 90° photons are rejected",
+    "Both groups are accepted by the window"
+   ],
+   "answer": 2,
+   "explain": "130 keV lies inside 126–154 keV, so small-angle scatter is counted, in the wrong position; 110 keV lies below the window and is rejected. Energy discrimination therefore removes only large-angle scatter, which is why scatter still degrades nuclear medicine images.",
+   "ref": "s2-2-3-energy"
+  },
+  {
+   "id": "PHY02-015",
+   "kind": "calculation",
+   "topic": "Backscatter",
+   "stem": "After a long interventional procedure the displayed reference air kerma is 2.0 Gy, and the reference point happens to lie on the patient's skin, where the beam did not move. Ignoring table attenuation and the air-to-tissue conversion, what is the approximate skin dose if the backscatter factor is 1.4?",
+   "options": [
+    "1.4 Gy",
+    "2.0 Gy",
+    "3.4 Gy",
+    "2.8 Gy"
+   ],
+   "answer": 3,
+   "explain": "The displayed value is a free-in-air kerma and excludes photons backscattered from the patient. Skin dose ≈ 2.0 Gy × 1.4 = 2.8 Gy. Using 2.0 Gy ignores backscatter, and adding 1.4 Gy to the air kerma is not how the factor works.",
+   "ref": "s2-2-3-backscatter"
+  },
+  {
+   "id": "PHY02-016",
+   "kind": "scenario",
+   "topic": "Compton scattering",
+   "stem": "A technologist raises the tube voltage for an abdominal radiograph from 70 kV to 90 kV. What happens to the interactions in the patient's soft tissue?",
+   "options": [
+    "The Compton fraction rises, so subject contrast falls",
+    "Coherent scattering becomes the dominant interaction",
+    "Pair production begins to contribute to scatter",
+    "The photoelectric fraction rises, increasing contrast"
+   ],
+   "answer": 0,
+   "explain": "Photoelectric probability falls roughly as 1/E³ while Compton falls only slowly, so a higher kV shifts interactions toward Compton scattering, lowering contrast (and dose for a given detector signal). Coherent scattering becomes less important at higher energy, and pair production needs photons above 1.022 MeV.",
+   "ref": "s2-2-3-image"
+  }
+ ]
+}

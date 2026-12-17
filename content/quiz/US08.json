@@ -1,0 +1,107 @@
+{
+  "slot": "US08",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 21-year-old woman has vaginal bleeding and a positive serum pregnancy test. No intrauterine gestational sac is seen. Transvaginal ultrasound of the right adnexa is shown; with probe pressure, the mass (arrow) moves separately from the right ovary (open arrow). What is the most likely diagnosis?",
+      "image": { "src": "5769947/usg-17044-f4.webp", "crop": null, "alt": "Transvaginal grayscale ultrasound of the right adnexa" },
+      "options": ["Tubal ectopic pregnancy", "Hemorrhagic corpus luteum", "Ovarian dermoid cyst", "Ovarian ectopic pregnancy", "Pedunculated leiomyoma"],
+      "answer": 0,
+      "explain": "The most common sonographic appearance of a tubal ectopic pregnancy is a heterogeneous extraovarian adnexal mass, which represents hematoma at the implantation site. Showing that the mass separates from the ovary with probe pressure is the key maneuver. A corpus luteum arises within the ovary and moves with it, so separation from the ovary argues strongly against both a corpus luteum and an ovarian ectopic pregnancy.",
+      "ref": "s5"
+    },
+    {
+      "kind": "hotspot",
+      "stem": "A 28-year-old woman with a positive pregnancy test returns with recurrent right lower quadrant pain. No intrauterine pregnancy is seen. Transverse transvaginal ultrasound of the right adnexa is shown. Click the finding most suspicious for ectopic pregnancy.",
+      "image": { "src": "5769947/usg-17044-f14.webp", "crop": [0, 0.5, 0.5, 1], "alt": "Transverse transvaginal ultrasound of the right adnexa" },
+      "spot": [0.43, 0.25, 0.64, 0.49],
+      "explain": "The thick echogenic ring around a small anechoic center in the adnexa is the tubal ring sign, the second most common appearance of tubal ectopic pregnancy and highly predictive of it; color Doppler often shows circumferential flow in the ring. On an earlier scan in this patient the area was called bowel, a known pitfall. Watching for peristalsis in real time or on cine clips separates bowel loops from an ectopic pregnancy.",
+      "ref": "s9"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 22-year-old woman with a prior ectopic pregnancy has severe pelvic pain, a positive pregnancy test and tachycardia. No intrauterine pregnancy is seen. Sagittal transvaginal ultrasound through the uterus and cul-de-sac is shown. What is the most likely diagnosis?",
+      "image": { "src": "5769947/usg-17044-f8.webp", "crop": null, "alt": "Sagittal transvaginal ultrasound of the uterus and cul-de-sac" },
+      "options": ["Ruptured ectopic pregnancy with hemoperitoneum", "Physiologic free fluid", "Pyosalpinx", "Ovarian torsion", "Ruptured endometrioma"],
+      "answer": 0,
+      "explain": "A large volume of complex fluid with internal echoes and organized clot in the cul-de-sac is hemoperitoneum. In a pregnant patient without an intrauterine pregnancy it is highly suspicious for a ruptured ectopic pregnancy, the most common complication, which often needs emergent surgery. A small amount of simple anechoic fluid can be physiologic, but a large volume or echogenic, clotted fluid is not.",
+      "ref": "s7"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 28-year-old woman with a positive pregnancy test has right lower quadrant pain. Sagittal transvaginal ultrasound of the uterus is shown; a right adnexal mass with an echogenic ring was also found. What does the arrow most likely indicate?",
+      "image": { "src": "5769947/usg-17044-f9.webp", "crop": [0, 0, 0.5, 1], "alt": "Sagittal transvaginal ultrasound of the uterus" },
+      "options": ["Pseudogestational sac", "Early intrauterine gestational sac", "Retained products of conception", "Nabothian cyst", "Cesarean scar ectopic pregnancy"],
+      "answer": 0,
+      "explain": "An irregular, centrally located collection of fluid in the endometrial cavity, without a yolk sac or embryo, alongside a suspicious adnexal ring is a pseudogestational sac in a patient with ectopic pregnancy. A true early gestational sac sits eccentrically within the decidua (intradecidual sign), keeps a fixed position, and later contains a yolk sac, whereas pseudosac fluid can shift during real-time scanning. On its own, an intrauterine sac-like collection in a pregnant patient is still most likely a gestational sac, so the adnexal findings are what tip the balance here.",
+      "ref": "s5"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 31-year-old woman began methotrexate for a left tubal ectopic pregnancy 10 days ago. Her pain has resolved, she is hemodynamically stable, and her beta-hCG is falling appropriately. Follow-up transvaginal ultrasound shows the left adnexal mass (arrow) is larger than before treatment. What is the next best step?",
+      "image": { "src": "5769947/usg-17044-f10.webp", "crop": [0.5, 0, 1, 1], "alt": "Transvaginal ultrasound of the left adnexa" },
+      "options": ["Continue clinical and serial beta-hCG follow-up", "Emergent laparoscopic salpingectomy", "Give a second dose of methotrexate", "CT of the abdomen and pelvis", "Ultrasound-guided aspiration of the mass"],
+      "answer": 0,
+      "explain": "Paradoxical enlargement of an ectopic mass after methotrexate is expected, from hemorrhage and edema, and the mass can persist for more than 2 months. With clinical improvement and appropriately falling beta-hCG it represents normal resolution, so follow-up continues. Ultrasound after methotrexate is needed only if rupture is suspected because of persistent symptoms or hemodynamic instability.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 32-year-old woman with a positive pregnancy test has lower abdominal pain. Transvaginal color Doppler ultrasound of a 2-cm thick-walled cystic adnexal structure is shown; on real-time scanning it lies within the ovary and moves with it. What is the most likely diagnosis?",
+      "image": { "src": "5769947/usg-17044-f11.webp", "crop": [0.5, 0, 1, 1], "alt": "Transvaginal color Doppler ultrasound of the adnexa" },
+      "options": ["Corpus luteum", "Tubal ectopic pregnancy", "Ovarian ectopic pregnancy", "Paraovarian cyst", "Endometrioma"],
+      "answer": 0,
+      "explain": "A thick-walled cyst with intense peripheral flow (ring of fire) that lies within the ovary is a corpus luteum. Ectopic pregnancies can show a similar vascular ring, so the most reliable discriminator is location: the corpus luteum is intraovarian, whereas nearly all ectopic pregnancies are tubal and extraovarian. Ovarian ectopic pregnancy is rare, so an intraovarian cystic mass is far more likely to be a corpus luteum.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A pregnant woman with vaginal bleeding has transvaginal ultrasound. Above approximately which serum beta-hCG level should an intrauterine gestational sac normally be visible on transvaginal ultrasound?",
+      "options": ["500 mIU/mL", "1,500-2,000 mIU/mL", "6,000-6,500 mIU/mL", "10,000 mIU/mL"],
+      "answer": 1,
+      "fixed": true,
+      "explain": "The discriminatory zone for transvaginal ultrasound is about 1,500-2,000 mIU/mL at most institutions; above it, an intrauterine gestational sac is expected. The higher value of about 6,000-6,500 mIU/mL applies to transabdominal scanning, a common source of confusion. When no intrauterine pregnancy is seen above the transvaginal discriminatory zone, another source of hCG, most importantly an ectopic pregnancy, must be considered.",
+      "ref": "s4"
+    },
+    {
+      "kind": "management",
+      "stem": "A hemodynamically stable 26-year-old woman has light vaginal bleeding and a serum beta-hCG of 900 mIU/mL. Transvaginal ultrasound shows no intrauterine pregnancy, normal adnexa and no free fluid. What is the next best step?",
+      "options": ["Serial beta-hCG levels and follow-up ultrasound", "Methotrexate for presumed ectopic pregnancy", "Diagnostic laparoscopy", "Dilation and curettage", "Discharge with no follow-up"],
+      "answer": 0,
+      "explain": "Below the discriminatory zone, an empty uterus with normal adnexa may simply be a very early normal pregnancy that is too small to see, so the result is a pregnancy of unknown location. Management is clinical follow-up with serial beta-hCG levels to confirm an appropriate rise, plus repeat ultrasound. Treating for an ectopic pregnancy now risks harming a viable intrauterine pregnancy, while discharge without follow-up could miss an ectopic pregnancy, since many ectopics show no adnexal mass at first.",
+      "ref": "s4"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 30-year-old woman at 7 weeks by dates has pelvic pain. Transvaginal ultrasound shows a gestational sac high in the right uterine fundus, separate from the endometrial cavity, surrounded by a 3-mm rim of myometrium, with an echogenic line extending from the endometrium to the sac. What is the most likely diagnosis?",
+      "options": ["Interstitial ectopic pregnancy", "Eccentric normal intrauterine pregnancy", "Cesarean scar ectopic pregnancy", "Cervical ectopic pregnancy", "Ovarian ectopic pregnancy"],
+      "answer": 0,
+      "explain": "A fundal, eccentric sac with a myometrial mantle under 5 mm and the interstitial line sign (an echogenic line from the endometrium to the sac) indicates interstitial ectopic pregnancy. It is especially dangerous because it can grow larger before rupturing and lies next to the arcuate vessels, so hemorrhage can be massive. An eccentrically placed normal intrauterine pregnancy is the main mimic, but it remains surrounded by a full thickness of myometrium.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 34-year-old woman with 2 prior cesarean deliveries has a positive pregnancy test and light bleeding. Transvaginal ultrasound shows an empty endometrial cavity and cervical canal, and a gestational sac embedded in the anterior lower uterine segment with almost no myometrium between the sac and the bladder. What is the most likely diagnosis?",
+      "options": ["Cesarean scar ectopic pregnancy", "Cervical ectopic pregnancy", "Miscarriage in progress", "Interstitial ectopic pregnancy", "Low-lying normal intrauterine pregnancy"],
+      "answer": 0,
+      "explain": "A sac implanted in the anterior lower segment at the cesarean scar, with severe thinning or absence of myometrium toward the bladder, is a cesarean scar ectopic pregnancy, which carries a high risk of uterine rupture. A cervical ectopic pregnancy sits within the cervical stroma and distends the cervix, giving an hourglass-shaped uterus. A miscarriage in progress passes through an open canal and is often irregular and avascular, not embedded in the scar.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 35-year-old woman who conceived by in vitro fertilization is at 6 weeks of gestation. Ultrasound shows a live intrauterine pregnancy. She now has worsening left pelvic pain, and there is a complex left adnexal mass with moderate echogenic free fluid. What is the most likely diagnosis?",
+      "options": ["Heterotopic pregnancy", "Hemorrhagic corpus luteum", "Ovarian hyperstimulation syndrome", "Threatened miscarriage", "Ovarian torsion"],
+      "answer": 0,
+      "explain": "Finding an intrauterine pregnancy usually excludes an ectopic one, but not after assisted reproduction, where heterotopic pregnancy (an intrauterine plus a usually tubal pregnancy) is far more common than after natural conception. An extraovarian complex mass with echogenic free fluid in this setting suggests a ruptured tubal component. A hemorrhagic corpus luteum is the main mimic, but it lies within the ovary.",
+      "ref": "s6"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "During transvaginal ultrasound for suspected ectopic pregnancy, a round adnexal structure with a distinct wall and mural vascularity is seen next to the right ovary. Which real-time observation best indicates that it is bowel rather than an ectopic pregnancy?",
+      "options": ["Peristalsis on cine imaging", "Peripheral ring of color flow", "Separation from the ovary with probe pressure", "Echogenic ring surrounding fluid", "Low-resistance arterial waveform"],
+      "answer": 0,
+      "explain": "Bowel loops can look like a ring-shaped adnexal mass with walls and vascularity, and the converse error, calling an ectopic pregnancy bowel, also occurs. Peristalsis seen in real time or on cine clips identifies bowel. A peripheral vascular ring and separation from the ovary are features of tubal ectopic pregnancy and would increase concern rather than exclude it.",
+      "ref": "s9"
+    }
+  ]
+}

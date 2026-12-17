@@ -1,0 +1,130 @@
+{
+  "slot": "IR05",
+  "questions": [
+    {
+      "kind": "image-next",
+      "stem": "A 61-year-old man with cirrhosis (Child-Pugh A, ECOG 0) and clinically significant portal hypertension is not a surgical candidate. He has a solitary 4-cm hepatocellular carcinoma without vascular invasion. Arterial-phase gadolinium-enhanced MRI is shown. What is the best treatment option?",
+      "image": { "src": "5453775/10-1055-s-0037-1602709-i001007-1.webp", "crop": [0, 0, 1, 0.49], "alt": "Axial arterial-phase gadolinium-enhanced T1-weighted MRI of the liver" },
+      "options": ["Radioembolization segmentectomy", "Percutaneous microwave ablation", "Systemic therapy", "Best supportive care", "Whole-liver radioembolization"],
+      "answer": 0,
+      "explain": "The tumor is in segment 4 directly against the heart and pericardium, a location where percutaneous ablation carries increased risk (as do lesions near the diaphragm, porta hepatis, IVC or gallbladder). Radioembolization segmentectomy delivers a lobar-level Y-90 dose into a single segmental artery, giving high response rates and often near-complete atrophy of the treated segment while sparing the rest of the liver. Systemic therapy is for advanced (BCLC C) disease, and whole-liver treatment needlessly irradiates nontumoral liver.",
+      "ref": "s4"
+    },
+    {
+      "kind": "image-pattern",
+      "stem": "A 66-year-old man with hepatitis C cirrhosis (Child-Pugh A, ECOG 0) has multiple arterially enhancing lesions with washout in the right lobe, including those shown, the largest measuring 4 cm. There is no vascular invasion or extrahepatic disease. Arterial-phase MRI is shown. What is the BCLC stage?",
+      "image": { "src": "5453775/10-1055-s-0037-1602709-i001007-2.webp", "crop": [0, 0, 0.48, 0.505], "alt": "Axial arterial-phase gadolinium-enhanced T1-weighted MRI of the abdomen" },
+      "options": ["Stage 0 (very early)", "Stage A (early)", "Stage B (intermediate)", "Stage C (advanced)", "Stage D (terminal)"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Multinodular HCC beyond early-stage limits (stage A allows a solitary tumor or up to three nodules each under 3 cm) in a patient with ECOG 0, preserved liver function and no vascular invasion or extrahepatic spread is BCLC B. TACE is the recommended treatment for this intermediate stage. Stage C would require vascular invasion, extrahepatic spread, or declining performance status (ECOG 1-2).",
+      "ref": "s5"
+    },
+    {
+      "kind": "management",
+      "stem": "A 58-year-old woman with Child-Pugh A cirrhosis and ECOG 0 has a solitary 2.5-cm hepatocellular carcinoma without vascular invasion. Under the BCLC framework, what is the recommended treatment approach?",
+      "options": ["Curative therapy: resection, transplantation, or ablation", "Transarterial chemoembolization", "Systemic therapy", "Best supportive care", "Radioembolization lobectomy"],
+      "answer": 0,
+      "explain": "A solitary tumor (or up to three nodules under 3 cm) with ECOG 0 and preserved liver function is BCLC A (early stage), for which curative options are recommended: resection, transplantation or ablation, chosen by portal pressure, bilirubin and comorbidities. TACE is the standard for intermediate (B) disease, though it is used in early-stage patients as an adjunct to ablation, as a bridge, or when ablation is not feasible. Systemic therapy is for stage C.",
+      "ref": "s2"
+    },
+    {
+      "kind": "management",
+      "stem": "A 64-year-old man with Child-Pugh A cirrhosis has a 6-cm right lobe hepatocellular carcinoma with tumor thrombus extending into the right portal vein. He has no extrahepatic disease. What is the standard BCLC-recommended treatment category for his stage?",
+      "options": ["Systemic therapy", "Transarterial chemoembolization", "Radiofrequency ablation", "Liver transplantation", "Best supportive care"],
+      "answer": 0,
+      "explain": "Portal vein invasion places the patient in BCLC C (advanced stage), as do extrahepatic spread or an ECOG performance status of 1-2, and the standard BCLC recommendation is systemic therapy. Locoregional therapy, particularly radioembolization, may add benefit in selected stage C patients but is not the stage default. Transplantation and ablation are for early-stage disease within criteria.",
+      "ref": "s8"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 67-year-old man with multifocal right-lobe HCC and tumor thrombus in a right portal vein branch is being considered for intra-arterial therapy. Why is radioembolization generally favored over conventional TACE in this setting?",
+      "options": ["It is minimally embolic, lowering the risk of hepatic infarction", "It requires no hepatic arterial access", "It works by embolizing the portal vein", "It delivers more chemotherapy to the tumor", "It is restricted to tumors without arterial supply"],
+      "answer": 0,
+      "explain": "With portal vein thrombosis the liver has already lost part of its portal inflow, so heavily embolizing the hepatic artery with TACE risks a double insult and hepatic infarction. Y-90 microspheres are small and minimally embolic, so arterial flow is largely preserved while a high radiation dose is delivered, and postembolization syndrome is uncommon. Radioembolization is still delivered through the hepatic artery and contains no chemotherapy.",
+      "ref": "s9"
+    },
+    {
+      "kind": "physics",
+      "stem": "A patient is scheduled for yttrium-90 radioembolization of hepatocellular carcinoma. What is the approximate physical half-life of yttrium-90?",
+      "options": ["6 hours", "64 hours", "8 days", "74 days"],
+      "fixed": true,
+      "answer": 1,
+      "explain": "Y-90 is a pure beta emitter with a half-life of about 64 hours (2.7 days), delivered in glass or resin microspheres; most of the dose is deposited within the first couple of weeks and the short tissue range of the beta particles confines it to the tumor bed. Six hours is the half-life of Tc-99m, 8 days is I-131, and 74 days is Ir-192.",
+      "ref": "s1"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 70-year-old man with HCC is referred for chemoembolization. Which feature of the tumor's blood supply is the physiologic basis for transarterial therapy?",
+      "options": ["HCC is supplied mainly by the hepatic artery, while normal liver is supplied mainly by the portal vein", "HCC is supplied mainly by the portal vein", "HCC and normal liver receive equal hepatic arterial and portal supply", "HCC is supplied mainly by parasitized phrenic collaterals", "HCC is supplied mainly by hepatic venous inflow"],
+      "answer": 0,
+      "explain": "HCC derives most of its blood from the hepatic artery, whereas the background liver gets most of its flow from the portal vein. Intra-arterial chemotherapy, embolics or Y-90 microspheres are therefore delivered preferentially to tumor while the portal supply keeps the nontumoral liver viable. Extrahepatic parasitized feeders such as the inferior phrenic artery can occur but are not the main supply.",
+      "ref": "s1"
+    },
+    {
+      "kind": "management",
+      "stem": "A 55-year-old man with Child-Pugh A cirrhosis has three right-lobe HCCs (largest 5 cm) and a normal left lobe. Resection of the right lobe is planned, but the projected left-lobe future liver remnant is too small. Which intra-arterial therapy can both treat the tumors and induce left-lobe hypertrophy?",
+      "options": ["Right lobar radioembolization", "Left lobar radioembolization", "Bilobar conventional TACE", "Selective TACE of the left lobe", "Intra-arterial vasopressin infusion"],
+      "answer": 0,
+      "explain": "Radiation lobectomy (right lobar Y-90) treats the tumors and causes atrophy of the treated lobe with compensatory hypertrophy of the untreated contralateral lobe, the future liver remnant. It also gives a test of time to select out aggressive tumor biology before surgery; hypertrophy is visible by about 1 month and continues for several months. Treating the left lobe would shrink the very remnant that needs to grow.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 60-year-old man with Child-Pugh A cirrhosis is being evaluated for right hepatectomy for HCC. Approximately what minimum future liver remnant (as a fraction of total liver volume) is generally advised?",
+      "options": ["10%", "20%", "40%", "70%"],
+      "fixed": true,
+      "answer": 2,
+      "explain": "Minimum future liver remnant thresholds range from about 20% to 40% of total liver volume: roughly 20% suffices in a normal liver, but a larger remnant of about 40% is advised in cirrhosis because the diseased parenchyma has less functional reserve. When the projected remnant falls short, strategies such as radiation lobectomy can induce hypertrophy before resection.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 2.5-cm HCC near a large hepatic vein is treated with conventional TACE immediately before CT-guided radiofrequency ablation. Which component of conventional TACE stains the tumor to aid targeting during the ablation?",
+      "options": ["Ethiodized oil (Lipiodol)", "Doxorubicin", "Gelatin sponge", "Mitomycin C", "Drug-eluting microspheres"],
+      "answer": 0,
+      "explain": "Conventional TACE uses an emulsion of chemotherapy with ethiodized oil (Lipiodol), followed by an embolic agent. The oil is retained in the tumor and is radiopaque, marking the lesion for CT-guided ablation; the embolic effect also reduces perfusion-mediated heat loss and can potentiate ablation. Drug-eluting beads, doxorubicin and gelatin sponge are not visible on CT in this way.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 71-year-old woman with intermediate-stage HCC is to undergo chemoembolization. What is the principal established advantage of drug-eluting bead TACE over conventional TACE?",
+      "options": ["Less systemic doxorubicin toxicity and liver toxicity", "Clearly superior overall survival", "Higher complete response rate in all patients", "No need for selective catheterization", "Suitability for main portal vein thrombosis"],
+      "answer": 0,
+      "explain": "Drug-eluting beads release doxorubicin slowly and locally, so systemic drug exposure is lower, with significantly fewer doxorubicin-related side effects and less serious liver toxicity. Prospective studies have not shown a clear difference in overall efficacy or survival between DEB-TACE and conventional TACE. Both still require selective catheterization of tumor-feeding arteries.",
+      "ref": "s6"
+    },
+    {
+      "kind": "physics",
+      "stem": "During chemoembolization of multifocal HCC, which intraprocedural imaging technique improves identification of tumor-feeding vessels and has been associated with better outcomes than digital subtraction angiography alone?",
+      "options": ["Cone-beam CT", "Intravascular ultrasound", "Fluoroscopy without contrast", "Tc-99m MAA scintigraphy", "Doppler ultrasound"],
+      "answer": 0,
+      "explain": "Contrast-enhanced cone-beam CT acquired from the angiography unit gives cross-sectional images of tumor enhancement and the vessels feeding it, revealing feeders and lesions that overlap or are occult on 2D DSA. Its use during TACE has been linked to improved outcomes. Tc-99m MAA scintigraphy is used in radioembolization planning to estimate lung shunt and extrahepatic deposition, not to select TACE feeders.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 59-year-old man with a solitary 3.5-cm HCC within Milan criteria is listed for liver transplantation and faces a waiting period of at least 6 months. What is the most appropriate management while he waits?",
+      "options": ["Bridging locoregional therapy such as TACE or radioembolization", "Observation with imaging every 6 months", "Systemic therapy", "Remove from the list until the tumor grows", "Whole-liver external beam radiation"],
+      "answer": 0,
+      "explain": "Locoregional therapy (TACE or radioembolization) is used to bridge patients to transplantation, controlling tumor growth so they stay within Milan criteria during the mandatory waiting period. Untreated tumors may progress beyond criteria and lose eligibility. Systemic therapy is for advanced disease, not for a transplant candidate with early-stage HCC.",
+      "ref": "s3"
+    },
+    {
+      "kind": "concept",
+      "stem": "A patient with intermediate-stage HCC asks how radioembolization compares with conventional TACE. Which side effect is notably less frequent after radioembolization?",
+      "options": ["Postembolization syndrome", "Radiation pneumonitis", "Gastrointestinal ulceration from nontarget delivery", "Radiation-induced liver disease", "Cholecystitis from nontarget delivery"],
+      "answer": 0,
+      "explain": "Postembolization syndrome (abdominal pain, fever, nausea) results from ischemia after embolization; because Y-90 is minimally embolic it occurs much less often than after TACE, with comparable survival in BCLC B patients and fewer grade 3-4 laboratory toxicities. Radiation pneumonitis, radiation-induced liver disease and nontarget GI deposition are risks specific to radioembolization rather than ones it reduces.",
+      "ref": "s7"
+    },
+    {
+      "kind": "concept",
+      "stem": "Two patients with Child-Pugh A cirrhosis and HCC with portal vein tumor thrombus are considered for glass microsphere radioembolization. Which feature predicts a worse outcome, including more bilirubin toxicity and ascites?",
+      "options": ["Main portal vein involvement rather than branch or lobar involvement", "Tumor thrombus confined to a segmental branch", "ECOG 0 performance status", "Arterially enhancing tumor thrombus", "Unilobar tumor distribution"],
+      "answer": 0,
+      "explain": "Patients with branch or lobar portal vein thrombosis do better after radioembolization than those with main portal vein thrombosis, who also have more bilirubin toxicity and ascites. The effect of PVT location is most evident in Child-Pugh A patients; in Child-Pugh B patients, survival is driven mainly by liver function. Enhancing tumor thrombus indicates tumor rather than bland thrombus but does not, by itself, predict the poorer outcome.",
+      "ref": "s9"
+    }
+  ]
+}

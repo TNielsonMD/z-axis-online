@@ -1,0 +1,365 @@
+{
+  "slot": "PHY16",
+  "questions": [
+    {
+      "id": "PHY16-001",
+      "kind": "calculation",
+      "topic": "Focal Spot Blur",
+      "stem": "A radiograph is taken at 100 cm SID with the 1.2 mm focal spot. A small bone fragment lies 20 cm above the detector. What is the width of the focal spot penumbra at the detector?",
+      "options": [
+        "0.24 mm",
+        "0.30 mm",
+        "0.60 mm",
+        "1.50 mm"
+      ],
+      "answer": 1,
+      "explain": "Geometric blur U = f × OID/SOD. SOD = 100 − 20 = 80 cm, so U = 1.2 × 20/80 = 0.30 mm. Using SID instead of SOD gives 0.24 mm, and 1.5 mm is the focal spot multiplied by the magnification, not the penumbra.",
+      "ref": "s8-3-1-1-1"
+    },
+    {
+      "id": "PHY16-002",
+      "kind": "scenario",
+      "topic": "Magnification",
+      "stem": "A 1.6× geometric magnification view of the small bones of the hand is planned on a tube with 0.3 mm and 1.2 mm focal spots. Which choice most improves sharpness?",
+      "options": [
+        "Double the mAs",
+        "Raise the kV by 10 kV",
+        "Select the 0.3 mm focal spot",
+        "Use a thicker scintillator detector"
+      ],
+      "answer": 2,
+      "explain": "At magnification, focal spot blur f × (M − 1) dominates: 0.18 mm with the 0.3 mm spot versus 0.72 mm with the 1.2 mm spot. More mAs only lowers noise, kV changes contrast and dose, and a thicker scintillator adds blur.",
+      "ref": "s8-3-1-1-3"
+    },
+    {
+      "id": "PHY16-003",
+      "kind": "numbers",
+      "topic": "Fetal Dose",
+      "stem": "A patient 12 weeks pregnant needs a single AP abdominal radiograph after trauma. Which statement about the conceptus dose is best?",
+      "options": [
+        "Typically about 0.1–3 mGy, far below the 50 mGy level below which no deterministic effect is expected",
+        "Typically about 20–50 mGy, close to the threshold for malformation",
+        "About 0.001 mGy, the same as a two-view chest radiograph",
+        "About 100 mGy, high enough to discuss termination"
+      ],
+      "answer": 0,
+      "explain": "ACOG lists abdominal radiography at 0.1–3.0 mGy to the conceptus, well under 50 mGy. A chest radiograph gives about 0.0005–0.01 mGy, and doses near 100 mGy are not reached by single radiographs.",
+      "ref": "s8-4-2-6"
+    },
+    {
+      "id": "PHY16-004",
+      "kind": "pitfall",
+      "topic": "Detector Blur",
+      "stem": "To show a subtle hairline fracture better on a flat-panel system, a technologist doubles the mAs. Which statement is correct?",
+      "options": [
+        "Limiting spatial resolution doubles with the extra photons",
+        "Noise and blur both fall by about half",
+        "Subject contrast doubles because more photons arrive",
+        "Noise falls by about 29%; limiting resolution is unchanged"
+      ],
+      "answer": 3,
+      "explain": "Doubling mAs raises SNR by √2, so relative noise falls to 0.71 of its value. Limiting resolution is set by element pitch and detector spread, not by dose, and subject contrast depends on kV and tissue, not on mAs.",
+      "ref": "s8-3-1-1-2"
+    },
+    {
+      "id": "PHY16-005",
+      "kind": "calculation",
+      "topic": "Magnification",
+      "stem": "On a portable AP chest at 100 cm SID, the centre of the heart is 15 cm from the detector. By about what factor is the heart magnified?",
+      "options": [
+        "1.15",
+        "1.18",
+        "1.05",
+        "0.85"
+      ],
+      "answer": 1,
+      "explain": "M = SID/SOD = 100/(100 − 15) = 1.18. Adding OID/SID gives 1.15, inverting the ratio gives 0.85, and 1.05 is typical of a PA chest at 180 cm with the heart close to the detector.",
+      "ref": "s8-3-1-1-3"
+    },
+    {
+      "id": "PHY16-006",
+      "kind": "calculation",
+      "topic": "Scatter and Contrast",
+      "stem": "A lateral lumbar spine image without a grid has a scatter-to-primary ratio of 4. What fraction of the scatter-free subject contrast remains?",
+      "options": [
+        "25%",
+        "75%",
+        "20%",
+        "80%"
+      ],
+      "answer": 2,
+      "explain": "Contrast is reduced by 1/(1 + SPR) = 1/5 = 20%. The value 25% wrongly uses 1/SPR, and 80% is the fraction of contrast lost, not kept.",
+      "ref": "s8-3-1-2-2"
+    },
+    {
+      "id": "PHY16-007",
+      "kind": "calculation",
+      "topic": "SNR",
+      "stem": "A technique is changed from 5 mAs to 20 mAs at the same kV with no other change. What happens to the quantum signal-to-noise ratio?",
+      "options": [
+        "It doubles",
+        "It is unchanged",
+        "It rises by about 1.4 times",
+        "It quadruples"
+      ],
+      "answer": 0,
+      "explain": "Detector air kerma rises 4 times, and SNR is proportional to its square root, so SNR doubles. Quadrupling is the change in dose, not in SNR; a 1.4-fold rise would need only a doubling of mAs.",
+      "ref": "s8-3-1-3"
+    },
+    {
+      "id": "PHY16-008",
+      "kind": "calculation",
+      "topic": "Deviation Index",
+      "stem": "The target exposure index for a PA chest is 400. An image is acquired with EI 800. What is the deviation index?",
+      "options": [
+        "+0.3",
+        "+6.0",
+        "+10",
+        "+3.0"
+      ],
+      "answer": 3,
+      "explain": "DI = 10 × log10(800/400) = 10 × 0.301 = +3.0, meaning twice the intended detector exposure. +0.3 omits the factor 10; +10 would mean ten times the target.",
+      "ref": "s8-3-1-3-1"
+    },
+    {
+      "id": "PHY16-009",
+      "kind": "numbers",
+      "topic": "Typical effective doses",
+      "stem": "A patient asks how the radiation from a lumbar spine radiograph series compares with that from a PA chest radiograph. Using typical adult effective doses, which comparison is closest?",
+      "options": [
+        "About the same, since both are plain radiographs",
+        "About 5 times the chest dose",
+        "About 75 times the chest dose",
+        "About 1,000 times the chest dose"
+      ],
+      "answer": 2,
+      "explain": "Typical adult effective doses are about 1.5 mSv for a lumbar spine series and 0.02 mSv for a PA chest, a ratio of about 75. The spine is thicker, needs far more entrance air kerma and irradiates more radiosensitive tissue. A factor of 1,000 is closer to the ratio between a lumbar spine series and an extremity radiograph (0.001 mSv).",
+      "ref": "s8-4-2-6"
+    },
+    {
+      "id": "PHY16-010",
+      "kind": "scenario",
+      "topic": "Deviation Index",
+      "stem": "An AP pelvis is displayed with a deviation index of −3.5. According to the AAPM TG-116 action levels, what should happen?",
+      "options": [
+        "Accept it, because it lies within the target range",
+        "Repeat the image, because it is underexposed beyond the repeat level",
+        "Repeat only if the relevant anatomy is saturated",
+        "Report excessive patient exposure to management"
+      ],
+      "answer": 1,
+      "explain": "A DI below −3 means less than half the target exposure, and TG-116 advises a repeat. Between −1 and −3 the radiologist should be consulted first. Saturation and management follow-up apply to high, not low, DI values.",
+      "ref": "s8-3-1-3-1"
+    },
+    {
+      "id": "PHY16-011",
+      "kind": "pitfall",
+      "topic": "Dose Creep",
+      "stem": "Over a year the mean deviation index for portable chest radiographs has drifted from 0 to +2.5, and radiologists say image quality has improved. What is the best interpretation?",
+      "options": [
+        "The images are underexposed and processing has boosted contrast",
+        "The drift reflects detector ageing; patient dose is unchanged",
+        "The improvement shows the original EI targets were set too high",
+        "Detector exposure and patient dose are about 1.8 times the target"
+      ],
+      "answer": 3,
+      "explain": "DI +2.5 means EI/EIT = 10^0.25 ≈ 1.8. In digital radiography more exposure gives less noise without darkening the image, so dose creep is noticed only through the index. The targets were not too high; exposures rose.",
+      "ref": "s8-3-1-6"
+    },
+    {
+      "id": "PHY16-012",
+      "kind": "concept",
+      "topic": "Anatomical Superposition",
+      "stem": "A small nodule projecting over a rib is not seen on a technically adequate PA chest radiograph. Which approach is most likely to reveal it?",
+      "options": [
+        "Add a lateral view or dual-energy subtraction",
+        "Double the mAs to reduce quantum noise",
+        "Switch to the small focal spot",
+        "Use a higher-ratio grid to reject scatter"
+      ],
+      "answer": 0,
+      "explain": "The limit here is anatomical noise from superimposed structures, which more photons, sharper geometry or better scatter rejection cannot remove. Separating depth or tissue type is what helps.",
+      "ref": "s8-3-2-1"
+    },
+    {
+      "id": "PHY16-013",
+      "kind": "scenario",
+      "topic": "Grid Cutoff",
+      "stem": "An AP abdomen taken with a focused grid shows a well-exposed vertical band down the middle while both sides are severely underexposed. What is the most likely cause?",
+      "options": [
+        "The SID is slightly longer than the grid focal distance",
+        "The grid is upside down",
+        "The tube is decentered 2 cm across the grid lines",
+        "The grid frequency aliases with the detector"
+      ],
+      "answer": 1,
+      "explain": "An inverted focused grid passes primary only near the centre and cuts it off sharply toward both edges. A small distance error gives a milder symmetric falloff, decentering gives uniform loss, and aliasing gives a moiré pattern.",
+      "ref": "s8-3-2-3"
+    },
+    {
+      "id": "PHY16-014",
+      "kind": "scenario",
+      "topic": "Grid Cutoff",
+      "stem": "A portable abdomen taken with a manual technique and a focused grid is uniformly noisier than expected, with an exposure index about 30% below target and no difference from side to side or from the centre to the edges. What is the most likely cause?",
+      "options": [
+        "The grid is upside down",
+        "The SID is much shorter than the grid focal distance",
+        "The heel effect",
+        "Lateral decentering of the tube across the grid lines"
+      ],
+      "answer": 3,
+      "explain": "Lateral decentering (or tilt across the strips) removes the same fraction of primary everywhere, so the loss is uniform and easy to miss. An inverted grid or a large distance error causes loss toward the edges, and the heel effect is a gradient along the anode–cathode axis.",
+      "ref": "s8-3-2-3"
+    },
+    {
+      "id": "PHY16-015",
+      "kind": "calculation",
+      "topic": "Grid Cutoff",
+      "stem": "A 12:1 grid focused at 100 cm is used with the tube 2.5 cm off-centre across the grid lines. About what fraction of the primary radiation is lost?",
+      "options": [
+        "3%",
+        "12%",
+        "30%",
+        "60%"
+      ],
+      "answer": 2,
+      "explain": "Loss ≈ r × c/f0 = 12 × 2.5/100 = 0.30. Under AEC the exposure would rise by about 1/0.7 ≈ 1.4 times to compensate; without AEC the image is noisier.",
+      "ref": "s8-3-2-3"
+    },
+    {
+      "id": "PHY16-016",
+      "kind": "scenario",
+      "topic": "Heel Effect",
+      "stem": "A tube is being mounted for a dedicated upright chest stand. How should the anode–cathode axis be oriented?",
+      "options": [
+        "Anode toward the patient's head, cathode toward the feet",
+        "Cathode toward the head, anode toward the feet",
+        "Horizontal, so that the heel effect cancels across the chest",
+        "Either way, because flat-panel processing removes all non-uniformity"
+      ],
+      "answer": 0,
+      "explain": "Intensity is lower on the anode side, so the anode goes over the thinner apices and the cathode over the thicker lower chest. A horizontal axis does not cancel the gradient, and flat-field correction removes only the gradient present at calibration.",
+      "ref": "s8-3-2-4"
+    },
+    {
+      "id": "PHY16-017",
+      "kind": "scenario",
+      "topic": "CR Hardware Artifacts",
+      "stem": "Every image read on one CR reader, whichever plate is used, shows a thin straight white line in the same place, running along the direction the plate travels through the reader. What is the most likely cause?",
+      "options": [
+        "A crack in the phosphor of one plate",
+        "Double exposure of the plate",
+        "Fogging of plates during storage",
+        "Dirt on the reader's light guide"
+      ],
+      "answer": 3,
+      "explain": "A fault fixed in the reader blocks light from the same position on every scan line, drawing a line along plate travel on all plates. A plate crack follows that plate, double exposure superimposes two images, and fog is a diffuse haze.",
+      "ref": "s8-3-3-2"
+    },
+    {
+      "id": "PHY16-018",
+      "kind": "scenario",
+      "topic": "DR Calibration",
+      "stem": "A wireless detector's battery is replaced mid-exam and the offset calibration is skipped in urgent mode. The next abdomen shows an inverted outline of the previous patient's abdomen and laterality marker. What is the cause and fix?",
+      "options": [
+        "Incomplete erasure of a CR plate; erase it again",
+        "Residual signal was built into the offset correction; run a new offset calibration",
+        "Backscatter from the battery compartment; add lead behind the panel",
+        "Lag in the scintillator; wait longer between exposures"
+      ],
+      "answer": 1,
+      "explain": "Whatever is present when the correction is captured is subtracted from later images, so it appears inverted until recalibration. Incomplete erasure and lag give positive, not inverted, ghosts, and backscatter shows the detector's electronics.",
+      "ref": "s8-3-4-3"
+    },
+    {
+      "id": "PHY16-019",
+      "kind": "scenario",
+      "topic": "Backscatter",
+      "stem": "A cross-table lateral hip on a large patient, taken with a free wireless detector and a wide field, shows faint rectangular circuit-board shadows over the anatomy. What is the best step for the repeat?",
+      "options": [
+        "Collimate tightly and place lead behind the detector",
+        "Switch to the small focal spot",
+        "Increase the mAs to burn out the shadows",
+        "Reprocess with a different look-up table"
+      ],
+      "answer": 0,
+      "explain": "The shadows are the detector's own electronics imaged by radiation scattered back through the panel, worst with large patients and wide fields. Less scatter and a lead backing prevent it; focal spot, mAs and processing do not.",
+      "ref": "s8-3-4-2"
+    },
+    {
+      "id": "PHY16-020",
+      "kind": "scenario",
+      "topic": "AEC",
+      "stem": "An AP abdomen is taken under AEC. A lead shield has been placed so that it lies over the central AEC sensor. What is the most likely result?",
+      "options": [
+        "The exposure ends early, giving a noisy image",
+        "The exposure is unaffected because the AEC measures entrance air kerma",
+        "The exposure runs long, overexposing the patient, possibly until the backup limit",
+        "The grid compensates, so dose is unchanged"
+      ],
+      "answer": 2,
+      "explain": "The AEC ends the exposure when its sensor, behind the patient, receives a preset air kerma. A shield over the sensor starves it, so the beam stays on until the sensor is satisfied or the backup (at most 600 mAs) stops it.",
+      "ref": "s8-4-1-3"
+    },
+    {
+      "id": "PHY16-021",
+      "kind": "calculation",
+      "topic": "Entrance Skin Air Kerma",
+      "stem": "A tube delivers 0.04 mGy/mAs at 100 cm. A radiograph uses 10 mAs with the skin entrance 80 cm from the focal spot, and the backscatter factor is 1.3. What is the entrance skin air kerma?",
+      "options": [
+        "0.40 mGy",
+        "0.81 mGy",
+        "0.52 mGy",
+        "0.63 mGy"
+      ],
+      "answer": 1,
+      "explain": "Incident air kerma = 0.04 × 10 × (100/80)² = 0.4 × 1.56 = 0.63 mGy; × 1.3 backscatter = 0.81 mGy. Omitting backscatter gives 0.63 mGy, and omitting the inverse-square correction gives 0.40 or 0.52 mGy.",
+      "ref": "s8-4-2-1"
+    },
+    {
+      "id": "PHY16-022",
+      "kind": "calculation",
+      "topic": "Kerma-Area Product",
+      "stem": "A 35 × 43 cm field is collimated to 17.5 × 21.5 cm with the same kV and mAs. What happens to the kerma-area product?",
+      "options": [
+        "It is unchanged",
+        "It falls to 75% of the original",
+        "It falls to 50% of the original",
+        "It falls to 25% of the original"
+      ],
+      "answer": 3,
+      "explain": "Air kerma on the axis is unchanged, but the area is halved in each dimension, a quarter of the original. KAP therefore falls to 25%, and scatter falls with it.",
+      "ref": "s8-4-2-2"
+    },
+    {
+      "id": "PHY16-023",
+      "kind": "concept",
+      "topic": "Dose Reference Levels",
+      "stem": "A facility's median incident air kerma for an AP abdomen on a standard phantom is 4.0 mGy; the US DRL is 3.4 mGy. What follows?",
+      "options": [
+        "Review the technique and equipment, since the DRL is an investigation trigger",
+        "The facility has broken a federal dose limit and must stop the exam",
+        "Every patient above 3.4 mGy must be reported",
+        "Nothing, because DRLs apply only to CT"
+      ],
+      "answer": 0,
+      "explain": "A DRL is the 75th percentile of facility medians and prompts a review when a facility's typical dose exceeds it. It is not a legal limit, is never applied to an individual patient, and exists for radiography as well as CT.",
+      "ref": "s8-4-2-5"
+    },
+    {
+      "id": "PHY16-024",
+      "kind": "regulation",
+      "topic": "Patient Shielding",
+      "stem": "What is the current professional guidance on gonadal shielding for AP pelvis radiography?",
+      "options": [
+        "Shield all patients of reproductive age; the AEC compensates",
+        "Shield only when the AEC is not in use",
+        "Routine shielding is not recommended; check local state rules",
+        "Shield all patients under 50 with 0.5 mm lead in the beam"
+      ],
+      "answer": 2,
+      "explain": "AAPM and NCRP concluded that gonadal and fetal shielding saves negligible dose, does not block internal scatter, and can hide anatomy or drive the AEC to a higher exposure. Some state rules still mention shielding, so they must be checked.",
+      "ref": "s8-4-1-2"
+    }
+  ]
+}

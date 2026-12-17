@@ -1,0 +1,140 @@
+{
+ "slot": "PL47",
+ "questions": [
+  {
+   "id": "PHY21-006",
+   "kind": "calculation",
+   "topic": "Typical Dose Rates",
+   "stem": "An embolization uses 50 minutes of fluoroscopy at an entrance skin dose rate of 30 mGy/min, typical for an average adult. What skin dose comes from the fluoroscopy alone, before any acquisition runs?",
+   "options": [
+    "0.15 Gy",
+    "4.4 Gy",
+    "1.5 Gy",
+    "15 Gy"
+   ],
+   "answer": 2,
+   "explain": "30 mGy/min × 50 min = 1,500 mGy = 1.5 Gy. Acquisition runs use much more dose per frame and come on top of this. 4.4 Gy would require the 88 mGy/min regulatory maximum throughout; 0.15 and 15 Gy are factor-of-ten slips.",
+   "ref": "s10-4-7"
+  },
+  {
+   "id": "PHY21-014",
+   "kind": "regulation",
+   "topic": "Operator Dose",
+   "stem": "An interventional radiologist's collar badge indicates a lens dose of 35 mSv for the year. How does this compare with current limits and recommendations?",
+   "options": [
+    "Below the US regulatory limit of 150 mSv but above the ICRP recommendation of 20 mSv a year",
+    "Above the US regulatory limit of 150 mSv a year",
+    "Below every current limit and recommendation",
+    "Above the NCRP recommendation of 50 mGy a year"
+   ],
+   "answer": 0,
+   "explain": "10 CFR 20 still sets a 150 mSv annual lens limit, so 35 mSv is legal, but it exceeds the ICRP recommendation of 20 mSv a year averaged over 5 years. It is below NCRP's 50 mGy. This is why the lens is the limiting organ for busy operators.",
+   "ref": "s10-4-9-1"
+  },
+  {
+   "id": "PHY21-018",
+   "kind": "scenario",
+   "topic": "Limitations of Dose Metrics",
+   "stem": "A thin patient is imaged in a single PA projection with the table raised toward the detector, so the entrance skin is about 10 cm farther from the tube than the interventional reference point. Considering distance alone, how does the displayed Ka,r compare with the true entrance skin air kerma?",
+   "options": [
+    "It overestimates it, because the skin is farther away than the IRP",
+    "It underestimates it, because the skin is farther away than the IRP",
+    "It equals it, because Ka,r must be accurate within ±35%",
+    "It cannot be compared, because Ka,r is measured at the collimator"
+   ],
+   "answer": 0,
+   "explain": "Ka,r is reported at a fixed point; skin farther from the source receives less air kerma by the inverse square law, so Ka,r overestimates. The opposite option reverses the inverse square law: underestimation happens when the skin is closer than the IRP, as in a large patient on a low table. The ±35% tolerance concerns display accuracy, and the collimator chamber measures KAP.",
+   "ref": "s10-4-6-2"
+  },
+  {
+   "id": "PHY21-019",
+   "kind": "scenario",
+   "topic": "Patient Dose Tracking",
+   "stem": "During a TIPS on a biplane system, the frontal plane shows Ka,r 2.2 Gy and the lateral plane 0.9 Gy. What should staff do now?",
+   "options": [
+    "Nothing until either plane reaches 3 Gy",
+    "Notify the operator now, then again at each further 1 Gy",
+    "Stop the procedure, because a regulatory limit has been reached",
+    "Nothing until the total reaches 5 Gy"
+   ],
+   "answer": 1,
+   "explain": "Notification starts at 3 Gy Ka,r, then every additional 1 Gy, and the two planes of a biplane system are summed: 2.2 + 0.9 = 3.1 Gy. There is no regulatory patient dose limit, and 5 Gy is the substantial radiation dose level for follow-up, not the first notification.",
+   "ref": "s10-4-6"
+  },
+  {
+   "id": "PHY21-020",
+   "kind": "scenario",
+   "topic": "Patient Dose Tracking",
+   "stem": "A single-plane hepatic embolization ends with Ka,r 6.5 Gy. No skin change is visible. What is the appropriate follow-up?",
+   "options": [
+    "Report it to The Joint Commission as a sentinel event",
+    "Take no action, because the skin looks normal at the end",
+    "Document the dose, tell the patient, and arrange a skin check at about 4 weeks",
+    "Arrange a biopsy of the entrance-field skin one week later"
+   ],
+   "answer": 2,
+   "explain": "6.5 Gy exceeds the 5 Gy Ka,r substantial radiation dose level, which triggers documentation, patient notification and follow-up near 4 weeks, when effects become apparent. A sentinel event now requires permanent tissue injury, and a normal skin on the day says nothing about later reactions.",
+   "ref": "s10-4-6"
+  },
+  {
+   "id": "PHY21-021",
+   "kind": "regulation",
+   "topic": "Sentinel Event",
+   "stem": "Under the definition The Joint Commission has used since January 2022, which fluoroscopy case is a sentinel event?",
+   "options": [
+    "Any case with a cumulative skin dose above 15 Gy to a single field",
+    "Any case in which the reference air kerma (Ka,r) exceeds 5 Gy",
+    "Any case using more than 60 minutes of total fluoroscopy time",
+    "Permanent tissue injury when optimization was not done or practice parameters were not followed"
+   ],
+   "answer": 3,
+   "explain": "Since 2022 the definition is outcome-based: permanent tissue injury when clinical and technical optimization was not implemented or recognized practice parameters were not followed. The 15 Gy to one field rule was the 2005–2021 definition, and 5 Gy and 60 minutes are follow-up triggers, not sentinel events.",
+   "ref": "s10-4-6-1"
+  },
+  {
+   "id": "PHY21-022",
+   "kind": "calculation",
+   "topic": "Geometry and Dose",
+   "stem": "With the SID fixed at 100 cm and receptor air kerma held constant by the AERC, the table is lowered so the source-to-skin distance falls from 60 cm to 40 cm. By what factor does entrance air kerma change?",
+   "options": [
+    "It rises by about 2.25 times",
+    "It rises by 1.5 times",
+    "It falls to about 0.44 times",
+    "It rises by 4 times"
+   ],
+   "answer": 0,
+   "explain": "Entrance air kerma scales as (SID/SSD)², so the ratio is (60/40)² = 2.25. A factor of 1.5 forgets to square the distance ratio; 0.44 inverts it. Lowering the table also raises magnification and staff scatter.",
+   "ref": "s10-4-8"
+  },
+  {
+   "id": "PHY21-023",
+   "kind": "calculation",
+   "topic": "Staff Dose",
+   "stem": "The patient's entrance air kerma rate is 40 mGy/min. An unshielded assistant stands 0.5 m from the patient for 15 minutes of beam-on time. Using the 0.1% rule for scatter at 1 m, what is the assistant's approximate eye-level air kerma?",
+   "options": [
+    "0.6 mGy",
+    "1.2 mGy",
+    "24 mGy",
+    "2.4 mGy"
+   ],
+   "answer": 3,
+   "explain": "Scatter at 1 m is 0.1% × 40 mGy/min = 40 µGy/min; at 0.5 m the inverse square law gives 4 × 40 = 160 µGy/min, and 160 × 15 = 2,400 µGy = 2.4 mGy. 0.6 mGy ignores the closer distance and 1.2 mGy treats distance linearly.",
+   "ref": "s10-4-9-1"
+  },
+  {
+   "id": "PHY21-024",
+   "kind": "scenario",
+   "topic": "Personnel Protection",
+   "stem": "For a lateral projection with the tube on the patient's right and the detector on the left, where should the operator stand to minimize scatter dose?",
+   "options": [
+    "On the right, beside the tube, because the detector scatters most",
+    "On the left, the detector side, because scatter is highest where the beam enters",
+    "Either side, because patient scatter is the same in all directions",
+    "Directly behind the tube housing, which shields the operator"
+   ],
+   "answer": 1,
+   "explain": "Scatter comes mainly from where the beam enters the patient, so the tube side is the hot side; standing on the image-receptor side lowers dose. Patient scatter is not isotropic, and the detector is not the main scatter source.",
+   "ref": "s10-4-9-2"
+  }
+ ]
+}

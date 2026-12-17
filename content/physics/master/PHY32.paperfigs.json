@@ -1,0 +1,5 @@
+[
+  { "file": "PHY32-p1", "pdf": "cassidy-et-al-2009-fatty-liver-disease-mr-imaging-techniques-for-the-detection-and-quantification-of-liver-steatosis.pdf", "page": 9, "figure": "Figure 10", "panels": "c", "crop": [0.125, 0.351, 0.505, 0.526], "note": "fat-saturated T1 pelvis with bilateral hip prostheses: bladder water suppressed, perivesical fat not" },
+  { "file": "PHY32-p2", "pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.pdf", "page": 15, "figure": "Dixon Fat Suppression slide", "panels": "bottom pair (fat-only and water-only)", "crop": [0.608, 0.583, 0.953, 0.848], "note": "fat-water swap artifact" },
+  { "file": "PHY32-p3", "pdf": "shetty-et-al-2023-body-mri-pulse-sequences-atlas-and-user-guide - slides.pdf", "page": 41, "figure": "DWI: ADC slide", "panels": "top row (T2, DWI b=800, ADC)", "crop": [0.467, 0.152, 0.988, 0.424], "note": "hemangiomas with T2 shine-through" }
+]

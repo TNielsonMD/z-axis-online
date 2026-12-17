@@ -1,0 +1,140 @@
+{
+ "slot": "PL66",
+ "questions": [
+  {
+   "id": "PHY29-015",
+   "kind": "calculation",
+   "topic": "T1 recovery",
+   "stem": "Tissue with T1 = 800 ms is imaged with a 90° pulse every TR = 1600 ms. About what fraction of M0 has recovered before each pulse?",
+   "options": [
+    "63%",
+    "86%",
+    "95%",
+    "50%"
+   ],
+   "answer": 1,
+   "explain": "Mz = M0(1 − e^(−TR/T1)) = 1 − e^(−2) ≈ 0.86. 63% would be TR = T1, and 95% needs TR = 3 T1.",
+   "ref": "s13-1-6-4-2"
+  },
+  {
+   "id": "PHY29-016",
+   "kind": "calculation",
+   "topic": "T2*",
+   "stem": "A tissue has T2 = 100 ms, and field inhomogeneity across the voxel contributes T2′ = 25 ms. What is T2*?",
+   "options": [
+    "125 ms",
+    "75 ms",
+    "25 ms",
+    "20 ms"
+   ],
+   "answer": 3,
+   "explain": "Rates add: 1/T2* = 1/100 + 1/25 = 0.05 ms⁻¹, so T2* = 20 ms. T2* is always shorter than both T2 and T2′; adding or subtracting the times themselves is the common error.",
+   "ref": "s13-1-6-3"
+  },
+  {
+   "id": "PHY29-017",
+   "kind": "scenario",
+   "topic": "Susceptibility near metal",
+   "stem": "After lumbar fusion with steel pedicle screws, gradient-echo images show a large signal void around the hardware. Which change best reduces the void?",
+   "options": [
+    "Switch to a fast spin-echo sequence",
+    "Lengthen the TE",
+    "Move the patient to a 3 T scanner",
+    "Lower the receiver bandwidth"
+   ],
+   "answer": 0,
+   "explain": "Refocusing pulses in spin echo reverse the static dephasing caused by the metal's field distortion. Longer TE and higher field enlarge the void, and lower bandwidth worsens distortion.",
+   "ref": "s13-1-6-3-2"
+  },
+  {
+   "id": "PHY29-018",
+   "kind": "scenario",
+   "topic": "T2* and iron",
+   "stem": "On dual-echo gradient-echo imaging at 1.5 T, the liver is darker on the 4.6 ms (in-phase) echo than on the 2.3 ms (opposed-phase) echo. What is the most likely cause?",
+   "options": [
+    "Hepatic steatosis",
+    "Hepatic iron overload",
+    "Prior gadolinium injection",
+    "Chemical-shift misregistration"
+   ],
+   "answer": 1,
+   "explain": "Signal loss on the later echo means T2* decay: iron shortens T2* so the liver darkens as TE lengthens. Fat does the opposite, with loss on the opposed-phase echo, and misregistration affects edges, not the whole organ.",
+   "ref": "s13-1-6-3-1"
+  },
+  {
+   "id": "PHY29-019",
+   "kind": "scenario",
+   "topic": "Susceptibility blooming",
+   "stem": "Which change will increase blooming around a small cerebral microbleed on a gradient-echo sequence?",
+   "options": [
+    "Shortening the TE",
+    "Moving from 3 T to 1.5 T",
+    "Increasing the voxel size",
+    "Switching to spin echo"
+   ],
+   "answer": 2,
+   "explain": "T2* dephasing grows with TE, field strength and voxel size, because a larger voxel spans more of the field variation. The other three choices all reduce blooming.",
+   "ref": "s13-1-6-3-1"
+  },
+  {
+   "id": "PHY29-020",
+   "kind": "concept",
+   "topic": "Spin-lattice relaxation",
+   "stem": "Why does fat have a much shorter T1 than CSF?",
+   "options": [
+    "Fat molecules move at rates near the Larmor frequency",
+    "Fat has a higher proton density than CSF",
+    "Fat protons resonate 3.5 ppm below water",
+    "Fat contains many unpaired electrons"
+   ],
+   "answer": 0,
+   "explain": "T1 relaxation needs fluctuating fields at the Larmor frequency; medium-sized fat molecules move near that rate, while free water tumbles far too fast. Chemical shift changes frequency, not T1, and fat is diamagnetic, not paramagnetic.",
+   "ref": "s13-1-6-4-1"
+  },
+  {
+   "id": "PHY29-021",
+   "kind": "scenario",
+   "topic": "Field-strength dependence",
+   "stem": "A brain protocol is moved from 1.5 T to 3 T. Which change in tissue relaxation is expected?",
+   "options": [
+    "T1 and T2 both lengthen markedly",
+    "Neither T1 nor T2 changes",
+    "T1 shortens while T2 lengthens",
+    "T1 lengthens while T2 changes little"
+   ],
+   "answer": 3,
+   "explain": "At higher field fewer molecular motions match the higher Larmor frequency, so T1 lengthens, typically by about 15–40%. T2 stays similar or shortens slightly. TR and inversion times must be adjusted accordingly.",
+   "ref": "s13-1-6-4-4"
+  },
+  {
+   "id": "PHY29-022",
+   "kind": "calculation",
+   "topic": "Inversion recovery",
+   "stem": "Fat has T1 ≈ 260 ms at 1.5 T. After a 180° inversion pulse, at about what time does fat's longitudinal magnetization pass through zero?",
+   "options": [
+    "90 ms",
+    "130 ms",
+    "180 ms",
+    "260 ms"
+   ],
+   "answer": 2,
+   "explain": "Mz = M0(1 − 2e^(−t/T1)) is zero at t = T1 × ln 2 ≈ 0.69 × 260 ≈ 180 ms. 130 ms is half of T1, and at 260 ms Mz has already recovered to about +0.26 M0.",
+   "ref": "s13-1-6-4-2"
+  },
+  {
+   "id": "PHY29-023",
+   "kind": "scenario",
+   "topic": "Short-T1 substances",
+   "stem": "A subacute hematoma is bright on T1-weighted images. Which substance explains this, and how?",
+   "options": [
+    "Methemoglobin, a paramagnetic species that shortens T1",
+    "Oxyhemoglobin, a diamagnetic species that lengthens T2",
+    "Hemosiderin, which shortens T1 through chemical shift",
+    "Calcium, which raises the mobile proton density"
+   ],
+   "answer": 0,
+   "explain": "Methemoglobin has unpaired electrons whose strong fluctuating fields shorten T1, so subacute blood is bright on T1-weighted images. Hemosiderin mainly causes T2* loss, and calcium is diamagnetic with few mobile protons.",
+   "ref": "s13-1-6-4-3"
+  }
+ ]
+}

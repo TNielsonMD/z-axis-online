@@ -1,0 +1,106 @@
+{
+  "slot": "US03",
+  "questions": [
+    {
+      "kind": "image-dx",
+      "stem": "A 52-year-old man 8 months after deceased-donor renal transplantation has worsening hypertension and a rising creatinine after starting an ACE inhibitor. Color and spectral Doppler at the proximal main renal artery near the anastomosis is shown. What is the most likely diagnosis?",
+      "image": { "src": "4504861/40477_2014_85_Fig1_HTML.webp", "crop": [0, 0, 0.493, 1], "alt": "Color and spectral Doppler ultrasound of a renal transplant artery" },
+      "options": ["Transplant renal artery stenosis", "Acute rejection", "Transplant renal vein thrombosis", "Post-biopsy arteriovenous fistula", "Normal hyperdynamic flow in a healthy graft"],
+      "answer": 0,
+      "explain": "Color aliasing at the anastomosis with a focal peak systolic velocity far above 250-300 cm/s indicates hemodynamically significant transplant renal artery stenosis, the most common vascular complication, typically presenting months after surgery with hypertension and graft dysfunction, often unmasked by ACE inhibitors. A well-functioning hypertrophic graft can have high velocities, but they are uniform along the artery rather than a focal jump several times the pre- and post-stenotic velocity.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-finding",
+      "stem": "A 60-year-old woman with a renal transplant has refractory hypertension. Spectral Doppler of an intrarenal (arcuate) artery in the graft is shown. Which waveform abnormality is present?",
+      "image": { "src": "4504861/40477_2014_85_Fig1_HTML.webp", "crop": [0.505, 0, 1, 1], "alt": "Color and spectral Doppler ultrasound of an intrarenal artery in a renal transplant" },
+      "options": ["Tardus-parvus waveform", "Reversed diastolic flow", "High-resistance waveform with absent diastolic flow", "Bidirectional to-and-fro flow", "Arterialized venous flow"],
+      "answer": 0,
+      "explain": "The intrarenal waveform is low in amplitude with a slow, rounded systolic upstroke and a delayed peak: a tardus-parvus pattern, which reflects a significant stenosis upstream, here of the transplant renal artery. Downstream damping only becomes reliable with severe narrowing (prolonged acceleration time is sensitive when stenosis exceeds about 80%), so the diagnosis rests primarily on direct measurement of the focal velocity jump at the stenosis. Reversed diastolic flow, by contrast, reflects very high downstream resistance such as renal vein thrombosis.",
+      "ref": "s6"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 38-year-old woman has a sudden fall in urine output 3 days after renal transplantation, with a swollen, tender graft. Spectral Doppler of an intrarenal artery is shown. What is the most likely diagnosis?",
+      "image": { "src": "4504861/40477_2014_85_Fig2_HTML.webp", "crop": [0, 0, 0.47, 1], "alt": "Spectral Doppler ultrasound of an intrarenal artery in a renal transplant" },
+      "options": ["Transplant renal vein thrombosis", "Transplant renal artery stenosis", "Transplant renal artery thrombosis", "Post-biopsy arteriovenous fistula", "Perinephric hematoma without vascular injury"],
+      "answer": 0,
+      "explain": "Sharp systolic peaks with flow below the baseline in diastole (bidirectional arterial flow, RI of 1 or more) in a swollen, painful early graft are the classic sign of renal vein thrombosis: venous outflow is blocked, so blood that enters in systole is pushed back in diastole. Renal artery thrombosis would show no arterial or venous signal within the kidney at all, and renal artery stenosis produces focal high velocities with damped intrarenal waveforms, not diastolic reversal.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-next",
+      "stem": "A 44-year-old man becomes anuric 2 days after renal transplantation. Intrarenal arteries show forward flow in systole and reversed flow in diastole. Color Doppler of the renal hilum is shown; A marks segmental arteries and V the main renal vein. What is the most appropriate next step?",
+      "image": { "src": "4504861/40477_2014_85_Fig2_HTML.webp", "crop": [0.487, 0, 1, 1], "alt": "Color Doppler ultrasound of the renal transplant hilum" },
+      "options": ["Urgent surgical exploration of the graft", "Repeat Doppler ultrasound in 24 hours", "Percutaneous graft biopsy", "Nephrostomy tube placement", "Increase immunosuppression for presumed rejection"],
+      "answer": 0,
+      "explain": "Absent color flow in the main renal vein with bidirectional intrarenal arterial flow is so specific for transplant renal vein thrombosis that it is treated as an indication for immediate surgical revision without further confirmatory imaging, since the graft is otherwise lost. Delaying for repeat imaging wastes the short window for salvage. Rejection can raise resistive indices but does not abolish venous flow at the hilum.",
+      "ref": "s8"
+    },
+    {
+      "kind": "image-dx",
+      "stem": "A 57-year-old man had a percutaneous biopsy of his renal transplant 1 week ago for rising creatinine. Follow-up color Doppler is shown; the arrow marks a focal abnormality, and spectral Doppler of its feeding artery showed a lower resistive index than elsewhere in the graft. What is the most likely diagnosis?",
+      "image": { "src": "4504861/40477_2014_85_Fig4_HTML.webp", "crop": [0.22, 0.06, 0.8, 0.53], "alt": "Color Doppler ultrasound of a renal transplant" },
+      "options": ["Arteriovenous fistula", "Pseudoaneurysm", "Transplant renal artery stenosis", "Segmental renal infarction", "Renal vein thrombosis"],
+      "answer": 0,
+      "explain": "After biopsy, a focal area of disorganized, aliased (mosaic) color with enlarged artery and vein, a low-resistance feeding artery and pulsatile, arterialized venous outflow is an arteriovenous fistula, caused by the needle injuring both an artery and an adjacent vein. A pseudoaneurysm results from injury to the artery alone and appears as an anechoic cyst-like sac with swirling to-and-fro flow at its neck. Most post-biopsy fistulas are small and close spontaneously.",
+      "ref": "s9"
+    },
+    {
+      "kind": "pitfall",
+      "stem": "A 34-year-old woman has an excellent, stable creatinine 2 years after living-donor renal transplantation, with an enlarged, hypertrophic graft. Doppler shows peak systolic velocities of 270-290 cm/s uniformly along the entire transplant renal artery with no focal acceleration and normal intrarenal waveforms. What is the best interpretation?",
+      "options": ["High flow in a well-functioning graft without stenosis", "Diffuse transplant renal artery stenosis", "Stenosis at the anastomosis requiring angiography", "Early transplant renal vein thrombosis", "Arteriovenous fistula at the hilum"],
+      "answer": 0,
+      "explain": "Graft blood flow tracks graft function, so a hypertrophic, well-functioning transplant can have velocities above 250-300 cm/s along its whole artery without any narrowing. Stenosis is suggested by focal acceleration, roughly 2.5 times or more the pre- or post-stenotic velocity, rather than a single absolute value. The opposite pitfall applies to a small, failing graft, where a focal PSV of only 180-200 cm/s may already signify significant stenosis.",
+      "ref": "s6"
+    },
+    {
+      "kind": "management",
+      "stem": "A 63-year-old man with a renal transplant has a slowly declining graft function and resistant hypertension. Velocities are low and uniform along the entire transplant renal artery, with damped intrarenal waveforms, and no focal stenosis is found in the graft artery. Which vessel should be evaluated next with Doppler?",
+      "options": ["Recipient external iliac artery proximal to the anastomosis", "Contralateral native renal artery", "Ipsilateral common femoral vein", "Inferior mesenteric artery", "Superior mesenteric vein"],
+      "answer": 0,
+      "explain": "The transplant artery is usually anastomosed to the recipient iliac artery, so an inflow (pre-anastomotic) iliac stenosis can reduce graft perfusion and mimic transplant renal artery stenosis, giving globally low velocities and damped waveforms without a focal jet in the graft artery. The study should therefore include the aortoiliac axis and the iliac artery proximal to the anastomosis. Native renal arteries do not supply the graft.",
+      "ref": "s6"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 29-year-old woman has no urine output on the first postoperative day after renal transplantation. Color, power and spectral Doppler show no arterial and no venous signal anywhere within the graft parenchyma. What is the most likely diagnosis?",
+      "options": ["Transplant renal artery thrombosis", "Transplant renal vein thrombosis", "Acute tubular necrosis", "Transplant renal artery stenosis", "Hyperacute rejection limited to one pole"],
+      "answer": 0,
+      "explain": "Occlusion of the main renal artery abolishes all arterial flow distal to the occlusion and, with no inflow, all venous flow too, leaving a silent kidney; it occurs very early and usually means graft loss. Renal vein thrombosis still shows arterial systolic inflow, with reversed diastolic flow, and acute tubular necrosis preserves flow, often with an elevated resistive index. Occlusion of only a segmental artery gives a localized wedge of absent flow (segmental infarction).",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "In a renal transplant with a suspected segmental infarct, color Doppler shows a wedge-shaped area of the upper pole without flow, but the sonographer is concerned that slow flow is simply not being detected. Which Doppler technique is most helpful to confirm absent perfusion?",
+      "options": ["Power Doppler imaging", "Spectral Doppler with a larger wall filter", "Color Doppler with a higher velocity scale", "Continuous-wave Doppler", "Gray-scale imaging with tissue harmonics"],
+      "answer": 0,
+      "explain": "Power Doppler displays the amplitude of the Doppler signal rather than its velocity and direction, making it more sensitive to slow, low-volume flow and less angle dependent, which helps confirm a true perfusion defect. Raising the velocity scale or the wall filter does the opposite and suppresses slow flow. Angiography or contrast-enhanced ultrasound may still be needed when the result remains uncertain.",
+      "ref": "s7"
+    },
+    {
+      "kind": "physics",
+      "stem": "After a transplant biopsy, a region of color mosaic is seen in the graft. The sonographer suspects an arteriovenous fistula but needs to separate it from normal high-flow intrarenal vessels. Which adjustment best isolates the fistula?",
+      "options": ["Increase the pulse repetition frequency (velocity scale)", "Decrease the pulse repetition frequency", "Increase the color gain", "Lower the wall filter", "Enlarge the color box"],
+      "answer": 0,
+      "explain": "Raising the pulse repetition frequency raises the velocity scale, so ordinary vessels lose their aliasing and fade while only the abnormally fast flow through the fistula still aliases, isolating it. Lowering the scale or raising the color gain makes aliasing and color bleed more widespread, which obscures the lesion. Spectral analysis then typically shows high systolic and diastolic flow with a low resistive index in the feeding artery.",
+      "ref": "s9"
+    },
+    {
+      "kind": "management",
+      "stem": "Five days after a renal transplant biopsy, ultrasound shows a 1.5 cm anechoic cyst-like lesion in the graft. Color Doppler fills it with swirling flow, and spectral Doppler at its neck shows to-and-fro flow. What is the most appropriate management?",
+      "options": ["Treatment, such as transcatheter embolization", "Observation alone, since it will resolve", "Percutaneous aspiration as for a simple cyst", "Repeat biopsy through the same tract", "Graft nephrectomy"],
+      "answer": 0,
+      "explain": "Swirling internal flow with to-and-fro flow in the neck identifies a pseudoaneurysm, caused by injury to the arterial wall alone. Because a pseudoaneurysm always carries a risk of rupture, it should be treated, commonly by embolization. Observation suits most small post-biopsy arteriovenous fistulas, which usually close spontaneously, and aspirating a lesion mistaken for a cyst could be disastrous.",
+      "ref": "s9"
+    },
+    {
+      "kind": "concept",
+      "stem": "A 48-year-old woman 6 weeks after renal transplantation has a perinephric fluid collection compressing the renal hilum. Doppler of the transplant renal vein shows a focal segment adjacent to the collection where velocity is four times higher than in the upstream vein. What is the most likely diagnosis?",
+      "options": ["Renal vein stenosis from extrinsic compression", "Transplant renal artery stenosis", "Complete renal vein thrombosis", "Arteriovenous fistula", "Normal venous flow variation"],
+      "answer": 0,
+      "explain": "A 3- to 4-fold velocity increase across a focal segment of the renal vein is highly suggestive of venous stenosis, and perinephric collections such as a lymphocele are a common extrinsic cause. Complete thrombosis would instead show absent venous flow with reversed diastolic arterial flow. Draining the collection usually relieves the compression.",
+      "ref": "s8"
+    }
+  ]
+}

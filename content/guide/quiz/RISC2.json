@@ -1,0 +1,455 @@
+{
+  "slot": "RISC2",
+  "questions": [
+    {
+      "id": "RISC2-001",
+      "kind": "numbers",
+      "topic": "Radioactivity",
+      "stem": "A dose calibrator displays activity in millicuries, but the department's protocol lists activity in SI units. How many megabecquerels (MBq) are in 1 mCi?",
+      "options": [
+        "3.7 MBq",
+        "370 MBq",
+        "37 MBq",
+        "37 kBq"
+      ],
+      "answer": 2,
+      "explain": "The guide gives the conversion 1 mCi = 37 MBq. 370 MBq would correspond to 10 mCi, a tenfold error that is easy to make when converting by memory.",
+      "ref": "s2-1"
+    },
+    {
+      "id": "RISC2-002",
+      "kind": "concept",
+      "topic": "Radioactivity",
+      "stem": "Which description matches alpha particles?",
+      "options": [
+        "Two protons and two neutrons; range 10-100 µm in tissue; high LET",
+        "Electrons from the nucleus; range 0.5-3.0 mm in tissue; moderate LET",
+        "Massless photons from the nucleus; low LET; high penetration",
+        "Free neutrons from nuclear breakup; can cause chain reactions"
+      ],
+      "answer": 0,
+      "explain": "Alpha particles are positively charged helium nuclei (two protons and two neutrons) that travel on average only 10-100 µm in tissue and have high LET. The 0.5-3.0 mm range with moderate LET describes beta-minus particles such as those of ¹³¹I.",
+      "ref": "s2-1"
+    },
+    {
+      "id": "RISC2-003",
+      "kind": "scenario",
+      "topic": "Radioactivity",
+      "stem": "A patient is treated with an alpha-emitting radiopharmaceutical that localizes to bone metastases. Which property of alpha particles accounts for the substantial radiobiological effect on the tissue immediately around the deposited agent?",
+      "options": [
+        "Low LET with deep penetration through tissue",
+        "Emission of two 511 keV photons in opposite directions",
+        "Bremsstrahlung production near high atomic mass nuclei",
+        "High LET deposited over a very short range in tissue"
+      ],
+      "answer": 3,
+      "explain": "Alpha particles travel only 10-100 µm in tissue and have a high linear energy transfer, so they cause substantial radiobiological effect to surrounding tissue when ingested, inhaled, or used therapeutically. Low LET with high penetration describes gamma rays, and paired 511 keV photons come from positron annihilation.",
+      "ref": "s2-1"
+    },
+    {
+      "id": "RISC2-004",
+      "kind": "numbers",
+      "topic": "Radioactivity",
+      "stem": "The beta-minus (negatron) particles emitted by ¹³¹I travel approximately what distance, according to the guide?",
+      "options": [
+        "10-100 µm",
+        "0.5-3.0 mm",
+        "Several centimeters",
+        "1-2 meters"
+      ],
+      "answer": 1,
+      "explain": "The guide states that ¹³¹I beta-minus particles travel 0.5-3.0 mm, farther than alpha particles but stoppable by a few millimeters of plastic. 10-100 µm is the range of alpha particles, and passing through several centimeters of lead is a property of gamma rays.",
+      "ref": "s2-1"
+    },
+    {
+      "id": "RISC2-005",
+      "kind": "concept",
+      "topic": "Radioactivity",
+      "stem": "Which physical process forms the foundation of PET imaging?",
+      "options": [
+        "Gamma rays emitted directly from the nucleus",
+        "Two 511 keV photons from positron annihilation",
+        "Bremsstrahlung x-rays from deflected electrons",
+        "Neutrons released by nuclear breakup"
+      ],
+      "answer": 1,
+      "explain": "A positron travels a very short distance before combining with a beta-minus particle; the annihilation ejects two 511 keV gamma rays in opposite directions, and these annihilation photons are the foundation for PET imaging. Gamma rays emitted directly from the nucleus are principally used in general nuclear radiology imaging.",
+      "ref": "s2-1"
+    },
+    {
+      "id": "RISC2-006",
+      "kind": "numbers",
+      "topic": "Radioactivity",
+      "stem": "A radiopharmaceutical has a physical half-life of 8 days and a biological half-life of 24 days. What is its effective half-life?",
+      "options": [
+        "16 days",
+        "32 days",
+        "3 days",
+        "6 days"
+      ],
+      "answer": 3,
+      "explain": "Using Te = (Tp × Tb) / (Tp + Tb), the effective half-life is (8 × 24) / (8 + 24) = 192 / 32 = 6 days. Adding the two half-lives (32 days) is the classic error; the effective half-life must be shorter than either component.",
+      "ref": "s2-1-1"
+    },
+    {
+      "id": "RISC2-007",
+      "kind": "concept",
+      "topic": "Radioactivity",
+      "stem": "How does the guide define the biological half-life (Tb) of a radiopharmaceutical?",
+      "options": [
+        "Time for its concentration in the body to fall to 50% of the original",
+        "Time for 50% of the radionuclide nuclei to decay",
+        "Combined effect of physical decay and biological excretion",
+        "Time for its activity in the body to fall to 10% of the original"
+      ],
+      "answer": 0,
+      "explain": "The biological half-life is the time it takes for the radionuclide or radiopharmaceutical concentration within the body to reduce to 50% of the original concentration. The time for 50% of nuclei to decay is the physical half-life, and the combined effect of decay and excretion is the effective half-life.",
+      "ref": "s2-1-1"
+    },
+    {
+      "id": "RISC2-008",
+      "kind": "pitfall",
+      "topic": "Radioactivity",
+      "stem": "Which statement about the effective half-life (Te) of a radiopharmaceutical is correct?",
+      "options": [
+        "It equals the sum of the physical and biological half-lives",
+        "It equals whichever of the two half-lives is longer",
+        "It is shorter than both the physical and biological half-lives",
+        "It depends only on the physical half-life of the radionuclide"
+      ],
+      "answer": 2,
+      "explain": "Because 1/Te = 1/Tp + 1/Tb, the effective half-life is always shorter than either the physical or the biological half-life, reflecting both nuclear decay and biological excretion. Adding the half-lives is a common error that inverts this relationship.",
+      "ref": "s2-1-1"
+    },
+    {
+      "id": "RISC2-009",
+      "kind": "scenario",
+      "topic": "Dose Quantities",
+      "stem": "A technologist surveys an incoming package with a Geiger-Mueller counter and records the reading in milliRoentgen (mR). Which radiation quantity is being measured?",
+      "options": [
+        "Exposure",
+        "Absorbed dose",
+        "Effective dose",
+        "Dose equivalent"
+      ],
+      "answer": 0,
+      "explain": "Exposure describes the amount of radiation present in the air; its units are the Roentgen (R) or C/kg, and it is typically measured with GM counters or ionization chambers in mR. Absorbed dose (Gy or rad) describes energy deposited in tissue, not radiation in air.",
+      "ref": "s2-2"
+    },
+    {
+      "id": "RISC2-010",
+      "kind": "numbers",
+      "topic": "Dose Quantities",
+      "stem": "According to the guide, approximately what exposure is equivalent to one chest radiograph?",
+      "options": [
+        "~0.1 mR",
+        "~1 mR",
+        "~10 mR",
+        "~100 mR"
+      ],
+      "answer": 2,
+      "explain": "The guide states that the exposure equivalent to one chest radiograph is ~10 mR. The other values are off by one or more orders of magnitude.",
+      "ref": "s2-2"
+    },
+    {
+      "id": "RISC2-011",
+      "kind": "concept",
+      "topic": "Dose Quantities",
+      "stem": "The same amount of radiation energy is absorbed by a kidney and by the liver. How do their absorbed doses compare?",
+      "options": [
+        "They are equal, because the deposited energy is equal",
+        "The liver's is greater, because it is the larger organ",
+        "They cannot be compared without tissue weighting factors",
+        "The kidney's is greater, because it is the smaller organ"
+      ],
+      "answer": 3,
+      "explain": "Absorbed dose is scaled by the mass of the tissue, so for the same amount of absorbed radiation, a smaller organ such as the kidney has a greater absorbed dose than a larger organ such as the liver. Tissue weighting factors are used for effective dose, not absorbed dose.",
+      "ref": "s2-2-1"
+    },
+    {
+      "id": "RISC2-012",
+      "kind": "concept",
+      "topic": "Dose Quantities",
+      "stem": "What does linear energy transfer (LET) describe?",
+      "options": [
+        "Total energy deposited per unit mass of tissue",
+        "Rate of energy transferred to a medium per unit of length",
+        "Relative sensitivity of an organ to radiocarcinogenesis",
+        "Number of atoms that decay per unit of time"
+      ],
+      "answer": 1,
+      "explain": "LET describes the rate of energy transferred by radiation to a medium per unit of length; higher-LET radiation such as alpha particles and neutrons releases energy to tissue at a higher rate. Energy per unit mass is absorbed dose, and organ sensitivity to radiocarcinogenesis is captured by the tissue weighting factor.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "RISC2-013",
+      "kind": "numbers",
+      "topic": "Dose Quantities",
+      "stem": "According to Table 1 of the guide, what is the radiation weighting factor (wR) for fast neutrons?",
+      "options": [
+        "1",
+        "5",
+        "20",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "Table 1 lists wR = 10 for fast neutrons. Slow neutrons have a wR of 5, alpha particles 20, and x-rays, gamma rays, and beta particles 1.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "RISC2-014",
+      "kind": "scenario",
+      "topic": "Dose Quantities",
+      "stem": "Following inhalation of an alpha-emitting contaminant, the absorbed dose to a worker's lung is estimated at 1 mGy. Using the guide's radiation weighting factors, what is the organ-equivalent dose (HT) to the lung?",
+      "options": [
+        "20 mSv",
+        "1 mSv",
+        "5 mSv",
+        "10 mSv"
+      ],
+      "answer": 0,
+      "explain": "Dose equivalent is the absorbed dose multiplied by the radiation weighting factor; for alpha particles wR = 20, so 1 mGy × 20 = 20 mSv. Answering 1 mSv applies the wR of 1 that is used for x-rays, gamma rays, and beta particles.",
+      "ref": "s2-2-2"
+    },
+    {
+      "id": "RISC2-015",
+      "kind": "numbers",
+      "topic": "Dose Quantities",
+      "stem": "In Table 2 of the guide, which organ or tissue is assigned a tissue weighting factor (wT) of 0.08?",
+      "options": [
+        "Thyroid",
+        "Gonads",
+        "Breast",
+        "Skin"
+      ],
+      "answer": 1,
+      "explain": "Table 2 lists the gonads alone at wT = 0.08. Breast is 0.12 (with colon, lung, red bone marrow, and stomach), thyroid is 0.04, and skin is 0.01.",
+      "ref": "s2-2-3-ede"
+    },
+    {
+      "id": "RISC2-016",
+      "kind": "scenario",
+      "topic": "Dose Quantities",
+      "stem": "A procedure delivers an equivalent dose of 10 mSv to the thyroid, with negligible dose to other organs. Using the tissue weighting factors in the guide, what is the resulting effective dose?",
+      "options": [
+        "4 mSv",
+        "0.1 mSv",
+        "0.4 mSv",
+        "1.2 mSv"
+      ],
+      "answer": 2,
+      "explain": "Effective dose is the sum of each organ's equivalent dose multiplied by its tissue weighting factor; the thyroid wT is 0.04, so 10 mSv × 0.04 = 0.4 mSv. 1.2 mSv would result from wrongly using the 0.12 factor for colon, lung, red bone marrow, stomach, and breast.",
+      "ref": "s2-2-3-ede"
+    },
+    {
+      "id": "RISC2-017",
+      "kind": "regulation",
+      "topic": "Dose Quantities",
+      "stem": "How do NRC regulations define the total effective dose equivalent (TEDE)?",
+      "options": [
+        "Deep-dose equivalent plus shallow-dose equivalent to the skin and eyes",
+        "Absorbed dose multiplied by the radiation weighting factor for each organ",
+        "External effective dose equivalent plus committed effective dose equivalent",
+        "Sum of individual doses across a specified population"
+      ],
+      "answer": 2,
+      "explain": "Under NRC regulations, TEDE is the sum of the effective dose equivalent from external exposure and from internal exposure (the committed effective dose equivalent), taking into account all known exposures. The sum of individual doses across a population is collective dose, and absorbed dose times wR is dose equivalent.",
+      "ref": "s2-2-3-tede"
+    },
+    {
+      "id": "RISC2-018",
+      "kind": "pitfall",
+      "topic": "Dose Quantities",
+      "stem": "The NRC glossary defines TEDE as the sum of the deep-dose equivalent and the committed effective dose equivalent. Which dose would this definition appear to exclude?",
+      "options": [
+        "Dose from internally deposited radionuclides",
+        "Skin and eye dose from nonpenetrating beta radiation",
+        "Deep dose from penetrating gamma radiation",
+        "Committed dose from an inhaled radioactive gas"
+      ],
+      "answer": 1,
+      "explain": "The glossary definition would appear to exclude the effective dose to the skin and eyes from nonpenetrating radiation such as beta; these surface doses are included in the NRC's shallow dose equivalent. Internal doses are still captured by the committed effective dose equivalent term.",
+      "ref": "s2-2-3-tede"
+    },
+    {
+      "id": "RISC2-019",
+      "kind": "numbers",
+      "topic": "Dose Quantities",
+      "stem": "According to the guide, about how much radiation dose do U.S. inhabitants receive each year on average from natural background radiation?",
+      "options": [
+        "About 3.1 mSv",
+        "About 0.31 mSv",
+        "About 2.2 mSv",
+        "About 31 mSv"
+      ],
+      "answer": 0,
+      "explain": "U.S. inhabitants receive about 3.1 mSv each year from natural background radiation, mostly from radon in the air. The additional 2.2 mSv comes from man-made sources, mostly medical procedures.",
+      "ref": "s2-2-3-tede"
+    },
+    {
+      "id": "RISC2-020",
+      "kind": "concept",
+      "topic": "Dose Quantities",
+      "stem": "According to the NCRP report #184 data shown in Figure 2, which modality accounts for the largest share of medical radiation exposure of patients in the United States?",
+      "options": [
+        "Nuclear medicine",
+        "Radiography and fluoroscopy",
+        "Interventional fluoroscopy",
+        "Computed tomography"
+      ],
+      "answer": 3,
+      "explain": "Figure 2 shows computed tomography contributing 62% of medical exposure, followed by nuclear medicine at 18%. Radiography and fluoroscopy contribute 9%, and cardiac and noncardiac interventional fluoroscopy 6% and 5%.",
+      "ref": "s2-2-3-tede"
+    },
+    {
+      "id": "RISC2-021",
+      "kind": "scenario",
+      "topic": "Dose Quantities",
+      "stem": "A patient asks which of her recent examinations contributed the most radiation. Based on the average effective doses in Figure 3 of the guide, which examination has the highest average effective dose?",
+      "options": [
+        "Head CT",
+        "Body CT",
+        "Mammogram",
+        "Abdominopelvic x-ray"
+      ],
+      "answer": 1,
+      "explain": "Figure 3 lists an average effective dose of 6 mSv for a body CT, compared with 1.5 mSv for a head CT, 0.6 mSv for an abdominopelvic x-ray, and 0.4 mSv for a mammogram. Head CT is the tempting choice, but its average dose is a quarter of a body CT's.",
+      "ref": "s2-2-3-tede"
+    },
+    {
+      "id": "RISC2-022",
+      "kind": "concept",
+      "topic": "Radiobiology",
+      "stem": "Developmental abnormalities in a fetus resulting from in utero radiation exposure during pregnancy belong to which general category of radiation effects?",
+      "options": [
+        "Genetic (hereditary) effects",
+        "Somatic stochastic effects",
+        "Somatic deterministic effects",
+        "Teratogenic effects"
+      ],
+      "answer": 3,
+      "explain": "Teratogenic effects are the developmental abnormalities or birth defects that occur in a fetus as a result of in utero exposure. Genetic or hereditary effects are passed on to the progeny of the exposed individual, and somatic effects affect the exposed individual's own cells and tissues.",
+      "ref": "s2-3"
+    },
+    {
+      "id": "RISC2-023",
+      "kind": "concept",
+      "topic": "Radiobiology",
+      "stem": "During which phase of the cell cycle are cells most sensitive to radiation?",
+      "options": [
+        "Late S phase",
+        "G1 phase",
+        "G2/M phase",
+        "G0 (resting) phase"
+      ],
+      "answer": 2,
+      "explain": "Cells are most sensitive during G2/M, when DNA is clumped in tighter bundles and repair mechanisms are not active and cannot access the DNA. Late S phase is the most radioresistant because DNA repair mechanisms are active.",
+      "ref": "s2-3"
+    },
+    {
+      "id": "RISC2-024",
+      "kind": "scenario",
+      "topic": "Radiobiology",
+      "stem": "After an accidental high-dose whole-body exposure, which of the following cell populations would the guide predict to be the most radiosensitive?",
+      "options": [
+        "Lymphocytes",
+        "Neurons",
+        "Skeletal muscle cells",
+        "Cardiac muscle cells"
+      ],
+      "answer": 0,
+      "explain": "Actively dividing cells are more radiosensitive; the guide lists hematopoietic cells (particularly lymphocytes), spermatogonia, and gastrointestinal stem cells as radiosensitive. Nerve and muscle cells, which are not actively dividing, are radioresistant.",
+      "ref": "s2-3"
+    },
+    {
+      "id": "RISC2-025",
+      "kind": "concept",
+      "topic": "Radiobiology",
+      "stem": "Which statement about the indirect pathway of radiation-induced cell death is correct?",
+      "options": [
+        "Cells in an oxygen-rich environment are at greater risk",
+        "It works mainly by producing direct double-strand DNA breaks",
+        "Hypoxic cells are more vulnerable to its effects",
+        "Water in tissue protects cells from its effects"
+      ],
+      "answer": 0,
+      "explain": "In the indirect pathway, radiation induces reactive oxygen species that damage proteins, DNA, and lipids; water is an abundant source of oxygen for this injury, and cells in an oxygen-rich environment are more at risk. Direct DNA strand breaks define the direct pathway, not the indirect one.",
+      "ref": "s2-3"
+    },
+    {
+      "id": "RISC2-026",
+      "kind": "numbers",
+      "topic": "Radiobiology",
+      "stem": "Typically, the LD 50/30, received over a very short period, falls within which range?",
+      "options": [
+        "100 to 150 rem (1 to 1.5 Sv)",
+        "50 to 100 rem (0.5 to 1 Sv)",
+        "400 to 450 rem (4 to 5 Sv)",
+        "1,000 to 1,500 rem (10 to 15 Sv)"
+      ],
+      "answer": 2,
+      "explain": "The LD 50/30 is the dose expected to cause death in 50 percent of an exposed population within 30 days, and the guide places it typically at 400 to 450 rem (4 to 5 sieverts) received over a very short period. The lower ranges would not be expected to kill half of an exposed population.",
+      "ref": "s2-3"
+    },
+    {
+      "id": "RISC2-027",
+      "kind": "scenario",
+      "topic": "Radiobiology",
+      "stem": "After a prolonged fluoroscopically guided intervention, the patient's peak skin dose is estimated at 10 Gy. According to Table 3, what is the most severe skin effect expected, and when does it typically appear?",
+      "options": [
+        "Transient erythema, at about 24 hours",
+        "Dry desquamation, at about 4 weeks",
+        "Moist desquamation, at about 4 weeks",
+        "Moist desquamation, at about 24 hours"
+      ],
+      "answer": 1,
+      "explain": "Table 3 lists thresholds of 2 Gy for transient erythema/epilation (~24 hours), 8 Gy for dry desquamation (4 weeks), and 15 Gy for moist desquamation (4 weeks). A 10 Gy dose exceeds the dry desquamation threshold but not the 15 Gy threshold for moist desquamation.",
+      "ref": "s2-3-1"
+    },
+    {
+      "id": "RISC2-028",
+      "kind": "numbers",
+      "topic": "Radiobiology",
+      "stem": "According to Table 3 of the guide, what is the threshold dose for lens opacification from fractionated exposure?",
+      "options": [
+        "2 Gy",
+        "8 Gy",
+        "5 Gy",
+        "0.5 Gy"
+      ],
+      "answer": 3,
+      "explain": "Table 3 lists a threshold of 0.5 Gy for opacification with fractionated exposure, and 0.5 Gy for cataract after a single acute exposure. 2 Gy is the upper end of the 0.5-2 Gy range for opacification from a single acute exposure, and the threshold for transient erythema.",
+      "ref": "s2-3-1"
+    },
+    {
+      "id": "RISC2-029",
+      "kind": "concept",
+      "topic": "Radiobiology",
+      "stem": "Which statement best characterizes stochastic effects of radiation?",
+      "options": [
+        "Probability rises with dose, but severity does not depend on dose",
+        "Severity rises with dose once a threshold dose is exceeded",
+        "They typically appear within about 24 hours of exposure",
+        "They occur only after doses above 100 mSv, never below it"
+      ],
+      "answer": 0,
+      "explain": "Stochastic effects are those whose probability of occurrence increases with dose while severity does not depend on dose, with no threshold; carcinogenesis and genetic effects are the primary types. Severity increasing above a threshold defines deterministic (tissue) effects.",
+      "ref": "s2-3-2"
+    },
+    {
+      "id": "RISC2-030",
+      "kind": "pitfall",
+      "topic": "Radiobiology",
+      "stem": "A colleague says that a CT examination delivering 20 mSv carries no cancer risk at all because it is below the threshold for radiation-induced cancer. How does the radiation protection model described in the guide treat this claim?",
+      "options": [
+        "Correct: cancer induction has a threshold dose of 100 mSv",
+        "Incorrect: the LNT model assumes no threshold for stochastic effects",
+        "Correct: carcinogenesis is a deterministic effect with a threshold",
+        "Incorrect: cancer becomes certain above 10 mSv"
+      ],
+      "answer": 1,
+      "explain": "The linear no-threshold (LNT) model assumes there is no threshold dose for stochastic effects such as carcinogenesis, providing a conservative approach to radiation protection. The guide notes that cancer risk is too small to observe below 100 mSv, but too small to observe is not the same as a threshold.",
+      "ref": "s2-3-2"
+    }
+  ]
+}
